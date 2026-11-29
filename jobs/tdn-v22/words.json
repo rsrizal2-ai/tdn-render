@@ -1,0 +1,1002 @@
+[
+ {
+  "word": "A",
+  "start": 0.0,
+  "end": 0.07
+ },
+ {
+  "word": "wedding",
+  "start": 0.07,
+  "end": 0.7
+ },
+ {
+  "word": "A",
+  "start": 0.7,
+  "end": 0.77
+ },
+ {
+  "word": "school",
+  "start": 0.77,
+  "end": 1.31
+ },
+ {
+  "word": "A",
+  "start": 1.5,
+  "end": 1.57
+ },
+ {
+  "word": "market",
+  "start": 1.57,
+  "end": 2.25
+ },
+ {
+  "word": "In",
+  "start": 2.25,
+  "end": 2.37
+ },
+ {
+  "word": "three",
+  "start": 2.37,
+  "end": 2.68
+ },
+ {
+  "word": "days",
+  "start": 2.68,
+  "end": 3.26
+ },
+ {
+  "word": "Myanmar's",
+  "start": 3.26,
+  "end": 3.8
+ },
+ {
+  "word": "military",
+  "start": 3.8,
+  "end": 4.3
+ },
+ {
+  "word": "turned",
+  "start": 4.3,
+  "end": 4.54
+ },
+ {
+  "word": "all",
+  "start": 4.54,
+  "end": 4.83
+ },
+ {
+  "word": "three",
+  "start": 4.83,
+  "end": 5.27
+ },
+ {
+  "word": "into",
+  "start": 5.27,
+  "end": 5.45
+ },
+ {
+  "word": "targets",
+  "start": 5.45,
+  "end": 6.01
+ },
+ {
+  "word": "On",
+  "start": 6.22,
+  "end": 6.34
+ },
+ {
+  "word": "Saturday",
+  "start": 6.34,
+  "end": 7.03
+ },
+ {
+  "word": "a",
+  "start": 7.03,
+  "end": 7.09
+ },
+ {
+  "word": "fighter",
+  "start": 7.09,
+  "end": 7.44
+ },
+ {
+  "word": "jet",
+  "start": 7.44,
+  "end": 7.71
+ },
+ {
+  "word": "bombed",
+  "start": 7.71,
+  "end": 7.99
+ },
+ {
+  "word": "a",
+  "start": 7.99,
+  "end": 8.02
+ },
+ {
+  "word": "wedding",
+  "start": 8.02,
+  "end": 8.38
+ },
+ {
+  "word": "in",
+  "start": 8.38,
+  "end": 8.47
+ },
+ {
+  "word": "Moe",
+  "start": 8.47,
+  "end": 8.69
+ },
+ {
+  "word": "Bye",
+  "start": 8.69,
+  "end": 8.97
+ },
+ {
+  "word": "in",
+  "start": 8.97,
+  "end": 9.14
+ },
+ {
+  "word": "the",
+  "start": 9.14,
+  "end": 9.26
+ },
+ {
+  "word": "east",
+  "start": 9.26,
+  "end": 9.64
+ },
+ {
+  "word": "Rescuers",
+  "start": 9.86,
+  "end": 10.32
+ },
+ {
+  "word": "say",
+  "start": 10.32,
+  "end": 10.49
+ },
+ {
+  "word": "at",
+  "start": 10.49,
+  "end": 10.57
+ },
+ {
+  "word": "least",
+  "start": 10.57,
+  "end": 10.81
+ },
+ {
+  "word": "twenty",
+  "start": 10.81,
+  "end": 11.08
+ },
+ {
+  "word": "one",
+  "start": 11.08,
+  "end": 11.28
+ },
+ {
+  "word": "people",
+  "start": 11.28,
+  "end": 11.55
+ },
+ {
+  "word": "were",
+  "start": 11.55,
+  "end": 11.68
+ },
+ {
+  "word": "killed",
+  "start": 11.68,
+  "end": 12.22
+ },
+ {
+  "word": "including",
+  "start": 12.22,
+  "end": 12.65
+ },
+ {
+  "word": "five",
+  "start": 12.65,
+  "end": 12.97
+ },
+ {
+  "word": "children",
+  "start": 12.97,
+  "end": 13.47
+ },
+ {
+  "word": "Dozens",
+  "start": 13.67,
+  "end": 14.07
+ },
+ {
+  "word": "more",
+  "start": 14.07,
+  "end": 14.29
+ },
+ {
+  "word": "were",
+  "start": 14.29,
+  "end": 14.41
+ },
+ {
+  "word": "wounded",
+  "start": 14.41,
+  "end": 14.91
+ },
+ {
+  "word": "many",
+  "start": 15.06,
+  "end": 15.29
+ },
+ {
+  "word": "of",
+  "start": 15.29,
+  "end": 15.36
+ },
+ {
+  "word": "them",
+  "start": 15.36,
+  "end": 15.56
+ },
+ {
+  "word": "women",
+  "start": 15.56,
+  "end": 15.8
+ },
+ {
+  "word": "and",
+  "start": 15.8,
+  "end": 15.9
+ },
+ {
+  "word": "children",
+  "start": 15.9,
+  "end": 16.31
+ },
+ {
+  "word": "who",
+  "start": 16.31,
+  "end": 16.42
+ },
+ {
+  "word": "had",
+  "start": 16.42,
+  "end": 16.51
+ },
+ {
+  "word": "fled",
+  "start": 16.51,
+  "end": 16.8
+ },
+ {
+  "word": "the",
+  "start": 16.8,
+  "end": 16.86
+ },
+ {
+  "word": "war",
+  "start": 16.86,
+  "end": 17.31
+ },
+ {
+  "word": "That",
+  "start": 17.54,
+  "end": 17.72
+ },
+ {
+  "word": "day",
+  "start": 17.72,
+  "end": 18.05
+ },
+ {
+  "word": "strikes",
+  "start": 18.22,
+  "end": 18.62
+ },
+ {
+  "word": "hit",
+  "start": 18.62,
+  "end": 18.8
+ },
+ {
+  "word": "Mrauk-U",
+  "start": 18.8,
+  "end": 19.46
+ },
+ {
+  "word": "in",
+  "start": 19.46,
+  "end": 19.54
+ },
+ {
+  "word": "the",
+  "start": 19.54,
+  "end": 19.6
+ },
+ {
+  "word": "west",
+  "start": 19.6,
+  "end": 20.25
+ },
+ {
+  "word": "A",
+  "start": 20.25,
+  "end": 20.31
+ },
+ {
+  "word": "market",
+  "start": 20.31,
+  "end": 20.7
+ },
+ {
+  "word": "and",
+  "start": 20.7,
+  "end": 20.79
+ },
+ {
+  "word": "homes",
+  "start": 20.79,
+  "end": 21.16
+ },
+ {
+  "word": "were",
+  "start": 21.16,
+  "end": 21.26
+ },
+ {
+  "word": "bombed",
+  "start": 21.26,
+  "end": 21.76
+ },
+ {
+  "word": "At",
+  "start": 21.93,
+  "end": 22.03
+ },
+ {
+  "word": "least",
+  "start": 22.03,
+  "end": 22.25
+ },
+ {
+  "word": "nine",
+  "start": 22.25,
+  "end": 22.54
+ },
+ {
+  "word": "people",
+  "start": 22.54,
+  "end": 22.8
+ },
+ {
+  "word": "were",
+  "start": 22.8,
+  "end": 22.95
+ },
+ {
+  "word": "reported",
+  "start": 22.95,
+  "end": 23.39
+ },
+ {
+  "word": "killed",
+  "start": 23.39,
+  "end": 23.83
+ },
+ {
+  "word": "rescuers",
+  "start": 23.98,
+  "end": 24.46
+ },
+ {
+  "word": "on",
+  "start": 24.46,
+  "end": 24.54
+ },
+ {
+  "word": "the",
+  "start": 24.54,
+  "end": 24.6
+ },
+ {
+  "word": "scene",
+  "start": 24.6,
+  "end": 24.98
+ },
+ {
+  "word": "put",
+  "start": 24.98,
+  "end": 25.14
+ },
+ {
+  "word": "the",
+  "start": 25.14,
+  "end": 25.21
+ },
+ {
+  "word": "toll",
+  "start": 25.21,
+  "end": 25.59
+ },
+ {
+  "word": "at",
+  "start": 25.59,
+  "end": 25.65
+ },
+ {
+  "word": "at",
+  "start": 25.65,
+  "end": 25.74
+ },
+ {
+  "word": "least",
+  "start": 25.74,
+  "end": 26.06
+ },
+ {
+  "word": "twenty",
+  "start": 26.06,
+  "end": 26.3
+ },
+ {
+  "word": "four",
+  "start": 26.3,
+  "end": 26.76
+ },
+ {
+  "word": "Two",
+  "start": 26.94,
+  "end": 27.08
+ },
+ {
+  "word": "days",
+  "start": 27.08,
+  "end": 27.33
+ },
+ {
+  "word": "earlier",
+  "start": 27.33,
+  "end": 27.9
+ },
+ {
+  "word": "on",
+  "start": 27.9,
+  "end": 28.04
+ },
+ {
+  "word": "Thursday",
+  "start": 28.04,
+  "end": 28.64
+ },
+ {
+  "word": "jets",
+  "start": 28.76,
+  "end": 29.26
+ },
+ {
+  "word": "artillery",
+  "start": 29.26,
+  "end": 29.92
+ },
+ {
+  "word": "and",
+  "start": 30.07,
+  "end": 30.22
+ },
+ {
+  "word": "drones",
+  "start": 30.22,
+  "end": 30.68
+ },
+ {
+  "word": "struck",
+  "start": 30.68,
+  "end": 30.96
+ },
+ {
+  "word": "a",
+  "start": 30.96,
+  "end": 31.0
+ },
+ {
+  "word": "school",
+  "start": 31.0,
+  "end": 31.48
+ },
+ {
+  "word": "and",
+  "start": 31.48,
+  "end": 31.58
+ },
+ {
+  "word": "monastery",
+  "start": 31.58,
+  "end": 32.21
+ },
+ {
+  "word": "in",
+  "start": 32.21,
+  "end": 32.32
+ },
+ {
+  "word": "Magway",
+  "start": 32.32,
+  "end": 32.96
+ },
+ {
+  "word": "in",
+  "start": 32.96,
+  "end": 33.05
+ },
+ {
+  "word": "central",
+  "start": 33.05,
+  "end": 33.41
+ },
+ {
+  "word": "Myanmar",
+  "start": 33.41,
+  "end": 34.0
+ },
+ {
+  "word": "during",
+  "start": 34.13,
+  "end": 34.37
+ },
+ {
+  "word": "a",
+  "start": 34.37,
+  "end": 34.4
+ },
+ {
+  "word": "religious",
+  "start": 34.4,
+  "end": 34.83
+ },
+ {
+  "word": "ceremony",
+  "start": 34.83,
+  "end": 35.44
+ },
+ {
+  "word": "The",
+  "start": 35.64,
+  "end": 35.76
+ },
+ {
+  "word": "exiled",
+  "start": 35.76,
+  "end": 36.22
+ },
+ {
+  "word": "opposition",
+  "start": 36.22,
+  "end": 36.76
+ },
+ {
+  "word": "government",
+  "start": 36.76,
+  "end": 37.16
+ },
+ {
+  "word": "says",
+  "start": 37.16,
+  "end": 37.39
+ },
+ {
+  "word": "at",
+  "start": 37.39,
+  "end": 37.47
+ },
+ {
+  "word": "least",
+  "start": 37.47,
+  "end": 37.78
+ },
+ {
+  "word": "thirty",
+  "start": 37.78,
+  "end": 38.04
+ },
+ {
+  "word": "people",
+  "start": 38.04,
+  "end": 38.34
+ },
+ {
+  "word": "were",
+  "start": 38.34,
+  "end": 38.47
+ },
+ {
+  "word": "killed",
+  "start": 38.47,
+  "end": 38.92
+ },
+ {
+  "word": "including",
+  "start": 39.05,
+  "end": 39.45
+ },
+ {
+  "word": "students",
+  "start": 39.45,
+  "end": 40.12
+ },
+ {
+  "word": "young",
+  "start": 40.12,
+  "end": 40.37
+ },
+ {
+  "word": "monks",
+  "start": 40.37,
+  "end": 40.81
+ },
+ {
+  "word": "and",
+  "start": 40.81,
+  "end": 41.02
+ },
+ {
+  "word": "teachers",
+  "start": 41.02,
+  "end": 41.56
+ },
+ {
+  "word": "All",
+  "start": 41.77,
+  "end": 41.97
+ },
+ {
+  "word": "told",
+  "start": 41.97,
+  "end": 42.37
+ },
+ {
+  "word": "opposition",
+  "start": 42.52,
+  "end": 43.04
+ },
+ {
+  "word": "groups",
+  "start": 43.04,
+  "end": 43.34
+ },
+ {
+  "word": "say",
+  "start": 43.34,
+  "end": 43.5
+ },
+ {
+  "word": "more",
+  "start": 43.5,
+  "end": 43.74
+ },
+ {
+  "word": "than",
+  "start": 43.74,
+  "end": 43.89
+ },
+ {
+  "word": "seventy",
+  "start": 43.89,
+  "end": 44.36
+ },
+ {
+  "word": "people",
+  "start": 44.36,
+  "end": 44.67
+ },
+ {
+  "word": "were",
+  "start": 44.67,
+  "end": 44.83
+ },
+ {
+  "word": "killed",
+  "start": 44.83,
+  "end": 45.19
+ },
+ {
+  "word": "in",
+  "start": 45.19,
+  "end": 45.33
+ },
+ {
+  "word": "two",
+  "start": 45.33,
+  "end": 45.55
+ },
+ {
+  "word": "days",
+  "start": 45.55,
+  "end": 46.01
+ },
+ {
+  "word": "The",
+  "start": 46.21,
+  "end": 46.29
+ },
+ {
+  "word": "military",
+  "start": 46.29,
+  "end": 46.77
+ },
+ {
+  "word": "has",
+  "start": 46.77,
+  "end": 46.92
+ },
+ {
+  "word": "not",
+  "start": 46.92,
+  "end": 47.12
+ },
+ {
+  "word": "commented",
+  "start": 47.12,
+  "end": 47.62
+ },
+ {
+  "word": "on",
+  "start": 47.62,
+  "end": 47.73
+ },
+ {
+  "word": "the",
+  "start": 47.73,
+  "end": 47.79
+ },
+ {
+  "word": "wedding",
+  "start": 47.79,
+  "end": 48.17
+ },
+ {
+  "word": "or",
+  "start": 48.17,
+  "end": 48.37
+ },
+ {
+  "word": "the",
+  "start": 48.37,
+  "end": 48.45
+ },
+ {
+  "word": "market",
+  "start": 48.45,
+  "end": 49.02
+ },
+ {
+  "word": "State",
+  "start": 49.02,
+  "end": 49.31
+ },
+ {
+  "word": "television",
+  "start": 49.31,
+  "end": 49.79
+ },
+ {
+  "word": "acknowledged",
+  "start": 49.79,
+  "end": 50.3
+ },
+ {
+  "word": "the",
+  "start": 50.3,
+  "end": 50.36
+ },
+ {
+  "word": "school",
+  "start": 50.36,
+  "end": 50.68
+ },
+ {
+  "word": "strike",
+  "start": 50.68,
+  "end": 51.22
+ },
+ {
+  "word": "claiming",
+  "start": 51.22,
+  "end": 51.56
+ },
+ {
+  "word": "its",
+  "start": 51.56,
+  "end": 51.71
+ },
+ {
+  "word": "target",
+  "start": 51.71,
+  "end": 52.1
+ },
+ {
+  "word": "was",
+  "start": 52.1,
+  "end": 52.25
+ },
+ {
+  "word": "a",
+  "start": 52.25,
+  "end": 52.28
+ },
+ {
+  "word": "rebel",
+  "start": 52.28,
+  "end": 52.63
+ },
+ {
+  "word": "gathering",
+  "start": 52.63,
+  "end": 53.18
+ },
+ {
+  "word": "The",
+  "start": 53.35,
+  "end": 53.41
+ },
+ {
+  "word": "strikes",
+  "start": 53.41,
+  "end": 53.79
+ },
+ {
+  "word": "came",
+  "start": 53.79,
+  "end": 54.05
+ },
+ {
+  "word": "just",
+  "start": 54.05,
+  "end": 54.34
+ },
+ {
+  "word": "over",
+  "start": 54.34,
+  "end": 54.55
+ },
+ {
+  "word": "a",
+  "start": 54.55,
+  "end": 54.58
+ },
+ {
+  "word": "week",
+  "start": 54.58,
+  "end": 54.92
+ },
+ {
+  "word": "after",
+  "start": 54.92,
+  "end": 55.16
+ },
+ {
+  "word": "the",
+  "start": 55.16,
+  "end": 55.23
+ },
+ {
+  "word": "world's",
+  "start": 55.23,
+  "end": 55.62
+ },
+ {
+  "word": "top",
+  "start": 55.62,
+  "end": 55.89
+ },
+ {
+  "word": "court",
+  "start": 55.89,
+  "end": 56.23
+ },
+ {
+  "word": "ruled",
+  "start": 56.23,
+  "end": 56.5
+ },
+ {
+  "word": "Myanmar",
+  "start": 56.5,
+  "end": 57.0
+ },
+ {
+  "word": "committed",
+  "start": 57.0,
+  "end": 57.36
+ },
+ {
+  "word": "genocide",
+  "start": 57.36,
+  "end": 57.95
+ },
+ {
+  "word": "against",
+  "start": 57.95,
+  "end": 58.25
+ },
+ {
+  "word": "the",
+  "start": 58.25,
+  "end": 58.31
+ },
+ {
+  "word": "Rohingya",
+  "start": 58.31,
+  "end": 58.91
+ },
+ {
+  "word": "A",
+  "start": 59.1,
+  "end": 59.15
+ },
+ {
+  "word": "verdict",
+  "start": 59.15,
+  "end": 59.82
+ },
+ {
+  "word": "And",
+  "start": 59.82,
+  "end": 59.97
+ },
+ {
+  "word": "still",
+  "start": 59.97,
+  "end": 60.37
+ },
+ {
+  "word": "the",
+  "start": 60.37,
+  "end": 60.57
+ },
+ {
+  "word": "bombs",
+  "start": 60.57,
+  "end": 61.01
+ },
+ {
+  "word": "keep",
+  "start": 61.01,
+  "end": 61.22
+ },
+ {
+  "word": "falling",
+  "start": 61.22,
+  "end": 61.74
+ },
+ {
+  "word": "Who",
+  "start": 61.84,
+  "end": 61.95
+ },
+ {
+  "word": "will",
+  "start": 61.95,
+  "end": 62.08
+ },
+ {
+  "word": "stop",
+  "start": 62.08,
+  "end": 62.43
+ },
+ {
+  "word": "the",
+  "start": 62.43,
+  "end": 62.5
+ },
+ {
+  "word": "bombing",
+  "start": 62.5,
+  "end": 62.85
+ }
+]
