@@ -256,9 +256,9 @@ const S3 = ({ t }: Ctx) => {
     <Lights warm="#dfe8ff" />
     <Floor kind="tile" a="#131c2e" b="#0f1624" unit={2.4} w={60} d={52} />
     <Box p={[0, 6.4, -12.5]} s={[30, 12.8, 0.4]} color="#16233a" line={0} />
-    {gK > 0.02 ? <group position={[0, 10.4, -10.7]} scale={[gK, gK, 1]}><Gauge p={[0, 0, 0]} w={12.4} /></group> : null}
-    {cK > 0.02 ? <group position={[-4.35, 5.6, -10.5]} scale={[cK, cK, 1]}><CalBoard p={[0, 0, 0]} w={4.6} top="DEC" day="9" label="THE DECISION" col="#e5233a" /></group> : null}
-    {rK > 0.02 ? <group position={[3.6, 5.6, -10.5]} scale={[rK, rK, 1]}><Board p={[0, 0, 0]} w={8.8} bg="#101828" frame="#c9a227" lines={[{ t: "RATES TO", s: 56, c: "#8ae8ff" }, { t: "4.00–4.25%", s: 76, c: "#ffd36a" }]} /></group> : null}
+    {gK > 0.02 ? <group position={[0, 11.6, -10.7]} scale={[gK, gK, 1]}><Gauge p={[0, 0, 0]} w={12.4} /></group> : null}
+    {cK > 0.02 ? <group position={[-4.35, 4.9, -10.5]} scale={[cK, cK, 1]}><CalBoard p={[0, 0, 0]} w={4.6} top="DEC" day="9" label="THE DECISION" col="#e5233a" /></group> : null}
+    {rK > 0.02 ? <group position={[3.0, 4.9, -10.5]} scale={[rK, rK, 1]}><Board p={[0, 0, 0]} w={8.4} bg="#101828" frame="#c9a227" lines={[{ t: "RATES TO", s: 56, c: "#8ae8ff" }, { t: "4.00–4.25%", s: 76, c: "#ffd36a" }]} /></group> : null}
     <Bull p={[-4.6, 0, -3.4]} t={t} pose="point" s={0.8} />
   </>);
 };
