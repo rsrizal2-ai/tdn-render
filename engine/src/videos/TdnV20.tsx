@@ -323,7 +323,6 @@ const S5 = ({ t, f }: Ctx) => {
   const rK = seg(t, 40.7, 41.25, Easing.out(Easing.back(1.7)));
   const bK = seg(t, 42.7, 43.25, Easing.out(Easing.back(1.7)));
   const sK = seg(t, 44.4, 44.95, Easing.out(Easing.back(1.7)));
-  const wK = seg(t, 47.3, 47.85, Easing.out(Easing.back(1.7)));
   const warn = t > 47.2;
   return (<>
     <Cam t={t} keys={K5} impacts={[[47.3, 0.09]]} />
@@ -347,10 +346,14 @@ const S5 = ({ t, f }: Ctx) => {
     <Pylon p={[10.6, 0, -10.5]} s={1.5} />
     <Ball p={[6.9, 5.6, -8.6]} r={0.34} color={warn ? "#ff4a3c" : "#3a4353"} ink={0.02} />
     <Glow p={[6.9, 5.6, -8.2]} r={2.4} color="#ff4a3c" o={warn ? 0.5 + 0.25 * Math.sin(t * 6) : 0} />
-    {rK > 0.02 ? <group position={[-1.6, 13.1, -10.4]} scale={[rK, rK, 1]}><Board p={[0, 0, 0]} w={11.2} lines={[{ t: "UKRAINE:", s: 66, c: "#8ae8ff" }, { t: "NOT IN THE ROOM", s: 76, c: "#ffd36a" }]} /></group> : null}
+    {/* one top board, two phases: not in the room -> the grid warning */}
+    {rK > 0.02 ? <group position={[-0.6, 13.3, -10.4]} scale={[rK, rK, 1]}><Board p={[0, 0, 0]} w={11.4}
+      bg={t < 47.3 ? "#101828" : "#2a0f14"} frame={t < 47.3 ? "#c9a227" : "#e5233a"}
+      lines={t < 47.3
+        ? [{ t: "UKRAINE:", s: 66, c: "#8ae8ff" }, { t: "NOT IN THE ROOM", s: 76, c: "#ffd36a" }]
+        : [{ t: "A MASSIVE STRIKE ON", s: 64, c: "#ff9a8a" }, { t: "THE POWER GRID — PREPARING", s: 52, c: "#f5f7fa" }]} /></group> : null}
     {bK > 0.02 ? <group position={[-4.2, 8.3, -4.4]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={7.6} bg="#0d2f1a" frame="#2fd46a" lines={[{ t: "“BLUFFING”", s: 84, c: "#8affc1" }, { t: "— ZELENSKYY", s: 54, c: "#f5f7fa" }]} /></group> : null}
-    {sK > 0.02 ? <group position={[2.8, 10.6, -10]} scale={[sK, sK, 1]}><Board p={[0, 0, 0]} w={9.6} bg="#0d2f1a" frame="#2fd46a" lines={[{ t: "HE DEMANDS A SEAT", s: 62, c: "#8affc1" }, { t: "AT THE TABLE", s: 62, c: "#f5f7fa" }]} /></group> : null}
-    {wK > 0.02 ? <group position={[2.4, 13.4, -10.6]} scale={[wK, wK, 1]}><Board p={[0, 0, 0]} w={11.2} bg="#2a0f14" frame="#e5233a" lines={[{ t: "A MASSIVE STRIKE ON", s: 64, c: "#ff9a8a" }, { t: "THE POWER GRID — PREPARING", s: 52, c: "#f5f7fa" }]} /></group> : null}
+    {sK > 0.02 ? <group position={[-3.4, 10.4, -10]} scale={[sK, sK, 1]}><Board p={[0, 0, 0]} w={9.6} bg="#0d2f1a" frame="#2fd46a" lines={[{ t: "HE DEMANDS A SEAT", s: 62, c: "#8affc1" }, { t: "AT THE TABLE", s: 62, c: "#f5f7fa" }]} /></group> : null}
   </>);
 };
 
@@ -390,11 +393,11 @@ const S6 = ({ t, f }: Ctx) => {
       c.font = "900 34px Inter, Arial"; c.textAlign = "left"; c.fillText("KYIV", 492, 268);
     }} />
     {/* Putin at the map, arm raised to the shaded east */}
-    <Person p={[-6.6, 0, -5.6]} h={3.85} look={putin} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.85, armR: [0.9, 0.8], lookX: 0.55 }} />
+    <Person p={[-5.9, 0, -5.2]} h={3.85} look={putin} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.85, armR: [0.9, 0.8], lookX: 0.55 }} />
     <Plant p={[8.9, 0, -4.2]} />
     {dK > 0.02 ? <group position={[0, 14.6, -10.6]} scale={[dK, dK, 1]}><Board p={[0, 0, 0]} w={11.8} lines={[{ t: "MOSCOW'S DEMANDS:", s: 70, c: "#ff9a8a" }, { t: "UNCHANGED", s: 84, c: "#f5f7fa" }]} /></group> : null}
     {lK > 0.02 ? <group position={[-2.6, 3.55, -9.5]} scale={[lK, lK, 1]}><Sign p={[0, 0, 0]} s={[10.4, 0.95]} text="ALL THE LAND IT PARTLY HOLDS" bg="#101828" fg="#ffd36a" size={82} frame="#c9a227" /></group> : null}
-    {nK > 0.02 ? <group position={[4.3, 5.2, -7.6]} scale={[nK, nK, 1]}><Stamp p={[0, 0, 0]} w={7.8} text="NO NATO — EVER" /></group> : null}
+    {nK > 0.02 ? <group position={[3.9, 5.2, -7.6]} scale={[nK, nK, 1]}><Stamp p={[0, 0, 0]} w={7.4} text="NO NATO — EVER" /></group> : null}
   </>);
 };
 
@@ -429,7 +432,7 @@ const S7 = ({ t, f }: Ctx) => {
     {bK > 0.02 ? <group position={[0, 14.3, -10.5]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.0} bg="#0d2f47" frame="#38b6d9" lines={[{ t: "AFTER THE TALKS:", s: 60, c: "#8ae8ff" }, { t: "TRUMP BRIEFS UKRAINE + ALLIES", s: 52, c: "#f5f7fa" }]} /></group> : null}
     {chK > 0.5 ? <group position={[4.2, 8.9, -8.6]} scale={[seg(t, 60.95, 61.45, Easing.out(Easing.back(1.7))), seg(t, 60.95, 61.45, Easing.out(Easing.back(1.7))), 1]}><Sign p={[0, 0, 0]} s={[8.2, 0.9]} text="A THREE-WAY TABLE NEXT?" bg="#0d2f1a" fg="#8affc1" size={88} frame="#2fd46a" /></group> : null}
     {qK > 0.02 ? <group position={[0, 11.2, -9.9]} scale={[qK, qK, 1]}><Sign p={[0, 0, 0]} s={[13.0, 1.0]} text="CEASEFIRE — OR CONSEQUENCES?" bg="#101828" fg="#ffd36a" size={74} frame="#c9a227" /></group> : null}
-    {brandK > 0.02 ? <group position={[0, 8.9, -9.9]} scale={[brandK, brandK, 1]}><Sign p={[0, 0, 0]} s={[8.6, 0.95]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={100} frame="#7a4a8c" /></group> : null}
+    {brandK > 0.02 ? <group position={[0, 7.2, -9.9]} scale={[brandK, brandK, 1]}><Sign p={[0, 0, 0]} s={[8.6, 0.95]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={100} frame="#7a4a8c" /></group> : null}
   </>);
 };
 
