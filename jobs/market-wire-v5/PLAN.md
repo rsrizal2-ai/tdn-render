@@ -22,3 +22,8 @@ Composition: MarketWireV5, 1614 frames. CUTS = [0, 2.96, 17.78, 30.16, 35.71, 42
 Title: "Bitcoin's Worst Month Since 2022"
 Kit: ~/workspace/market-wire/fifth-reel/
 Production only — the 04:00 session releases. NFA final-frame check mandatory.
+
+Render: GitHub Actions run 46294710574, success, first attempt (no re-render).
+Final MP4: 1080x1920, 30 fps, 53.85 s, 19.1 MB, -15.51 LUFS / -4.89 dBTP.
+NFA final-frame check: PASS (frame grab at 53.7 s).
+Stills QA: 2 rounds (46294057587, 46294524155). Kit: ~/workspace/market-wire/fifth-reel/
