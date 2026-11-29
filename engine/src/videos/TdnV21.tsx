@@ -175,8 +175,6 @@ const S3 = ({ t, f }: Ctx) => {
     <Lights warm="#dfe8ff" />
     <Floor kind="tile" a="#1d2a44" b="#182338" unit={2.6} w={58} d={48} />
     <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#26334d" line={0} />
-    <Sign p={[-5.9, 6.1, -10.2]} s={[4.4, 0.8]} text="OPENAI" bg="#0d2f1a" fg="#8affc1" size={110} frame="#2f8f6e" />
-    <Sign p={[5.9, 6.1, -10.2]} s={[4.4, 0.8]} text="APPLE" bg="#101828" fg="#f5f7fa" size={110} frame="#8a8f9c" />
     {/* the AI exec files the countersuit */}
     <Person p={[-4.6, 0, -5.6]} h={3.9} look={aiExec} f={f} pose={{ mood: "angry", arms: "point", armK: 0.85, armR: [0.8, 0.7], lookX: 0.5 }} />
     {/* the engineer crosses the floor, documents in hand */}
