@@ -111,8 +111,8 @@ const S1 = ({ t, f }: Ctx) => {
     <Person p={[4.2, 0, -5.8]} h={3.8} look={villagerB} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.4, nerv: 0.3 }} />
     <Plant p={[-9.2, 0, -3.6]} />
     <Plant p={[9.2, 0, -3.6]} />
-    {wK > 0.02 ? <group position={[-3.4, 13.2, -11]} scale={[wK, wK, 1]}><Board p={[0, 0, 0]} w={9.4} bg="#2a0f14" frame="#e5233a" lines={[{ t: "A WEDDING", s: 92, c: "#f5f7fa" }]} /></group> : null}
-    {sK > 0.02 ? <group position={[3.4, 13.2, -11]} scale={[sK, sK, 1]}><Board p={[0, 0, 0]} w={9.4} bg="#101828" frame="#38b6d9" lines={[{ t: "A SCHOOL", s: 92, c: "#f5f7fa" }]} /></group> : null}
+    {wK > 0.02 ? <group position={[-4.0, 13.2, -11]} scale={[wK, wK, 1]}><Board p={[0, 0, 0]} w={7.6} bg="#2a0f14" frame="#e5233a" lines={[{ t: "A WEDDING", s: 92, c: "#f5f7fa" }]} /></group> : null}
+    {sK > 0.02 ? <group position={[4.0, 13.2, -11]} scale={[sK, sK, 1]}><Board p={[0, 0, 0]} w={7.6} bg="#101828" frame="#38b6d9" lines={[{ t: "A SCHOOL", s: 92, c: "#f5f7fa" }]} /></group> : null}
     {mK > 0.02 ? <group position={[0, 9.6, -10.6]} scale={[mK, mK, 1]}><Board p={[0, 0, 0]} w={10.6} bg="#1d1608" frame="#c9a227" lines={[{ t: "A MARKET", s: 92, c: "#ffd36a" }]} /></group> : null}
     {stK > 0.02 ? <group position={[0, 5.6, -9.8]} scale={[stK, stK, 1]}><Stamp p={[0, 0, 0]} w={11.4} text="THREE DAYS — THREE TARGETS" /></group> : null}
   </>);
