@@ -1,0 +1,982 @@
+[
+ {
+  "word": "Two",
+  "start": 0.0,
+  "end": 0.19
+ },
+ {
+  "word": "presidents",
+  "start": 0.19,
+  "end": 0.86
+ },
+ {
+  "word": "One",
+  "start": 0.95,
+  "end": 1.14
+ },
+ {
+  "word": "room",
+  "start": 1.14,
+  "end": 1.37
+ },
+ {
+  "word": "in",
+  "start": 1.37,
+  "end": 1.43
+ },
+ {
+  "word": "Alaska",
+  "start": 1.43,
+  "end": 2.03
+ },
+ {
+  "word": "And",
+  "start": 2.12,
+  "end": 2.26
+ },
+ {
+  "word": "an",
+  "start": 2.26,
+  "end": 2.38
+ },
+ {
+  "word": "ultimatum",
+  "start": 2.38,
+  "end": 2.92
+ },
+ {
+  "word": "hanging",
+  "start": 2.92,
+  "end": 3.28
+ },
+ {
+  "word": "over",
+  "start": 3.28,
+  "end": 3.43
+ },
+ {
+  "word": "the",
+  "start": 3.43,
+  "end": 3.5
+ },
+ {
+  "word": "war",
+  "start": 3.5,
+  "end": 3.78
+ },
+ {
+  "word": "in",
+  "start": 3.78,
+  "end": 3.84
+ },
+ {
+  "word": "Ukraine",
+  "start": 3.84,
+  "end": 4.39
+ },
+ {
+  "word": "Today",
+  "start": 4.56,
+  "end": 4.78
+ },
+ {
+  "word": "in",
+  "start": 4.78,
+  "end": 4.88
+ },
+ {
+  "word": "Anchorage",
+  "start": 4.88,
+  "end": 5.47
+ },
+ {
+  "word": "Donald",
+  "start": 5.6,
+  "end": 5.91
+ },
+ {
+  "word": "Trump",
+  "start": 5.91,
+  "end": 6.18
+ },
+ {
+  "word": "sits",
+  "start": 6.18,
+  "end": 6.47
+ },
+ {
+  "word": "down",
+  "start": 6.47,
+  "end": 6.72
+ },
+ {
+  "word": "with",
+  "start": 6.72,
+  "end": 6.84
+ },
+ {
+  "word": "Vladimir",
+  "start": 6.84,
+  "end": 7.28
+ },
+ {
+  "word": "Putin",
+  "start": 7.28,
+  "end": 7.78
+ },
+ {
+  "word": "again",
+  "start": 7.88,
+  "end": 8.3
+ },
+ {
+  "word": "Their",
+  "start": 8.45,
+  "end": 8.55
+ },
+ {
+  "word": "first",
+  "start": 8.55,
+  "end": 8.85
+ },
+ {
+  "word": "Alaska",
+  "start": 8.85,
+  "end": 9.23
+ },
+ {
+  "word": "summit",
+  "start": 9.23,
+  "end": 9.67
+ },
+ {
+  "word": "in",
+  "start": 9.67,
+  "end": 9.78
+ },
+ {
+  "word": "August",
+  "start": 9.78,
+  "end": 10.18
+ },
+ {
+  "word": "twenty",
+  "start": 10.18,
+  "end": 10.41
+ },
+ {
+  "word": "twenty-five",
+  "start": 10.41,
+  "end": 11.08
+ },
+ {
+  "word": "ended",
+  "start": 11.18,
+  "end": 11.38
+ },
+ {
+  "word": "with",
+  "start": 11.38,
+  "end": 11.53
+ },
+ {
+  "word": "no",
+  "start": 11.53,
+  "end": 11.79
+ },
+ {
+  "word": "deal",
+  "start": 11.79,
+  "end": 12.19
+ },
+ {
+  "word": "and",
+  "start": 12.19,
+  "end": 12.36
+ },
+ {
+  "word": "no",
+  "start": 12.36,
+  "end": 12.54
+ },
+ {
+  "word": "ceasefire",
+  "start": 12.54,
+  "end": 13.24
+ },
+ {
+  "word": "This",
+  "start": 13.43,
+  "end": 13.61
+ },
+ {
+  "word": "time",
+  "start": 13.61,
+  "end": 14.04
+ },
+ {
+  "word": "Trump",
+  "start": 14.04,
+  "end": 14.31
+ },
+ {
+  "word": "wants",
+  "start": 14.31,
+  "end": 14.62
+ },
+ {
+  "word": "a",
+  "start": 14.62,
+  "end": 14.65
+ },
+ {
+  "word": "ceasefire",
+  "start": 14.65,
+  "end": 15.35
+ },
+ {
+  "word": "On",
+  "start": 15.51,
+  "end": 15.64
+ },
+ {
+  "word": "Friday",
+  "start": 15.64,
+  "end": 16.17
+ },
+ {
+  "word": "Europe",
+  "start": 16.27,
+  "end": 16.54
+ },
+ {
+  "word": "lined",
+  "start": 16.54,
+  "end": 16.82
+ },
+ {
+  "word": "up",
+  "start": 16.82,
+  "end": 16.95
+ },
+ {
+  "word": "behind",
+  "start": 16.95,
+  "end": 17.3
+ },
+ {
+  "word": "him",
+  "start": 17.3,
+  "end": 17.51
+ },
+ {
+  "word": "France",
+  "start": 17.62,
+  "end": 18.13
+ },
+ {
+  "word": "Germany",
+  "start": 18.24,
+  "end": 18.7
+ },
+ {
+  "word": "and",
+  "start": 18.7,
+  "end": 18.81
+ },
+ {
+  "word": "Ukraine",
+  "start": 18.81,
+  "end": 19.24
+ },
+ {
+  "word": "on",
+  "start": 19.24,
+  "end": 19.35
+ },
+ {
+  "word": "one",
+  "start": 19.35,
+  "end": 19.61
+ },
+ {
+  "word": "call",
+  "start": 19.61,
+  "end": 20.03
+ },
+ {
+  "word": "and",
+  "start": 20.14,
+  "end": 20.48
+ },
+ {
+  "word": "according",
+  "start": 20.48,
+  "end": 20.81
+ },
+ {
+  "word": "to",
+  "start": 20.81,
+  "end": 20.89
+ },
+ {
+  "word": "Macron",
+  "start": 20.89,
+  "end": 21.38
+ },
+ {
+  "word": "accepted",
+  "start": 21.51,
+  "end": 21.93
+ },
+ {
+  "word": "Ukraine's",
+  "start": 21.93,
+  "end": 22.34
+ },
+ {
+  "word": "security",
+  "start": 22.34,
+  "end": 22.77
+ },
+ {
+  "word": "guarantees",
+  "start": 22.77,
+  "end": 23.32
+ },
+ {
+  "word": "would",
+  "start": 23.32,
+  "end": 23.44
+ },
+ {
+  "word": "come",
+  "start": 23.44,
+  "end": 23.68
+ },
+ {
+  "word": "jointly",
+  "start": 23.68,
+  "end": 24.09
+ },
+ {
+  "word": "from",
+  "start": 24.09,
+  "end": 24.28
+ },
+ {
+  "word": "America",
+  "start": 24.28,
+  "end": 24.84
+ },
+ {
+  "word": "and",
+  "start": 24.84,
+  "end": 25.03
+ },
+ {
+  "word": "Europe",
+  "start": 25.03,
+  "end": 25.41
+ },
+ {
+  "word": "One",
+  "start": 25.65,
+  "end": 25.84
+ },
+ {
+  "word": "thing",
+  "start": 25.84,
+  "end": 25.99
+ },
+ {
+  "word": "he",
+  "start": 25.99,
+  "end": 26.1
+ },
+ {
+  "word": "will",
+  "start": 26.1,
+  "end": 26.24
+ },
+ {
+  "word": "not",
+  "start": 26.24,
+  "end": 26.5
+ },
+ {
+  "word": "do",
+  "start": 26.5,
+  "end": 26.69
+ },
+ {
+  "word": "in",
+  "start": 26.69,
+  "end": 26.75
+ },
+ {
+  "word": "Alaska",
+  "start": 26.75,
+  "end": 27.35
+ },
+ {
+  "word": "negotiate",
+  "start": 27.5,
+  "end": 28.06
+ },
+ {
+  "word": "land",
+  "start": 28.06,
+  "end": 28.53
+ },
+ {
+  "word": "Territory",
+  "start": 28.73,
+  "end": 29.4
+ },
+ {
+  "word": "Trump",
+  "start": 29.4,
+  "end": 29.63
+ },
+ {
+  "word": "says",
+  "start": 29.63,
+  "end": 30.13
+ },
+ {
+  "word": "is",
+  "start": 30.13,
+  "end": 30.29
+ },
+ {
+  "word": "for",
+  "start": 30.29,
+  "end": 30.4
+ },
+ {
+  "word": "Putin",
+  "start": 30.4,
+  "end": 30.81
+ },
+ {
+  "word": "and",
+  "start": 30.81,
+  "end": 30.95
+ },
+ {
+  "word": "Zelenskyy",
+  "start": 30.95,
+  "end": 31.43
+ },
+ {
+  "word": "to",
+  "start": 31.43,
+  "end": 31.53
+ },
+ {
+  "word": "decide",
+  "start": 31.53,
+  "end": 31.93
+ },
+ {
+  "word": "between",
+  "start": 31.93,
+  "end": 32.23
+ },
+ {
+  "word": "themselves",
+  "start": 32.23,
+  "end": 32.86
+ },
+ {
+  "word": "But",
+  "start": 33.02,
+  "end": 33.16
+ },
+ {
+  "word": "Trump",
+  "start": 33.16,
+  "end": 33.42
+ },
+ {
+  "word": "arrives",
+  "start": 33.42,
+  "end": 33.85
+ },
+ {
+  "word": "with",
+  "start": 33.85,
+  "end": 33.97
+ },
+ {
+  "word": "a",
+  "start": 33.97,
+  "end": 34.0
+ },
+ {
+  "word": "threat",
+  "start": 34.0,
+  "end": 34.65
+ },
+ {
+  "word": "If",
+  "start": 34.65,
+  "end": 34.82
+ },
+ {
+  "word": "Russia",
+  "start": 34.82,
+  "end": 35.09
+ },
+ {
+  "word": "refuses",
+  "start": 35.09,
+  "end": 35.67
+ },
+ {
+  "word": "to",
+  "start": 35.67,
+  "end": 35.74
+ },
+ {
+  "word": "end",
+  "start": 35.74,
+  "end": 35.92
+ },
+ {
+  "word": "the",
+  "start": 35.92,
+  "end": 35.98
+ },
+ {
+  "word": "war",
+  "start": 35.98,
+  "end": 36.43
+ },
+ {
+  "word": "he",
+  "start": 36.43,
+  "end": 36.54
+ },
+ {
+  "word": "warns",
+  "start": 36.54,
+  "end": 37.02
+ },
+ {
+  "word": "there",
+  "start": 37.13,
+  "end": 37.25
+ },
+ {
+  "word": "will",
+  "start": 37.25,
+  "end": 37.5
+ },
+ {
+  "word": "be",
+  "start": 37.5,
+  "end": 37.83
+ },
+ {
+  "word": "in",
+  "start": 37.83,
+  "end": 37.92
+ },
+ {
+  "word": "his",
+  "start": 37.92,
+  "end": 38.13
+ },
+ {
+  "word": "words",
+  "start": 38.13,
+  "end": 38.69
+ },
+ {
+  "word": "very",
+  "start": 38.69,
+  "end": 39.02
+ },
+ {
+  "word": "severe",
+  "start": 39.02,
+  "end": 39.45
+ },
+ {
+  "word": "consequences",
+  "start": 39.45,
+  "end": 40.35
+ },
+ {
+  "word": "Ukraine",
+  "start": 40.54,
+  "end": 40.94
+ },
+ {
+  "word": "is",
+  "start": 40.94,
+  "end": 41.07
+ },
+ {
+  "word": "not",
+  "start": 41.07,
+  "end": 41.24
+ },
+ {
+  "word": "in",
+  "start": 41.24,
+  "end": 41.3
+ },
+ {
+  "word": "the",
+  "start": 41.3,
+  "end": 41.36
+ },
+ {
+  "word": "room",
+  "start": 41.36,
+  "end": 41.75
+ },
+ {
+  "word": "Zelenskyy",
+  "start": 41.91,
+  "end": 42.38
+ },
+ {
+  "word": "calls",
+  "start": 42.38,
+  "end": 42.68
+ },
+ {
+  "word": "Putin's",
+  "start": 42.68,
+  "end": 43.06
+ },
+ {
+  "word": "peace",
+  "start": 43.06,
+  "end": 43.33
+ },
+ {
+  "word": "talk",
+  "start": 43.33,
+  "end": 43.58
+ },
+ {
+  "word": "bluffing",
+  "start": 43.58,
+  "end": 44.08
+ },
+ {
+  "word": "and",
+  "start": 44.08,
+  "end": 44.28
+ },
+ {
+  "word": "demands",
+  "start": 44.28,
+  "end": 44.64
+ },
+ {
+  "word": "a",
+  "start": 44.64,
+  "end": 44.68
+ },
+ {
+  "word": "three-way",
+  "start": 44.68,
+  "end": 45.17
+ },
+ {
+  "word": "meeting",
+  "start": 45.17,
+  "end": 45.51
+ },
+ {
+  "word": "with",
+  "start": 45.51,
+  "end": 45.64
+ },
+ {
+  "word": "Ukraine",
+  "start": 45.64,
+  "end": 46.05
+ },
+ {
+  "word": "at",
+  "start": 46.05,
+  "end": 46.13
+ },
+ {
+  "word": "the",
+  "start": 46.13,
+  "end": 46.19
+ },
+ {
+  "word": "table",
+  "start": 46.19,
+  "end": 46.78
+ },
+ {
+  "word": "He",
+  "start": 46.78,
+  "end": 46.88
+ },
+ {
+  "word": "warns",
+  "start": 46.88,
+  "end": 47.21
+ },
+ {
+  "word": "Russia",
+  "start": 47.21,
+  "end": 47.55
+ },
+ {
+  "word": "is",
+  "start": 47.55,
+  "end": 47.71
+ },
+ {
+  "word": "finishing",
+  "start": 47.71,
+  "end": 48.1
+ },
+ {
+  "word": "preparations",
+  "start": 48.1,
+  "end": 48.77
+ },
+ {
+  "word": "for",
+  "start": 48.77,
+  "end": 48.89
+ },
+ {
+  "word": "a",
+  "start": 48.89,
+  "end": 48.92
+ },
+ {
+  "word": "massive",
+  "start": 48.92,
+  "end": 49.41
+ },
+ {
+  "word": "new",
+  "start": 49.41,
+  "end": 49.59
+ },
+ {
+  "word": "strike",
+  "start": 49.59,
+  "end": 50.02
+ },
+ {
+  "word": "on",
+  "start": 50.02,
+  "end": 50.17
+ },
+ {
+  "word": "Ukraine's",
+  "start": 50.17,
+  "end": 50.62
+ },
+ {
+  "word": "power",
+  "start": 50.62,
+  "end": 50.95
+ },
+ {
+  "word": "grid",
+  "start": 50.95,
+  "end": 51.29
+ },
+ {
+  "word": "Moscow's",
+  "start": 51.49,
+  "end": 52.0
+ },
+ {
+  "word": "demands",
+  "start": 52.0,
+  "end": 52.38
+ },
+ {
+  "word": "have",
+  "start": 52.38,
+  "end": 52.5
+ },
+ {
+  "word": "not",
+  "start": 52.5,
+  "end": 52.71
+ },
+ {
+  "word": "moved",
+  "start": 52.71,
+  "end": 53.14
+ },
+ {
+  "word": "every",
+  "start": 53.33,
+  "end": 53.6
+ },
+ {
+  "word": "scrap",
+  "start": 53.6,
+  "end": 54.02
+ },
+ {
+  "word": "of",
+  "start": 54.02,
+  "end": 54.12
+ },
+ {
+  "word": "Ukrainian",
+  "start": 54.12,
+  "end": 54.6
+ },
+ {
+  "word": "land",
+  "start": 54.6,
+  "end": 54.93
+ },
+ {
+  "word": "it",
+  "start": 54.93,
+  "end": 55.04
+ },
+ {
+  "word": "partly",
+  "start": 55.04,
+  "end": 55.41
+ },
+ {
+  "word": "occupies",
+  "start": 55.41,
+  "end": 56.13
+ },
+ {
+  "word": "and",
+  "start": 56.27,
+  "end": 56.46
+ },
+ {
+  "word": "no",
+  "start": 56.46,
+  "end": 56.67
+ },
+ {
+  "word": "NATO",
+  "start": 56.67,
+  "end": 57.03
+ },
+ {
+  "word": "for",
+  "start": 57.03,
+  "end": 57.18
+ },
+ {
+  "word": "Ukraine",
+  "start": 57.18,
+  "end": 57.72
+ },
+ {
+  "word": "ever",
+  "start": 57.8,
+  "end": 58.17
+ },
+ {
+  "word": "Afterwards",
+  "start": 58.34,
+  "end": 59.06
+ },
+ {
+  "word": "Trump",
+  "start": 59.06,
+  "end": 59.3
+ },
+ {
+  "word": "has",
+  "start": 59.3,
+  "end": 59.44
+ },
+ {
+  "word": "promised",
+  "start": 59.44,
+  "end": 59.84
+ },
+ {
+  "word": "to",
+  "start": 59.84,
+  "end": 59.9
+ },
+ {
+  "word": "brief",
+  "start": 59.9,
+  "end": 60.21
+ },
+ {
+  "word": "Ukraine",
+  "start": 60.21,
+  "end": 60.69
+ },
+ {
+  "word": "and",
+  "start": 60.69,
+  "end": 60.81
+ },
+ {
+  "word": "America's",
+  "start": 60.81,
+  "end": 61.28
+ },
+ {
+  "word": "allies",
+  "start": 61.28,
+  "end": 61.81
+ },
+ {
+  "word": "Ceasefire",
+  "start": 61.99,
+  "end": 62.74
+ },
+ {
+  "word": "or",
+  "start": 62.74,
+  "end": 62.84
+ },
+ {
+  "word": "consequences",
+  "start": 62.84,
+  "end": 63.71
+ },
+ {
+  "word": "Today",
+  "start": 63.88,
+  "end": 64.29
+ },
+ {
+  "word": "the",
+  "start": 64.29,
+  "end": 64.47
+ },
+ {
+  "word": "world",
+  "start": 64.47,
+  "end": 64.78
+ },
+ {
+  "word": "finds",
+  "start": 64.78,
+  "end": 65.16
+ },
+ {
+  "word": "out",
+  "start": 65.16,
+  "end": 65.34
+ }
+]
