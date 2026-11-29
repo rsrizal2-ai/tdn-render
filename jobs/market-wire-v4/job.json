@@ -1,1 +1,1 @@
-{"composition":"MarketWireV4","durationInFrames":1501,"output":"market-wire-v4.mp4","stills":[45,230,490,810,1070,1430]}
+{"composition":"MarketWireV4","durationInFrames":1501,"fps":30,"height":1280,"job":"market-wire-v4","output":"market-wire-04-the-record-exodus.mp4","render":{"concurrency":3,"gl":"swangle","scale":1.5},"stills":{"frames":[45,230,490,810,1070,1430],"scale":0.4},"video":"The Market Wire #4 — The Record Exodus: Bitcoin ETFs' Worst Month Ever (November 2026 ETF flows, Farside data)","width":720}
