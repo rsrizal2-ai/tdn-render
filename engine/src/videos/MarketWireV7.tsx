@@ -209,7 +209,7 @@ const S1 = ({ t }: Ctx) => {
     <Floor kind="tile" a="#131c2e" b="#0f1624" unit={2.4} w={60} d={56} />
     <Box p={[0, 6.2, -12.5]} s={[30, 12.4, 0.4]} color="#16233a" line={0} />
     <Sign p={[0, 17.2, -12]} s={[11.8, 0.95]} text="THE MARKET WIRE — THE FED" bg="#101828" fg="#ffd36a" size={88} frame="#c9a227" />
-    {bK > 0.02 ? <group position={[-0.9, 11.6, -10.6]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.6} bg="#2a0f14" frame="#e5233a" lines={[{ t: "INFLATION CAME IN HOT", s: 92, c: "#ff9a8a" }, { t: "THE HIKE IS LOCKED IN", s: 76, c: "#f5f7fa" }]} /></group> : null}
+    {bK > 0.02 ? <group position={[0, 11.6, -10.6]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={11.6} bg="#2a0f14" frame="#e5233a" lines={[{ t: "INFLATION CAME IN HOT", s: 72, c: "#ff9a8a" }, { t: "THE HIKE IS LOCKED IN", s: 64, c: "#f5f7fa" }]} /></group> : null}
     {sK > 0.02 ? <group position={[0.6, 7.4, -10.4]} scale={[sK, sK, 1]}><Stamp p={[0, 0, 0]} w={7.4} text="98% ODDS" color="#e5233a" /></group> : null}
     <Bull p={[-4.55, 0, -3.6]} t={t} pose="point" />
     <Plant p={[6.6, 0, -4.5]} />
@@ -344,8 +344,8 @@ export const MarketWireV7: React.FC = () => {
       {/* S1 chip: data basis */}
       {t > 0.4 && t < 2.3 ? (
         <div style={{ position: "absolute", left: 0, right: 0, top: 150, textAlign: "center" }}>
-          <span style={{ display: "inline-block", background: "rgba(10,16,30,.88)", color: "#ffd36a", fontFamily: "Inter, Arial", fontWeight: 900, fontSize: 46, padding: "16px 30px", borderRadius: 18 }}>
-            DATA: OCT PCE · CME FEDWATCH
+          <span style={{ display: "inline-block", background: "rgba(10,16,30,.88)", color: "#ffd36a", fontFamily: "Inter, Arial", fontWeight: 900, fontSize: 40, padding: "16px 30px", borderRadius: 18 }}>
+            DATA: OCT PCE · FEDWATCH
           </span>
         </div>
       ) : null}
