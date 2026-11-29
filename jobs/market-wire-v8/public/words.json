@@ -1,0 +1,822 @@
+[
+ {
+  "word": "Eighteen",
+  "start": 0.0,
+  "end": 0.53
+ },
+ {
+  "word": "straight",
+  "start": 0.53,
+  "end": 0.92
+ },
+ {
+  "word": "days",
+  "start": 0.92,
+  "end": 1.39
+ },
+ {
+  "word": "That",
+  "start": 1.54,
+  "end": 1.69
+ },
+ {
+  "word": "is",
+  "start": 1.69,
+  "end": 1.8
+ },
+ {
+  "word": "how",
+  "start": 1.8,
+  "end": 1.92
+ },
+ {
+  "word": "long",
+  "start": 1.92,
+  "end": 2.22
+ },
+ {
+  "word": "Ethereum",
+  "start": 2.22,
+  "end": 2.71
+ },
+ {
+  "word": "has",
+  "start": 2.71,
+  "end": 2.83
+ },
+ {
+  "word": "sat",
+  "start": 2.83,
+  "end": 3.15
+ },
+ {
+  "word": "oversold",
+  "start": 3.15,
+  "end": 3.86
+ },
+ {
+  "word": "Its",
+  "start": 4.03,
+  "end": 4.2
+ },
+ {
+  "word": "daily",
+  "start": 4.2,
+  "end": 4.51
+ },
+ {
+  "word": "R",
+  "start": 4.51,
+  "end": 4.71
+ },
+ {
+  "word": "S",
+  "start": 4.71,
+  "end": 4.86
+ },
+ {
+  "word": "I",
+  "start": 4.86,
+  "end": 5.06
+ },
+ {
+  "word": "has",
+  "start": 5.06,
+  "end": 5.17
+ },
+ {
+  "word": "stayed",
+  "start": 5.17,
+  "end": 5.48
+ },
+ {
+  "word": "below",
+  "start": 5.48,
+  "end": 5.72
+ },
+ {
+  "word": "thirty",
+  "start": 5.72,
+  "end": 6.13
+ },
+ {
+  "word": "since",
+  "start": 6.13,
+  "end": 6.4
+ },
+ {
+  "word": "November",
+  "start": 6.4,
+  "end": 6.77
+ },
+ {
+  "word": "tenth",
+  "start": 6.77,
+  "end": 7.3
+ },
+ {
+  "word": "the",
+  "start": 7.3,
+  "end": 7.37
+ },
+ {
+  "word": "longest",
+  "start": 7.37,
+  "end": 7.78
+ },
+ {
+  "word": "stretch",
+  "start": 7.78,
+  "end": 8.11
+ },
+ {
+  "word": "since",
+  "start": 8.11,
+  "end": 8.36
+ },
+ {
+  "word": "December",
+  "start": 8.36,
+  "end": 8.76
+ },
+ {
+  "word": "twenty",
+  "start": 8.76,
+  "end": 9.05
+ },
+ {
+  "word": "eighteen",
+  "start": 9.05,
+  "end": 9.55
+ },
+ {
+  "word": "Ether",
+  "start": 9.74,
+  "end": 9.98
+ },
+ {
+  "word": "trades",
+  "start": 9.98,
+  "end": 10.34
+ },
+ {
+  "word": "near",
+  "start": 10.34,
+  "end": 10.47
+ },
+ {
+  "word": "one",
+  "start": 10.47,
+  "end": 10.76
+ },
+ {
+  "word": "thousand",
+  "start": 10.76,
+  "end": 11.14
+ },
+ {
+  "word": "six",
+  "start": 11.14,
+  "end": 11.41
+ },
+ {
+  "word": "hundred",
+  "start": 11.41,
+  "end": 11.63
+ },
+ {
+  "word": "forty",
+  "start": 11.63,
+  "end": 11.91
+ },
+ {
+  "word": "five",
+  "start": 11.91,
+  "end": 12.18
+ },
+ {
+  "word": "dollars",
+  "start": 12.18,
+  "end": 12.83
+ },
+ {
+  "word": "down",
+  "start": 12.83,
+  "end": 13.04
+ },
+ {
+  "word": "about",
+  "start": 13.04,
+  "end": 13.28
+ },
+ {
+  "word": "twenty",
+  "start": 13.28,
+  "end": 13.54
+ },
+ {
+  "word": "seven",
+  "start": 13.54,
+  "end": 13.83
+ },
+ {
+  "word": "percent",
+  "start": 13.83,
+  "end": 14.2
+ },
+ {
+  "word": "this",
+  "start": 14.2,
+  "end": 14.39
+ },
+ {
+  "word": "month",
+  "start": 14.39,
+  "end": 14.84
+ },
+ {
+  "word": "and",
+  "start": 14.84,
+  "end": 14.95
+ },
+ {
+  "word": "the",
+  "start": 14.95,
+  "end": 15.01
+ },
+ {
+  "word": "gauge",
+  "start": 15.01,
+  "end": 15.33
+ },
+ {
+  "word": "reads",
+  "start": 15.33,
+  "end": 15.61
+ },
+ {
+  "word": "about",
+  "start": 15.61,
+  "end": 15.84
+ },
+ {
+  "word": "twenty",
+  "start": 15.84,
+  "end": 16.18
+ },
+ {
+  "word": "eight",
+  "start": 16.18,
+  "end": 16.46
+ },
+ {
+  "word": "Oversold",
+  "start": 16.67,
+  "end": 17.27
+ },
+ {
+  "word": "means",
+  "start": 17.27,
+  "end": 17.55
+ },
+ {
+  "word": "the",
+  "start": 17.55,
+  "end": 17.63
+ },
+ {
+  "word": "selling",
+  "start": 17.63,
+  "end": 18.0
+ },
+ {
+  "word": "has",
+  "start": 18.0,
+  "end": 18.15
+ },
+ {
+  "word": "been",
+  "start": 18.15,
+  "end": 18.29
+ },
+ {
+  "word": "relentless",
+  "start": 18.29,
+  "end": 18.96
+ },
+ {
+  "word": "not",
+  "start": 19.1,
+  "end": 19.32
+ },
+ {
+  "word": "that",
+  "start": 19.32,
+  "end": 19.42
+ },
+ {
+  "word": "it",
+  "start": 19.42,
+  "end": 19.52
+ },
+ {
+  "word": "is",
+  "start": 19.52,
+  "end": 19.67
+ },
+ {
+  "word": "over",
+  "start": 19.67,
+  "end": 20.07
+ },
+ {
+  "word": "From",
+  "start": 20.2,
+  "end": 20.34
+ },
+ {
+  "word": "two",
+  "start": 20.34,
+  "end": 20.5
+ },
+ {
+  "word": "thousand",
+  "start": 20.5,
+  "end": 20.87
+ },
+ {
+  "word": "fifty",
+  "start": 20.87,
+  "end": 21.19
+ },
+ {
+  "word": "three",
+  "start": 21.19,
+  "end": 21.39
+ },
+ {
+  "word": "dollars",
+  "start": 21.39,
+  "end": 21.9
+ },
+ {
+  "word": "ether",
+  "start": 22.02,
+  "end": 22.29
+ },
+ {
+  "word": "has",
+  "start": 22.29,
+  "end": 22.45
+ },
+ {
+  "word": "fallen",
+  "start": 22.45,
+  "end": 22.78
+ },
+ {
+  "word": "to",
+  "start": 22.78,
+  "end": 22.91
+ },
+ {
+  "word": "a",
+  "start": 22.91,
+  "end": 22.94
+ },
+ {
+  "word": "low",
+  "start": 22.94,
+  "end": 23.26
+ },
+ {
+  "word": "near",
+  "start": 23.26,
+  "end": 23.42
+ },
+ {
+  "word": "one",
+  "start": 23.42,
+  "end": 23.73
+ },
+ {
+  "word": "thousand",
+  "start": 23.73,
+  "end": 24.14
+ },
+ {
+  "word": "five",
+  "start": 24.14,
+  "end": 24.46
+ },
+ {
+  "word": "hundred",
+  "start": 24.46,
+  "end": 24.77
+ },
+ {
+  "word": "thirty",
+  "start": 24.77,
+  "end": 25.07
+ },
+ {
+  "word": "eight",
+  "start": 25.07,
+  "end": 25.52
+ },
+ {
+  "word": "and",
+  "start": 25.52,
+  "end": 25.65
+ },
+ {
+  "word": "it",
+  "start": 25.65,
+  "end": 25.75
+ },
+ {
+  "word": "sits",
+  "start": 25.75,
+  "end": 26.01
+ },
+ {
+  "word": "below",
+  "start": 26.01,
+  "end": 26.37
+ },
+ {
+  "word": "its",
+  "start": 26.37,
+  "end": 26.52
+ },
+ {
+  "word": "twenty",
+  "start": 26.52,
+  "end": 27.02
+ },
+ {
+  "word": "fifty",
+  "start": 27.02,
+  "end": 27.43
+ },
+ {
+  "word": "and",
+  "start": 27.43,
+  "end": 27.67
+ },
+ {
+  "word": "two",
+  "start": 27.67,
+  "end": 27.87
+ },
+ {
+  "word": "hundred",
+  "start": 27.87,
+  "end": 28.14
+ },
+ {
+  "word": "day",
+  "start": 28.14,
+  "end": 28.33
+ },
+ {
+  "word": "averages",
+  "start": 28.33,
+  "end": 28.97
+ },
+ {
+  "word": "The",
+  "start": 29.21,
+  "end": 29.27
+ },
+ {
+  "word": "last",
+  "start": 29.27,
+  "end": 29.54
+ },
+ {
+  "word": "time",
+  "start": 29.54,
+  "end": 29.72
+ },
+ {
+  "word": "the",
+  "start": 29.72,
+  "end": 29.78
+ },
+ {
+  "word": "streak",
+  "start": 29.78,
+  "end": 30.13
+ },
+ {
+  "word": "ran",
+  "start": 30.13,
+  "end": 30.35
+ },
+ {
+  "word": "this",
+  "start": 30.35,
+  "end": 30.52
+ },
+ {
+  "word": "long",
+  "start": 30.52,
+  "end": 30.87
+ },
+ {
+  "word": "was",
+  "start": 30.87,
+  "end": 31.0
+ },
+ {
+  "word": "the",
+  "start": 31.0,
+  "end": 31.07
+ },
+ {
+  "word": "bear",
+  "start": 31.07,
+  "end": 31.32
+ },
+ {
+  "word": "market",
+  "start": 31.32,
+  "end": 31.65
+ },
+ {
+  "word": "of",
+  "start": 31.65,
+  "end": 31.74
+ },
+ {
+  "word": "twenty",
+  "start": 31.74,
+  "end": 32.03
+ },
+ {
+  "word": "eighteen",
+  "start": 32.03,
+  "end": 32.53
+ },
+ {
+  "word": "and",
+  "start": 32.53,
+  "end": 32.81
+ },
+ {
+  "word": "back",
+  "start": 32.81,
+  "end": 33.05
+ },
+ {
+  "word": "then",
+  "start": 33.05,
+  "end": 33.39
+ },
+ {
+  "word": "ether",
+  "start": 33.39,
+  "end": 33.65
+ },
+ {
+  "word": "kept",
+  "start": 33.65,
+  "end": 33.87
+ },
+ {
+  "word": "falling",
+  "start": 33.87,
+  "end": 34.23
+ },
+ {
+  "word": "for",
+  "start": 34.23,
+  "end": 34.33
+ },
+ {
+  "word": "more",
+  "start": 34.33,
+  "end": 34.56
+ },
+ {
+  "word": "than",
+  "start": 34.56,
+  "end": 34.69
+ },
+ {
+  "word": "a",
+  "start": 34.69,
+  "end": 34.72
+ },
+ {
+  "word": "week",
+  "start": 34.72,
+  "end": 35.12
+ },
+ {
+  "word": "before",
+  "start": 35.12,
+  "end": 35.42
+ },
+ {
+  "word": "it",
+  "start": 35.42,
+  "end": 35.48
+ },
+ {
+  "word": "found",
+  "start": 35.48,
+  "end": 35.75
+ },
+ {
+  "word": "its",
+  "start": 35.75,
+  "end": 35.9
+ },
+ {
+  "word": "low",
+  "start": 35.9,
+  "end": 36.29
+ },
+ {
+  "word": "But",
+  "start": 36.46,
+  "end": 36.59
+ },
+ {
+  "word": "oversold",
+  "start": 36.59,
+  "end": 37.15
+ },
+ {
+  "word": "measures",
+  "start": 37.15,
+  "end": 37.5
+ },
+ {
+  "word": "momentum",
+  "start": 37.5,
+  "end": 38.14
+ },
+ {
+  "word": "not",
+  "start": 38.14,
+  "end": 38.3
+ },
+ {
+  "word": "a",
+  "start": 38.3,
+  "end": 38.34
+ },
+ {
+  "word": "bottom",
+  "start": 38.34,
+  "end": 38.81
+ },
+ {
+  "word": "The",
+  "start": 38.99,
+  "end": 39.05
+ },
+ {
+  "word": "market",
+  "start": 39.05,
+  "end": 39.35
+ },
+ {
+  "word": "has",
+  "start": 39.35,
+  "end": 39.47
+ },
+ {
+  "word": "stayed",
+  "start": 39.47,
+  "end": 39.78
+ },
+ {
+  "word": "oversold",
+  "start": 39.78,
+  "end": 40.32
+ },
+ {
+  "word": "before",
+  "start": 40.32,
+  "end": 40.97
+ },
+ {
+  "word": "and",
+  "start": 40.97,
+  "end": 41.09
+ },
+ {
+  "word": "stayed",
+  "start": 41.09,
+  "end": 41.38
+ },
+ {
+  "word": "oversold",
+  "start": 41.38,
+  "end": 41.92
+ },
+ {
+  "word": "longer",
+  "start": 41.92,
+  "end": 42.45
+ },
+ {
+  "word": "So",
+  "start": 42.62,
+  "end": 42.72
+ },
+ {
+  "word": "the",
+  "start": 42.72,
+  "end": 42.8
+ },
+ {
+  "word": "question",
+  "start": 42.8,
+  "end": 43.21
+ },
+ {
+  "word": "is",
+  "start": 43.21,
+  "end": 43.34
+ },
+ {
+  "word": "not",
+  "start": 43.34,
+  "end": 43.58
+ },
+ {
+  "word": "whether",
+  "start": 43.58,
+  "end": 43.93
+ },
+ {
+  "word": "ether",
+  "start": 43.93,
+  "end": 44.21
+ },
+ {
+  "word": "looks",
+  "start": 44.21,
+  "end": 44.54
+ },
+ {
+  "word": "cheap",
+  "start": 44.54,
+  "end": 45.13
+ },
+ {
+  "word": "It",
+  "start": 45.13,
+  "end": 45.23
+ },
+ {
+  "word": "is",
+  "start": 45.23,
+  "end": 45.35
+ },
+ {
+  "word": "whether",
+  "start": 45.35,
+  "end": 45.61
+ },
+ {
+  "word": "the",
+  "start": 45.61,
+  "end": 45.68
+ },
+ {
+  "word": "selling",
+  "start": 45.68,
+  "end": 46.1
+ },
+ {
+  "word": "is",
+  "start": 46.1,
+  "end": 46.24
+ },
+ {
+  "word": "done",
+  "start": 46.24,
+  "end": 46.63
+ },
+ {
+  "word": "Not",
+  "start": 46.76,
+  "end": 46.95
+ },
+ {
+  "word": "financial",
+  "start": 46.95,
+  "end": 47.44
+ },
+ {
+  "word": "advice",
+  "start": 47.44,
+  "end": 47.95
+ }
+]
