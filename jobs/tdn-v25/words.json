@@ -1,0 +1,992 @@
+[
+ {
+  "word": "A",
+  "start": 0.0,
+  "end": 0.11
+ },
+ {
+  "word": "desert",
+  "start": 0.11,
+  "end": 0.57
+ },
+ {
+  "word": "city",
+  "start": 0.57,
+  "end": 1.07
+ },
+ {
+  "word": "drowned",
+  "start": 1.07,
+  "end": 1.56
+ },
+ {
+  "word": "in",
+  "start": 1.56,
+  "end": 1.7
+ },
+ {
+  "word": "a",
+  "start": 1.7,
+  "end": 1.73
+ },
+ {
+  "word": "single",
+  "start": 1.73,
+  "end": 2.17
+ },
+ {
+  "word": "day",
+  "start": 2.17,
+  "end": 2.55
+ },
+ {
+  "word": "In",
+  "start": 2.7,
+  "end": 2.81
+ },
+ {
+  "word": "Peru",
+  "start": 2.81,
+  "end": 3.14
+ },
+ {
+  "word": "and",
+  "start": 3.14,
+  "end": 3.23
+ },
+ {
+  "word": "Ecuador",
+  "start": 3.23,
+  "end": 3.93
+ },
+ {
+  "word": "El",
+  "start": 3.93,
+  "end": 4.04
+ },
+ {
+  "word": "Nino",
+  "start": 4.04,
+  "end": 4.39
+ },
+ {
+  "word": "has",
+  "start": 4.39,
+  "end": 4.54
+ },
+ {
+  "word": "turned",
+  "start": 4.54,
+  "end": 4.84
+ },
+ {
+  "word": "streets",
+  "start": 4.84,
+  "end": 5.33
+ },
+ {
+  "word": "into",
+  "start": 5.33,
+  "end": 5.52
+ },
+ {
+  "word": "rivers",
+  "start": 5.52,
+  "end": 6.03
+ },
+ {
+  "word": "and",
+  "start": 6.03,
+  "end": 6.12
+ },
+ {
+  "word": "the",
+  "start": 6.12,
+  "end": 6.29
+ },
+ {
+  "word": "rain",
+  "start": 6.29,
+  "end": 6.59
+ },
+ {
+  "word": "is",
+  "start": 6.59,
+  "end": 6.72
+ },
+ {
+  "word": "not",
+  "start": 6.72,
+  "end": 6.92
+ },
+ {
+  "word": "done",
+  "start": 6.92,
+  "end": 7.14
+ },
+ {
+  "word": "yet",
+  "start": 7.14,
+  "end": 7.56
+ },
+ {
+  "word": "In",
+  "start": 7.56,
+  "end": 7.7
+ },
+ {
+  "word": "Piura",
+  "start": 7.7,
+  "end": 8.15
+ },
+ {
+  "word": "in",
+  "start": 8.15,
+  "end": 8.28
+ },
+ {
+  "word": "northern",
+  "start": 8.28,
+  "end": 8.63
+ },
+ {
+  "word": "Peru",
+  "start": 8.63,
+  "end": 9.21
+ },
+ {
+  "word": "a",
+  "start": 9.21,
+  "end": 9.27
+ },
+ {
+  "word": "record",
+  "start": 9.27,
+  "end": 9.65
+ },
+ {
+  "word": "one",
+  "start": 9.65,
+  "end": 9.92
+ },
+ {
+  "word": "hundred",
+  "start": 9.92,
+  "end": 10.27
+ },
+ {
+  "word": "forty-three",
+  "start": 10.27,
+  "end": 10.86
+ },
+ {
+  "word": "millimeters",
+  "start": 10.86,
+  "end": 11.41
+ },
+ {
+  "word": "of",
+  "start": 11.41,
+  "end": 11.52
+ },
+ {
+  "word": "rain",
+  "start": 11.52,
+  "end": 11.86
+ },
+ {
+  "word": "fell",
+  "start": 11.86,
+  "end": 12.15
+ },
+ {
+  "word": "in",
+  "start": 12.15,
+  "end": 12.22
+ },
+ {
+  "word": "just",
+  "start": 12.22,
+  "end": 12.48
+ },
+ {
+  "word": "twenty-four",
+  "start": 12.48,
+  "end": 13.03
+ },
+ {
+  "word": "hours",
+  "start": 13.03,
+  "end": 13.46
+ },
+ {
+  "word": "more",
+  "start": 13.64,
+  "end": 13.8
+ },
+ {
+  "word": "than",
+  "start": 13.8,
+  "end": 13.92
+ },
+ {
+  "word": "a",
+  "start": 13.92,
+  "end": 13.95
+ },
+ {
+  "word": "hundred",
+  "start": 13.95,
+  "end": 14.33
+ },
+ {
+  "word": "times",
+  "start": 14.33,
+  "end": 14.74
+ },
+ {
+  "word": "the",
+  "start": 14.74,
+  "end": 14.81
+ },
+ {
+  "word": "daily",
+  "start": 14.81,
+  "end": 15.14
+ },
+ {
+  "word": "average",
+  "start": 15.14,
+  "end": 15.53
+ },
+ {
+  "word": "for",
+  "start": 15.53,
+  "end": 15.64
+ },
+ {
+  "word": "November",
+  "start": 15.64,
+  "end": 16.2
+ },
+ {
+  "word": "Streets",
+  "start": 16.41,
+  "end": 16.79
+ },
+ {
+  "word": "vanished",
+  "start": 16.79,
+  "end": 17.28
+ },
+ {
+  "word": "under",
+  "start": 17.28,
+  "end": 17.45
+ },
+ {
+  "word": "waist-high",
+  "start": 17.45,
+  "end": 18.04
+ },
+ {
+  "word": "water",
+  "start": 18.04,
+  "end": 18.66
+ },
+ {
+  "word": "Crews",
+  "start": 18.66,
+  "end": 19.0
+ },
+ {
+  "word": "pulled",
+  "start": 19.0,
+  "end": 19.22
+ },
+ {
+  "word": "around",
+  "start": 19.22,
+  "end": 19.46
+ },
+ {
+  "word": "four",
+  "start": 19.46,
+  "end": 19.77
+ },
+ {
+  "word": "hundred",
+  "start": 19.77,
+  "end": 20.06
+ },
+ {
+  "word": "people",
+  "start": 20.06,
+  "end": 20.38
+ },
+ {
+  "word": "from",
+  "start": 20.38,
+  "end": 20.55
+ },
+ {
+  "word": "flooded",
+  "start": 20.55,
+  "end": 20.89
+ },
+ {
+  "word": "homes",
+  "start": 20.89,
+  "end": 21.37
+ },
+ {
+  "word": "About",
+  "start": 21.57,
+  "end": 21.76
+ },
+ {
+  "word": "a",
+  "start": 21.76,
+  "end": 21.81
+ },
+ {
+  "word": "dozen",
+  "start": 21.81,
+  "end": 22.16
+ },
+ {
+  "word": "were",
+  "start": 22.16,
+  "end": 22.32
+ },
+ {
+  "word": "still",
+  "start": 22.32,
+  "end": 22.58
+ },
+ {
+  "word": "trapped",
+  "start": 22.58,
+  "end": 23.25
+ },
+ {
+  "word": "And",
+  "start": 23.25,
+  "end": 23.38
+ },
+ {
+  "word": "in",
+  "start": 23.38,
+  "end": 23.47
+ },
+ {
+  "word": "preliminary",
+  "start": 23.47,
+  "end": 23.99
+ },
+ {
+  "word": "reports",
+  "start": 23.99,
+  "end": 24.71
+ },
+ {
+  "word": "about",
+  "start": 24.71,
+  "end": 24.97
+ },
+ {
+  "word": "two",
+  "start": 24.97,
+  "end": 25.15
+ },
+ {
+  "word": "thousand",
+  "start": 25.15,
+  "end": 25.55
+ },
+ {
+  "word": "families",
+  "start": 25.55,
+  "end": 26.01
+ },
+ {
+  "word": "in",
+  "start": 26.01,
+  "end": 26.1
+ },
+ {
+  "word": "Piura",
+  "start": 26.1,
+  "end": 26.4
+ },
+ {
+  "word": "have",
+  "start": 26.4,
+  "end": 26.56
+ },
+ {
+  "word": "been",
+  "start": 26.56,
+  "end": 26.7
+ },
+ {
+  "word": "affected",
+  "start": 26.7,
+  "end": 27.25
+ },
+ {
+  "word": "Across",
+  "start": 27.48,
+  "end": 27.79
+ },
+ {
+  "word": "the",
+  "start": 27.79,
+  "end": 27.86
+ },
+ {
+  "word": "border",
+  "start": 27.86,
+  "end": 28.13
+ },
+ {
+  "word": "in",
+  "start": 28.13,
+  "end": 28.2
+ },
+ {
+  "word": "Ecuador",
+  "start": 28.2,
+  "end": 28.76
+ },
+ {
+  "word": "the",
+  "start": 28.76,
+  "end": 28.86
+ },
+ {
+  "word": "toll",
+  "start": 28.86,
+  "end": 29.15
+ },
+ {
+  "word": "is",
+  "start": 29.15,
+  "end": 29.26
+ },
+ {
+  "word": "heavier",
+  "start": 29.26,
+  "end": 29.74
+ },
+ {
+  "word": "At",
+  "start": 29.91,
+  "end": 30.0
+ },
+ {
+  "word": "least",
+  "start": 30.0,
+  "end": 30.26
+ },
+ {
+  "word": "thirty-four",
+  "start": 30.26,
+  "end": 30.73
+ },
+ {
+  "word": "people",
+  "start": 30.73,
+  "end": 31.06
+ },
+ {
+  "word": "have",
+  "start": 31.06,
+  "end": 31.17
+ },
+ {
+  "word": "died",
+  "start": 31.17,
+  "end": 31.56
+ },
+ {
+  "word": "since",
+  "start": 31.56,
+  "end": 31.81
+ },
+ {
+  "word": "late",
+  "start": 31.81,
+  "end": 32.04
+ },
+ {
+  "word": "August",
+  "start": 32.04,
+  "end": 32.65
+ },
+ {
+  "word": "and",
+  "start": 32.65,
+  "end": 32.77
+ },
+ {
+  "word": "around",
+  "start": 32.77,
+  "end": 32.98
+ },
+ {
+  "word": "forty-seven",
+  "start": 32.98,
+  "end": 33.6
+ },
+ {
+  "word": "thousand",
+  "start": 33.6,
+  "end": 34.04
+ },
+ {
+  "word": "have",
+  "start": 34.04,
+  "end": 34.18
+ },
+ {
+  "word": "been",
+  "start": 34.18,
+  "end": 34.31
+ },
+ {
+  "word": "affected",
+  "start": 34.31,
+  "end": 34.88
+ },
+ {
+  "word": "Two",
+  "start": 35.01,
+  "end": 35.16
+ },
+ {
+  "word": "more",
+  "start": 35.16,
+  "end": 35.4
+ },
+ {
+  "word": "died",
+  "start": 35.4,
+  "end": 35.63
+ },
+ {
+  "word": "on",
+  "start": 35.63,
+  "end": 35.75
+ },
+ {
+  "word": "Friday",
+  "start": 35.75,
+  "end": 36.4
+ },
+ {
+  "word": "when",
+  "start": 36.4,
+  "end": 36.5
+ },
+ {
+  "word": "a",
+  "start": 36.5,
+  "end": 36.53
+ },
+ {
+  "word": "mudslide",
+  "start": 36.53,
+  "end": 37.07
+ },
+ {
+  "word": "crashed",
+  "start": 37.07,
+  "end": 37.53
+ },
+ {
+  "word": "into",
+  "start": 37.53,
+  "end": 37.67
+ },
+ {
+  "word": "their",
+  "start": 37.67,
+  "end": 37.82
+ },
+ {
+  "word": "homes",
+  "start": 37.82,
+  "end": 38.33
+ },
+ {
+  "word": "In",
+  "start": 38.53,
+  "end": 38.63
+ },
+ {
+  "word": "the",
+  "start": 38.63,
+  "end": 38.7
+ },
+ {
+  "word": "port",
+  "start": 38.7,
+  "end": 38.95
+ },
+ {
+  "word": "city",
+  "start": 38.95,
+  "end": 39.18
+ },
+ {
+  "word": "of",
+  "start": 39.18,
+  "end": 39.25
+ },
+ {
+  "word": "Manta",
+  "start": 39.25,
+  "end": 39.8
+ },
+ {
+  "word": "two",
+  "start": 39.8,
+  "end": 40.01
+ },
+ {
+  "word": "rivers",
+  "start": 40.01,
+  "end": 40.38
+ },
+ {
+  "word": "burst",
+  "start": 40.38,
+  "end": 40.69
+ },
+ {
+  "word": "their",
+  "start": 40.69,
+  "end": 40.8
+ },
+ {
+  "word": "banks",
+  "start": 40.8,
+  "end": 41.31
+ },
+ {
+  "word": "Residents",
+  "start": 41.52,
+  "end": 41.95
+ },
+ {
+  "word": "waded",
+  "start": 41.95,
+  "end": 42.31
+ },
+ {
+  "word": "through",
+  "start": 42.31,
+  "end": 42.49
+ },
+ {
+  "word": "chest-deep",
+  "start": 42.49,
+  "end": 43.08
+ },
+ {
+  "word": "water",
+  "start": 43.08,
+  "end": 43.54
+ },
+ {
+  "word": "In",
+  "start": 43.71,
+  "end": 43.8
+ },
+ {
+  "word": "Esmeraldas",
+  "start": 43.8,
+  "end": 44.65
+ },
+ {
+  "word": "police",
+  "start": 44.65,
+  "end": 45.02
+ },
+ {
+  "word": "evacuated",
+  "start": 45.02,
+  "end": 45.61
+ },
+ {
+  "word": "families",
+  "start": 45.61,
+  "end": 46.11
+ },
+ {
+  "word": "as",
+  "start": 46.11,
+  "end": 46.23
+ },
+ {
+  "word": "rivers",
+  "start": 46.23,
+  "end": 46.64
+ },
+ {
+  "word": "overflowed",
+  "start": 46.64,
+  "end": 47.57
+ },
+ {
+  "word": "More",
+  "start": 47.57,
+  "end": 47.71
+ },
+ {
+  "word": "than",
+  "start": 47.71,
+  "end": 47.85
+ },
+ {
+  "word": "fifty",
+  "start": 47.85,
+  "end": 48.2
+ },
+ {
+  "word": "stretches",
+  "start": 48.2,
+  "end": 48.64
+ },
+ {
+  "word": "of",
+  "start": 48.64,
+  "end": 48.76
+ },
+ {
+  "word": "road",
+  "start": 48.76,
+  "end": 49.03
+ },
+ {
+  "word": "are",
+  "start": 49.03,
+  "end": 49.11
+ },
+ {
+  "word": "damaged",
+  "start": 49.11,
+  "end": 49.71
+ },
+ {
+  "word": "including",
+  "start": 49.84,
+  "end": 50.25
+ },
+ {
+  "word": "the",
+  "start": 50.25,
+  "end": 50.31
+ },
+ {
+  "word": "main",
+  "start": 50.31,
+  "end": 50.55
+ },
+ {
+  "word": "highway",
+  "start": 50.55,
+  "end": 50.99
+ },
+ {
+  "word": "from",
+  "start": 50.99,
+  "end": 51.19
+ },
+ {
+  "word": "Quito",
+  "start": 51.19,
+  "end": 51.6
+ },
+ {
+  "word": "to",
+  "start": 51.6,
+  "end": 51.72
+ },
+ {
+  "word": "the",
+  "start": 51.72,
+  "end": 51.79
+ },
+ {
+  "word": "coast",
+  "start": 51.79,
+  "end": 52.3
+ },
+ {
+  "word": "Both",
+  "start": 52.51,
+  "end": 52.71
+ },
+ {
+  "word": "countries",
+  "start": 52.71,
+  "end": 53.13
+ },
+ {
+  "word": "have",
+  "start": 53.13,
+  "end": 53.23
+ },
+ {
+  "word": "declared",
+  "start": 53.23,
+  "end": 53.63
+ },
+ {
+  "word": "national",
+  "start": 53.63,
+  "end": 54.09
+ },
+ {
+  "word": "emergencies",
+  "start": 54.09,
+  "end": 54.84
+ },
+ {
+  "word": "Forecasters",
+  "start": 54.99,
+  "end": 55.65
+ },
+ {
+  "word": "say",
+  "start": 55.65,
+  "end": 55.85
+ },
+ {
+  "word": "this",
+  "start": 55.85,
+  "end": 56.06
+ },
+ {
+  "word": "El",
+  "start": 56.06,
+  "end": 56.23
+ },
+ {
+  "word": "Nino",
+  "start": 56.23,
+  "end": 56.58
+ },
+ {
+  "word": "will",
+  "start": 56.58,
+  "end": 56.71
+ },
+ {
+  "word": "stay",
+  "start": 56.71,
+  "end": 56.99
+ },
+ {
+  "word": "at",
+  "start": 56.99,
+  "end": 57.06
+ },
+ {
+  "word": "extraordinary",
+  "start": 57.06,
+  "end": 57.77
+ },
+ {
+  "word": "strength",
+  "start": 57.77,
+  "end": 58.21
+ },
+ {
+  "word": "until",
+  "start": 58.21,
+  "end": 58.45
+ },
+ {
+  "word": "February",
+  "start": 58.45,
+  "end": 59.15
+ },
+ {
+  "word": "The",
+  "start": 59.31,
+  "end": 59.37
+ },
+ {
+  "word": "water",
+  "start": 59.37,
+  "end": 59.69
+ },
+ {
+  "word": "is",
+  "start": 59.69,
+  "end": 59.8
+ },
+ {
+  "word": "rising",
+  "start": 59.8,
+  "end": 60.29
+ },
+ {
+  "word": "and",
+  "start": 60.29,
+  "end": 60.48
+ },
+ {
+  "word": "for",
+  "start": 60.48,
+  "end": 60.56
+ },
+ {
+  "word": "thousands",
+  "start": 60.56,
+  "end": 61.06
+ },
+ {
+  "word": "of",
+  "start": 61.06,
+  "end": 61.16
+ },
+ {
+  "word": "families",
+  "start": 61.16,
+  "end": 61.77
+ },
+ {
+  "word": "the",
+  "start": 61.77,
+  "end": 61.85
+ },
+ {
+  "word": "worst",
+  "start": 61.85,
+  "end": 62.26
+ },
+ {
+  "word": "may",
+  "start": 62.26,
+  "end": 62.37
+ },
+ {
+  "word": "still",
+  "start": 62.37,
+  "end": 62.64
+ },
+ {
+  "word": "be",
+  "start": 62.64,
+  "end": 62.78
+ },
+ {
+  "word": "ahead",
+  "start": 62.78,
+  "end": 63.19
+ }
+]
