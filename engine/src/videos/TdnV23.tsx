@@ -126,8 +126,8 @@ const S1 = ({ t, f }: Ctx) => {
     <Person p={[2.6, 0, -5.4]} h={3.7} look={resident2} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.4, nerv: 0.45 }} />
     <Plant p={[-9.2, 0, -3.6]} />
     <Plant p={[9.2, 0, -3.6]} />
-    {bK > 0.02 ? <group position={[0, 13.1, -11]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={11.6} bg="#2a0f14" frame="#e5233a" lines={[{ t: "MAGNITUDE 5.0", s: 104, c: "#ff9a8a" }, { t: "LOS ANGELES", s: 84, c: "#f5f7fa" }]} /></group> : null}
-    {stK > 0.02 ? <group position={[0, 8.6, -10.2]} scale={[stK, stK, 1]}><Stamp p={[0, 0, 0]} w={10.6} text="SATURDAY 9:30 AM" /></group> : null}
+    {bK > 0.02 ? <group position={[0, 13.1, -10.0]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={11.6} bg="#2a0f14" frame="#e5233a" lines={[{ t: "MAGNITUDE 5.0", s: 104, c: "#ff9a8a" }, { t: "LOS ANGELES", s: 84, c: "#f5f7fa" }]} /></group> : null}
+    {stK > 0.02 ? <group position={[0, 8.6, -9.8]} scale={[stK, stK, 1]}><Stamp p={[0, 0, 0]} w={10.6} text="SATURDAY 9:30 AM" /></group> : null}
   </>);
 };
 
@@ -155,7 +155,7 @@ const S2 = ({ t, f }: Ctx) => {
     {/* the scientist points at the epicentre */}
     <Person p={[-5.6, 0, -5.2]} h={3.85} look={scientist} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.9, armR: [0.8, 0.7], lookX: 0.55 }} />
     <Seismograph p={[4.6, 1.6, -8.2]} w={8.4} />
-    {bK > 0.02 ? <group position={[0, 13.4, -10.4]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={11.8} lines={[{ t: "USGS: MAGNITUDE 5.0", s: 78, c: "#ffd36a" }, { t: "OFF MANHATTAN BEACH", s: 64, c: "#f5f7fa" }]} /></group> : null}
+    {bK > 0.02 ? <group position={[0, 13.4, -10.0]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={11.8} lines={[{ t: "USGS: MAGNITUDE 5.0", s: 78, c: "#ffd36a" }, { t: "OFF MANHATTAN BEACH", s: 64, c: "#f5f7fa" }]} /></group> : null}
     {mK > 0.02 ? <group position={[0, 9.6, -10]} scale={[mK, mK, 1]}><Sign p={[0, 0, 0]} s={[12.4, 0.95]} text="4 MILES OFFSHORE — 9:30 AM" bg="#0d2f47" fg="#8ae8ff" size={82} frame="#38b6d9" /></group> : null}
     {sK > 0.02 ? <group position={[4.4, 6.4, -9.4]} scale={[sK, sK, 1]}><Stamp p={[0, 0, 0]} w={8.6} text="30 SECONDS" color="#38b6d9" /></group> : null}
   </>);
@@ -203,8 +203,8 @@ const K4: Key[] = [
 const S4 = ({ t, f }: Ctx) => {
   const stK = seg(t, 29.0, 29.5, Easing.out(Easing.back(2.2)));
   const climb = clamp(seg(t, 24.73, 30.55));
-  const px = lerp(-9, 3.5, Easing.inOut(Easing.cubic)(clamp((t - 21.28) / 9.27)));
-  const py = climb < 0.02 ? lerp(7.2, 3.4, Easing.inOut(Easing.cubic)(clamp((t - 21.28) / 3.45))) : lerp(3.4, 9.2, Easing.out(Easing.cubic)(climb));
+  const px = lerp(-4.5, 4.5, Easing.inOut(Easing.cubic)(clamp((t - 21.28) / 9.27)));
+  const py = climb < 0.02 ? lerp(6.0, 3.2, Easing.inOut(Easing.cubic)(clamp((t - 21.28) / 3.45))) : lerp(3.2, 5.5, Easing.out(Easing.cubic)(climb));
   return (<>
     <Cam t={t} keys={K4} impacts={[[24.8, 0.1]]} />
     <Lights warm="#dfe8ff" />
@@ -216,9 +216,9 @@ const S4 = ({ t, f }: Ctx) => {
     <Ball p={[-5.2, 10.1, -11]} r={1.2} color="#f5f7fa" />
     <Ball p={[7.5, 10.6, -11]} r={1.4} color="#f5f7fa" />
     {/* control tower */}
-    <Box p={[-8.6, 4.6, -10.6]} s={[1.6, 9.2, 1.6]} color="#8a8f9c" line={2} />
-    <Box p={[-8.6, 9.8, -10.6]} s={[3.2, 2.0, 2.2]} color="#2e5e8c" line={2} />
-    <Sign p={[-8.6, 12.4, -10.4]} s={[5.2, 0.8]} text="LAX TOWER" bg="#101828" fg="#8ae8ff" size={92} frame="#38b6d9" />
+    <Box p={[-6.2, 4.6, -10.6]} s={[1.6, 9.2, 1.6]} color="#8a8f9c" line={2} />
+    <Box p={[-6.2, 9.8, -10.6]} s={[3.2, 2.0, 2.2]} color="#2e5e8c" line={2} />
+    <Sign p={[-6.2, 12.4, -10.4]} s={[5.2, 0.8]} text="LAX TOWER" bg="#101828" fg="#8ae8ff" size={92} frame="#38b6d9" />
     {/* the Delta jet: descending, then climbing away on the go-around */}
     <Plane p={[px, py, -7.5]} s={1.15} />
     <Person p={[4.6, 0, -4.6]} h={3.8} look={pilot} f={f} pose={{ mood: "worry", arms: "point", armK: 0.85, armR: [0.8, 0.7], lookX: -0.5 }} />
@@ -253,15 +253,15 @@ const S5 = ({ t, f }: Ctx) => {
       </group>
       <Person p={[-3.4, 0, -5.2]} h={3.8} look={resident} f={f} pose={{ mood: "worry", arms: "down", lookX: 0.4, nerv: 0.4 }} />
       <Person p={[3.4, 0, -5.2]} h={3.7} look={resident2} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.4, nerv: 0.4 }} />
-      <Seismograph p={[0, 1.7, -7.6]} w={9.2} />
-      {aK > 0.02 ? <group position={[0, 13.3, -10.5]} scale={[aK, aK, 1]}><Board p={[0, 0, 0]} w={12.0}
+      <Seismograph p={[0, 1.7, -6.0]} w={9.2} />
+      {aK > 0.02 ? <group position={[0, 13.3, -10.0]} scale={[aK, aK, 1]}><Board p={[0, 0, 0]} w={12.0}
         bg={t < 34.0 ? "#101828" : t < 38.5 ? "#2a0f14" : "#1d1608"} frame={t < 34.0 ? "#c9a227" : t < 38.5 ? "#e5233a" : "#ffd36a"}
         lines={t < 34.0
           ? [{ t: "90+ AFTERSHOCKS", s: 88, c: "#ffd36a" }]
           : t < 38.5
             ? [{ t: "MAGNITUDE 4.5", s: 84, c: "#ff9a8a" }, { t: "11:41 AM — TWO HOURS LATER", s: 52, c: "#f5f7fa" }]
             : [{ t: "MAGNITUDE 4.0", s: 84, c: "#ffd36a" }, { t: "8 PM — HERMOSA BEACH", s: 58, c: "#f5f7fa" }]} /></group> : null}
-      {t >= 41.4 && t < 43.6 ? <group position={[0, 9.7, -10.1]}><Sign p={[0, 0, 0]} s={[12.2, 0.95]} text="MORE TREMORS POSSIBLE" bg="#1d1608" fg="#ffd36a" size={84} frame="#c9a227" /></group> : null}
+      {t >= 41.4 && t < 43.6 ? <group position={[0, 9.7, -9.9]}><Sign p={[0, 0, 0]} s={[12.2, 0.95]} text="MORE TREMORS POSSIBLE" bg="#1d1608" fg="#ffd36a" size={84} frame="#c9a227" /></group> : null}
     </> : <>
       {/* phase B: the refinery, flames up the stack — safety flares */}
       <Cyl p={[-5.6, 4.2, -9.4]} rt={0.9} rb={1.1} h={8.4} color="#8a8f9c" line={2} />
@@ -273,8 +273,8 @@ const S5 = ({ t, f }: Ctx) => {
       <Glow p={[2.2, 12.2, -9]} r={3.4} color="#ff7a1a" o={0.45} />
       <Person p={[-4.6, 0, -5.2]} h={3.8} look={scientist} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.85, armR: [0.8, 0.7], lookX: 0.55 }} />
       <Person p={[5.2, 0, -5.2]} h={3.7} look={resident} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.45, nerv: 0.3 }} />
-      {fK > 0.02 ? <group position={[0, 13.3, -10.5]} scale={[fK, fK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#1d1608" frame="#c9a227" lines={[{ t: "SAFETY FLARES", s: 84, c: "#ffd36a" }, { t: "NOT A FIRE", s: 72, c: "#f5f7fa" }]} /></group> : null}
-      {dK > 0.02 ? <group position={[0, 9.7, -10.1]} scale={[dK, dK, 1]}><Sign p={[0, 0, 0]} s={[12.4, 0.95]} text="NO DANGER TO THE PUBLIC" bg="#0d2f1a" fg="#8affc1" size={80} frame="#2f8f6e" /></group> : null}
+      {fK > 0.02 ? <group position={[0, 13.3, -10.0]} scale={[fK, fK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#1d1608" frame="#c9a227" lines={[{ t: "SAFETY FLARES", s: 84, c: "#ffd36a" }, { t: "NOT A FIRE", s: 72, c: "#f5f7fa" }]} /></group> : null}
+      {dK > 0.02 ? <group position={[0, 9.7, -9.9]} scale={[dK, dK, 1]}><Sign p={[0, 0, 0]} s={[12.4, 0.95]} text="NO DANGER TO THE PUBLIC" bg="#0d2f1a" fg="#8affc1" size={80} frame="#2f8f6e" /></group> : null}
     </>}
   </>);
 };
@@ -293,27 +293,30 @@ const S6 = ({ t, f }: Ctx) => {
     <Cam t={t} keys={K6} />
     <Lights warm="#ffe9c4" />
     <Floor kind="tile" a="#2b2b3e" b="#232333" unit={2.6} w={60} d={52} />
-    <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#2b3852" line={0} />
+    <Box p={[0, 5.8, -12.5]} s={[27, 11.6, 0.4]} color="#2b3852" line={0} />
     {/* calm street again: skyline standing, palms upright */}
     <Box p={[-8.5, 5.5, -11]} s={[4.5, 11, 1.2]} color="#3a3a55" line={2} />
     <Box p={[-3.5, 4.2, -11]} s={[3.8, 8.4, 1.2]} color="#2f2f47" line={2} />
     <Box p={[1.5, 6.4, -11]} s={[4.6, 12.8, 1.2]} color="#3a3a55" line={2} />
     <Box p={[6.8, 4.8, -11]} s={[4.0, 9.6, 1.2]} color="#2f2f47" line={2} />
-    <Cyl p={[-9.4, 2.6, -8]} rt={0.18} rb={0.24} h={5.2} color="#6d4a2e" line={1} />
-    <Ball p={[-9.4, 5.6, -8]} r={0.9} color="#2f8f6e" />
-    <Cyl p={[9.4, 2.6, -8]} rt={0.18} rb={0.24} h={5.2} color="#6d4a2e" line={1} />
-    <Ball p={[9.4, 5.6, -8]} r={0.9} color="#2f8f6e" />
+    <Box p={[-8.5, 8.5, -10.3]} s={[3.2, 0.9, 0.3]} color="#ffd36a" line={1} />
+    <Box p={[1.5, 9.8, -10.3]} s={[3.2, 0.9, 0.3]} color="#ffd36a" line={1} />
+    <Box p={[6.8, 7.6, -10.3]} s={[2.8, 0.9, 0.3]} color="#ffd36a" line={1} />
+    <Cyl p={[-7.2, 2.6, -8.5]} rt={0.18} rb={0.24} h={5.2} color="#6d4a2e" line={1} />
+    <Ball p={[-7.2, 5.6, -8.5]} r={0.9} color="#2f8f6e" />
+    <Cyl p={[7.2, 2.6, -8.5]} rt={0.18} rb={0.24} h={5.2} color="#6d4a2e" line={1} />
+    <Ball p={[7.2, 5.6, -8.5]} r={0.9} color="#2f8f6e" />
     {/* relieved residents */}
     <Person p={[-3.2, 0, -5.6]} h={3.8} look={resident} f={f} pose={{ mood: "smile", arms: "down", lookX: 0.35 }} />
     <Person p={[3.2, 0, -5.6]} h={3.7} look={resident2} f={f} pose={{ mood: "smile", arms: "point", armK: 0.8, armR: [0.85, 0.5], lookX: -0.35 }} />
-    {vK > 0.02 ? <group position={[0, 13.3, -10.5]} scale={[vK, vK, 1]}><Board p={[0, 0, 0]} w={12.0}
+    {vK > 0.02 ? <group position={[0, 13.3, -10.0]} scale={[vK, vK, 1]}><Board p={[0, 0, 0]} w={12.0}
       bg={t < 52.87 ? "#0d2f1a" : "#101828"} frame={t < 52.87 ? "#2f8f6e" : "#38b6d9"}
       lines={t < 52.87
         ? [{ t: "NO SERIOUS INJURIES", s: 72, c: "#8affc1" }]
         : [{ t: "NO MAJOR DAMAGE", s: 76, c: "#8ae8ff" }]} /></group> : null}
-    {bK > 0.02 ? <group position={[0, 9.7, -10.1]} scale={[bK, bK, 1]}><Sign p={[0, 0, 0]} s={[12.4, 0.95]} text="BIGGEST SINCE 2014" bg="#1d1608" fg="#ffd36a" size={88} frame="#c9a227" /></group> : null}
-    {gK > 0.02 ? <group position={[0, 6.9, -9.9]} scale={[gK, gK, 1]}><Sign p={[0, 0, 0]} s={[12.6, 1.0]} text="THE GROUND IS STILL MOVING" bg="#2a0f14" fg="#ff9a8a" size={80} frame="#e5233a" /></group> : null}
-    {brandK > 0.02 ? <group position={[0, 4.2, -9.7]} scale={[brandK, brandK, 1]}><Sign p={[0, 0, 0]} s={[8.6, 0.95]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={100} frame="#7a4a8c" /></group> : null}
+    {bK > 0.02 ? <group position={[0, 9.7, -9.9]} scale={[bK, bK, 1]}><Sign p={[0, 0, 0]} s={[12.4, 0.95]} text="BIGGEST SINCE 2014" bg="#1d1608" fg="#ffd36a" size={88} frame="#c9a227" /></group> : null}
+    {gK > 0.02 ? <group position={[0, 6.9, -9.7]} scale={[gK, gK, 1]}><Sign p={[0, 0, 0]} s={[12.6, 1.0]} text="THE GROUND IS STILL MOVING" bg="#2a0f14" fg="#ff9a8a" size={80} frame="#e5233a" /></group> : null}
+    {brandK > 0.02 ? <group position={[0, 4.2, -9.5]} scale={[brandK, brandK, 1]}><Sign p={[0, 0, 0]} s={[8.6, 0.95]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={100} frame="#7a4a8c" /></group> : null}
   </>);
 };
 
@@ -332,7 +335,7 @@ export const TdnV23: React.FC = () => {
       <Grade t={t} shaft={false} tint={t < 3.09 ? "rgba(255,120,80,.06)" : t < 14.82 ? "rgba(120,190,255,.06)" : t < 21.28 ? "rgba(255,200,110,.06)" : t < 30.55 ? "rgba(120,190,255,.06)" : t < 50.4 ? "rgba(255,120,100,.06)" : "rgba(255,200,110,.05)"} />
       {/* S1 chip: what this is */}
       {t > 0.4 && t < 2.6 ? (
-        <div style={{ position: "absolute", left: 0, right: 0, top: 150, textAlign: "center" }}>
+        <div style={{ position: "absolute", left: 0, right: 0, top: 80, textAlign: "center" }}>
           <span style={{ display: "inline-block", background: "rgba(10,16,30,.88)", color: "#ffd36a", fontFamily: "Inter, Arial", fontWeight: 900, fontSize: 46, padding: "16px 30px", borderRadius: 18 }}>
             LOS ANGELES — SATURDAY MORNING
           </span>
@@ -340,10 +343,10 @@ export const TdnV23: React.FC = () => {
       ) : null}
       {/* S4 tower quote as a DOM overlay (long text stays crisp) */}
       {t > 24.73 && t < 30.55 ? (
-        <div style={{ position: "absolute", left: "5%", right: "5%", top: "17%", textAlign: "center", background: "#160d18", border: "6px solid #e5233a", borderRadius: 18, padding: "28px 8px", transform: `scale(${seg(t, 24.73, 25.25, Easing.out(Easing.back(1.7)))})` }}>
-          <div style={{ color: "#ff9a8a", fontFamily: "Inter, Arial", fontWeight: 900, fontSize: 46, lineHeight: 1.15 }}>“DELTA 1972, GO AROUND.</div>
-          <div style={{ color: "#f5f7fa", fontFamily: "Inter, Arial", fontWeight: 900, fontSize: 54, lineHeight: 1.15 }}>WE’RE HAVING A BIG</div>
-          <div style={{ color: "#f5f7fa", fontFamily: "Inter, Arial", fontWeight: 900, fontSize: 54, lineHeight: 1.15 }}>EARTHQUAKE.” — LAX TOWER</div>
+        <div style={{ position: "absolute", left: "5%", right: "5%", top: "11%", textAlign: "center", background: "#160d18", border: "6px solid #e5233a", borderRadius: 18, padding: "24px 8px", transform: `scale(${seg(t, 24.73, 25.25, Easing.out(Easing.back(1.7)))})` }}>
+          <div style={{ color: "#ff9a8a", fontFamily: "Inter, Arial", fontWeight: 900, fontSize: 42, lineHeight: 1.15 }}>“DELTA 1972, GO AROUND.</div>
+          <div style={{ color: "#f5f7fa", fontFamily: "Inter, Arial", fontWeight: 900, fontSize: 50, lineHeight: 1.15 }}>WE’RE HAVING A BIG</div>
+          <div style={{ color: "#f5f7fa", fontFamily: "Inter, Arial", fontWeight: 900, fontSize: 50, lineHeight: 1.15 }}>EARTHQUAKE.” — LAX TOWER</div>
         </div>
       ) : null}
       <Captions />
