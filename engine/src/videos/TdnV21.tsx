@@ -185,7 +185,9 @@ const S3 = ({ t, f }: Ctx) => {
       <DocStack p={[0, 0, 0]} />
     </group>
     {sK > 0.02 ? <group position={[0, 13.6, -10.5]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[13.2, 0.95]} text="FRIDAY — OPENAI FIRES BACK" bg="#2a0f14" fg="#ff9a8a" size={84} frame="#e5233a" /></group> : null}
-    {bK > 0.02 ? <group position={[0, 10.2, -10.2]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={11.6} bg="#160d18" frame="#e5233a" lines={[{ t: "THE COUNTERSUIT:", s: 62, c: "#ff9a8a" }, { t: "APPLE STOLE OURS", s: 80, c: "#f5f7fa" }]} /></group> : null}
+    {/* the countersuit board renders as a DOM overlay in the root component:
+        this scene's 3D canvas texture resolved too slowly in the swangle lane
+        (stills + first render both showed it striped until ~26 s) */}
     {dK > 0.02 ? <group position={[-2.2, 6.6, -9.8]} scale={[dK, dK, 1]}><Board p={[0, 0, 0]} w={10.4} bg="#1d1608" frame="#c9a227" lines={[{ t: "100+ CONFIDENTIAL", s: 76, c: "#ffd36a" }, { t: "DOCUMENTS CARRIED OUT", s: 58, c: "#f5f7fa" }]} /></group> : null}
     {hK > 0.02 ? <group position={[3.4, 3.3, -9.6]} scale={[hK, hK, 1]}><Sign p={[0, 0, 0]} s={[9.2, 0.9]} text="ABOUT UNRELEASED HARDWARE" bg="#101828" fg="#8ae8ff" size={80} frame="#38b6d9" /></group> : null}
   </>);
@@ -254,7 +256,7 @@ const S5 = ({ t, f }: Ctx) => {
     <PressCam p={[-4.4, 1.1, -1.6]} s={1.15} />
     <PressCam p={[4.4, 1.1, -1.6]} s={1.15} />
     <PressCam p={[0, 0.9, -0.6]} s={1.0} />
-    {qK > 0.02 ? <group position={[0, 13.2, -10.5]} scale={[qK, qK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#101828" frame="#8a8f9c" lines={[{ t: "“A TRANSPARENT ATTEMPT", s: 64, c: "#f5f7fa" }, { t: "TO DISTRACT”", s: 72, c: "#ffd36a" }]} /></group> : null}
+    {qK > 0.02 && t < 48.15 ? <group position={[0, 13.2, -10.5]} scale={[qK, qK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#101828" frame="#8a8f9c" lines={[{ t: "“A TRANSPARENT ATTEMPT", s: 64, c: "#f5f7fa" }, { t: "TO DISTRACT”", s: 72, c: "#ffd36a" }]} /></group> : null}
     {aK > 0.02 && t < 48.1 ? <group position={[0, 9.9, -10.2]} scale={[aK, aK, 1]}><Sign p={[0, 0, 0]} s={[10.4, 0.9]} text="— APPLE, ON THE COUNTERSUIT" bg="#101828" fg="#ffd36a" size={84} frame="#c9a227" /></group> : null}
     {oK > 0.02 ? <group position={[0, 10.6, -10.3]} scale={[oK, oK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#0d2f47" frame="#38b6d9" lines={[{ t: "THE COURT HAS ALREADY ORDERED:", s: 54, c: "#8ae8ff" }, { t: "OPENAI — STOP USING", s: 68, c: "#f5f7fa" }, { t: "APPLE'S CONFIDENTIAL INFORMATION", s: 50, c: "#ffd36a" }]} /></group> : null}
     {stK > 0.02 ? <group position={[4.1, 6.2, -9.2]} scale={[stK, stK, 1]}><Stamp p={[0, 0, 0]} w={7.2} text="COURT ORDER" color="#38b6d9" /></group> : null}
@@ -313,6 +315,13 @@ export const TdnV21: React.FC = () => {
           <span style={{ display: "inline-block", background: "rgba(10,16,30,.88)", color: "#ffd36a", fontFamily: "Inter, Arial", fontWeight: 900, fontSize: 46, padding: "16px 30px", borderRadius: 18 }}>
             TECH'S BIGGEST FIGHT GOES TO COURT
           </span>
+        </div>
+      ) : null}
+      {/* S3 countersuit board as a DOM overlay (the 3D texture resolved too slowly) */}
+      {t > 16.2 && t < 28.19 ? (
+        <div style={{ position: "absolute", left: "5%", right: "5%", top: "18.5%", textAlign: "center", background: "#160d18", border: "6px solid #e5233a", borderRadius: 18, padding: "28px 8px", transform: `scale(${seg(t, 16.2, 16.75, Easing.out(Easing.back(1.7)))})` }}>
+          <div style={{ color: "#ff9a8a", fontFamily: "Inter, Arial", fontWeight: 900, fontSize: 46, lineHeight: 1.15 }}>THE COUNTERSUIT:</div>
+          <div style={{ color: "#f5f7fa", fontFamily: "Inter, Arial", fontWeight: 900, fontSize: 60, lineHeight: 1.15 }}>APPLE STOLE OURS</div>
         </div>
       ) : null}
       <Captions />
