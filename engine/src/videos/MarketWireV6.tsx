@@ -20,7 +20,7 @@ import { ThreeCanvas } from "@remotion/three";
 import { Box, Cyl, Ball, CanvasPlane } from "../style/toon";
 import { Lights, Grade, Sign, seg, lerp, clamp, V3 } from "../style/kit";
 import { Floor, Glow, Plant } from "../style/props";
-import { Cam, Key, Arrow3D } from "../style/extra";
+import { Cam, Key } from "../style/extra";
 import { Captions } from "../Main";
 
 const FPS = 30, LEAD = 6, TAIL = 8;
@@ -219,7 +219,7 @@ const S2 = ({ t }: Ctx) => {
   /* gold coins rise slowly in front of the back wall */
   const rise = (i: number) => {
     const y = 1.5 + ((t * 0.85 + i * 2.6) % 9.5);
-    return <MetalCoin key={i} p={[-6.5 + rnd(i * 3.7) * 13, y, -9.6]} s={0.7} kind={i % 2 === 0 ? "gold" : "silver"} />;
+    return <MetalCoin key={i} p={[-6.5 + rnd(i * 3.7) * 13, y, -11.3]} s={0.7} kind={i % 2 === 0 ? "gold" : "silver"} />;
   };
   return (<>
     <Cam t={t} keys={K2} impacts={[[8.7, 0.09]]} />
@@ -256,7 +256,7 @@ const S3 = ({ t }: Ctx) => {
     <Box p={[0, 6.4, -12.5]} s={[30, 12.8, 0.4]} color="#2c1218" line={0} />
     {[0, 1, 2].map(sink)}
     {bK > 0.02 ? <group position={[0.8, 11.6, -10.7]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#160d18" frame="#e5233a" lines={[{ t: "BITCOIN FUNDS", s: 66, c: "#8ae8ff" }, { t: "WORST MONTH EVER", s: 76, c: "#ff9a8a" }]} /></group> : null}
-    {cK > 0.02 ? <group position={[-1.2, 7.6, -10.5]} scale={[cK, cK, 1]}><Board p={[0, 0, 0]} w={11.6} bg="#101828" frame="#e5233a" lines={[{ t: "CRYPTO LOST 3.7% OF", s: 58, c: "#ff9a8a" }, { t: "ITS MARKET VALUE", s: 72, c: "#f5f7fa" }]} /></group> : null}
+    {cK > 0.02 ? <group position={[-1.2, 7.0, -10.5]} scale={[cK, cK, 1]}><Board p={[0, 0, 0]} w={11.6} bg="#101828" frame="#e5233a" lines={[{ t: "CRYPTO LOST 3.7% OF", s: 58, c: "#ff9a8a" }, { t: "ITS MARKET VALUE", s: 72, c: "#f5f7fa" }]} /></group> : null}
     <Glow p={[0.8, 9, -11]} r={7} color="#ff4a3c" o={0.13} />
     <Bull p={[-4.6, 0, -3.4]} t={t} pose="down" s={0.8} />
   </>);
@@ -281,7 +281,6 @@ const S4 = ({ t }: Ctx) => {
     <GoldBars p={[-2.6, 0, -9.2]} s={1.05} />
     <Glow p={[-2.6, 2, -9]} r={4.2} color="#c9a227" o={0.25} />
     <MetalCoin p={[4.6, 5.2 - ((t - 25.66) * 0.22), -9.4]} s={1.1} kind="dimBtc" />
-    <group position={[4.6, 8.6, -10.4]}><Arrow3D p={[0, 0, 0]} L={2.2} color="#ff5a4c" rot={[0, 0, -0.6]} /></group>
     {hK > 0.02 ? <group position={[0, 13.6, -10.9]} scale={[hK, hK, 1]}><Sign p={[0, 0, 0]} s={[12.4, 0.9]} text="SOMETHING YOU CAN HOLD" bg="#241a08" fg="#ffd36a" size={84} frame="#c9a227" /></group> : null}
     {pK > 0.02 && t < 38.35 ? <group position={[0.4, 9.9, -10.7]} scale={[pK, pK, 1]}><Board p={[0, 0, 0]} w={11.8} bg="#101828" frame="#c9a227" lines={[{ t: "STILL BELOW THE PEAK", s: 64, c: "#8ae8ff" }, { t: "GOLD -31% · SILVER -65%", s: 66, c: "#ffd36a" }]} /></group> : null}
     {bK > 0.02 ? <group position={[0.4, 9.9, -10.7]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={11.8} bg="#241a08" frame="#c9a227" lines={[{ t: "A BOUNCE,", s: 84, c: "#ffd36a" }, { t: "NOT A CORONATION", s: 68, c: "#f5f7fa" }]} /></group> : null}
@@ -331,7 +330,7 @@ export const MarketWireV6: React.FC = () => {
       {/* S1 chip: data basis */}
       {t > 0.4 && t < 2.3 ? (
         <div style={{ position: "absolute", left: 0, right: 0, top: 150, textAlign: "center" }}>
-          <span style={{ display: "inline-block", background: "rgba(10,16,30,.88)", color: "#ffd36a", fontFamily: "Inter, Arial", fontWeight: 900, fontSize: 46, padding: "16px 30px", borderRadius: 18 }}>
+          <span style={{ display: "inline-block", background: "rgba(10,16,30,.88)", color: "#ffd36a", fontFamily: "Inter, Arial", fontWeight: 900, fontSize: 36, padding: "12px 24px", borderRadius: 18, whiteSpace: "nowrap" }}>
             DATA: FRIDAY CLOSE · 27 NOV 2026
           </span>
         </div>
