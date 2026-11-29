@@ -112,7 +112,9 @@ const ProfileCard: React.FC<{ p: V3; name: string; sub: string; fake?: boolean }
     <Box p={[0, 0, 0]} s={[3.4, 2.2, 0.16]} color={fake ? "#2a0f14" : "#12291f"} line={2} />
     <CanvasPlane p={[0, 0, 0.12]} s={[3.1, 1.9]} px={[512, 320]} draw={(c, W, H) => {
       c.clearRect(0, 0, W, H); c.textAlign = "left"; c.textBaseline = "middle";
-      c.fillStyle = "#f5f7fa"; c.font = "900 64px Inter, Arial"; c.fillText(name, 24, 84);
+      let fs = 64; c.font = `900 ${fs}px Inter, Arial`;
+      while (c.measureText(name).width > W - 48 && fs > 28) { fs -= 4; c.font = `900 ${fs}px Inter, Arial`; }
+      c.fillStyle = "#f5f7fa"; c.fillText(name, 24, 84);
       c.fillStyle = fake ? "#ff9a8a" : "#8affc1"; c.font = "900 44px Inter, Arial"; c.fillText(sub, 24, 168);
       c.fillStyle = "#ffd36a"; c.font = "900 40px Inter, Arial"; c.fillText(fake ? "FAKE ACCOUNT" : "VERIFIED", 24, 248);
     }} />
@@ -262,7 +264,7 @@ const S5 = ({ t, f }: Ctx) => {
     <Person p={[-2.2, 0, -6.2]} h={3.8} look={teamB} f={f} pose={{ mood: "deadpan", arms: "down", lookX: 0.5 }} />
     <Person p={[5.2, 0, -5.6]} h={3.9} look={sanchez} f={f} pose={{ mood: "grin", arms: "hold", armK: 0.85, armR: [0.7, 0.4], lookX: -0.5 }} />
     <Box p={[5.2, 1.1, -4.4]} s={[2.2, 0.5, 1.4]} color="#1a2b1f" line={2} />
-    <Sign p={[-4.0, 5.8, -7.6]} s={[4.6, 0.72]} text="MEMECOIN TEAM" bg="#101828" fg="#ffd36a" size={84} frame="#c9a227" />
+    <Sign p={[-4.0, 5.2, -7.6]} s={[4.6, 0.72]} text="MEMECOIN TEAM" bg="#101828" fg="#ffd36a" size={84} frame="#c9a227" />
     {/* gold coins arc across to Sanchez */}
     {t > 32.2 && t < 36.0 ? [0, 1, 2].map((i) => {
       const p = (fly1 + i * 0.12) % 1;
@@ -306,8 +308,8 @@ const S6 = ({ t, f }: Ctx) => {
     <PressCam p={[4.6, 1.1, -1.8]} s={1.15} />
     <PressCam p={[-4.6, 1.1, -1.2]} s={1.0} />
     {gK > 0.02 ? <group position={[0, 13.2, -10.4]} scale={[gK, gK, 1]}><Board p={[0, 0, 0]} w={11.8} bg="#0d2f1a" frame="#2fd46a" lines={[{ t: "PLEADED GUILTY", s: 84, c: "#8affc1" }]} /></group> : null}
-    {mK > 0.02 ? <group position={[-2.6, 9.8, -10]} scale={[mK, mK, 1]}><Board p={[0, 0, 0]} w={10.6} bg="#2a0f14" frame="#e5233a" lines={[{ t: "MONEY LAUNDERING", s: 62, c: "#ff9a8a" }]} /></group> : null}
-    {aK > 0.02 ? <group position={[2.8, 9.8, -10]} scale={[aK, aK, 1]}><Board p={[0, 0, 0]} w={10.6} bg="#2a0f14" frame="#e5233a" lines={[{ t: "AGGRAVATED", s: 62, c: "#ff9a8a" }, { t: "IDENTITY THEFT", s: 56, c: "#f5f7fa" }]} /></group> : null}
+    {mK > 0.02 ? <group position={[0, 10.6, -10]} scale={[mK, mK, 1]}><Sign p={[0, 0, 0]} s={[11.0, 0.95]} text="MONEY LAUNDERING" bg="#2a0f14" fg="#ff9a8a" size={84} frame="#e5233a" /></group> : null}
+    {aK > 0.02 ? <group position={[0, 9.2, -9.8]} scale={[aK, aK, 1]}><Sign p={[0, 0, 0]} s={[12.2, 0.95]} text="AGGRAVATED IDENTITY THEFT" bg="#2a0f14" fg="#f5f7fa" size={72} frame="#e5233a" /></group> : null}
     {stK > 0.02 ? <group position={[0, 6.4, -9.4]} scale={[stK, stK, 1]}><Stamp p={[0, 0, 0]} w={9.4} text="47 MONTHS" /></group> : null}
     {pK > 0.02 ? <group position={[0, 3.8, -8.6]} scale={[pK, pK, 1]}><Sign p={[0, 0, 0]} s={[11.0, 0.95]} text="PAY THE MONEY BACK" bg="#1d1608" fg="#ffd36a" size={88} frame="#c9a227" /></group> : null}
   </>);
