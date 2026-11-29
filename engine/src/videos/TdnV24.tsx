@@ -91,15 +91,17 @@ const Phone: React.FC<{ p: V3; s?: number }> = ({ p, s = 1 }) => (
     }} />
   </group>
 );
-/* expanding soundwave ring (flat torus look via thin cylinder) */
+/* expanding soundwave ring (circle outline, so it never covers the phone) */
 const Ring: React.FC<{ p: V3; r: number; color?: string }> = ({ p, r, color = "#2fd46a" }) => (
-  <Cyl p={p} rt={r} rb={r} h={0.06} color={color} line={1} />
+  <CanvasPlane p={p} s={[r * 2, r * 2]} px={[256, 256]} draw={(c, W, H) => {
+    c.clearRect(0, 0, W, H); c.strokeStyle = color; c.lineWidth = 12; c.beginPath(); c.arc(W / 2, H / 2, W / 2 - 10, 0, Math.PI * 2); c.stroke();
+  }} />
 );
-/* a gold crypto coin */
+/* a gold crypto coin, face toward the camera */
 const Coin: React.FC<{ p: V3; s?: number }> = ({ p, s = 1 }) => (
   <group position={p} scale={[s, s, s]}>
-    <Cyl p={[0, 0, 0]} rt={0.55} rb={0.55} h={0.14} color="#c9a227" line={2} />
-    <CanvasPlane p={[0, 0, 0.1]} s={[0.8, 0.8]} px={[128, 128]} draw={(c, W, H) => {
+    <Cyl p={[0, 0, 0]} rt={0.55} rb={0.55} h={0.14} color="#c9a227" line={2} rot={[Math.PI / 2, 0, 0]} />
+    <CanvasPlane p={[0, 0, 0.12]} s={[0.8, 0.8]} px={[128, 128]} draw={(c, W, H) => {
       c.clearRect(0, 0, W, H); c.fillStyle = "#7a5c10"; c.font = "900 84px Inter, Arial"; c.textAlign = "center"; c.textBaseline = "middle"; c.fillText("$", W / 2, H / 2 + 4);
     }} />
   </group>
@@ -186,23 +188,24 @@ const S3 = ({ t, f }: Ctx) => {
     <Lights warm="#dfe8ff" />
     <Floor kind="tile" a="#1d2a44" b="#182338" unit={2.6} w={58} d={48} />
     <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#26334d" line={0} />
-    {/* Sanchez at the laptop, building the fake identity */}
+    {/* Sanchez at the laptop, building the fake identity — standing beside
+        the screen, not behind it, so his head stays visible */}
     <Box p={[-3.4, 0.85, -5.2]} s={[3.6, 1.7, 1.8]} color="#4a3620" line={2} />
-    <Box p={[-3.4, 2.1, -5.6]} s={[2.6, 1.7, 0.2]} color="#101018" line={2} />
-    <CanvasPlane p={[-3.4, 2.1, -5.45]} s={[2.3, 1.4]} px={[384, 224]} draw={(c, W, H) => {
+    <Box p={[-4.4, 1.55, -5.6]} s={[2.0, 1.3, 0.2]} color="#101018" line={2} />
+    <CanvasPlane p={[-4.4, 1.55, -5.45]} s={[1.8, 1.1]} px={[384, 224]} draw={(c, W, H) => {
       c.fillStyle = "#0d2f47"; c.fillRect(0, 0, W, H);
       c.fillStyle = "#8affc1"; c.font = "900 52px Inter, Arial"; c.textAlign = "center"; c.fillText("N3ON", W / 2, 84);
       c.fillStyle = "#ffd36a"; c.font = "900 38px Inter, Arial"; c.fillText("VERIFIED?", W / 2, 160);
     }} />
-    <Person p={[-3.4, 0, -6.6]} h={3.85} look={sanchez} f={f} pose={{ mood: "deadpan", arms: "hold", armK: 0.8, armR: [0.6, 0.4], lookX: 0.4 }} />
+    <Person p={[-2.2, 0, -6.6]} h={3.85} look={sanchez} f={f} pose={{ mood: "deadpan", arms: "hold", armK: 0.8, armR: [0.6, 0.4], lookX: -0.4 }} />
     {/* the real N3on, unaware, on the other side */}
     <Person p={[4.6, 0, -5.6]} h={3.95} look={n3on} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.5 }} />
-    <Sign p={[4.6, 5.8, -7.6]} s={[3.4, 0.72]} text="THE REAL N3ON" bg="#0d2f1a" fg="#8affc1" size={88} frame="#2f8f6e" />
+    <Sign p={[4.6, 7.6, -7.6]} s={[3.4, 0.72]} text="THE REAL N3ON" bg="#0d2f1a" fg="#8affc1" size={88} frame="#2f8f6e" />
     <Plant p={[-9.2, 0, -3.6]} />
     {bK > 0.02 ? <group position={[0, 13.4, -10.4]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#101828" frame="#c9a227" lines={[{ t: "DAVID ANTHONY SANCHEZ, 36", s: 64, c: "#ffd36a" }, { t: "PORT ST. LUCIE, FLORIDA", s: 54, c: "#f5f7fa" }]} /></group> : null}
     {nK > 0.02 && t < 17.5 ? <group position={[0, 9.8, -10]} scale={[nK, nK, 1]}><Board p={[0, 0, 0]} w={11.6} bg="#0d2f1a" frame="#2fd46a" lines={[{ t: "PRETENDED TO BE N3ON", s: 72, c: "#8affc1" }]} /></group> : null}
-    {cK > 0.02 ? <group position={[-3.2, 6.4, -9.2]} scale={[cK, cK, 1]}><ProfileCard p={[0, 0, 0]} name="N3ON" sub="@n3on — streamer" fake /></group> : null}
-    {cK > 0.02 ? <group position={[3.4, 6.4, -9.2]} scale={[cK, cK, 1]}><ProfileCard p={[0, 0, 0]} name="N3ON'S MANAGER" sub="@n3on-team" fake /></group> : null}
+    {cK > 0.02 ? <group position={[-3.2, 5.6, -9.2]} scale={[cK, cK, 1]}><ProfileCard p={[0, 0, 0]} name="N3ON" sub="@n3on — streamer" fake /></group> : null}
+    {cK > 0.02 ? <group position={[3.4, 5.6, -9.2]} scale={[cK, cK, 1]}><ProfileCard p={[0, 0, 0]} name="N3ON'S MANAGER" sub="@n3on-team" fake /></group> : null}
     {sK > 0.02 ? <group position={[0, 3.6, -8.6]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[12.4, 0.95]} text="SIGNED DEALS IN HIS NAME" bg="#2a0f14" fg="#ff9a8a" size={80} frame="#e5233a" /></group> : null}
   </>);
 };
