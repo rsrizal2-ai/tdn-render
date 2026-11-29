@@ -130,8 +130,8 @@ const S1 = ({ t, f }: Ctx) => {
     <Lights warm="#c9d9ff" />
     <Floor kind="tile" a="#1d2a44" b="#182338" unit={2.6} w={60} d={52} />
     <Street />
-    <Water top={1.1} />
-    <Debris t={t} top={1.1} />
+    <Water top={0.7} />
+    <Debris t={t} top={0.7} />
     <Rain t={t} />
     {/* two residents wade through the flooded street */}
     <Person p={[-2.6, 0, -2.8]} h={3.9} look={residentA} f={f} pose={{ mood: "worry", arms: "up", armK: 0.7, armR: [0.5, 1.2], lookX: 0.3, nerv: 0.3 }} />
@@ -157,13 +157,13 @@ const S2 = ({ t, f }: Ctx) => {
     <Lights warm="#c9d9ff" />
     <Floor kind="tile" a="#1d2a44" b="#182338" unit={2.6} w={60} d={52} />
     <Street a="#26334d" b="#2b3852" />
-    <Water top={1.9} />
-    <Debris t={t} top={1.9} />
+    <Water top={1.0} />
+    <Debris t={t} top={1.0} />
     <Rain t={t} />
     {/* a rain gauge, filling fast: open rim so the blue fill reads */}
-    <Cyl p={[-5.4, 1.3, -5.2]} rt={0.45} rb={0.45} h={2.6} color="#2f6fb2" line={0} />
-    <Cyl p={[-5.4, 2.65, -5.2]} rt={0.55} rb={0.55} h={0.18} color="#dfe8ff" line={2} />
-    <Sign p={[-5.4, 4.4, -4.8]} s={[4.2, 0.8]} text="RAIN GAUGE" bg="#101828" fg="#8ae8ff" size={88} frame="#38b6d9" />
+    <Cyl p={[-4.2, 1.3, -5.2]} rt={0.45} rb={0.45} h={2.6} color="#2f6fb2" line={0} />
+    <Cyl p={[-4.2, 2.65, -5.2]} rt={0.55} rb={0.55} h={0.18} color="#dfe8ff" line={2} />
+    <Sign p={[-4.2, 4.4, -4.8]} s={[4.2, 0.8]} text="RAIN GAUGE" bg="#101828" fg="#8ae8ff" size={88} frame="#38b6d9" />
     {/* a stranded car, half under water */}
     <Box p={[5.4, 0.9, -3.0]} s={[3.4, 1.0, 1.6]} color="#b03a3a" line={2} />
     <Box p={[5.2, 1.8, -3.0]} s={[1.8, 0.8, 1.4]} color="#8a2a2a" line={2} />
@@ -189,8 +189,8 @@ const S3 = ({ t, f }: Ctx) => {
     <Lights warm="#ffe9c4" />
     <Floor kind="tile" a="#1d2a44" b="#182338" unit={2.6} w={60} d={52} />
     <Street a="#26334d" b="#2b3852" />
-    <Water top={1.1} />
-    <Debris t={t} top={1.1} />
+    <Water top={0.7} />
+    <Debris t={t} top={0.7} />
     <Rain t={t} n={35} />
     {/* the rescue boat: hull + rescuer aboard, a resident waving from the water */}
     <Box p={[1.6, 1.15, -3.2]} s={[4.6, 0.9, 1.8]} color="#e2701d" line={2} />
@@ -219,7 +219,7 @@ const S4 = ({ t, f }: Ctx) => {
     <Lights warm="#ffd9c4" />
     <Floor kind="tile" a="#2b1d24" b="#21161c" unit={2.6} w={60} d={52} />
     <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#3d2430" line={0} />
-    <Water top={0.8} color="#3a5a8a" />
+    <Water top={0.6} color="#3a5a8a" />
     <Rain t={t} n={40} />
     {/* a hillside home half-buried by the mudslide */}
     <Box p={[-5.2, 1.1, -4.8]} s={[4.4, 2.2, 3.2]} color="#c9a227" line={2} />
@@ -251,15 +251,15 @@ const S5 = ({ t, f }: Ctx) => {
     <Lights warm="#c9d9ff" />
     <Floor kind="tile" a="#1d2a44" b="#182338" unit={2.6} w={60} d={52} />
     <Street a="#26334d" b="#2b3852" />
-    {/* chest-deep water here: the slab top sits higher */}
-    <Water top={2.3} />
-    <Debris t={t} top={2.3} />
+    {/* chest-deep water here: mid-torso ~1.5 for this puppet */}
+    <Water top={1.5} />
+    <Debris t={t} top={1.5} />
     <Rain t={t} n={45} />
     {/* residents wade chest-deep; a mattress floats by with belongings */}
     <Person p={[-2.8, 0, -2.8]} h={3.9} look={residentA} f={f} pose={{ mood: "worry", arms: "up", armK: 0.6, armR: [0.5, 1.1], lookX: 0.3, nerv: 0.35 }} />
     <Person p={[1.8, 0, -3.2]} h={3.75} look={residentC} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.3, nerv: 0.3 }} />
-    <Box p={[5.6, 2.45 + Math.sin(t * 1.4) * 0.05, -2.6]} s={[2.6, 0.3, 1.4]} color="#8ae8ff" line={2} rot={[0, 0.3, 0]} />
-    <Box p={[5.6, 2.75 + Math.sin(t * 1.4) * 0.05, -2.6]} s={[0.9, 0.5, 0.8]} color="#c0643a" line={2} rot={[0, 0.3, 0]} />
+    <Box p={[5.6, 1.65 + Math.sin(t * 1.4) * 0.05, -2.6]} s={[2.6, 0.3, 1.4]} color="#8ae8ff" line={2} rot={[0, 0.3, 0]} />
+    <Box p={[5.6, 1.95 + Math.sin(t * 1.4) * 0.05, -2.6]} s={[0.9, 0.5, 0.8]} color="#c0643a" line={2} rot={[0, 0.3, 0]} />
     <Barrier p={[-6.6, 0, -2.6]} />
     <Sign p={[0, 17.4, -12]} s={[10.6, 0.95]} text="MANTA — PORT CITY" bg="#0d2f47" fg="#8ae8ff" size={84} frame="#38b6d9" />
     {mK > 0.02 ? <group position={[0, 13.4, -11]} scale={[mK, mK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#0d2f47" frame="#38b6d9" lines={[{ t: "CHEST-DEEP WATER", s: 76, c: "#8ae8ff" }, { t: "TWO RIVERS BURST", s: 62, c: "#f5f7fa" }]} /></group> : null}
@@ -299,7 +299,7 @@ const S6 = ({ t, f }: Ctx) => {
     <Lights warm="#ffe9c4" />
     <Floor kind="tile" a="#16233a" b="#121c30" unit={2.6} w={60} d={52} />
     <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#1d2c49" line={0} />
-    <Water top={0.8} color="#3a5a8a" />
+    <Water top={0.6} color="#3a5a8a" />
     <Rain t={t} n={25} />
     {/* the two flags, standing in the floodwater */}
     <Cyl p={[-3.4, 3.2, -4.2]} rt={0.09} rb={0.09} h={6.4} color="#8a8f9c" line={1} />
