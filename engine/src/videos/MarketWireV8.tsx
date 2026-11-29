@@ -226,10 +226,13 @@ const S1 = ({ t }: Ctx) => {
       <CanvasPlane p={[0, 0, 0.28]} s={[4.1, 4.1]} px={[256, 256]} draw={(c, W, H) => {
         c.clearRect(0, 0, W, H); ethMark(c, W, H, "#ffffff");
       }} />
+      <CanvasPlane p={[0, 0, -0.28]} s={[4.1, 4.1]} px={[256, 256]} rot={[0, Math.PI, 0]} draw={(c, W, H) => {
+        c.clearRect(0, 0, W, H); ethMark(c, W, H, "#ffffff");
+      }} />
     </group>
     <Glow p={[3.9, 6.6, -10.2]} r={4.6} color="#627eea" o={0.28} />
     <Sign p={[0, 17.2, -12]} s={[11.8, 0.95]} text="THE MARKET WIRE — NOVEMBER" bg="#101828" fg="#ffd36a" size={88} frame="#c9a227" />
-    {bK > 0.02 ? <group position={[-0.9, 11.6, -10.6]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.6} bg="#2a0f14" frame="#e5233a" lines={[{ t: "EIGHTEEN STRAIGHT DAYS", s: 84, c: "#ff9a8a" }, { t: "DAILY RSI BELOW 30", s: 76, c: "#f5f7fa" }]} /></group> : null}
+    {bK > 0.02 ? <group position={[-0.9, 11.6, -10.6]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.6} bg="#2a0f14" frame="#e5233a" lines={[{ t: "EIGHTEEN STRAIGHT DAYS", s: 66, c: "#ff9a8a" }, { t: "DAILY RSI BELOW 30", s: 62, c: "#f5f7fa" }]} /></group> : null}
     {lK > 0.02 ? <group position={[0, 7.4, -10.5]} scale={[lK, lK, 1]}><Board p={[0, 0, 0]} w={11.4} bg="#101828" frame="#8a7bff" lines={[{ t: "LONGEST SINCE", s: 62, c: "#8ae8ff" }, { t: "DECEMBER 2018", s: 88, c: "#ffd36a" }]} /></group> : null}
     <Bull p={[-4.55, 0, -3.6]} t={t} pose="point" />
     <Plant p={[6.6, 0, -4.5]} />
@@ -312,7 +315,7 @@ const K5: Key[] = [
 ];
 const S5 = ({ t }: Ctx) => {
   const cK = seg(t, 29.4, 29.95, Easing.out(Easing.back(1.7)));
-  const bK = seg(t, 33.4, 33.95, Easing.out(Easing.back(1.7)));
+  const bK = seg(t, 32.6, 33.15, Easing.out(Easing.back(1.7)));
   return (<>
     <Cam t={t} keys={K5} />
     <Lights warm="#ffe9c4" />
@@ -366,7 +369,7 @@ const S7 = ({ t }: Ctx) => {
     {bK > 0.02 ? <group position={[-4.5, 7.0, -10.4]} scale={[bK, bK, 1]}><Sign p={[0, 0, 0]} s={[6.2, 0.9]} text="THE MARKET WIRE" bg="#12081f" fg="#ffd36a" size={92} frame="#c9a227" /></group> : null}
     {/* the closer: NOT FINANCIAL ADVICE, big and centred; the bull is stepped far
         left and small so nothing covers the board (the reels #1-#4 pattern) */}
-    {nK > 0.02 ? <group position={[1.7, 4.35, -9.6]} scale={[nK, nK, 1]}><Board p={[0, 0, 0]} w={11.4} bg="#2a0f14" frame="#e5233a" lines={[{ t: "NOT FINANCIAL", s: 104, c: "#ff9a8a" }, { t: "ADVICE", s: 104, c: "#ff9a8a" }]} /></group> : null}
+    {nK > 0.02 ? <group position={[1.2, 4.35, -9.6]} scale={[nK, nK, 1]}><Board p={[0, 0, 0]} w={10.8} bg="#2a0f14" frame="#e5233a" lines={[{ t: "NOT FINANCIAL", s: 104, c: "#ff9a8a" }, { t: "ADVICE", s: 104, c: "#ff9a8a" }]} /></group> : null}
     <Bull p={[-4.85, 0, -3.5]} t={t} pose="shrug" s={0.72} />
   </>);
 };
