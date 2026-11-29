@@ -228,7 +228,7 @@ const S4 = ({ t, f }: Ctx) => {
     <Box p={[0.6, 0.5, -3.6]} s={[3.0, 1.0, 2.4]} color="#5a3a20" line={2} rot={[0, 0, 0.12]} />
     <Plant p={[6.8, 0, -3.2]} />
     <Person p={[3.8, 0, -3.0]} h={3.85} look={residentA} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.5, nerv: 0.4 }} />
-    <Person p={[5.8, 0, -3.4]} h={3.7} look={residentB} f={f} pose={{ mood: "worry", arms: "head", armK: 0.7, lookX: -0.5, nerv: 0.35 }} />
+    <Person p={[4.9, 0, -3.4]} h={3.7} look={residentB} f={f} pose={{ mood: "worry", arms: "head", armK: 0.7, lookX: -0.5, nerv: 0.35 }} />
     <Sign p={[0, 17.4, -12]} s={[9.6, 0.95]} text="ECUADOR" bg="#2a0f14" fg="#ff9a8a" size={92} frame="#e5233a" />
     {dK > 0.02 ? <group position={[0, 13.4, -11]} scale={[dK, dK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#2a0f14" frame="#e5233a" lines={[{ t: "34 DEAD", s: 88, c: "#ff9a8a" }, { t: "SINCE LATE AUGUST", s: 60, c: "#f5f7fa" }]} /></group> : null}
     {aK > 0.02 ? <group position={[0, 9.8, -10.2]} scale={[aK, aK, 1]}><Sign p={[0, 0, 0]} s={[11.2, 0.95]} text="47,000 PEOPLE AFFECTED" bg="#101828" fg="#ffd36a" size={82} frame="#c9a227" /></group> : null}
@@ -277,16 +277,16 @@ const K6: Key[] = [
 /* Peru flag: red-white-red vertical; Ecuador flag: yellow-blue-red horizontal */
 const PeruFlag: React.FC<{ p: V3 }> = ({ p }) => (
   <group position={p}>
-    <Box p={[-0.85, 0, 0]} s={[0.85, 2.2, 0.06]} color="#e5233a" line={1} />
-    <Box p={[0, 0, 0]} s={[0.85, 2.2, 0.06]} color="#f5f7fa" line={1} />
-    <Box p={[0.85, 0, 0]} s={[0.85, 2.2, 0.06]} color="#e5233a" line={1} />
+    <Box p={[-0.64, 0, 0]} s={[0.64, 1.65, 0.06]} color="#e5233a" line={1} />
+    <Box p={[0, 0, 0]} s={[0.64, 1.65, 0.06]} color="#f5f7fa" line={1} />
+    <Box p={[0.64, 0, 0]} s={[0.64, 1.65, 0.06]} color="#e5233a" line={1} />
   </group>
 );
 const EcuadorFlag: React.FC<{ p: V3 }> = ({ p }) => (
   <group position={p}>
-    <Box p={[0, 0.55, 0]} s={[2.6, 1.1, 0.06]} color="#ffd23a" line={1} />
-    <Box p={[0, -0.28, 0]} s={[2.6, 0.55, 0.06]} color="#2f6fb2" line={1} />
-    <Box p={[0, -0.83, 0]} s={[2.6, 0.55, 0.06]} color="#e5233a" line={1} />
+    <Box p={[0, 0.41, 0]} s={[1.95, 0.83, 0.06]} color="#ffd23a" line={1} />
+    <Box p={[0, -0.21, 0]} s={[1.95, 0.41, 0.06]} color="#2f6fb2" line={1} />
+    <Box p={[0, -0.62, 0]} s={[1.95, 0.41, 0.06]} color="#e5233a" line={1} />
   </group>
 );
 const S6 = ({ t, f }: Ctx) => {
@@ -302,15 +302,15 @@ const S6 = ({ t, f }: Ctx) => {
     <Water top={0.6} color="#3a5a8a" />
     <Rain t={t} n={25} />
     {/* the two flags, standing in the floodwater */}
-    <Cyl p={[-3.4, 3.2, -4.2]} rt={0.09} rb={0.09} h={6.4} color="#8a8f9c" line={1} />
-    <PeruFlag p={[-3.4, 5.6, -4.2]} />
-    <Cyl p={[3.4, 3.2, -4.2]} rt={0.09} rb={0.09} h={6.4} color="#8a8f9c" line={1} />
-    <EcuadorFlag p={[3.4, 5.6, -4.2]} />
+    <Cyl p={[-4.8, 3.2, -4.2]} rt={0.09} rb={0.09} h={6.4} color="#8a8f9c" line={1} />
+    <PeruFlag p={[-4.8, 5.6, -4.2]} />
+    <Cyl p={[4.8, 3.2, -4.2]} rt={0.09} rb={0.09} h={6.4} color="#8a8f9c" line={1} />
+    <EcuadorFlag p={[4.8, 5.6, -4.2]} />
     <Person p={[-3.4, 0, -2.6]} h={3.8} look={residentA} f={f} pose={{ mood: "worry", arms: "down", lookX: 0.4, nerv: 0.3 }} />
     <Person p={[3.4, 0, -2.6]} h={3.8} look={residentB} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.4, nerv: 0.3 }} />
     {eK > 0.02 ? <group position={[0, 13.4, -11]} scale={[eK, eK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#101828" frame="#c9a227" lines={[{ t: "NATIONAL EMERGENCIES", s: 66, c: "#ffd36a" }, { t: "DECLARED IN BOTH COUNTRIES", s: 52, c: "#f5f7fa" }]} /></group> : null}
     {fK > 0.02 ? <group position={[0, 9.8, -10.2]} scale={[fK, fK, 1]}><Sign p={[0, 0, 0]} s={[12.6, 0.95]} text="EL NIÑO: EXTRAORDINARY UNTIL FEBRUARY" bg="#0d2f47" fg="#8ae8ff" size={66} frame="#38b6d9" /></group> : null}
-    {wK > 0.02 ? <group position={[0, 6.9, -9.8]} scale={[wK, wK, 1]}><Board p={[0, 0, 0]} w={11.6} bg="#2a0f14" frame="#e5233a" lines={[{ t: "THE WATER IS", s: 72, c: "#f5f7fa" }, { t: "STILL RISING", s: 84, c: "#ff9a8a" }]} /></group> : null}
+    {wK > 0.02 ? <group position={[0, 6.9, -9.8]} scale={[wK, wK, 1]}><Board p={[0, 0, 0]} w={7.2} bg="#2a0f14" frame="#e5233a" lines={[{ t: "THE WATER IS", s: 72, c: "#f5f7fa" }, { t: "STILL RISING", s: 84, c: "#ff9a8a" }]} /></group> : null}
     {brandK > 0.02 ? <group position={[0, 3.9, -9.4]} scale={[brandK, brandK, 1]}><Sign p={[0, 0, 0]} s={[8.6, 0.95]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={100} frame="#7a4a8c" /></group> : null}
   </>);
 };
