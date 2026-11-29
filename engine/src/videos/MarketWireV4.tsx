@@ -348,7 +348,7 @@ const K6: Key[] = [
 ];
 const S6 = ({ t }: Ctx) => {
   const sK = seg(t, 42.95, 43.5, Easing.out(Easing.back(1.7)));
-  const cK = seg(t, 44.5, 45.05, Easing.out(Easing.back(1.7)));
+  const pK = seg(t, 44.4, 44.95, Easing.out(Easing.back(1.7)));
   const qK = seg(t, 46.4, 46.95, Easing.out(Easing.back(1.7)));
   const bK = seg(t, 47.3, 47.8, Easing.out(Easing.back(1.7)));
   const nK = seg(t, 48.7, 49.25, Easing.out(Easing.back(1.7)));
@@ -358,7 +358,7 @@ const S6 = ({ t }: Ctx) => {
     <Floor kind="tile" a="#131c2e" b="#0f1624" unit={2.4} w={60} d={52} />
     <Box p={[0, 6.4, -12.5]} s={[30, 12.8, 0.4]} color="#16233a" line={0} />
     {sK > 0.02 ? <group position={[0, 13.5, -10.9]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[12.6, 0.9]} text="ONE SESSION LEFT IN NOVEMBER" bg="#101828" fg="#8ae8ff" size={84} frame="#38b6d9" /></group> : null}
-    {cK > 0.02 ? <group position={[5.1, 10.3, -10.6]} scale={[cK, cK, 1]}><CalBoard p={[0, 0, 0]} w={3.5} top="DECEMBER" day="4" label="US PAYROLLS" col="#b03a3a" /></group> : null}
+    {pK > 0.02 && t < 46.35 ? <group position={[0.4, 9.9, -10.7]} scale={[pK, pK, 1]}><Board p={[0, 0, 0]} w={11.6} lines={[{ t: "NEXT CATALYST: US PAYROLLS", s: 60, c: "#8ae8ff" }, { t: "DECEMBER 4", s: 84, c: "#ffd36a" }]} bg="#101828" frame="#c9a227" /></group> : null}
     {qK > 0.02 && t < 48.65 ? <group position={[0.4, 9.9, -10.7]} scale={[qK, qK, 1]}><Board p={[0, 0, 0]} w={11.6} lines={[{ t: "CAPITULATION?", s: 80, c: "#ff9a8a" }, { t: "OR THE SALE OF THE YEAR?", s: 62, c: "#ffd36a" }]} bg="#101828" frame="#c9a227" /></group> : null}
     {bK > 0.02 ? <group position={[-4.5, 7.0, -10.4]} scale={[bK, bK, 1]}><Sign p={[0, 0, 0]} s={[6.2, 0.9]} text="THE MARKET WIRE" bg="#12081f" fg="#ffd36a" size={92} frame="#c9a227" /></group> : null}
     {/* the closer: NOT FINANCIAL ADVICE, big and centred; the bull is stepped far

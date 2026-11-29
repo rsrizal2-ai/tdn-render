@@ -119,8 +119,8 @@ const S1 = ({ t, f }: Ctx) => {
     {/* two office camps: the Apple side left, the OpenAI side right */}
     <Box p={[-6.4, 2.6, -10.8]} s={[4.6, 5.2, 0.5]} color="#1a1a22" line={2} />
     <Box p={[6.4, 2.6, -10.8]} s={[4.6, 5.2, 0.5]} color="#12291f" line={2} />
-    <Sign p={[-6.4, 6.1, -10.4]} s={[4.4, 0.8]} text="APPLE" bg="#101828" fg="#f5f7fa" size={110} frame="#8a8f9c" />
-    <Sign p={[6.4, 6.1, -10.4]} s={[4.4, 0.8]} text="OPENAI" bg="#0d2f1a" fg="#8affc1" size={110} frame="#2f8f6e" />
+    <Sign p={[-5.9, 6.1, -10.4]} s={[4.4, 0.8]} text="APPLE" bg="#101828" fg="#f5f7fa" size={110} frame="#8a8f9c" />
+    <Sign p={[5.9, 6.1, -10.4]} s={[4.4, 0.8]} text="OPENAI" bg="#0d2f1a" fg="#8affc1" size={110} frame="#2f8f6e" />
     {/* the two executives face each other in the middle */}
     <Person p={[-1.8, 0, -6.2]} h={3.9} look={appleExec} f={f} pose={{ mood: turned ? "angry" : "deadpan", arms: turned ? "point" : "down", armK: 0.8, armR: [0.85, 0.5], lookX: 0.55 }} />
     <Person p={[1.8, 0, -6.2]} h={3.9} look={aiExec} f={f} pose={{ mood: turned ? "angry" : "deadpan", arms: turned ? "point" : "down", armK: 0.8, armR: [0.85, 0.5], lookX: -0.55 }} />
@@ -175,8 +175,8 @@ const S3 = ({ t, f }: Ctx) => {
     <Lights warm="#dfe8ff" />
     <Floor kind="tile" a="#1d2a44" b="#182338" unit={2.6} w={58} d={48} />
     <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#26334d" line={0} />
-    <Sign p={[-6.4, 6.1, -10.2]} s={[4.4, 0.8]} text="OPENAI" bg="#0d2f1a" fg="#8affc1" size={110} frame="#2f8f6e" />
-    <Sign p={[6.4, 6.1, -10.2]} s={[4.4, 0.8]} text="APPLE" bg="#101828" fg="#f5f7fa" size={110} frame="#8a8f9c" />
+    <Sign p={[-5.9, 6.1, -10.2]} s={[4.4, 0.8]} text="OPENAI" bg="#0d2f1a" fg="#8affc1" size={110} frame="#2f8f6e" />
+    <Sign p={[5.9, 6.1, -10.2]} s={[4.4, 0.8]} text="APPLE" bg="#101828" fg="#f5f7fa" size={110} frame="#8a8f9c" />
     {/* the AI exec files the countersuit */}
     <Person p={[-4.6, 0, -5.6]} h={3.9} look={aiExec} f={f} pose={{ mood: "angry", arms: "point", armK: 0.85, armR: [0.8, 0.7], lookX: 0.5 }} />
     {/* the engineer crosses the floor, documents in hand */}
@@ -256,7 +256,7 @@ const S5 = ({ t, f }: Ctx) => {
     <PressCam p={[-4.4, 1.1, -1.6]} s={1.15} />
     <PressCam p={[4.4, 1.1, -1.6]} s={1.15} />
     <PressCam p={[0, 0.9, -0.6]} s={1.0} />
-    {qK > 0.02 ? <group position={[0, 13.2, -10.5]} scale={[qK, qK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#101828" frame="#8a8f9c" lines={[{ t: "“A TRANSPARENT ATTEMPT", s: 74, c: "#f5f7fa" }, { t: "TO DISTRACT”", s: 74, c: "#ffd36a" }]} /></group> : null}
+    {qK > 0.02 ? <group position={[0, 13.2, -10.5]} scale={[qK, qK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#101828" frame="#8a8f9c" lines={[{ t: "“A TRANSPARENT ATTEMPT", s: 64, c: "#f5f7fa" }, { t: "TO DISTRACT”", s: 72, c: "#ffd36a" }]} /></group> : null}
     {aK > 0.02 && t < 48.1 ? <group position={[0, 9.9, -10.2]} scale={[aK, aK, 1]}><Sign p={[0, 0, 0]} s={[10.4, 0.9]} text="— APPLE, ON THE COUNTERSUIT" bg="#101828" fg="#ffd36a" size={84} frame="#c9a227" /></group> : null}
     {oK > 0.02 ? <group position={[0, 10.6, -10.3]} scale={[oK, oK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#0d2f47" frame="#38b6d9" lines={[{ t: "THE COURT HAS ALREADY ORDERED:", s: 54, c: "#8ae8ff" }, { t: "OPENAI — STOP USING", s: 68, c: "#f5f7fa" }, { t: "APPLE'S CONFIDENTIAL INFORMATION", s: 50, c: "#ffd36a" }]} /></group> : null}
     {stK > 0.02 ? <group position={[4.1, 6.2, -9.2]} scale={[stK, stK, 1]}><Stamp p={[0, 0, 0]} w={7.2} text="COURT ORDER" color="#38b6d9" /></group> : null}
