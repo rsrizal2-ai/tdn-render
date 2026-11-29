@@ -116,12 +116,12 @@ const RsiGauge: React.FC<{ p: V3; w: number }> = ({ p, w }) => (
     const nx = bx + bw * 0.28;
     c.fillStyle = "#ffd36a"; c.beginPath(); c.moveTo(nx, by - 34); c.lineTo(nx - 22, by - 78); c.lineTo(nx + 22, by - 78); c.closePath(); c.fill();
     c.fillStyle = "#ffd36a"; c.fillRect(nx - 5, by - 6, 10, bh + 12);
-    c.fillStyle = "#ff9a8a"; c.font = "900 44px Inter, Arial"; c.textAlign = "center";
+    c.fillStyle = "#ff9a8a"; c.font = "900 36px Inter, Arial"; c.textAlign = "center";
     c.fillText("OVERSOLD", bx + bw * 0.15, by + bh + 52);
-    c.fillStyle = "#8ae8ff"; c.fillText("30", bx + bw * 0.3, by + bh + 52);
+    c.fillStyle = "#8ae8ff"; c.font = "900 44px Inter, Arial";
+    c.fillText("30", bx + bw * 0.32, by + bh + 52);
     c.fillStyle = "#8affc1"; c.fillText("70", bx + bw * 0.7, by + bh + 52);
-    c.fillStyle = "#5a7292"; c.textAlign = "left"; c.fillText("0", bx, by + bh + 52);
-    c.textAlign = "right"; c.fillText("100", bx + bw, by + bh + 52);
+    c.fillStyle = "#5a7292"; c.textAlign = "right"; c.fillText("100", bx + bw, by + bh + 52);
     c.fillStyle = "#ffd36a"; c.textAlign = "center"; c.font = "900 92px Inter, Arial";
     c.fillText("RSI 28", W / 2, 440);
     c.fillStyle = "#ff9a8a"; c.font = "900 44px Inter, Arial";
@@ -322,7 +322,7 @@ const S5 = ({ t }: Ctx) => {
     <Floor kind="tile" a="#241a12" b="#1b140c" unit={2.4} w={60} d={52} />
     <Box p={[0, 6.4, -12.5]} s={[30, 12.8, 0.4]} color="#2e2114" line={0} />
     {cK > 0.02 ? <group position={[-4.3, 10.0, -10.6]} scale={[cK, cK, 1]}><CalBoard p={[0, 0, 0]} w={5.6} top="NOVEMBER" day="2018" label="THE BEAR MARKET" col="#8a5a32" /></group> : null}
-    {bK > 0.02 ? <group position={[2.4, 11.0, -10.6]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={10.6} bg="#160d18" frame="#e5233a" lines={[{ t: "KEPT FALLING AFTER DAY 19", s: 54, c: "#8ae8ff" }, { t: "LOW ON DAY 27 · -12%", s: 62, c: "#ff9a8a" }]} /></group> : null}
+    {bK > 0.02 ? <group position={[3.4, 10.6, -10.6]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={9.0} bg="#160d18" frame="#e5233a" lines={[{ t: "KEPT FALLING AFTER DAY 19", s: 48, c: "#8ae8ff" }, { t: "LOW ON DAY 27 · -12%", s: 56, c: "#ff9a8a" }]} /></group> : null}
     <Bull p={[-4.5, 0, -3.4]} t={t} pose="down" s={0.8} />
     <Plant p={[6.6, 0, -4.5]} />
   </>);
@@ -390,9 +390,9 @@ export const MarketWireV8: React.FC = () => {
       <Grade t={t} shaft={false} tint={t < 9.55 ? "rgba(255,150,60,.06)" : t < 16.46 ? "rgba(120,190,255,.06)" : t < 20.07 ? "rgba(255,80,60,.07)" : t < 28.97 ? "rgba(150,90,255,.06)" : t < 36.29 ? "rgba(255,200,110,.06)" : t < 42.45 ? "rgba(80,255,150,.05)" : "rgba(255,200,110,.06)"} />
       {/* S1 chip: data basis */}
       {t > 0.4 && t < 2.3 ? (
-        <div style={{ position: "absolute", left: 0, right: 0, top: 150, textAlign: "center" }}>
-          <span style={{ display: "inline-block", background: "rgba(10,16,30,.88)", color: "#ffd36a", fontFamily: "Inter, Arial", fontWeight: 900, fontSize: 46, padding: "16px 30px", borderRadius: 18 }}>
-            DATA: 28 NOV 2026 · BRAVE NEW COIN
+        <div style={{ position: "absolute", left: 0, right: 0, top: 260, textAlign: "center" }}>
+          <span style={{ display: "inline-block", background: "rgba(10,16,30,.88)", color: "#ffd36a", fontFamily: "Inter, Arial", fontWeight: 900, fontSize: 38, padding: "16px 30px", borderRadius: 18 }}>
+            28 NOV 2026 · BRAVE NEW COIN
           </span>
         </div>
       ) : null}
