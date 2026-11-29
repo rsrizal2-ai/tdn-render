@@ -27,3 +27,8 @@ Composition: TdnV24, 1779 frames. CUTS = [0, 2.93, 10.97, 24.18, 31.13, 40.37, 4
 Title: "AI Voice-Clone Scam, 47 Months"
 Kit: ~/workspace/the-daily-toon-news/twenty-fourth-video/
 Production only — the 17:00 session releases.
+Stills QA: 4 rounds (46294969267, 46295819355, 46296223475, 46305264917).
+Final render: run 46305692570 SUCCESS — 1080x1920, 30 fps, 1779 frames,
+59.35 s, 23.3 MB, -15.48 LUFS / -4.81 dBTP, ffprobe-verified; hook/mid/closing
+frames checked. (First render 46296394291 also succeeded, superseded by
+QA round 4 fixes.)
