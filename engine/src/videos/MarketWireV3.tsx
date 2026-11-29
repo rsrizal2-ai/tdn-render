@@ -228,17 +228,18 @@ const S2 = ({ t }: Ctx) => {
   const cK = seg(t, 3.7, 4.25, Easing.out(Easing.back(1.7)));
   const bK = seg(t, 4.6, 5.15, Easing.out(Easing.back(1.7)));
   const tK = seg(t, 7.08, 7.6, Easing.out(Easing.back(1.7)));
-  /* a small stack of ether coins on the floor, right */
-  const stack = (i: number) => <EthCoin key={i} p={[5.6 + (i % 2) * 0.35, 0.62 + Math.floor(i / 2) * 0.34, -6.4]} s={1.05} />;
+  /* a small pyramid of ether coins on the floor, right */
+  const stackPos: [number, number][] = [[4.9, 0.58], [6.0, 0.58], [7.1, 0.58], [5.45, 1.52], [6.55, 1.52]];
+  const stack = (i: number) => <EthCoin key={i} p={[stackPos[i][0], stackPos[i][1], -6.2]} s={1.0} />;
   return (<>
     <Cam t={t} keys={K2} />
     <Lights warm="#ffe9c4" />
     <Floor kind="tile" a="#2e2113" b="#241a0f" unit={2.4} w={60} d={52} />
     <Box p={[0, 6.4, -12.5]} s={[30, 12.8, 0.4]} color="#3a2a16" line={0} />
-    {cK > 0.02 ? <group position={[-4.35, 10.6, -10.6]} scale={[cK, cK, 1]}><CalBoard p={[0, 0, 0]} w={5.4} top="THE YEAR" day="2015" label="THE ICO" col="#c9a227" /></group> : null}
-    {bK > 0.02 ? <group position={[1.35, 10.6, -10.7]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={10.6} lines={[{ t: "ETHEREUM ICO", s: 62, c: "#8ae8ff" }, { t: "100,000 ETH", s: 88, c: "#ffd36a" }]} bg="#1d1608" frame="#c9a227" /></group> : null}
+    {cK > 0.02 ? <group position={[-5.0, 8.8, -10.6]} scale={[cK, cK, 1]}><CalBoard p={[0, 0, 0]} w={4.2} top="THE YEAR" day="2015" label="THE ICO" col="#c9a227" /></group> : null}
+    {bK > 0.02 ? <group position={[2.05, 11.35, -10.7]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={9.7} lines={[{ t: "ETHEREUM ICO", s: 62, c: "#8ae8ff" }, { t: "100,000 ETH", s: 88, c: "#ffd36a" }]} bg="#1d1608" frame="#c9a227" /></group> : null}
     {tK > 0.02 ? <group position={[0.6, 5.9, -10.5]} scale={[tK, tK, 1]}><Tile p={[0, 0, 0]} label="THE PRICE" value="$31,000" pct="31¢ A COIN" up /></group> : null}
-    {[0, 1, 2, 3, 4, 5].map(stack)}
+    {[0, 1, 2, 3, 4].map(stack)}
     <Glow p={[0.6, 8, -11]} r={7} color="#ffb84a" o={0.14} />
     <Bull p={[-4.5, 0, -3.4]} t={t} pose="thumb" s={0.8} />
   </>);
@@ -349,7 +350,7 @@ const S6 = ({ t }: Ctx) => {
   /* ether coins stream left, INTO the vault door */
   const enter = (i: number) => {
     const ph = ((t * 1.4 + i * 1.6) % 7);
-    return <EthCoin key={i} p={[7.5 - ph * 1.85, 3.2 + Math.sin(ph * 1.6) * 0.25, -8.2]} s={0.85} />;
+    return <EthCoin key={i} p={[7.5 - ph * 1.85, 2.3 + Math.sin(ph * 1.6) * 0.25, -8.2]} s={0.85} />;
   };
   return (<>
     <Cam t={t} keys={K6} />
@@ -364,8 +365,8 @@ const S6 = ({ t }: Ctx) => {
     <group position={[-5.9, 7.85, -10.9]}><Sign p={[0, 0, 0]} s={[2.6, 0.72]} text="VAULT" bg="#0d2f1a" fg="#8affc1" size={92} frame="#2fd46a" /></group>
     <Glow p={[-5.9, 3.4, -10.6]} r={3.2} color="#2fd46a" o={0.3} />
     {[0, 1, 2, 3, 4].map(enter)}
-    {sK > 0.02 ? <group position={[0.4, 13.5, -10.9]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[12.0, 0.9]} text="OTHERS KEEP STACKING" bg="#0d2f1a" fg="#8affc1" size={88} frame="#2fd46a" /></group> : null}
-    {bK > 0.02 ? <group position={[0.6, 10.35, -10.7]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.6} lines={[{ t: "TRACKED WHALES — NOVEMBER", s: 54, c: "#8ae8ff" }, { t: "$483M NET OFF EXCHANGES", s: 72, c: "#8affc1" }]} bg="#0d2018" frame="#2fd46a" /></group> : null}
+    {sK > 0.02 ? <group position={[0.2, 13.5, -10.9]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[11.0, 0.9]} text="OTHERS KEEP STACKING" bg="#0d2f1a" fg="#8affc1" size={88} frame="#2fd46a" /></group> : null}
+    {bK > 0.02 ? <group position={[0.3, 10.35, -10.7]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={10.6} lines={[{ t: "TRACKED WHALES — NOVEMBER", s: 54, c: "#8ae8ff" }, { t: "$483M NET OFF EXCHANGES", s: 70, c: "#8affc1" }]} bg="#0d2018" frame="#2fd46a" /></group> : null}
     <group position={[5.9, 2.2, -8.6]}><Arrow3D p={[0, 0, 0]} L={2.4} color="#2fd46a" rot={[0, 0, 2.25]} /></group>
     <Bull p={[4.6, 0, -3.3]} t={t} pose="thumb" s={0.8} />
   </>);
