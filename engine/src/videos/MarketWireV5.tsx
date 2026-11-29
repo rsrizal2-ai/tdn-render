@@ -245,7 +245,7 @@ const S2 = ({ t }: Ctx) => {
     {tK > 0.02 ? <group position={[-4.75, 11.6, -10.6]} scale={[tK, tK, 1]}><Tile p={[0, 0, 0]} label="NOVEMBER" value="$59,300" pct="-23%" up={false} /></group> : null}
     {pK > 0.02 ? <group position={[4.55, 11.35, -10.6]} scale={[pK, pK, 1]}><Tile p={[0, 0, 0]} label="FROM THE PEAK" value="$126K" pct="-53%" up={false} /></group> : null}
     <Glow p={[0, 8, -11]} r={7} color="#ff4a3c" o={0.12} />
-    <Bull p={[4.45, 0, -3.4]} t={t} pose="down" headTilt={headShake} s={0.78} />
+    <Bull p={[4.15, 0, -3.4]} t={t} pose="down" headTilt={headShake} s={0.78} />
   </>);
 };
 
@@ -303,7 +303,7 @@ const S4 = ({ t }: Ctx) => {
     {Array.from({ length: 16 }, (_, i) => rain(i))}
     {gK > 0.02 ? <group position={[0, 6.6, -12.2]} scale={[gK, gK, 1]}><FearGauge p={[0, 0, 0]} w={13.2} /></group> : null}
     <Glow p={[0, 8, -11]} r={7} color="#b04aff" o={0.13} />
-    <Bull p={[4.45, 0, -3.4]} t={t} pose="down" s={0.78} />
+    <Bull p={[4.15, 0, -3.4]} t={t} pose="down" s={0.78} />
   </>);
 };
 
@@ -315,10 +315,11 @@ const K5: Key[] = [
 const S5 = ({ t }: Ctx) => {
   const bK = seg(t, 37.2, 37.75, Easing.out(Easing.back(1.7)));
   const sK = seg(t, 40.5, 41.05, Easing.out(Easing.back(1.7)));
-  /* bitcoin coins sink slowly in front of the back wall, underwater */
+  /* bitcoin coins sink slowly at the sides, clear of the board and the sign */
   const sink = (i: number) => {
-    const y = 11.5 - ((t * 0.85 + i * 2.6) % 9.5);
-    return <BtcCoin key={i} p={[-4.5 + rnd(i * 5.1) * 9, y, -9.4]} s={0.7} />;
+    const y = 10.5 - ((t * 0.85 + i * 2.6) % 9.5);
+    const xs = [-7.3, 7.3, 6.9];
+    return <BtcCoin key={i} p={[xs[i], y, -9.4]} s={0.7} />;
   };
   return (<>
     <Cam t={t} keys={K5} impacts={[[37.3, 0.09]]} />
