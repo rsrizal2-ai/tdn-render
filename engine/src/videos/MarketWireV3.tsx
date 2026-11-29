@@ -274,7 +274,7 @@ const S3 = ({ t }: Ctx) => {
     {[0, 1, 2, 3, 4].map(flee)}
     {bK > 0.02 ? <group position={[0, 10.6, -10.7]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.8} lines={[{ t: "THE FINAL SALE — NOV 26", s: 58, c: "#8ae8ff" }, { t: "45,000 ETH · $75.35M", s: 84, c: "#ff9a8a" }]} bg="#160d18" frame="#e5233a" /></group> : null}
     {sK > 0.02 ? <group position={[-1.5, 13.45, -10.9]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[11.4, 0.9]} text="SOLD EVERYTHING" bg="#2a0f14" fg="#ff9a8a" size={92} frame="#e5233a" /></group> : null}
-    {aK > 0.02 ? <group position={[-4.85, 6.3, -10.6]} scale={[aK, aK, 1]}><Tile p={[0, 0, 0]} label="AVG PRICE" value="$1,674" pct="PER COIN" up={false} dim /></group> : null}
+    {aK > 0.02 ? <group position={[-4.85, 6.3, -10.6]} scale={[aK, aK, 1]}><Tile p={[0, 0, 0]} label="AVG PRICE" value="$1,674" pct="EACH" up={false} dim /></group> : null}
     {tK > 0.02 ? <group position={[2.35, 6.35, -10.6]} scale={[tK, tK, 1]}><Board p={[0, 0, 0]} w={9.6} lines={[{ t: "TOTAL TAKE", s: 56, c: "#8ae8ff" }, { t: "$87.2M · 2,800x", s: 78, c: "#ffd36a" }]} bg="#1d1608" frame="#c9a227" /></group> : null}
     <Bull p={[-4.4, 0, -3.5]} t={t} pose="point" s={0.78} />
   </>);
