@@ -232,8 +232,9 @@ const S4 = ({ t, f }: Ctx) => {
     <Person p={[4.6, 0, -5.4]} h={3.85} look={teamB} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.5 }} />
     <Sign p={[-4.6, 5.8, -7.4]} s={[4.4, 0.72]} text="MEMECOIN TEAM" bg="#101828" fg="#ffd36a" size={84} frame="#c9a227" />
     <Phone p={[0, 2.8, -5.2]} s={1.5} />
-    <Ring p={[0, 2.8, -5.0]} r={0.8 + ring * 3.0} color="#2fd46a" />
-    <Ring p={[0, 2.8, -4.9]} r={0.5 + ring * 2.0} color="#8affc1" />
+    {/* rings hug the phone (max radius 1.9) so they never reach the stamp above */}
+    <Ring p={[0, 2.8, -5.0]} r={0.8 + ring * 1.1} color="#2fd46a" />
+    <Ring p={[0, 2.8, -4.9]} r={0.5 + ring * 0.9} color="#8affc1" />
     <Glow p={[0, 2.8, -4.6]} r={2.8} color="#2fd46a" o={0.3} />
     <Plant p={[-9.2, 0, -3.6]} />
     {bK > 0.02 ? <group position={[0, 13.4, -10.4]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={11.4} bg="#2a0f14" frame="#e5233a" lines={[{ t: "THE CLINCHER", s: 84, c: "#ff9a8a" }]} /></group> : null}
@@ -334,8 +335,12 @@ const S7 = ({ t, f }: Ctx) => {
     {/* the real N3on and his AI double, side by side */}
     <Person p={[-3.2, 0, -5.6]} h={3.95} look={n3on} f={f} pose={{ mood: "deadpan", arms: "down", lookX: 0.4 }} />
     <Person p={[3.2, 0, -5.6]} h={3.95} look={n3onAI} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.4 }} />
-    <Sign p={[-3.2, 5.9, -7.6]} s={[3.6, 0.72]} text="THE REAL N3ON" bg="#0d2f1a" fg="#8affc1" size={84} frame="#2f8f6e" />
-    <Sign p={[3.2, 5.9, -7.6]} s={[3.6, 0.72]} text="AI N3ON" bg="#101828" fg="#8ae8ff" size={84} frame="#38b6d9" />
+    {/* name tags label the two figures only until the warning board arrives,
+        so they never sit on top of it */}
+    {t < 56.4 ? <>
+      <Sign p={[-3.2, 5.9, -7.6]} s={[3.6, 0.72]} text="THE REAL N3ON" bg="#0d2f1a" fg="#8affc1" size={84} frame="#2f8f6e" />
+      <Sign p={[3.2, 5.9, -7.6]} s={[3.6, 0.72]} text="AI N3ON" bg="#101828" fg="#8ae8ff" size={84} frame="#38b6d9" />
+    </> : null}
     <Glow p={[3.2, 3.4, -5.0]} r={2.2} color="#38b6d9" o={0.25} />
     <Plant p={[-9.2, 0, -3.6]} />
     <Plant p={[9.2, 0, -3.6]} />
