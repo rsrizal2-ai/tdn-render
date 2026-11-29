@@ -1,0 +1,26 @@
+{
+ "composition": "MarketWireV5",
+ "durationInFrames": 1614,
+ "fps": 30,
+ "height": 1280,
+ "job": "market-wire-v5",
+ "output": "market-wire-05-bitcoin-worst-month.mp4",
+ "render": {
+  "concurrency": 3,
+  "gl": "swangle",
+  "scale": 1.5
+ },
+ "stills": {
+  "frames": [
+   45,
+   300,
+   700,
+   1000,
+   1180,
+   1600
+  ],
+  "scale": 0.4
+ },
+ "video": "The Market Wire #5 \u2014 Bitcoin's Worst Month Since 2022 (November 2026 price fall, ETF flows, Fear & Greed 10, 11.1M BTC at a loss)",
+ "width": 720
+}
