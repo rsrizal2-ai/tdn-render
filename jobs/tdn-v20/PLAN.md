@@ -25,7 +25,8 @@ opposite sides, board TWO PRESIDENTS / ONE ROOM (0.3), stamp ONE ULTIMATUM
 (14.05) -> SECURITY GUARANTEES / US + EUROPE — JOINTLY (21.6) -> THE LAND? /
 PUTIN + ZELENSKYY DECIDE (28.8); Friday call screen with FRANCE (17.62) /
 GERMANY (18.24) / UKRAINE (18.81) flag tiles; sign LAND: NOT NEGOTIATED HERE
-(27.5); DOM chip 20.5–26 s "PER MACRON · AFTER FRIDAY'S CALL" / S4 the threat —
+(27.5); the guarantees phase carries a third board line "— MACRON, AFTER THE
+CALL" as its attribution / S4 the threat —
 lectern + press cams, board IF RUSSIA SAYS NO… (34.8), quote board "VERY SEVERE
 CONSEQUENCES" (38.55), sign — TRUMP'S WARNING (39.2) / S5 not in the room —
 summit table, EMPTY gold chair under Ukraine's flag, board UKRAINE: NOT IN THE

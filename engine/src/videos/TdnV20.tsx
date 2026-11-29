@@ -278,7 +278,7 @@ const S3 = ({ t, f }: Ctx) => {
       lines={t < 21.6
         ? [{ t: "THE GOAL:", s: 62, c: "#8affc1" }, { t: "A CEASEFIRE", s: 92, c: "#f5f7fa" }]
         : t < 28.8
-          ? [{ t: "SECURITY GUARANTEES", s: 68, c: "#ffd36a" }, { t: "US + EUROPE — JOINTLY", s: 62, c: "#f5f7fa" }]
+          ? [{ t: "SECURITY GUARANTEES", s: 66, c: "#ffd36a" }, { t: "US + EUROPE — JOINTLY", s: 60, c: "#f5f7fa" }, { t: "— MACRON, AFTER THE CALL", s: 42, c: "#8ae8ff" }]
           : [{ t: "THE LAND?", s: 62, c: "#8ae8ff" }, { t: "PUTIN + ZELENSKYY DECIDE", s: 58, c: "#f5f7fa" }]} /></group> : null}
     {lK > 0.02 ? <group position={[-2.6, 6.9, -6.2]} scale={[lK, lK, 1]}><Sign p={[0, 0, 0]} s={[9.6, 0.95]} text="LAND: NOT NEGOTIATED HERE" bg="#2a0f14" fg="#ff9a8a" size={88} frame="#e5233a" /></group> : null}
   </>);
@@ -298,8 +298,8 @@ const S4 = ({ t, f }: Ctx) => {
     <Lights warm="#ffd9c4" />
     <Floor kind="tile" a="#2b1d24" b="#21161c" unit={2.6} w={58} d={48} />
     <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#3d2430" line={0} />
-    <Flag p={[-7.8, 0, -9.8]} kind="us" s={1.2} />
-    <Flag p={[7.8, 0, -9.8]} kind="us" s={1.2} />
+    <Flag p={[-7.2, 0, -9.8]} kind="us" s={1.2} />
+    <Flag p={[7.2, 0, -9.8]} kind="us" s={1.2} />
     {/* Trump at the lectern, finger up */}
     <Lectern p={[0, 0, -5.8]} h={1.7} color="#2a2438" label="US" />
     <Person p={[0, 0, -6.9]} h={3.95} look={trump} f={f} pose={{ mood: "angry", arms: "point", armK: 0.9, armR: [0.7, 1.0], lookX: 0 }} />
@@ -350,7 +350,7 @@ const S5 = ({ t, f }: Ctx) => {
     {rK > 0.02 ? <group position={[-1.6, 13.1, -10.4]} scale={[rK, rK, 1]}><Board p={[0, 0, 0]} w={11.2} lines={[{ t: "UKRAINE:", s: 66, c: "#8ae8ff" }, { t: "NOT IN THE ROOM", s: 76, c: "#ffd36a" }]} /></group> : null}
     {bK > 0.02 ? <group position={[-4.2, 8.3, -4.4]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={7.6} bg="#0d2f1a" frame="#2fd46a" lines={[{ t: "“BLUFFING”", s: 84, c: "#8affc1" }, { t: "— ZELENSKYY", s: 54, c: "#f5f7fa" }]} /></group> : null}
     {sK > 0.02 ? <group position={[2.8, 10.6, -10]} scale={[sK, sK, 1]}><Board p={[0, 0, 0]} w={9.6} bg="#0d2f1a" frame="#2fd46a" lines={[{ t: "HE DEMANDS A SEAT", s: 62, c: "#8affc1" }, { t: "AT THE TABLE", s: 62, c: "#f5f7fa" }]} /></group> : null}
-    {wK > 0.02 ? <group position={[4.4, 13.2, -10.6]} scale={[wK, wK, 1]}><Board p={[0, 0, 0]} w={11.6} bg="#2a0f14" frame="#e5233a" lines={[{ t: "A MASSIVE STRIKE ON", s: 64, c: "#ff9a8a" }, { t: "THE POWER GRID — PREPARING", s: 52, c: "#f5f7fa" }]} /></group> : null}
+    {wK > 0.02 ? <group position={[2.4, 13.4, -10.6]} scale={[wK, wK, 1]}><Board p={[0, 0, 0]} w={11.2} bg="#2a0f14" frame="#e5233a" lines={[{ t: "A MASSIVE STRIKE ON", s: 64, c: "#ff9a8a" }, { t: "THE POWER GRID — PREPARING", s: 52, c: "#f5f7fa" }]} /></group> : null}
   </>);
 };
 
@@ -393,8 +393,8 @@ const S6 = ({ t, f }: Ctx) => {
     <Person p={[-6.6, 0, -5.6]} h={3.85} look={putin} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.85, armR: [0.9, 0.8], lookX: 0.55 }} />
     <Plant p={[8.9, 0, -4.2]} />
     {dK > 0.02 ? <group position={[0, 14.6, -10.6]} scale={[dK, dK, 1]}><Board p={[0, 0, 0]} w={11.8} lines={[{ t: "MOSCOW'S DEMANDS:", s: 70, c: "#ff9a8a" }, { t: "UNCHANGED", s: 84, c: "#f5f7fa" }]} /></group> : null}
-    {lK > 0.02 ? <group position={[-2.8, 11.3, -10.2]} scale={[lK, lK, 1]}><Sign p={[0, 0, 0]} s={[10.4, 0.95]} text="ALL THE LAND IT PARTLY HOLDS" bg="#101828" fg="#ffd36a" size={82} frame="#c9a227" /></group> : null}
-    {nK > 0.02 ? <group position={[3.4, 4.6, -7.6]} scale={[nK, nK, 1]}><Stamp p={[0, 0, 0]} w={7.8} text="NO NATO — EVER" /></group> : null}
+    {lK > 0.02 ? <group position={[-2.6, 3.55, -9.5]} scale={[lK, lK, 1]}><Sign p={[0, 0, 0]} s={[10.4, 0.95]} text="ALL THE LAND IT PARTLY HOLDS" bg="#101828" fg="#ffd36a" size={82} frame="#c9a227" /></group> : null}
+    {nK > 0.02 ? <group position={[4.3, 5.2, -7.6]} scale={[nK, nK, 1]}><Stamp p={[0, 0, 0]} w={7.8} text="NO NATO — EVER" /></group> : null}
   </>);
 };
 
@@ -426,10 +426,10 @@ const S7 = ({ t, f }: Ctx) => {
       <Chair p={[0, 0, 0]} color="#8a6a1d" />
       <Flag p={[0.4, 0, -0.9]} kind="ua" s={0.72} />
     </group>
-    {bK > 0.02 ? <group position={[0, 13.2, -10.5]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.0} bg="#0d2f47" frame="#38b6d9" lines={[{ t: "AFTER THE TALKS:", s: 60, c: "#8ae8ff" }, { t: "TRUMP BRIEFS UKRAINE + ALLIES", s: 52, c: "#f5f7fa" }]} /></group> : null}
-    {chK > 0.5 ? <group position={[5.4, 8.9, -8.6]} scale={[seg(t, 60.95, 61.45, Easing.out(Easing.back(1.7))), seg(t, 60.95, 61.45, Easing.out(Easing.back(1.7))), 1]}><Sign p={[0, 0, 0]} s={[9.2, 0.9]} text="A THREE-WAY TABLE NEXT?" bg="#0d2f1a" fg="#8affc1" size={88} frame="#2fd46a" /></group> : null}
-    {qK > 0.02 ? <group position={[0, 11.3, -10.6]} scale={[qK, qK, 1]}><Sign p={[0, 0, 0]} s={[13.0, 1.0]} text="CEASEFIRE — OR CONSEQUENCES?" bg="#101828" fg="#ffd36a" size={74} frame="#c9a227" /></group> : null}
-    {brandK > 0.02 ? <group position={[0, 8.9, -10.4]} scale={[brandK, brandK, 1]}><Sign p={[0, 0, 0]} s={[8.6, 0.95]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={100} frame="#7a4a8c" /></group> : null}
+    {bK > 0.02 ? <group position={[0, 14.3, -10.5]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.0} bg="#0d2f47" frame="#38b6d9" lines={[{ t: "AFTER THE TALKS:", s: 60, c: "#8ae8ff" }, { t: "TRUMP BRIEFS UKRAINE + ALLIES", s: 52, c: "#f5f7fa" }]} /></group> : null}
+    {chK > 0.5 ? <group position={[4.2, 8.9, -8.6]} scale={[seg(t, 60.95, 61.45, Easing.out(Easing.back(1.7))), seg(t, 60.95, 61.45, Easing.out(Easing.back(1.7))), 1]}><Sign p={[0, 0, 0]} s={[8.2, 0.9]} text="A THREE-WAY TABLE NEXT?" bg="#0d2f1a" fg="#8affc1" size={88} frame="#2fd46a" /></group> : null}
+    {qK > 0.02 ? <group position={[0, 11.2, -9.9]} scale={[qK, qK, 1]}><Sign p={[0, 0, 0]} s={[13.0, 1.0]} text="CEASEFIRE — OR CONSEQUENCES?" bg="#101828" fg="#ffd36a" size={74} frame="#c9a227" /></group> : null}
+    {brandK > 0.02 ? <group position={[0, 8.9, -9.9]} scale={[brandK, brandK, 1]}><Sign p={[0, 0, 0]} s={[8.6, 0.95]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={100} frame="#7a4a8c" /></group> : null}
   </>);
 };
 
@@ -447,14 +447,6 @@ export const TdnV20: React.FC = () => {
       <Scene start={CUTS[5]} end={CUTS[6]} bg="#0a1220">{(c) => <S6 {...c} />}</Scene>
       <Scene start={CUTS[6]} end={CUTS[7]} bg="#0c1626" trans="whip">{(c) => <S7 {...c} />}</Scene>
       <Grade t={t} shaft={false} tint={t < 4.50 ? "rgba(120,190,255,.06)" : t < 13.37 ? "rgba(150,170,220,.05)" : t < 32.95 ? "rgba(255,200,110,.06)" : t < 40.47 ? "rgba(255,90,80,.07)" : t < 51.42 ? "rgba(120,190,255,.06)" : t < 58.27 ? "rgba(255,120,100,.05)" : "rgba(120,190,255,.06)"} />
-      {/* S3 attribution chip: the ceasefire goal + guarantees are Macron's account */}
-      {t > 20.5 && t < 26 ? (
-        <div style={{ position: "absolute", left: 0, right: 0, top: 190, textAlign: "center" }}>
-          <span style={{ display: "inline-block", background: "rgba(10,16,30,.88)", color: "#ffd36a", fontFamily: "Inter, Arial", fontWeight: 900, fontSize: 50, padding: "16px 30px", borderRadius: 18 }}>
-            PER MACRON · AFTER FRIDAY'S CALL
-          </span>
-        </div>
-      ) : null}
       <Captions />
     </AbsoluteFill>
   );
