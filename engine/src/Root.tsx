@@ -38,6 +38,7 @@ import { MarketWireV7 } from "./videos/MarketWireV7";
 import { BedahV2P1, BedahV2P2, BedahV2P3, BedahV2P4 } from "./videos/BedahV2";
 import { BedahQP1, BedahQP2, BedahQP3, BedahQP4 } from "./videos/BedahQ";
 import { BedahCZP1, BedahCZP2, BedahCZP3, BedahCZP4 } from "./videos/BedahCZ";
+import { BedahNTP1, BedahNTP2, BedahNTP3, BedahNTP4 } from "./videos/BedahNT";
 // DURATION: set durationInFrames = ceil(voiceover_seconds * 30). Use --props or edit per video.
 export const Root: React.FC = () => <>
   <Composition id="Main" component={Main} width={720} height={1280} fps={30} durationInFrames={60} />
@@ -86,4 +87,8 @@ export const Root: React.FC = () => <>
   <Composition id="BedahCZP2" component={BedahCZP2} width={1280} height={720} fps={30} durationInFrames={4400} />
   <Composition id="BedahCZP3" component={BedahCZP3} width={1280} height={720} fps={30} durationInFrames={4565} />
   <Composition id="BedahCZP4" component={BedahCZP4} width={1280} height={720} fps={30} durationInFrames={3650} />
+  <Composition id="BedahNTP1" component={BedahNTP1} width={1280} height={720} fps={30} durationInFrames={4357} />
+  <Composition id="BedahNTP2" component={BedahNTP2} width={1280} height={720} fps={30} durationInFrames={4208} />
+  <Composition id="BedahNTP3" component={BedahNTP3} width={1280} height={720} fps={30} durationInFrames={3992} />
+  <Composition id="BedahNTP4" component={BedahNTP4} width={1280} height={720} fps={30} durationInFrames={5546} />
 </>;
