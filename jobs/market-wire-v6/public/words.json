@@ -1,0 +1,797 @@
+[
+ {
+  "word": "While",
+  "start": 0.0,
+  "end": 0.19
+ },
+ {
+  "word": "crypto",
+  "start": 0.19,
+  "end": 0.6
+ },
+ {
+  "word": "bled",
+  "start": 0.6,
+  "end": 1.28
+ },
+ {
+  "word": "real",
+  "start": 1.28,
+  "end": 1.59
+ },
+ {
+  "word": "gold",
+  "start": 1.59,
+  "end": 1.9
+ },
+ {
+  "word": "rushed",
+  "start": 1.9,
+  "end": 2.24
+ },
+ {
+  "word": "in",
+  "start": 2.24,
+  "end": 2.63
+ },
+ {
+  "word": "On",
+  "start": 2.63,
+  "end": 2.78
+ },
+ {
+  "word": "Friday",
+  "start": 2.78,
+  "end": 3.31
+ },
+ {
+  "word": "gold",
+  "start": 3.44,
+  "end": 3.72
+ },
+ {
+  "word": "jumped",
+  "start": 3.72,
+  "end": 4.0
+ },
+ {
+  "word": "three",
+  "start": 4.0,
+  "end": 4.32
+ },
+ {
+  "word": "point",
+  "start": 4.32,
+  "end": 4.61
+ },
+ {
+  "word": "seven",
+  "start": 4.61,
+  "end": 4.89
+ },
+ {
+  "word": "five",
+  "start": 4.89,
+  "end": 5.14
+ },
+ {
+  "word": "percent",
+  "start": 5.14,
+  "end": 5.73
+ },
+ {
+  "word": "to",
+  "start": 5.73,
+  "end": 5.83
+ },
+ {
+  "word": "three",
+  "start": 5.83,
+  "end": 6.16
+ },
+ {
+  "word": "thousand",
+  "start": 6.16,
+  "end": 6.58
+ },
+ {
+  "word": "six",
+  "start": 6.58,
+  "end": 6.87
+ },
+ {
+  "word": "hundred",
+  "start": 6.87,
+  "end": 7.14
+ },
+ {
+  "word": "sixty-eight",
+  "start": 7.14,
+  "end": 7.65
+ },
+ {
+  "word": "dollars",
+  "start": 7.65,
+  "end": 8.0
+ },
+ {
+  "word": "an",
+  "start": 8.0,
+  "end": 8.07
+ },
+ {
+  "word": "ounce",
+  "start": 8.07,
+  "end": 8.45
+ },
+ {
+  "word": "Silver",
+  "start": 8.66,
+  "end": 9.01
+ },
+ {
+  "word": "did",
+  "start": 9.01,
+  "end": 9.16
+ },
+ {
+  "word": "even",
+  "start": 9.16,
+  "end": 9.38
+ },
+ {
+  "word": "better",
+  "start": 9.38,
+  "end": 9.86
+ },
+ {
+  "word": "surging",
+  "start": 9.86,
+  "end": 10.26
+ },
+ {
+  "word": "nine",
+  "start": 10.26,
+  "end": 10.53
+ },
+ {
+  "word": "point",
+  "start": 10.53,
+  "end": 10.78
+ },
+ {
+  "word": "one",
+  "start": 10.78,
+  "end": 11.01
+ },
+ {
+  "word": "percent",
+  "start": 11.01,
+  "end": 11.5
+ },
+ {
+  "word": "to",
+  "start": 11.5,
+  "end": 11.61
+ },
+ {
+  "word": "forty-three",
+  "start": 11.61,
+  "end": 12.2
+ },
+ {
+  "word": "dollars",
+  "start": 12.2,
+  "end": 12.57
+ },
+ {
+  "word": "seventy",
+  "start": 12.57,
+  "end": 12.9
+ },
+ {
+  "word": "cents",
+  "start": 12.9,
+  "end": 13.35
+ },
+ {
+  "word": "Stocks",
+  "start": 13.61,
+  "end": 13.97
+ },
+ {
+  "word": "rallied",
+  "start": 13.97,
+  "end": 14.3
+ },
+ {
+  "word": "too",
+  "start": 14.3,
+  "end": 14.76
+ },
+ {
+  "word": "up",
+  "start": 14.76,
+  "end": 14.94
+ },
+ {
+  "word": "one",
+  "start": 14.94,
+  "end": 15.21
+ },
+ {
+  "word": "point",
+  "start": 15.21,
+  "end": 15.48
+ },
+ {
+  "word": "six",
+  "start": 15.48,
+  "end": 15.73
+ },
+ {
+  "word": "percent",
+  "start": 15.73,
+  "end": 16.3
+ },
+ {
+  "word": "but",
+  "start": 16.3,
+  "end": 16.49
+ },
+ {
+  "word": "the",
+  "start": 16.49,
+  "end": 16.55
+ },
+ {
+  "word": "metals",
+  "start": 16.55,
+  "end": 16.93
+ },
+ {
+  "word": "stole",
+  "start": 16.93,
+  "end": 17.22
+ },
+ {
+  "word": "the",
+  "start": 17.22,
+  "end": 17.3
+ },
+ {
+  "word": "day",
+  "start": 17.3,
+  "end": 17.69
+ },
+ {
+  "word": "The",
+  "start": 17.87,
+  "end": 17.95
+ },
+ {
+  "word": "money",
+  "start": 17.95,
+  "end": 18.21
+ },
+ {
+  "word": "was",
+  "start": 18.21,
+  "end": 18.37
+ },
+ {
+  "word": "running",
+  "start": 18.37,
+  "end": 18.67
+ },
+ {
+  "word": "from",
+  "start": 18.67,
+  "end": 18.82
+ },
+ {
+  "word": "something",
+  "start": 18.82,
+  "end": 19.3
+ },
+ {
+  "word": "Bitcoin",
+  "start": 19.47,
+  "end": 19.91
+ },
+ {
+  "word": "funds",
+  "start": 19.91,
+  "end": 20.25
+ },
+ {
+  "word": "were",
+  "start": 20.25,
+  "end": 20.34
+ },
+ {
+  "word": "wrapping",
+  "start": 20.34,
+  "end": 20.74
+ },
+ {
+  "word": "up",
+  "start": 20.74,
+  "end": 20.86
+ },
+ {
+  "word": "their",
+  "start": 20.86,
+  "end": 20.97
+ },
+ {
+  "word": "worst",
+  "start": 20.97,
+  "end": 21.4
+ },
+ {
+  "word": "month",
+  "start": 21.4,
+  "end": 21.68
+ },
+ {
+  "word": "ever",
+  "start": 21.68,
+  "end": 22.11
+ },
+ {
+  "word": "and",
+  "start": 22.11,
+  "end": 22.25
+ },
+ {
+  "word": "crypto",
+  "start": 22.25,
+  "end": 22.67
+ },
+ {
+  "word": "lost",
+  "start": 22.67,
+  "end": 23.04
+ },
+ {
+  "word": "three",
+  "start": 23.04,
+  "end": 23.26
+ },
+ {
+  "word": "point",
+  "start": 23.26,
+  "end": 23.54
+ },
+ {
+  "word": "seven",
+  "start": 23.54,
+  "end": 23.84
+ },
+ {
+  "word": "percent",
+  "start": 23.84,
+  "end": 24.18
+ },
+ {
+  "word": "of",
+  "start": 24.18,
+  "end": 24.24
+ },
+ {
+  "word": "its",
+  "start": 24.24,
+  "end": 24.36
+ },
+ {
+  "word": "market",
+  "start": 24.36,
+  "end": 24.7
+ },
+ {
+  "word": "value",
+  "start": 24.7,
+  "end": 25.07
+ },
+ {
+  "word": "in",
+  "start": 25.07,
+  "end": 25.15
+ },
+ {
+  "word": "a",
+  "start": 25.15,
+  "end": 25.18
+ },
+ {
+  "word": "day",
+  "start": 25.18,
+  "end": 25.66
+ },
+ {
+  "word": "So",
+  "start": 25.87,
+  "end": 26.0
+ },
+ {
+  "word": "the",
+  "start": 26.0,
+  "end": 26.15
+ },
+ {
+  "word": "oldest",
+  "start": 26.15,
+  "end": 26.52
+ },
+ {
+  "word": "safe",
+  "start": 26.52,
+  "end": 26.79
+ },
+ {
+  "word": "haven",
+  "start": 26.79,
+  "end": 27.12
+ },
+ {
+  "word": "did",
+  "start": 27.12,
+  "end": 27.36
+ },
+ {
+  "word": "what",
+  "start": 27.36,
+  "end": 27.51
+ },
+ {
+  "word": "it",
+  "start": 27.51,
+  "end": 27.59
+ },
+ {
+  "word": "always",
+  "start": 27.59,
+  "end": 27.96
+ },
+ {
+  "word": "does",
+  "start": 27.96,
+  "end": 28.33
+ },
+ {
+  "word": "When",
+  "start": 28.52,
+  "end": 28.64
+ },
+ {
+  "word": "the",
+  "start": 28.64,
+  "end": 28.7
+ },
+ {
+  "word": "screen",
+  "start": 28.7,
+  "end": 29.08
+ },
+ {
+  "word": "turns",
+  "start": 29.08,
+  "end": 29.38
+ },
+ {
+  "word": "red",
+  "start": 29.38,
+  "end": 29.75
+ },
+ {
+  "word": "the",
+  "start": 29.9,
+  "end": 29.96
+ },
+ {
+  "word": "world",
+  "start": 29.96,
+  "end": 30.32
+ },
+ {
+  "word": "still",
+  "start": 30.32,
+  "end": 30.66
+ },
+ {
+  "word": "reaches",
+  "start": 30.66,
+  "end": 31.04
+ },
+ {
+  "word": "for",
+  "start": 31.04,
+  "end": 31.14
+ },
+ {
+  "word": "something",
+  "start": 31.14,
+  "end": 31.52
+ },
+ {
+  "word": "it",
+  "start": 31.52,
+  "end": 31.61
+ },
+ {
+  "word": "can",
+  "start": 31.61,
+  "end": 31.73
+ },
+ {
+  "word": "hold",
+  "start": 31.73,
+  "end": 32.16
+ },
+ {
+  "word": "Gold",
+  "start": 32.4,
+  "end": 32.69
+ },
+ {
+  "word": "is",
+  "start": 32.69,
+  "end": 32.77
+ },
+ {
+  "word": "still",
+  "start": 32.77,
+  "end": 33.02
+ },
+ {
+  "word": "about",
+  "start": 33.02,
+  "end": 33.25
+ },
+ {
+  "word": "thirty-one",
+  "start": 33.25,
+  "end": 33.77
+ },
+ {
+  "word": "percent",
+  "start": 33.77,
+  "end": 34.17
+ },
+ {
+  "word": "below",
+  "start": 34.17,
+  "end": 34.47
+ },
+ {
+  "word": "its",
+  "start": 34.47,
+  "end": 34.6
+ },
+ {
+  "word": "January",
+  "start": 34.6,
+  "end": 35.1
+ },
+ {
+  "word": "record",
+  "start": 35.1,
+  "end": 35.67
+ },
+ {
+  "word": "and",
+  "start": 35.67,
+  "end": 35.79
+ },
+ {
+  "word": "silver",
+  "start": 35.79,
+  "end": 36.18
+ },
+ {
+  "word": "nearly",
+  "start": 36.18,
+  "end": 36.51
+ },
+ {
+  "word": "two-thirds",
+  "start": 36.51,
+  "end": 37.22
+ },
+ {
+  "word": "below",
+  "start": 37.22,
+  "end": 37.49
+ },
+ {
+  "word": "its",
+  "start": 37.49,
+  "end": 37.61
+ },
+ {
+  "word": "peak",
+  "start": 37.61,
+  "end": 38.02
+ },
+ {
+  "word": "So",
+  "start": 38.23,
+  "end": 38.36
+ },
+ {
+  "word": "Friday",
+  "start": 38.36,
+  "end": 38.7
+ },
+ {
+  "word": "was",
+  "start": 38.7,
+  "end": 38.86
+ },
+ {
+  "word": "a",
+  "start": 38.86,
+  "end": 38.89
+ },
+ {
+  "word": "bounce",
+  "start": 38.89,
+  "end": 39.61
+ },
+ {
+  "word": "not",
+  "start": 39.61,
+  "end": 39.79
+ },
+ {
+  "word": "a",
+  "start": 39.79,
+  "end": 39.82
+ },
+ {
+  "word": "coronation",
+  "start": 39.82,
+  "end": 40.63
+ },
+ {
+  "word": "But",
+  "start": 40.63,
+  "end": 40.75
+ },
+ {
+  "word": "the",
+  "start": 40.75,
+  "end": 40.81
+ },
+ {
+  "word": "message",
+  "start": 40.81,
+  "end": 41.19
+ },
+ {
+  "word": "was",
+  "start": 41.19,
+  "end": 41.37
+ },
+ {
+  "word": "loud",
+  "start": 41.37,
+  "end": 41.86
+ },
+ {
+  "word": "hard",
+  "start": 42.02,
+  "end": 42.26
+ },
+ {
+  "word": "assets",
+  "start": 42.26,
+  "end": 42.71
+ },
+ {
+  "word": "moved",
+  "start": 42.71,
+  "end": 43.09
+ },
+ {
+  "word": "while",
+  "start": 43.09,
+  "end": 43.3
+ },
+ {
+  "word": "digital",
+  "start": 43.3,
+  "end": 43.74
+ },
+ {
+  "word": "gold",
+  "start": 43.74,
+  "end": 44.07
+ },
+ {
+  "word": "sat",
+  "start": 44.07,
+  "end": 44.4
+ },
+ {
+  "word": "still",
+  "start": 44.4,
+  "end": 44.88
+ },
+ {
+  "word": "The",
+  "start": 45.0,
+  "end": 45.08
+ },
+ {
+  "word": "question",
+  "start": 45.08,
+  "end": 45.49
+ },
+ {
+  "word": "now",
+  "start": 45.49,
+  "end": 45.82
+ },
+ {
+  "word": "was",
+  "start": 46.0,
+  "end": 46.17
+ },
+ {
+  "word": "Friday",
+  "start": 46.17,
+  "end": 46.53
+ },
+ {
+  "word": "the",
+  "start": 46.53,
+  "end": 46.62
+ },
+ {
+  "word": "turn",
+  "start": 46.62,
+  "end": 47.03
+ },
+ {
+  "word": "or",
+  "start": 47.18,
+  "end": 47.29
+ },
+ {
+  "word": "just",
+  "start": 47.29,
+  "end": 47.49
+ },
+ {
+  "word": "a",
+  "start": 47.49,
+  "end": 47.52
+ },
+ {
+  "word": "one-day",
+  "start": 47.52,
+  "end": 47.97
+ },
+ {
+  "word": "rush",
+  "start": 47.97,
+  "end": 48.45
+ },
+ {
+  "word": "Not",
+  "start": 48.67,
+  "end": 48.87
+ },
+ {
+  "word": "financial",
+  "start": 48.87,
+  "end": 49.35
+ },
+ {
+  "word": "advice",
+  "start": 49.35,
+  "end": 49.85
+ }
+]
