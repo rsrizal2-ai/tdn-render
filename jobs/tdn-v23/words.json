@@ -1,0 +1,1057 @@
+[
+ {
+  "word": "Los",
+  "start": 0.0,
+  "end": 0.28
+ },
+ {
+  "word": "Angeles",
+  "start": 0.28,
+  "end": 0.69
+ },
+ {
+  "word": "just",
+  "start": 0.69,
+  "end": 0.91
+ },
+ {
+  "word": "shook",
+  "start": 0.91,
+  "end": 1.28
+ },
+ {
+  "word": "and",
+  "start": 1.28,
+  "end": 1.46
+ },
+ {
+  "word": "a",
+  "start": 1.46,
+  "end": 1.49
+ },
+ {
+  "word": "plane",
+  "start": 1.49,
+  "end": 1.79
+ },
+ {
+  "word": "was",
+  "start": 1.79,
+  "end": 1.93
+ },
+ {
+  "word": "landing",
+  "start": 1.93,
+  "end": 2.26
+ },
+ {
+  "word": "when",
+  "start": 2.26,
+  "end": 2.36
+ },
+ {
+  "word": "it",
+  "start": 2.36,
+  "end": 2.42
+ },
+ {
+  "word": "happened",
+  "start": 2.42,
+  "end": 2.92
+ },
+ {
+  "word": "Saturday",
+  "start": 3.09,
+  "end": 3.44
+ },
+ {
+  "word": "morning",
+  "start": 3.44,
+  "end": 3.81
+ },
+ {
+  "word": "a",
+  "start": 3.81,
+  "end": 3.93
+ },
+ {
+  "word": "magnitude",
+  "start": 3.93,
+  "end": 4.44
+ },
+ {
+  "word": "five",
+  "start": 4.44,
+  "end": 4.8
+ },
+ {
+  "word": "earthquake",
+  "start": 4.8,
+  "end": 5.22
+ },
+ {
+  "word": "struck",
+  "start": 5.22,
+  "end": 5.54
+ },
+ {
+  "word": "just",
+  "start": 5.54,
+  "end": 5.84
+ },
+ {
+  "word": "off",
+  "start": 5.84,
+  "end": 5.97
+ },
+ {
+  "word": "the",
+  "start": 5.97,
+  "end": 6.04
+ },
+ {
+  "word": "coast",
+  "start": 6.04,
+  "end": 6.33
+ },
+ {
+  "word": "of",
+  "start": 6.33,
+  "end": 6.43
+ },
+ {
+  "word": "Los",
+  "start": 6.43,
+  "end": 6.67
+ },
+ {
+  "word": "Angeles",
+  "start": 6.67,
+  "end": 7.14
+ },
+ {
+  "word": "The",
+  "start": 7.14,
+  "end": 7.41
+ },
+ {
+  "word": "U.S",
+  "start": 7.41,
+  "end": 7.71
+ },
+ {
+  "word": "Geological",
+  "start": 7.71,
+  "end": 8.26
+ },
+ {
+  "word": "Survey",
+  "start": 8.26,
+  "end": 8.67
+ },
+ {
+  "word": "puts",
+  "start": 8.67,
+  "end": 8.94
+ },
+ {
+  "word": "the",
+  "start": 8.94,
+  "end": 9.07
+ },
+ {
+  "word": "epicentre",
+  "start": 9.07,
+  "end": 9.57
+ },
+ {
+  "word": "about",
+  "start": 9.57,
+  "end": 9.79
+ },
+ {
+  "word": "four",
+  "start": 9.79,
+  "end": 10.09
+ },
+ {
+  "word": "miles",
+  "start": 10.09,
+  "end": 10.46
+ },
+ {
+  "word": "off",
+  "start": 10.46,
+  "end": 10.61
+ },
+ {
+  "word": "Manhattan",
+  "start": 10.61,
+  "end": 11.06
+ },
+ {
+  "word": "Beach",
+  "start": 11.06,
+  "end": 11.52
+ },
+ {
+  "word": "at",
+  "start": 11.52,
+  "end": 11.65
+ },
+ {
+  "word": "nine",
+  "start": 11.65,
+  "end": 11.93
+ },
+ {
+  "word": "thirty",
+  "start": 11.93,
+  "end": 12.18
+ },
+ {
+  "word": "in",
+  "start": 12.18,
+  "end": 12.26
+ },
+ {
+  "word": "the",
+  "start": 12.26,
+  "end": 12.32
+ },
+ {
+  "word": "morning",
+  "start": 12.32,
+  "end": 12.74
+ },
+ {
+  "word": "The",
+  "start": 12.85,
+  "end": 12.92
+ },
+ {
+  "word": "shaking",
+  "start": 12.92,
+  "end": 13.29
+ },
+ {
+  "word": "lasted",
+  "start": 13.29,
+  "end": 13.62
+ },
+ {
+  "word": "about",
+  "start": 13.62,
+  "end": 13.85
+ },
+ {
+  "word": "thirty",
+  "start": 13.85,
+  "end": 14.15
+ },
+ {
+  "word": "seconds",
+  "start": 14.15,
+  "end": 14.82
+ },
+ {
+  "word": "The",
+  "start": 14.82,
+  "end": 14.9
+ },
+ {
+  "word": "shaking",
+  "start": 14.9,
+  "end": 15.27
+ },
+ {
+  "word": "rattled",
+  "start": 15.27,
+  "end": 15.63
+ },
+ {
+  "word": "the",
+  "start": 15.63,
+  "end": 15.69
+ },
+ {
+  "word": "whole",
+  "start": 15.69,
+  "end": 16.02
+ },
+ {
+  "word": "L.A",
+  "start": 16.02,
+  "end": 16.3
+ },
+ {
+  "word": "basin",
+  "start": 16.3,
+  "end": 16.73
+ },
+ {
+  "word": "At",
+  "start": 16.73,
+  "end": 16.96
+ },
+ {
+  "word": "the",
+  "start": 16.96,
+  "end": 17.08
+ },
+ {
+  "word": "airport",
+  "start": 17.08,
+  "end": 17.49
+ },
+ {
+  "word": "windows",
+  "start": 17.49,
+  "end": 17.92
+ },
+ {
+  "word": "shattered",
+  "start": 17.92,
+  "end": 18.51
+ },
+ {
+  "word": "ceiling",
+  "start": 18.51,
+  "end": 18.89
+ },
+ {
+  "word": "tiles",
+  "start": 18.89,
+  "end": 19.28
+ },
+ {
+  "word": "fell",
+  "start": 19.28,
+  "end": 19.71
+ },
+ {
+  "word": "and",
+  "start": 19.71,
+  "end": 19.81
+ },
+ {
+  "word": "travellers",
+  "start": 19.81,
+  "end": 20.31
+ },
+ {
+  "word": "ducked",
+  "start": 20.31,
+  "end": 20.57
+ },
+ {
+  "word": "for",
+  "start": 20.57,
+  "end": 20.69
+ },
+ {
+  "word": "cover",
+  "start": 20.69,
+  "end": 21.1
+ },
+ {
+  "word": "In",
+  "start": 21.28,
+  "end": 21.37
+ },
+ {
+  "word": "the",
+  "start": 21.37,
+  "end": 21.5
+ },
+ {
+  "word": "air",
+  "start": 21.5,
+  "end": 21.84
+ },
+ {
+  "word": "a",
+  "start": 21.84,
+  "end": 21.92
+ },
+ {
+  "word": "Delta",
+  "start": 21.92,
+  "end": 22.26
+ },
+ {
+  "word": "jet",
+  "start": 22.26,
+  "end": 22.49
+ },
+ {
+  "word": "on",
+  "start": 22.49,
+  "end": 22.61
+ },
+ {
+  "word": "final",
+  "start": 22.61,
+  "end": 22.94
+ },
+ {
+  "word": "approach",
+  "start": 22.94,
+  "end": 23.33
+ },
+ {
+  "word": "was",
+  "start": 23.33,
+  "end": 23.5
+ },
+ {
+  "word": "ordered",
+  "start": 23.5,
+  "end": 23.79
+ },
+ {
+  "word": "to",
+  "start": 23.79,
+  "end": 23.85
+ },
+ {
+  "word": "go",
+  "start": 23.85,
+  "end": 24.01
+ },
+ {
+  "word": "around",
+  "start": 24.01,
+  "end": 24.73
+ },
+ {
+  "word": "Delta",
+  "start": 24.73,
+  "end": 25.0
+ },
+ {
+  "word": "nineteen",
+  "start": 25.0,
+  "end": 25.43
+ },
+ {
+  "word": "seventy-two",
+  "start": 25.43,
+  "end": 26.27
+ },
+ {
+  "word": "go",
+  "start": 26.27,
+  "end": 26.44
+ },
+ {
+  "word": "around",
+  "start": 26.44,
+  "end": 26.91
+ },
+ {
+  "word": "we're",
+  "start": 26.91,
+  "end": 27.06
+ },
+ {
+  "word": "having",
+  "start": 27.06,
+  "end": 27.3
+ },
+ {
+  "word": "a",
+  "start": 27.3,
+  "end": 27.34
+ },
+ {
+  "word": "big",
+  "start": 27.34,
+  "end": 27.62
+ },
+ {
+  "word": "earthquake",
+  "start": 27.62,
+  "end": 28.15
+ },
+ {
+  "word": "and",
+  "start": 28.15,
+  "end": 28.41
+ },
+ {
+  "word": "it",
+  "start": 28.41,
+  "end": 28.48
+ },
+ {
+  "word": "climbed",
+  "start": 28.48,
+  "end": 28.81
+ },
+ {
+  "word": "away",
+  "start": 28.81,
+  "end": 29.28
+ },
+ {
+  "word": "landing",
+  "start": 29.28,
+  "end": 29.57
+ },
+ {
+  "word": "safely",
+  "start": 29.57,
+  "end": 29.97
+ },
+ {
+  "word": "later",
+  "start": 29.97,
+  "end": 30.39
+ },
+ {
+  "word": "It",
+  "start": 30.55,
+  "end": 30.64
+ },
+ {
+  "word": "did",
+  "start": 30.64,
+  "end": 30.75
+ },
+ {
+  "word": "not",
+  "start": 30.75,
+  "end": 30.93
+ },
+ {
+  "word": "stop",
+  "start": 30.93,
+  "end": 31.23
+ },
+ {
+  "word": "there",
+  "start": 31.23,
+  "end": 31.61
+ },
+ {
+  "word": "More",
+  "start": 31.73,
+  "end": 31.85
+ },
+ {
+  "word": "than",
+  "start": 31.85,
+  "end": 31.99
+ },
+ {
+  "word": "ninety",
+  "start": 31.99,
+  "end": 32.39
+ },
+ {
+  "word": "aftershocks",
+  "start": 32.39,
+  "end": 33.04
+ },
+ {
+  "word": "followed",
+  "start": 33.04,
+  "end": 33.6
+ },
+ {
+  "word": "including",
+  "start": 33.6,
+  "end": 33.97
+ },
+ {
+  "word": "a",
+  "start": 33.97,
+  "end": 34.01
+ },
+ {
+  "word": "magnitude",
+  "start": 34.01,
+  "end": 34.55
+ },
+ {
+  "word": "four",
+  "start": 34.55,
+  "end": 34.82
+ },
+ {
+  "word": "point",
+  "start": 34.82,
+  "end": 35.1
+ },
+ {
+  "word": "five",
+  "start": 35.1,
+  "end": 35.48
+ },
+ {
+  "word": "just",
+  "start": 35.48,
+  "end": 35.72
+ },
+ {
+  "word": "two",
+  "start": 35.72,
+  "end": 35.94
+ },
+ {
+  "word": "hours",
+  "start": 35.94,
+  "end": 36.22
+ },
+ {
+  "word": "later",
+  "start": 36.22,
+  "end": 36.75
+ },
+ {
+  "word": "By",
+  "start": 36.75,
+  "end": 36.89
+ },
+ {
+  "word": "evening",
+  "start": 36.89,
+  "end": 37.41
+ },
+ {
+  "word": "another",
+  "start": 37.41,
+  "end": 37.77
+ },
+ {
+  "word": "aftershock",
+  "start": 37.77,
+  "end": 38.53
+ },
+ {
+  "word": "magnitude",
+  "start": 38.53,
+  "end": 39.02
+ },
+ {
+  "word": "four",
+  "start": 39.02,
+  "end": 39.31
+ },
+ {
+  "word": "point",
+  "start": 39.31,
+  "end": 39.58
+ },
+ {
+  "word": "zero",
+  "start": 39.58,
+  "end": 40.09
+ },
+ {
+  "word": "shook",
+  "start": 40.09,
+  "end": 40.36
+ },
+ {
+  "word": "Hermosa",
+  "start": 40.36,
+  "end": 40.76
+ },
+ {
+  "word": "Beach",
+  "start": 40.76,
+  "end": 41.18
+ },
+ {
+  "word": "Experts",
+  "start": 41.4,
+  "end": 41.82
+ },
+ {
+  "word": "warn",
+  "start": 41.82,
+  "end": 42.1
+ },
+ {
+  "word": "more",
+  "start": 42.1,
+  "end": 42.32
+ },
+ {
+  "word": "tremors",
+  "start": 42.32,
+  "end": 42.75
+ },
+ {
+  "word": "could",
+  "start": 42.75,
+  "end": 42.86
+ },
+ {
+  "word": "follow",
+  "start": 42.86,
+  "end": 43.2
+ },
+ {
+  "word": "through",
+  "start": 43.2,
+  "end": 43.38
+ },
+ {
+  "word": "the",
+  "start": 43.38,
+  "end": 43.44
+ },
+ {
+  "word": "weekend",
+  "start": 43.44,
+  "end": 44.06
+ },
+ {
+  "word": "At",
+  "start": 44.06,
+  "end": 44.15
+ },
+ {
+  "word": "a",
+  "start": 44.15,
+  "end": 44.18
+ },
+ {
+  "word": "refinery",
+  "start": 44.18,
+  "end": 44.69
+ },
+ {
+  "word": "nearby",
+  "start": 44.69,
+  "end": 45.31
+ },
+ {
+  "word": "the",
+  "start": 45.31,
+  "end": 45.39
+ },
+ {
+  "word": "quake",
+  "start": 45.39,
+  "end": 45.68
+ },
+ {
+  "word": "set",
+  "start": 45.68,
+  "end": 45.88
+ },
+ {
+  "word": "off",
+  "start": 45.88,
+  "end": 46.03
+ },
+ {
+  "word": "safety",
+  "start": 46.03,
+  "end": 46.41
+ },
+ {
+  "word": "flares",
+  "start": 46.41,
+  "end": 46.91
+ },
+ {
+  "word": "flames",
+  "start": 46.91,
+  "end": 47.37
+ },
+ {
+  "word": "in",
+  "start": 47.37,
+  "end": 47.43
+ },
+ {
+  "word": "the",
+  "start": 47.43,
+  "end": 47.49
+ },
+ {
+  "word": "sky",
+  "start": 47.49,
+  "end": 47.99
+ },
+ {
+  "word": "but",
+  "start": 48.1,
+  "end": 48.22
+ },
+ {
+  "word": "no",
+  "start": 48.22,
+  "end": 48.38
+ },
+ {
+  "word": "fire",
+  "start": 48.38,
+  "end": 48.9
+ },
+ {
+  "word": "and",
+  "start": 48.9,
+  "end": 49.04
+ },
+ {
+  "word": "no",
+  "start": 49.04,
+  "end": 49.19
+ },
+ {
+  "word": "danger",
+  "start": 49.19,
+  "end": 49.56
+ },
+ {
+  "word": "to",
+  "start": 49.56,
+  "end": 49.65
+ },
+ {
+  "word": "the",
+  "start": 49.65,
+  "end": 49.73
+ },
+ {
+  "word": "public",
+  "start": 49.73,
+  "end": 50.2
+ },
+ {
+  "word": "Officials",
+  "start": 50.4,
+  "end": 50.8
+ },
+ {
+  "word": "say",
+  "start": 50.8,
+  "end": 51.03
+ },
+ {
+  "word": "there",
+  "start": 51.03,
+  "end": 51.14
+ },
+ {
+  "word": "were",
+  "start": 51.14,
+  "end": 51.22
+ },
+ {
+  "word": "no",
+  "start": 51.22,
+  "end": 51.42
+ },
+ {
+  "word": "serious",
+  "start": 51.42,
+  "end": 51.88
+ },
+ {
+  "word": "injuries",
+  "start": 51.88,
+  "end": 52.32
+ },
+ {
+  "word": "and",
+  "start": 52.32,
+  "end": 52.42
+ },
+ {
+  "word": "no",
+  "start": 52.42,
+  "end": 52.57
+ },
+ {
+  "word": "major",
+  "start": 52.57,
+  "end": 52.87
+ },
+ {
+  "word": "damage",
+  "start": 52.87,
+  "end": 53.39
+ },
+ {
+  "word": "More",
+  "start": 53.57,
+  "end": 53.72
+ },
+ {
+  "word": "than",
+  "start": 53.72,
+  "end": 53.82
+ },
+ {
+  "word": "half",
+  "start": 53.82,
+  "end": 54.11
+ },
+ {
+  "word": "a",
+  "start": 54.11,
+  "end": 54.14
+ },
+ {
+  "word": "million",
+  "start": 54.14,
+  "end": 54.44
+ },
+ {
+  "word": "people",
+  "start": 54.44,
+  "end": 54.75
+ },
+ {
+  "word": "felt",
+  "start": 54.75,
+  "end": 55.0
+ },
+ {
+  "word": "the",
+  "start": 55.0,
+  "end": 55.06
+ },
+ {
+  "word": "shaking",
+  "start": 55.06,
+  "end": 55.51
+ },
+ {
+  "word": "But",
+  "start": 55.51,
+  "end": 55.74
+ },
+ {
+  "word": "this",
+  "start": 55.74,
+  "end": 55.89
+ },
+ {
+  "word": "was",
+  "start": 55.89,
+  "end": 56.03
+ },
+ {
+  "word": "the",
+  "start": 56.03,
+  "end": 56.1
+ },
+ {
+  "word": "biggest",
+  "start": 56.1,
+  "end": 56.5
+ },
+ {
+  "word": "quake",
+  "start": 56.5,
+  "end": 56.79
+ },
+ {
+  "word": "near",
+  "start": 56.79,
+  "end": 56.93
+ },
+ {
+  "word": "Los",
+  "start": 56.93,
+  "end": 57.22
+ },
+ {
+  "word": "Angeles",
+  "start": 57.22,
+  "end": 57.61
+ },
+ {
+  "word": "since",
+  "start": 57.61,
+  "end": 57.86
+ },
+ {
+  "word": "twenty",
+  "start": 57.86,
+  "end": 58.11
+ },
+ {
+  "word": "fourteen",
+  "start": 58.11,
+  "end": 58.74
+ },
+ {
+  "word": "The",
+  "start": 58.74,
+  "end": 58.95
+ },
+ {
+  "word": "ground",
+  "start": 58.95,
+  "end": 59.28
+ },
+ {
+  "word": "is",
+  "start": 59.28,
+  "end": 59.34
+ },
+ {
+  "word": "still",
+  "start": 59.34,
+  "end": 59.6
+ },
+ {
+  "word": "moving",
+  "start": 59.6,
+  "end": 59.98
+ },
+ {
+  "word": "And",
+  "start": 59.98,
+  "end": 60.2
+ },
+ {
+  "word": "Los",
+  "start": 60.2,
+  "end": 60.43
+ },
+ {
+  "word": "Angeles",
+  "start": 60.43,
+  "end": 60.89
+ },
+ {
+  "word": "is",
+  "start": 60.89,
+  "end": 61.07
+ },
+ {
+  "word": "listening",
+  "start": 61.07,
+  "end": 61.46
+ },
+ {
+  "word": "for",
+  "start": 61.46,
+  "end": 61.57
+ },
+ {
+  "word": "the",
+  "start": 61.57,
+  "end": 61.65
+ },
+ {
+  "word": "next",
+  "start": 61.65,
+  "end": 61.94
+ },
+ {
+  "word": "one",
+  "start": 61.94,
+  "end": 62.14
+ }
+]
