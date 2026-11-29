@@ -1,0 +1,11 @@
+Two years ago, they were partners. Now, OpenAI and Apple are suing each other.
+
+In July, Apple struck first. It sued OpenAI, accusing the ChatGPT maker and two former Apple engineers of stealing trade secrets to build a secret AI gadget.
+
+On Friday, OpenAI fired back. Its countersuit accuses Apple of stealing OpenAI's own secrets, through an engineer who left OpenAI, returned to Apple, and, the filing claims, carried out more than a hundred confidential documents about unreleased hardware.
+
+OpenAI also says Apple pressured and threatened the suppliers both companies share, trying to strangle its device plans. And it accuses Apple of setting trapdoors for people who leave: pushing staff to store work files on personal accounts, then accusing them of theft.
+
+Apple calls the countersuit a transparent attempt to distract. It says its secrets were deliberately stolen, and notes a court has already ordered OpenAI to stop using Apple's confidential information.
+
+Both sides now want a jury. The first trial is set for July twenty twenty seven, when a court will decide who stole what. The partnership that put ChatGPT inside the iPhone has become a courtroom war.

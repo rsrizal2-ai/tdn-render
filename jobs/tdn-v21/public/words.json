@@ -1,0 +1,947 @@
+[
+ {
+  "word": "Two",
+  "start": 0.0,
+  "end": 0.17
+ },
+ {
+  "word": "years",
+  "start": 0.17,
+  "end": 0.42
+ },
+ {
+  "word": "ago",
+  "start": 0.42,
+  "end": 0.66
+ },
+ {
+  "word": "they",
+  "start": 0.66,
+  "end": 0.79
+ },
+ {
+  "word": "were",
+  "start": 0.79,
+  "end": 0.9
+ },
+ {
+  "word": "partners",
+  "start": 0.9,
+  "end": 1.54
+ },
+ {
+  "word": "Now",
+  "start": 1.68,
+  "end": 1.95
+ },
+ {
+  "word": "OpenAI",
+  "start": 1.95,
+  "end": 2.59
+ },
+ {
+  "word": "and",
+  "start": 2.59,
+  "end": 2.69
+ },
+ {
+  "word": "Apple",
+  "start": 2.69,
+  "end": 3.09
+ },
+ {
+  "word": "are",
+  "start": 3.09,
+  "end": 3.24
+ },
+ {
+  "word": "suing",
+  "start": 3.24,
+  "end": 3.62
+ },
+ {
+  "word": "each",
+  "start": 3.62,
+  "end": 3.81
+ },
+ {
+  "word": "other",
+  "start": 3.81,
+  "end": 4.12
+ },
+ {
+  "word": "In",
+  "start": 4.31,
+  "end": 4.41
+ },
+ {
+  "word": "July",
+  "start": 4.41,
+  "end": 4.82
+ },
+ {
+  "word": "Apple",
+  "start": 4.82,
+  "end": 5.23
+ },
+ {
+  "word": "struck",
+  "start": 5.23,
+  "end": 5.55
+ },
+ {
+  "word": "first",
+  "start": 5.55,
+  "end": 6.02
+ },
+ {
+  "word": "It",
+  "start": 6.18,
+  "end": 6.31
+ },
+ {
+  "word": "sued",
+  "start": 6.31,
+  "end": 6.67
+ },
+ {
+  "word": "OpenAI",
+  "start": 6.67,
+  "end": 7.42
+ },
+ {
+  "word": "accusing",
+  "start": 7.42,
+  "end": 7.84
+ },
+ {
+  "word": "the",
+  "start": 7.84,
+  "end": 7.9
+ },
+ {
+  "word": "ChatGPT",
+  "start": 7.9,
+  "end": 8.71
+ },
+ {
+  "word": "maker",
+  "start": 8.71,
+  "end": 9.11
+ },
+ {
+  "word": "and",
+  "start": 9.11,
+  "end": 9.28
+ },
+ {
+  "word": "two",
+  "start": 9.28,
+  "end": 9.48
+ },
+ {
+  "word": "former",
+  "start": 9.48,
+  "end": 9.86
+ },
+ {
+  "word": "Apple",
+  "start": 9.86,
+  "end": 10.19
+ },
+ {
+  "word": "engineers",
+  "start": 10.19,
+  "end": 10.82
+ },
+ {
+  "word": "of",
+  "start": 10.82,
+  "end": 10.9
+ },
+ {
+  "word": "stealing",
+  "start": 10.9,
+  "end": 11.33
+ },
+ {
+  "word": "trade",
+  "start": 11.33,
+  "end": 11.63
+ },
+ {
+  "word": "secrets",
+  "start": 11.63,
+  "end": 12.09
+ },
+ {
+  "word": "to",
+  "start": 12.09,
+  "end": 12.18
+ },
+ {
+  "word": "build",
+  "start": 12.18,
+  "end": 12.41
+ },
+ {
+  "word": "a",
+  "start": 12.41,
+  "end": 12.44
+ },
+ {
+  "word": "secret",
+  "start": 12.44,
+  "end": 12.9
+ },
+ {
+  "word": "AI",
+  "start": 12.9,
+  "end": 13.18
+ },
+ {
+  "word": "gadget",
+  "start": 13.18,
+  "end": 13.84
+ },
+ {
+  "word": "On",
+  "start": 13.84,
+  "end": 13.98
+ },
+ {
+  "word": "Friday",
+  "start": 13.98,
+  "end": 14.46
+ },
+ {
+  "word": "OpenAI",
+  "start": 14.58,
+  "end": 15.07
+ },
+ {
+  "word": "fired",
+  "start": 15.07,
+  "end": 15.47
+ },
+ {
+  "word": "back",
+  "start": 15.47,
+  "end": 15.85
+ },
+ {
+  "word": "Its",
+  "start": 16.02,
+  "end": 16.17
+ },
+ {
+  "word": "countersuit",
+  "start": 16.17,
+  "end": 16.76
+ },
+ {
+  "word": "accuses",
+  "start": 16.76,
+  "end": 17.25
+ },
+ {
+  "word": "Apple",
+  "start": 17.25,
+  "end": 17.58
+ },
+ {
+  "word": "of",
+  "start": 17.58,
+  "end": 17.66
+ },
+ {
+  "word": "stealing",
+  "start": 17.66,
+  "end": 18.1
+ },
+ {
+  "word": "OpenAI's",
+  "start": 18.1,
+  "end": 18.66
+ },
+ {
+  "word": "own",
+  "start": 18.66,
+  "end": 18.99
+ },
+ {
+  "word": "secrets",
+  "start": 18.99,
+  "end": 19.53
+ },
+ {
+  "word": "through",
+  "start": 19.66,
+  "end": 19.79
+ },
+ {
+  "word": "an",
+  "start": 19.79,
+  "end": 19.86
+ },
+ {
+  "word": "engineer",
+  "start": 19.86,
+  "end": 20.41
+ },
+ {
+  "word": "who",
+  "start": 20.41,
+  "end": 20.58
+ },
+ {
+  "word": "left",
+  "start": 20.58,
+  "end": 20.9
+ },
+ {
+  "word": "OpenAI",
+  "start": 20.9,
+  "end": 21.58
+ },
+ {
+  "word": "returned",
+  "start": 21.69,
+  "end": 22.04
+ },
+ {
+  "word": "to",
+  "start": 22.04,
+  "end": 22.11
+ },
+ {
+  "word": "Apple",
+  "start": 22.11,
+  "end": 22.52
+ },
+ {
+  "word": "and",
+  "start": 22.68,
+  "end": 23.09
+ },
+ {
+  "word": "the",
+  "start": 23.09,
+  "end": 23.23
+ },
+ {
+  "word": "filing",
+  "start": 23.23,
+  "end": 23.62
+ },
+ {
+  "word": "claims",
+  "start": 23.62,
+  "end": 24.08
+ },
+ {
+  "word": "carried",
+  "start": 24.08,
+  "end": 24.51
+ },
+ {
+  "word": "out",
+  "start": 24.51,
+  "end": 24.69
+ },
+ {
+  "word": "more",
+  "start": 24.69,
+  "end": 24.9
+ },
+ {
+  "word": "than",
+  "start": 24.9,
+  "end": 25.02
+ },
+ {
+  "word": "a",
+  "start": 25.02,
+  "end": 25.07
+ },
+ {
+  "word": "hundred",
+  "start": 25.07,
+  "end": 25.5
+ },
+ {
+  "word": "confidential",
+  "start": 25.5,
+  "end": 26.11
+ },
+ {
+  "word": "documents",
+  "start": 26.11,
+  "end": 26.65
+ },
+ {
+  "word": "about",
+  "start": 26.65,
+  "end": 26.94
+ },
+ {
+  "word": "unreleased",
+  "start": 26.94,
+  "end": 27.44
+ },
+ {
+  "word": "hardware",
+  "start": 27.44,
+  "end": 27.98
+ },
+ {
+  "word": "OpenAI",
+  "start": 28.19,
+  "end": 28.74
+ },
+ {
+  "word": "also",
+  "start": 28.74,
+  "end": 29.1
+ },
+ {
+  "word": "says",
+  "start": 29.1,
+  "end": 29.45
+ },
+ {
+  "word": "Apple",
+  "start": 29.45,
+  "end": 29.78
+ },
+ {
+  "word": "pressured",
+  "start": 29.78,
+  "end": 30.29
+ },
+ {
+  "word": "and",
+  "start": 30.29,
+  "end": 30.41
+ },
+ {
+  "word": "threatened",
+  "start": 30.41,
+  "end": 30.8
+ },
+ {
+  "word": "the",
+  "start": 30.8,
+  "end": 30.86
+ },
+ {
+  "word": "suppliers",
+  "start": 30.86,
+  "end": 31.48
+ },
+ {
+  "word": "both",
+  "start": 31.48,
+  "end": 31.69
+ },
+ {
+  "word": "companies",
+  "start": 31.69,
+  "end": 32.06
+ },
+ {
+  "word": "share",
+  "start": 32.06,
+  "end": 32.65
+ },
+ {
+  "word": "trying",
+  "start": 32.65,
+  "end": 32.9
+ },
+ {
+  "word": "to",
+  "start": 32.9,
+  "end": 32.96
+ },
+ {
+  "word": "strangle",
+  "start": 32.96,
+  "end": 33.47
+ },
+ {
+  "word": "its",
+  "start": 33.47,
+  "end": 33.62
+ },
+ {
+  "word": "device",
+  "start": 33.62,
+  "end": 33.97
+ },
+ {
+  "word": "plans",
+  "start": 33.97,
+  "end": 34.45
+ },
+ {
+  "word": "And",
+  "start": 34.64,
+  "end": 34.78
+ },
+ {
+  "word": "it",
+  "start": 34.78,
+  "end": 34.84
+ },
+ {
+  "word": "accuses",
+  "start": 34.84,
+  "end": 35.33
+ },
+ {
+  "word": "Apple",
+  "start": 35.33,
+  "end": 35.74
+ },
+ {
+  "word": "of",
+  "start": 35.74,
+  "end": 35.82
+ },
+ {
+  "word": "setting",
+  "start": 35.82,
+  "end": 36.17
+ },
+ {
+  "word": "trapdoors",
+  "start": 36.17,
+  "end": 36.9
+ },
+ {
+  "word": "for",
+  "start": 36.9,
+  "end": 37.0
+ },
+ {
+  "word": "people",
+  "start": 37.0,
+  "end": 37.32
+ },
+ {
+  "word": "who",
+  "start": 37.32,
+  "end": 37.44
+ },
+ {
+  "word": "leave",
+  "start": 37.44,
+  "end": 37.82
+ },
+ {
+  "word": "pushing",
+  "start": 37.82,
+  "end": 38.21
+ },
+ {
+  "word": "staff",
+  "start": 38.21,
+  "end": 38.58
+ },
+ {
+  "word": "to",
+  "start": 38.58,
+  "end": 38.67
+ },
+ {
+  "word": "store",
+  "start": 38.67,
+  "end": 38.98
+ },
+ {
+  "word": "work",
+  "start": 38.98,
+  "end": 39.27
+ },
+ {
+  "word": "files",
+  "start": 39.27,
+  "end": 39.68
+ },
+ {
+  "word": "on",
+  "start": 39.68,
+  "end": 39.8
+ },
+ {
+  "word": "personal",
+  "start": 39.8,
+  "end": 40.22
+ },
+ {
+  "word": "accounts",
+  "start": 40.22,
+  "end": 40.69
+ },
+ {
+  "word": "then",
+  "start": 40.69,
+  "end": 40.96
+ },
+ {
+  "word": "accusing",
+  "start": 40.96,
+  "end": 41.41
+ },
+ {
+  "word": "them",
+  "start": 41.41,
+  "end": 41.54
+ },
+ {
+  "word": "of",
+  "start": 41.54,
+  "end": 41.64
+ },
+ {
+  "word": "theft",
+  "start": 41.64,
+  "end": 42.14
+ },
+ {
+  "word": "Apple",
+  "start": 42.35,
+  "end": 42.62
+ },
+ {
+  "word": "calls",
+  "start": 42.62,
+  "end": 42.91
+ },
+ {
+  "word": "the",
+  "start": 42.91,
+  "end": 42.98
+ },
+ {
+  "word": "countersuit",
+  "start": 42.98,
+  "end": 43.56
+ },
+ {
+  "word": "a",
+  "start": 43.56,
+  "end": 43.61
+ },
+ {
+  "word": "transparent",
+  "start": 43.61,
+  "end": 44.3
+ },
+ {
+  "word": "attempt",
+  "start": 44.3,
+  "end": 44.66
+ },
+ {
+  "word": "to",
+  "start": 44.66,
+  "end": 44.74
+ },
+ {
+  "word": "distract",
+  "start": 44.74,
+  "end": 45.56
+ },
+ {
+  "word": "It",
+  "start": 45.56,
+  "end": 45.69
+ },
+ {
+  "word": "says",
+  "start": 45.69,
+  "end": 45.94
+ },
+ {
+  "word": "its",
+  "start": 45.94,
+  "end": 46.11
+ },
+ {
+  "word": "secrets",
+  "start": 46.11,
+  "end": 46.47
+ },
+ {
+  "word": "were",
+  "start": 46.47,
+  "end": 46.6
+ },
+ {
+  "word": "deliberately",
+  "start": 46.6,
+  "end": 47.17
+ },
+ {
+  "word": "stolen",
+  "start": 47.17,
+  "end": 47.81
+ },
+ {
+  "word": "and",
+  "start": 47.81,
+  "end": 47.95
+ },
+ {
+  "word": "notes",
+  "start": 47.95,
+  "end": 48.18
+ },
+ {
+  "word": "a",
+  "start": 48.18,
+  "end": 48.24
+ },
+ {
+  "word": "court",
+  "start": 48.24,
+  "end": 48.53
+ },
+ {
+  "word": "has",
+  "start": 48.53,
+  "end": 48.69
+ },
+ {
+  "word": "already",
+  "start": 48.69,
+  "end": 49.08
+ },
+ {
+  "word": "ordered",
+  "start": 49.08,
+  "end": 49.42
+ },
+ {
+  "word": "OpenAI",
+  "start": 49.42,
+  "end": 50.03
+ },
+ {
+  "word": "to",
+  "start": 50.03,
+  "end": 50.12
+ },
+ {
+  "word": "stop",
+  "start": 50.12,
+  "end": 50.48
+ },
+ {
+  "word": "using",
+  "start": 50.48,
+  "end": 50.8
+ },
+ {
+  "word": "Apple's",
+  "start": 50.8,
+  "end": 51.21
+ },
+ {
+  "word": "confidential",
+  "start": 51.21,
+  "end": 51.82
+ },
+ {
+  "word": "information",
+  "start": 51.82,
+  "end": 52.51
+ },
+ {
+  "word": "Both",
+  "start": 52.64,
+  "end": 52.84
+ },
+ {
+  "word": "sides",
+  "start": 52.84,
+  "end": 53.28
+ },
+ {
+  "word": "now",
+  "start": 53.28,
+  "end": 53.47
+ },
+ {
+  "word": "want",
+  "start": 53.47,
+  "end": 53.68
+ },
+ {
+  "word": "a",
+  "start": 53.68,
+  "end": 53.72
+ },
+ {
+  "word": "jury",
+  "start": 53.72,
+  "end": 54.15
+ },
+ {
+  "word": "The",
+  "start": 54.15,
+  "end": 54.41
+ },
+ {
+  "word": "first",
+  "start": 54.41,
+  "end": 54.68
+ },
+ {
+  "word": "trial",
+  "start": 54.68,
+  "end": 55.06
+ },
+ {
+  "word": "is",
+  "start": 55.06,
+  "end": 55.12
+ },
+ {
+  "word": "set",
+  "start": 55.12,
+  "end": 55.35
+ },
+ {
+  "word": "for",
+  "start": 55.35,
+  "end": 55.48
+ },
+ {
+  "word": "July",
+  "start": 55.48,
+  "end": 55.89
+ },
+ {
+  "word": "twenty",
+  "start": 55.89,
+  "end": 56.19
+ },
+ {
+  "word": "twenty",
+  "start": 56.19,
+  "end": 56.43
+ },
+ {
+  "word": "seven",
+  "start": 56.43,
+  "end": 56.86
+ },
+ {
+  "word": "when",
+  "start": 56.96,
+  "end": 57.07
+ },
+ {
+  "word": "a",
+  "start": 57.07,
+  "end": 57.11
+ },
+ {
+  "word": "court",
+  "start": 57.11,
+  "end": 57.41
+ },
+ {
+  "word": "will",
+  "start": 57.41,
+  "end": 57.55
+ },
+ {
+  "word": "decide",
+  "start": 57.55,
+  "end": 57.97
+ },
+ {
+  "word": "who",
+  "start": 57.97,
+  "end": 58.17
+ },
+ {
+  "word": "stole",
+  "start": 58.17,
+  "end": 58.49
+ },
+ {
+  "word": "what",
+  "start": 58.49,
+  "end": 58.84
+ },
+ {
+  "word": "The",
+  "start": 59.01,
+  "end": 59.08
+ },
+ {
+  "word": "partnership",
+  "start": 59.08,
+  "end": 59.63
+ },
+ {
+  "word": "that",
+  "start": 59.63,
+  "end": 59.76
+ },
+ {
+  "word": "put",
+  "start": 59.76,
+  "end": 59.97
+ },
+ {
+  "word": "ChatGPT",
+  "start": 59.97,
+  "end": 60.87
+ },
+ {
+  "word": "inside",
+  "start": 60.87,
+  "end": 61.27
+ },
+ {
+  "word": "the",
+  "start": 61.27,
+  "end": 61.39
+ },
+ {
+  "word": "iPhone",
+  "start": 61.39,
+  "end": 61.97
+ },
+ {
+  "word": "has",
+  "start": 61.97,
+  "end": 62.11
+ },
+ {
+  "word": "become",
+  "start": 62.11,
+  "end": 62.4
+ },
+ {
+  "word": "a",
+  "start": 62.4,
+  "end": 62.43
+ },
+ {
+  "word": "courtroom",
+  "start": 62.43,
+  "end": 63.05
+ },
+ {
+  "word": "war",
+  "start": 63.05,
+  "end": 63.41
+ }
+]
