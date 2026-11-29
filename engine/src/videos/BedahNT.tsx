@@ -250,7 +250,7 @@ const SceneAWS: React.FC<{ t: number; f: number }> = ({ t, f }) => {
         <Tower p={[0, 0, 0]} h={5.2} w={3} color="#8fa3cc" sign="NOVATECH" />
       </group>
       {t >= at("s3b09") ? (
-        <Sign p={[0.4, 5.6, -2]} s={[6.2, 0.8]} text="2019 — THE SAME YEAR, NOVATECH IS BORN" bg="#101728" fg="#ffd36a" size={42} />
+        <Sign p={[-3.5, 5.9, -2]} s={[6.2, 0.8]} text="2019 — THE SAME YEAR, NOVATECH IS BORN" bg="#101728" fg="#ffd36a" size={42} />
       ) : null}
       <Person p={[-1.5, 0, 1.8]} h={2.7} look={cynthiaLook} f={f} pose={{ mood: collapsed ? "deadpan" : "smile", arms: "hold", lookX: 0.3 }} />
       <Person p={[1.2, 0, 1.8]} h={2.7} look={eddyLook} f={f} pose={{ mood: collapsed ? "deadpan" : "smile", arms: "down", lookX: -0.3 }} />
@@ -372,7 +372,7 @@ const ScenePitch: React.FC<{ t: number; f: number }> = ({ t, f }) => {
           txt(c, "$650,000,000+ RAISED — SEC", W / 2, H * 0.7, 38, "#f5f7fa");
         }} />
       ) : null}
-      <Sign p={[-4.4, 5.6, -3]} s={[4.6, 0.78]} text="THE PITCH — per the regulators" bg="#5e1420" fg="#ffd36a" size={38} />
+      <Sign p={[4.6, 5.0, -3]} s={[4.6, 0.78]} text="THE PITCH — per the regulators" bg="#5e1420" fg="#ffd36a" size={38} />
     </Stage>
   );
 };
@@ -436,7 +436,7 @@ const SceneMachine: React.FC<{ t: number; f: number }> = ({ t, f }) => {
         const lt = ((t - at("s5b12")) * 0.3 + i / 2) % 1;
         return <Coin key={"cy" + i} p={arcPos([-0.5, 1.8, -2.2], [-8.6, 1.8, 1], 2.0, lt)} s={0.8} />;
       }) : null}
-      <Board p={[-6.4, 5.4, -3]} w={6.6} h={3.2} px={[940, 460]} draw={(c, W, H) => {
+      <Board p={[-6.4, 4.5, -3]} w={6.6} h={3.2} px={[940, 460]} draw={(c, W, H) => {
         c.fillStyle = "#0d1526"; c.fillRect(0, 0, W, H);
         if (t < at("s5b07")) {
           txt(c, "IN — AUG 2019 → MAY 2023", W / 2, H * 0.18, 32, "#8ae8ff", "center", 700);
@@ -455,7 +455,6 @@ const SceneMachine: React.FC<{ t: number; f: number }> = ({ t, f }) => {
           txt(c, "no trading profit funded anything", W / 2, H * 0.82, 30, "#f5f7fa", "center", 700);
         }
       }} />
-      <Sign p={[-8.2, 6.6, -3]} s={[4.8, 0.78]} text="THE MACHINE — per the court filing" bg="#5e1420" fg="#ffd36a" size={42} />
     </Stage>
   );
 };
@@ -580,11 +579,11 @@ const SceneLaw: React.FC<{ t: number; f: number }> = ({ t, f }) => {
           <Chair p={[2.2, 0, 2.8]} rotY={Math.PI} color="#232842" />
           <Sign p={[-2.2, 0.72, 3.9]} s={[2.7, 0.55]} text="CYNTHIA" bg="#101728" fg="#5a6a8a" size={60} />
           <Sign p={[2.2, 0.72, 3.9]} s={[2.7, 0.55]} text="EDDY" bg="#101728" fg="#5a6a8a" size={60} />
-          <Sign p={[0, 5.9, 1.5]} s={[6.6, 0.8]} text="THE DEFENCE TABLE — EMPTY" bg="#101728" fg="#ff9db0" size={44} />
+          <Sign p={[0, 4.9, 1.5]} s={[6.6, 0.8]} text="THE DEFENCE TABLE — EMPTY" bg="#101728" fg="#ff9db0" size={44} />
         </group>
       ) : null}
       {t >= at("s7b10") ? (
-        <Sign p={[0, 1.4, 3.2]} s={[8.4, 0.75]} text="SEC CASE: CIVIL — ALLEGATIONS NOT PROVEN IN COURT" bg="#12351f" fg="#7be495" size={38} />
+        <Sign p={[-6.9, 1.3, 1.5]} s={[5.8, 0.75]} text="SEC CASE: CIVIL — ALLEGATIONS UNPROVEN" bg="#12351f" fg="#7be495" size={38} />
       ) : null}
     </Stage>
   );
@@ -687,7 +686,7 @@ const SceneLessons: React.FC<{ t: number; f: number }> = ({ t, f }) => {
           txt(c, "LESS THAN 0.5% OF THE JUDGMENT", W / 2, H * 0.72, 36, "#ff5040");
           txt(c, "recovered from the founders: nothing announced", W / 2, H * 0.88, 30, "#8ae8ff", "center", 700);
         }} />
-      ) : (
+      ) : t < at("s9b15") ? (
         <group>
           <Board p={[0, 3.8, -1]} w={11.4} h={4.4} px={[1250, 480]} draw={(c, W, H) => {
             c.fillStyle = "#0d1526"; c.fillRect(0, 0, W, H);
@@ -706,7 +705,7 @@ const SceneLessons: React.FC<{ t: number; f: number }> = ({ t, f }) => {
             }} />
           ) : null}
         </group>
-      )}
+      ) : null}
       {t >= at("s9b07") && t < at("s9b09") ? (
         <group>
           <Person p={[-3.4, 0, 1.8]} h={2.5} look={investorLook} f={f} pose={{ mood: "worry", arms: "down", lookX: 0.3 }} />
