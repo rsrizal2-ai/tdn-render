@@ -209,7 +209,7 @@ const S4 = ({ t, f }: Ctx) => {
     <Floor kind="tile" a="#1d2a44" b="#182338" unit={2.6} w={58} d={48} />
     <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#26334d" line={0} />
     {/* a wall calendar stuck on December 1, a form stamped OFFLINE */}
-    <CanvasPlane p={[-7.0, 6.2, -9.6]} s={[5.6, 5.15]} px={[512, 471]} frame="#e5233a" draw={(c, W, H) => {
+    <CanvasPlane p={[-5.6, 6.2, -9.6]} s={[5.6, 5.15]} px={[512, 471]} frame="#e5233a" draw={(c, W, H) => {
       c.fillStyle = "#f5f7fa"; c.fillRect(0, 0, W, H);
       c.fillStyle = "#e5233a"; c.fillRect(0, 0, W, 108);
       c.fillStyle = "#ffffff"; c.font = "900 62px Inter, Arial"; c.textAlign = "center"; c.textBaseline = "middle";
