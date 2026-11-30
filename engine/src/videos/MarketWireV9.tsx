@@ -194,7 +194,7 @@ const S2 = ({ t }: Ctx) => {
     <Floor kind="tile" a="#131c2e" b="#0f1624" unit={2.4} w={60} d={52} />
     <Box p={[0, 6.4, -12.5]} s={[30, 12.8, 0.4]} color="#16233a" line={0} />
     <Rocket p={[-5.6, 1.2, -7.2]} t={t} s={0.8} />
-    <ECar p={[5.4, 0, -6.6]} s={0.8} />
+    <ECar p={[4.6, 0, -6.6]} s={0.8} />
     <Sign p={[0, 17.2, -12]} s={[11.8, 0.95]} text="WALL STREET JOURNAL — 30 NOV" bg="#101828" fg="#ffd36a" size={72} frame="#c9a227" />
     {sK > 0.02 ? <group position={[-4.4, 12.4, -10.5]} scale={[sK, sK, 1]}><Board p={[0, 0, 0]} w={8.0} bg="#0d2f47" frame="#38b6d9" lines={[{ t: "SPACEX", s: 64, c: "#8ae8ff" }, { t: "~$1.8 TRILLION", s: 56, c: "#f5f7fa" }]} /></group> : null}
     {tK > 0.02 ? <group position={[4.4, 12.4, -10.5]} scale={[tK, tK, 1]}><Board p={[0, 0, 0]} w={8.0} bg="#2a0f14" frame="#e5233a" lines={[{ t: "TESLA", s: 64, c: "#ff9a8a" }, { t: "~$1.6 TRILLION", s: 56, c: "#f5f7fa" }]} /></group> : null}
@@ -218,10 +218,10 @@ const S3 = ({ t }: Ctx) => {
     <Floor kind="tile" a="#241a12" b="#1b140c" unit={2.4} w={60} d={52} />
     <Box p={[0, 6.4, -12.5]} s={[30, 12.8, 0.4]} color="#2e2114" line={0} />
     {/* the old record vs the new one: a short blue bar, a towering gold bar */}
-    <Box p={[-4.6, 0.7, -5.4]} s={[2.2, 1.4, 1.0]} color="#2f6fb2" line={2} />
+    <Box p={[-3.9, 0.7, -5.4]} s={[2.2, 1.4, 1.0]} color="#2f6fb2" line={2} />
     <Box p={[4.2, 3.9, -5.4]} s={[2.6, 7.8, 1.0]} color="#c9a227" line={2} />
     <Box p={[0, 0.12, -5.0]} s={[11.0, 0.24, 0.7]} color="#8a7bff" line={1} />
-    <Sign p={[-4.6, 2.6, -5.0]} s={[4.6, 0.85]} text="VODAFONE 2000" bg="#0d2f47" fg="#8ae8ff" size={72} frame="#38b6d9" />
+    <Sign p={[-3.9, 2.6, -5.0]} s={[4.6, 0.85]} text="VODAFONE 2000" bg="#0d2f47" fg="#8ae8ff" size={72} frame="#38b6d9" />
     <Sign p={[4.2, 8.6, -5.0]} s={[4.8, 0.85]} text="SPACEX + TESLA" bg="#1d1608" fg="#ffd36a" size={68} frame="#c9a227" />
     {tK > 0.02 ? <group position={[0, 13.6, -10.5]} scale={[tK, tK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#101828" frame="#c9a227" lines={[{ t: "TOGETHER: $3.4 TRILLION", s: 62, c: "#ffd36a" }]} /></group> : null}
     {vK > 0.02 ? <group position={[0, 10.4, -10.4]} scale={[vK, vK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#0d2f47" frame="#38b6d9" lines={[{ t: "BIGGEST EVER: $183 BILLION", s: 56, c: "#8ae8ff" }]} /></group> : null}
@@ -292,7 +292,7 @@ const S6 = ({ t }: Ctx) => {
     <Lights warm="#ffe9c4" />
     <Floor kind="tile" a="#241a12" b="#1b140c" unit={2.4} w={60} d={52} />
     <Box p={[0, 6.4, -12.5]} s={[30, 12.8, 0.4]} color="#2e2114" line={0} />
-    <VoteBox p={[-5.4, 0, -5.0]} />
+    <VoteBox p={[-4.6, 0, -5.0]} />
     <Bull p={[4.6, 0, -3.3]} t={t} pose="down" s={0.8} />
     <Plant p={[9.0, 0, -4.5]} />
     {nK > 0.02 ? <group position={[0, 13.6, -10.5]} scale={[nK, nK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#2a0f14" frame="#e5233a" lines={[{ t: "NOTHING IS SIGNED", s: 68, c: "#ff9a8a" }]} /></group> : null}
@@ -340,7 +340,7 @@ export const MarketWireV9: React.FC = () => {
       <Grade t={t} shaft={false} tint={t < 8.75 ? "rgba(255,150,60,.06)" : t < 18.22 ? "rgba(120,190,255,.06)" : t < 29.5 ? "rgba(255,200,110,.06)" : t < 36.04 ? "rgba(150,90,255,.06)" : t < 43.18 ? "rgba(255,200,110,.06)" : t < 50.98 ? "rgba(255,80,60,.06)" : "rgba(255,200,110,.06)"} />
       {/* S1 chip: data basis */}
       {t > 0.4 && t < 2.3 ? (
-        <div style={{ position: "absolute", left: 0, right: 0, top: 260, textAlign: "center" }}>
+        <div style={{ position: "absolute", left: 0, right: 0, top: 360, textAlign: "center" }}>
           <span style={{ display: "inline-block", background: "rgba(10,16,30,.88)", color: "#ffd36a", fontFamily: "Inter, Arial", fontWeight: 900, fontSize: 38, padding: "16px 30px", borderRadius: 18 }}>
             30 NOV 2026 · WALL STREET JOURNAL
           </span>
