@@ -312,14 +312,6 @@ export const TdnV27: React.FC = () => {
       <Scene start={CUTS[4]} end={CUTS[5]} bg="#141d2e">{(c) => <S5 {...c} />}</Scene>
       <Scene start={CUTS[5]} end={CUTS[6]} bg="#0c1626" trans="whip">{(c) => <S6 {...c} />}</Scene>
       <Grade t={t} shaft={false} tint={t < 12.85 ? "rgba(120,170,255,.06)" : t < 26.54 ? "rgba(120,170,255,.06)" : t < 38.53 ? "rgba(255,200,110,.05)" : t < 47.12 ? "rgba(255,120,100,.06)" : t < 53.42 ? "rgba(255,80,80,.06)" : "rgba(120,170,255,.06)"} />
-      {/* S1 chip: what this is */}
-      {t > 0.4 && t < 2.6 ? (
-        <div style={{ position: "absolute", left: 0, right: 0, top: 150, textAlign: "center" }}>
-          <span style={{ display: "inline-block", background: "rgba(10,16,30,.88)", color: "#8ae8ff", fontFamily: "Inter, Arial", fontWeight: 900, fontSize: 38, padding: "14px 26px", borderRadius: 18 }}>
-            RUSSIA HITS UKRAINE'S POWER GRID
-          </span>
-        </div>
-      ) : null}
       <Captions />
     </AbsoluteFill>
   );
