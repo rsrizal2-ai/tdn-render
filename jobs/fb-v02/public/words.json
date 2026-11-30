@@ -1,0 +1,702 @@
+[
+ {
+  "word": "Thirty",
+  "start": 0.0,
+  "end": 0.25
+ },
+ {
+  "word": "thousand",
+  "start": 0.25,
+  "end": 0.74
+ },
+ {
+  "word": "dead",
+  "start": 0.74,
+  "end": 1.13
+ },
+ {
+  "word": "prosecutors",
+  "start": 1.13,
+  "end": 1.75
+ },
+ {
+  "word": "say",
+  "start": 1.75,
+  "end": 2.13
+ },
+ {
+  "word": "and",
+  "start": 2.26,
+  "end": 2.4
+ },
+ {
+  "word": "today",
+  "start": 2.4,
+  "end": 2.77
+ },
+ {
+  "word": "Rodrigo",
+  "start": 2.91,
+  "end": 3.38
+ },
+ {
+  "word": "Duterte",
+  "start": 3.38,
+  "end": 3.96
+ },
+ {
+  "word": "sat",
+  "start": 3.96,
+  "end": 4.28
+ },
+ {
+  "word": "in",
+  "start": 4.28,
+  "end": 4.37
+ },
+ {
+  "word": "a",
+  "start": 4.37,
+  "end": 4.41
+ },
+ {
+  "word": "courtroom",
+  "start": 4.41,
+  "end": 4.96
+ },
+ {
+  "word": "at",
+  "start": 4.96,
+  "end": 5.08
+ },
+ {
+  "word": "The",
+  "start": 5.08,
+  "end": 5.14
+ },
+ {
+  "word": "Hague",
+  "start": 5.14,
+  "end": 5.63
+ },
+ {
+  "word": "But",
+  "start": 5.88,
+  "end": 6.01
+ },
+ {
+  "word": "here",
+  "start": 6.01,
+  "end": 6.19
+ },
+ {
+  "word": "is",
+  "start": 6.19,
+  "end": 6.27
+ },
+ {
+  "word": "the",
+  "start": 6.27,
+  "end": 6.35
+ },
+ {
+  "word": "twist",
+  "start": 6.35,
+  "end": 6.98
+ },
+ {
+  "word": "his",
+  "start": 6.98,
+  "end": 7.15
+ },
+ {
+  "word": "charge",
+  "start": 7.15,
+  "end": 7.48
+ },
+ {
+  "word": "sheet",
+  "start": 7.48,
+  "end": 7.79
+ },
+ {
+  "word": "names",
+  "start": 7.79,
+  "end": 8.14
+ },
+ {
+  "word": "only",
+  "start": 8.14,
+  "end": 8.5
+ },
+ {
+  "word": "eighty",
+  "start": 8.5,
+  "end": 8.72
+ },
+ {
+  "word": "murders",
+  "start": 8.72,
+  "end": 9.27
+ },
+ {
+  "word": "The",
+  "start": 9.45,
+  "end": 9.54
+ },
+ {
+  "word": "former",
+  "start": 9.54,
+  "end": 9.83
+ },
+ {
+  "word": "Philippine",
+  "start": 9.83,
+  "end": 10.32
+ },
+ {
+  "word": "president",
+  "start": 10.32,
+  "end": 10.83
+ },
+ {
+  "word": "pleaded",
+  "start": 10.83,
+  "end": 11.16
+ },
+ {
+  "word": "not",
+  "start": 11.16,
+  "end": 11.41
+ },
+ {
+  "word": "guilty",
+  "start": 11.41,
+  "end": 11.79
+ },
+ {
+  "word": "to",
+  "start": 11.79,
+  "end": 11.88
+ },
+ {
+  "word": "three",
+  "start": 11.88,
+  "end": 12.17
+ },
+ {
+  "word": "counts",
+  "start": 12.17,
+  "end": 12.49
+ },
+ {
+  "word": "of",
+  "start": 12.49,
+  "end": 12.57
+ },
+ {
+  "word": "crimes",
+  "start": 12.57,
+  "end": 12.95
+ },
+ {
+  "word": "against",
+  "start": 12.95,
+  "end": 13.26
+ },
+ {
+  "word": "humanity",
+  "start": 13.26,
+  "end": 13.77
+ },
+ {
+  "word": "Prosecutors",
+  "start": 13.95,
+  "end": 14.55
+ },
+ {
+  "word": "say",
+  "start": 14.55,
+  "end": 14.73
+ },
+ {
+  "word": "he",
+  "start": 14.73,
+  "end": 14.89
+ },
+ {
+  "word": "created",
+  "start": 14.89,
+  "end": 15.5
+ },
+ {
+  "word": "funded",
+  "start": 15.5,
+  "end": 16.06
+ },
+ {
+  "word": "and",
+  "start": 16.06,
+  "end": 16.22
+ },
+ {
+  "word": "armed",
+  "start": 16.22,
+  "end": 16.66
+ },
+ {
+  "word": "death",
+  "start": 16.66,
+  "end": 16.86
+ },
+ {
+  "word": "squads",
+  "start": 16.86,
+  "end": 17.45
+ },
+ {
+  "word": "Police",
+  "start": 17.64,
+  "end": 17.95
+ },
+ {
+  "word": "admit",
+  "start": 17.95,
+  "end": 18.23
+ },
+ {
+  "word": "six",
+  "start": 18.23,
+  "end": 18.54
+ },
+ {
+  "word": "thousand",
+  "start": 18.54,
+  "end": 18.98
+ },
+ {
+  "word": "two",
+  "start": 18.98,
+  "end": 19.16
+ },
+ {
+  "word": "hundred",
+  "start": 19.16,
+  "end": 19.42
+ },
+ {
+  "word": "and",
+  "start": 19.42,
+  "end": 19.51
+ },
+ {
+  "word": "fifty",
+  "start": 19.51,
+  "end": 19.84
+ },
+ {
+  "word": "two",
+  "start": 19.84,
+  "end": 20.05
+ },
+ {
+  "word": "deaths",
+  "start": 20.05,
+  "end": 20.51
+ },
+ {
+  "word": "Prosecutors",
+  "start": 20.51,
+  "end": 21.31
+ },
+ {
+  "word": "say",
+  "start": 21.31,
+  "end": 21.5
+ },
+ {
+  "word": "the",
+  "start": 21.5,
+  "end": 21.57
+ },
+ {
+  "word": "real",
+  "start": 21.57,
+  "end": 21.9
+ },
+ {
+  "word": "toll",
+  "start": 21.9,
+  "end": 22.21
+ },
+ {
+  "word": "could",
+  "start": 22.21,
+  "end": 22.36
+ },
+ {
+  "word": "reach",
+  "start": 22.36,
+  "end": 22.63
+ },
+ {
+  "word": "thirty",
+  "start": 22.63,
+  "end": 22.94
+ },
+ {
+  "word": "thousand",
+  "start": 22.94,
+  "end": 23.56
+ },
+ {
+  "word": "More",
+  "start": 23.79,
+  "end": 23.93
+ },
+ {
+  "word": "than",
+  "start": 23.93,
+  "end": 24.06
+ },
+ {
+  "word": "five",
+  "start": 24.06,
+  "end": 24.39
+ },
+ {
+  "word": "hundred",
+  "start": 24.39,
+  "end": 24.64
+ },
+ {
+  "word": "families",
+  "start": 24.64,
+  "end": 25.12
+ },
+ {
+  "word": "of",
+  "start": 25.12,
+  "end": 25.18
+ },
+ {
+  "word": "alleged",
+  "start": 25.18,
+  "end": 25.57
+ },
+ {
+  "word": "victims",
+  "start": 25.57,
+  "end": 26.0
+ },
+ {
+  "word": "are",
+  "start": 26.0,
+  "end": 26.05
+ },
+ {
+  "word": "represented",
+  "start": 26.05,
+  "end": 26.7
+ },
+ {
+  "word": "One",
+  "start": 26.82,
+  "end": 26.95
+ },
+ {
+  "word": "hundred",
+  "start": 26.95,
+  "end": 27.24
+ },
+ {
+  "word": "witnesses",
+  "start": 27.24,
+  "end": 27.73
+ },
+ {
+  "word": "will",
+  "start": 27.73,
+  "end": 27.83
+ },
+ {
+  "word": "testify",
+  "start": 27.83,
+  "end": 28.53
+ },
+ {
+  "word": "A",
+  "start": 28.72,
+  "end": 28.78
+ },
+ {
+  "word": "verdict",
+  "start": 28.78,
+  "end": 29.16
+ },
+ {
+  "word": "is",
+  "start": 29.16,
+  "end": 29.31
+ },
+ {
+  "word": "unlikely",
+  "start": 29.31,
+  "end": 29.85
+ },
+ {
+  "word": "before",
+  "start": 29.85,
+  "end": 30.15
+ },
+ {
+  "word": "2028",
+  "start": 30.15,
+  "end": 31.19
+ },
+ {
+  "word": "His",
+  "start": 31.19,
+  "end": 31.35
+ },
+ {
+  "word": "defense",
+  "start": 31.35,
+  "end": 31.73
+ },
+ {
+  "word": "admits",
+  "start": 31.73,
+  "end": 32.06
+ },
+ {
+  "word": "people",
+  "start": 32.06,
+  "end": 32.35
+ },
+ {
+  "word": "were",
+  "start": 32.35,
+  "end": 32.48
+ },
+ {
+  "word": "killed",
+  "start": 32.48,
+  "end": 32.95
+ },
+ {
+  "word": "but",
+  "start": 32.95,
+  "end": 33.15
+ },
+ {
+  "word": "says",
+  "start": 33.15,
+  "end": 33.41
+ },
+ {
+  "word": "they",
+  "start": 33.41,
+  "end": 33.49
+ },
+ {
+  "word": "were",
+  "start": 33.49,
+  "end": 33.61
+ },
+ {
+  "word": "not",
+  "start": 33.61,
+  "end": 33.86
+ },
+ {
+  "word": "crimes",
+  "start": 33.86,
+  "end": 34.27
+ },
+ {
+  "word": "against",
+  "start": 34.27,
+  "end": 34.6
+ },
+ {
+  "word": "humanity",
+  "start": 34.6,
+  "end": 35.25
+ },
+ {
+  "word": "and",
+  "start": 35.25,
+  "end": 35.36
+ },
+ {
+  "word": "Duterte",
+  "start": 35.36,
+  "end": 35.85
+ },
+ {
+  "word": "bears",
+  "start": 35.85,
+  "end": 36.18
+ },
+ {
+  "word": "no",
+  "start": 36.18,
+  "end": 36.39
+ },
+ {
+  "word": "responsibility",
+  "start": 36.39,
+  "end": 37.28
+ },
+ {
+  "word": "He",
+  "start": 37.47,
+  "end": 37.58
+ },
+ {
+  "word": "is",
+  "start": 37.58,
+  "end": 37.69
+ },
+ {
+  "word": "the",
+  "start": 37.69,
+  "end": 37.76
+ },
+ {
+  "word": "second",
+  "start": 37.76,
+  "end": 38.15
+ },
+ {
+  "word": "former",
+  "start": 38.15,
+  "end": 38.5
+ },
+ {
+  "word": "head",
+  "start": 38.5,
+  "end": 38.69
+ },
+ {
+  "word": "of",
+  "start": 38.69,
+  "end": 38.77
+ },
+ {
+  "word": "state",
+  "start": 38.77,
+  "end": 39.19
+ },
+ {
+  "word": "ever",
+  "start": 39.19,
+  "end": 39.44
+ },
+ {
+  "word": "tried",
+  "start": 39.44,
+  "end": 39.79
+ },
+ {
+  "word": "here",
+  "start": 39.79,
+  "end": 40.23
+ },
+ {
+  "word": "The",
+  "start": 40.23,
+  "end": 40.3
+ },
+ {
+  "word": "first",
+  "start": 40.3,
+  "end": 40.69
+ },
+ {
+  "word": "was",
+  "start": 40.69,
+  "end": 40.83
+ },
+ {
+  "word": "acquitted",
+  "start": 40.83,
+  "end": 41.48
+ },
+ {
+  "word": "Thirty",
+  "start": 41.48,
+  "end": 41.75
+ },
+ {
+  "word": "thousand",
+  "start": 41.75,
+  "end": 42.22
+ },
+ {
+  "word": "deaths",
+  "start": 42.22,
+  "end": 42.7
+ },
+ {
+  "word": "Eighty",
+  "start": 42.85,
+  "end": 43.06
+ },
+ {
+  "word": "names",
+  "start": 43.06,
+  "end": 43.59
+ },
+ {
+  "word": "One",
+  "start": 43.71,
+  "end": 43.95
+ },
+ {
+  "word": "courtroom",
+  "start": 43.95,
+  "end": 44.5
+ },
+ {
+  "word": "Will",
+  "start": 44.68,
+  "end": 44.8
+ },
+ {
+  "word": "justice",
+  "start": 44.8,
+  "end": 45.24
+ },
+ {
+  "word": "catch",
+  "start": 45.24,
+  "end": 45.51
+ },
+ {
+  "word": "up",
+  "start": 45.51,
+  "end": 45.72
+ },
+ {
+  "word": "The",
+  "start": 45.72,
+  "end": 45.95
+ },
+ {
+  "word": "Daily",
+  "start": 45.95,
+  "end": 46.31
+ },
+ {
+  "word": "Toon",
+  "start": 46.31,
+  "end": 46.64
+ },
+ {
+  "word": "News",
+  "start": 46.64,
+  "end": 47.11
+ }
+]
