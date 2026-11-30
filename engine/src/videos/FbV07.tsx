@@ -121,7 +121,7 @@ const S1 = ({ t, f }: Ctx) => {
     {/* a student at a desk at night, laptop flashing a password warning */}
     <Box p={[-1.2, 1.0, -5.2]} s={[5.2, 2.0, 2.2]} color="#5a3a1e" line={2} />
     <Laptop p={[0.4, 2.0, -5.0]} screen="#2a0f14" glow="#ff5a4c" />
-    <Person p={[-3.6, 2.0, -5.0]} h={3.85} look={student} f={f} pose={{ mood: "shock", arms: "up", armK: 0.8, armR: [0.4, 1.3], lookX: 0.5, nerv: 0.4 }} />
+    <Person p={[-4.8, 0, -5.0]} h={3.85} look={student} f={f} pose={{ mood: "shock", arms: "up", armK: 0.8, armR: [0.4, 1.3], lookX: 0.5, nerv: 0.4 }} />
     <Person p={[4.6, 0, -4.6]} h={3.7} look={parent} f={f} pose={{ mood: "worry", arms: "head", armK: 0.7, lookX: -0.5, nerv: 0.35 }} />
     <Plant p={[-9.2, 0, -3.6]} />
     {bK > 0.02 && t < 1.42 ? <group position={[0, 13.4, -10.4]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#2a0f14" frame="#e5233a" lines={[{ t: "THE SAT WAS", s: 72, c: "#ff9a8a" }, { t: "HACKED", s: 96, c: "#ff3b3b" }]} /></group> : null}
@@ -153,7 +153,7 @@ const S2 = ({ t, f }: Ctx) => {
       c.fillText("BREACH", W / 2, H / 2 - 40);
       c.fillStyle = "#f5f7fa"; c.font = "900 44px Inter, Arial"; c.fillText("CONFIRMED FRIDAY", W / 2, H / 2 + 44);
     }} />
-    <Person p={[-2.2, 2.0, -5.0]} h={3.85} look={official} f={f} pose={{ mood: "worry", arms: "point", armK: 0.85, armR: [0.9, 0.4], lookX: 0.5 }} />
+    <Person p={[-1.2, 0, -5.0]} h={3.85} look={official} f={f} pose={{ mood: "worry", arms: "point", armK: 0.85, armR: [0.9, 0.4], lookX: 0.5 }} />
     <Person p={[5.6, 0, -4.6]} h={3.7} look={student} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.5, hunch: 0.3, nerv: 0.3 }} />
     <Plant p={[-9.2, 0, -3.6]} />
     {bK > 0.02 && t < 9.89 ? <group position={[0, 13.4, -10.4]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#101828" frame="#38b6d9" lines={[{ t: "COLLEGE BOARD", s: 72, c: "#8ae8ff" }, { t: "CONFIRMS THE BREACH", s: 58, c: "#f5f7fa" }]} /></group> : null}
@@ -186,7 +186,7 @@ const S3 = ({ t, f }: Ctx) => {
       c.fillStyle = "#ff5a4c"; c.fillText("> access granted", 30, 220);
       c.fillStyle = "#8ae8ff"; c.fillText("> AI AGENT ACTIVE", 30, 300);
     }} />
-    <Person p={[-2.2, 2.0, -5.0]} h={3.85} look={hacker} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.85, armR: [0.9, 0.4], lookX: 0.5 }} />
+    <Person p={[-1.2, 0, -5.0]} h={3.85} look={hacker} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.85, armR: [0.9, 0.4], lookX: 0.5 }} />
     <Glow p={[-3.4, 3.4, -4.4]} r={3.0} color="#2fd46a" o={0.22} />
     {bK > 0.02 && t < 16.78 ? <group position={[0, 13.4, -10.4]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#160d18" frame="#8a7bff" lines={[{ t: "AI TOOLS", s: 88, c: "#c9b8ff" }, { t: "FOUND THE FLAW", s: 62, c: "#f5f7fa" }]} /></group> : null}
     {sK > 0.02 && t < 17.9 ? <group position={[0, 9.8, -10]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[8.0, 0.95]} text="REPORTEDLY: ARTEX" bg="#101828" fg="#ffd36a" size={92} frame="#c9a227" /></group> : null}
@@ -209,7 +209,7 @@ const S4 = ({ t, f }: Ctx) => {
     <Floor kind="tile" a="#1d2a44" b="#182338" unit={2.6} w={58} d={48} />
     <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#26334d" line={0} />
     {/* a wall calendar stuck on December 1, a form stamped OFFLINE */}
-    <CanvasPlane p={[-4.6, 6.2, -9.6]} s={[5.6, 5.15]} px={[512, 471]} frame="#e5233a" draw={(c, W, H) => {
+    <CanvasPlane p={[-7.0, 6.2, -9.6]} s={[5.6, 5.15]} px={[512, 471]} frame="#e5233a" draw={(c, W, H) => {
       c.fillStyle = "#f5f7fa"; c.fillRect(0, 0, W, H);
       c.fillStyle = "#e5233a"; c.fillRect(0, 0, W, 108);
       c.fillStyle = "#ffffff"; c.font = "900 62px Inter, Arial"; c.textAlign = "center"; c.textBaseline = "middle";
@@ -229,7 +229,7 @@ const S4 = ({ t, f }: Ctx) => {
     <Person p={[0.6, 0, -3.4]} h={3.7} look={parent} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.4, nerv: 0.3 }} />
     {bK > 0.02 && t < 22.5 ? <group position={[0, 13.4, -10.4]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#2a0f14" frame="#e5233a" lines={[{ t: "REGISTRATION", s: 72, c: "#ff9a8a" }, { t: "OFFLINE", s: 72, c: "#f5f7fa" }]} /></group> : null}
     {cK > 0.02 && t < 25.52 ? <group position={[0, 10.0, -10]} scale={[cK, cK, 1]}><Sign p={[0, 0, 0]} s={[11.6, 0.95]} text="CSS PROFILE: OFFLINE" bg="#101828" fg="#ffd36a" size={80} frame="#c9a227" /></group> : null}
-    {tK > 0.02 ? <group position={[0, 6.6, -9.6]} scale={[tK, tK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#0d2f1a" frame="#2fd46a" lines={[{ t: "TEST SCORES", s: 68, c: "#8affc1" }, { t: "NOT ACCESSED", s: 68, c: "#f5f7fa" }]} /></group> : null}
+    {tK > 0.02 ? <group position={[0, 6.6, -9.2]} scale={[tK, tK, 1]}><Board p={[0, 0, 0]} w={11.0} bg="#0d2f1a" frame="#2fd46a" lines={[{ t: "TEST SCORES", s: 68, c: "#8affc1" }, { t: "NOT ACCESSED", s: 68, c: "#f5f7fa" }]} /></group> : null}
   </>);
 };
 
@@ -269,7 +269,7 @@ const S6 = ({ t, f }: Ctx) => {
   const mK = seg(t, 35.61, 36.16, Easing.out(Easing.back(1.7)));
   const sK = seg(t, 37.6, 38.15, Easing.out(Easing.back(1.7)));
   const tK = seg(t, 39.84, 40.39, Easing.out(Easing.back(2.2)));
-  const brandK = seg(t, 42.33, 42.88, Easing.out(Easing.back(1.7)));
+  const brandK = seg(t, 41.9, 42.45, Easing.out(Easing.back(1.7)));
   return (<>
     <Cam t={t} keys={K6} impacts={[[35.6, 0.09]]} />
     <Lights warm="#ffe9c4" />
