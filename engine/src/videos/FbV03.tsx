@@ -128,7 +128,7 @@ const S1 = ({ t, f }: Ctx) => {
     <Person p={[-4.4, 0, -5.6]} h={3.85} look={scientist} f={f} pose={{ mood: "worry", arms: "point", armK: 0.85, armR: [0.9, 0.4], lookX: 0.5 }} />
     <Person p={[5.8, 0, -5.4]} h={3.85} look={official} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.5, hunch: 0.3, nerv: 0.25 }} />
     <Plant p={[-9.2, 0, -3.6]} />
-    {b0K > 0.02 && t < 1.14 ? <group position={[0, 13.4, -10.4]} scale={[b0K, b0K, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#2a0f14" frame="#e5233a" lines={[{ t: "7.4", s: 92, c: "#ff3b3b" }]} /></group> : null}
+    {b0K > 0.02 && t < 1.14 ? <group position={[0, 13.4, -10.4]} scale={[b0K, b0K, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#2a0f14" frame="#e5233a" lines={[{ t: "MAGNITUDE 7.4", s: 92, c: "#ff3b3b" }]} /></group> : null}
     {bK > 0.02 && t < 2.52 ? <group position={[0, 13.4, -10.4]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#2a0f14" frame="#e5233a" lines={[{ t: "MONSTER QUAKE", s: 72, c: "#ff9a8a" }]} /></group> : null}
     {sK > 0.02 && t < 4.85 ? <group position={[0, 10.0, -10]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[9.4, 0.95]} text="ALASKA" bg="#101828" fg="#ffd36a" size={92} frame="#c9a227" /></group> : null}
     {b2K > 0.02 ? <group position={[0, 6.6, -9.4]} scale={[b2K, b2K, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#0d2f47" frame="#38b6d9" lines={[{ t: "THE OCEAN WAS", s: 64, c: "#8ae8ff" }, { t: "THE THREAT", s: 64, c: "#f5f7fa" }]} /></group> : null}
