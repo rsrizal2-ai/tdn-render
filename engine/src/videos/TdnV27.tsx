@@ -145,7 +145,7 @@ const S1 = ({ t, f }: Ctx) => {
     <Person p={[2.6, 0, -3.2]} h={3.75} look={residentB} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.3, nerv: 0.35 }} />
     <Sign p={[0, 17.4, -12]} s={[11.6, 0.95]} text="UKRAINE — 30 NOVEMBER" bg="#101828" fg="#8ae8ff" size={88} frame="#38b6d9" />
     {bK > 0.02 ? <group position={[0, 13.2, -11]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#2a0f14" frame="#e5233a" lines={[{ t: "850,000 PEOPLE", s: 88, c: "#ff9a8a" }]} /></group> : null}
-    {b2K > 0.02 ? <group position={[0, 9.8, -10.2]} scale={[b2K, b2K, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#101828" frame="#c9a227" lines={[{ t: "NO POWER.", s: 80, c: "#f5f7fa" }, { t: "NO HEAT.", s: 80, c: "#ffd36a" }]} /></group> : null}
+    {b2K > 0.02 ? <group position={[0, 9.8, -9.8]} scale={[b2K, b2K, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#101828" frame="#c9a227" lines={[{ t: "NO POWER.", s: 80, c: "#f5f7fa" }, { t: "NO HEAT.", s: 80, c: "#ffd36a" }]} /></group> : null}
     {stK > 0.02 ? <group position={[0, 6.4, -9.8]} scale={[stK, stK, 1]}><Stamp p={[0, 0, 0]} w={9.6} text="WINTER" /></group> : null}
     {sK > 0.02 && t < 11.0 ? <group position={[0, 4.4, -9.4]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[11.4, 0.95]} text="SIX REGIONS AT ONCE" bg="#0d2f47" fg="#8ae8ff" size={80} frame="#38b6d9" /></group> : null}
     {b3K > 0.02 ? <group position={[0, 4.4, -9.4]} scale={[b3K, b3K, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#1d1608" frame="#c9a227" lines={[{ t: "NINE REGIONS", s: 72, c: "#ffd36a" }, { t: "IN THE DARK", s: 72, c: "#f5f7fa" }]} /></group> : null}
@@ -175,8 +175,8 @@ const S2 = ({ t, f }: Ctx) => {
     <Person p={[2.8, 0, -3.2]} h={3.8} look={residentC} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.3, nerv: 0.35 }} />
     {sK > 0.02 && t < 14.2 ? <group position={[0, 14.6, -11]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[12.4, 0.95]} text="DNIPROPETROVSK" bg="#101828" fg="#ffd36a" size={84} frame="#c9a227" /></group> : null}
     {bK > 0.02 && t < 18.5 ? <group position={[0, 13.4, -11]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#2a0f14" frame="#e5233a" lines={[{ t: "600,000+ WITHOUT", s: 66, c: "#ff9a8a" }, { t: "POWER", s: 88, c: "#f5f7fa" }]} /></group> : null}
-    {s2K > 0.02 && t < 19.6 ? <group position={[0, 10.2, -10.2]} scale={[s2K, s2K, 1]}><Sign p={[0, 0, 0]} s={[10.4, 0.95]} text="KHARKIV" bg="#0d2f47" fg="#8ae8ff" size={96} frame="#38b6d9" /></group> : null}
-    {b2K > 0.02 && t < 22.2 ? <group position={[0, 8.2, -10]} scale={[b2K, b2K, 1]}><Board p={[0, 0, 0]} w={11.6} bg="#101828" frame="#c9a227" lines={[{ t: "250,000 MORE", s: 76, c: "#ffd36a" }, { t: "WENT DARK", s: 76, c: "#f5f7fa" }]} /></group> : null}
+    {s2K > 0.02 && t < 19.6 ? <group position={[0, 10.2, -9.8]} scale={[s2K, s2K, 1]}><Sign p={[0, 0, 0]} s={[10.4, 0.95]} text="KHARKIV" bg="#0d2f47" fg="#8ae8ff" size={96} frame="#38b6d9" /></group> : null}
+    {b2K > 0.02 && t < 22.2 ? <group position={[0, 8.2, -9.8]} scale={[b2K, b2K, 1]}><Board p={[0, 0, 0]} w={11.6} bg="#101828" frame="#c9a227" lines={[{ t: "250,000 MORE", s: 76, c: "#ffd36a" }, { t: "WENT DARK", s: 76, c: "#f5f7fa" }]} /></group> : null}
     {stK > 0.02 ? <group position={[0, 5.6, -9.6]} scale={[stK, stK, 1]}><Stamp p={[0, 0, 0]} w={12.4} text="850,000 IN ONE NIGHT" /></group> : null}
   </>);
 };
@@ -207,7 +207,7 @@ const S3 = ({ t, f }: Ctx) => {
     <Person p={[1.6, 0, -3.4]} h={3.7} look={residentB} f={f} pose={{ mood: "worry", arms: "head", armK: 0.7, lookX: -0.4, nerv: 0.35 }} />
     <Sign p={[0, 17.4, -12]} s={[8.4, 0.95]} text="HOSPITAL" bg="#101828" fg="#8ae8ff" size={96} frame="#38b6d9" />
     {bK > 0.02 && t < 28.3 ? <group position={[0, 13.4, -11]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#101828" frame="#c9a227" lines={[{ t: "HOSPITALS ON", s: 72, c: "#ffd36a" }, { t: "GENERATORS", s: 80, c: "#f5f7fa" }]} /></group> : null}
-    {sK > 0.02 && t < 36.0 ? <group position={[0, 9.8, -10.2]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[12.6, 0.95]} text="APARTMENT BLOCKS WENT COLD" bg="#2a0f14" fg="#ff9a8a" size={70} frame="#e5233a" /></group> : null}
+    {sK > 0.02 && t < 36.0 ? <group position={[0, 13.4, -11]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[12.6, 0.95]} text="APARTMENT BLOCKS WENT COLD" bg="#2a0f14" fg="#ff9a8a" size={70} frame="#e5233a" /></group> : null}
     {b2K > 0.02 ? <group position={[0, 6.4, -9.8]} scale={[b2K, b2K, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#2a0f14" frame="#e5233a" lines={[{ t: "79 TIMES", s: 88, c: "#ff9a8a" }, { t: "IN ONE WEEK", s: 72, c: "#f5f7fa" }]} /></group> : null}
   </>);
 };
@@ -237,8 +237,8 @@ const S4 = ({ t, f }: Ctx) => {
     <Person p={[2.4, 0, -3.2]} h={3.7} look={residentB} f={f} pose={{ mood: "worry", arms: "head", armK: 0.7, lookX: -0.4, nerv: 0.3 }} />
     <Person p={[4.6, 0, -3.8]} h={3.6} look={residentC} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.4, nerv: 0.25 }} />
     {bK > 0.02 && t < 41.3 ? <group position={[0, 13.4, -11]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#101828" frame="#c9a227" lines={[{ t: "HOURLY POWER CUTS", s: 72, c: "#ffd36a" }, { t: "ACROSS MOST OF THE COUNTRY", s: 48, c: "#f5f7fa" }]} /></group> : null}
-    {sK > 0.02 && t < 43.0 ? <group position={[0, 10.0, -10.2]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[11.2, 0.95]} text="SCHEDULED — NOT RANDOM" bg="#0d2f47" fg="#8ae8ff" size={76} frame="#38b6d9" /></group> : null}
-    {b2K > 0.02 && t < 45.8 ? <group position={[0, 9.8, -10.2]} scale={[b2K, b2K, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#2a0f14" frame="#e5233a" lines={[{ t: "ZAPORIZHZHIA:", s: 64, c: "#ff9a8a" }, { t: "AT LEAST 9 INJURED", s: 64, c: "#f5f7fa" }]} /></group> : null}
+    {sK > 0.02 && t < 43.0 ? <group position={[0, 13.4, -11]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[11.2, 0.95]} text="SCHEDULED — NOT RANDOM" bg="#0d2f47" fg="#8ae8ff" size={76} frame="#38b6d9" /></group> : null}
+    {b2K > 0.02 && t < 45.8 ? <group position={[0, 13.4, -11]} scale={[b2K, b2K, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#2a0f14" frame="#e5233a" lines={[{ t: "ZAPORIZHZHIA:", s: 64, c: "#ff9a8a" }, { t: "AT LEAST 9 INJURED", s: 64, c: "#f5f7fa" }]} /></group> : null}
     {s2K > 0.02 ? <group position={[0, 6.4, -9.8]} scale={[s2K, s2K, 1]}><Sign p={[0, 0, 0]} s={[11.4, 0.95]} text="INCLUDING 2 CHILDREN" bg="#101828" fg="#ffd36a" size={84} frame="#c9a227" /></group> : null}
   </>);
 };
@@ -265,7 +265,7 @@ const S5 = ({ t, f }: Ctx) => {
     <Person p={[-5.6, 0, -3.4]} h={3.8} look={residentA} f={f} pose={{ mood: "worry", arms: "down", lookX: 0.5, nerv: 0.3 }} />
     <Person p={[5.6, 0, -3.4]} h={3.8} look={residentB} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.5, nerv: 0.3 }} />
     {bK > 0.02 && t < 48.3 ? <group position={[0, 13.4, -11]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#2a0f14" frame="#e5233a" lines={[{ t: "MOSCOW SAYS:", s: 64, c: "#ff9a8a" }, { t: "STRIKES WILL CONTINUE", s: 60, c: "#f5f7fa" }]} /></group> : null}
-    {sK > 0.02 && t < 50.0 ? <group position={[0, 9.8, -10.2]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[12.2, 0.95]} text="FUEL + ENERGY TARGETS" bg="#101828" fg="#ffd36a" size={78} frame="#c9a227" /></group> : null}
+    {sK > 0.02 && t < 50.0 ? <group position={[0, 13.4, -11]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[12.2, 0.95]} text="FUEL + ENERGY TARGETS" bg="#101828" fg="#ffd36a" size={78} frame="#c9a227" /></group> : null}
     {b2K > 0.02 ? <group position={[0, 6.6, -9.8]} scale={[b2K, b2K, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#160d18" frame="#e5233a" lines={[{ t: "IT CLAIMS THEY AID", s: 60, c: "#8ae8ff" }, { t: "THE MILITARY", s: 72, c: "#f5f7fa" }]} /></group> : null}
   </>);
 };
