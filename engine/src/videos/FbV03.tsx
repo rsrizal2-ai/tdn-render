@@ -122,8 +122,8 @@ const S1 = ({ t, f }: Ctx) => {
     <Floor kind="tile" a="#0d1a2e" b="#0a1424" unit={2.6} w={56} d={46} />
     {/* night seismic station: the monitor spikes as the quake hits */}
     <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#101d33" line={0} />
-    <Box p={[-6.8, 1.0, -5.4]} s={[2.4, 2.0, 1.2]} color="#5a3a1e" line={2} />
-    <ChartScreen p={[1.2, 5.0, -7.6]} s={[10, 5.0]} prog={chartProg} up={false} label="MAGNITUDE" big="7.4" bigK={0.62} />
+    <Box p={[-6.0, 1.0, -5.4]} s={[2.4, 2.0, 1.2]} color="#5a3a1e" line={2} />
+    <ChartScreen p={[1.2, 5.0, -7.6]} s={[10, 5.0]} prog={chartProg} up={false} label="MAGNITUDE" big="7.4" bigK={0.5} />
     <Person p={[-4.4, 0, -5.6]} h={3.85} look={scientist} f={f} pose={{ mood: "worry", arms: "point", armK: 0.85, armR: [0.9, 0.4], lookX: 0.5 }} />
     <Person p={[5.8, 0, -5.4]} h={3.85} look={official} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.5, hunch: 0.3, nerv: 0.25 }} />
     <Plant p={[-9.2, 0, -3.6]} />
@@ -147,11 +147,12 @@ const S2 = ({ t, f }: Ctx) => {
     <Lights warm="#ffd9a8" />
     <Floor kind="tile" a="#1d2a44" b="#182338" unit={2.6} w={58} d={48} />
     <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#26334d" line={0} />
-    {/* the ground splits open: dark slabs with a glowing red crack */}
-    <Box p={[-3.4, 0.12, -4.2]} s={[6.4, 0.24, 4.0]} color="#2c2c38" line={1} />
-    <Box p={[3.4, 0.12, -4.2]} s={[6.4, 0.24, 4.0]} color="#2c2c38" line={1} />
-    <Box p={[0, 0.14, -4.2]} s={[0.5, 0.28, 4.0]} color="#e5233a" line={0} />
-    <Glow p={[0, 0.6, -4.2]} r={2.2} color="#ff3b3b" o={0.35} />
+    {/* the ground splits open: pale slabs with a wide glowing red crack */}
+    <Box p={[-3.4, 0.12, -4.2]} s={[6.4, 0.24, 4.0]} color="#4a4a58" line={1} />
+    <Box p={[3.4, 0.12, -4.2]} s={[6.4, 0.24, 4.0]} color="#4a4a58" line={1} />
+    <Box p={[0, 0.16, -4.2]} s={[1.4, 0.32, 5.0]} color="#e5233a" line={0} />
+    <Box p={[0, 0.16, -1.6]} s={[1.4, 0.32, 1.2]} color="#e5233a" line={0} />
+    <Glow p={[0, 0.8, -4.2]} r={3.5} color="#ff3b3b" o={0.5} />
     <Person p={[-5.6, 0, -5.4]} h={3.85} look={scientist} f={f} pose={{ mood: "worry", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5 }} />
     <Person p={[5.6, 0, -5.4]} h={3.85} look={resident1} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.5, hunch: 0.3, nerv: 0.25 }} />
     <Plant p={[-9.2, 0, -3.6]} />
@@ -175,13 +176,13 @@ const S3 = ({ t, f }: Ctx) => {
     <Floor kind="tile" a="#2a0f14" b="#1d0a0e" unit={2.6} w={58} d={48} />
     <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#3d1a22" line={0} />
     {/* the warning center: official at the console, siren tower flashing red */}
-    <Box p={[-6.8, 1.0, -5.4]} s={[2.4, 2.0, 1.2]} color="#5a3a1e" line={2} />
+    <Box p={[-6.0, 1.0, -5.4]} s={[2.4, 2.0, 1.2]} color="#5a3a1e" line={2} />
     <Person p={[-4.4, 0, -5.6]} h={3.85} look={official} f={f} pose={{ mood: "worry", arms: "point", armK: 0.85, armR: [0.9, 0.4], lookX: 0.5 }} />
     <SirenTower p={[5.8, 0, -5.6]} />
     <Person p={[3.2, 0, -4.6]} h={3.7} look={scientist} f={f} pose={{ mood: "worry", arms: "down", lookX: 0.5, hunch: 0.25 }} />
     <Plant p={[-9.2, 0, -3.6]} />
     {bK > 0.02 && t < 15.45 ? <group position={[0, 13.4, -10.4]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#2a0f14" frame="#e5233a" lines={[{ t: "MAGNITUDE 6", s: 68, c: "#ff9a8a" }, { t: "AFTERSHOCK", s: 68, c: "#f5f7fa" }]} /></group> : null}
-    {stK > 0.02 ? <group position={[0, 6.8, -9.6]} scale={[stK, stK, 1]}><Stamp p={[0, 0, 0]} w={11.2} text="TSUNAMI WARNING" /></group> : null}
+    {stK > 0.02 ? <group position={[0, 7.2, -9.0]} scale={[stK, stK, 1]}><Stamp p={[0, 0, 0]} w={12.6} text="TSUNAMI WARNING" /></group> : null}
   </>);
 };
 
@@ -199,13 +200,13 @@ const S4 = ({ t, f }: Ctx) => {
     <Floor kind="tile" a="#14263e" b="#101e33" unit={2.6} w={58} d={48} />
     <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#1d2c49" line={0} />
     {/* a coastal town at dusk: siren tower left, families climb the stairs to high ground */}
-    <SirenTower p={[-7.6, 0, -5.6]} />
+    <SirenTower p={[-6.0, 0, -5.6]} />
     <Stairs n={5} x0={1.2} dx={1.5} dy={0.55} z={-5.0} colors={["#2c4a6e", "#35587f", "#2c4a6e", "#35587f", "#2c4a6e"]} />
     <Person p={[2.0, 2.75, -5.0]} h={3.6} look={resident1} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.5, hunch: 0.3, nerv: 0.25 }} />
     <Person p={[4.6, 1.65, -5.0]} h={3.6} look={resident2} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.5, hunch: 0.3 }} />
     <Person p={[-3.4, 0, -4.6]} h={3.7} look={official} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: -0.5 }} />
     <Plant p={[-9.2, 0, -3.6]} />
-    {sK > 0.02 && t < 20.41 ? <group position={[0, 13.4, -10.4]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[11.4, 0.95]} text="WASHINGTON STATE" bg="#101828" fg="#ffd36a" size={80} frame="#c9a227" /></group> : null}
+    {sK > 0.02 && t < 20.41 ? <group position={[0, 13.4, -10.4]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[10.0, 0.95]} text="WASHINGTON STATE" bg="#101828" fg="#ffd36a" size={120} frame="#c9a227" /></group> : null}
     {bK > 0.02 ? <group position={[0, 10.0, -10]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#101828" frame="#38b6d9" lines={[{ t: "FAMILIES RAN FOR", s: 60, c: "#8ae8ff" }, { t: "HIGHER GROUND", s: 60, c: "#f5f7fa" }]} /></group> : null}
   </>);
 };
@@ -225,7 +226,7 @@ const S5 = ({ t, f }: Ctx) => {
     <Floor kind="tile" a="#0d2f47" b="#0a2438" unit={2.6} w={58} d={48} />
     <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#1d3a52" line={0} />
     {/* dawn over a calm sea: the sun rises, the warning is gone */}
-    <Glow p={[6.5, 8.5, -9.5]} r={3.2} color="#ffd36a" o={0.4} />
+    <Glow p={[6.5, 8.5, -9.5]} r={4.0} color="#ffd36a" o={0.5} />
     <Person p={[-5.4, 0, -5.4]} h={3.85} look={scientist} f={f} pose={{ mood: "deadpan", arms: "down", lookX: 0.5 }} />
     <Person p={[5.4, 0, -5.4]} h={3.85} look={official} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.5 }} />
     <Person p={[0, 0, -4.8]} h={3.7} look={resident2} f={f} pose={{ mood: "deadpan", arms: "down", lookX: 0.2 }} />
@@ -260,7 +261,7 @@ const S6 = ({ t, f }: Ctx) => {
     <Plant p={[-9.2, 0, -3.6]} />
     <Plant p={[9.2, 0, -3.6]} />
     {bK > 0.02 && t < 35.27 ? <group position={[0, 13.4, -10.4]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#101828" frame="#38b6d9" lines={[{ t: "SCIENTISTS SAY:", s: 60, c: "#8ae8ff" }, { t: "UNRELATED", s: 68, c: "#f5f7fa" }]} /></group> : null}
-    {b2K > 0.02 && t < 38.07 ? <group position={[0, 10.0, -10]} scale={[b2K, b2K, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#101828" frame="#c9a227" lines={[{ t: "TWO MONSTERS", s: 68, c: "#ffd36a" }, { t: "ZERO CONNECTION", s: 60, c: "#f5f7fa" }]} /></group> : null}
+    {b2K > 0.02 && t < 38.07 ? <group position={[0, 11.0, -10]} scale={[b2K, b2K, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#101828" frame="#c9a227" lines={[{ t: "TWO MONSTERS", s: 68, c: "#ffd36a" }, { t: "ZERO CONNECTION", s: 60, c: "#f5f7fa" }]} /></group> : null}
     {b3K > 0.02 ? <group position={[0, 6.6, -9.4]} scale={[b3K, b3K, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#0d2f47" frame="#38b6d9" lines={[{ t: "WOULD YOU HAVE RUN?", s: 60, c: "#8ae8ff" }]} /></group> : null}
     {/* brand sign rides in front of the map board's lower edge so nothing hides it */}
     {brandK > 0.02 ? <group position={[0, 3.0, -6.5]} scale={[brandK, brandK, 1]}><Sign p={[0, 0, 0]} s={[8.6, 0.95]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={100} frame="#7a4a8c" /></group> : null}
