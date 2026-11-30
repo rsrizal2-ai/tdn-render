@@ -1,0 +1,28 @@
+{
+ "composition": "MarketWireV11",
+ "durationInFrames": 1473,
+ "fps": 30,
+ "height": 1280,
+ "job": "market-wire-v11",
+ "output": "market-wire-11-opec-punt.mp4",
+ "render": {
+  "concurrency": 3,
+  "gl": "swangle",
+  "scale": 1.5
+ },
+ "stills": {
+  "frames": [
+   18,
+   120,
+   300,
+   550,
+   750,
+   950,
+   1150,
+   1420
+  ],
+  "scale": 0.4
+ },
+ "video": "Market Wire #11 — Oil Up, Month Down 18%: OPEC+ Just Punted Its Biggest Decision to Next Year (WSJ/Reuters, 30 Nov 2026)",
+ "width": 720
+}
