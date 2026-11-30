@@ -1,0 +1,702 @@
+[
+ {
+  "word": "Level",
+  "start": 0.0,
+  "end": 0.25
+ },
+ {
+  "word": "four",
+  "start": 0.25,
+  "end": 0.65
+ },
+ {
+  "word": "of",
+  "start": 0.65,
+  "end": 0.74
+ },
+ {
+  "word": "four",
+  "start": 0.74,
+  "end": 1.26
+ },
+ {
+  "word": "The",
+  "start": 1.26,
+  "end": 1.33
+ },
+ {
+  "word": "highest",
+  "start": 1.33,
+  "end": 1.72
+ },
+ {
+  "word": "flood",
+  "start": 1.72,
+  "end": 1.97
+ },
+ {
+  "word": "warning",
+  "start": 1.97,
+  "end": 2.28
+ },
+ {
+  "word": "there",
+  "start": 2.28,
+  "end": 2.49
+ },
+ {
+  "word": "is",
+  "start": 2.49,
+  "end": 2.78
+ },
+ {
+  "word": "And",
+  "start": 2.91,
+  "end": 3.04
+ },
+ {
+  "word": "Los",
+  "start": 3.04,
+  "end": 3.28
+ },
+ {
+  "word": "Angeles",
+  "start": 3.28,
+  "end": 3.7
+ },
+ {
+  "word": "is",
+  "start": 3.7,
+  "end": 3.83
+ },
+ {
+  "word": "about",
+  "start": 3.83,
+  "end": 4.07
+ },
+ {
+  "word": "to",
+  "start": 4.07,
+  "end": 4.13
+ },
+ {
+  "word": "get",
+  "start": 4.13,
+  "end": 4.29
+ },
+ {
+  "word": "hit",
+  "start": 4.29,
+  "end": 4.49
+ },
+ {
+  "word": "by",
+  "start": 4.49,
+  "end": 4.72
+ },
+ {
+  "word": "it",
+  "start": 4.72,
+  "end": 4.88
+ },
+ {
+  "word": "An",
+  "start": 5.0,
+  "end": 5.12
+ },
+ {
+  "word": "El",
+  "start": 5.12,
+  "end": 5.29
+ },
+ {
+  "word": "Nino-fed",
+  "start": 5.29,
+  "end": 5.94
+ },
+ {
+  "word": "Pacific",
+  "start": 5.94,
+  "end": 6.31
+ },
+ {
+  "word": "storm",
+  "start": 6.31,
+  "end": 6.68
+ },
+ {
+  "word": "is",
+  "start": 6.68,
+  "end": 6.75
+ },
+ {
+  "word": "slamming",
+  "start": 6.75,
+  "end": 7.19
+ },
+ {
+  "word": "into",
+  "start": 7.19,
+  "end": 7.33
+ },
+ {
+  "word": "Southern",
+  "start": 7.33,
+  "end": 7.65
+ },
+ {
+  "word": "California",
+  "start": 7.65,
+  "end": 8.34
+ },
+ {
+  "word": "and",
+  "start": 8.34,
+  "end": 8.57
+ },
+ {
+  "word": "forecasters",
+  "start": 8.57,
+  "end": 9.2
+ },
+ {
+  "word": "have",
+  "start": 9.2,
+  "end": 9.29
+ },
+ {
+  "word": "put",
+  "start": 9.29,
+  "end": 9.48
+ },
+ {
+  "word": "Los",
+  "start": 9.48,
+  "end": 9.75
+ },
+ {
+  "word": "Angeles",
+  "start": 9.75,
+  "end": 10.16
+ },
+ {
+  "word": "under",
+  "start": 10.16,
+  "end": 10.41
+ },
+ {
+  "word": "a",
+  "start": 10.41,
+  "end": 10.44
+ },
+ {
+  "word": "Level",
+  "start": 10.44,
+  "end": 10.78
+ },
+ {
+  "word": "Four",
+  "start": 10.78,
+  "end": 11.14
+ },
+ {
+  "word": "of",
+  "start": 11.14,
+  "end": 11.23
+ },
+ {
+  "word": "Four",
+  "start": 11.23,
+  "end": 11.58
+ },
+ {
+  "word": "high",
+  "start": 11.58,
+  "end": 11.83
+ },
+ {
+  "word": "risk",
+  "start": 11.83,
+  "end": 12.17
+ },
+ {
+  "word": "of",
+  "start": 12.17,
+  "end": 12.27
+ },
+ {
+  "word": "flash",
+  "start": 12.27,
+  "end": 12.59
+ },
+ {
+  "word": "flooding",
+  "start": 12.59,
+  "end": 12.93
+ },
+ {
+  "word": "for",
+  "start": 12.93,
+  "end": 13.05
+ },
+ {
+  "word": "Tuesday",
+  "start": 13.05,
+  "end": 13.59
+ },
+ {
+  "word": "They",
+  "start": 13.59,
+  "end": 13.88
+ },
+ {
+  "word": "warn",
+  "start": 13.88,
+  "end": 14.17
+ },
+ {
+  "word": "of",
+  "start": 14.17,
+  "end": 14.29
+ },
+ {
+  "word": "life-threatening",
+  "start": 14.29,
+  "end": 14.9
+ },
+ {
+  "word": "flooding",
+  "start": 14.9,
+  "end": 15.31
+ },
+ {
+  "word": "and",
+  "start": 15.31,
+  "end": 15.43
+ },
+ {
+  "word": "debris",
+  "start": 15.43,
+  "end": 15.72
+ },
+ {
+  "word": "flows",
+  "start": 15.72,
+  "end": 16.27
+ },
+ {
+  "word": "with",
+  "start": 16.27,
+  "end": 16.43
+ },
+ {
+  "word": "up",
+  "start": 16.43,
+  "end": 16.55
+ },
+ {
+  "word": "to",
+  "start": 16.55,
+  "end": 16.61
+ },
+ {
+  "word": "one",
+  "start": 16.61,
+  "end": 16.93
+ },
+ {
+  "word": "point",
+  "start": 16.93,
+  "end": 17.19
+ },
+ {
+  "word": "five",
+  "start": 17.19,
+  "end": 17.49
+ },
+ {
+  "word": "inches",
+  "start": 17.49,
+  "end": 17.83
+ },
+ {
+  "word": "an",
+  "start": 17.83,
+  "end": 17.91
+ },
+ {
+  "word": "hour",
+  "start": 17.91,
+  "end": 18.46
+ },
+ {
+  "word": "Flood",
+  "start": 18.46,
+  "end": 18.67
+ },
+ {
+  "word": "watches",
+  "start": 18.67,
+  "end": 19.08
+ },
+ {
+  "word": "cover",
+  "start": 19.08,
+  "end": 19.32
+ },
+ {
+  "word": "twenty",
+  "start": 19.32,
+  "end": 19.63
+ },
+ {
+  "word": "million",
+  "start": 19.63,
+  "end": 19.95
+ },
+ {
+  "word": "people",
+  "start": 19.95,
+  "end": 20.47
+ },
+ {
+  "word": "The",
+  "start": 20.47,
+  "end": 20.53
+ },
+ {
+  "word": "most",
+  "start": 20.53,
+  "end": 20.75
+ },
+ {
+  "word": "dangerous",
+  "start": 20.75,
+  "end": 21.2
+ },
+ {
+  "word": "ground",
+  "start": 21.2,
+  "end": 21.61
+ },
+ {
+  "word": "is",
+  "start": 21.61,
+  "end": 21.79
+ },
+ {
+  "word": "not",
+  "start": 21.79,
+  "end": 22.0
+ },
+ {
+  "word": "the",
+  "start": 22.0,
+  "end": 22.07
+ },
+ {
+  "word": "coast",
+  "start": 22.07,
+  "end": 22.71
+ },
+ {
+  "word": "It",
+  "start": 22.71,
+  "end": 22.81
+ },
+ {
+  "word": "is",
+  "start": 22.81,
+  "end": 22.91
+ },
+ {
+  "word": "the",
+  "start": 22.91,
+  "end": 22.98
+ },
+ {
+  "word": "burned",
+  "start": 22.98,
+  "end": 23.36
+ },
+ {
+  "word": "hillsides",
+  "start": 23.36,
+  "end": 24.11
+ },
+ {
+  "word": "In",
+  "start": 24.29,
+  "end": 24.37
+ },
+ {
+  "word": "the",
+  "start": 24.37,
+  "end": 24.44
+ },
+ {
+  "word": "Palisades",
+  "start": 24.44,
+  "end": 25.3
+ },
+ {
+  "word": "Eaton",
+  "start": 25.3,
+  "end": 25.82
+ },
+ {
+  "word": "Hurst",
+  "start": 25.82,
+  "end": 26.23
+ },
+ {
+  "word": "and",
+  "start": 26.23,
+  "end": 26.38
+ },
+ {
+  "word": "Sunset",
+  "start": 26.38,
+  "end": 26.81
+ },
+ {
+  "word": "fire",
+  "start": 26.81,
+  "end": 27.12
+ },
+ {
+  "word": "scars",
+  "start": 27.12,
+  "end": 27.61
+ },
+ {
+  "word": "rain",
+  "start": 27.78,
+  "end": 28.03
+ },
+ {
+  "word": "runs",
+  "start": 28.03,
+  "end": 28.33
+ },
+ {
+  "word": "off",
+  "start": 28.33,
+  "end": 28.51
+ },
+ {
+  "word": "bare",
+  "start": 28.51,
+  "end": 28.76
+ },
+ {
+  "word": "earth",
+  "start": 28.76,
+  "end": 29.15
+ },
+ {
+  "word": "and",
+  "start": 29.15,
+  "end": 29.27
+ },
+ {
+  "word": "turns",
+  "start": 29.27,
+  "end": 29.56
+ },
+ {
+  "word": "into",
+  "start": 29.56,
+  "end": 29.72
+ },
+ {
+  "word": "debris",
+  "start": 29.72,
+  "end": 30.03
+ },
+ {
+  "word": "flows",
+  "start": 30.03,
+  "end": 30.53
+ },
+ {
+  "word": "That",
+  "start": 30.7,
+  "end": 30.84
+ },
+ {
+  "word": "is",
+  "start": 30.84,
+  "end": 30.95
+ },
+ {
+  "word": "why",
+  "start": 30.95,
+  "end": 31.08
+ },
+ {
+  "word": "neighbourhoods",
+  "start": 31.08,
+  "end": 31.62
+ },
+ {
+  "word": "were",
+  "start": 31.62,
+  "end": 31.73
+ },
+ {
+  "word": "told",
+  "start": 31.73,
+  "end": 31.97
+ },
+ {
+  "word": "to",
+  "start": 31.97,
+  "end": 32.04
+ },
+ {
+  "word": "leave",
+  "start": 32.04,
+  "end": 32.45
+ },
+ {
+  "word": "Evacuation",
+  "start": 32.57,
+  "end": 33.24
+ },
+ {
+  "word": "warnings",
+  "start": 33.24,
+  "end": 33.57
+ },
+ {
+  "word": "are",
+  "start": 33.57,
+  "end": 33.7
+ },
+ {
+  "word": "out",
+  "start": 33.7,
+  "end": 34.14
+ },
+ {
+  "word": "The",
+  "start": 34.14,
+  "end": 34.22
+ },
+ {
+  "word": "mayor",
+  "start": 34.22,
+  "end": 34.48
+ },
+ {
+  "word": "says",
+  "start": 34.48,
+  "end": 34.91
+ },
+ {
+  "word": "stay",
+  "start": 34.91,
+  "end": 35.24
+ },
+ {
+  "word": "home",
+  "start": 35.24,
+  "end": 35.52
+ },
+ {
+  "word": "Tuesday",
+  "start": 35.52,
+  "end": 36.08
+ },
+ {
+  "word": "Days",
+  "start": 36.27,
+  "end": 36.51
+ },
+ {
+  "word": "ago",
+  "start": 36.51,
+  "end": 36.89
+ },
+ {
+  "word": "an",
+  "start": 36.89,
+  "end": 36.99
+ },
+ {
+  "word": "earthquake",
+  "start": 36.99,
+  "end": 37.5
+ },
+ {
+  "word": "shook",
+  "start": 37.5,
+  "end": 37.72
+ },
+ {
+  "word": "the",
+  "start": 37.72,
+  "end": 37.8
+ },
+ {
+  "word": "coast",
+  "start": 37.8,
+  "end": 38.29
+ },
+ {
+  "word": "Now",
+  "start": 38.45,
+  "end": 38.71
+ },
+ {
+  "word": "the",
+  "start": 38.71,
+  "end": 38.8
+ },
+ {
+  "word": "sky",
+  "start": 38.8,
+  "end": 39.18
+ },
+ {
+  "word": "opens",
+  "start": 39.18,
+  "end": 39.69
+ },
+ {
+  "word": "Would",
+  "start": 39.86,
+  "end": 39.99
+ },
+ {
+  "word": "you",
+  "start": 39.99,
+  "end": 40.12
+ },
+ {
+  "word": "leave",
+  "start": 40.12,
+  "end": 40.51
+ },
+ {
+  "word": "or",
+  "start": 40.51,
+  "end": 40.66
+ },
+ {
+  "word": "wait",
+  "start": 40.66,
+  "end": 40.91
+ },
+ {
+  "word": "it",
+  "start": 40.91,
+  "end": 41.01
+ },
+ {
+  "word": "out",
+  "start": 41.01,
+  "end": 41.33
+ }
+]
