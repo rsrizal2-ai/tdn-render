@@ -32,3 +32,6 @@ Composition: FbV02, 1416 frames. CUTS = [0, 9.27, 13.77, 23.56, 31.19, 41.48, 47
 Title: "Thirty Thousand Dead, Eighty Names"
 Kit: ~/workspace/the-daily-toon-news/fb-02-video/
 Production only — the 20:00 session releases (parent).
+
+Stills QA: 4 rounds (46415981483, 46416833621, 46417356130, 46417743156) — all defects fixed and verified.
+Final render: run 46418155488 SUCCESS (1st attempt; render step ~57 min) — 1080x1920, 30 fps, 1416 frames, 47.20 s, 18.2 MB, -15.70 LUFS / -4.77 dBTP, ffprobe-verified; hook/mid/closing frames checked.
