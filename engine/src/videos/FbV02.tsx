@@ -223,14 +223,14 @@ const S5 = ({ t, f }: Ctx) => {
     <Floor kind="tile" a="#1d2a44" b="#182338" unit={2.6} w={58} d={48} />
     <CourtSet wall="#26334d" />
     {/* the defense lawyer stands beside the podium, the defendant beside him */}
-    <Box p={[6.8, 1.0, -5.4]} s={[2.4, 2.0, 1.2]} color="#5a3a1e" line={2} />
-    <Person p={[4.4, 0, -5.6]} h={3.85} look={defense} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: -0.5 }} />
+    <Box p={[7.4, 1.0, -5.4]} s={[2.4, 2.0, 1.2]} color="#5a3a1e" line={2} />
+    <Person p={[5.2, 0, -5.6]} h={3.85} look={defense} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: -0.5 }} />
     <Person p={[-4.8, 0, -5.4]} h={3.85} look={duterte} f={f} pose={{ mood: "deadpan", arms: "down", lookX: 0.5 }} />
     <Plant p={[-9.2, 0, -3.6]} />
     {/* earlier boards leave as the next arrives, so nothing ever stacks */}
     {bK > 0.02 && t < 34.6 ? <group position={[0, 13.4, -10.4]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#101828" frame="#c9a227" lines={[{ t: "DEFENSE ADMITS", s: 68, c: "#ffd36a" }, { t: "PEOPLE WERE KILLED", s: 60, c: "#f5f7fa" }]} /></group> : null}
     {b2K > 0.02 && t < 37.76 ? <group position={[0, 10.0, -10]} scale={[b2K, b2K, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#2a0f14" frame="#e5233a" lines={[{ t: "NOT CRIMES", s: 72, c: "#ff9a8a" }, { t: "AGAINST HUMANITY", s: 60, c: "#f5f7fa" }]} /></group> : null}
-    {stK > 0.02 ? <group position={[0, 2.8, -8.6]} scale={[stK, stK, 1]}><Stamp p={[0, 0, 0]} w={12.4} text="NO RESPONSIBILITY" /></group> : null}
+    {stK > 0.02 ? <group position={[0, 2.8, -8.6]} scale={[stK, stK, 1]}><Stamp p={[0, 0, 0]} w={9.0} text="NO RESPONSIBILITY" /></group> : null}
     {b3K > 0.02 ? <group position={[0, 8.0, -9.6]} scale={[b3K, b3K, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#101828" frame="#c9a227" lines={[{ t: "2ND HEAD OF STATE EVER TRIED", s: 54, c: "#ffd36a" }, { t: "THE FIRST WAS ACQUITTED", s: 54, c: "#f5f7fa" }]} /></group> : null}
   </>);
 };
