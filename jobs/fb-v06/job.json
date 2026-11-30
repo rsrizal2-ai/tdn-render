@@ -1,0 +1,28 @@
+{
+ "composition": "FbV06",
+ "durationInFrames": 1361,
+ "fps": 30,
+ "height": 1280,
+ "job": "fb-v06",
+ "output": "fb-06-fort-hood-firing-squad.mp4",
+ "render": {
+  "concurrency": 3,
+  "gl": "swangle",
+  "scale": 1.5
+ },
+ "stills": {
+  "frames": [
+   18,
+   120,
+   260,
+   480,
+   700,
+   950,
+   1150,
+   1300
+  ],
+  "scale": 0.4
+ },
+ "video": "FB REEL #6 — The Firing Squad Is Ready — But He Gets One Last Day in Court (CNN/PEOPLE, 30 Nov 2026)",
+ "width": 720
+}

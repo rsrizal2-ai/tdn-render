@@ -1,0 +1,702 @@
+[
+ {
+  "word": "Execution",
+  "start": 0.0,
+  "end": 0.6
+ },
+ {
+  "word": "by",
+  "start": 0.6,
+  "end": 0.73
+ },
+ {
+  "word": "firing",
+  "start": 0.73,
+  "end": 1.18
+ },
+ {
+  "word": "squad",
+  "start": 1.18,
+  "end": 1.71
+ },
+ {
+  "word": "In",
+  "start": 1.85,
+  "end": 1.97
+ },
+ {
+  "word": "three",
+  "start": 1.97,
+  "end": 2.26
+ },
+ {
+  "word": "days",
+  "start": 2.26,
+  "end": 2.71
+ },
+ {
+  "word": "The",
+  "start": 2.83,
+  "end": 2.91
+ },
+ {
+  "word": "first",
+  "start": 2.91,
+  "end": 3.26
+ },
+ {
+  "word": "American",
+  "start": 3.26,
+  "end": 3.71
+ },
+ {
+  "word": "military",
+  "start": 3.71,
+  "end": 4.15
+ },
+ {
+  "word": "execution",
+  "start": 4.15,
+  "end": 4.82
+ },
+ {
+  "word": "in",
+  "start": 4.82,
+  "end": 4.94
+ },
+ {
+  "word": "sixty-five",
+  "start": 4.94,
+  "end": 5.64
+ },
+ {
+  "word": "years",
+  "start": 5.64,
+  "end": 6.08
+ },
+ {
+  "word": "Nidal",
+  "start": 6.29,
+  "end": 6.59
+ },
+ {
+  "word": "Hasan",
+  "start": 6.59,
+  "end": 7.06
+ },
+ {
+  "word": "fifty-six",
+  "start": 7.06,
+  "end": 7.84
+ },
+ {
+  "word": "killed",
+  "start": 7.95,
+  "end": 8.19
+ },
+ {
+  "word": "thirteen",
+  "start": 8.19,
+  "end": 8.69
+ },
+ {
+  "word": "people",
+  "start": 8.69,
+  "end": 9.01
+ },
+ {
+  "word": "at",
+  "start": 9.01,
+  "end": 9.1
+ },
+ {
+  "word": "Fort",
+  "start": 9.1,
+  "end": 9.36
+ },
+ {
+  "word": "Hood",
+  "start": 9.36,
+  "end": 9.64
+ },
+ {
+  "word": "in",
+  "start": 9.64,
+  "end": 9.81
+ },
+ {
+  "word": "two",
+  "start": 9.81,
+  "end": 9.97
+ },
+ {
+  "word": "thousand",
+  "start": 9.97,
+  "end": 10.35
+ },
+ {
+  "word": "nine",
+  "start": 10.35,
+  "end": 10.75
+ },
+ {
+  "word": "Now",
+  "start": 10.93,
+  "end": 11.16
+ },
+ {
+  "word": "he",
+  "start": 11.16,
+  "end": 11.27
+ },
+ {
+  "word": "is",
+  "start": 11.27,
+  "end": 11.33
+ },
+ {
+  "word": "scheduled",
+  "start": 11.33,
+  "end": 11.72
+ },
+ {
+  "word": "to",
+  "start": 11.72,
+  "end": 11.79
+ },
+ {
+  "word": "die",
+  "start": 11.79,
+  "end": 12.1
+ },
+ {
+  "word": "the",
+  "start": 12.1,
+  "end": 12.18
+ },
+ {
+  "word": "same",
+  "start": 12.18,
+  "end": 12.51
+ },
+ {
+  "word": "way",
+  "start": 12.51,
+  "end": 12.94
+ },
+ {
+  "word": "at",
+  "start": 12.94,
+  "end": 13.05
+ },
+ {
+  "word": "Fort",
+  "start": 13.05,
+  "end": 13.33
+ },
+ {
+  "word": "Hood",
+  "start": 13.33,
+  "end": 13.65
+ },
+ {
+  "word": "on",
+  "start": 13.76,
+  "end": 13.9
+ },
+ {
+  "word": "Thursday",
+  "start": 13.9,
+  "end": 14.44
+ },
+ {
+  "word": "December",
+  "start": 14.44,
+  "end": 14.85
+ },
+ {
+  "word": "third",
+  "start": 14.85,
+  "end": 15.3
+ },
+ {
+  "word": "President",
+  "start": 15.49,
+  "end": 15.89
+ },
+ {
+  "word": "Trump",
+  "start": 15.89,
+  "end": 16.2
+ },
+ {
+  "word": "approved",
+  "start": 16.2,
+  "end": 16.56
+ },
+ {
+  "word": "the",
+  "start": 16.56,
+  "end": 16.62
+ },
+ {
+  "word": "death",
+  "start": 16.62,
+  "end": 16.87
+ },
+ {
+  "word": "sentence",
+  "start": 16.87,
+  "end": 17.33
+ },
+ {
+  "word": "on",
+  "start": 17.33,
+  "end": 17.45
+ },
+ {
+  "word": "October",
+  "start": 17.45,
+  "end": 17.85
+ },
+ {
+  "word": "second",
+  "start": 17.85,
+  "end": 18.31
+ },
+ {
+  "word": "On",
+  "start": 18.5,
+  "end": 18.65
+ },
+ {
+  "word": "Monday",
+  "start": 18.65,
+  "end": 19.19
+ },
+ {
+  "word": "Hasan",
+  "start": 19.19,
+  "end": 19.52
+ },
+ {
+  "word": "walked",
+  "start": 19.52,
+  "end": 19.84
+ },
+ {
+  "word": "into",
+  "start": 19.84,
+  "end": 20.04
+ },
+ {
+  "word": "a",
+  "start": 20.04,
+  "end": 20.07
+ },
+ {
+  "word": "federal",
+  "start": 20.07,
+  "end": 20.46
+ },
+ {
+  "word": "courtroom",
+  "start": 20.46,
+  "end": 20.91
+ },
+ {
+  "word": "in",
+  "start": 20.91,
+  "end": 21.01
+ },
+ {
+  "word": "Kansas",
+  "start": 21.01,
+  "end": 21.4
+ },
+ {
+  "word": "City",
+  "start": 21.4,
+  "end": 21.82
+ },
+ {
+  "word": "with",
+  "start": 21.82,
+  "end": 21.94
+ },
+ {
+  "word": "one",
+  "start": 21.94,
+  "end": 22.2
+ },
+ {
+  "word": "last",
+  "start": 22.2,
+  "end": 22.55
+ },
+ {
+  "word": "request",
+  "start": 22.55,
+  "end": 23.25
+ },
+ {
+  "word": "stop",
+  "start": 23.25,
+  "end": 23.6
+ },
+ {
+  "word": "the",
+  "start": 23.6,
+  "end": 23.74
+ },
+ {
+  "word": "execution",
+  "start": 23.74,
+  "end": 24.42
+ },
+ {
+  "word": "so",
+  "start": 24.51,
+  "end": 24.64
+ },
+ {
+  "word": "he",
+  "start": 24.64,
+  "end": 24.73
+ },
+ {
+  "word": "can",
+  "start": 24.73,
+  "end": 24.86
+ },
+ {
+  "word": "file",
+  "start": 24.86,
+  "end": 25.23
+ },
+ {
+  "word": "a",
+  "start": 25.23,
+  "end": 25.26
+ },
+ {
+  "word": "habeas",
+  "start": 25.26,
+  "end": 25.69
+ },
+ {
+  "word": "corpus",
+  "start": 25.69,
+  "end": 26.07
+ },
+ {
+  "word": "petition",
+  "start": 26.07,
+  "end": 26.74
+ },
+ {
+  "word": "claiming",
+  "start": 26.74,
+  "end": 27.04
+ },
+ {
+  "word": "his",
+  "start": 27.04,
+  "end": 27.2
+ },
+ {
+  "word": "court-martial",
+  "start": 27.2,
+  "end": 27.81
+ },
+ {
+  "word": "violated",
+  "start": 27.81,
+  "end": 28.37
+ },
+ {
+  "word": "his",
+  "start": 28.37,
+  "end": 28.53
+ },
+ {
+  "word": "rights",
+  "start": 28.53,
+  "end": 28.97
+ },
+ {
+  "word": "The",
+  "start": 28.97,
+  "end": 29.3
+ },
+ {
+  "word": "government",
+  "start": 29.3,
+  "end": 29.68
+ },
+ {
+  "word": "calls",
+  "start": 29.68,
+  "end": 29.97
+ },
+ {
+  "word": "his",
+  "start": 29.97,
+  "end": 30.1
+ },
+ {
+  "word": "claims",
+  "start": 30.1,
+  "end": 30.51
+ },
+ {
+  "word": "meritless",
+  "start": 30.51,
+  "end": 31.15
+ },
+ {
+  "word": "But",
+  "start": 31.28,
+  "end": 31.4
+ },
+ {
+  "word": "here",
+  "start": 31.4,
+  "end": 31.62
+ },
+ {
+  "word": "is",
+  "start": 31.62,
+  "end": 31.71
+ },
+ {
+  "word": "the",
+  "start": 31.71,
+  "end": 31.78
+ },
+ {
+  "word": "twist",
+  "start": 31.78,
+  "end": 32.43
+ },
+ {
+  "word": "Hasan",
+  "start": 32.43,
+  "end": 32.82
+ },
+ {
+  "word": "has",
+  "start": 32.82,
+  "end": 32.98
+ },
+ {
+  "word": "admitted",
+  "start": 32.98,
+  "end": 33.39
+ },
+ {
+  "word": "everything",
+  "start": 33.39,
+  "end": 33.92
+ },
+ {
+  "word": "since",
+  "start": 33.92,
+  "end": 34.18
+ },
+ {
+  "word": "day",
+  "start": 34.18,
+  "end": 34.36
+ },
+ {
+  "word": "one",
+  "start": 34.36,
+  "end": 34.76
+ },
+ {
+  "word": "This",
+  "start": 34.76,
+  "end": 35.07
+ },
+ {
+  "word": "is",
+  "start": 35.07,
+  "end": 35.19
+ },
+ {
+  "word": "not",
+  "start": 35.19,
+  "end": 35.37
+ },
+ {
+  "word": "about",
+  "start": 35.37,
+  "end": 35.62
+ },
+ {
+  "word": "innocence",
+  "start": 35.62,
+  "end": 36.22
+ },
+ {
+  "word": "His",
+  "start": 36.38,
+  "end": 36.52
+ },
+ {
+  "word": "last",
+  "start": 36.52,
+  "end": 36.84
+ },
+ {
+  "word": "argument",
+  "start": 36.84,
+  "end": 37.3
+ },
+ {
+  "word": "is",
+  "start": 37.3,
+  "end": 37.41
+ },
+ {
+  "word": "that",
+  "start": 37.41,
+  "end": 37.53
+ },
+ {
+  "word": "he",
+  "start": 37.53,
+  "end": 37.61
+ },
+ {
+  "word": "was",
+  "start": 37.61,
+  "end": 37.78
+ },
+ {
+  "word": "not",
+  "start": 37.78,
+  "end": 37.98
+ },
+ {
+  "word": "allowed",
+  "start": 37.98,
+  "end": 38.3
+ },
+ {
+  "word": "to",
+  "start": 38.3,
+  "end": 38.37
+ },
+ {
+  "word": "tell",
+  "start": 38.37,
+  "end": 38.62
+ },
+ {
+  "word": "the",
+  "start": 38.62,
+  "end": 38.69
+ },
+ {
+  "word": "jury",
+  "start": 38.69,
+  "end": 39.02
+ },
+ {
+  "word": "he",
+  "start": 39.02,
+  "end": 39.19
+ },
+ {
+  "word": "acted",
+  "start": 39.19,
+  "end": 39.55
+ },
+ {
+  "word": "in",
+  "start": 39.55,
+  "end": 39.64
+ },
+ {
+  "word": "defence",
+  "start": 39.64,
+  "end": 40.06
+ },
+ {
+  "word": "of",
+  "start": 40.06,
+  "end": 40.15
+ },
+ {
+  "word": "Taliban",
+  "start": 40.15,
+  "end": 40.68
+ },
+ {
+  "word": "members",
+  "start": 40.68,
+  "end": 41.19
+ },
+ {
+  "word": "One",
+  "start": 41.41,
+  "end": 41.65
+ },
+ {
+  "word": "judge",
+  "start": 41.65,
+  "end": 41.94
+ },
+ {
+  "word": "decides",
+  "start": 41.94,
+  "end": 42.58
+ },
+ {
+  "word": "does",
+  "start": 42.73,
+  "end": 42.9
+ },
+ {
+  "word": "December",
+  "start": 42.9,
+  "end": 43.31
+ },
+ {
+  "word": "third",
+  "start": 43.31,
+  "end": 43.64
+ },
+ {
+  "word": "hold",
+  "start": 43.64,
+  "end": 44.14
+ },
+ {
+  "word": "or",
+  "start": 44.14,
+  "end": 44.25
+ },
+ {
+  "word": "does",
+  "start": 44.25,
+  "end": 44.41
+ },
+ {
+  "word": "the",
+  "start": 44.41,
+  "end": 44.47
+ },
+ {
+  "word": "clock",
+  "start": 44.47,
+  "end": 44.83
+ },
+ {
+  "word": "stop",
+  "start": 44.83,
+  "end": 45.29
+ }
+]
