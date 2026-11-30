@@ -20,7 +20,7 @@
 import React from "react";
 import { AbsoluteFill, Sequence, useCurrentFrame, Easing, Audio, staticFile } from "remotion";
 import { ThreeCanvas } from "@remotion/three";
-import { Box, Cyl, CanvasPlane } from "../style/toon";
+import { Box, Cyl, Ball, CanvasPlane } from "../style/toon";
 import { Look } from "../style/puppet";
 import { Person, Lights, Grade, Sign, seg, lerp, clamp, V3 } from "../style/kit";
 import { Floor, Glow, Plant } from "../style/props";
