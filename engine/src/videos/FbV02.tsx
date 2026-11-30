@@ -114,13 +114,13 @@ const S1 = ({ t, f }: Ctx) => {
     {/* the judge behind the bench, scales in the middle */}
     <Box p={[0, 1.1, -7.6]} s={[10, 2.2, 1.6]} color="#5a3a1e" line={2} />
     <Scales p={[-3.6, 2.2, -7.4]} s={0.9} />
-    <Person p={[2.6, 0, -8.6]} h={3.9} look={judge} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.3 }} />
+    <Person p={[2.6, 0.9, -8.6]} h={3.9} look={judge} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.3 }} />
     {/* the defendant stands in the dock on the right, the prosecutor on the left */}
     <Person p={[5.6, 0, -5.4]} h={3.85} look={duterte} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.5, hunch: 0.3, nerv: 0.25 }} />
     <Box p={[5.6, 0.5, -4.4]} s={[3.0, 1.0, 0.25]} color="#5a3a1e" line={2} />
     <Person p={[-5.6, 0, -5.4]} h={3.85} look={prosecutor} f={f} pose={{ mood: "deadpan", arms: "down", lookX: 0.5 }} />
     <Plant p={[-9.2, 0, -3.6]} />
-    {bK > 0.02 ? <group position={[0, 13.4, -10.4]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#101828" frame="#c9a227" lines={[{ t: "30,000 DEAD", s: 72, c: "#ffd36a" }, { t: "PROSECUTORS SAY", s: 54, c: "#f5f7fa" }]} /></group> : null}
+    {bK > 0.02 ? <group position={[0, 12.9, -10.4]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#101828" frame="#c9a227" lines={[{ t: "30,000 DEAD", s: 72, c: "#ffd36a" }, { t: "PROSECUTORS SAY", s: 54, c: "#f5f7fa" }]} /></group> : null}
     {sK > 0.02 ? <group position={[0, 10.2, -10]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[12.4, 0.95]} text="RODRIGO DUTERTE" bg="#101828" fg="#ffd36a" size={84} frame="#c9a227" /></group> : null}
     {stK > 0.02 ? <group position={[0, 6.8, -9.6]} scale={[stK, stK, 1]}><Stamp p={[0, 0, 0]} w={11.2} text="ONLY 80 MURDERS" /></group> : null}
   </>);
@@ -142,7 +142,7 @@ const S2 = ({ t, f }: Ctx) => {
     <CourtSet wall="#26334d" />
     <Box p={[0, 1.1, -7.6]} s={[10, 2.2, 1.6]} color="#5a3a1e" line={2} />
     <Scales p={[-3.6, 2.2, -7.4]} s={0.9} />
-    <Person p={[2.6, 0, -8.6]} h={3.9} look={judge} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.3 }} />
+    <Person p={[2.6, 0.9, -8.6]} h={3.9} look={judge} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.3 }} />
     {/* the defendant stands, hand raised as he enters his plea */}
     <Person p={[0, 0, -5.4]} h={3.9} look={duterte} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.9, armR: [0.4, 1.2], lookX: 0.3 }} />
     <Person p={[-5.6, 0, -5.4]} h={3.85} look={prosecutor} f={f} pose={{ mood: "deadpan", arms: "down", lookX: 0.5 }} />
@@ -168,9 +168,9 @@ const S3 = ({ t, f }: Ctx) => {
     <Lights warm="#dfe8ff" />
     <Floor kind="tile" a="#14263e" b="#101e33" unit={2.6} w={58} d={48} />
     <CourtSet wall="#1d2c49" />
-    {/* the prosecutor at the podium, pointing at the numbers screen */}
-    <Box p={[-5.8, 1.0, -5.4]} s={[2.4, 2.0, 1.2]} color="#5a3a1e" line={2} />
-    <Person p={[-5.8, 0, -6.4]} h={3.85} look={prosecutor} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.85, armR: [0.9, 0.4], lookX: 0.5 }} />
+    {/* the prosecutor stands beside the podium, pointing at the numbers screen */}
+    <Box p={[-6.8, 1.0, -5.4]} s={[2.4, 2.0, 1.2]} color="#5a3a1e" line={2} />
+    <Person p={[-4.4, 0, -5.6]} h={3.85} look={prosecutor} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.85, armR: [0.9, 0.4], lookX: 0.5 }} />
     <Person p={[5.8, 0, -5.4]} h={3.85} look={duterte} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.5, hunch: 0.3, nerv: 0.25 }} />
     {/* the admitted toll on the wall screen; the alleged toll arrives on the board */}
     <ChartScreen p={[1.2, 5.0, -7.6]} s={[10, 5.0]} prog={chartProg} up={true} label="DEATHS POLICE ADMIT" big="6,252" bigK={0.62} />
@@ -195,11 +195,11 @@ const S4 = ({ t, f }: Ctx) => {
     <Floor kind="tile" a="#2b2417" b="#211b10" unit={2.6} w={58} d={48} />
     <CourtSet wall="#3d2f1c" />
     {/* five family members in the gallery, standing shoulder to shoulder */}
-    <Person p={[-6.4, 0, -5.6]} h={2.7} look={family1} f={f} pose={{ mood: "worry", arms: "down", lookX: 0.3, hunch: 0.2 }} />
-    <Person p={[-3.2, 0, -5.8]} h={2.6} look={family2} f={f} pose={{ mood: "deadpan", arms: "down", lookX: 0.2 }} />
-    <Person p={[0, 0, -5.6]} h={2.75} look={family3} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.2, hunch: 0.25, nerv: 0.2 }} />
-    <Person p={[3.2, 0, -5.8]} h={2.6} look={family1} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.3 }} />
-    <Person p={[6.4, 0, -5.6]} h={2.7} look={family2} f={f} pose={{ mood: "gulp", arms: "down", lookX: -0.3, hunch: 0.2 }} />
+    <Person p={[-6.4, 0, -4.8]} h={3.7} look={family1} f={f} pose={{ mood: "worry", arms: "down", lookX: 0.3, hunch: 0.2 }} />
+    <Person p={[-3.2, 0, -5.0]} h={3.6} look={family2} f={f} pose={{ mood: "deadpan", arms: "down", lookX: 0.2 }} />
+    <Person p={[0, 0, -4.8]} h={3.75} look={family3} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.2, hunch: 0.25, nerv: 0.2 }} />
+    <Person p={[3.2, 0, -5.0]} h={3.6} look={family1} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.3 }} />
+    <Person p={[6.4, 0, -4.8]} h={3.7} look={family2} f={f} pose={{ mood: "gulp", arms: "down", lookX: -0.3, hunch: 0.2 }} />
     <Plant p={[-9.2, 0, -3.6]} />
     {bK > 0.02 ? <group position={[0, 13.4, -10.4]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#101828" frame="#c9a227" lines={[{ t: "MORE THAN 500 FAMILIES", s: 60, c: "#ffd36a" }, { t: "OF ALLEGED VICTIMS", s: 54, c: "#f5f7fa" }]} /></group> : null}
     {sK > 0.02 ? <group position={[0, 10.0, -10]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[10.4, 0.95]} text="100 WITNESSES" bg="#0d2f47" fg="#8ae8ff" size={84} frame="#38b6d9" /></group> : null}
@@ -222,17 +222,17 @@ const S5 = ({ t, f }: Ctx) => {
     <Lights warm="#ffe9c4" />
     <Floor kind="tile" a="#1d2a44" b="#182338" unit={2.6} w={58} d={48} />
     <CourtSet wall="#26334d" />
-    {/* the defense lawyer at the podium, the defendant beside him */}
-    <Box p={[5.8, 1.0, -5.4]} s={[2.4, 2.0, 1.2]} color="#5a3a1e" line={2} />
-    <Person p={[5.8, 0, -6.4]} h={3.85} look={defense} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: -0.5 }} />
-    <Person p={[-5.4, 0, -5.4]} h={3.85} look={duterte} f={f} pose={{ mood: "deadpan", arms: "down", lookX: 0.5 }} />
-    <Person p={[0, 0, -8.6]} h={3.9} look={judge} f={f} pose={{ mood: "deadpan", arms: "down", lookX: 0.3 }} />
+    {/* the defense lawyer stands beside the podium, the defendant beside him */}
+    <Box p={[6.8, 1.0, -5.4]} s={[2.4, 2.0, 1.2]} color="#5a3a1e" line={2} />
+    <Person p={[4.4, 0, -5.6]} h={3.85} look={defense} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: -0.5 }} />
+    <Person p={[-4.8, 0, -5.4]} h={3.85} look={duterte} f={f} pose={{ mood: "deadpan", arms: "down", lookX: 0.5 }} />
+    <Person p={[0, 0.9, -8.6]} h={3.9} look={judge} f={f} pose={{ mood: "deadpan", arms: "down", lookX: 0.3 }} />
     <Plant p={[-9.2, 0, -3.6]} />
     {/* earlier boards leave as the next arrives, so nothing ever stacks */}
     {bK > 0.02 && t < 34.6 ? <group position={[0, 13.4, -10.4]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#101828" frame="#c9a227" lines={[{ t: "DEFENSE ADMITS", s: 68, c: "#ffd36a" }, { t: "PEOPLE WERE KILLED", s: 60, c: "#f5f7fa" }]} /></group> : null}
     {b2K > 0.02 && t < 37.76 ? <group position={[0, 10.0, -10]} scale={[b2K, b2K, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#2a0f14" frame="#e5233a" lines={[{ t: "NOT CRIMES", s: 72, c: "#ff9a8a" }, { t: "AGAINST HUMANITY", s: 60, c: "#f5f7fa" }]} /></group> : null}
-    {stK > 0.02 ? <group position={[0, 3.4, -8.6]} scale={[stK, stK, 1]}><Stamp p={[0, 0, 0]} w={12.4} text="NO RESPONSIBILITY" /></group> : null}
-    {b3K > 0.02 ? <group position={[0, 7.4, -9.6]} scale={[b3K, b3K, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#101828" frame="#c9a227" lines={[{ t: "2ND HEAD OF STATE EVER TRIED", s: 54, c: "#ffd36a" }, { t: "THE FIRST WAS ACQUITTED", s: 54, c: "#f5f7fa" }]} /></group> : null}
+    {stK > 0.02 ? <group position={[0, 2.8, -8.6]} scale={[stK, stK, 1]}><Stamp p={[0, 0, 0]} w={12.4} text="NO RESPONSIBILITY" /></group> : null}
+    {b3K > 0.02 ? <group position={[0, 8.0, -9.6]} scale={[b3K, b3K, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#101828" frame="#c9a227" lines={[{ t: "2ND HEAD OF STATE EVER TRIED", s: 54, c: "#ffd36a" }, { t: "THE FIRST WAS ACQUITTED", s: 54, c: "#f5f7fa" }]} /></group> : null}
   </>);
 };
 
@@ -255,15 +255,15 @@ const S6 = ({ t, f }: Ctx) => {
     <Glow p={[6.5, 8.5, -9.5]} r={3.2} color="#ffd36a" o={0.4} />
     <Box p={[0, 1.1, -7.6]} s={[10, 2.2, 1.6]} color="#5a3a1e" line={2} />
     <Scales p={[-3.6, 2.2, -7.4]} s={0.9} />
-    <Person p={[2.6, 0, -8.6]} h={3.9} look={judge} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.3 }} />
+    <Person p={[2.6, 0.9, -8.6]} h={3.9} look={judge} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.3 }} />
     <Person p={[-5.4, 0, -5.4]} h={3.85} look={duterte} f={f} pose={{ mood: "deadpan", arms: "down", lookX: 0.5 }} />
     <Person p={[5.4, 0, -5.4]} h={3.85} look={prosecutor} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.5 }} />
     <Plant p={[-9.2, 0, -3.6]} />
     <Plant p={[9.2, 0, -3.6]} />
-    {bK > 0.02 ? <group position={[0, 13.4, -10.4]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#0d2f1a" frame="#2fd46a" lines={[{ t: "30,000 DEATHS", s: 72, c: "#8affc1" }]} /></group> : null}
-    {b2K > 0.02 ? <group position={[0, 10.0, -10]} scale={[b2K, b2K, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#101828" frame="#c9a227" lines={[{ t: "80 NAMES", s: 72, c: "#f5f7fa" }, { t: "ONE COURTROOM", s: 64, c: "#ffd36a" }]} /></group> : null}
-    {b3K > 0.02 ? <group position={[0, 7.0, -9.6]} scale={[b3K, b3K, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#101828" frame="#c9a227" lines={[{ t: "WILL JUSTICE CATCH UP?", s: 64, c: "#ffd36a" }]} /></group> : null}
-    {brandK > 0.02 ? <group position={[0, 3.4, -8.4]} scale={[brandK, brandK, 1]}><Sign p={[0, 0, 0]} s={[8.6, 0.95]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={100} frame="#7a4a8c" /></group> : null}
+    {bK > 0.02 && t < 44.8 ? <group position={[0, 13.4, -10.4]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#0d2f1a" frame="#2fd46a" lines={[{ t: "30,000 DEATHS", s: 72, c: "#8affc1" }]} /></group> : null}
+    {b2K > 0.02 ? <group position={[0, 10.2, -10]} scale={[b2K, b2K, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#101828" frame="#c9a227" lines={[{ t: "80 NAMES", s: 72, c: "#f5f7fa" }, { t: "ONE COURTROOM", s: 64, c: "#ffd36a" }]} /></group> : null}
+    {b3K > 0.02 ? <group position={[0, 5.9, -9.6]} scale={[b3K, b3K, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#101828" frame="#c9a227" lines={[{ t: "WILL JUSTICE CATCH UP?", s: 64, c: "#ffd36a" }]} /></group> : null}
+    {brandK > 0.02 ? <group position={[0, 3.0, -8.4]} scale={[brandK, brandK, 1]}><Sign p={[0, 0, 0]} s={[8.6, 0.95]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={100} frame="#7a4a8c" /></group> : null}
   </>);
 };
 
