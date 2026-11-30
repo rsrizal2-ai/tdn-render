@@ -36,6 +36,7 @@ import { MarketWireV3 } from "./videos/MarketWireV3";
 import { MarketWireV4 } from "./videos/MarketWireV4";
 import { MarketWireV6 } from "./videos/MarketWireV6";
 import { MarketWireV8 } from "./videos/MarketWireV8";
+import { MarketWireV10 } from "./videos/MarketWireV10";
 import { MarketWireV5 } from "./videos/MarketWireV5";
 import { MarketWireV7 } from "./videos/MarketWireV7";
 import { BedahV2P1, BedahV2P2, BedahV2P3, BedahV2P4 } from "./videos/BedahV2";
@@ -79,6 +80,7 @@ export const Root: React.FC = () => <>
   <Composition id="MarketWireV4" component={MarketWireV4} width={720} height={1280} fps={30} durationInFrames={1501} />
   <Composition id="MarketWireV6" component={MarketWireV6} width={720} height={1280} fps={30} durationInFrames={1498} />
   <Composition id="MarketWireV8" component={MarketWireV8} width={720} height={1280} fps={30} durationInFrames={1441} />
+  <Composition id="MarketWireV10" component={MarketWireV10} width={720} height={1280} fps={30} durationInFrames={1516} />
   <Composition id="MarketWireV5" component={MarketWireV5} width={720} height={1280} fps={30} durationInFrames={1614} />
   <Composition id="MarketWireV7" component={MarketWireV7} width={720} height={1280} fps={30} durationInFrames={1358} />
   <Composition id="BedahV2P1" component={BedahV2P1} width={1280} height={720} fps={30} durationInFrames={4041} />
