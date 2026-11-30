@@ -261,8 +261,8 @@ const S5 = ({ t, f }: Ctx) => {
     <Box p={[0.4, 1.8, -3.8]} s={[1.8, 0.8, 1.4]} color="#1d4a7a" line={2} />
     <Box p={[5.6, 0.9, -3.4]} s={[3.4, 1.0, 1.6]} color="#c9a227" line={2} />
     <Box p={[5.4, 1.8, -3.4]} s={[1.8, 0.8, 1.4]} color="#8a6d1a" line={2} />
-    <Person p={[-5.8, 0, -2.4]} h={3.8} look={resident} f={f} pose={{ mood: "worry", arms: "down", lookX: 0.5, nerv: 0.3 }} />
-    <Person p={[5.8, 0, -2.4]} h={3.8} look={worker} f={f} pose={{ mood: "worry", arms: "up", armK: 0.6, armR: [0.5, 1.1], lookX: -0.5, nerv: 0.3 }} />
+    <Person p={[-4.0, 0, -2.6]} h={3.8} look={resident} f={f} pose={{ mood: "worry", arms: "down", lookX: 0.5, nerv: 0.3 }} />
+    <Person p={[4.0, 0, -2.6]} h={3.8} look={worker} f={f} pose={{ mood: "worry", arms: "up", armK: 0.6, armR: [0.5, 1.1], lookX: -0.5, nerv: 0.3 }} />
     <Barrier p={[-0.4, 0, -6.2]} />
     <Sign p={[0, 17.4, -12]} s={[11.6, 0.95]} text="FIRST HALF OF 2026" bg="#101828" fg="#ffd36a" size={84} frame="#c9a227" />
     {oK > 0.02 && t < 41.81 ? <group position={[0, 13.4, -11]} scale={[oK, oK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#101828" frame="#c9a227" lines={[{ t: "THE FIVE CROSSINGS", s: 68, c: "#ffd36a" }, { t: "SHUTTING DOWN", s: 68, c: "#f5f7fa" }]} /></group> : null}
@@ -295,8 +295,8 @@ const S6 = ({ t, f }: Ctx) => {
     <Person p={[2.6, 0, -2.8]} h={3.8} look={resident} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.4, nerv: 0.3 }} />
     {cK > 0.02 && t < 52.99 ? <group position={[0, 13.4, -11]} scale={[cK, cK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#0d2f1a" frame="#2fd46a" lines={[{ t: "CAUGHT BEFORE", s: 68, c: "#8affc1" }, { t: "THEY COULD BURN IT", s: 60, c: "#f5f7fa" }]} /></group> : null}
     {yK > 0.02 && t < 57.32 ? <group position={[0, 10.0, -10]} scale={[yK, yK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#2a0f14" frame="#e5233a" lines={[{ t: "YET THE BORDER", s: 68, c: "#ff9a8a" }, { t: "STILL SHUT", s: 68, c: "#f5f7fa" }]} /></group> : null}
-    {qK > 0.02 && t < 60.03 ? <group position={[0, 6.6, -9.6]} scale={[qK, qK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#0d2f47" frame="#38b6d9" lines={[{ t: "BORDER CLOSURE —", s: 60, c: "#8ae8ff" }, { t: "OR SOMETHING BIGGER?", s: 56, c: "#ffd36a" }]} /></group> : null}
-    {brandK > 0.02 ? <group position={[0, 3.4, -9.2]} scale={[brandK, brandK, 1]}><Sign p={[0, 0, 0]} s={[8.6, 0.95]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={100} frame="#7a4a8c" /></group> : null}
+    {qK > 0.02 && t < 59.6 ? <group position={[0, 6.6, -9.6]} scale={[qK, qK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#0d2f47" frame="#38b6d9" lines={[{ t: "BORDER CLOSURE —", s: 60, c: "#8ae8ff" }, { t: "OR SOMETHING BIGGER?", s: 56, c: "#ffd36a" }]} /></group> : null}
+    {brandK > 0.02 ? <group position={[0, 5.6, -9.2]} scale={[brandK, brandK, 1]}><Sign p={[0, 0, 0]} s={[8.6, 0.95]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={100} frame="#7a4a8c" /></group> : null}
   </>);
 };
 
