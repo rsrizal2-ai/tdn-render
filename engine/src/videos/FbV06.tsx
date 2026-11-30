@@ -95,7 +95,7 @@ const Bench: React.FC<{ p: V3 }> = ({ p }) => (
     <Box p={[0, 1.1, 0]} s={[11.0, 0.5, 2.6]} color="#3a2415" line={2} />
     <Box p={[-4.6, 0.55, 0]} s={[0.5, 1.1, 2.4]} color="#2a1a0e" line={1} />
     <Box p={[4.6, 0.55, 0]} s={[0.5, 1.1, 2.4]} color="#2a1a0e" line={1} />
-    <Box p={[0, 3.4, -1.0]} s={[12.0, 4.4, 0.3]} color="#241a12" line={1} />
+    <Box p={[0, 2.6, -1.0]} s={[12.0, 3.2, 0.3]} color="#241a12" line={1} />
   </group>
 );
 
@@ -153,7 +153,7 @@ const S2 = ({ t, f }: Ctx) => {
     {nK > 0.02 && t < 8.3 ? <group position={[0, 13.4, -10.4]} scale={[nK, nK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#101828" frame="#c9a227" lines={[{ t: "NIDAL HASAN, 56", s: 84, c: "#ffd36a" }]} /></group> : null}
     {kK > 0.02 && t < 11.4 ? <group position={[0, 10.0, -10]} scale={[kK, kK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#2a0f14" frame="#e5233a" lines={[{ t: "13 KILLED AT FORT HOOD", s: 60, c: "#ff9a8a" }, { t: "IN 2009", s: 68, c: "#f5f7fa" }]} /></group> : null}
     {dK > 0.02 && t < 15.9 ? <group position={[0, 6.8, -9.6]} scale={[dK, dK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#0d2f47" frame="#38b6d9" lines={[{ t: "SCHEDULED:", s: 64, c: "#8ae8ff" }, { t: "THURSDAY, DECEMBER 3", s: 56, c: "#f5f7fa" }]} /></group> : null}
-    {tK > 0.02 ? <group position={[0, 13.4, -11]} scale={[tK, tK, 1]}><Sign p={[0, 0, 0]} s={[12.2, 0.95]} text="TRUMP APPROVED: OCTOBER 2" bg="#101828" fg="#ffd36a" size={72} frame="#c9a227" /></group> : null}
+    {tK > 0.02 ? <group position={[0, 12.6, -11]} scale={[tK, tK, 1]}><Sign p={[0, 0, 0]} s={[12.2, 0.95]} text="TRUMP APPROVED: OCTOBER 2" bg="#101828" fg="#ffd36a" size={110} frame="#c9a227" /></group> : null}
   </>);
 };
 
@@ -178,10 +178,10 @@ const S3 = ({ t, f }: Ctx) => {
     <Person p={[2.6, 0, -3.8]} h={3.85} look={lawyer} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: -0.4 }} />
     <Plant p={[-9.2, 0, -3.6]} />
     <Plant p={[9.2, 0, -3.6]} />
-    <Sign p={[0, 17.4, -12]} s={[10.6, 0.95]} text="KANSAS CITY — MONDAY" bg="#101828" fg="#8ae8ff" size={80} frame="#38b6d9" />
+    <Sign p={[0, 16.4, -12]} s={[10.6, 0.95]} text="KANSAS CITY — MONDAY" bg="#101828" fg="#8ae8ff" size={110} frame="#38b6d9" />
     {hK > 0.02 && t < 23.0 ? <group position={[0, 13.4, -11]} scale={[hK, hK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#101828" frame="#38b6d9" lines={[{ t: "ONE LAST REQUEST:", s: 64, c: "#8ae8ff" }, { t: "HABEAS CORPUS", s: 76, c: "#f5f7fa" }]} /></group> : null}
-    {rK > 0.02 && t < 29.3 ? <group position={[0, 9.8, -10.2]} scale={[rK, rK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#1d1608" frame="#c9a227" lines={[{ t: "HE SAYS HIS RIGHTS", s: 64, c: "#ffd36a" }, { t: "WERE VIOLATED", s: 72, c: "#f5f7fa" }]} /></group> : null}
-    {gK > 0.02 ? <group position={[0, 6.4, -9.6]} scale={[gK, gK, 1]}><Sign p={[0, 0, 0]} s={[12.2, 0.95]} text="GOVERNMENT: MERITLESS" bg="#2a0f14" fg="#ff9a8a" size={76} frame="#e5233a" /></group> : null}
+    {rK > 0.02 && t < 29.3 ? <group position={[0, 12.2, -9.8]} scale={[rK, rK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#1d1608" frame="#c9a227" lines={[{ t: "HE SAYS HIS RIGHTS", s: 64, c: "#ffd36a" }, { t: "WERE VIOLATED", s: 72, c: "#f5f7fa" }]} /></group> : null}
+    {gK > 0.02 ? <group position={[0, 8.5, -9.6]} scale={[gK, gK, 1]}><Sign p={[0, 0, 0]} s={[12.2, 0.95]} text="GOVERNMENT: MERITLESS" bg="#2a0f14" fg="#ff9a8a" size={96} frame="#e5233a" /></group> : null}
   </>);
 };
 
@@ -207,7 +207,7 @@ const S4 = ({ t, f }: Ctx) => {
     <Glow p={[0, 9, -10]} r={6} color="#ff4a3c" o={0.12} />
     {aK > 0.02 && t < 35.0 ? <group position={[0, 13.4, -11]} scale={[aK, aK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#2a0f14" frame="#e5233a" lines={[{ t: "HE ADMITTED", s: 80, c: "#ff9a8a" }, { t: "EVERYTHING", s: 88, c: "#f5f7fa" }]} /></group> : null}
     {nK > 0.02 && t < 37.5 ? <group position={[0, 9.8, -10.2]} scale={[nK, nK, 1]}><Stamp p={[0, 0, 0]} w={12.4} text="NOT ABOUT INNOCENCE" color="#2fd46a" /></group> : null}
-    {lK > 0.02 ? <group position={[0, 6.6, -9.6]} scale={[lK, lK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#101828" frame="#c9a227" lines={[{ t: "HIS LAST ARGUMENT:", s: 62, c: "#ffd36a" }, { t: "THE TALIBAN DEFENCE", s: 60, c: "#f5f7fa" }]} /></group> : null}
+    {lK > 0.02 ? <group position={[0, 8.0, -9.6]} scale={[lK, lK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#101828" frame="#c9a227" lines={[{ t: "HIS LAST ARGUMENT:", s: 62, c: "#ffd36a" }, { t: "THE TALIBAN DEFENCE", s: 60, c: "#f5f7fa" }]} /></group> : null}
   </>);
 };
 
@@ -234,7 +234,7 @@ const S5 = ({ t, f }: Ctx) => {
     <Plant p={[-9.2, 0, -3.6]} />
     <Plant p={[9.2, 0, -3.6]} />
     {jK > 0.02 && t < 42.8 ? <group position={[0, 13.4, -11]} scale={[jK, jK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#101828" frame="#38b6d9" lines={[{ t: "ONE JUDGE", s: 80, c: "#8ae8ff" }, { t: "DECIDES", s: 88, c: "#f5f7fa" }]} /></group> : null}
-    {qK > 0.02 ? <group position={[0, 9.6, -10.2]} scale={[qK, qK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#0d2f47" frame="#38b6d9" lines={[{ t: "DOES DECEMBER 3", s: 68, c: "#8ae8ff" }, { t: "HOLD?", s: 88, c: "#ffd36a" }]} /></group> : null}
+    {qK > 0.02 ? <group position={[0, 9.6, -9.8]} scale={[qK, qK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#0d2f47" frame="#38b6d9" lines={[{ t: "DOES DECEMBER 3", s: 68, c: "#8ae8ff" }, { t: "HOLD?", s: 88, c: "#ffd36a" }]} /></group> : null}
     {brandK > 0.02 ? <group position={[0, 4.4, -9.4]} scale={[brandK, brandK, 1]}><Sign p={[0, 0, 0]} s={[8.6, 0.95]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={100} frame="#7a4a8c" /></group> : null}
   </>);
 };
