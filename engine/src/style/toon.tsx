@@ -6,10 +6,17 @@ import { LineMaterial } from "three/examples/jsm/lines/LineMaterial.js";
 import { useThree } from "@react-three/fiber";
 
 export const INK = "#0b0d1a";
-const ramp = (() => { const d = new Uint8Array([90, 170, 255]); const t = new THREE.DataTexture(d, 3, 1, THREE.RedFormat); t.minFilter = t.magFilter = THREE.NearestFilter; t.needsUpdate = true; return t; })();
+// Richer 4-stop toon ramp for better volume
+const ramp = (() => {
+  const d = new Uint8Array([40, 110, 190, 255]);
+  const t = new THREE.DataTexture(d, 4, 1, THREE.RedFormat);
+  t.minFilter = t.magFilter = THREE.NearestFilter;
+  t.needsUpdate = true;
+  return t;
+})();
 
-// Toon box with thick ink outline (fat lines, width in px)
-export const Box: React.FC<{ p: [number, number, number]; s: [number, number, number]; color: string; rot?: [number, number, number]; line?: number; opacity?: number }> = ({ p, s, color, rot = [0, 0, 0], line = 4 }) => {
+// Toon box with thicker default ink outline
+export const Box: React.FC<{ p: [number, number, number]; s: [number, number, number]; color: string; rot?: [number, number, number]; line?: number; opacity?: number }> = ({ p, s, color, rot = [0, 0, 0], line = 5.5 }) => {
   const { size } = useThree();
   const geo = useMemo(() => new THREE.BoxGeometry(1, 1, 1), []);
   const edges = useMemo(() => { const g = new LineSegmentsGeometry(); g.setPositions(new THREE.EdgesGeometry(geo).attributes.position.array as Float32Array); return g; }, [geo]);
@@ -61,22 +68,35 @@ export const Billboard: React.FC<{ p: [number, number, number]; h: number; draw:
   return <group ref={ref} position={[p[0], p[1] + h * 0.483, p[2]]}><mesh><planeGeometry args={[h * W / H, h]} /><meshBasicMaterial map={tex} transparent alphaTest={0.02} /></mesh></group>;
 };
 
-// soft contact shadow on the floor
-export const Shadow: React.FC<{ p: [number, number, number]; r: number; o?: number }> = ({ p, r, o = 0.45 }) => {
-  const tex = useMemo(() => { const c = document.createElement("canvas"); c.width = c.height = 128; const g = c.getContext("2d")!; const rg = g.createRadialGradient(64, 64, 4, 64, 64, 62); rg.addColorStop(0, `rgba(0,0,0,${o})`); rg.addColorStop(1, "rgba(0,0,0,0)"); g.fillStyle = rg; g.fillRect(0, 0, 128, 128); const t = new THREE.CanvasTexture(c); return t; }, [o]);
-  return <mesh position={[p[0], p[1] + 0.02, p[2]]} rotation={[-Math.PI / 2, 0, 0]}><planeGeometry args={[r * 2, r * 1.2]} /><meshBasicMaterial map={tex} transparent depthWrite={false} /></mesh>;
+// softer, more realistic contact shadow (elliptical, multi-stop falloff)
+export const Shadow: React.FC<{ p: [number, number, number]; r: number; o?: number }> = ({ p, r, o = 0.52 }) => {
+  const tex = useMemo(() => {
+    const c = document.createElement("canvas"); c.width = c.height = 256;
+    const g = c.getContext("2d")!;
+    const rg = g.createRadialGradient(128, 128, 6, 128, 128, 124);
+    rg.addColorStop(0, `rgba(0,0,0,${o})`);
+    rg.addColorStop(0.35, `rgba(0,0,0,${o * 0.55})`);
+    rg.addColorStop(0.7, `rgba(0,0,0,${o * 0.18})`);
+    rg.addColorStop(1, "rgba(0,0,0,0)");
+    g.fillStyle = rg; g.fillRect(0, 0, 256, 256);
+    const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; return t;
+  }, [o]);
+  return <mesh position={[p[0], p[1] + 0.015, p[2]]} rotation={[-Math.PI / 2, 0, 0]}>
+    <planeGeometry args={[r * 2.3, r * 1.35]} />
+    <meshBasicMaterial map={tex} transparent depthWrite={false} />
+  </mesh>;
 };
 
-export const Ball: React.FC<{ p: [number, number, number]; r: number; color: string; s?: [number, number, number]; ink?: number }> = ({ p, r, color, s = [1, 1, 1], ink = 0.07 }) => (
+export const Ball: React.FC<{ p: [number, number, number]; r: number; color: string; s?: [number, number, number]; ink?: number }> = ({ p, r, color, s = [1, 1, 1], ink = 0.09 }) => (
   <group position={p} scale={s}>
-    <mesh><sphereGeometry args={[r, 20, 16]} /><meshToonMaterial color={color} gradientMap={ramp} /></mesh>
-    <mesh><sphereGeometry args={[r + ink, 20, 16]} /><meshBasicMaterial color={INK} side={THREE.BackSide} /></mesh>
+    <mesh><sphereGeometry args={[r, 24, 18]} /><meshToonMaterial color={color} gradientMap={ramp} /></mesh>
+    <mesh><sphereGeometry args={[r + ink, 24, 18]} /><meshBasicMaterial color={INK} side={THREE.BackSide} /></mesh>
   </group>
 );
-export const Cyl: React.FC<{ p: [number, number, number]; rt: number; rb?: number; h: number; color: string; line?: number; rot?: [number, number, number] }> = ({ p, rt, rb, h, color, line = 3, rot = [0, 0, 0] }) => {
+export const Cyl: React.FC<{ p: [number, number, number]; rt: number; rb?: number; h: number; color: string; line?: number; rot?: [number, number, number] }> = ({ p, rt, rb, h, color, line = 4.5, rot = [0, 0, 0] }) => {
   const { size } = useThree();
-  const geo = useMemo(() => new THREE.CylinderGeometry(rt, rb ?? rt, h, 20), [rt, rb, h]);
-  const edges = useMemo(() => { const g = new LineSegmentsGeometry(); g.setPositions(new THREE.EdgesGeometry(geo, 35).attributes.position.array as Float32Array); return g; }, [geo]);
+  const geo = useMemo(() => new THREE.CylinderGeometry(rt, rb ?? rt, h, 24), [rt, rb, h]);
+  const edges = useMemo(() => { const g = new LineSegmentsGeometry(); g.setPositions(new THREE.EdgesGeometry(geo, 30).attributes.position.array as Float32Array); return g; }, [geo]);
   const mat = useMemo(() => new LineMaterial({ color: new THREE.Color(INK).getHex(), linewidth: line, resolution: new THREE.Vector2(size.width, size.height) }), [size, line]);
   const seg = useMemo(() => new LineSegments2(edges, mat), [edges, mat]);
   return <group position={p} rotation={rot}><mesh geometry={geo}><meshToonMaterial color={color} gradientMap={ramp} /></mesh><primitive object={seg} /></group>;
