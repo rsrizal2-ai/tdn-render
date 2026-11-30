@@ -96,7 +96,6 @@ const RoundTripChart: React.FC<{ p: V3; w: number }> = ({ p, w }) => (
     c.font = "900 44px Inter, Arial"; c.fillText("KOSPI — THE ROUND TRIP", 40, 52);
     c.fillStyle = "#ff9a8a"; c.textAlign = "center"; c.fillText("WED · -6.2%", 450, 490);
     c.fillStyle = "#8affc1"; c.textAlign = "right"; c.fillText("MON · +6.2%", W - 36, 90);
-    c.fillStyle = "#8ae8ff"; c.textAlign = "left"; c.font = "900 40px Inter, Arial"; c.fillText("BACK WHERE IT STARTED", 40, H - 52);
   }} />
 );
 /* a big green rising arrow, built from boxes */
@@ -338,14 +337,6 @@ export const MarketWireV10: React.FC = () => {
       <Scene start={CUTS[5]} end={CUTS[6]} bg="#241a12" trans="zoom">{(c) => <S6 {...c} />}</Scene>
       <Scene start={CUTS[6]} end={CUTS[7]} bg="#0a1120" trans="whip">{(c) => <S7 {...c} />}</Scene>
       <Grade t={t} shaft={false} tint={t < 8.06 ? "rgba(80,255,150,.06)" : t < 15.32 ? "rgba(120,190,255,.06)" : t < 19.4 ? "rgba(255,200,110,.06)" : t < 27.37 ? "rgba(80,255,150,.06)" : t < 37.68 ? "rgba(120,190,255,.06)" : t < 45.86 ? "rgba(255,200,110,.06)" : "rgba(255,200,110,.06)"} />
-      {/* S1 chip: data basis */}
-      {t > 0.4 && t < 2.3 ? (
-        <div style={{ position: "absolute", left: 0, right: 0, top: 260, textAlign: "center" }}>
-          <span style={{ display: "inline-block", background: "rgba(10,16,30,.88)", color: "#ffd36a", fontFamily: "Inter, Arial", fontWeight: 900, fontSize: 38, padding: "16px 30px", borderRadius: 18 }}>
-            30 NOV 2026 · SHARECAST / AP
-          </span>
-        </div>
-      ) : null}
       <Captions />
     </AbsoluteFill>
   );
