@@ -256,8 +256,9 @@ const S6 = ({ t, f }: Ctx) => {
     <Floor kind="tile" a="#16233a" b="#121c30" unit={2.6} w={60} d={52} />
     <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#1d2c49" line={0} />
     <Glow p={[6.5, 8.5, -9.5]} r={3.2} color="#ffd36a" o={0.4} />
-    {/* the map board on the wall; the scientist and a resident study it */}
-    <MapBoard p={[0, 6.0, -9.8]} />
+    {/* the map board on the wall; it leaves when the closing question
+        arrives so the board, the map and the brand sign never stack */}
+    {t < 38.07 ? <MapBoard p={[0, 6.0, -9.8]} /> : null}
     <Person p={[-5.4, 0, -5.4]} h={3.85} look={scientist} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5 }} />
     <Person p={[5.4, 0, -5.4]} h={3.85} look={resident1} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.5 }} />
     <Plant p={[-9.2, 0, -3.6]} />
