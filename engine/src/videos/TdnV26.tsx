@@ -165,8 +165,8 @@ const S2 = ({ t, f }: Ctx) => {
     <Person p={[-4.6, 0, -3.2]} h={3.85} look={feijoo} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.85, armR: [0.9, 0.4], lookX: 0.5 }} />
     <Person p={[4.6, 0, -3.2]} h={3.85} look={abascal} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.5 }} />
     <Sign p={[0, 17.4, -12]} s={[9.6, 0.95]} text="MADRID — SUNDAY" bg="#101828" fg="#ffd36a" size={92} frame="#c9a227" />
-    {pK > 0.02 ? <group position={[-4.2, 11.8, -10.6]} scale={[pK, pK, 1]}><Board p={[0, 0, 0]} w={7.6} bg="#0d2f47" frame="#38b6d9" lines={[{ t: "PP", s: 72, c: "#8ae8ff" }, { t: "132 SEATS", s: 64, c: "#f5f7fa" }]} /></group> : null}
-    {vK > 0.02 ? <group position={[4.2, 11.8, -10.6]} scale={[vK, vK, 1]}><Board p={[0, 0, 0]} w={7.6} bg="#0d2f1a" frame="#2fd46a" lines={[{ t: "VOX", s: 72, c: "#8affc1" }, { t: "52 SEATS", s: 64, c: "#f5f7fa" }]} /></group> : null}
+    {pK > 0.02 ? <group position={[-4.2, 11.8, -10.0]} scale={[pK, pK, 1]}><Board p={[0, 0, 0]} w={7.6} bg="#0d2f47" frame="#38b6d9" lines={[{ t: "PP", s: 72, c: "#8ae8ff" }, { t: "132 SEATS", s: 64, c: "#f5f7fa" }]} /></group> : null}
+    {vK > 0.02 ? <group position={[4.2, 11.8, -10.0]} scale={[vK, vK, 1]}><Board p={[0, 0, 0]} w={7.6} bg="#0d2f1a" frame="#2fd46a" lines={[{ t: "VOX", s: 72, c: "#8affc1" }, { t: "52 SEATS", s: 64, c: "#f5f7fa" }]} /></group> : null}
     {mK > 0.02 ? <group position={[0, 7.2, -10.0]} scale={[mK, mK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#1d1608" frame="#c9a227" lines={[{ t: "184 OF 350", s: 76, c: "#ffd36a" }, { t: "PAST THE MAJORITY LINE", s: 52, c: "#f5f7fa" }]} /></group> : null}
   </>);
 };
@@ -185,15 +185,15 @@ const S3 = ({ t, f }: Ctx) => {
     <Lights warm="#ffe9c4" />
     <Floor kind="tile" a="#241a12" b="#1b140c" unit={2.6} w={60} d={52} />
     <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#2e2114" line={0} />
-    <BallotBox p={[-5.2, 0, -4.6]} />
-    <RiseChart p={[4.6, 0, -5.2]} />
+    <BallotBox p={[-4.4, 0, -4.6]} />
+    <RiseChart p={[3.4, 0, -5.2]} />
     <Person p={[0, 0, -3.0]} h={3.85} look={voter} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.85, armR: [0.9, 0.4], lookX: 0.4 }} />
     <Plant p={[-9.2, 0, -3.6]} />
     <Plant p={[9.2, 0, -3.6]} />
     <Sign p={[0, 17.4, -12]} s={[10.6, 0.95]} text="TURNOUT: HIGHEST SINCE 1982" bg="#101828" fg="#ffd36a" size={76} frame="#c9a227" />
     {tK > 0.02 ? <group position={[0, 13.4, -11]} scale={[tK, tK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#0d2f47" frame="#38b6d9" lines={[{ t: "TURNOUT 78%", s: 84, c: "#8ae8ff" }]} /></group> : null}
-    {lK > 0.02 ? <group position={[0, 9.8, -10.2]} scale={[lK, lK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#0d2f1a" frame="#2fd46a" lines={[{ t: "VOX: 33 TO 52", s: 72, c: "#8affc1" }, { t: "NINETEEN MORE SEATS", s: 56, c: "#f5f7fa" }]} /></group> : null}
-    {kK > 0.02 ? <group position={[0, 6.4, -9.8]} scale={[kK, kK, 1]}><Stamp p={[0, 0, 0]} w={9.6} text="KINGMAKER" color="#2fd46a" /></group> : null}
+    {lK > 0.02 ? <group position={[0, 10.4, -10.2]} scale={[lK, lK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#0d2f1a" frame="#2fd46a" lines={[{ t: "VOX: 33 TO 52", s: 72, c: "#8affc1" }, { t: "NINETEEN MORE SEATS", s: 56, c: "#f5f7fa" }]} /></group> : null}
+    {kK > 0.02 ? <group position={[0, 5.6, -9.8]} scale={[kK, kK, 1]}><Stamp p={[0, 0, 0]} w={9.6} text="KINGMAKER" color="#2fd46a" /></group> : null}
   </>);
 };
 
@@ -275,7 +275,6 @@ const S6 = ({ t, f }: Ctx) => {
     <Person p={[-1.2, 0, -3.2]} h={3.85} look={voter} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.85, armR: [0.9, 0.4], lookX: 0.5 }} />
     <Person p={[4.4, 0, -3.2]} h={3.85} look={sanchez} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.5, hunch: 0.3, nerv: 0.3 }} />
     <Plant p={[9.2, 0, -3.6]} />
-    <Glow p={[0, 9, -11]} r={7} color="#ffd36a" o={0.12} />
     {wK > 0.02 ? <group position={[0, 13.4, -11]} scale={[wK, wK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#101828" frame="#c9a227" lines={[{ t: "HE WARNED THEM", s: 72, c: "#ffd36a" }, { t: "ALL CAMPAIGN", s: 64, c: "#f5f7fa" }]} /></group> : null}
     {dK > 0.02 ? <group position={[0, 9.8, -10.2]} scale={[dK, dK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#0d2f1a" frame="#2fd46a" lines={[{ t: "VOTERS DELIVERED", s: 64, c: "#8affc1" }, { t: "EXACTLY THAT", s: 72, c: "#f5f7fa" }]} /></group> : null}
     {sK > 0.02 ? <group position={[0, 6.6, -9.8]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[12.2, 0.95]} text="SPAIN TURNED RIGHT" bg="#2a0f14" fg="#ff9a8a" size={84} frame="#e5233a" /></group> : null}
