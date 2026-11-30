@@ -1,0 +1,1002 @@
+[
+ {
+  "word": "Eight",
+  "start": 0.0,
+  "end": 0.22
+ },
+ {
+  "word": "hundred",
+  "start": 0.22,
+  "end": 0.55
+ },
+ {
+  "word": "fifty",
+  "start": 0.55,
+  "end": 0.94
+ },
+ {
+  "word": "thousand",
+  "start": 0.94,
+  "end": 1.48
+ },
+ {
+  "word": "people",
+  "start": 1.48,
+  "end": 1.89
+ },
+ {
+  "word": "No",
+  "start": 1.98,
+  "end": 2.12
+ },
+ {
+  "word": "power",
+  "start": 2.12,
+  "end": 2.7
+ },
+ {
+  "word": "No",
+  "start": 2.7,
+  "end": 2.87
+ },
+ {
+  "word": "heat",
+  "start": 2.87,
+  "end": 3.34
+ },
+ {
+  "word": "In",
+  "start": 3.34,
+  "end": 3.45
+ },
+ {
+  "word": "the",
+  "start": 3.45,
+  "end": 3.51
+ },
+ {
+  "word": "middle",
+  "start": 3.51,
+  "end": 3.78
+ },
+ {
+  "word": "of",
+  "start": 3.78,
+  "end": 3.88
+ },
+ {
+  "word": "winter",
+  "start": 3.88,
+  "end": 4.41
+ },
+ {
+  "word": "Last",
+  "start": 4.54,
+  "end": 4.8
+ },
+ {
+  "word": "night",
+  "start": 4.8,
+  "end": 5.05
+ },
+ {
+  "word": "Russia",
+  "start": 5.05,
+  "end": 5.38
+ },
+ {
+  "word": "hit",
+  "start": 5.38,
+  "end": 5.57
+ },
+ {
+  "word": "Ukraine's",
+  "start": 5.57,
+  "end": 6.02
+ },
+ {
+  "word": "energy",
+  "start": 6.02,
+  "end": 6.31
+ },
+ {
+  "word": "grid",
+  "start": 6.31,
+  "end": 6.57
+ },
+ {
+  "word": "in",
+  "start": 6.57,
+  "end": 6.68
+ },
+ {
+  "word": "six",
+  "start": 6.68,
+  "end": 7.03
+ },
+ {
+  "word": "regions",
+  "start": 7.03,
+  "end": 7.45
+ },
+ {
+  "word": "at",
+  "start": 7.45,
+  "end": 7.51
+ },
+ {
+  "word": "once",
+  "start": 7.51,
+  "end": 7.93
+ },
+ {
+  "word": "striking",
+  "start": 8.07,
+  "end": 8.45
+ },
+ {
+  "word": "high-voltage",
+  "start": 8.45,
+  "end": 9.08
+ },
+ {
+  "word": "substations",
+  "start": 9.08,
+  "end": 9.9
+ },
+ {
+  "word": "and",
+  "start": 9.9,
+  "end": 10.04
+ },
+ {
+  "word": "knocking",
+  "start": 10.04,
+  "end": 10.4
+ },
+ {
+  "word": "out",
+  "start": 10.4,
+  "end": 10.5
+ },
+ {
+  "word": "the",
+  "start": 10.5,
+  "end": 10.56
+ },
+ {
+  "word": "lights",
+  "start": 10.56,
+  "end": 10.9
+ },
+ {
+  "word": "in",
+  "start": 10.9,
+  "end": 11.01
+ },
+ {
+  "word": "nine",
+  "start": 11.01,
+  "end": 11.36
+ },
+ {
+  "word": "regions",
+  "start": 11.36,
+  "end": 11.8
+ },
+ {
+  "word": "across",
+  "start": 11.8,
+  "end": 12.1
+ },
+ {
+  "word": "the",
+  "start": 12.1,
+  "end": 12.17
+ },
+ {
+  "word": "country",
+  "start": 12.17,
+  "end": 12.66
+ },
+ {
+  "word": "In",
+  "start": 12.85,
+  "end": 13.06
+ },
+ {
+  "word": "Dnipropetrovsk",
+  "start": 13.06,
+  "end": 14.07
+ },
+ {
+  "word": "more",
+  "start": 14.07,
+  "end": 14.2
+ },
+ {
+  "word": "than",
+  "start": 14.2,
+  "end": 14.33
+ },
+ {
+  "word": "six",
+  "start": 14.33,
+  "end": 14.63
+ },
+ {
+  "word": "hundred",
+  "start": 14.63,
+  "end": 14.89
+ },
+ {
+  "word": "thousand",
+  "start": 14.89,
+  "end": 15.27
+ },
+ {
+  "word": "people",
+  "start": 15.27,
+  "end": 15.56
+ },
+ {
+  "word": "lost",
+  "start": 15.56,
+  "end": 15.88
+ },
+ {
+  "word": "power",
+  "start": 15.88,
+  "end": 16.25
+ },
+ {
+  "word": "after",
+  "start": 16.25,
+  "end": 16.46
+ },
+ {
+  "word": "one",
+  "start": 16.46,
+  "end": 16.73
+ },
+ {
+  "word": "attack",
+  "start": 16.73,
+  "end": 17.12
+ },
+ {
+  "word": "on",
+  "start": 17.12,
+  "end": 17.21
+ },
+ {
+  "word": "an",
+  "start": 17.21,
+  "end": 17.29
+ },
+ {
+  "word": "energy",
+  "start": 17.29,
+  "end": 17.62
+ },
+ {
+  "word": "facility",
+  "start": 17.62,
+  "end": 18.19
+ },
+ {
+  "word": "In",
+  "start": 18.37,
+  "end": 18.46
+ },
+ {
+  "word": "Kharkiv",
+  "start": 18.46,
+  "end": 19.17
+ },
+ {
+  "word": "another",
+  "start": 19.17,
+  "end": 19.46
+ },
+ {
+  "word": "two",
+  "start": 19.46,
+  "end": 19.69
+ },
+ {
+  "word": "hundred",
+  "start": 19.69,
+  "end": 19.94
+ },
+ {
+  "word": "fifty",
+  "start": 19.94,
+  "end": 20.28
+ },
+ {
+  "word": "thousand",
+  "start": 20.28,
+  "end": 20.75
+ },
+ {
+  "word": "went",
+  "start": 20.75,
+  "end": 20.96
+ },
+ {
+  "word": "dark",
+  "start": 20.96,
+  "end": 21.36
+ },
+ {
+  "word": "That",
+  "start": 21.36,
+  "end": 21.66
+ },
+ {
+  "word": "is",
+  "start": 21.66,
+  "end": 21.78
+ },
+ {
+  "word": "roughly",
+  "start": 21.78,
+  "end": 22.17
+ },
+ {
+  "word": "eight",
+  "start": 22.17,
+  "end": 22.35
+ },
+ {
+  "word": "hundred",
+  "start": 22.35,
+  "end": 22.63
+ },
+ {
+  "word": "fifty",
+  "start": 22.63,
+  "end": 22.98
+ },
+ {
+  "word": "thousand",
+  "start": 22.98,
+  "end": 23.46
+ },
+ {
+  "word": "people",
+  "start": 23.46,
+  "end": 23.81
+ },
+ {
+  "word": "in",
+  "start": 23.81,
+  "end": 23.9
+ },
+ {
+  "word": "a",
+  "start": 23.9,
+  "end": 23.94
+ },
+ {
+  "word": "single",
+  "start": 23.94,
+  "end": 24.39
+ },
+ {
+  "word": "night",
+  "start": 24.39,
+  "end": 24.77
+ },
+ {
+  "word": "and",
+  "start": 24.77,
+  "end": 24.86
+ },
+ {
+  "word": "the",
+  "start": 24.86,
+  "end": 25.04
+ },
+ {
+  "word": "cuts",
+  "start": 25.04,
+  "end": 25.33
+ },
+ {
+  "word": "are",
+  "start": 25.33,
+  "end": 25.45
+ },
+ {
+  "word": "only",
+  "start": 25.45,
+  "end": 25.61
+ },
+ {
+  "word": "getting",
+  "start": 25.61,
+  "end": 25.84
+ },
+ {
+  "word": "longer",
+  "start": 25.84,
+  "end": 26.34
+ },
+ {
+  "word": "Hospitals",
+  "start": 26.54,
+  "end": 27.01
+ },
+ {
+  "word": "switched",
+  "start": 27.01,
+  "end": 27.36
+ },
+ {
+  "word": "to",
+  "start": 27.36,
+  "end": 27.43
+ },
+ {
+  "word": "generators",
+  "start": 27.43,
+  "end": 28.2
+ },
+ {
+  "word": "and",
+  "start": 28.2,
+  "end": 28.3
+ },
+ {
+  "word": "apartment",
+  "start": 28.3,
+  "end": 28.7
+ },
+ {
+  "word": "blocks",
+  "start": 28.7,
+  "end": 29.02
+ },
+ {
+  "word": "went",
+  "start": 29.02,
+  "end": 29.22
+ },
+ {
+  "word": "cold",
+  "start": 29.22,
+  "end": 29.55
+ },
+ {
+  "word": "in",
+  "start": 29.55,
+  "end": 29.61
+ },
+ {
+  "word": "the",
+  "start": 29.61,
+  "end": 29.67
+ },
+ {
+  "word": "dark",
+  "start": 29.67,
+  "end": 29.95
+ },
+ {
+  "word": "tonight",
+  "start": 29.95,
+  "end": 30.33
+ },
+ {
+  "word": "Ukraine's",
+  "start": 30.53,
+  "end": 30.98
+ },
+ {
+  "word": "deputy",
+  "start": 30.98,
+  "end": 31.37
+ },
+ {
+  "word": "energy",
+  "start": 31.37,
+  "end": 31.69
+ },
+ {
+  "word": "minister",
+  "start": 31.69,
+  "end": 32.1
+ },
+ {
+  "word": "says",
+  "start": 32.1,
+  "end": 32.36
+ },
+ {
+  "word": "Russia",
+  "start": 32.36,
+  "end": 32.71
+ },
+ {
+  "word": "has",
+  "start": 32.71,
+  "end": 32.87
+ },
+ {
+  "word": "now",
+  "start": 32.87,
+  "end": 33.05
+ },
+ {
+  "word": "targeted",
+  "start": 33.05,
+  "end": 33.5
+ },
+ {
+  "word": "the",
+  "start": 33.5,
+  "end": 33.56
+ },
+ {
+  "word": "country's",
+  "start": 33.56,
+  "end": 34.05
+ },
+ {
+  "word": "energy",
+  "start": 34.05,
+  "end": 34.49
+ },
+ {
+  "word": "and",
+  "start": 34.49,
+  "end": 34.7
+ },
+ {
+  "word": "oil",
+  "start": 34.7,
+  "end": 34.95
+ },
+ {
+  "word": "and",
+  "start": 34.95,
+  "end": 35.07
+ },
+ {
+  "word": "gas",
+  "start": 35.07,
+  "end": 35.34
+ },
+ {
+  "word": "sectors",
+  "start": 35.34,
+  "end": 35.95
+ },
+ {
+  "word": "seventy-nine",
+  "start": 35.95,
+  "end": 36.72
+ },
+ {
+  "word": "times",
+  "start": 36.72,
+  "end": 37.15
+ },
+ {
+  "word": "in",
+  "start": 37.15,
+  "end": 37.21
+ },
+ {
+  "word": "the",
+  "start": 37.21,
+  "end": 37.27
+ },
+ {
+  "word": "past",
+  "start": 37.27,
+  "end": 37.62
+ },
+ {
+  "word": "week",
+  "start": 37.62,
+  "end": 37.84
+ },
+ {
+  "word": "alone",
+  "start": 37.84,
+  "end": 38.28
+ },
+ {
+  "word": "Scheduled",
+  "start": 38.53,
+  "end": 39.01
+ },
+ {
+  "word": "hourly",
+  "start": 39.01,
+  "end": 39.34
+ },
+ {
+  "word": "power",
+  "start": 39.34,
+  "end": 39.66
+ },
+ {
+  "word": "cuts",
+  "start": 39.66,
+  "end": 39.94
+ },
+ {
+  "word": "are",
+  "start": 39.94,
+  "end": 40.05
+ },
+ {
+  "word": "already",
+  "start": 40.05,
+  "end": 40.48
+ },
+ {
+  "word": "in",
+  "start": 40.48,
+  "end": 40.56
+ },
+ {
+  "word": "effect",
+  "start": 40.56,
+  "end": 40.93
+ },
+ {
+  "word": "across",
+  "start": 40.93,
+  "end": 41.27
+ },
+ {
+  "word": "most",
+  "start": 41.27,
+  "end": 41.57
+ },
+ {
+  "word": "of",
+  "start": 41.57,
+  "end": 41.64
+ },
+ {
+  "word": "the",
+  "start": 41.64,
+  "end": 41.7
+ },
+ {
+  "word": "country",
+  "start": 41.7,
+  "end": 42.2
+ },
+ {
+  "word": "and",
+  "start": 42.32,
+  "end": 42.43
+ },
+ {
+  "word": "the",
+  "start": 42.43,
+  "end": 42.52
+ },
+ {
+  "word": "attack",
+  "start": 42.52,
+  "end": 42.9
+ },
+ {
+  "word": "on",
+  "start": 42.9,
+  "end": 43.02
+ },
+ {
+  "word": "Zaporizhzhia",
+  "start": 43.02,
+  "end": 43.75
+ },
+ {
+  "word": "injured",
+  "start": 43.91,
+  "end": 44.18
+ },
+ {
+  "word": "at",
+  "start": 44.18,
+  "end": 44.26
+ },
+ {
+  "word": "least",
+  "start": 44.26,
+  "end": 44.55
+ },
+ {
+  "word": "nine",
+  "start": 44.55,
+  "end": 44.89
+ },
+ {
+  "word": "people",
+  "start": 44.89,
+  "end": 45.36
+ },
+ {
+  "word": "including",
+  "start": 45.36,
+  "end": 45.83
+ },
+ {
+  "word": "two",
+  "start": 45.83,
+  "end": 46.01
+ },
+ {
+  "word": "children",
+  "start": 46.01,
+  "end": 46.52
+ },
+ {
+  "word": "Moscow",
+  "start": 46.72,
+  "end": 47.12
+ },
+ {
+  "word": "says",
+  "start": 47.12,
+  "end": 47.37
+ },
+ {
+  "word": "it",
+  "start": 47.37,
+  "end": 47.43
+ },
+ {
+  "word": "will",
+  "start": 47.43,
+  "end": 47.56
+ },
+ {
+  "word": "keep",
+  "start": 47.56,
+  "end": 47.8
+ },
+ {
+  "word": "striking",
+  "start": 47.8,
+  "end": 48.26
+ },
+ {
+  "word": "fuel",
+  "start": 48.26,
+  "end": 48.66
+ },
+ {
+  "word": "and",
+  "start": 48.66,
+  "end": 48.75
+ },
+ {
+  "word": "energy",
+  "start": 48.75,
+  "end": 49.14
+ },
+ {
+  "word": "infrastructure",
+  "start": 49.14,
+  "end": 49.89
+ },
+ {
+  "word": "it",
+  "start": 49.89,
+  "end": 50.03
+ },
+ {
+  "word": "claims",
+  "start": 50.03,
+  "end": 50.48
+ },
+ {
+  "word": "helps",
+  "start": 50.48,
+  "end": 50.77
+ },
+ {
+  "word": "the",
+  "start": 50.77,
+  "end": 50.84
+ },
+ {
+  "word": "Ukrainian",
+  "start": 50.84,
+  "end": 51.34
+ },
+ {
+  "word": "military",
+  "start": 51.34,
+  "end": 52.03
+ },
+ {
+  "word": "But",
+  "start": 52.03,
+  "end": 52.23
+ },
+ {
+  "word": "this",
+  "start": 52.23,
+  "end": 52.37
+ },
+ {
+  "word": "is",
+  "start": 52.37,
+  "end": 52.48
+ },
+ {
+  "word": "not",
+  "start": 52.48,
+  "end": 52.7
+ },
+ {
+  "word": "one",
+  "start": 52.7,
+  "end": 52.95
+ },
+ {
+  "word": "strike",
+  "start": 52.95,
+  "end": 53.42
+ },
+ {
+  "word": "It",
+  "start": 53.42,
+  "end": 53.58
+ },
+ {
+  "word": "is",
+  "start": 53.58,
+  "end": 53.79
+ },
+ {
+  "word": "a",
+  "start": 53.79,
+  "end": 53.82
+ },
+ {
+  "word": "campaign",
+  "start": 53.82,
+  "end": 54.55
+ },
+ {
+  "word": "Seventy-nine",
+  "start": 54.7,
+  "end": 55.35
+ },
+ {
+  "word": "attacks",
+  "start": 55.35,
+  "end": 55.79
+ },
+ {
+  "word": "in",
+  "start": 55.79,
+  "end": 55.86
+ },
+ {
+  "word": "a",
+  "start": 55.86,
+  "end": 55.89
+ },
+ {
+  "word": "week",
+  "start": 55.89,
+  "end": 56.44
+ },
+ {
+  "word": "aimed",
+  "start": 56.44,
+  "end": 56.71
+ },
+ {
+  "word": "at",
+  "start": 56.71,
+  "end": 56.79
+ },
+ {
+  "word": "the",
+  "start": 56.79,
+  "end": 56.85
+ },
+ {
+  "word": "grid",
+  "start": 56.85,
+  "end": 57.44
+ },
+ {
+  "word": "timed",
+  "start": 57.44,
+  "end": 57.83
+ },
+ {
+  "word": "for",
+  "start": 57.83,
+  "end": 57.96
+ },
+ {
+  "word": "winter",
+  "start": 57.96,
+  "end": 58.47
+ },
+ {
+  "word": "The",
+  "start": 58.8,
+  "end": 59.02
+ },
+ {
+  "word": "goal",
+  "start": 59.02,
+  "end": 59.23
+ },
+ {
+  "word": "is",
+  "start": 59.23,
+  "end": 59.32
+ },
+ {
+  "word": "not",
+  "start": 59.32,
+  "end": 59.52
+ },
+ {
+  "word": "just",
+  "start": 59.52,
+  "end": 59.89
+ },
+ {
+  "word": "to",
+  "start": 59.89,
+  "end": 60.1
+ },
+ {
+  "word": "bomb",
+  "start": 60.1,
+  "end": 60.23
+ },
+ {
+  "word": "a",
+  "start": 60.23,
+  "end": 60.26
+ },
+ {
+  "word": "country",
+  "start": 60.26,
+  "end": 61.05
+ },
+ {
+  "word": "It",
+  "start": 61.05,
+  "end": 61.21
+ },
+ {
+  "word": "is",
+  "start": 61.21,
+  "end": 61.37
+ },
+ {
+  "word": "to",
+  "start": 61.9,
+  "end": 62.12
+ },
+ {
+  "word": "freeze",
+  "start": 62.12,
+  "end": 62.41
+ },
+ {
+  "word": "it",
+  "start": 63.03,
+  "end": 63.74
+ }
+]
