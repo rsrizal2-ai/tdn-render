@@ -146,8 +146,8 @@ const S1 = ({ t, f }: Ctx) => {
     <Person p={[5.6, 0, -4.2]} h={3.7} look={resident} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.5, nerv: 0.3 }} />
     <Glow p={[0, 9, -10]} r={6} color="#ffd36a" o={0.18} />
     <Sign p={[0, 17.4, -12]} s={[8.4, 0.95]} text="GAZA" bg="#101828" fg="#ffd36a" size={96} frame="#c9a227" />
-    {bK > 0.02 && t < 2.2 ? <group position={[0, 11.0, -11]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#0d2f47" frame="#38b6d9" lines={[{ t: "20,000 FOREIGN", s: 84, c: "#8ae8ff" }, { t: "TROOPS", s: 96, c: "#f5f7fa" }]} /></group> : null}
-    {mK > 0.02 && t < 4.3 ? <group position={[0, 11.0, -11]} scale={[mK, mK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#2a0f14" frame="#e5233a" lines={[{ t: "ONE MISSION:", s: 72, c: "#ff9a8a" }, { t: "TAKE HAMAS'S GUNS", s: 64, c: "#f5f7fa" }]} /></group> : null}
+    {bK > 0.02 && t < 2.2 ? <group position={[0, 10.5, -9.8]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#0d2f47" frame="#38b6d9" lines={[{ t: "20,000 FOREIGN", s: 84, c: "#8ae8ff" }, { t: "TROOPS", s: 96, c: "#f5f7fa" }]} /></group> : null}
+    {mK > 0.02 && t < 4.3 ? <group position={[0, 10.5, -9.8]} scale={[mK, mK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#2a0f14" frame="#e5233a" lines={[{ t: "ONE MISSION:", s: 72, c: "#ff9a8a" }, { t: "TAKE HAMAS'S GUNS", s: 64, c: "#f5f7fa" }]} /></group> : null}
     {yK > 0.02 && t < 7.0 ? <group position={[0, 10.0, -10]} scale={[yK, yK, 1]}><Sign p={[0, 0, 0]} s={[12.2, 0.95]} text="AFTER A YEAR OF BLOCKING" bg="#101828" fg="#ffd36a" size={76} frame="#c9a227" /></group> : null}
     {sK > 0.02 ? <group position={[0, 6.6, -9.6]} scale={[sK, sK, 1]}><Stamp p={[0, 0, 0]} w={10.8} text="ISRAEL SAID YES" color="#2fd46a" /></group> : null}
   </>);
