@@ -142,7 +142,7 @@ const S1 = ({ t, f }: Ctx) => {
     <Person p={[3.2, 0, -3.0]} h={3.85} look={abascal} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.4 }} />
     <Plant p={[6.8, 0, -3.2]} />
     {bK > 0.02 ? <group position={[0, 13.4, -11]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#2a0f14" frame="#e5233a" lines={[{ t: "184 SEATS", s: 96, c: "#ff9a8a" }]} /></group> : null}
-    {b2K > 0.02 ? <group position={[0, 9.8, -10.2]} scale={[b2K, b2K, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#101828" frame="#c9a227" lines={[{ t: "FAR RIGHT BACK", s: 68, c: "#ffd36a" }, { t: "IN POWER", s: 68, c: "#f5f7fa" }]} /></group> : null}
+    {b2K > 0.02 ? <group position={[0, 9.8, -10.0]} scale={[b2K, b2K, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#101828" frame="#c9a227" lines={[{ t: "FAR RIGHT BACK", s: 68, c: "#ffd36a" }, { t: "IN POWER", s: 68, c: "#f5f7fa" }]} /></group> : null}
     {stK > 0.02 ? <group position={[0, 6.4, -9.8]} scale={[stK, stK, 1]}><Stamp p={[0, 0, 0]} w={11.6} text="FIRST TIME IN 50 YEARS" /></group> : null}
   </>);
 };
@@ -192,7 +192,7 @@ const S3 = ({ t, f }: Ctx) => {
     <Plant p={[9.2, 0, -3.6]} />
     <Sign p={[0, 17.4, -12]} s={[10.6, 0.95]} text="TURNOUT: HIGHEST SINCE 1982" bg="#101828" fg="#ffd36a" size={76} frame="#c9a227" />
     {tK > 0.02 ? <group position={[0, 13.4, -11]} scale={[tK, tK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#0d2f47" frame="#38b6d9" lines={[{ t: "TURNOUT 78%", s: 84, c: "#8ae8ff" }]} /></group> : null}
-    {lK > 0.02 ? <group position={[0, 10.4, -10.2]} scale={[lK, lK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#0d2f1a" frame="#2fd46a" lines={[{ t: "VOX: 33 TO 52", s: 72, c: "#8affc1" }, { t: "NINETEEN MORE SEATS", s: 56, c: "#f5f7fa" }]} /></group> : null}
+    {lK > 0.02 ? <group position={[0, 10.4, -10.0]} scale={[lK, lK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#0d2f1a" frame="#2fd46a" lines={[{ t: "VOX: 33 TO 52", s: 72, c: "#8affc1" }, { t: "NINETEEN MORE SEATS", s: 56, c: "#f5f7fa" }]} /></group> : null}
     {kK > 0.02 ? <group position={[0, 5.6, -9.8]} scale={[kK, kK, 1]}><Stamp p={[0, 0, 0]} w={9.6} text="KINGMAKER" color="#2fd46a" /></group> : null}
   </>);
 };
@@ -222,7 +222,7 @@ const S4 = ({ t, f }: Ctx) => {
     <Person p={[3.4, 0, -3.0]} h={3.85} look={abascal} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.85, armR: [0.9, 0.4], lookX: -0.5 }} />
     <Plant p={[-9.2, 0, -3.6]} />
     {fK > 0.02 ? <group position={[0, 13.4, -11]} scale={[fK, fK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#2a0f14" frame="#e5233a" lines={[{ t: "FIRST TIME SINCE", s: 64, c: "#ff9a8a" }, { t: "FRANCO", s: 84, c: "#f5f7fa" }]} /></group> : null}
-    {yK > 0.02 ? <group position={[0, 10.0, -10.2]} scale={[yK, yK, 1]}><Sign p={[0, 0, 0]} s={[11.2, 0.95]} text="50+ YEARS LATER" bg="#101828" fg="#ffd36a" size={84} frame="#c9a227" /></group> : null}
+    {yK > 0.02 ? <group position={[0, 10.0, -10.0]} scale={[yK, yK, 1]}><Sign p={[0, 0, 0]} s={[11.2, 0.95]} text="50+ YEARS LATER" bg="#101828" fg="#ffd36a" size={84} frame="#c9a227" /></group> : null}
     {rK > 0.02 ? <group position={[0, 7.0, -10.0]} scale={[rK, rK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#101828" frame="#c9a227" lines={[{ t: "SANCHEZ RESIGNS", s: 72, c: "#ffd36a" }, { t: "MONDAY MORNING", s: 56, c: "#f5f7fa" }]} /></group> : null}
     {eK > 0.02 ? <group position={[0, 4.0, -9.6]} scale={[eK, eK, 1]}><Sign p={[0, 0, 0]} s={[11.6, 0.9]} text="EIGHT YEARS — OVER" bg="#2a0f14" fg="#ff9a8a" size={80} frame="#e5233a" /></group> : null}
   </>);
@@ -251,7 +251,7 @@ const S5 = ({ t, f }: Ctx) => {
     <Plant p={[9.2, 0, -3.6]} />
     <Glow p={[-5.4, 2.0, -4.0]} r={2.4} color="#ff9a8a" o={0.2} />
     {nK > 0.02 ? <group position={[0, 13.4, -11]} scale={[nK, nK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#2a0f14" frame="#e5233a" lines={[{ t: "NO SEAT IN", s: 72, c: "#ff9a8a" }, { t: "PARLIAMENT", s: 72, c: "#f5f7fa" }]} /></group> : null}
-    {pK > 0.02 ? <group position={[0, 9.8, -10.2]} scale={[pK, pK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#0d2f47" frame="#38b6d9" lines={[{ t: "FEIJOO SET", s: 72, c: "#8ae8ff" }, { t: "TO BE PM", s: 72, c: "#f5f7fa" }]} /></group> : null}
+    {pK > 0.02 ? <group position={[0, 9.8, -10.0]} scale={[pK, pK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#0d2f47" frame="#38b6d9" lines={[{ t: "FEIJOO SET", s: 72, c: "#8ae8ff" }, { t: "TO BE PM", s: 72, c: "#f5f7fa" }]} /></group> : null}
     {dK > 0.02 ? <group position={[0, 6.4, -9.8]} scale={[dK, dK, 1]}><Sign p={[0, 0, 0]} s={[12.4, 0.95]} text="DAYS OR WEEKS — ABASCAL" bg="#101828" fg="#ffd36a" size={76} frame="#c9a227" /></group> : null}
   </>);
 };
@@ -276,7 +276,7 @@ const S6 = ({ t, f }: Ctx) => {
     <Person p={[4.4, 0, -3.2]} h={3.85} look={sanchez} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.5, hunch: 0.3, nerv: 0.3 }} />
     <Plant p={[9.2, 0, -3.6]} />
     {wK > 0.02 ? <group position={[0, 13.4, -11]} scale={[wK, wK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#101828" frame="#c9a227" lines={[{ t: "HE WARNED THEM", s: 72, c: "#ffd36a" }, { t: "ALL CAMPAIGN", s: 64, c: "#f5f7fa" }]} /></group> : null}
-    {dK > 0.02 ? <group position={[0, 9.8, -10.2]} scale={[dK, dK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#0d2f1a" frame="#2fd46a" lines={[{ t: "VOTERS DELIVERED", s: 64, c: "#8affc1" }, { t: "EXACTLY THAT", s: 72, c: "#f5f7fa" }]} /></group> : null}
+    {dK > 0.02 ? <group position={[0, 9.8, -10.0]} scale={[dK, dK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#0d2f1a" frame="#2fd46a" lines={[{ t: "VOTERS DELIVERED", s: 64, c: "#8affc1" }, { t: "EXACTLY THAT", s: 72, c: "#f5f7fa" }]} /></group> : null}
     {sK > 0.02 ? <group position={[0, 6.6, -9.8]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[12.2, 0.95]} text="SPAIN TURNED RIGHT" bg="#2a0f14" fg="#ff9a8a" size={84} frame="#e5233a" /></group> : null}
     {brandK > 0.02 ? <group position={[0, 3.6, -9.4]} scale={[brandK, brandK, 1]}><Sign p={[0, 0, 0]} s={[8.6, 0.95]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={100} frame="#7a4a8c" /></group> : null}
   </>);
