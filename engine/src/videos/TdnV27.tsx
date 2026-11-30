@@ -292,8 +292,8 @@ const S6 = ({ t, f }: Ctx) => {
     <Person p={[-2.6, 0, -2.6]} h={3.8} look={residentA} f={f} pose={{ mood: "worry", arms: "down", lookX: 0.4, nerv: 0.25 }} />
     <Person p={[3.4, 0, -2.6]} h={3.8} look={residentB} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.4, nerv: 0.25 }} />
     {bK > 0.02 && t < 54.8 ? <group position={[0, 13.4, -11]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#101828" frame="#c9a227" lines={[{ t: "NOT ONE STRIKE —", s: 64, c: "#ffd36a" }, { t: "A CAMPAIGN", s: 80, c: "#f5f7fa" }]} /></group> : null}
-    {sK > 0.02 && t < 58.9 ? <group position={[0, 9.8, -10.2]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[12.2, 0.95]} text="79 ATTACKS IN A WEEK" bg="#2a0f14" fg="#ff9a8a" size={80} frame="#e5233a" /></group> : null}
-    {b2K > 0.02 && t < 61.1 ? <group position={[0, 10.4, -10.4]} scale={[b2K, b2K, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#0d2f47" frame="#38b6d9" lines={[{ t: "WINTER", s: 88, c: "#8ae8ff" }, { t: "AS A WEAPON", s: 76, c: "#f5f7fa" }]} /></group> : null}
+    {sK > 0.02 && t < 58.9 ? <group position={[0, 13.4, -11]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[12.2, 0.95]} text="79 ATTACKS IN A WEEK" bg="#2a0f14" fg="#ff9a8a" size={80} frame="#e5233a" /></group> : null}
+    {b2K > 0.02 && t < 61.1 ? <group position={[0, 13.4, -11]} scale={[b2K, b2K, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#0d2f47" frame="#38b6d9" lines={[{ t: "WINTER", s: 88, c: "#8ae8ff" }, { t: "AS A WEAPON", s: 76, c: "#f5f7fa" }]} /></group> : null}
     {b3K > 0.02 ? <group position={[0, 6.6, -9.8]} scale={[b3K, b3K, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#2a0f14" frame="#e5233a" lines={[{ t: "THE GOAL: TO FREEZE", s: 60, c: "#ff9a8a" }, { t: "A COUNTRY", s: 76, c: "#f5f7fa" }]} /></group> : null}
     {brandK > 0.02 ? <group position={[0, 3.9, -9.4]} scale={[brandK, brandK, 1]}><Sign p={[0, 0, 0]} s={[8.6, 0.95]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={100} frame="#7a4a8c" /></group> : null}
   </>);
