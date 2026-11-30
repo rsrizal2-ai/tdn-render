@@ -1,0 +1,28 @@
+{
+ "composition": "FbV08",
+ "durationInFrames": 1313,
+ "fps": 30,
+ "height": 1280,
+ "job": "fb-v08",
+ "output": "fb-08-amazon-office-ai.mp4",
+ "render": {
+  "concurrency": 3,
+  "gl": "swangle",
+  "scale": 1.5
+ },
+ "stills": {
+  "frames": [
+   18,
+   150,
+   400,
+   560,
+   800,
+   1050,
+   1200,
+   1280
+  ],
+  "scale": 0.4
+ },
+ "video": "FB REEL #8 \u2014 Amazon Just Declared War on Microsoft Word (AWS Quick, 30 Nov 2026)",
+ "width": 720
+}

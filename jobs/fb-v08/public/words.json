@@ -1,0 +1,657 @@
+[
+ {
+  "word": "Amazon",
+  "start": 0.0,
+  "end": 0.46
+ },
+ {
+  "word": "is",
+  "start": 0.46,
+  "end": 0.57
+ },
+ {
+  "word": "coming",
+  "start": 0.57,
+  "end": 0.87
+ },
+ {
+  "word": "for",
+  "start": 0.87,
+  "end": 0.98
+ },
+ {
+  "word": "your",
+  "start": 0.98,
+  "end": 1.17
+ },
+ {
+  "word": "office",
+  "start": 1.17,
+  "end": 1.64
+ },
+ {
+  "word": "Word",
+  "start": 1.75,
+  "end": 2.23
+ },
+ {
+  "word": "Excel",
+  "start": 2.23,
+  "end": 2.69
+ },
+ {
+  "word": "PowerPoint",
+  "start": 2.69,
+  "end": 3.58
+ },
+ {
+  "word": "On",
+  "start": 3.58,
+  "end": 3.74
+ },
+ {
+  "word": "Sunday",
+  "start": 3.74,
+  "end": 4.32
+ },
+ {
+  "word": "Amazon",
+  "start": 4.32,
+  "end": 4.72
+ },
+ {
+  "word": "Web",
+  "start": 4.72,
+  "end": 4.96
+ },
+ {
+  "word": "Services",
+  "start": 4.96,
+  "end": 5.5
+ },
+ {
+  "word": "announced",
+  "start": 5.5,
+  "end": 5.86
+ },
+ {
+  "word": "three",
+  "start": 5.86,
+  "end": 6.31
+ },
+ {
+  "word": "office",
+  "start": 6.31,
+  "end": 6.66
+ },
+ {
+  "word": "apps",
+  "start": 6.66,
+  "end": 6.92
+ },
+ {
+  "word": "inside",
+  "start": 6.92,
+  "end": 7.35
+ },
+ {
+  "word": "AWS",
+  "start": 7.35,
+  "end": 8.02
+ },
+ {
+  "word": "Quick",
+  "start": 8.02,
+  "end": 8.56
+ },
+ {
+  "word": "rivals",
+  "start": 8.56,
+  "end": 8.96
+ },
+ {
+  "word": "to",
+  "start": 8.96,
+  "end": 9.02
+ },
+ {
+  "word": "Microsoft",
+  "start": 9.02,
+  "end": 9.62
+ },
+ {
+  "word": "three",
+  "start": 9.62,
+  "end": 9.81
+ },
+ {
+  "word": "sixty-five",
+  "start": 9.81,
+  "end": 10.53
+ },
+ {
+  "word": "and",
+  "start": 10.53,
+  "end": 10.66
+ },
+ {
+  "word": "Google",
+  "start": 10.66,
+  "end": 10.88
+ },
+ {
+  "word": "Workspace",
+  "start": 10.88,
+  "end": 11.56
+ },
+ {
+  "word": "Amazon",
+  "start": 11.56,
+  "end": 12.17
+ },
+ {
+  "word": "says",
+  "start": 12.17,
+  "end": 12.46
+ },
+ {
+  "word": "these",
+  "start": 12.46,
+  "end": 12.7
+ },
+ {
+  "word": "apps",
+  "start": 12.7,
+  "end": 12.95
+ },
+ {
+  "word": "were",
+  "start": 12.95,
+  "end": 13.06
+ },
+ {
+  "word": "built",
+  "start": 13.06,
+  "end": 13.34
+ },
+ {
+  "word": "from",
+  "start": 13.34,
+  "end": 13.49
+ },
+ {
+  "word": "scratch",
+  "start": 13.49,
+  "end": 14.06
+ },
+ {
+  "word": "so",
+  "start": 14.19,
+  "end": 14.37
+ },
+ {
+  "word": "AI",
+  "start": 14.37,
+  "end": 14.64
+ },
+ {
+  "word": "agents",
+  "start": 14.64,
+  "end": 15.06
+ },
+ {
+  "word": "work",
+  "start": 15.06,
+  "end": 15.34
+ },
+ {
+  "word": "inside",
+  "start": 15.34,
+  "end": 15.68
+ },
+ {
+  "word": "the",
+  "start": 15.68,
+  "end": 15.74
+ },
+ {
+  "word": "same",
+  "start": 15.74,
+  "end": 16.05
+ },
+ {
+  "word": "file",
+  "start": 16.05,
+  "end": 16.41
+ },
+ {
+  "word": "as",
+  "start": 16.41,
+  "end": 16.5
+ },
+ {
+  "word": "people",
+  "start": 16.5,
+  "end": 17.02
+ },
+ {
+  "word": "Quick",
+  "start": 17.02,
+  "end": 17.24
+ },
+ {
+  "word": "Docs",
+  "start": 17.24,
+  "end": 17.61
+ },
+ {
+  "word": "enters",
+  "start": 17.61,
+  "end": 17.92
+ },
+ {
+  "word": "preview",
+  "start": 17.92,
+  "end": 18.32
+ },
+ {
+  "word": "in",
+  "start": 18.32,
+  "end": 18.38
+ },
+ {
+  "word": "December",
+  "start": 18.38,
+  "end": 19.02
+ },
+ {
+  "word": "Quick",
+  "start": 19.02,
+  "end": 19.23
+ },
+ {
+  "word": "Sheets",
+  "start": 19.23,
+  "end": 19.58
+ },
+ {
+  "word": "and",
+  "start": 19.58,
+  "end": 19.7
+ },
+ {
+  "word": "Quick",
+  "start": 19.7,
+  "end": 19.91
+ },
+ {
+  "word": "Slides",
+  "start": 19.91,
+  "end": 20.36
+ },
+ {
+  "word": "in",
+  "start": 20.36,
+  "end": 20.45
+ },
+ {
+  "word": "January",
+  "start": 20.45,
+  "end": 21.08
+ },
+ {
+  "word": "Pricing",
+  "start": 21.23,
+  "end": 21.56
+ },
+ {
+  "word": "starts",
+  "start": 21.56,
+  "end": 21.92
+ },
+ {
+  "word": "at",
+  "start": 21.92,
+  "end": 22.01
+ },
+ {
+  "word": "twenty",
+  "start": 22.01,
+  "end": 22.3
+ },
+ {
+  "word": "dollars",
+  "start": 22.3,
+  "end": 22.64
+ },
+ {
+  "word": "a",
+  "start": 22.64,
+  "end": 22.67
+ },
+ {
+  "word": "month",
+  "start": 22.67,
+  "end": 23.07
+ },
+ {
+  "word": "Files",
+  "start": 23.07,
+  "end": 23.51
+ },
+ {
+  "word": "import",
+  "start": 23.51,
+  "end": 23.98
+ },
+ {
+  "word": "and",
+  "start": 23.98,
+  "end": 24.09
+ },
+ {
+  "word": "export",
+  "start": 24.09,
+  "end": 24.54
+ },
+ {
+  "word": "in",
+  "start": 24.54,
+  "end": 24.63
+ },
+ {
+  "word": "Microsoft",
+  "start": 24.63,
+  "end": 25.18
+ },
+ {
+  "word": "formats",
+  "start": 25.18,
+  "end": 25.79
+ },
+ {
+  "word": "Here",
+  "start": 25.98,
+  "end": 26.13
+ },
+ {
+  "word": "is",
+  "start": 26.13,
+  "end": 26.22
+ },
+ {
+  "word": "the",
+  "start": 26.22,
+  "end": 26.3
+ },
+ {
+  "word": "twist",
+  "start": 26.3,
+  "end": 26.95
+ },
+ {
+  "word": "Amazon",
+  "start": 26.95,
+  "end": 27.42
+ },
+ {
+  "word": "is",
+  "start": 27.42,
+  "end": 27.56
+ },
+ {
+  "word": "attacking",
+  "start": 27.56,
+  "end": 28.05
+ },
+ {
+  "word": "Microsoft",
+  "start": 28.05,
+  "end": 28.83
+ },
+ {
+  "word": "one",
+  "start": 28.83,
+  "end": 28.97
+ },
+ {
+  "word": "of",
+  "start": 28.97,
+  "end": 29.03
+ },
+ {
+  "word": "its",
+  "start": 29.03,
+  "end": 29.16
+ },
+ {
+  "word": "biggest",
+  "start": 29.16,
+  "end": 29.53
+ },
+ {
+  "word": "customers",
+  "start": 29.53,
+  "end": 30.14
+ },
+ {
+  "word": "yet",
+  "start": 30.29,
+  "end": 30.42
+ },
+ {
+  "word": "it",
+  "start": 30.42,
+  "end": 30.48
+ },
+ {
+  "word": "reportedly",
+  "start": 30.48,
+  "end": 31.04
+ },
+ {
+  "word": "pays",
+  "start": 31.04,
+  "end": 31.37
+ },
+ {
+  "word": "Microsoft",
+  "start": 31.37,
+  "end": 31.98
+ },
+ {
+  "word": "one",
+  "start": 31.98,
+  "end": 32.3
+ },
+ {
+  "word": "billion",
+  "start": 32.3,
+  "end": 32.72
+ },
+ {
+  "word": "dollars",
+  "start": 32.72,
+  "end": 33.17
+ },
+ {
+  "word": "for",
+  "start": 33.17,
+  "end": 33.28
+ },
+ {
+  "word": "its",
+  "start": 33.28,
+  "end": 33.42
+ },
+ {
+  "word": "software",
+  "start": 33.42,
+  "end": 33.85
+ },
+ {
+  "word": "itself",
+  "start": 33.85,
+  "end": 34.47
+ },
+ {
+  "word": "Amazon",
+  "start": 34.47,
+  "end": 34.88
+ },
+ {
+  "word": "announced",
+  "start": 34.88,
+  "end": 35.24
+ },
+ {
+  "word": "a",
+  "start": 35.24,
+  "end": 35.27
+ },
+ {
+  "word": "deal",
+  "start": 35.27,
+  "end": 35.54
+ },
+ {
+  "word": "with",
+  "start": 35.54,
+  "end": 35.76
+ },
+ {
+  "word": "HP",
+  "start": 35.76,
+  "end": 36.27
+ },
+ {
+  "word": "to",
+  "start": 36.27,
+  "end": 36.36
+ },
+ {
+  "word": "bring",
+  "start": 36.36,
+  "end": 36.59
+ },
+ {
+  "word": "Quick",
+  "start": 36.59,
+  "end": 36.9
+ },
+ {
+  "word": "to",
+  "start": 36.9,
+  "end": 37.06
+ },
+ {
+  "word": "HP",
+  "start": 37.06,
+  "end": 37.57
+ },
+ {
+  "word": "AI",
+  "start": 37.57,
+  "end": 37.87
+ },
+ {
+  "word": "PCs",
+  "start": 37.87,
+  "end": 38.49
+ },
+ {
+  "word": "in",
+  "start": 38.49,
+  "end": 38.61
+ },
+ {
+  "word": "twenty",
+  "start": 38.61,
+  "end": 38.89
+ },
+ {
+  "word": "twenty-seven",
+  "start": 38.89,
+  "end": 39.57
+ },
+ {
+  "word": "So",
+  "start": 39.69,
+  "end": 39.82
+ },
+ {
+  "word": "can",
+  "start": 39.82,
+  "end": 39.93
+ },
+ {
+  "word": "the",
+  "start": 39.93,
+  "end": 40.0
+ },
+ {
+  "word": "company",
+  "start": 40.0,
+  "end": 40.39
+ },
+ {
+  "word": "that",
+  "start": 40.39,
+  "end": 40.52
+ },
+ {
+  "word": "sells",
+  "start": 40.52,
+  "end": 40.86
+ },
+ {
+  "word": "you",
+  "start": 40.86,
+  "end": 40.94
+ },
+ {
+  "word": "the",
+  "start": 40.94,
+  "end": 41.01
+ },
+ {
+  "word": "cloud",
+  "start": 41.01,
+  "end": 41.45
+ },
+ {
+  "word": "steal",
+  "start": 41.45,
+  "end": 41.78
+ },
+ {
+  "word": "the",
+  "start": 41.78,
+  "end": 41.9
+ },
+ {
+  "word": "office",
+  "start": 41.9,
+  "end": 42.34
+ },
+ {
+  "word": "The",
+  "start": 42.34,
+  "end": 42.58
+ },
+ {
+  "word": "Daily",
+  "start": 42.58,
+  "end": 42.93
+ },
+ {
+  "word": "Toon",
+  "start": 42.93,
+  "end": 43.2
+ },
+ {
+  "word": "News",
+  "start": 43.2,
+  "end": 43.67
+ }
+]
