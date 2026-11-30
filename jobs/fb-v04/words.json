@@ -1,0 +1,702 @@
+[
+ {
+  "word": "Four",
+  "start": 0.0,
+  "end": 0.23
+ },
+ {
+  "word": "hundred",
+  "start": 0.23,
+  "end": 0.56
+ },
+ {
+  "word": "twelve",
+  "start": 0.56,
+  "end": 0.9
+ },
+ {
+  "word": "point",
+  "start": 0.9,
+  "end": 1.19
+ },
+ {
+  "word": "five",
+  "start": 1.19,
+  "end": 1.56
+ },
+ {
+  "word": "million",
+  "start": 1.56,
+  "end": 2.01
+ },
+ {
+  "word": "dollars",
+  "start": 2.01,
+  "end": 2.38
+ },
+ {
+  "word": "of",
+  "start": 2.38,
+  "end": 2.45
+ },
+ {
+  "word": "cocaine",
+  "start": 2.45,
+  "end": 2.98
+ },
+ {
+  "word": "One",
+  "start": 3.13,
+  "end": 3.32
+ },
+ {
+  "word": "port",
+  "start": 3.32,
+  "end": 3.82
+ },
+ {
+  "word": "One",
+  "start": 3.82,
+  "end": 4.05
+ },
+ {
+  "word": "night",
+  "start": 4.05,
+  "end": 4.4
+ },
+ {
+  "word": "On",
+  "start": 4.61,
+  "end": 4.75
+ },
+ {
+  "word": "Saturday",
+  "start": 4.75,
+  "end": 5.15
+ },
+ {
+  "word": "night",
+  "start": 5.15,
+  "end": 5.64
+ },
+ {
+  "word": "Ghana",
+  "start": 5.64,
+  "end": 5.91
+ },
+ {
+  "word": "seized",
+  "start": 5.91,
+  "end": 6.27
+ },
+ {
+  "word": "about",
+  "start": 6.27,
+  "end": 6.53
+ },
+ {
+  "word": "two",
+  "start": 6.53,
+  "end": 6.81
+ },
+ {
+  "word": "point",
+  "start": 6.81,
+  "end": 7.09
+ },
+ {
+  "word": "seven",
+  "start": 7.09,
+  "end": 7.44
+ },
+ {
+  "word": "five",
+  "start": 7.44,
+  "end": 7.77
+ },
+ {
+  "word": "tonnes",
+  "start": 7.77,
+  "end": 8.17
+ },
+ {
+  "word": "of",
+  "start": 8.17,
+  "end": 8.25
+ },
+ {
+  "word": "cocaine",
+  "start": 8.25,
+  "end": 8.77
+ },
+ {
+  "word": "at",
+  "start": 8.77,
+  "end": 8.88
+ },
+ {
+  "word": "Tema",
+  "start": 8.88,
+  "end": 9.16
+ },
+ {
+  "word": "Port",
+  "start": 9.16,
+  "end": 9.69
+ },
+ {
+  "word": "after",
+  "start": 9.69,
+  "end": 9.96
+ },
+ {
+  "word": "a",
+  "start": 9.96,
+  "end": 9.99
+ },
+ {
+  "word": "week",
+  "start": 9.99,
+  "end": 10.31
+ },
+ {
+  "word": "of",
+  "start": 10.31,
+  "end": 10.39
+ },
+ {
+  "word": "surveillance",
+  "start": 10.39,
+  "end": 11.06
+ },
+ {
+  "word": "Worth",
+  "start": 11.25,
+  "end": 11.43
+ },
+ {
+  "word": "about",
+  "start": 11.43,
+  "end": 11.66
+ },
+ {
+  "word": "four",
+  "start": 11.66,
+  "end": 12.01
+ },
+ {
+  "word": "hundred",
+  "start": 12.01,
+  "end": 12.36
+ },
+ {
+  "word": "twelve",
+  "start": 12.36,
+  "end": 12.72
+ },
+ {
+  "word": "point",
+  "start": 12.72,
+  "end": 13.01
+ },
+ {
+  "word": "five",
+  "start": 13.01,
+  "end": 13.4
+ },
+ {
+  "word": "million",
+  "start": 13.4,
+  "end": 13.81
+ },
+ {
+  "word": "dollars",
+  "start": 13.81,
+  "end": 14.3
+ },
+ {
+  "word": "Five",
+  "start": 14.3,
+  "end": 14.79
+ },
+ {
+  "word": "foreign",
+  "start": 14.79,
+  "end": 15.08
+ },
+ {
+  "word": "nationals",
+  "start": 15.08,
+  "end": 15.58
+ },
+ {
+  "word": "were",
+  "start": 15.58,
+  "end": 15.71
+ },
+ {
+  "word": "arrested",
+  "start": 15.71,
+  "end": 16.23
+ },
+ {
+  "word": "Ghana's",
+  "start": 16.43,
+  "end": 16.79
+ },
+ {
+  "word": "Narcotics",
+  "start": 16.79,
+  "end": 17.31
+ },
+ {
+  "word": "Control",
+  "start": 17.31,
+  "end": 17.69
+ },
+ {
+  "word": "Commission",
+  "start": 17.69,
+  "end": 18.13
+ },
+ {
+  "word": "and",
+  "start": 18.13,
+  "end": 18.37
+ },
+ {
+  "word": "the",
+  "start": 18.37,
+  "end": 18.43
+ },
+ {
+  "word": "Bureau",
+  "start": 18.43,
+  "end": 18.78
+ },
+ {
+  "word": "of",
+  "start": 18.78,
+  "end": 18.86
+ },
+ {
+  "word": "National",
+  "start": 18.86,
+  "end": 19.27
+ },
+ {
+  "word": "Intelligence",
+  "start": 19.27,
+  "end": 19.83
+ },
+ {
+  "word": "ran",
+  "start": 19.83,
+  "end": 20.12
+ },
+ {
+  "word": "it",
+  "start": 20.12,
+  "end": 20.32
+ },
+ {
+  "word": "and",
+  "start": 20.32,
+  "end": 20.46
+ },
+ {
+  "word": "announced",
+  "start": 20.46,
+  "end": 20.84
+ },
+ {
+  "word": "it",
+  "start": 20.84,
+  "end": 20.92
+ },
+ {
+  "word": "on",
+  "start": 20.92,
+  "end": 21.06
+ },
+ {
+  "word": "Sunday",
+  "start": 21.06,
+  "end": 21.54
+ },
+ {
+  "word": "Here",
+  "start": 21.8,
+  "end": 21.94
+ },
+ {
+  "word": "is",
+  "start": 21.94,
+  "end": 22.02
+ },
+ {
+  "word": "the",
+  "start": 22.02,
+  "end": 22.09
+ },
+ {
+  "word": "twist",
+  "start": 22.09,
+  "end": 22.7
+ },
+ {
+  "word": "They",
+  "start": 22.7,
+  "end": 22.78
+ },
+ {
+  "word": "watched",
+  "start": 22.78,
+  "end": 23.15
+ },
+ {
+  "word": "the",
+  "start": 23.15,
+  "end": 23.21
+ },
+ {
+  "word": "drugs",
+  "start": 23.21,
+  "end": 23.64
+ },
+ {
+  "word": "a",
+  "start": 23.64,
+  "end": 23.68
+ },
+ {
+  "word": "full",
+  "start": 23.68,
+  "end": 24.07
+ },
+ {
+  "word": "week",
+  "start": 24.07,
+  "end": 24.36
+ },
+ {
+  "word": "before",
+  "start": 24.36,
+  "end": 24.67
+ },
+ {
+  "word": "moving",
+  "start": 24.67,
+  "end": 24.99
+ },
+ {
+  "word": "in",
+  "start": 24.99,
+  "end": 25.29
+ },
+ {
+  "word": "The",
+  "start": 25.41,
+  "end": 25.51
+ },
+ {
+  "word": "authorities",
+  "start": 25.51,
+  "end": 25.93
+ },
+ {
+  "word": "have",
+  "start": 25.93,
+  "end": 26.02
+ },
+ {
+  "word": "not",
+  "start": 26.02,
+  "end": 26.26
+ },
+ {
+  "word": "said",
+  "start": 26.26,
+  "end": 26.54
+ },
+ {
+  "word": "who",
+  "start": 26.54,
+  "end": 26.72
+ },
+ {
+  "word": "the",
+  "start": 26.72,
+  "end": 26.79
+ },
+ {
+  "word": "suspects",
+  "start": 26.79,
+  "end": 27.38
+ },
+ {
+  "word": "are",
+  "start": 27.38,
+  "end": 27.66
+ },
+ {
+  "word": "or",
+  "start": 27.76,
+  "end": 27.94
+ },
+ {
+  "word": "where",
+  "start": 27.94,
+  "end": 28.14
+ },
+ {
+  "word": "the",
+  "start": 28.14,
+  "end": 28.23
+ },
+ {
+  "word": "cocaine",
+  "start": 28.23,
+  "end": 28.7
+ },
+ {
+  "word": "came",
+  "start": 28.7,
+  "end": 28.99
+ },
+ {
+  "word": "from",
+  "start": 28.99,
+  "end": 29.29
+ },
+ {
+  "word": "or",
+  "start": 29.29,
+  "end": 29.48
+ },
+ {
+  "word": "was",
+  "start": 29.48,
+  "end": 29.67
+ },
+ {
+  "word": "going",
+  "start": 29.67,
+  "end": 30.11
+ },
+ {
+  "word": "They",
+  "start": 30.26,
+  "end": 30.33
+ },
+ {
+  "word": "are",
+  "start": 30.33,
+  "end": 30.41
+ },
+ {
+  "word": "still",
+  "start": 30.41,
+  "end": 30.69
+ },
+ {
+  "word": "hunting",
+  "start": 30.69,
+  "end": 31.06
+ },
+ {
+  "word": "suspected",
+  "start": 31.06,
+  "end": 31.61
+ },
+ {
+  "word": "local",
+  "start": 31.61,
+  "end": 31.92
+ },
+ {
+  "word": "collaborators",
+  "start": 31.92,
+  "end": 32.76
+ },
+ {
+  "word": "The",
+  "start": 32.95,
+  "end": 33.04
+ },
+ {
+  "word": "Commission",
+  "start": 33.04,
+  "end": 33.42
+ },
+ {
+  "word": "called",
+  "start": 33.42,
+  "end": 33.7
+ },
+ {
+  "word": "it",
+  "start": 33.7,
+  "end": 33.82
+ },
+ {
+  "word": "a",
+  "start": 33.82,
+  "end": 33.87
+ },
+ {
+  "word": "major",
+  "start": 33.87,
+  "end": 34.32
+ },
+ {
+  "word": "blow",
+  "start": 34.32,
+  "end": 34.71
+ },
+ {
+  "word": "to",
+  "start": 34.71,
+  "end": 34.82
+ },
+ {
+  "word": "international",
+  "start": 34.82,
+  "end": 35.45
+ },
+ {
+  "word": "organised",
+  "start": 35.45,
+  "end": 35.98
+ },
+ {
+  "word": "crime",
+  "start": 35.98,
+  "end": 36.47
+ },
+ {
+  "word": "and",
+  "start": 36.58,
+  "end": 36.72
+ },
+ {
+  "word": "warned",
+  "start": 36.72,
+  "end": 37.21
+ },
+ {
+  "word": "Ghana",
+  "start": 37.21,
+  "end": 37.48
+ },
+ {
+  "word": "will",
+  "start": 37.48,
+  "end": 37.67
+ },
+ {
+  "word": "not",
+  "start": 37.67,
+  "end": 37.91
+ },
+ {
+  "word": "be",
+  "start": 37.91,
+  "end": 38.06
+ },
+ {
+  "word": "a",
+  "start": 38.06,
+  "end": 38.12
+ },
+ {
+  "word": "haven",
+  "start": 38.12,
+  "end": 38.71
+ },
+ {
+  "word": "a",
+  "start": 38.71,
+  "end": 38.77
+ },
+ {
+  "word": "storage",
+  "start": 38.77,
+  "end": 39.22
+ },
+ {
+  "word": "hub",
+  "start": 39.22,
+  "end": 39.6
+ },
+ {
+  "word": "or",
+  "start": 39.6,
+  "end": 39.81
+ },
+ {
+  "word": "a",
+  "start": 39.81,
+  "end": 39.84
+ },
+ {
+  "word": "transit",
+  "start": 39.84,
+  "end": 40.3
+ },
+ {
+  "word": "corridor",
+  "start": 40.3,
+  "end": 40.88
+ },
+ {
+  "word": "So",
+  "start": 41.11,
+  "end": 41.26
+ },
+ {
+  "word": "who",
+  "start": 41.26,
+  "end": 41.43
+ },
+ {
+  "word": "were",
+  "start": 41.43,
+  "end": 41.64
+ },
+ {
+  "word": "the",
+  "start": 41.64,
+  "end": 41.71
+ },
+ {
+  "word": "local",
+  "start": 41.71,
+  "end": 42.03
+ },
+ {
+  "word": "collaborators",
+  "start": 42.03,
+  "end": 42.85
+ },
+ {
+  "word": "Ghana",
+  "start": 43.03,
+  "end": 43.32
+ },
+ {
+  "word": "is",
+  "start": 43.32,
+  "end": 43.5
+ },
+ {
+  "word": "still",
+  "start": 43.5,
+  "end": 43.8
+ },
+ {
+  "word": "hunting",
+  "start": 43.8,
+  "end": 44.17
+ }
+]
