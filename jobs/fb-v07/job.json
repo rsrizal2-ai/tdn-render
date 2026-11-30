@@ -1,0 +1,28 @@
+{
+ "composition": "FbV07",
+ "durationInFrames": 1305,
+ "fps": 30,
+ "height": 1280,
+ "job": "fb-v07",
+ "output": "fb-07-college-board-hack.mp4",
+ "render": {
+  "concurrency": 3,
+  "gl": "swangle",
+  "scale": 1.5
+ },
+ "stills": {
+  "frames": [
+   18,
+   150,
+   420,
+   620,
+   800,
+   980,
+   1120,
+   1270
+  ],
+  "scale": 0.4
+ },
+ "video": "FB REEL #7 \u2014 Hackers Used AI to Break Into the SAT (College Board hack, 27 Nov 2026)",
+ "width": 720
+}

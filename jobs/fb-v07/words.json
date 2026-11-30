@@ -1,0 +1,702 @@
+[
+ {
+  "word": "The",
+  "start": 0.0,
+  "end": 0.17
+ },
+ {
+  "word": "SAT",
+  "start": 0.17,
+  "end": 0.52
+ },
+ {
+  "word": "was",
+  "start": 0.52,
+  "end": 0.73
+ },
+ {
+  "word": "hacked",
+  "start": 0.73,
+  "end": 1.23
+ },
+ {
+  "word": "By",
+  "start": 1.23,
+  "end": 1.42
+ },
+ {
+  "word": "AI",
+  "start": 1.42,
+  "end": 2.01
+ },
+ {
+  "word": "Days",
+  "start": 2.11,
+  "end": 2.45
+ },
+ {
+  "word": "before",
+  "start": 2.45,
+  "end": 2.74
+ },
+ {
+  "word": "college",
+  "start": 2.74,
+  "end": 3.15
+ },
+ {
+  "word": "deadlines",
+  "start": 3.15,
+  "end": 3.75
+ },
+ {
+  "word": "On",
+  "start": 3.91,
+  "end": 4.05
+ },
+ {
+  "word": "Friday",
+  "start": 4.05,
+  "end": 4.51
+ },
+ {
+  "word": "the",
+  "start": 4.51,
+  "end": 4.67
+ },
+ {
+  "word": "College",
+  "start": 4.67,
+  "end": 5.04
+ },
+ {
+  "word": "Board",
+  "start": 5.04,
+  "end": 5.29
+ },
+ {
+  "word": "confirmed",
+  "start": 5.29,
+  "end": 5.76
+ },
+ {
+  "word": "hackers",
+  "start": 5.76,
+  "end": 6.21
+ },
+ {
+  "word": "broke",
+  "start": 6.21,
+  "end": 6.48
+ },
+ {
+  "word": "into",
+  "start": 6.48,
+  "end": 6.64
+ },
+ {
+  "word": "the",
+  "start": 6.64,
+  "end": 6.72
+ },
+ {
+  "word": "systems",
+  "start": 6.72,
+  "end": 7.17
+ },
+ {
+  "word": "students",
+  "start": 7.17,
+  "end": 7.54
+ },
+ {
+  "word": "use",
+  "start": 7.54,
+  "end": 7.82
+ },
+ {
+  "word": "to",
+  "start": 7.82,
+  "end": 7.89
+ },
+ {
+  "word": "create",
+  "start": 7.89,
+  "end": 8.21
+ },
+ {
+  "word": "accounts",
+  "start": 8.21,
+  "end": 8.7
+ },
+ {
+  "word": "and",
+  "start": 8.7,
+  "end": 8.83
+ },
+ {
+  "word": "file",
+  "start": 8.83,
+  "end": 9.14
+ },
+ {
+  "word": "for",
+  "start": 9.14,
+  "end": 9.3
+ },
+ {
+  "word": "aid",
+  "start": 9.3,
+  "end": 9.89
+ },
+ {
+  "word": "Students",
+  "start": 9.89,
+  "end": 10.25
+ },
+ {
+  "word": "noticed",
+  "start": 10.25,
+  "end": 10.58
+ },
+ {
+  "word": "on",
+  "start": 10.58,
+  "end": 10.69
+ },
+ {
+  "word": "Thanksgiving",
+  "start": 10.69,
+  "end": 11.44
+ },
+ {
+  "word": "The",
+  "start": 11.44,
+  "end": 11.53
+ },
+ {
+  "word": "attackers",
+  "start": 11.53,
+  "end": 12.01
+ },
+ {
+  "word": "reached",
+  "start": 12.01,
+  "end": 12.32
+ },
+ {
+  "word": "details",
+  "start": 12.32,
+  "end": 12.81
+ },
+ {
+  "word": "for",
+  "start": 12.81,
+  "end": 12.9
+ },
+ {
+  "word": "a",
+  "start": 12.9,
+  "end": 12.93
+ },
+ {
+  "word": "small",
+  "start": 12.93,
+  "end": 13.31
+ },
+ {
+  "word": "number",
+  "start": 13.31,
+  "end": 13.57
+ },
+ {
+  "word": "of",
+  "start": 13.57,
+  "end": 13.66
+ },
+ {
+  "word": "users",
+  "start": 13.66,
+  "end": 14.17
+ },
+ {
+  "word": "The",
+  "start": 14.32,
+  "end": 14.4
+ },
+ {
+  "word": "College",
+  "start": 14.4,
+  "end": 14.75
+ },
+ {
+  "word": "Board",
+  "start": 14.75,
+  "end": 14.99
+ },
+ {
+  "word": "says",
+  "start": 14.99,
+  "end": 15.27
+ },
+ {
+  "word": "AI",
+  "start": 15.27,
+  "end": 15.6
+ },
+ {
+  "word": "tools",
+  "start": 15.6,
+  "end": 16.14
+ },
+ {
+  "word": "reportedly",
+  "start": 16.14,
+  "end": 16.65
+ },
+ {
+  "word": "the",
+  "start": 16.65,
+  "end": 16.78
+ },
+ {
+  "word": "ARTEX",
+  "start": 16.78,
+  "end": 17.29
+ },
+ {
+  "word": "framework",
+  "start": 17.29,
+  "end": 17.93
+ },
+ {
+  "word": "found",
+  "start": 17.93,
+  "end": 18.13
+ },
+ {
+  "word": "a",
+  "start": 18.13,
+  "end": 18.16
+ },
+ {
+  "word": "flaw",
+  "start": 18.16,
+  "end": 18.55
+ },
+ {
+  "word": "in",
+  "start": 18.55,
+  "end": 18.61
+ },
+ {
+  "word": "a",
+  "start": 18.61,
+  "end": 18.65
+ },
+ {
+  "word": "sign-up",
+  "start": 18.65,
+  "end": 19.07
+ },
+ {
+  "word": "page",
+  "start": 19.07,
+  "end": 19.5
+ },
+ {
+  "word": "New",
+  "start": 19.69,
+  "end": 19.86
+ },
+ {
+  "word": "registration",
+  "start": 19.86,
+  "end": 20.49
+ },
+ {
+  "word": "and",
+  "start": 20.49,
+  "end": 20.58
+ },
+ {
+  "word": "the",
+  "start": 20.58,
+  "end": 20.64
+ },
+ {
+  "word": "CSS",
+  "start": 20.64,
+  "end": 21.15
+ },
+ {
+  "word": "Profile",
+  "start": 21.15,
+  "end": 21.67
+ },
+ {
+  "word": "aid",
+  "start": 21.67,
+  "end": 21.85
+ },
+ {
+  "word": "form",
+  "start": 21.85,
+  "end": 22.15
+ },
+ {
+  "word": "are",
+  "start": 22.15,
+  "end": 22.31
+ },
+ {
+  "word": "offline",
+  "start": 22.31,
+  "end": 23.04
+ },
+ {
+  "word": "with",
+  "start": 23.04,
+  "end": 23.18
+ },
+ {
+  "word": "some",
+  "start": 23.18,
+  "end": 23.41
+ },
+ {
+  "word": "deadlines",
+  "start": 23.41,
+  "end": 23.91
+ },
+ {
+  "word": "as",
+  "start": 23.91,
+  "end": 24.04
+ },
+ {
+  "word": "early",
+  "start": 24.04,
+  "end": 24.32
+ },
+ {
+  "word": "as",
+  "start": 24.32,
+  "end": 24.43
+ },
+ {
+  "word": "December",
+  "start": 24.43,
+  "end": 24.81
+ },
+ {
+  "word": "first",
+  "start": 24.81,
+  "end": 25.52
+ },
+ {
+  "word": "Test",
+  "start": 25.52,
+  "end": 25.73
+ },
+ {
+  "word": "scores",
+  "start": 25.73,
+  "end": 26.04
+ },
+ {
+  "word": "were",
+  "start": 26.04,
+  "end": 26.13
+ },
+ {
+  "word": "not",
+  "start": 26.13,
+  "end": 26.34
+ },
+ {
+  "word": "accessed",
+  "start": 26.34,
+  "end": 26.89
+ },
+ {
+  "word": "the",
+  "start": 26.89,
+  "end": 26.95
+ },
+ {
+  "word": "Board",
+  "start": 26.95,
+  "end": 27.23
+ },
+ {
+  "word": "says",
+  "start": 27.23,
+  "end": 27.63
+ },
+ {
+  "word": "A",
+  "start": 27.83,
+  "end": 27.9
+ },
+ {
+  "word": "vendor",
+  "start": 27.9,
+  "end": 28.22
+ },
+ {
+  "word": "storing",
+  "start": 28.22,
+  "end": 28.59
+ },
+ {
+  "word": "aid",
+  "start": 28.59,
+  "end": 28.8
+ },
+ {
+  "word": "documents",
+  "start": 28.8,
+  "end": 29.28
+ },
+ {
+  "word": "was",
+  "start": 29.28,
+  "end": 29.44
+ },
+ {
+  "word": "also",
+  "start": 29.44,
+  "end": 29.73
+ },
+ {
+  "word": "breached",
+  "start": 29.73,
+  "end": 30.3
+ },
+ {
+  "word": "and",
+  "start": 30.3,
+  "end": 30.42
+ },
+ {
+  "word": "is",
+  "start": 30.42,
+  "end": 30.52
+ },
+ {
+  "word": "under",
+  "start": 30.52,
+  "end": 30.7
+ },
+ {
+  "word": "investigation",
+  "start": 30.7,
+  "end": 31.52
+ },
+ {
+  "word": "Here",
+  "start": 31.62,
+  "end": 31.77
+ },
+ {
+  "word": "is",
+  "start": 31.77,
+  "end": 31.85
+ },
+ {
+  "word": "the",
+  "start": 31.85,
+  "end": 31.91
+ },
+ {
+  "word": "part",
+  "start": 31.91,
+  "end": 32.15
+ },
+ {
+  "word": "that",
+  "start": 32.15,
+  "end": 32.25
+ },
+ {
+  "word": "matters",
+  "start": 32.25,
+  "end": 32.77
+ },
+ {
+  "word": "The",
+  "start": 32.93,
+  "end": 33.01
+ },
+ {
+  "word": "hackers",
+  "start": 33.01,
+  "end": 33.42
+ },
+ {
+  "word": "did",
+  "start": 33.42,
+  "end": 33.55
+ },
+ {
+  "word": "not",
+  "start": 33.55,
+  "end": 33.76
+ },
+ {
+  "word": "go",
+  "start": 33.76,
+  "end": 33.94
+ },
+ {
+  "word": "after",
+  "start": 33.94,
+  "end": 34.18
+ },
+ {
+  "word": "test",
+  "start": 34.18,
+  "end": 34.53
+ },
+ {
+  "word": "answers",
+  "start": 34.53,
+  "end": 35.01
+ },
+ {
+  "word": "They",
+  "start": 35.14,
+  "end": 35.23
+ },
+ {
+  "word": "went",
+  "start": 35.23,
+  "end": 35.46
+ },
+ {
+  "word": "for",
+  "start": 35.46,
+  "end": 35.54
+ },
+ {
+  "word": "the",
+  "start": 35.54,
+  "end": 35.61
+ },
+ {
+  "word": "money",
+  "start": 35.61,
+  "end": 35.92
+ },
+ {
+  "word": "form",
+  "start": 35.92,
+  "end": 36.3
+ },
+ {
+  "word": "the",
+  "start": 36.4,
+  "end": 36.51
+ },
+ {
+  "word": "applications",
+  "start": 36.51,
+  "end": 37.14
+ },
+ {
+  "word": "holding",
+  "start": 37.14,
+  "end": 37.44
+ },
+ {
+  "word": "tax",
+  "start": 37.44,
+  "end": 37.76
+ },
+ {
+  "word": "returns",
+  "start": 37.76,
+  "end": 38.21
+ },
+ {
+  "word": "and",
+  "start": 38.21,
+  "end": 38.3
+ },
+ {
+  "word": "Social",
+  "start": 38.3,
+  "end": 38.64
+ },
+ {
+  "word": "Security",
+  "start": 38.64,
+  "end": 39.09
+ },
+ {
+  "word": "numbers",
+  "start": 39.09,
+  "end": 39.57
+ },
+ {
+  "word": "They",
+  "start": 39.74,
+  "end": 39.84
+ },
+ {
+  "word": "struck",
+  "start": 39.84,
+  "end": 40.18
+ },
+ {
+  "word": "on",
+  "start": 40.18,
+  "end": 40.32
+ },
+ {
+  "word": "Thanksgiving",
+  "start": 40.32,
+  "end": 40.94
+ },
+ {
+  "word": "when",
+  "start": 40.94,
+  "end": 41.16
+ },
+ {
+  "word": "nobody",
+  "start": 41.16,
+  "end": 41.47
+ },
+ {
+  "word": "was",
+  "start": 41.47,
+  "end": 41.64
+ },
+ {
+  "word": "watching",
+  "start": 41.64,
+  "end": 42.09
+ },
+ {
+  "word": "The",
+  "start": 42.09,
+  "end": 42.33
+ },
+ {
+  "word": "Daily",
+  "start": 42.33,
+  "end": 42.67
+ },
+ {
+  "word": "Toon",
+  "start": 42.67,
+  "end": 42.95
+ },
+ {
+  "word": "News",
+  "start": 42.95,
+  "end": 43.42
+ }
+]
