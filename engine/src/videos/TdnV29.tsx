@@ -161,10 +161,10 @@ const S2 = ({ t, f }: Ctx) => {
     <Floor kind="tile" a="#1d2a44" b="#182338" unit={2.6} w={60} d={52} />
     <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#26334d" line={0} />
     {/* five crossing signposts in a row, each with its name */}
-    {[["NARVA-1", -8.4], ["NARVA-2", -4.2], ["KOIDULA", 0], ["LUHAMAA", 4.2], ["SAATSE", 8.4]].map(([name, x], i) => (
+    {[["NARVA-1", -5.0], ["NARVA-2", -2.5], ["KOIDULA", 0], ["LUHAMAA", 2.5], ["SAATSE", 5.0]].map(([name, x], i) => (
       <group key={i} position={[x as number, 0, -5.0]}>
         <Cyl p={[0, 1.4, 0]} rt={0.09} rb={0.11} h={2.8} color="#8a8f9c" line={1} />
-        <Sign p={[0, 3.1, 0]} s={[3.6, 0.8]} text={name as string} bg="#101828" fg="#f5f7fa" size={92} frame="#c9a227" />
+        <Sign p={[0, 3.1, 0]} s={[3.0, 0.8]} text={name as string} bg="#101828" fg="#f5f7fa" size={76} frame="#c9a227" />
       </group>
     ))}
     <Person p={[-2.6, 0, -2.6]} h={3.85} look={guard} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.4 }} />
@@ -202,7 +202,6 @@ const S3 = ({ t, f }: Ctx) => {
       c.beginPath(); c.moveTo(W / 2, H / 2 - 50); c.lineTo(W / 2, H / 2 + 50); c.stroke();
       c.fillStyle = "#ffd36a"; c.beginPath(); c.arc(W / 2, H / 2, 26, 0, 7); c.fill();
     }} />
-    <Smoke t={t} p={[-6.4, 4.5, -7.0]} />
     <Glow p={[-6.4, 5.0, -6.6]} r={4.0} color="#ff5a3c" o={0.4} />
     <Person p={[-3.2, 0, -2.8]} h={3.85} look={worker} f={f} pose={{ mood: "worry", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5 }} />
     <Person p={[3.6, 0, -2.8]} h={3.8} look={guard} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.5, hunch: 0.3, nerv: 0.3 }} />
@@ -243,10 +242,11 @@ const S4 = ({ t, f }: Ctx) => {
 
 /* =================== S5 36.50 – 48.56  the crossings + the numbers =================== */
 const K5: Key[] = [
-  { t: 36.50, pos: [0, 4.4, 15.0], look: [0, 4.0, -6], fov: 60 },
-  { t: 48.56, pos: [0, 4.2, 13.5], look: [0, 4.0, -6], fov: 57 },
+  { t: 36.50, pos: [0, 3.6, 12.8], look: [0, 3.0, -5], fov: 60 },
+  { t: 48.56, pos: [0, 3.4, 11.8], look: [0, 3.0, -5], fov: 57 },
 ];
 const S5 = ({ t, f }: Ctx) => {
+  const oK = seg(t, 36.56, 37.11, Easing.out(Easing.back(1.7)));
   const pK = seg(t, 41.81, 42.36, Easing.out(Easing.back(1.7)));
   const vK = seg(t, 45.6, 46.15, Easing.out(Easing.back(1.7)));
   return (<>
@@ -261,10 +261,11 @@ const S5 = ({ t, f }: Ctx) => {
     <Box p={[0.4, 1.8, -3.8]} s={[1.8, 0.8, 1.4]} color="#1d4a7a" line={2} />
     <Box p={[5.6, 0.9, -3.4]} s={[3.4, 1.0, 1.6]} color="#c9a227" line={2} />
     <Box p={[5.4, 1.8, -3.4]} s={[1.8, 0.8, 1.4]} color="#8a6d1a" line={2} />
-    <Person p={[-7.6, 0, -2.6]} h={3.8} look={resident} f={f} pose={{ mood: "worry", arms: "down", lookX: 0.5, nerv: 0.3 }} />
-    <Person p={[7.8, 0, -2.6]} h={3.8} look={worker} f={f} pose={{ mood: "worry", arms: "up", armK: 0.6, armR: [0.5, 1.1], lookX: -0.5, nerv: 0.3 }} />
+    <Person p={[-5.8, 0, -2.4]} h={3.8} look={resident} f={f} pose={{ mood: "worry", arms: "down", lookX: 0.5, nerv: 0.3 }} />
+    <Person p={[5.8, 0, -2.4]} h={3.8} look={worker} f={f} pose={{ mood: "worry", arms: "up", armK: 0.6, armR: [0.5, 1.1], lookX: -0.5, nerv: 0.3 }} />
     <Barrier p={[-0.4, 0, -6.2]} />
     <Sign p={[0, 17.4, -12]} s={[11.6, 0.95]} text="FIRST HALF OF 2026" bg="#101828" fg="#ffd36a" size={84} frame="#c9a227" />
+    {oK > 0.02 && t < 41.81 ? <group position={[0, 13.4, -11]} scale={[oK, oK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#101828" frame="#c9a227" lines={[{ t: "THE FIVE CROSSINGS", s: 68, c: "#ffd36a" }, { t: "SHUTTING DOWN", s: 68, c: "#f5f7fa" }]} /></group> : null}
     {pK > 0.02 && t < 45.6 ? <group position={[0, 13.4, -11]} scale={[pK, pK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#0d2f47" frame="#38b6d9" lines={[{ t: "444,000 PEOPLE", s: 76, c: "#8ae8ff" }, { t: "CROSSED THE BORDER", s: 56, c: "#f5f7fa" }]} /></group> : null}
     {vK > 0.02 ? <group position={[0, 9.2, -10.2]} scale={[vK, vK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#1d1608" frame="#c9a227" lines={[{ t: "35,000 VEHICLES", s: 72, c: "#ffd36a" }, { t: "IN SIX MONTHS", s: 62, c: "#f5f7fa" }]} /></group> : null}
   </>);
@@ -279,7 +280,7 @@ const S6 = ({ t, f }: Ctx) => {
   const cK = seg(t, 50.18, 50.73, Easing.out(Easing.back(1.7)));
   const yK = seg(t, 52.99, 53.54, Easing.out(Easing.back(1.7)));
   const qK = seg(t, 57.32, 57.87, Easing.out(Easing.back(1.7)));
-  const brandK = seg(t, 60.03, 60.58, Easing.out(Easing.back(1.7)));
+  const brandK = seg(t, 59.6, 60.15, Easing.out(Easing.back(1.7)));
   return (<>
     <Cam t={t} keys={K6} />
     <Lights warm="#ffe9c4" />
@@ -312,14 +313,6 @@ export const TdnV29: React.FC = () => {
       <Scene start={CUTS[4]} end={CUTS[5]} bg="#141d2e" trans="whip">{(c) => <S5 {...c} />}</Scene>
       <Scene start={CUTS[5]} end={CUTS[6]} bg="#0c1626" trans="zoom">{(c) => <S6 {...c} />}</Scene>
       <Grade t={t} shaft={false} tint={t < 3.69 ? "rgba(255,200,110,.06)" : t < 14.13 ? "rgba(120,170,255,.06)" : t < 25.28 ? "rgba(255,120,60,.06)" : t < 36.50 ? "rgba(150,90,255,.06)" : t < 48.56 ? "rgba(120,170,255,.06)" : "rgba(255,200,110,.05)"} />
-      {/* S1 chip: what this is */}
-      {t > 0.4 && t < 2.6 ? (
-        <div style={{ position: "absolute", left: 0, right: 0, top: 150, textAlign: "center" }}>
-          <span style={{ display: "inline-block", background: "rgba(10,16,30,.88)", color: "#ffd36a", fontFamily: "Inter, Arial", fontWeight: 900, fontSize: 38, padding: "14px 26px", borderRadius: 18 }}>
-            ESTONIA SHUTS BORDER WITH RUSSIA
-          </span>
-        </div>
-      ) : null}
       <Captions />
     </AbsoluteFill>
   );
