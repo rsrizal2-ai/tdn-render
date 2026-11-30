@@ -25,5 +25,8 @@ Composition: FbV01, 1296 frames. CUTS = [0, 9.23, 20.51, 28.46, 39.03, 43.12].
 Title: "Three Million Rials, One Sea Drone"
 Kit: ~/workspace/the-daily-toon-news/fb-01-video/
 Production only — the 17:00 session releases (parent).
-Stills QA: pending.
-Final render: pending.
+Stills QA: 2 rounds (46389293001, 46390144746) — all defects fixed and verified.
+Final render: run 46392845107 SUCCESS — 1080x1920, 30 fps, 1296 frames,
+43.24 s, 16.9 MB, -15.47 LUFS / -4.43 dBTP, ffprobe-verified; hook/mid/closing
+frames checked. (First render 46390539793 failed on a transient SwiftShader
+frame timeout at frame 273; re-dispatch fixed it, no code change.)
