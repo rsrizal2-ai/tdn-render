@@ -1,0 +1,932 @@
+[
+ {
+  "word": "Twenty",
+  "start": 0.0,
+  "end": 0.32
+ },
+ {
+  "word": "thousand",
+  "start": 0.32,
+  "end": 0.81
+ },
+ {
+  "word": "foreign",
+  "start": 0.81,
+  "end": 1.14
+ },
+ {
+  "word": "troops",
+  "start": 1.14,
+  "end": 1.63
+ },
+ {
+  "word": "One",
+  "start": 1.77,
+  "end": 1.97
+ },
+ {
+  "word": "mission",
+  "start": 1.97,
+  "end": 2.33
+ },
+ {
+  "word": "take",
+  "start": 2.33,
+  "end": 2.72
+ },
+ {
+  "word": "Hamas's",
+  "start": 2.72,
+  "end": 3.17
+ },
+ {
+  "word": "guns",
+  "start": 3.17,
+  "end": 3.63
+ },
+ {
+  "word": "After",
+  "start": 3.78,
+  "end": 4.06
+ },
+ {
+  "word": "a",
+  "start": 4.06,
+  "end": 4.09
+ },
+ {
+  "word": "year",
+  "start": 4.09,
+  "end": 4.39
+ },
+ {
+  "word": "of",
+  "start": 4.39,
+  "end": 4.49
+ },
+ {
+  "word": "blocking",
+  "start": 4.49,
+  "end": 4.95
+ },
+ {
+  "word": "every",
+  "start": 4.95,
+  "end": 5.28
+ },
+ {
+  "word": "foreign",
+  "start": 5.28,
+  "end": 5.63
+ },
+ {
+  "word": "force",
+  "start": 5.63,
+  "end": 6.21
+ },
+ {
+  "word": "Israel",
+  "start": 6.21,
+  "end": 6.59
+ },
+ {
+  "word": "has",
+  "start": 6.59,
+  "end": 6.75
+ },
+ {
+  "word": "finally",
+  "start": 6.75,
+  "end": 7.21
+ },
+ {
+  "word": "said",
+  "start": 7.21,
+  "end": 7.48
+ },
+ {
+  "word": "yes",
+  "start": 7.48,
+  "end": 7.88
+ },
+ {
+  "word": "but",
+  "start": 8.0,
+  "end": 8.14
+ },
+ {
+  "word": "only",
+  "start": 8.14,
+  "end": 8.45
+ },
+ {
+  "word": "to",
+  "start": 8.45,
+  "end": 8.55
+ },
+ {
+  "word": "one",
+  "start": 8.55,
+  "end": 8.9
+ },
+ {
+  "word": "job",
+  "start": 8.9,
+  "end": 9.53
+ },
+ {
+  "word": "On",
+  "start": 9.53,
+  "end": 9.66
+ },
+ {
+  "word": "Sunday",
+  "start": 9.66,
+  "end": 10.24
+ },
+ {
+  "word": "Israel's",
+  "start": 10.24,
+  "end": 10.61
+ },
+ {
+  "word": "security",
+  "start": 10.61,
+  "end": 11.02
+ },
+ {
+  "word": "cabinet",
+  "start": 11.02,
+  "end": 11.43
+ },
+ {
+  "word": "approved",
+  "start": 11.43,
+  "end": 11.83
+ },
+ {
+  "word": "an",
+  "start": 11.83,
+  "end": 11.9
+ },
+ {
+  "word": "initial",
+  "start": 11.9,
+  "end": 12.29
+ },
+ {
+  "word": "pilot",
+  "start": 12.29,
+  "end": 12.66
+ },
+ {
+  "word": "deployment",
+  "start": 12.66,
+  "end": 13.14
+ },
+ {
+  "word": "of",
+  "start": 13.14,
+  "end": 13.23
+ },
+ {
+  "word": "the",
+  "start": 13.23,
+  "end": 13.34
+ },
+ {
+  "word": "American-backed",
+  "start": 13.34,
+  "end": 14.17
+ },
+ {
+  "word": "International",
+  "start": 14.17,
+  "end": 14.77
+ },
+ {
+  "word": "Stabilization",
+  "start": 14.77,
+  "end": 15.51
+ },
+ {
+  "word": "Force",
+  "start": 15.51,
+  "end": 15.89
+ },
+ {
+  "word": "into",
+  "start": 15.89,
+  "end": 16.09
+ },
+ {
+  "word": "Gaza",
+  "start": 16.09,
+  "end": 16.78
+ },
+ {
+  "word": "Its",
+  "start": 16.78,
+  "end": 16.94
+ },
+ {
+  "word": "mission",
+  "start": 16.94,
+  "end": 17.27
+ },
+ {
+  "word": "is",
+  "start": 17.27,
+  "end": 17.48
+ },
+ {
+  "word": "narrow",
+  "start": 17.48,
+  "end": 17.93
+ },
+ {
+  "word": "and",
+  "start": 17.93,
+  "end": 18.07
+ },
+ {
+  "word": "specific",
+  "start": 18.07,
+  "end": 18.86
+ },
+ {
+  "word": "disarm",
+  "start": 18.86,
+  "end": 19.32
+ },
+ {
+  "word": "Hamas",
+  "start": 19.32,
+  "end": 19.88
+ },
+ {
+  "word": "The",
+  "start": 19.88,
+  "end": 20.19
+ },
+ {
+  "word": "force",
+  "start": 20.19,
+  "end": 20.49
+ },
+ {
+  "word": "will",
+  "start": 20.49,
+  "end": 20.61
+ },
+ {
+  "word": "be",
+  "start": 20.61,
+  "end": 20.71
+ },
+ {
+  "word": "led",
+  "start": 20.71,
+  "end": 20.97
+ },
+ {
+  "word": "by",
+  "start": 20.97,
+  "end": 21.12
+ },
+ {
+  "word": "American",
+  "start": 21.12,
+  "end": 21.59
+ },
+ {
+  "word": "Major",
+  "start": 21.59,
+  "end": 21.9
+ },
+ {
+  "word": "General",
+  "start": 21.9,
+  "end": 22.31
+ },
+ {
+  "word": "Jasper",
+  "start": 22.31,
+  "end": 22.77
+ },
+ {
+  "word": "Jeffers",
+  "start": 22.77,
+  "end": 23.31
+ },
+ {
+  "word": "and",
+  "start": 23.46,
+  "end": 23.57
+ },
+ {
+  "word": "sources",
+  "start": 23.57,
+  "end": 23.94
+ },
+ {
+  "word": "say",
+  "start": 23.94,
+  "end": 24.29
+ },
+ {
+  "word": "it",
+  "start": 24.29,
+  "end": 24.39
+ },
+ {
+  "word": "could",
+  "start": 24.39,
+  "end": 24.51
+ },
+ {
+  "word": "eventually",
+  "start": 24.51,
+  "end": 24.95
+ },
+ {
+  "word": "grow",
+  "start": 24.95,
+  "end": 25.26
+ },
+ {
+  "word": "to",
+  "start": 25.26,
+  "end": 25.37
+ },
+ {
+  "word": "twenty",
+  "start": 25.37,
+  "end": 25.73
+ },
+ {
+  "word": "thousand",
+  "start": 25.73,
+  "end": 26.23
+ },
+ {
+  "word": "foreign",
+  "start": 26.23,
+  "end": 26.55
+ },
+ {
+  "word": "soldiers",
+  "start": 26.55,
+  "end": 27.12
+ },
+ {
+  "word": "plus",
+  "start": 27.12,
+  "end": 27.56
+ },
+ {
+  "word": "twelve",
+  "start": 27.56,
+  "end": 27.91
+ },
+ {
+  "word": "thousand",
+  "start": 27.91,
+  "end": 28.32
+ },
+ {
+  "word": "Palestinian",
+  "start": 28.32,
+  "end": 28.97
+ },
+ {
+  "word": "police",
+  "start": 28.97,
+  "end": 29.46
+ },
+ {
+  "word": "American",
+  "start": 29.74,
+  "end": 30.12
+ },
+ {
+  "word": "troops",
+  "start": 30.12,
+  "end": 30.49
+ },
+ {
+  "word": "though",
+  "start": 30.49,
+  "end": 30.87
+ },
+ {
+  "word": "are",
+  "start": 30.87,
+  "end": 30.95
+ },
+ {
+  "word": "not",
+  "start": 30.95,
+  "end": 31.15
+ },
+ {
+  "word": "expected",
+  "start": 31.15,
+  "end": 31.62
+ },
+ {
+  "word": "to",
+  "start": 31.62,
+  "end": 31.7
+ },
+ {
+  "word": "enter",
+  "start": 31.7,
+  "end": 31.94
+ },
+ {
+  "word": "Gaza",
+  "start": 31.94,
+  "end": 32.27
+ },
+ {
+  "word": "themselves",
+  "start": 32.27,
+  "end": 32.93
+ },
+ {
+  "word": "Sources",
+  "start": 33.15,
+  "end": 33.51
+ },
+ {
+  "word": "say",
+  "start": 33.51,
+  "end": 33.68
+ },
+ {
+  "word": "the",
+  "start": 33.68,
+  "end": 33.78
+ },
+ {
+  "word": "first",
+  "start": 33.78,
+  "end": 34.15
+ },
+ {
+  "word": "foreign",
+  "start": 34.15,
+  "end": 34.49
+ },
+ {
+  "word": "peacekeepers",
+  "start": 34.49,
+  "end": 35.16
+ },
+ {
+  "word": "could",
+  "start": 35.16,
+  "end": 35.27
+ },
+ {
+  "word": "cross",
+  "start": 35.27,
+  "end": 35.65
+ },
+ {
+  "word": "in",
+  "start": 35.65,
+  "end": 35.84
+ },
+ {
+  "word": "as",
+  "start": 35.84,
+  "end": 35.96
+ },
+ {
+  "word": "soon",
+  "start": 35.96,
+  "end": 36.22
+ },
+ {
+  "word": "as",
+  "start": 36.22,
+  "end": 36.35
+ },
+ {
+  "word": "January",
+  "start": 36.35,
+  "end": 37.14
+ },
+ {
+  "word": "with",
+  "start": 37.14,
+  "end": 37.27
+ },
+ {
+  "word": "Morocco",
+  "start": 37.27,
+  "end": 38.01
+ },
+ {
+  "word": "Uganda",
+  "start": 38.01,
+  "end": 38.52
+ },
+ {
+  "word": "Burundi",
+  "start": 38.52,
+  "end": 39.33
+ },
+ {
+  "word": "Kosovo",
+  "start": 39.33,
+  "end": 39.93
+ },
+ {
+  "word": "and",
+  "start": 39.93,
+  "end": 40.13
+ },
+ {
+  "word": "Albania",
+  "start": 40.13,
+  "end": 40.74
+ },
+ {
+  "word": "expected",
+  "start": 40.74,
+  "end": 41.25
+ },
+ {
+  "word": "to",
+  "start": 41.25,
+  "end": 41.31
+ },
+ {
+  "word": "contribute",
+  "start": 41.31,
+  "end": 41.79
+ },
+ {
+  "word": "troops",
+  "start": 41.79,
+  "end": 42.26
+ },
+ {
+  "word": "Hamas",
+  "start": 42.52,
+  "end": 42.81
+ },
+ {
+  "word": "says",
+  "start": 42.81,
+  "end": 43.1
+ },
+ {
+  "word": "the",
+  "start": 43.1,
+  "end": 43.18
+ },
+ {
+  "word": "deployment",
+  "start": 43.18,
+  "end": 43.71
+ },
+ {
+  "word": "must",
+  "start": 43.71,
+  "end": 43.95
+ },
+ {
+  "word": "not",
+  "start": 43.95,
+  "end": 44.19
+ },
+ {
+  "word": "distract",
+  "start": 44.19,
+  "end": 44.66
+ },
+ {
+  "word": "from",
+  "start": 44.66,
+  "end": 44.84
+ },
+ {
+  "word": "Israel's",
+  "start": 44.84,
+  "end": 45.36
+ },
+ {
+  "word": "other",
+  "start": 45.36,
+  "end": 45.59
+ },
+ {
+  "word": "ceasefire",
+  "start": 45.59,
+  "end": 46.16
+ },
+ {
+  "word": "obligations",
+  "start": 46.16,
+  "end": 46.92
+ },
+ {
+  "word": "a",
+  "start": 47.11,
+  "end": 47.18
+ },
+ {
+  "word": "genuine",
+  "start": 47.18,
+  "end": 47.62
+ },
+ {
+  "word": "ceasefire",
+  "start": 47.62,
+  "end": 48.4
+ },
+ {
+  "word": "more",
+  "start": 48.4,
+  "end": 48.65
+ },
+ {
+  "word": "aid",
+  "start": 48.65,
+  "end": 49.17
+ },
+ {
+  "word": "lifting",
+  "start": 49.17,
+  "end": 49.49
+ },
+ {
+  "word": "the",
+  "start": 49.49,
+  "end": 49.55
+ },
+ {
+  "word": "blockade",
+  "start": 49.55,
+  "end": 50.19
+ },
+ {
+  "word": "and",
+  "start": 50.19,
+  "end": 50.43
+ },
+ {
+  "word": "a",
+  "start": 50.43,
+  "end": 50.48
+ },
+ {
+  "word": "technocratic",
+  "start": 50.48,
+  "end": 51.14
+ },
+ {
+  "word": "committee",
+  "start": 51.14,
+  "end": 51.49
+ },
+ {
+  "word": "to",
+  "start": 51.49,
+  "end": 51.59
+ },
+ {
+  "word": "run",
+  "start": 51.59,
+  "end": 51.85
+ },
+ {
+  "word": "Gaza",
+  "start": 51.85,
+  "end": 52.24
+ },
+ {
+  "word": "The",
+  "start": 52.54,
+  "end": 52.6
+ },
+ {
+  "word": "ceasefire",
+  "start": 52.6,
+  "end": 53.15
+ },
+ {
+  "word": "has",
+  "start": 53.15,
+  "end": 53.3
+ },
+ {
+  "word": "held",
+  "start": 53.3,
+  "end": 53.6
+ },
+ {
+  "word": "since",
+  "start": 53.6,
+  "end": 53.84
+ },
+ {
+  "word": "October",
+  "start": 53.84,
+  "end": 54.52
+ },
+ {
+  "word": "but",
+  "start": 54.52,
+  "end": 54.63
+ },
+ {
+  "word": "attacks",
+  "start": 54.63,
+  "end": 55.06
+ },
+ {
+  "word": "have",
+  "start": 55.06,
+  "end": 55.17
+ },
+ {
+  "word": "continued",
+  "start": 55.17,
+  "end": 55.77
+ },
+ {
+  "word": "And",
+  "start": 55.96,
+  "end": 56.09
+ },
+ {
+  "word": "here",
+  "start": 56.09,
+  "end": 56.42
+ },
+ {
+  "word": "is",
+  "start": 56.42,
+  "end": 56.57
+ },
+ {
+  "word": "the",
+  "start": 56.57,
+  "end": 56.63
+ },
+ {
+  "word": "condition",
+  "start": 56.63,
+  "end": 57.1
+ },
+ {
+  "word": "that",
+  "start": 57.1,
+  "end": 57.22
+ },
+ {
+  "word": "changes",
+  "start": 57.22,
+  "end": 57.72
+ },
+ {
+  "word": "everything",
+  "start": 57.72,
+  "end": 58.28
+ },
+ {
+  "word": "reconstruction",
+  "start": 58.49,
+  "end": 59.17
+ },
+ {
+  "word": "will",
+  "start": 59.17,
+  "end": 59.32
+ },
+ {
+  "word": "not",
+  "start": 59.32,
+  "end": 59.57
+ },
+ {
+  "word": "start",
+  "start": 59.57,
+  "end": 59.97
+ },
+ {
+  "word": "until",
+  "start": 59.97,
+  "end": 60.22
+ },
+ {
+  "word": "Hamas",
+  "start": 60.22,
+  "end": 60.7
+ },
+ {
+  "word": "is",
+  "start": 60.7,
+  "end": 60.89
+ },
+ {
+  "word": "fully",
+  "start": 60.89,
+  "end": 61.27
+ },
+ {
+  "word": "disarmed",
+  "start": 61.27,
+  "end": 61.84
+ },
+ {
+  "word": "That",
+  "start": 61.84,
+  "end": 62.19
+ },
+ {
+  "word": "is",
+  "start": 62.19,
+  "end": 62.3
+ },
+ {
+  "word": "why",
+  "start": 62.3,
+  "end": 62.48
+ },
+ {
+  "word": "this",
+  "start": 62.48,
+  "end": 62.7
+ },
+ {
+  "word": "force",
+  "start": 62.7,
+  "end": 63.04
+ },
+ {
+  "word": "was",
+  "start": 63.04,
+  "end": 63.19
+ },
+ {
+  "word": "approved",
+  "start": 63.19,
+  "end": 63.66
+ },
+ {
+  "word": "when",
+  "start": 63.66,
+  "end": 63.82
+ },
+ {
+  "word": "every",
+  "start": 63.82,
+  "end": 64.24
+ },
+ {
+  "word": "other",
+  "start": 64.24,
+  "end": 64.43
+ },
+ {
+  "word": "one",
+  "start": 64.43,
+  "end": 64.69
+ },
+ {
+  "word": "was",
+  "start": 64.69,
+  "end": 64.83
+ },
+ {
+  "word": "blocked",
+  "start": 64.83,
+  "end": 65.48
+ },
+ {
+  "word": "Disarm",
+  "start": 65.48,
+  "end": 65.91
+ },
+ {
+  "word": "first",
+  "start": 65.91,
+  "end": 66.54
+ },
+ {
+  "word": "Rebuild",
+  "start": 66.54,
+  "end": 67.0
+ },
+ {
+  "word": "later",
+  "start": 67.0,
+  "end": 67.38
+ }
+]

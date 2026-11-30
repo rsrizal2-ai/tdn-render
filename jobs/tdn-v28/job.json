@@ -1,0 +1,28 @@
+{
+ "composition": "TdnV28",
+ "durationInFrames": 2024,
+ "fps": 30,
+ "height": 1280,
+ "job": "tdn-v28",
+ "output": "tdn-28-gaza-stabilization-force.mp4",
+ "render": {
+  "concurrency": 3,
+  "gl": "swangle",
+  "scale": 1.5
+ },
+ "stills": {
+  "frames": [
+   18,
+   150,
+   350,
+   620,
+   900,
+   1250,
+   1560,
+   1900
+  ],
+  "scale": 0.4
+ },
+ "video": "TDN #28 — Foreign Troops Are Finally Entering Gaza — But Only for One Job (Reuters/CBS, 30 Nov 2026)",
+ "width": 720
+}
