@@ -273,7 +273,7 @@ const K6: Key[] = [
 const S6 = ({ t, f }: Ctx) => {
   const hK = seg(t, 35.76, 36.31, Easing.out(Easing.back(1.7)));
   const qK = seg(t, 41.45, 42.0, Easing.out(Easing.back(1.7)));
-  const brandK = seg(t, 42.58, 43.13, Easing.out(Easing.back(1.7)));
+  const brandK = seg(t, 42.2, 42.75, Easing.out(Easing.back(1.7)));
   return (<>
     <Cam t={t} keys={K6} />
     <Lights warm="#ffe9c4" />
