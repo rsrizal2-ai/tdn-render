@@ -288,7 +288,7 @@ const S6 = ({ t, f }: Ctx) => {
     <Plant p={[9.2, 0, -3.6]} />
     {hK > 0.02 && t < 41.45 ? <group position={[0, 13.4, -10.4]} scale={[hK, hK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#0d2f47" frame="#38b6d9" lines={[{ t: "HP AI PCs", s: 76, c: "#8ae8ff" }, { t: "IN 2027", s: 76, c: "#f5f7fa" }]} /></group> : null}
     {qK > 0.02 && t < 42.58 ? <group position={[0, 7.2, -9.6]} scale={[qK, qK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#101828" frame="#c9a227" lines={[{ t: "CAN THE CLOUD", s: 64, c: "#ffd36a" }, { t: "STEAL THE OFFICE?", s: 64, c: "#f5f7fa" }]} /></group> : null}
-    {brandK > 0.02 ? <group position={[0, 3.6, -9.0]} scale={[brandK, brandK, 1]}><Sign p={[0, 0, 0]} s={[8.6, 0.95]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={100} frame="#7a4a8c" /></group> : null}
+    {brandK > 0.02 ? <group position={[0, 5.0, -9.0]} scale={[brandK, brandK, 1]}><Sign p={[0, 0, 0]} s={[8.6, 0.95]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={100} frame="#7a4a8c" /></group> : null}
   </>);
 };
 
