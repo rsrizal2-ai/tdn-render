@@ -1,0 +1,1002 @@
+[
+ {
+  "word": "Today",
+  "start": 0.0,
+  "end": 0.46
+ },
+ {
+  "word": "December",
+  "start": 0.46,
+  "end": 0.83
+ },
+ {
+  "word": "first",
+  "start": 0.83,
+  "end": 1.44
+ },
+ {
+  "word": "an",
+  "start": 1.44,
+  "end": 1.54
+ },
+ {
+  "word": "entire",
+  "start": 1.54,
+  "end": 1.97
+ },
+ {
+  "word": "NATO",
+  "start": 1.97,
+  "end": 2.33
+ },
+ {
+  "word": "border",
+  "start": 2.33,
+  "end": 2.71
+ },
+ {
+  "word": "slams",
+  "start": 2.71,
+  "end": 3.11
+ },
+ {
+  "word": "shut",
+  "start": 3.11,
+  "end": 3.69
+ },
+ {
+  "word": "Estonia",
+  "start": 3.69,
+  "end": 4.12
+ },
+ {
+  "word": "closes",
+  "start": 4.12,
+  "end": 4.58
+ },
+ {
+  "word": "all",
+  "start": 4.58,
+  "end": 4.8
+ },
+ {
+  "word": "five",
+  "start": 4.8,
+  "end": 5.11
+ },
+ {
+  "word": "of",
+  "start": 5.11,
+  "end": 5.2
+ },
+ {
+  "word": "its",
+  "start": 5.2,
+  "end": 5.32
+ },
+ {
+  "word": "road",
+  "start": 5.32,
+  "end": 5.61
+ },
+ {
+  "word": "border",
+  "start": 5.61,
+  "end": 5.86
+ },
+ {
+  "word": "crossings",
+  "start": 5.86,
+  "end": 6.37
+ },
+ {
+  "word": "with",
+  "start": 6.37,
+  "end": 6.49
+ },
+ {
+  "word": "Russia",
+  "start": 6.49,
+  "end": 7.02
+ },
+ {
+  "word": "starting",
+  "start": 7.02,
+  "end": 7.34
+ },
+ {
+  "word": "at",
+  "start": 7.34,
+  "end": 7.42
+ },
+ {
+  "word": "seven",
+  "start": 7.42,
+  "end": 7.74
+ },
+ {
+  "word": "this",
+  "start": 7.74,
+  "end": 7.89
+ },
+ {
+  "word": "morning",
+  "start": 7.89,
+  "end": 8.34
+ },
+ {
+  "word": "for",
+  "start": 8.34,
+  "end": 8.44
+ },
+ {
+  "word": "at",
+  "start": 8.44,
+  "end": 8.5
+ },
+ {
+  "word": "least",
+  "start": 8.5,
+  "end": 8.76
+ },
+ {
+  "word": "six",
+  "start": 8.76,
+  "end": 8.99
+ },
+ {
+  "word": "months",
+  "start": 8.99,
+  "end": 9.53
+ },
+ {
+  "word": "into",
+  "start": 9.53,
+  "end": 9.7
+ },
+ {
+  "word": "next",
+  "start": 9.7,
+  "end": 9.95
+ },
+ {
+  "word": "summer",
+  "start": 9.95,
+  "end": 10.5
+ },
+ {
+  "word": "The",
+  "start": 10.5,
+  "end": 10.57
+ },
+ {
+  "word": "closure",
+  "start": 10.57,
+  "end": 10.88
+ },
+ {
+  "word": "was",
+  "start": 10.88,
+  "end": 11.04
+ },
+ {
+  "word": "announced",
+  "start": 11.04,
+  "end": 11.42
+ },
+ {
+  "word": "in",
+  "start": 11.42,
+  "end": 11.52
+ },
+ {
+  "word": "mid-November",
+  "start": 11.52,
+  "end": 12.33
+ },
+ {
+  "word": "but",
+  "start": 12.33,
+  "end": 12.45
+ },
+ {
+  "word": "today",
+  "start": 12.45,
+  "end": 12.78
+ },
+ {
+  "word": "is",
+  "start": 12.78,
+  "end": 12.91
+ },
+ {
+  "word": "the",
+  "start": 12.91,
+  "end": 12.98
+ },
+ {
+  "word": "day",
+  "start": 12.98,
+  "end": 13.16
+ },
+ {
+  "word": "it",
+  "start": 13.16,
+  "end": 13.25
+ },
+ {
+  "word": "takes",
+  "start": 13.25,
+  "end": 13.49
+ },
+ {
+  "word": "effect",
+  "start": 13.49,
+  "end": 14.13
+ },
+ {
+  "word": "The",
+  "start": 14.13,
+  "end": 14.22
+ },
+ {
+  "word": "closure",
+  "start": 14.22,
+  "end": 14.56
+ },
+ {
+  "word": "follows",
+  "start": 14.56,
+  "end": 14.96
+ },
+ {
+  "word": "an",
+  "start": 14.96,
+  "end": 15.03
+ },
+ {
+  "word": "attempted",
+  "start": 15.03,
+  "end": 15.46
+ },
+ {
+  "word": "arson",
+  "start": 15.46,
+  "end": 15.81
+ },
+ {
+  "word": "attack",
+  "start": 15.81,
+  "end": 16.2
+ },
+ {
+  "word": "on",
+  "start": 16.2,
+  "end": 16.32
+ },
+ {
+  "word": "Threod",
+  "start": 16.32,
+  "end": 16.74
+ },
+ {
+  "word": "Systems",
+  "start": 16.74,
+  "end": 17.39
+ },
+ {
+  "word": "a",
+  "start": 17.39,
+  "end": 17.46
+ },
+ {
+  "word": "drone",
+  "start": 17.46,
+  "end": 17.78
+ },
+ {
+  "word": "maker",
+  "start": 17.78,
+  "end": 18.04
+ },
+ {
+  "word": "near",
+  "start": 18.04,
+  "end": 18.2
+ },
+ {
+  "word": "Tallinn",
+  "start": 18.2,
+  "end": 18.64
+ },
+ {
+  "word": "on",
+  "start": 18.64,
+  "end": 18.85
+ },
+ {
+  "word": "the",
+  "start": 18.85,
+  "end": 18.91
+ },
+ {
+  "word": "fourteenth",
+  "start": 18.91,
+  "end": 19.4
+ },
+ {
+  "word": "of",
+  "start": 19.4,
+  "end": 19.48
+ },
+ {
+  "word": "November",
+  "start": 19.48,
+  "end": 20.03
+ },
+ {
+  "word": "Estonia's",
+  "start": 20.27,
+  "end": 20.71
+ },
+ {
+  "word": "security",
+  "start": 20.71,
+  "end": 21.13
+ },
+ {
+  "word": "service",
+  "start": 21.13,
+  "end": 21.51
+ },
+ {
+  "word": "says",
+  "start": 21.51,
+  "end": 21.76
+ },
+ {
+  "word": "the",
+  "start": 21.76,
+  "end": 21.87
+ },
+ {
+  "word": "attack",
+  "start": 21.87,
+  "end": 22.23
+ },
+ {
+  "word": "was",
+  "start": 22.23,
+  "end": 22.36
+ },
+ {
+  "word": "ordered",
+  "start": 22.36,
+  "end": 22.66
+ },
+ {
+  "word": "by",
+  "start": 22.66,
+  "end": 22.78
+ },
+ {
+  "word": "Russia's",
+  "start": 22.78,
+  "end": 23.27
+ },
+ {
+  "word": "GRU",
+  "start": 23.27,
+  "end": 23.85
+ },
+ {
+  "word": "military",
+  "start": 23.85,
+  "end": 24.37
+ },
+ {
+  "word": "intelligence",
+  "start": 24.37,
+  "end": 25.04
+ },
+ {
+  "word": "Eight",
+  "start": 25.28,
+  "end": 25.46
+ },
+ {
+  "word": "people",
+  "start": 25.46,
+  "end": 25.74
+ },
+ {
+  "word": "were",
+  "start": 25.74,
+  "end": 25.87
+ },
+ {
+  "word": "detained",
+  "start": 25.87,
+  "end": 26.26
+ },
+ {
+  "word": "that",
+  "start": 26.26,
+  "end": 26.43
+ },
+ {
+  "word": "same",
+  "start": 26.43,
+  "end": 26.71
+ },
+ {
+  "word": "night",
+  "start": 26.71,
+  "end": 27.13
+ },
+ {
+  "word": "hours",
+  "start": 27.13,
+  "end": 27.47
+ },
+ {
+  "word": "after",
+  "start": 27.47,
+  "end": 27.68
+ },
+ {
+  "word": "the",
+  "start": 27.68,
+  "end": 27.81
+ },
+ {
+  "word": "attack",
+  "start": 27.81,
+  "end": 28.5
+ },
+ {
+  "word": "Russia",
+  "start": 28.5,
+  "end": 28.74
+ },
+ {
+  "word": "denies",
+  "start": 28.74,
+  "end": 29.19
+ },
+ {
+  "word": "any",
+  "start": 29.19,
+  "end": 29.36
+ },
+ {
+  "word": "involvement",
+  "start": 29.36,
+  "end": 29.86
+ },
+ {
+  "word": "in",
+  "start": 29.86,
+  "end": 29.92
+ },
+ {
+  "word": "the",
+  "start": 29.92,
+  "end": 30.0
+ },
+ {
+  "word": "attack",
+  "start": 30.0,
+  "end": 30.6
+ },
+ {
+  "word": "And",
+  "start": 30.6,
+  "end": 30.7
+ },
+ {
+  "word": "on",
+  "start": 30.7,
+  "end": 30.78
+ },
+ {
+  "word": "the",
+  "start": 30.78,
+  "end": 30.84
+ },
+ {
+  "word": "twenty-third",
+  "start": 30.84,
+  "end": 31.35
+ },
+ {
+  "word": "of",
+  "start": 31.35,
+  "end": 31.42
+ },
+ {
+  "word": "November",
+  "start": 31.42,
+  "end": 32.06
+ },
+ {
+  "word": "its",
+  "start": 32.06,
+  "end": 32.21
+ },
+ {
+  "word": "Foreign",
+  "start": 32.21,
+  "end": 32.49
+ },
+ {
+  "word": "Ministry",
+  "start": 32.49,
+  "end": 32.94
+ },
+ {
+  "word": "accused",
+  "start": 32.94,
+  "end": 33.34
+ },
+ {
+  "word": "Estonia",
+  "start": 33.34,
+  "end": 33.85
+ },
+ {
+  "word": "of",
+  "start": 33.85,
+  "end": 33.97
+ },
+ {
+  "word": "actions",
+  "start": 33.97,
+  "end": 34.48
+ },
+ {
+  "word": "on",
+  "start": 34.48,
+  "end": 34.56
+ },
+ {
+  "word": "the",
+  "start": 34.56,
+  "end": 34.62
+ },
+ {
+  "word": "verge",
+  "start": 34.62,
+  "end": 35.0
+ },
+ {
+  "word": "of",
+  "start": 35.0,
+  "end": 35.08
+ },
+ {
+  "word": "triggering",
+  "start": 35.08,
+  "end": 35.53
+ },
+ {
+  "word": "open",
+  "start": 35.53,
+  "end": 35.86
+ },
+ {
+  "word": "war",
+  "start": 35.86,
+  "end": 36.3
+ },
+ {
+  "word": "The",
+  "start": 36.5,
+  "end": 36.56
+ },
+ {
+  "word": "crossings",
+  "start": 36.56,
+  "end": 37.0
+ },
+ {
+  "word": "shutting",
+  "start": 37.0,
+  "end": 37.32
+ },
+ {
+  "word": "down",
+  "start": 37.32,
+  "end": 37.64
+ },
+ {
+  "word": "are",
+  "start": 37.64,
+  "end": 37.8
+ },
+ {
+  "word": "Narva",
+  "start": 37.8,
+  "end": 38.15
+ },
+ {
+  "word": "One",
+  "start": 38.15,
+  "end": 38.55
+ },
+ {
+  "word": "Narva",
+  "start": 38.7,
+  "end": 39.01
+ },
+ {
+  "word": "Two",
+  "start": 39.01,
+  "end": 39.42
+ },
+ {
+  "word": "Koidula",
+  "start": 39.52,
+  "end": 40.13
+ },
+ {
+  "word": "Luhamaa",
+  "start": 40.26,
+  "end": 40.74
+ },
+ {
+  "word": "and",
+  "start": 40.89,
+  "end": 41.02
+ },
+ {
+  "word": "Saatse",
+  "start": 41.02,
+  "end": 41.58
+ },
+ {
+  "word": "In",
+  "start": 41.81,
+  "end": 41.88
+ },
+ {
+  "word": "the",
+  "start": 41.88,
+  "end": 41.94
+ },
+ {
+  "word": "first",
+  "start": 41.94,
+  "end": 42.24
+ },
+ {
+  "word": "half",
+  "start": 42.24,
+  "end": 42.45
+ },
+ {
+  "word": "of",
+  "start": 42.45,
+  "end": 42.54
+ },
+ {
+  "word": "this",
+  "start": 42.54,
+  "end": 42.7
+ },
+ {
+  "word": "year",
+  "start": 42.7,
+  "end": 42.87
+ },
+ {
+  "word": "alone",
+  "start": 42.87,
+  "end": 43.3
+ },
+ {
+  "word": "about",
+  "start": 43.39,
+  "end": 43.6
+ },
+ {
+  "word": "four",
+  "start": 43.6,
+  "end": 43.92
+ },
+ {
+  "word": "hundred",
+  "start": 43.92,
+  "end": 44.22
+ },
+ {
+  "word": "and",
+  "start": 44.22,
+  "end": 44.31
+ },
+ {
+  "word": "forty-four",
+  "start": 44.31,
+  "end": 44.84
+ },
+ {
+  "word": "thousand",
+  "start": 44.84,
+  "end": 45.35
+ },
+ {
+  "word": "people",
+  "start": 45.35,
+  "end": 45.77
+ },
+ {
+  "word": "and",
+  "start": 45.77,
+  "end": 45.91
+ },
+ {
+  "word": "thirty-five",
+  "start": 45.91,
+  "end": 46.46
+ },
+ {
+  "word": "thousand",
+  "start": 46.46,
+  "end": 46.92
+ },
+ {
+  "word": "vehicles",
+  "start": 46.92,
+  "end": 47.39
+ },
+ {
+  "word": "crossed",
+  "start": 47.39,
+  "end": 47.75
+ },
+ {
+  "word": "this",
+  "start": 47.75,
+  "end": 47.9
+ },
+ {
+  "word": "border",
+  "start": 47.9,
+  "end": 48.33
+ },
+ {
+  "word": "Here",
+  "start": 48.56,
+  "end": 48.71
+ },
+ {
+  "word": "is",
+  "start": 48.71,
+  "end": 48.79
+ },
+ {
+  "word": "the",
+  "start": 48.79,
+  "end": 48.87
+ },
+ {
+  "word": "twist",
+  "start": 48.87,
+  "end": 49.45
+ },
+ {
+  "word": "The",
+  "start": 49.45,
+  "end": 49.57
+ },
+ {
+  "word": "arsonists",
+  "start": 49.57,
+  "end": 50.07
+ },
+ {
+  "word": "were",
+  "start": 50.07,
+  "end": 50.18
+ },
+ {
+  "word": "caught",
+  "start": 50.18,
+  "end": 50.49
+ },
+ {
+  "word": "before",
+  "start": 50.49,
+  "end": 50.85
+ },
+ {
+  "word": "they",
+  "start": 50.85,
+  "end": 50.95
+ },
+ {
+  "word": "could",
+  "start": 50.95,
+  "end": 51.11
+ },
+ {
+  "word": "burn",
+  "start": 51.11,
+  "end": 51.31
+ },
+ {
+  "word": "the",
+  "start": 51.31,
+  "end": 51.37
+ },
+ {
+  "word": "factory",
+  "start": 51.37,
+  "end": 51.98
+ },
+ {
+  "word": "Yet",
+  "start": 52.12,
+  "end": 52.23
+ },
+ {
+  "word": "Estonia",
+  "start": 52.23,
+  "end": 52.7
+ },
+ {
+  "word": "still",
+  "start": 52.7,
+  "end": 52.99
+ },
+ {
+  "word": "shut",
+  "start": 52.99,
+  "end": 53.27
+ },
+ {
+  "word": "the",
+  "start": 53.27,
+  "end": 53.33
+ },
+ {
+  "word": "whole",
+  "start": 53.33,
+  "end": 53.57
+ },
+ {
+  "word": "border",
+  "start": 53.57,
+  "end": 54.12
+ },
+ {
+  "word": "and",
+  "start": 54.12,
+  "end": 54.25
+ },
+ {
+  "word": "Moscow",
+  "start": 54.25,
+  "end": 54.76
+ },
+ {
+  "word": "answered",
+  "start": 54.76,
+  "end": 55.1
+ },
+ {
+  "word": "with",
+  "start": 55.1,
+  "end": 55.24
+ },
+ {
+  "word": "an",
+  "start": 55.24,
+  "end": 55.33
+ },
+ {
+  "word": "open",
+  "start": 55.33,
+  "end": 55.65
+ },
+ {
+  "word": "war",
+  "start": 55.65,
+  "end": 55.92
+ },
+ {
+  "word": "warning",
+  "start": 55.92,
+  "end": 56.37
+ },
+ {
+  "word": "So",
+  "start": 56.56,
+  "end": 56.71
+ },
+ {
+  "word": "is",
+  "start": 56.71,
+  "end": 56.8
+ },
+ {
+  "word": "this",
+  "start": 56.8,
+  "end": 56.96
+ },
+ {
+  "word": "a",
+  "start": 56.96,
+  "end": 57.0
+ },
+ {
+  "word": "border",
+  "start": 57.0,
+  "end": 57.32
+ },
+ {
+  "word": "closure",
+  "start": 57.32,
+  "end": 57.94
+ },
+ {
+  "word": "or",
+  "start": 57.94,
+  "end": 58.01
+ },
+ {
+  "word": "the",
+  "start": 58.01,
+  "end": 58.09
+ },
+ {
+  "word": "first",
+  "start": 58.09,
+  "end": 58.42
+ },
+ {
+  "word": "step",
+  "start": 58.42,
+  "end": 58.68
+ },
+ {
+  "word": "of",
+  "start": 58.68,
+  "end": 58.76
+ },
+ {
+  "word": "something",
+  "start": 58.76,
+  "end": 59.1
+ },
+ {
+  "word": "much",
+  "start": 59.1,
+  "end": 59.4
+ },
+ {
+  "word": "bigger",
+  "start": 59.4,
+  "end": 59.81
+ },
+ {
+  "word": "The",
+  "start": 59.96,
+  "end": 60.03
+ },
+ {
+  "word": "Daily",
+  "start": 60.03,
+  "end": 60.39
+ },
+ {
+  "word": "Toon",
+  "start": 60.39,
+  "end": 60.69
+ },
+ {
+  "word": "News",
+  "start": 60.69,
+  "end": 61.15
+ }
+]

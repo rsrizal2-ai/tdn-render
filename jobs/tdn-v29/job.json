@@ -1,0 +1,28 @@
+{
+ "composition": "TdnV29",
+ "durationInFrames": 1837,
+ "fps": 30,
+ "height": 1280,
+ "job": "tdn-v29",
+ "output": "tdn-29-estonia-border-shut.mp4",
+ "render": {
+  "concurrency": 3,
+  "gl": "swangle",
+  "scale": 1.5
+ },
+ "stills": {
+  "frames": [
+   18,
+   180,
+   500,
+   800,
+   1150,
+   1500,
+   1720,
+   1800
+  ],
+  "scale": 0.4
+ },
+ "video": "TDN #29 \u2014 Estonia Shuts Its Entire Border With Russia \u2014 Today (1 Dec 2026)",
+ "width": 720
+}
