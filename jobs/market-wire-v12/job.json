@@ -1,0 +1,28 @@
+{
+ "composition": "MarketWireV12",
+ "durationInFrames": 1625,
+ "fps": 30,
+ "height": 1280,
+ "job": "market-wire-v12",
+ "output": "market-wire-12-rocket-shutdown.mp4",
+ "render": {
+  "concurrency": 3,
+  "gl": "swangle",
+  "scale": 1.5
+ },
+ "stills": {
+  "frames": [
+   18,
+   160,
+   420,
+   680,
+   1050,
+   1300,
+   1520,
+   1590
+  ],
+  "scale": 0.4
+ },
+ "video": "MW #12 \u2014 From $500 Million to Zero in a Month: The AI Startup That Vanished (Rocket shutdown, 28 Nov 2026)",
+ "width": 720
+}

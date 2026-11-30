@@ -1,0 +1,827 @@
+[
+ {
+  "word": "Five",
+  "start": 0.0,
+  "end": 0.23
+ },
+ {
+  "word": "hundred",
+  "start": 0.23,
+  "end": 0.45
+ },
+ {
+  "word": "million",
+  "start": 0.45,
+  "end": 0.85
+ },
+ {
+  "word": "dollars",
+  "start": 0.85,
+  "end": 1.21
+ },
+ {
+  "word": "of",
+  "start": 1.21,
+  "end": 1.28
+ },
+ {
+  "word": "valuation",
+  "start": 1.28,
+  "end": 1.97
+ },
+ {
+  "word": "Gone",
+  "start": 2.11,
+  "end": 2.61
+ },
+ {
+  "word": "Thirty-one",
+  "start": 2.61,
+  "end": 3.07
+ },
+ {
+  "word": "days",
+  "start": 3.07,
+  "end": 3.33
+ },
+ {
+  "word": "left",
+  "start": 3.33,
+  "end": 3.7
+ },
+ {
+  "word": "Rocket",
+  "start": 3.91,
+  "end": 4.31
+ },
+ {
+  "word": "the",
+  "start": 4.31,
+  "end": 4.41
+ },
+ {
+  "word": "AI",
+  "start": 4.41,
+  "end": 4.72
+ },
+ {
+  "word": "vibe-coding",
+  "start": 4.72,
+  "end": 5.29
+ },
+ {
+  "word": "startup",
+  "start": 5.29,
+  "end": 5.74
+ },
+ {
+  "word": "that",
+  "start": 5.74,
+  "end": 5.87
+ },
+ {
+  "word": "competed",
+  "start": 5.87,
+  "end": 6.29
+ },
+ {
+  "word": "with",
+  "start": 6.29,
+  "end": 6.46
+ },
+ {
+  "word": "Lovable",
+  "start": 6.46,
+  "end": 6.91
+ },
+ {
+  "word": "and",
+  "start": 6.91,
+  "end": 7.0
+ },
+ {
+  "word": "Replit",
+  "start": 7.0,
+  "end": 7.53
+ },
+ {
+  "word": "is",
+  "start": 7.53,
+  "end": 7.63
+ },
+ {
+  "word": "shutting",
+  "start": 7.63,
+  "end": 7.96
+ },
+ {
+  "word": "down",
+  "start": 7.96,
+  "end": 8.26
+ },
+ {
+  "word": "on",
+  "start": 8.26,
+  "end": 8.38
+ },
+ {
+  "word": "December",
+  "start": 8.38,
+  "end": 8.75
+ },
+ {
+  "word": "thirty-first",
+  "start": 8.75,
+  "end": 9.58
+ },
+ {
+  "word": "it",
+  "start": 9.58,
+  "end": 9.69
+ },
+ {
+  "word": "told",
+  "start": 9.69,
+  "end": 9.91
+ },
+ {
+  "word": "users",
+  "start": 9.91,
+  "end": 10.35
+ },
+ {
+  "word": "on",
+  "start": 10.35,
+  "end": 10.44
+ },
+ {
+  "word": "November",
+  "start": 10.44,
+  "end": 10.79
+ },
+ {
+  "word": "twenty-eighth",
+  "start": 10.79,
+  "end": 11.55
+ },
+ {
+  "word": "The",
+  "start": 11.55,
+  "end": 11.63
+ },
+ {
+  "word": "company",
+  "start": 11.63,
+  "end": 11.94
+ },
+ {
+  "word": "says",
+  "start": 11.94,
+  "end": 12.21
+ },
+ {
+  "word": "investors",
+  "start": 12.21,
+  "end": 12.73
+ },
+ {
+  "word": "cancelled",
+  "start": 12.73,
+  "end": 13.13
+ },
+ {
+  "word": "a",
+  "start": 13.13,
+  "end": 13.16
+ },
+ {
+  "word": "funding",
+  "start": 13.16,
+  "end": 13.54
+ },
+ {
+  "word": "round",
+  "start": 13.54,
+  "end": 14.04
+ },
+ {
+  "word": "after",
+  "start": 14.04,
+  "end": 14.24
+ },
+ {
+  "word": "chief",
+  "start": 14.24,
+  "end": 14.49
+ },
+ {
+  "word": "executive",
+  "start": 14.49,
+  "end": 15.05
+ },
+ {
+  "word": "Vishal",
+  "start": 15.05,
+  "end": 15.46
+ },
+ {
+  "word": "Virani",
+  "start": 15.46,
+  "end": 16.11
+ },
+ {
+  "word": "suffered",
+  "start": 16.11,
+  "end": 16.4
+ },
+ {
+  "word": "a",
+  "start": 16.4,
+  "end": 16.43
+ },
+ {
+  "word": "near-fatal",
+  "start": 16.43,
+  "end": 17.07
+ },
+ {
+  "word": "heart",
+  "start": 17.07,
+  "end": 17.35
+ },
+ {
+  "word": "condition",
+  "start": 17.35,
+  "end": 17.75
+ },
+ {
+  "word": "in",
+  "start": 17.75,
+  "end": 17.83
+ },
+ {
+  "word": "late",
+  "start": 17.83,
+  "end": 18.08
+ },
+ {
+  "word": "September",
+  "start": 18.08,
+  "end": 18.65
+ },
+ {
+  "word": "leaving",
+  "start": 18.82,
+  "end": 19.04
+ },
+ {
+  "word": "only",
+  "start": 19.04,
+  "end": 19.26
+ },
+ {
+  "word": "a",
+  "start": 19.26,
+  "end": 19.29
+ },
+ {
+  "word": "couple",
+  "start": 19.29,
+  "end": 19.59
+ },
+ {
+  "word": "of",
+  "start": 19.59,
+  "end": 19.67
+ },
+ {
+  "word": "months",
+  "start": 19.67,
+  "end": 19.99
+ },
+ {
+  "word": "of",
+  "start": 19.99,
+  "end": 20.11
+ },
+ {
+  "word": "runway",
+  "start": 20.11,
+  "end": 20.6
+ },
+ {
+  "word": "But",
+  "start": 20.79,
+  "end": 20.93
+ },
+ {
+  "word": "Moneycontrol",
+  "start": 20.93,
+  "end": 21.59
+ },
+ {
+  "word": "reported",
+  "start": 21.59,
+  "end": 22.05
+ },
+ {
+  "word": "the",
+  "start": 22.05,
+  "end": 22.11
+ },
+ {
+  "word": "forty",
+  "start": 22.11,
+  "end": 22.5
+ },
+ {
+  "word": "to",
+  "start": 22.5,
+  "end": 22.57
+ },
+ {
+  "word": "fifty",
+  "start": 22.57,
+  "end": 22.94
+ },
+ {
+  "word": "million",
+  "start": 22.94,
+  "end": 23.28
+ },
+ {
+  "word": "dollar",
+  "start": 23.28,
+  "end": 23.56
+ },
+ {
+  "word": "raise",
+  "start": 23.56,
+  "end": 24.09
+ },
+ {
+  "word": "at",
+  "start": 24.09,
+  "end": 24.2
+ },
+ {
+  "word": "five",
+  "start": 24.2,
+  "end": 24.52
+ },
+ {
+  "word": "hundred",
+  "start": 24.52,
+  "end": 24.75
+ },
+ {
+  "word": "million",
+  "start": 24.75,
+  "end": 25.31
+ },
+ {
+  "word": "fell",
+  "start": 25.31,
+  "end": 25.49
+ },
+ {
+  "word": "through",
+  "start": 25.49,
+  "end": 25.88
+ },
+ {
+  "word": "after",
+  "start": 25.88,
+  "end": 26.19
+ },
+ {
+  "word": "EY",
+  "start": 26.19,
+  "end": 26.62
+ },
+ {
+  "word": "put",
+  "start": 26.62,
+  "end": 26.83
+ },
+ {
+  "word": "recurring",
+  "start": 26.83,
+  "end": 27.26
+ },
+ {
+  "word": "revenue",
+  "start": 27.26,
+  "end": 27.68
+ },
+ {
+  "word": "in",
+  "start": 27.68,
+  "end": 27.78
+ },
+ {
+  "word": "single-digit",
+  "start": 27.78,
+  "end": 28.44
+ },
+ {
+  "word": "millions",
+  "start": 28.44,
+  "end": 28.98
+ },
+ {
+  "word": "against",
+  "start": 29.13,
+  "end": 29.46
+ },
+ {
+  "word": "sixty",
+  "start": 29.46,
+  "end": 29.8
+ },
+ {
+  "word": "million",
+  "start": 29.8,
+  "end": 30.16
+ },
+ {
+  "word": "presented",
+  "start": 30.16,
+  "end": 30.6
+ },
+ {
+  "word": "to",
+  "start": 30.6,
+  "end": 30.72
+ },
+ {
+  "word": "investors",
+  "start": 30.72,
+  "end": 31.35
+ },
+ {
+  "word": "Rocket",
+  "start": 31.62,
+  "end": 31.92
+ },
+ {
+  "word": "disputes",
+  "start": 31.92,
+  "end": 32.42
+ },
+ {
+  "word": "those",
+  "start": 32.42,
+  "end": 32.64
+ },
+ {
+  "word": "figures",
+  "start": 32.64,
+  "end": 33.11
+ },
+ {
+  "word": "Here",
+  "start": 33.27,
+  "end": 33.43
+ },
+ {
+  "word": "is",
+  "start": 33.43,
+  "end": 33.52
+ },
+ {
+  "word": "the",
+  "start": 33.52,
+  "end": 33.59
+ },
+ {
+  "word": "part",
+  "start": 33.59,
+  "end": 33.82
+ },
+ {
+  "word": "that",
+  "start": 33.82,
+  "end": 33.91
+ },
+ {
+  "word": "matters",
+  "start": 33.91,
+  "end": 34.42
+ },
+ {
+  "word": "The",
+  "start": 34.58,
+  "end": 34.66
+ },
+ {
+  "word": "company",
+  "start": 34.66,
+  "end": 34.97
+ },
+ {
+  "word": "blames",
+  "start": 34.97,
+  "end": 35.37
+ },
+ {
+  "word": "a",
+  "start": 35.37,
+  "end": 35.41
+ },
+ {
+  "word": "medical",
+  "start": 35.41,
+  "end": 35.82
+ },
+ {
+  "word": "emergency",
+  "start": 35.82,
+  "end": 36.51
+ },
+ {
+  "word": "The",
+  "start": 36.62,
+  "end": 36.69
+ },
+ {
+  "word": "auditors",
+  "start": 36.69,
+  "end": 37.21
+ },
+ {
+  "word": "blamed",
+  "start": 37.21,
+  "end": 37.5
+ },
+ {
+  "word": "the",
+  "start": 37.5,
+  "end": 37.56
+ },
+ {
+  "word": "numbers",
+  "start": 37.56,
+  "end": 38.08
+ },
+ {
+  "word": "Both",
+  "start": 38.08,
+  "end": 38.47
+ },
+ {
+  "word": "can",
+  "start": 38.47,
+  "end": 38.61
+ },
+ {
+  "word": "be",
+  "start": 38.61,
+  "end": 38.72
+ },
+ {
+  "word": "true",
+  "start": 38.72,
+  "end": 39.21
+ },
+ {
+  "word": "but",
+  "start": 39.21,
+  "end": 39.35
+ },
+ {
+  "word": "only",
+  "start": 39.35,
+  "end": 39.52
+ },
+ {
+  "word": "one",
+  "start": 39.52,
+  "end": 39.76
+ },
+ {
+  "word": "of",
+  "start": 39.76,
+  "end": 39.84
+ },
+ {
+  "word": "them",
+  "start": 39.84,
+  "end": 39.99
+ },
+ {
+  "word": "explains",
+  "start": 39.99,
+  "end": 40.51
+ },
+ {
+  "word": "why",
+  "start": 40.51,
+  "end": 40.64
+ },
+ {
+  "word": "the",
+  "start": 40.64,
+  "end": 40.72
+ },
+ {
+  "word": "money",
+  "start": 40.72,
+  "end": 40.96
+ },
+ {
+  "word": "vanished",
+  "start": 40.96,
+  "end": 41.53
+ },
+ {
+  "word": "Users",
+  "start": 41.73,
+  "end": 42.11
+ },
+ {
+  "word": "can",
+  "start": 42.11,
+  "end": 42.24
+ },
+ {
+  "word": "keep",
+  "start": 42.24,
+  "end": 42.46
+ },
+ {
+  "word": "building",
+  "start": 42.46,
+  "end": 42.86
+ },
+ {
+  "word": "only",
+  "start": 42.86,
+  "end": 43.19
+ },
+ {
+  "word": "until",
+  "start": 43.19,
+  "end": 43.45
+ },
+ {
+  "word": "December",
+  "start": 43.45,
+  "end": 43.83
+ },
+ {
+  "word": "fifth",
+  "start": 43.83,
+  "end": 44.34
+ },
+ {
+  "word": "After",
+  "start": 44.34,
+  "end": 44.61
+ },
+ {
+  "word": "that",
+  "start": 44.61,
+  "end": 44.92
+ },
+ {
+  "word": "building",
+  "start": 44.92,
+  "end": 45.51
+ },
+ {
+  "word": "switches",
+  "start": 45.51,
+  "end": 45.95
+ },
+ {
+  "word": "off",
+  "start": 45.95,
+  "end": 46.24
+ },
+ {
+  "word": "and",
+  "start": 46.24,
+  "end": 46.44
+ },
+ {
+  "word": "all",
+  "start": 46.44,
+  "end": 46.68
+ },
+ {
+  "word": "accounts",
+  "start": 46.68,
+  "end": 47.09
+ },
+ {
+  "word": "and",
+  "start": 47.09,
+  "end": 47.18
+ },
+ {
+  "word": "hosted",
+  "start": 47.18,
+  "end": 47.56
+ },
+ {
+  "word": "sites",
+  "start": 47.56,
+  "end": 47.9
+ },
+ {
+  "word": "go",
+  "start": 47.9,
+  "end": 48.06
+ },
+ {
+  "word": "dark",
+  "start": 48.06,
+  "end": 48.48
+ },
+ {
+  "word": "on",
+  "start": 48.48,
+  "end": 48.63
+ },
+ {
+  "word": "January",
+  "start": 48.63,
+  "end": 49.1
+ },
+ {
+  "word": "first",
+  "start": 49.1,
+  "end": 49.58
+ },
+ {
+  "word": "Save",
+  "start": 49.79,
+  "end": 50.06
+ },
+ {
+  "word": "your",
+  "start": 50.06,
+  "end": 50.15
+ },
+ {
+  "word": "work",
+  "start": 50.15,
+  "end": 50.45
+ },
+ {
+  "word": "before",
+  "start": 50.45,
+  "end": 50.73
+ },
+ {
+  "word": "December",
+  "start": 50.73,
+  "end": 51.1
+ },
+ {
+  "word": "fifth",
+  "start": 51.1,
+  "end": 51.6
+ },
+ {
+  "word": "This",
+  "start": 51.6,
+  "end": 51.76
+ },
+ {
+  "word": "is",
+  "start": 51.76,
+  "end": 51.86
+ },
+ {
+  "word": "not",
+  "start": 51.86,
+  "end": 52.07
+ },
+ {
+  "word": "financial",
+  "start": 52.07,
+  "end": 52.57
+ },
+ {
+  "word": "advice",
+  "start": 52.57,
+  "end": 53.09
+ },
+ {
+  "word": "The",
+  "start": 53.09,
+  "end": 53.32
+ },
+ {
+  "word": "Market",
+  "start": 53.32,
+  "end": 53.67
+ },
+ {
+  "word": "Wire",
+  "start": 53.67,
+  "end": 54.09
+ }
+]
