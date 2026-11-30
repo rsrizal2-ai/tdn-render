@@ -206,7 +206,7 @@ const S4 = ({ t, f }: Ctx) => {
     <Person p={[3.4, 0, -3.8]} h={3.85} look={lawyer} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.4, nerv: 0.25 }} />
     <Glow p={[0, 9, -10]} r={6} color="#ff4a3c" o={0.12} />
     {aK > 0.02 && t < 35.0 ? <group position={[0, 13.4, -11]} scale={[aK, aK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#2a0f14" frame="#e5233a" lines={[{ t: "HE ADMITTED", s: 80, c: "#ff9a8a" }, { t: "EVERYTHING", s: 88, c: "#f5f7fa" }]} /></group> : null}
-    {nK > 0.02 && t < 37.5 ? <group position={[0, 9.8, -10.2]} scale={[nK, nK, 1]}><Stamp p={[0, 0, 0]} w={12.4} text="NOT ABOUT INNOCENCE" color="#2fd46a" /></group> : null}
+    {nK > 0.02 && t < 37.5 ? <group position={[0, 9.8, -9.8]} scale={[nK, nK, 1]}><Stamp p={[0, 0, 0]} w={12.4} text="NOT ABOUT INNOCENCE" color="#2fd46a" /></group> : null}
     {lK > 0.02 ? <group position={[0, 8.0, -9.6]} scale={[lK, lK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#101828" frame="#c9a227" lines={[{ t: "HIS LAST ARGUMENT:", s: 62, c: "#ffd36a" }, { t: "THE TALIBAN DEFENCE", s: 60, c: "#f5f7fa" }]} /></group> : null}
   </>);
 };
