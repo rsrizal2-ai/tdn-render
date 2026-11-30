@@ -71,7 +71,7 @@ export const Root: React.FC = () => <>
   <Composition id="TdnV24" component={TdnV24} width={720} height={1280} fps={30} durationInFrames={1779} />
   <Composition id="TdnV22" component={TdnV22} width={720} height={1280} fps={30} durationInFrames={1888} />
   <Composition id="TdnV25" component={TdnV25} width={720} height={1280} fps={30} durationInFrames={1898} />
-  <Composition id="TdnV29" component=TdnV29 width={720} height={1280} fps={30} durationInFrames={1837} />
+  <Composition id="TdnV29" component={TdnV29} width={720} height={1280} fps={30} durationInFrames={1837} />
   <Composition id="FbV01" component={FbV01} width={720} height={1280} fps={30} durationInFrames={1296} />
   <Composition id="FbV02" component={FbV02} width={720} height={1280} fps={30} durationInFrames={1416} />
   <Composition id="FbV03" component={FbV03} width={720} height={1280} fps={30} durationInFrames={1223} />
