@@ -90,18 +90,18 @@ const MapBoard: React.FC<{ p: V3 }> = ({ p }) => (
   <CanvasPlane p={p} s={[13.0, 6.4]} px={[1024, 503]} frame="#38b6d9" draw={(c, W, H) => {
     c.fillStyle = "#0e1630"; c.fillRect(0, 0, W, H);
     /* sea on the left, land on the right, wavy coastline */
-    c.fillStyle = "#1d3a52"; c.beginPath(); c.moveTo(0, 0); c.lineTo(300, 0);
+    c.fillStyle = "#26506e"; c.beginPath(); c.moveTo(0, 0); c.lineTo(300, 0);
     c.quadraticCurveTo(360, 150, 300, 260); c.quadraticCurveTo(250, 380, 320, H);
     c.lineTo(0, H); c.closePath(); c.fill();
-    c.fillStyle = "#2a2f45"; c.beginPath(); c.moveTo(300, 0);
+    c.fillStyle = "#3a4060"; c.beginPath(); c.moveTo(300, 0);
     c.quadraticCurveTo(360, 150, 300, 260); c.quadraticCurveTo(250, 380, 320, H);
     c.lineTo(W, H); c.lineTo(W, 0); c.closePath(); c.fill();
     c.strokeStyle = "#8ae8ff"; c.lineWidth = 4; c.beginPath(); c.moveTo(300, 0);
     c.quadraticCurveTo(360, 150, 300, 260); c.quadraticCurveTo(250, 380, 320, H); c.stroke();
     /* the Gaza zone: red dashed rectangle on the coast */
-    c.strokeStyle = "#e5233a"; c.lineWidth = 5; c.setLineDash([16, 12]);
+    c.strokeStyle = "#ff5a4c"; c.lineWidth = 8; c.setLineDash([16, 12]);
     c.strokeRect(330, 120, 300, 220); c.setLineDash([]);
-    c.fillStyle = "#ff9a8a"; c.font = "900 64px Inter, Arial"; c.textAlign = "center"; c.textBaseline = "middle";
+    c.fillStyle = "#ffffff"; c.font = "900 78px Inter, Arial"; c.textAlign = "center"; c.textBaseline = "middle";
     c.fillText("GAZA", 480, 230);
     /* ISF arrow pointing into the zone from the right */
     c.strokeStyle = "#38b6d9"; c.lineWidth = 10; c.beginPath(); c.moveTo(920, 230); c.lineTo(660, 230); c.stroke();
@@ -111,7 +111,7 @@ const MapBoard: React.FC<{ p: V3 }> = ({ p }) => (
     c.fillStyle = "#c9a227";
     for (const [x, y] of [[700, 380], [800, 400], [900, 380]]) { c.beginPath(); c.arc(x, y, 14, 0, 7); c.fill(); }
     c.fillStyle = "#ffd36a"; c.font = "900 44px Inter, Arial"; c.fillText("POLICE POSTS", 800, 450);
-    c.fillStyle = "#8ae8ff"; c.textAlign = "left"; c.font = "900 44px Inter, Arial"; c.fillText("MEDITERRANEAN", 30, 460);
+    c.fillStyle = "#8ae8ff"; c.textAlign = "left"; c.font = "900 36px Inter, Arial"; c.fillText("MEDITERRANEAN", 24, 60);
   }} />
 );
 const Street: React.FC<{ a?: string; b?: string }> = ({ a = "#2b3852", b = "#31405e" }) => (
@@ -146,8 +146,8 @@ const S1 = ({ t, f }: Ctx) => {
     <Person p={[5.6, 0, -4.2]} h={3.7} look={resident} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.5, nerv: 0.3 }} />
     <Glow p={[0, 9, -10]} r={6} color="#ffd36a" o={0.18} />
     <Sign p={[0, 17.4, -12]} s={[8.4, 0.95]} text="GAZA" bg="#101828" fg="#ffd36a" size={96} frame="#c9a227" />
-    {bK > 0.02 && t < 2.2 ? <group position={[0, 11.8, -11]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#0d2f47" frame="#38b6d9" lines={[{ t: "20,000 FOREIGN", s: 84, c: "#8ae8ff" }, { t: "TROOPS", s: 96, c: "#f5f7fa" }]} /></group> : null}
-    {mK > 0.02 && t < 4.3 ? <group position={[0, 11.8, -11]} scale={[mK, mK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#2a0f14" frame="#e5233a" lines={[{ t: "ONE MISSION:", s: 72, c: "#ff9a8a" }, { t: "TAKE HAMAS'S GUNS", s: 64, c: "#f5f7fa" }]} /></group> : null}
+    {bK > 0.02 && t < 2.2 ? <group position={[0, 11.0, -11]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#0d2f47" frame="#38b6d9" lines={[{ t: "20,000 FOREIGN", s: 84, c: "#8ae8ff" }, { t: "TROOPS", s: 96, c: "#f5f7fa" }]} /></group> : null}
+    {mK > 0.02 && t < 4.3 ? <group position={[0, 11.0, -11]} scale={[mK, mK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#2a0f14" frame="#e5233a" lines={[{ t: "ONE MISSION:", s: 72, c: "#ff9a8a" }, { t: "TAKE HAMAS'S GUNS", s: 64, c: "#f5f7fa" }]} /></group> : null}
     {yK > 0.02 && t < 7.0 ? <group position={[0, 10.0, -10]} scale={[yK, yK, 1]}><Sign p={[0, 0, 0]} s={[12.2, 0.95]} text="AFTER A YEAR OF BLOCKING" bg="#101828" fg="#ffd36a" size={76} frame="#c9a227" /></group> : null}
     {sK > 0.02 ? <group position={[0, 6.6, -9.6]} scale={[sK, sK, 1]}><Stamp p={[0, 0, 0]} w={10.8} text="ISRAEL SAID YES" color="#2fd46a" /></group> : null}
   </>);
@@ -178,7 +178,7 @@ const S2 = ({ t, f }: Ctx) => {
     <Plant p={[9.2, 0, -3.6]} />
     <Sign p={[0, 17.4, -12]} s={[10.4, 0.95]} text="SUNDAY — SECURITY CABINET" bg="#101828" fg="#8ae8ff" size={76} frame="#38b6d9" />
     {aK > 0.02 && t < 14.3 ? <group position={[0, 13.4, -11]} scale={[aK, aK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#0d2f1a" frame="#2fd46a" lines={[{ t: "APPROVED:", s: 76, c: "#8affc1" }, { t: "INITIAL PILOT", s: 76, c: "#f5f7fa" }]} /></group> : null}
-    {iK > 0.02 && t < 19.0 ? <group position={[0, 9.8, -10.2]} scale={[iK, iK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#101828" frame="#38b6d9" lines={[{ t: "THE INTERNATIONAL", s: 60, c: "#8ae8ff" }, { t: "STABILIZATION FORCE", s: 60, c: "#f5f7fa" }]} /></group> : null}
+    {iK > 0.02 && t < 19.0 ? <group position={[0, 9.8, -9.8]} scale={[iK, iK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#101828" frame="#38b6d9" lines={[{ t: "THE INTERNATIONAL", s: 60, c: "#8ae8ff" }, { t: "STABILIZATION FORCE", s: 60, c: "#f5f7fa" }]} /></group> : null}
     {dK > 0.02 ? <group position={[0, 6.4, -9.6]} scale={[dK, dK, 1]}><Stamp p={[0, 0, 0]} w={11.4} text="DISARM HAMAS" /></group> : null}
   </>);
 };
@@ -199,7 +199,7 @@ const S3 = ({ t, f }: Ctx) => {
     <Floor kind="tile" a="#16233a" b="#121c30" unit={2.6} w={60} d={52} />
     <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#1d2c49" line={0} />
     {/* the general at the map board, flanked by two soldiers */}
-    <MapBoard p={[0, 8.6, -10.2]} />
+    <MapBoard p={[0, 8.6, -9.0]} />
     <Person p={[0, 0, -4.2]} h={4.1} look={official} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.9, armR: [0.9, 0.4], lookX: 0.4 }} />
     <Person p={[-5.2, 0, -4.6]} h={3.85} look={soldierA} f={f} pose={{ mood: "deadpan", arms: "down", lookX: 0.5 }} />
     <Person p={[5.2, 0, -4.6]} h={3.85} look={soldierB} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.5 }} />
@@ -207,7 +207,7 @@ const S3 = ({ t, f }: Ctx) => {
     <Plant p={[-9.2, 0, -3.6]} />
     {jK > 0.02 && t < 25.6 ? <group position={[0, 13.4, -11]} scale={[jK, jK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#101828" frame="#c9a227" lines={[{ t: "LED BY MAJ. GEN.", s: 64, c: "#ffd36a" }, { t: "JASPER JEFFERS", s: 76, c: "#f5f7fa" }]} /></group> : null}
     {sK > 0.02 && t < 28.0 ? <group position={[0, 13.4, -11]} scale={[sK, sK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#0d2f47" frame="#38b6d9" lines={[{ t: "20,000 FOREIGN", s: 80, c: "#8ae8ff" }, { t: "SOLDIERS", s: 88, c: "#f5f7fa" }]} /></group> : null}
-    {pK > 0.02 && t < 30.0 ? <group position={[0, 9.8, -10.2]} scale={[pK, pK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#1d1608" frame="#c9a227" lines={[{ t: "PLUS 12,000", s: 72, c: "#ffd36a" }, { t: "PALESTINIAN POLICE", s: 64, c: "#f5f7fa" }]} /></group> : null}
+    {pK > 0.02 && t < 30.0 ? <group position={[0, 9.8, -9.8]} scale={[pK, pK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#1d1608" frame="#c9a227" lines={[{ t: "PLUS 12,000", s: 72, c: "#ffd36a" }, { t: "PALESTINIAN POLICE", s: 64, c: "#f5f7fa" }]} /></group> : null}
     {nK > 0.02 ? <group position={[0, 6.4, -9.6]} scale={[nK, nK, 1]}><Sign p={[0, 0, 0]} s={[12.4, 0.95]} text="NO US TROOPS IN GAZA" bg="#2a0f14" fg="#ff9a8a" size={80} frame="#e5233a" /></group> : null}
   </>);
 };
@@ -234,7 +234,7 @@ const S4 = ({ t, f }: Ctx) => {
     <Barrier p={[-6.6, 0, -2.6]} />
     <Sign p={[0, 16.2, -12]} s={[9.6, 0.95]} text="SOURCES SAY" bg="#101828" fg="#8ae8ff" size={92} frame="#38b6d9" />
     {jK > 0.02 && t < 37.5 ? <group position={[0, 13.4, -11]} scale={[jK, jK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#0d2f47" frame="#38b6d9" lines={[{ t: "FIRST ENTRY:", s: 72, c: "#8ae8ff" }, { t: "JANUARY", s: 96, c: "#f5f7fa" }]} /></group> : null}
-    {cK > 0.02 ? <group position={[0, 9.6, -10.2]} scale={[cK, cK, 1]}><Board p={[0, 0, 0]} w={10.0} bg="#101828" frame="#c9a227" lines={[{ t: "MOROCCO · UGANDA", s: 64, c: "#ffd36a" }, { t: "BURUNDI · KOSOVO · ALBANIA", s: 52, c: "#f5f7fa" }]} /></group> : null}
+    {cK > 0.02 ? <group position={[0, 9.6, -9.8]} scale={[cK, cK, 1]}><Board p={[0, 0, 0]} w={10.0} bg="#101828" frame="#c9a227" lines={[{ t: "MOROCCO · UGANDA", s: 64, c: "#ffd36a" }, { t: "BURUNDI · KOSOVO · ALBANIA", s: 52, c: "#f5f7fa" }]} /></group> : null}
     {eK > 0.02 ? <group position={[0, 6.2, -9.6]} scale={[eK, eK, 1]}><Sign p={[0, 0, 0]} s={[12.2, 0.95]} text="EXPECTED TO CONTRIBUTE" bg="#0d2f1a" fg="#8affc1" size={76} frame="#2fd46a" /></group> : null}
   </>);
 };
@@ -263,10 +263,10 @@ const S5 = ({ t, f }: Ctx) => {
     <Person p={[4.6, 0, -3.6]} h={3.7} look={resident} f={f} pose={{ mood: "worry", arms: "head", armK: 0.7, lookX: -0.4, nerv: 0.35 }} />
     <Plant p={[8.6, 0, -3.2]} />
     {hK > 0.02 && t < 47.5 ? <group position={[0, 13.4, -11]} scale={[hK, hK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#101828" frame="#c9a227" lines={[{ t: "HAMAS: DON'T FORGET", s: 64, c: "#ffd36a" }, { t: "THE REST", s: 76, c: "#f5f7fa" }]} /></group> : null}
-    {oK > 0.02 && t < 50.8 ? <group position={[0, 10.2, -10.2]} scale={[oK, oK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#0d2f47" frame="#38b6d9" lines={[{ t: "CEASEFIRE · AID", s: 68, c: "#8ae8ff" }, { t: "LIFT THE BLOCKADE", s: 68, c: "#f5f7fa" }]} /></group> : null}
+    {oK > 0.02 && t < 50.8 ? <group position={[0, 10.2, -9.8]} scale={[oK, oK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#0d2f47" frame="#38b6d9" lines={[{ t: "CEASEFIRE · AID", s: 68, c: "#8ae8ff" }, { t: "LIFT THE BLOCKADE", s: 68, c: "#f5f7fa" }]} /></group> : null}
     {cK > 0.02 && t < 53.0 ? <group position={[0, 7.0, -9.8]} scale={[cK, cK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#1d1608" frame="#c9a227" lines={[{ t: "TECHNOCRATIC COMMITTEE", s: 60, c: "#ffd36a" }, { t: "TO RUN GAZA", s: 68, c: "#f5f7fa" }]} /></group> : null}
     {sK > 0.02 && t < 55.0 ? <group position={[0, 13.4, -11]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[12.2, 0.95]} text="CEASEFIRE SINCE OCTOBER" bg="#0d2f1a" fg="#8affc1" size={76} frame="#2fd46a" /></group> : null}
-    {aK > 0.02 ? <group position={[0, 9.8, -10.2]} scale={[aK, aK, 1]}><Stamp p={[0, 0, 0]} w={11.6} text="ATTACKS CONTINUE" /></group> : null}
+    {aK > 0.02 ? <group position={[0, 9.8, -9.8]} scale={[aK, aK, 1]}><Stamp p={[0, 0, 0]} w={11.6} text="ATTACKS CONTINUE" /></group> : null}
   </>);
 };
 
@@ -294,9 +294,9 @@ const S6 = ({ t, f }: Ctx) => {
     <Person p={[-1.8, 0, -2.8]} h={3.85} look={peacekeeper} f={f} pose={{ mood: "deadpan", arms: "down", lookX: 0.4 }} />
     <Person p={[2.2, 0, -3.2]} h={3.8} look={resident} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.4, nerv: 0.3 }} />
     {cK > 0.02 && t < 59.0 ? <group position={[0, 13.4, -11]} scale={[cK, cK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#101828" frame="#c9a227" lines={[{ t: "THE CONDITION", s: 80, c: "#ffd36a" }, { t: "THAT CHANGES EVERYTHING", s: 52, c: "#f5f7fa" }]} /></group> : null}
-    {nK > 0.02 && t < 62.2 ? <group position={[0, 10.0, -10.2]} scale={[nK, nK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#2a0f14" frame="#e5233a" lines={[{ t: "NO REBUILD", s: 84, c: "#ff9a8a" }, { t: "UNTIL DISARMED", s: 76, c: "#f5f7fa" }]} /></group> : null}
+    {nK > 0.02 && t < 62.2 ? <group position={[0, 10.0, -9.8]} scale={[nK, nK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#2a0f14" frame="#e5233a" lines={[{ t: "NO REBUILD", s: 84, c: "#ff9a8a" }, { t: "UNTIL DISARMED", s: 76, c: "#f5f7fa" }]} /></group> : null}
     {wK > 0.02 && t < 65.6 ? <group position={[0, 6.8, -9.8]} scale={[wK, wK, 1]}><Sign p={[0, 0, 0]} s={[12.4, 0.95]} text="APPROVED BECAUSE: ONE JOB" bg="#0d2f47" fg="#8ae8ff" size={74} frame="#38b6d9" /></group> : null}
-    {dK > 0.02 ? <group position={[0, 10.2, -10.2]} scale={[dK, dK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#0d2f1a" frame="#2fd46a" lines={[{ t: "DISARM FIRST.", s: 80, c: "#8affc1" }, { t: "REBUILD LATER.", s: 80, c: "#f5f7fa" }]} /></group> : null}
+    {dK > 0.02 ? <group position={[0, 10.2, -9.8]} scale={[dK, dK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#0d2f1a" frame="#2fd46a" lines={[{ t: "DISARM FIRST.", s: 80, c: "#8affc1" }, { t: "REBUILD LATER.", s: 80, c: "#f5f7fa" }]} /></group> : null}
     {brandK > 0.02 ? <group position={[0, 4.4, -9.4]} scale={[brandK, brandK, 1]}><Sign p={[0, 0, 0]} s={[8.6, 0.95]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={100} frame="#7a4a8c" /></group> : null}
   </>);
 };
