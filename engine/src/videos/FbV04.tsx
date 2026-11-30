@@ -90,14 +90,20 @@ const Containers: React.FC<{ p: V3 }> = ({ p }) => (
     <Box p={[1.3, 2.7, 0]} s={[2.4, 1.8, 1.6]} color="#8a5a32" line={2} />
   </group>
 );
-/* an open container revealing stacked white packages */
+/* an open container with white packages visible: a row protruding at the
+   front face and a row peeking above the rim, lid tilted open behind */
 const OpenContainer: React.FC<{ p: V3 }> = ({ p }) => (
   <group position={p}>
     <Box p={[0, 1.0, 0]} s={[5.6, 2.0, 2.0]} color="#2f6fb2" line={2} />
-    <Box p={[0, 2.1, 0]} s={[5.6, 0.22, 2.0]} color="#1d4d7a" line={2} />
+    <Box p={[0, 2.5, -0.8]} s={[5.6, 0.22, 2.0]} color="#1d4d7a" line={2} rot={[-0.45, 0, 0]} />
     <Box p={[-2.9, 1.0, 0.4]} s={[0.22, 2.0, 1.6]} color="#1d4d7a" line={2} rot={[0, 0.5, 0]} />
-    {[[ -1.6, 0.7 ], [ -0.6, 0.7 ], [ 0.4, 0.7 ], [ 1.4, 0.7 ], [ -1.1, 1.35 ], [ -0.1, 1.35 ], [ 0.9, 1.35 ]].map(([x, y], i) => (
-      <Box key={i} p={[x, y, 0.5]} s={[0.85, 0.55, 0.9]} color="#f5f7fa" line={1} />
+    {/* front row: packages spilling out of the open face */}
+    {[[-2.2, 0.6], [-1.2, 0.6], [-0.2, 0.6], [0.8, 0.6], [1.8, 0.6], [-1.7, 1.25], [-0.7, 1.25], [0.3, 1.25], [1.3, 1.25]].map(([x, y], i) => (
+      <Box key={i} p={[x, y, 1.15]} s={[0.85, 0.55, 0.6]} color="#f5f7fa" line={1} />
+    ))}
+    {/* top row: packages peeking above the rim */}
+    {[[-1.8, 2.15], [-0.6, 2.15], [0.6, 2.15], [1.8, 2.15]].map(([x, y], i) => (
+      <Box key={`t${i}`} p={[x, y, 0]} s={[0.9, 0.55, 0.9]} color="#f5f7fa" line={1} />
     ))}
   </group>
 );
