@@ -1,0 +1,687 @@
+[
+ {
+  "word": "One",
+  "start": 0.0,
+  "end": 0.22
+ },
+ {
+  "word": "dollar",
+  "start": 0.22,
+  "end": 0.56
+ },
+ {
+  "word": "now",
+  "start": 0.56,
+  "end": 0.79
+ },
+ {
+  "word": "costs",
+  "start": 0.79,
+  "end": 1.31
+ },
+ {
+  "word": "three",
+  "start": 1.31,
+  "end": 1.58
+ },
+ {
+  "word": "million",
+  "start": 1.58,
+  "end": 1.99
+ },
+ {
+  "word": "rials",
+  "start": 1.99,
+  "end": 2.44
+ },
+ {
+  "word": "in",
+  "start": 2.44,
+  "end": 2.51
+ },
+ {
+  "word": "Iran",
+  "start": 2.51,
+  "end": 3.03
+ },
+ {
+  "word": "And",
+  "start": 3.12,
+  "end": 3.25
+ },
+ {
+  "word": "in",
+  "start": 3.25,
+  "end": 3.32
+ },
+ {
+  "word": "the",
+  "start": 3.32,
+  "end": 3.38
+ },
+ {
+  "word": "Strait",
+  "start": 3.38,
+  "end": 3.66
+ },
+ {
+  "word": "of",
+  "start": 3.66,
+  "end": 3.75
+ },
+ {
+  "word": "Hormuz",
+  "start": 3.75,
+  "end": 4.44
+ },
+ {
+  "word": "a",
+  "start": 4.44,
+  "end": 4.5
+ },
+ {
+  "word": "sea",
+  "start": 4.5,
+  "end": 4.76
+ },
+ {
+  "word": "drone",
+  "start": 4.76,
+  "end": 5.07
+ },
+ {
+  "word": "was",
+  "start": 5.07,
+  "end": 5.22
+ },
+ {
+  "word": "about",
+  "start": 5.22,
+  "end": 5.44
+ },
+ {
+  "word": "to",
+  "start": 5.44,
+  "end": 5.52
+ },
+ {
+  "word": "lay",
+  "start": 5.52,
+  "end": 5.73
+ },
+ {
+  "word": "mines",
+  "start": 5.73,
+  "end": 6.28
+ },
+ {
+  "word": "Here",
+  "start": 6.45,
+  "end": 6.62
+ },
+ {
+  "word": "is",
+  "start": 6.62,
+  "end": 6.72
+ },
+ {
+  "word": "how",
+  "start": 6.72,
+  "end": 6.84
+ },
+ {
+  "word": "close",
+  "start": 6.84,
+  "end": 7.19
+ },
+ {
+  "word": "the",
+  "start": 7.19,
+  "end": 7.25
+ },
+ {
+  "word": "world",
+  "start": 7.25,
+  "end": 7.57
+ },
+ {
+  "word": "came",
+  "start": 7.57,
+  "end": 7.86
+ },
+ {
+  "word": "to",
+  "start": 7.86,
+  "end": 8.0
+ },
+ {
+  "word": "another",
+  "start": 8.0,
+  "end": 8.34
+ },
+ {
+  "word": "oil",
+  "start": 8.34,
+  "end": 8.6
+ },
+ {
+  "word": "shock",
+  "start": 8.6,
+  "end": 9.23
+ },
+ {
+  "word": "On",
+  "start": 9.23,
+  "end": 9.37
+ },
+ {
+  "word": "Sunday",
+  "start": 9.37,
+  "end": 9.93
+ },
+ {
+  "word": "American",
+  "start": 9.93,
+  "end": 10.34
+ },
+ {
+  "word": "forces",
+  "start": 10.34,
+  "end": 10.78
+ },
+ {
+  "word": "watched",
+  "start": 10.78,
+  "end": 11.13
+ },
+ {
+  "word": "Iran's",
+  "start": 11.13,
+  "end": 11.59
+ },
+ {
+  "word": "Revolutionary",
+  "start": 11.59,
+  "end": 12.25
+ },
+ {
+  "word": "Guard",
+  "start": 12.25,
+  "end": 12.66
+ },
+ {
+  "word": "launch",
+  "start": 12.66,
+  "end": 13.02
+ },
+ {
+  "word": "an",
+  "start": 13.02,
+  "end": 13.1
+ },
+ {
+  "word": "unmanned",
+  "start": 13.1,
+  "end": 13.59
+ },
+ {
+  "word": "boat",
+  "start": 13.59,
+  "end": 13.94
+ },
+ {
+  "word": "into",
+  "start": 13.94,
+  "end": 14.12
+ },
+ {
+  "word": "the",
+  "start": 14.12,
+  "end": 14.21
+ },
+ {
+  "word": "strait",
+  "start": 14.21,
+  "end": 14.87
+ },
+ {
+  "word": "A",
+  "start": 14.87,
+  "end": 14.93
+ },
+ {
+  "word": "US",
+  "start": 14.93,
+  "end": 15.24
+ },
+ {
+  "word": "military",
+  "start": 15.24,
+  "end": 15.72
+ },
+ {
+  "word": "aircraft",
+  "start": 15.72,
+  "end": 16.24
+ },
+ {
+  "word": "fired",
+  "start": 16.24,
+  "end": 16.53
+ },
+ {
+  "word": "one",
+  "start": 16.53,
+  "end": 16.81
+ },
+ {
+  "word": "precision",
+  "start": 16.81,
+  "end": 17.27
+ },
+ {
+  "word": "munition",
+  "start": 17.27,
+  "end": 17.78
+ },
+ {
+  "word": "and",
+  "start": 17.78,
+  "end": 17.95
+ },
+ {
+  "word": "destroyed",
+  "start": 17.95,
+  "end": 18.38
+ },
+ {
+  "word": "it",
+  "start": 18.38,
+  "end": 18.49
+ },
+ {
+  "word": "before",
+  "start": 18.49,
+  "end": 18.76
+ },
+ {
+  "word": "a",
+  "start": 18.76,
+  "end": 18.79
+ },
+ {
+  "word": "single",
+  "start": 18.79,
+  "end": 19.14
+ },
+ {
+  "word": "mine",
+  "start": 19.14,
+  "end": 19.5
+ },
+ {
+  "word": "touched",
+  "start": 19.5,
+  "end": 19.8
+ },
+ {
+  "word": "the",
+  "start": 19.8,
+  "end": 19.86
+ },
+ {
+  "word": "water",
+  "start": 19.86,
+  "end": 20.3
+ },
+ {
+  "word": "The",
+  "start": 20.51,
+  "end": 20.57
+ },
+ {
+  "word": "strait",
+  "start": 20.57,
+  "end": 20.9
+ },
+ {
+  "word": "carries",
+  "start": 20.9,
+  "end": 21.2
+ },
+ {
+  "word": "a",
+  "start": 21.2,
+  "end": 21.24
+ },
+ {
+  "word": "fifth",
+  "start": 21.24,
+  "end": 21.64
+ },
+ {
+  "word": "of",
+  "start": 21.64,
+  "end": 21.72
+ },
+ {
+  "word": "the",
+  "start": 21.72,
+  "end": 21.79
+ },
+ {
+  "word": "world's",
+  "start": 21.79,
+  "end": 22.17
+ },
+ {
+  "word": "oil",
+  "start": 22.17,
+  "end": 22.62
+ },
+ {
+  "word": "In",
+  "start": 22.76,
+  "end": 22.87
+ },
+ {
+  "word": "August",
+  "start": 22.87,
+  "end": 23.47
+ },
+ {
+  "word": "US",
+  "start": 23.47,
+  "end": 23.79
+ },
+ {
+  "word": "forces",
+  "start": 23.79,
+  "end": 24.22
+ },
+ {
+  "word": "hit",
+  "start": 24.22,
+  "end": 24.41
+ },
+ {
+  "word": "two",
+  "start": 24.41,
+  "end": 24.63
+ },
+ {
+  "word": "launchers",
+  "start": 24.63,
+  "end": 25.14
+ },
+ {
+  "word": "on",
+  "start": 25.14,
+  "end": 25.23
+ },
+ {
+  "word": "Larak",
+  "start": 25.23,
+  "end": 25.66
+ },
+ {
+  "word": "Island",
+  "start": 25.66,
+  "end": 26.28
+ },
+ {
+  "word": "loaded",
+  "start": 26.28,
+  "end": 26.56
+ },
+ {
+  "word": "with",
+  "start": 26.56,
+  "end": 26.71
+ },
+ {
+  "word": "rockets",
+  "start": 26.71,
+  "end": 27.18
+ },
+ {
+  "word": "carrying",
+  "start": 27.18,
+  "end": 27.55
+ },
+ {
+  "word": "sea",
+  "start": 27.55,
+  "end": 27.79
+ },
+ {
+  "word": "mines",
+  "start": 27.79,
+  "end": 28.26
+ },
+ {
+  "word": "Washington",
+  "start": 28.46,
+  "end": 28.93
+ },
+ {
+  "word": "had",
+  "start": 28.93,
+  "end": 29.04
+ },
+ {
+  "word": "warned",
+  "start": 29.04,
+  "end": 29.65
+ },
+ {
+  "word": "zero",
+  "start": 29.65,
+  "end": 29.99
+ },
+ {
+  "word": "tolerance",
+  "start": 29.99,
+  "end": 30.54
+ },
+ {
+  "word": "for",
+  "start": 30.54,
+  "end": 30.66
+ },
+ {
+  "word": "new",
+  "start": 30.66,
+  "end": 30.85
+ },
+ {
+  "word": "mines",
+  "start": 30.85,
+  "end": 31.36
+ },
+ {
+  "word": "Now",
+  "start": 31.57,
+  "end": 31.87
+ },
+ {
+  "word": "Iran's",
+  "start": 31.87,
+  "end": 32.29
+ },
+ {
+  "word": "currency",
+  "start": 32.29,
+  "end": 32.75
+ },
+ {
+  "word": "has",
+  "start": 32.75,
+  "end": 32.9
+ },
+ {
+  "word": "collapsed",
+  "start": 32.9,
+  "end": 33.4
+ },
+ {
+  "word": "to",
+  "start": 33.4,
+  "end": 33.51
+ },
+ {
+  "word": "a",
+  "start": 33.51,
+  "end": 33.54
+ },
+ {
+  "word": "record",
+  "start": 33.54,
+  "end": 33.93
+ },
+ {
+  "word": "low",
+  "start": 33.93,
+  "end": 34.34
+ },
+ {
+  "word": "its",
+  "start": 34.43,
+  "end": 34.61
+ },
+ {
+  "word": "oil",
+  "start": 34.61,
+  "end": 34.88
+ },
+ {
+  "word": "exports",
+  "start": 34.88,
+  "end": 35.34
+ },
+ {
+  "word": "are",
+  "start": 35.34,
+  "end": 35.39
+ },
+ {
+  "word": "blocked",
+  "start": 35.39,
+  "end": 36.03
+ },
+ {
+  "word": "and",
+  "start": 36.03,
+  "end": 36.14
+ },
+ {
+  "word": "its",
+  "start": 36.14,
+  "end": 36.26
+ },
+ {
+  "word": "Revolutionary",
+  "start": 36.26,
+  "end": 36.95
+ },
+ {
+  "word": "Guard",
+  "start": 36.95,
+  "end": 37.3
+ },
+ {
+  "word": "vows",
+  "start": 37.3,
+  "end": 37.73
+ },
+ {
+  "word": "to",
+  "start": 37.73,
+  "end": 37.81
+ },
+ {
+  "word": "break",
+  "start": 37.81,
+  "end": 38.15
+ },
+ {
+  "word": "the",
+  "start": 38.15,
+  "end": 38.21
+ },
+ {
+  "word": "blockade",
+  "start": 38.21,
+  "end": 38.84
+ },
+ {
+  "word": "The",
+  "start": 39.03,
+  "end": 39.09
+ },
+ {
+  "word": "mines",
+  "start": 39.09,
+  "end": 39.46
+ },
+ {
+  "word": "never",
+  "start": 39.46,
+  "end": 39.68
+ },
+ {
+  "word": "went",
+  "start": 39.68,
+  "end": 39.88
+ },
+ {
+  "word": "in",
+  "start": 39.88,
+  "end": 40.18
+ },
+ {
+  "word": "What",
+  "start": 40.32,
+  "end": 40.44
+ },
+ {
+  "word": "does",
+  "start": 40.44,
+  "end": 40.59
+ },
+ {
+  "word": "Iran",
+  "start": 40.59,
+  "end": 40.97
+ },
+ {
+  "word": "try",
+  "start": 40.97,
+  "end": 41.21
+ },
+ {
+  "word": "next",
+  "start": 41.21,
+  "end": 41.7
+ },
+ {
+  "word": "The",
+  "start": 41.7,
+  "end": 41.92
+ },
+ {
+  "word": "Daily",
+  "start": 41.92,
+  "end": 42.32
+ },
+ {
+  "word": "Toon",
+  "start": 42.32,
+  "end": 42.65
+ },
+ {
+  "word": "News",
+  "start": 42.65,
+  "end": 43.12
+ }
+]
