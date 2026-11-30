@@ -215,7 +215,7 @@ const S1 = ({ t }: Ctx) => {
     <Floor kind="tile" a="#131c2e" b="#0f1624" unit={2.4} w={60} d={56} />
     <Box p={[0, 6.2, -12.5]} s={[30, 12.4, 0.4]} color="#16233a" line={0} />
     {/* the rocket, falling nose-down as the valuation collapses */}
-    <group position={[3.9, 9.2 - fall, -10.8]} rotation={[0, 0, 0.5]}>
+    <group position={[6.0, 8.8 - fall, -10.5]} rotation={[0, 0, 0.5]}>
       <RocketDraw p={[0, 0, 0]} w={4.6} rot={0} />
     </group>
     <Glow p={[3.9, 7.0, -10.2]} r={4.0} color="#ff5a3c" o={0.25} />
@@ -382,14 +382,6 @@ export const MarketWireV12: React.FC = () => {
       <Scene start={CUTS[4]} end={CUTS[5]} bg="#241a12" trans="ghost">{(c) => <S5 {...c} />}</Scene>
       <Scene start={CUTS[5]} end={CUTS[6]} bg="#0a1120" trans="whip">{(c) => <S6 {...c} />}</Scene>
       <Grade t={t} shaft={false} tint={t < 3.91 ? "rgba(255,150,60,.06)" : t < 11.55 ? "rgba(120,190,255,.06)" : t < 20.79 ? "rgba(255,80,60,.07)" : t < 33.27 ? "rgba(150,90,255,.06)" : t < 41.73 ? "rgba(255,200,110,.06)" : "rgba(255,200,110,.06)"} />
-      {/* S1 chip: data basis */}
-      {t > 0.4 && t < 2.3 ? (
-        <div style={{ position: "absolute", left: 0, right: 0, top: 260, textAlign: "center" }}>
-          <span style={{ display: "inline-block", background: "rgba(10,16,30,.88)", color: "#ffd36a", fontFamily: "Inter, Arial", fontWeight: 900, fontSize: 38, padding: "16px 30px", borderRadius: 18 }}>
-            29 NOV 2026 · TECHCRUNCH
-          </span>
-        </div>
-      ) : null}
       <Captions />
     </AbsoluteFill>
   );
