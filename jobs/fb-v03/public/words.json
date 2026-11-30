@@ -1,0 +1,667 @@
+[
+ {
+  "word": "Seven",
+  "start": 0.0,
+  "end": 0.33
+ },
+ {
+  "word": "point",
+  "start": 0.33,
+  "end": 0.62
+ },
+ {
+  "word": "four",
+  "start": 0.62,
+  "end": 1.06
+ },
+ {
+  "word": "A",
+  "start": 1.06,
+  "end": 1.14
+ },
+ {
+  "word": "monster",
+  "start": 1.14,
+  "end": 1.65
+ },
+ {
+  "word": "earthquake",
+  "start": 1.65,
+  "end": 2.05
+ },
+ {
+  "word": "just",
+  "start": 2.05,
+  "end": 2.29
+ },
+ {
+  "word": "shook",
+  "start": 2.29,
+  "end": 2.52
+ },
+ {
+  "word": "Alaska",
+  "start": 2.52,
+  "end": 3.1
+ },
+ {
+  "word": "and",
+  "start": 3.1,
+  "end": 3.26
+ },
+ {
+  "word": "for",
+  "start": 3.26,
+  "end": 3.35
+ },
+ {
+  "word": "two",
+  "start": 3.35,
+  "end": 3.59
+ },
+ {
+  "word": "terrifying",
+  "start": 3.59,
+  "end": 4.15
+ },
+ {
+  "word": "hours",
+  "start": 4.15,
+  "end": 4.61
+ },
+ {
+  "word": "the",
+  "start": 4.61,
+  "end": 4.85
+ },
+ {
+  "word": "ocean",
+  "start": 4.85,
+  "end": 5.15
+ },
+ {
+  "word": "itself",
+  "start": 5.15,
+  "end": 5.62
+ },
+ {
+  "word": "was",
+  "start": 5.62,
+  "end": 5.77
+ },
+ {
+  "word": "the",
+  "start": 5.77,
+  "end": 5.83
+ },
+ {
+  "word": "threat",
+  "start": 5.83,
+  "end": 6.47
+ },
+ {
+  "word": "Sunday",
+  "start": 6.47,
+  "end": 6.77
+ },
+ {
+  "word": "night",
+  "start": 6.77,
+  "end": 7.23
+ },
+ {
+  "word": "the",
+  "start": 7.23,
+  "end": 7.31
+ },
+ {
+  "word": "ground",
+  "start": 7.31,
+  "end": 7.67
+ },
+ {
+  "word": "ripped",
+  "start": 7.67,
+  "end": 7.97
+ },
+ {
+  "word": "open",
+  "start": 7.97,
+  "end": 8.22
+ },
+ {
+  "word": "nearly",
+  "start": 8.22,
+  "end": 8.53
+ },
+ {
+  "word": "two",
+  "start": 8.53,
+  "end": 8.8
+ },
+ {
+  "word": "hundred",
+  "start": 8.8,
+  "end": 9.06
+ },
+ {
+  "word": "miles",
+  "start": 9.06,
+  "end": 9.46
+ },
+ {
+  "word": "off",
+  "start": 9.46,
+  "end": 9.6
+ },
+ {
+  "word": "Attu",
+  "start": 9.6,
+  "end": 9.98
+ },
+ {
+  "word": "Station",
+  "start": 9.98,
+  "end": 10.63
+ },
+ {
+  "word": "deep",
+  "start": 10.63,
+  "end": 10.85
+ },
+ {
+  "word": "in",
+  "start": 10.85,
+  "end": 10.91
+ },
+ {
+  "word": "the",
+  "start": 10.91,
+  "end": 10.97
+ },
+ {
+  "word": "remote",
+  "start": 10.97,
+  "end": 11.35
+ },
+ {
+  "word": "Aleutian",
+  "start": 11.35,
+  "end": 11.74
+ },
+ {
+  "word": "Islands",
+  "start": 11.74,
+  "end": 12.23
+ },
+ {
+  "word": "Within",
+  "start": 12.4,
+  "end": 12.63
+ },
+ {
+  "word": "minutes",
+  "start": 12.63,
+  "end": 13.18
+ },
+ {
+  "word": "a",
+  "start": 13.18,
+  "end": 13.25
+ },
+ {
+  "word": "magnitude",
+  "start": 13.25,
+  "end": 13.81
+ },
+ {
+  "word": "six",
+  "start": 13.81,
+  "end": 14.17
+ },
+ {
+  "word": "aftershock",
+  "start": 14.17,
+  "end": 14.8
+ },
+ {
+  "word": "hit",
+  "start": 14.8,
+  "end": 15.25
+ },
+ {
+  "word": "Then",
+  "start": 15.25,
+  "end": 15.39
+ },
+ {
+  "word": "the",
+  "start": 15.39,
+  "end": 15.45
+ },
+ {
+  "word": "warning",
+  "start": 15.45,
+  "end": 15.8
+ },
+ {
+  "word": "came",
+  "start": 15.8,
+  "end": 16.14
+ },
+ {
+  "word": "a",
+  "start": 16.26,
+  "end": 16.32
+ },
+ {
+  "word": "tsunami",
+  "start": 16.32,
+  "end": 16.83
+ },
+ {
+  "word": "could",
+  "start": 16.83,
+  "end": 16.98
+ },
+ {
+  "word": "be",
+  "start": 16.98,
+  "end": 17.1
+ },
+ {
+  "word": "on",
+  "start": 17.1,
+  "end": 17.22
+ },
+ {
+  "word": "its",
+  "start": 17.22,
+  "end": 17.35
+ },
+ {
+  "word": "way",
+  "start": 17.35,
+  "end": 17.72
+ },
+ {
+  "word": "Sirens",
+  "start": 17.92,
+  "end": 18.32
+ },
+ {
+  "word": "wailed",
+  "start": 18.32,
+  "end": 18.69
+ },
+ {
+  "word": "as",
+  "start": 18.69,
+  "end": 18.82
+ },
+ {
+  "word": "far",
+  "start": 18.82,
+  "end": 19.06
+ },
+ {
+  "word": "away",
+  "start": 19.06,
+  "end": 19.24
+ },
+ {
+  "word": "as",
+  "start": 19.24,
+  "end": 19.36
+ },
+ {
+  "word": "Washington",
+  "start": 19.36,
+  "end": 19.88
+ },
+ {
+  "word": "State",
+  "start": 19.88,
+  "end": 20.41
+ },
+ {
+  "word": "sending",
+  "start": 20.41,
+  "end": 20.69
+ },
+ {
+  "word": "families",
+  "start": 20.69,
+  "end": 21.16
+ },
+ {
+  "word": "running",
+  "start": 21.16,
+  "end": 21.46
+ },
+ {
+  "word": "for",
+  "start": 21.46,
+  "end": 21.59
+ },
+ {
+  "word": "higher",
+  "start": 21.59,
+  "end": 21.85
+ },
+ {
+  "word": "ground",
+  "start": 21.85,
+  "end": 22.34
+ },
+ {
+  "word": "But",
+  "start": 22.52,
+  "end": 22.63
+ },
+ {
+  "word": "here",
+  "start": 22.63,
+  "end": 22.78
+ },
+ {
+  "word": "is",
+  "start": 22.78,
+  "end": 22.87
+ },
+ {
+  "word": "the",
+  "start": 22.87,
+  "end": 22.94
+ },
+ {
+  "word": "twist",
+  "start": 22.94,
+  "end": 23.46
+ },
+ {
+  "word": "the",
+  "start": 23.46,
+  "end": 23.61
+ },
+ {
+  "word": "wave",
+  "start": 23.61,
+  "end": 23.92
+ },
+ {
+  "word": "never",
+  "start": 23.92,
+  "end": 24.14
+ },
+ {
+  "word": "came",
+  "start": 24.14,
+  "end": 24.55
+ },
+ {
+  "word": "The",
+  "start": 24.69,
+  "end": 24.75
+ },
+ {
+  "word": "warning",
+  "start": 24.75,
+  "end": 25.07
+ },
+ {
+  "word": "was",
+  "start": 25.07,
+  "end": 25.21
+ },
+ {
+  "word": "downgraded",
+  "start": 25.21,
+  "end": 25.91
+ },
+ {
+  "word": "then",
+  "start": 25.91,
+  "end": 26.11
+ },
+ {
+  "word": "cancelled",
+  "start": 26.11,
+  "end": 26.65
+ },
+ {
+  "word": "in",
+  "start": 26.65,
+  "end": 26.76
+ },
+ {
+  "word": "under",
+  "start": 26.76,
+  "end": 26.94
+ },
+ {
+  "word": "two",
+  "start": 26.94,
+  "end": 27.22
+ },
+ {
+  "word": "hours",
+  "start": 27.22,
+  "end": 27.64
+ },
+ {
+  "word": "No",
+  "start": 27.84,
+  "end": 28.01
+ },
+ {
+  "word": "tsunami",
+  "start": 28.01,
+  "end": 28.54
+ },
+ {
+  "word": "No",
+  "start": 28.73,
+  "end": 28.93
+ },
+ {
+  "word": "injuries",
+  "start": 28.93,
+  "end": 29.47
+ },
+ {
+  "word": "No",
+  "start": 29.64,
+  "end": 29.82
+ },
+ {
+  "word": "damage",
+  "start": 29.82,
+  "end": 30.19
+ },
+ {
+  "word": "reported",
+  "start": 30.19,
+  "end": 30.73
+ },
+ {
+  "word": "And",
+  "start": 30.89,
+  "end": 31.01
+ },
+ {
+  "word": "scientists",
+  "start": 31.01,
+  "end": 31.51
+ },
+ {
+  "word": "say",
+  "start": 31.51,
+  "end": 31.7
+ },
+ {
+  "word": "this",
+  "start": 31.7,
+  "end": 31.86
+ },
+ {
+  "word": "quake",
+  "start": 31.86,
+  "end": 32.15
+ },
+ {
+  "word": "had",
+  "start": 32.15,
+  "end": 32.28
+ },
+ {
+  "word": "nothing",
+  "start": 32.28,
+  "end": 32.63
+ },
+ {
+  "word": "to",
+  "start": 32.63,
+  "end": 32.72
+ },
+ {
+  "word": "do",
+  "start": 32.72,
+  "end": 32.92
+ },
+ {
+  "word": "with",
+  "start": 32.92,
+  "end": 33.03
+ },
+ {
+  "word": "the",
+  "start": 33.03,
+  "end": 33.09
+ },
+ {
+  "word": "one",
+  "start": 33.09,
+  "end": 33.31
+ },
+ {
+  "word": "that",
+  "start": 33.31,
+  "end": 33.43
+ },
+ {
+  "word": "shook",
+  "start": 33.43,
+  "end": 33.68
+ },
+ {
+  "word": "Los",
+  "start": 33.68,
+  "end": 33.93
+ },
+ {
+  "word": "Angeles",
+  "start": 33.93,
+  "end": 34.35
+ },
+ {
+  "word": "the",
+  "start": 34.35,
+  "end": 34.43
+ },
+ {
+  "word": "day",
+  "start": 34.43,
+  "end": 34.59
+ },
+ {
+  "word": "before",
+  "start": 34.59,
+  "end": 35.11
+ },
+ {
+  "word": "Two",
+  "start": 35.27,
+  "end": 35.44
+ },
+ {
+  "word": "monsters",
+  "start": 35.44,
+  "end": 36.08
+ },
+ {
+  "word": "one",
+  "start": 36.17,
+  "end": 36.36
+ },
+ {
+  "word": "weekend",
+  "start": 36.36,
+  "end": 37.0
+ },
+ {
+  "word": "zero",
+  "start": 37.0,
+  "end": 37.31
+ },
+ {
+  "word": "connection",
+  "start": 37.31,
+  "end": 37.87
+ },
+ {
+  "word": "Would",
+  "start": 38.07,
+  "end": 38.19
+ },
+ {
+  "word": "you",
+  "start": 38.19,
+  "end": 38.27
+ },
+ {
+  "word": "have",
+  "start": 38.27,
+  "end": 38.41
+ },
+ {
+  "word": "run",
+  "start": 38.41,
+  "end": 38.59
+ },
+ {
+  "word": "for",
+  "start": 38.59,
+  "end": 38.72
+ },
+ {
+  "word": "high",
+  "start": 38.72,
+  "end": 38.91
+ },
+ {
+  "word": "ground",
+  "start": 38.91,
+  "end": 39.49
+ },
+ {
+  "word": "The",
+  "start": 39.49,
+  "end": 39.57
+ },
+ {
+  "word": "Daily",
+  "start": 39.57,
+  "end": 39.94
+ },
+ {
+  "word": "Toon",
+  "start": 39.94,
+  "end": 40.23
+ },
+ {
+  "word": "News",
+  "start": 40.23,
+  "end": 40.69
+ }
+]
