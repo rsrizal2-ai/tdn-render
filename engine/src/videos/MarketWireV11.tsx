@@ -201,8 +201,8 @@ const S1 = ({ t }: Ctx) => {
     </group>
     <Glow p={[4.4, 3.0, -4.6]} r={3.4} color="#c9a227" o={0.22} />
     <Sign p={[0, 17.2, -12]} s={[11.8, 0.95]} text="THE MARKET WIRE — NOVEMBER" bg="#101828" fg="#ffd36a" size={88} frame="#c9a227" />
-    {bK > 0.02 && t < 1.3 ? <group position={[-0.9, 11.6, -9.8]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.6} bg="#0d2f1a" frame="#2fd46a" lines={[{ t: "OIL IS UP TODAY", s: 84, c: "#8affc1" }]} /></group> : null}
-    {dK > 0.02 && t < 3.0 ? <group position={[-0.9, 11.6, -9.8]} scale={[dK, dK, 1]}><Board p={[0, 0, 0]} w={12.6} bg="#2a0f14" frame="#e5233a" lines={[{ t: "DOWN 18%", s: 96, c: "#ff9a8a" }, { t: "THIS MONTH", s: 76, c: "#f5f7fa" }]} /></group> : null}
+    {bK > 0.02 && t < 1.3 ? <group position={[-0.9, 10.5, -9.8]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.6} bg="#0d2f1a" frame="#2fd46a" lines={[{ t: "OIL IS UP TODAY", s: 84, c: "#8affc1" }]} /></group> : null}
+    {dK > 0.02 && t < 3.0 ? <group position={[-0.9, 10.5, -9.8]} scale={[dK, dK, 1]}><Board p={[0, 0, 0]} w={12.6} bg="#2a0f14" frame="#e5233a" lines={[{ t: "DOWN 18%", s: 96, c: "#ff9a8a" }, { t: "THIS MONTH", s: 76, c: "#f5f7fa" }]} /></group> : null}
     {oK > 0.02 ? <group position={[0, 7.4, -9.8]} scale={[oK, oK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#101828" frame="#c9a227" lines={[{ t: "OPEC+ COULDN'T", s: 72, c: "#ffd36a" }, { t: "DECIDE", s: 96, c: "#f5f7fa" }]} /></group> : null}
     <Bull p={[-4.55, 0, -3.6]} t={t} pose="point" />
     <Plant p={[6.6, 0, -4.5]} />
@@ -249,7 +249,7 @@ const S3 = ({ t }: Ctx) => {
     {cK > 0.02 && t < 24.5 ? <group position={[0, 7.2, -9.8]} scale={[cK, cK, 1]}><OilCliff p={[0, 0, 0]} w={13.2} /></group> : null}
     {bK > 0.02 ? <group position={[-4.75, 13.2, -9.8]} scale={[bK, bK, 1]}><Tile p={[0, 0, 0]} label="BRENT · NOV" value="-18%" pct="-18%" up={false} /></group> : null}
     {wK > 0.02 ? <group position={[4.55, 13.2, -9.8]} scale={[wK, wK, 1]}><Tile p={[0, 0, 0]} label="WTI · NOV" value="-19%" pct="-19%" up={false} /></group> : null}
-    {lK > 0.02 ? <group position={[0, 3.6, -9.4]} scale={[lK, lK, 1]}><Sign p={[0, 0, 0]} s={[12.4, 0.95]} text="FIRST MONTHLY LOSS SINCE JUNE" bg="#2a0f14" fg="#ff9a8a" size={72} frame="#e5233a" /></group> : null}
+    {lK > 0.02 ? <group position={[0, 3.6, -9.4]} scale={[lK, lK, 1]}><Sign p={[0, 0, 0]} s={[12.4, 0.95]} text="FIRST MONTHLY LOSS SINCE JUNE" bg="#2a0f14" fg="#ff9a8a" size={96} frame="#e5233a" /></group> : null}
     <Glow p={[0, 9, -11]} r={7} color="#ff4a3c" o={0.13} />
     <Bull p={[-4.6, 0, -3.4]} t={t} pose="down" s={0.8} />
   </>);
@@ -281,7 +281,7 @@ const S4 = ({ t }: Ctx) => {
     {rK > 0.02 && t < 32.0 ? <group position={[0, 13.2, -9.8]} scale={[rK, rK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#0d2f1a" frame="#2fd46a" lines={[{ t: "PRICES ROSE", s: 76, c: "#8affc1" }, { t: "THE DAY THEY PUNTED", s: 56, c: "#f5f7fa" }]} /></group> : null}
     {nK > 0.02 && t < 34.0 ? <group position={[0, 9.8, -9.8]} scale={[nK, nK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#101828" frame="#c9a227" lines={[{ t: "NO DECISION", s: 80, c: "#ffd36a" }, { t: "IS ITSELF THE NEWS", s: 60, c: "#f5f7fa" }]} /></group> : null}
     {iK > 0.02 && t < 38.0 ? <group position={[0, 13.2, -9.8]} scale={[iK, iK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#1d1608" frame="#c9a227" lines={[{ t: "IRAQ WANTS MORE:", s: 64, c: "#ffd36a" }, { t: "5.9M BARRELS A DAY", s: 64, c: "#f5f7fa" }]} /></group> : null}
-    {uK > 0.02 ? <group position={[0, 9.8, -9.8]} scale={[uK, uK, 1]}><Sign p={[0, 0, 0]} s={[12.4, 0.95]} text="2027 POLICY: UNCLEAR" bg="#2a0f14" fg="#ff9a8a" size={80} frame="#e5233a" /></group> : null}
+    {uK > 0.02 ? <group position={[0, 9.8, -9.8]} scale={[uK, uK, 1]}><Sign p={[0, 0, 0]} s={[12.4, 0.95]} text="2027 POLICY: UNCLEAR" bg="#2a0f14" fg="#ff9a8a" size={100} frame="#e5233a" /></group> : null}
     <Bull p={[4.45, 0, -3.4]} t={t} pose="shrug" s={0.78} />
   </>);
 };
