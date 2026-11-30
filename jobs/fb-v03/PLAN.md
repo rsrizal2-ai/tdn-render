@@ -38,3 +38,13 @@ Composition: FbV03, 1223 frames. CUTS = [0, 6.47, 12.4, 17.92, 22.52, 30.89, 40.
 Title: "Seven Point Four, No Wave"
 Kit: ~/workspace/the-daily-toon-news/fb-03-video/
 Production only — the 23:00 session releases (parent).
+
+Stills QA: 6 rounds (46447961567, 46449055210, 46449682211, 46450257288,
+46450835316, 46460412979) — all defects fixed and verified.
+Final render: run 46461046825 SUCCESS (2nd attempt; render step ~55 min) —
+1080x1920, 30 fps, 1223 frames, 40.81 s, 13.4 MB, -15.7 LUFS / -4.7 dBTP,
+ffprobe-verified; hook/mid/closing frames checked. 1st attempt run
+46451362984 also succeeded but was superseded by the QA round 6 map fix
+(closing frame stacked question board + brand sign over the map).
+Minor deviation: S1 scientist half-hidden behind the desk (accepted, same
+class as FB #2's judge note).
