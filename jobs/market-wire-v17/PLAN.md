@@ -66,4 +66,4 @@ Production only — the MARKET WIRE 04:00 session releases (Sai Fu profile).
   "BELOW $60K / AGAIN." fully visible. STILLS QA PASSED (3 rounds).
   Known minor defect: the S1 chip (0.4-2.3 s) crosses the bull host's head at the
   left edge for ~2 s.
-- Final render: run <id> — <result>
+- Final render: run 46935128314 — SUCCESS. MP4 1080x1920, 30 fps, 55.30 s, -15.66 LUFS / -4.34 dBTP. Hook + NFA frame grabs verified.
