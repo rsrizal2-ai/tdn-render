@@ -1,1 +1,28 @@
-{"composition": "MarketWireV17", "durationInFrames": 1657, "fps": 30, "height": 1280, "job": "market-wire-v17", "output": "market-wire-17-bitcoin-lost-its-crown.mp4", "render": {"concurrency": 3, "gl": "swangle", "scale": 1.5}, "stills": {"frames": [15, 200, 380, 620, 1000, 1140, 1350, 1640], "scale": 0.4}, "video": "The Market Wire #17 — Bitcoin Lost Its Crown (BTC below $60K, Berkshire passes Bitcoin)", "width": 720}
+{
+ "composition": "MarketWireV17",
+ "durationInFrames": 1657,
+ "fps": 30,
+ "height": 1280,
+ "job": "market-wire-v17",
+ "output": "market-wire-17-bitcoin-lost-its-crown.mp4",
+ "render": {
+  "concurrency": 3,
+  "gl": "swangle",
+  "scale": 1.5
+ },
+ "stills": {
+  "frames": [
+   45,
+   200,
+   380,
+   620,
+   1000,
+   1140,
+   1350,
+   1640
+  ],
+  "scale": 0.4
+ },
+ "video": "The Market Wire #17 \u2014 Bitcoin Lost Its Crown (BTC below $60K, Berkshire passes Bitcoin)",
+ "width": 720
+}

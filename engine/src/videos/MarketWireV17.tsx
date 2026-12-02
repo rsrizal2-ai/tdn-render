@@ -227,11 +227,11 @@ const S3 = ({ t }: Ctx) => {
     {/* two jobs bars: forecast 80K vs actual 76K */}
     <CanvasPlane p={[0, 7.6, -10.6]} s={[10.0, 5.2]} px={[768, 400]} frame="#c9a227" draw={(c, W, H) => {
       c.fillStyle = "#0d1524"; c.fillRect(0, 0, W, H);
-      c.fillStyle = "#5a7292"; c.fillRect(90, 120, 250, 120);
+      c.fillStyle = "#5a7292"; c.fillRect(90, 100, 250, 90);
       c.fillStyle = "#f5f7fa"; c.font = "900 52px Inter, Arial"; c.textAlign = "left"; c.textBaseline = "middle";
-      c.fillText("FORECAST", 90, 90); c.fillText("80,000", 360, 180);
-      c.fillStyle = "#e5233a"; c.fillRect(90, 260, 237, 120);
-      c.fillStyle = "#ff9a8a"; c.fillText("ACTUAL", 90, 320); c.fillText("76,000", 347, 320);
+      c.fillText("FORECAST", 90, 70); c.fillText("80,000", 360, 145);
+      c.fillStyle = "#e5233a"; c.fillRect(90, 230, 237, 90);
+      c.fillStyle = "#ff9a8a"; c.fillText("ACTUAL", 90, 275); c.fillText("76,000", 347, 275);
       c.fillStyle = "#ffd36a"; c.font = "900 44px Inter, Arial"; c.textAlign = "center"; c.fillText("ADP · NOVEMBER JOBS", W / 2, H - 28);
     }} />
     {bK > 0.02 && t < 14.2 ? <group position={[0, 13.6, -11]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#101828" frame="#c9a227" lines={[{ t: "ADP: 76,000 JOBS", s: 68, c: "#ffd36a" }]} /></group> : null}
