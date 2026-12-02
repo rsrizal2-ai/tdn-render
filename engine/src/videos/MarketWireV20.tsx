@@ -306,7 +306,7 @@ export const MarketWireV20: React.FC = () => {
       <Grade t={t} shaft={false} tint={t < 11.43 ? "rgba(255,200,110,.06)" : t < 21.59 ? "rgba(120,190,255,.06)" : t < 29.57 ? "rgba(255,200,110,.06)" : t < 39.11 ? "rgba(255,80,60,.07)" : t < 46.36 ? "rgba(120,190,255,.06)" : "rgba(255,200,110,.06)"} />
       {/* S1 chip: data basis */}
       {t > 0.4 && t < 2.3 ? (
-        <div style={{ position: "absolute", left: 0, right: 0, top: 70, textAlign: "center" }}>
+        <div style={{ position: "absolute", left: 0, right: 0, top: 180, textAlign: "center" }}>
           <span style={{ display: "inline-block", background: "rgba(10,16,30,.88)", color: "#ffd36a", fontFamily: "Inter, Arial", fontWeight: 900, fontSize: 38, padding: "16px 30px", borderRadius: 18 }}>
             1 DEC 2026 · BLACKROCK 2027 OUTLOOK
           </span>
