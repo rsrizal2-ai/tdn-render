@@ -1,0 +1,11 @@
+[
+ {"t": 0.25, "sfx": "impact", "db": 0.0},
+ {"t": 3.69, "sfx": "impact", "db": 0.0},
+ {"t": 5.17, "sfx": "whoosh", "db": 0.0},
+ {"t": 11.94, "sfx": "whoosh", "db": 0.0},
+ {"t": 19.31, "sfx": "ding", "db": -1.0},
+ {"t": 24.06, "sfx": "impact", "db": 0.0},
+ {"t": 29.48, "sfx": "whoosh", "db": 0.0},
+ {"t": 34.63, "sfx": "ding", "db": -1.0},
+ {"t": 38.73, "sfx": "whoosh", "db": 0.0}
+]

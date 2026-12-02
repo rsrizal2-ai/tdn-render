@@ -1,0 +1,687 @@
+[
+ {
+  "word": "Ninety-three",
+  "start": 0.08,
+  "end": 0.74
+ },
+ {
+  "word": "years",
+  "start": 0.74,
+  "end": 1.28
+ },
+ {
+  "word": "A",
+  "start": 1.28,
+  "end": 1.33
+ },
+ {
+  "word": "hundred",
+  "start": 1.33,
+  "end": 1.81
+ },
+ {
+  "word": "and",
+  "start": 1.81,
+  "end": 1.91
+ },
+ {
+  "word": "sixty",
+  "start": 1.91,
+  "end": 2.24
+ },
+ {
+  "word": "films",
+  "start": 2.24,
+  "end": 2.66
+ },
+ {
+  "word": "Two",
+  "start": 2.66,
+  "end": 3.03
+ },
+ {
+  "word": "Oscars",
+  "start": 3.03,
+  "end": 3.55
+ },
+ {
+  "word": "Michael",
+  "start": 3.69,
+  "end": 3.99
+ },
+ {
+  "word": "Caine",
+  "start": 3.99,
+  "end": 4.43
+ },
+ {
+  "word": "is",
+  "start": 4.43,
+  "end": 4.59
+ },
+ {
+  "word": "gone",
+  "start": 4.59,
+  "end": 4.99
+ },
+ {
+  "word": "His",
+  "start": 5.17,
+  "end": 5.3
+ },
+ {
+  "word": "family",
+  "start": 5.3,
+  "end": 5.58
+ },
+ {
+  "word": "said",
+  "start": 5.58,
+  "end": 5.78
+ },
+ {
+  "word": "he",
+  "start": 5.78,
+  "end": 5.89
+ },
+ {
+  "word": "died",
+  "start": 5.89,
+  "end": 6.17
+ },
+ {
+  "word": "peacefully",
+  "start": 6.17,
+  "end": 6.75
+ },
+ {
+  "word": "on",
+  "start": 6.75,
+  "end": 6.9
+ },
+ {
+  "word": "Tuesday",
+  "start": 6.9,
+  "end": 7.28
+ },
+ {
+  "word": "morning",
+  "start": 7.28,
+  "end": 7.64
+ },
+ {
+  "word": "at",
+  "start": 7.64,
+  "end": 7.88
+ },
+ {
+  "word": "home",
+  "start": 7.88,
+  "end": 8.1
+ },
+ {
+  "word": "in",
+  "start": 8.1,
+  "end": 8.2
+ },
+ {
+  "word": "London",
+  "start": 8.2,
+  "end": 8.6
+ },
+ {
+  "word": "surrounded",
+  "start": 8.73,
+  "end": 9.07
+ },
+ {
+  "word": "by",
+  "start": 9.07,
+  "end": 9.19
+ },
+ {
+  "word": "his",
+  "start": 9.19,
+  "end": 9.32
+ },
+ {
+  "word": "wife",
+  "start": 9.32,
+  "end": 9.54
+ },
+ {
+  "word": "Shakira",
+  "start": 9.54,
+  "end": 10.09
+ },
+ {
+  "word": "his",
+  "start": 10.09,
+  "end": 10.33
+ },
+ {
+  "word": "children",
+  "start": 10.33,
+  "end": 10.78
+ },
+ {
+  "word": "and",
+  "start": 10.78,
+  "end": 11.09
+ },
+ {
+  "word": "his",
+  "start": 11.09,
+  "end": 11.21
+ },
+ {
+  "word": "grandchildren",
+  "start": 11.21,
+  "end": 11.8
+ },
+ {
+  "word": "Born",
+  "start": 11.94,
+  "end": 12.33
+ },
+ {
+  "word": "Maurice",
+  "start": 12.33,
+  "end": 12.86
+ },
+ {
+  "word": "Joseph",
+  "start": 12.86,
+  "end": 13.27
+ },
+ {
+  "word": "Micklewhite",
+  "start": 13.27,
+  "end": 13.99
+ },
+ {
+  "word": "in",
+  "start": 13.99,
+  "end": 14.07
+ },
+ {
+  "word": "nineteen",
+  "start": 14.07,
+  "end": 14.53
+ },
+ {
+  "word": "thirty-three",
+  "start": 14.53,
+  "end": 15.22
+ },
+ {
+  "word": "a",
+  "start": 15.22,
+  "end": 15.33
+ },
+ {
+  "word": "fish",
+  "start": 15.33,
+  "end": 15.63
+ },
+ {
+  "word": "porter's",
+  "start": 15.63,
+  "end": 15.99
+ },
+ {
+  "word": "son",
+  "start": 15.99,
+  "end": 16.29
+ },
+ {
+  "word": "from",
+  "start": 16.29,
+  "end": 16.45
+ },
+ {
+  "word": "South",
+  "start": 16.45,
+  "end": 16.75
+ },
+ {
+  "word": "London",
+  "start": 16.75,
+  "end": 17.1
+ },
+ {
+  "word": "he",
+  "start": 17.27,
+  "end": 17.34
+ },
+ {
+  "word": "became",
+  "start": 17.34,
+  "end": 17.61
+ },
+ {
+  "word": "the",
+  "start": 17.61,
+  "end": 17.68
+ },
+ {
+  "word": "voice",
+  "start": 17.68,
+  "end": 18.18
+ },
+ {
+  "word": "of",
+  "start": 18.18,
+  "end": 18.32
+ },
+ {
+  "word": "a",
+  "start": 18.32,
+  "end": 18.38
+ },
+ {
+  "word": "generation",
+  "start": 18.38,
+  "end": 19.18
+ },
+ {
+  "word": "He",
+  "start": 19.31,
+  "end": 19.39
+ },
+ {
+  "word": "won",
+  "start": 19.39,
+  "end": 19.55
+ },
+ {
+  "word": "his",
+  "start": 19.55,
+  "end": 19.69
+ },
+ {
+  "word": "first",
+  "start": 19.69,
+  "end": 20.01
+ },
+ {
+  "word": "Oscar",
+  "start": 20.01,
+  "end": 20.44
+ },
+ {
+  "word": "for",
+  "start": 20.44,
+  "end": 20.8
+ },
+ {
+  "word": "Hannah",
+  "start": 20.8,
+  "end": 21.26
+ },
+ {
+  "word": "and",
+  "start": 21.26,
+  "end": 21.36
+ },
+ {
+  "word": "Her",
+  "start": 21.36,
+  "end": 21.46
+ },
+ {
+  "word": "Sisters",
+  "start": 21.46,
+  "end": 22.09
+ },
+ {
+  "word": "his",
+  "start": 22.09,
+  "end": 22.2
+ },
+ {
+  "word": "second",
+  "start": 22.2,
+  "end": 22.66
+ },
+ {
+  "word": "for",
+  "start": 22.66,
+  "end": 22.92
+ },
+ {
+  "word": "The",
+  "start": 22.92,
+  "end": 23.01
+ },
+ {
+  "word": "Cider",
+  "start": 23.01,
+  "end": 23.42
+ },
+ {
+  "word": "House",
+  "start": 23.42,
+  "end": 23.64
+ },
+ {
+  "word": "Rules",
+  "start": 23.64,
+  "end": 24.06
+ },
+ {
+  "word": "To",
+  "start": 24.06,
+  "end": 24.38
+ },
+ {
+  "word": "a",
+  "start": 24.38,
+  "end": 24.42
+ },
+ {
+  "word": "new",
+  "start": 24.42,
+  "end": 24.67
+ },
+ {
+  "word": "generation",
+  "start": 24.67,
+  "end": 25.29
+ },
+ {
+  "word": "he",
+  "start": 25.41,
+  "end": 25.48
+ },
+ {
+  "word": "was",
+  "start": 25.48,
+  "end": 25.65
+ },
+ {
+  "word": "Alfred",
+  "start": 25.65,
+  "end": 26.22
+ },
+ {
+  "word": "Batman's",
+  "start": 26.22,
+  "end": 26.64
+ },
+ {
+  "word": "butler",
+  "start": 26.64,
+  "end": 27.26
+ },
+ {
+  "word": "in",
+  "start": 27.26,
+  "end": 27.49
+ },
+ {
+  "word": "Christopher",
+  "start": 27.49,
+  "end": 27.85
+ },
+ {
+  "word": "Nolan's",
+  "start": 27.85,
+  "end": 28.16
+ },
+ {
+  "word": "Dark",
+  "start": 28.16,
+  "end": 28.56
+ },
+ {
+  "word": "Knight",
+  "start": 28.56,
+  "end": 28.83
+ },
+ {
+  "word": "trilogy",
+  "start": 28.83,
+  "end": 29.3
+ },
+ {
+  "word": "Knighted",
+  "start": 29.48,
+  "end": 29.89
+ },
+ {
+  "word": "by",
+  "start": 29.89,
+  "end": 30.09
+ },
+ {
+  "word": "Queen",
+  "start": 30.09,
+  "end": 30.36
+ },
+ {
+  "word": "Elizabeth",
+  "start": 30.36,
+  "end": 30.89
+ },
+ {
+  "word": "in",
+  "start": 30.89,
+  "end": 31.0
+ },
+ {
+  "word": "two",
+  "start": 31.0,
+  "end": 31.2
+ },
+ {
+  "word": "thousand",
+  "start": 31.2,
+  "end": 31.72
+ },
+ {
+  "word": "he",
+  "start": 31.72,
+  "end": 31.82
+ },
+ {
+  "word": "never",
+  "start": 31.82,
+  "end": 32.28
+ },
+ {
+  "word": "lost",
+  "start": 32.28,
+  "end": 32.62
+ },
+ {
+  "word": "the",
+  "start": 32.62,
+  "end": 32.69
+ },
+ {
+  "word": "Cockney",
+  "start": 32.69,
+  "end": 33.19
+ },
+ {
+  "word": "accent",
+  "start": 33.19,
+  "end": 33.62
+ },
+ {
+  "word": "that",
+  "start": 33.62,
+  "end": 33.73
+ },
+ {
+  "word": "made",
+  "start": 33.73,
+  "end": 33.9
+ },
+ {
+  "word": "him",
+  "start": 33.9,
+  "end": 33.99
+ },
+ {
+  "word": "a",
+  "start": 33.99,
+  "end": 34.02
+ },
+ {
+  "word": "star",
+  "start": 34.02,
+  "end": 34.49
+ },
+ {
+  "word": "He",
+  "start": 34.63,
+  "end": 34.72
+ },
+ {
+  "word": "retired",
+  "start": 34.72,
+  "end": 35.14
+ },
+ {
+  "word": "in",
+  "start": 35.14,
+  "end": 35.29
+ },
+ {
+  "word": "twenty",
+  "start": 35.29,
+  "end": 35.57
+ },
+ {
+  "word": "twenty-three",
+  "start": 35.57,
+  "end": 36.2
+ },
+ {
+  "word": "after",
+  "start": 36.32,
+  "end": 36.53
+ },
+ {
+  "word": "his",
+  "start": 36.53,
+  "end": 36.68
+ },
+ {
+  "word": "final",
+  "start": 36.68,
+  "end": 37.0
+ },
+ {
+  "word": "film",
+  "start": 37.0,
+  "end": 37.38
+ },
+ {
+  "word": "The",
+  "start": 37.38,
+  "end": 37.57
+ },
+ {
+  "word": "Great",
+  "start": 37.57,
+  "end": 37.99
+ },
+ {
+  "word": "Escaper",
+  "start": 37.99,
+  "end": 38.54
+ },
+ {
+  "word": "Ninety-three",
+  "start": 38.73,
+  "end": 39.4
+ },
+ {
+  "word": "years",
+  "start": 39.4,
+  "end": 39.86
+ },
+ {
+  "word": "a",
+  "start": 39.86,
+  "end": 39.92
+ },
+ {
+  "word": "hundred",
+  "start": 39.92,
+  "end": 40.36
+ },
+ {
+  "word": "and",
+  "start": 40.36,
+  "end": 40.47
+ },
+ {
+  "word": "sixty",
+  "start": 40.47,
+  "end": 40.77
+ },
+ {
+  "word": "films",
+  "start": 40.77,
+  "end": 41.3
+ },
+ {
+  "word": "and",
+  "start": 41.3,
+  "end": 41.42
+ },
+ {
+  "word": "a",
+  "start": 41.42,
+  "end": 41.45
+ },
+ {
+  "word": "voice",
+  "start": 41.45,
+  "end": 41.82
+ },
+ {
+  "word": "no",
+  "start": 41.82,
+  "end": 42.22
+ },
+ {
+  "word": "one",
+  "start": 42.22,
+  "end": 42.46
+ },
+ {
+  "word": "will",
+  "start": 42.46,
+  "end": 42.6
+ },
+ {
+  "word": "forget",
+  "start": 42.6,
+  "end": 43.18
+ },
+ {
+  "word": "The",
+  "start": 43.18,
+  "end": 43.27
+ },
+ {
+  "word": "Daily",
+  "start": 43.27,
+  "end": 43.72
+ },
+ {
+  "word": "Toon",
+  "start": 43.72,
+  "end": 44.13
+ },
+ {
+  "word": "News",
+  "start": 44.13,
+  "end": 44.61
+ }
+]

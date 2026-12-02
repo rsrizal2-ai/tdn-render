@@ -1,0 +1,28 @@
+{
+ "composition": "FbV10",
+ "durationInFrames": 1341,
+ "fps": 30,
+ "height": 1280,
+ "job": "fb-v10",
+ "output": "fb-10-caine-dies-93.mp4",
+ "render": {
+  "concurrency": 3,
+  "gl": "swangle",
+  "scale": 1.5
+ },
+ "stills": {
+  "frames": [
+   18,
+   220,
+   420,
+   640,
+   800,
+   960,
+   1120,
+   1290
+  ],
+  "scale": 0.4
+ },
+ "video": "FB REEL #10 — Michael Caine Dies at 93 (1 Dec 2026)",
+ "width": 720
+}
