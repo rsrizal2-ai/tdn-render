@@ -1,0 +1,997 @@
+[
+ {
+  "word": "Eight",
+  "start": 0.0,
+  "end": 0.2
+ },
+ {
+  "word": "hundred",
+  "start": 0.2,
+  "end": 0.47
+ },
+ {
+  "word": "and",
+  "start": 0.47,
+  "end": 0.56
+ },
+ {
+  "word": "fifty",
+  "start": 0.56,
+  "end": 0.92
+ },
+ {
+  "word": "seats",
+  "start": 0.92,
+  "end": 1.43
+ },
+ {
+  "word": "India's",
+  "start": 1.54,
+  "end": 1.88
+ },
+ {
+  "word": "parliament",
+  "start": 1.88,
+  "end": 2.38
+ },
+ {
+  "word": "just",
+  "start": 2.38,
+  "end": 2.75
+ },
+ {
+  "word": "voted",
+  "start": 2.75,
+  "end": 3.1
+ },
+ {
+  "word": "to",
+  "start": 3.1,
+  "end": 3.21
+ },
+ {
+  "word": "nearly",
+  "start": 3.21,
+  "end": 3.68
+ },
+ {
+  "word": "double",
+  "start": 3.68,
+  "end": 4.15
+ },
+ {
+  "word": "itself",
+  "start": 4.15,
+  "end": 4.6
+ },
+ {
+  "word": "On",
+  "start": 4.78,
+  "end": 4.93
+ },
+ {
+  "word": "Tuesday",
+  "start": 4.93,
+  "end": 5.41
+ },
+ {
+  "word": "the",
+  "start": 5.41,
+  "end": 5.62
+ },
+ {
+  "word": "Lok",
+  "start": 5.62,
+  "end": 5.93
+ },
+ {
+  "word": "Sabha",
+  "start": 5.93,
+  "end": 6.38
+ },
+ {
+  "word": "passed",
+  "start": 6.38,
+  "end": 6.75
+ },
+ {
+  "word": "the",
+  "start": 6.75,
+  "end": 6.82
+ },
+ {
+  "word": "Constitution's",
+  "start": 6.82,
+  "end": 7.62
+ },
+ {
+  "word": "hundred",
+  "start": 7.62,
+  "end": 8.08
+ },
+ {
+  "word": "and",
+  "start": 8.08,
+  "end": 8.18
+ },
+ {
+  "word": "thirty-second",
+  "start": 8.18,
+  "end": 8.88
+ },
+ {
+  "word": "amendment",
+  "start": 8.88,
+  "end": 9.4
+ },
+ {
+  "word": "by",
+  "start": 9.4,
+  "end": 9.67
+ },
+ {
+  "word": "three",
+  "start": 9.67,
+  "end": 9.95
+ },
+ {
+  "word": "hundred",
+  "start": 9.95,
+  "end": 10.2
+ },
+ {
+  "word": "and",
+  "start": 10.2,
+  "end": 10.3
+ },
+ {
+  "word": "sixty-three",
+  "start": 10.3,
+  "end": 10.84
+ },
+ {
+  "word": "votes",
+  "start": 10.84,
+  "end": 11.3
+ },
+ {
+  "word": "to",
+  "start": 11.3,
+  "end": 11.67
+ },
+ {
+  "word": "a",
+  "start": 11.67,
+  "end": 11.71
+ },
+ {
+  "word": "hundred",
+  "start": 11.71,
+  "end": 12.06
+ },
+ {
+  "word": "and",
+  "start": 12.06,
+  "end": 12.15
+ },
+ {
+  "word": "sixty-six",
+  "start": 12.15,
+  "end": 13.05
+ },
+ {
+  "word": "clearing",
+  "start": 13.05,
+  "end": 13.41
+ },
+ {
+  "word": "the",
+  "start": 13.41,
+  "end": 13.58
+ },
+ {
+  "word": "two-thirds",
+  "start": 13.58,
+  "end": 14.23
+ },
+ {
+  "word": "bar",
+  "start": 14.23,
+  "end": 14.55
+ },
+ {
+  "word": "it",
+  "start": 14.55,
+  "end": 14.64
+ },
+ {
+  "word": "needs",
+  "start": 14.64,
+  "end": 15.17
+ },
+ {
+  "word": "The",
+  "start": 15.17,
+  "end": 15.27
+ },
+ {
+  "word": "change",
+  "start": 15.27,
+  "end": 15.55
+ },
+ {
+  "word": "is",
+  "start": 15.55,
+  "end": 15.68
+ },
+ {
+  "word": "huge",
+  "start": 15.68,
+  "end": 16.26
+ },
+ {
+  "word": "The",
+  "start": 16.37,
+  "end": 16.57
+ },
+ {
+  "word": "lower",
+  "start": 16.57,
+  "end": 16.88
+ },
+ {
+  "word": "house",
+  "start": 16.88,
+  "end": 17.13
+ },
+ {
+  "word": "can",
+  "start": 17.13,
+  "end": 17.28
+ },
+ {
+  "word": "grow",
+  "start": 17.28,
+  "end": 17.53
+ },
+ {
+  "word": "from",
+  "start": 17.53,
+  "end": 17.84
+ },
+ {
+  "word": "five",
+  "start": 17.84,
+  "end": 18.19
+ },
+ {
+  "word": "hundred",
+  "start": 18.19,
+  "end": 18.46
+ },
+ {
+  "word": "and",
+  "start": 18.46,
+  "end": 18.55
+ },
+ {
+  "word": "forty-three",
+  "start": 18.55,
+  "end": 19.19
+ },
+ {
+  "word": "elected",
+  "start": 19.19,
+  "end": 19.57
+ },
+ {
+  "word": "members",
+  "start": 19.57,
+  "end": 20.11
+ },
+ {
+  "word": "to",
+  "start": 20.11,
+  "end": 20.24
+ },
+ {
+  "word": "a",
+  "start": 20.24,
+  "end": 20.29
+ },
+ {
+  "word": "maximum",
+  "start": 20.29,
+  "end": 20.98
+ },
+ {
+  "word": "of",
+  "start": 20.98,
+  "end": 21.09
+ },
+ {
+  "word": "eight",
+  "start": 21.24,
+  "end": 21.43
+ },
+ {
+  "word": "hundred",
+  "start": 21.43,
+  "end": 21.72
+ },
+ {
+  "word": "and",
+  "start": 21.72,
+  "end": 21.82
+ },
+ {
+  "word": "fifty",
+  "start": 21.82,
+  "end": 22.29
+ },
+ {
+  "word": "Every",
+  "start": 22.42,
+  "end": 22.71
+ },
+ {
+  "word": "state",
+  "start": 22.71,
+  "end": 23.07
+ },
+ {
+  "word": "gets",
+  "start": 23.07,
+  "end": 23.3
+ },
+ {
+  "word": "a",
+  "start": 23.3,
+  "end": 23.42
+ },
+ {
+  "word": "uniform",
+  "start": 23.42,
+  "end": 24.09
+ },
+ {
+  "word": "fifty",
+  "start": 24.09,
+  "end": 24.53
+ },
+ {
+  "word": "percent",
+  "start": 24.53,
+  "end": 24.92
+ },
+ {
+  "word": "more",
+  "start": 24.92,
+  "end": 25.14
+ },
+ {
+  "word": "seats",
+  "start": 25.14,
+  "end": 25.58
+ },
+ {
+  "word": "And",
+  "start": 25.58,
+  "end": 26.09
+ },
+ {
+  "word": "once",
+  "start": 26.09,
+  "end": 26.34
+ },
+ {
+  "word": "the",
+  "start": 26.34,
+  "end": 26.41
+ },
+ {
+  "word": "new",
+  "start": 26.41,
+  "end": 26.56
+ },
+ {
+  "word": "boundaries",
+  "start": 26.56,
+  "end": 27.02
+ },
+ {
+  "word": "are",
+  "start": 27.02,
+  "end": 27.09
+ },
+ {
+  "word": "drawn",
+  "start": 27.09,
+  "end": 27.62
+ },
+ {
+  "word": "a",
+  "start": 27.62,
+  "end": 27.69
+ },
+ {
+  "word": "third",
+  "start": 27.69,
+  "end": 28.18
+ },
+ {
+  "word": "of",
+  "start": 28.18,
+  "end": 28.28
+ },
+ {
+  "word": "the",
+  "start": 28.28,
+  "end": 28.35
+ },
+ {
+  "word": "seats",
+  "start": 28.35,
+  "end": 28.73
+ },
+ {
+  "word": "are",
+  "start": 28.73,
+  "end": 28.79
+ },
+ {
+  "word": "reserved",
+  "start": 28.79,
+  "end": 29.23
+ },
+ {
+  "word": "for",
+  "start": 29.23,
+  "end": 29.37
+ },
+ {
+  "word": "women",
+  "start": 29.37,
+  "end": 29.8
+ },
+ {
+  "word": "The",
+  "start": 29.96,
+  "end": 30.03
+ },
+ {
+  "word": "last",
+  "start": 30.03,
+  "end": 30.46
+ },
+ {
+  "word": "time",
+  "start": 30.46,
+  "end": 30.7
+ },
+ {
+  "word": "parliament",
+  "start": 30.7,
+  "end": 31.12
+ },
+ {
+  "word": "tried",
+  "start": 31.12,
+  "end": 31.39
+ },
+ {
+  "word": "this",
+  "start": 31.39,
+  "end": 31.67
+ },
+ {
+  "word": "in",
+  "start": 31.67,
+  "end": 31.83
+ },
+ {
+  "word": "April",
+  "start": 31.83,
+  "end": 32.43
+ },
+ {
+  "word": "it",
+  "start": 32.43,
+  "end": 32.58
+ },
+ {
+  "word": "failed",
+  "start": 32.58,
+  "end": 33.29
+ },
+ {
+  "word": "This",
+  "start": 33.29,
+  "end": 33.47
+ },
+ {
+  "word": "time",
+  "start": 33.47,
+  "end": 33.76
+ },
+ {
+  "word": "the",
+  "start": 33.76,
+  "end": 33.97
+ },
+ {
+  "word": "government",
+  "start": 33.97,
+  "end": 34.37
+ },
+ {
+  "word": "rewrote",
+  "start": 34.37,
+  "end": 34.89
+ },
+ {
+  "word": "the",
+  "start": 34.89,
+  "end": 34.96
+ },
+ {
+  "word": "deal",
+  "start": 34.96,
+  "end": 35.31
+ },
+ {
+  "word": "no",
+  "start": 35.47,
+  "end": 35.77
+ },
+ {
+  "word": "state",
+  "start": 35.77,
+  "end": 36.17
+ },
+ {
+  "word": "loses",
+  "start": 36.17,
+  "end": 36.57
+ },
+ {
+  "word": "its",
+  "start": 36.57,
+  "end": 36.71
+ },
+ {
+  "word": "share",
+  "start": 36.71,
+  "end": 36.94
+ },
+ {
+  "word": "of",
+  "start": 36.94,
+  "end": 37.03
+ },
+ {
+  "word": "seats",
+  "start": 37.03,
+  "end": 37.47
+ },
+ {
+  "word": "and",
+  "start": 37.47,
+  "end": 37.87
+ },
+ {
+  "word": "the",
+  "start": 37.87,
+  "end": 37.93
+ },
+ {
+  "word": "map",
+  "start": 37.93,
+  "end": 38.24
+ },
+ {
+  "word": "stays",
+  "start": 38.24,
+  "end": 38.57
+ },
+ {
+  "word": "frozen",
+  "start": 38.57,
+  "end": 39.11
+ },
+ {
+  "word": "until",
+  "start": 39.11,
+  "end": 39.51
+ },
+ {
+  "word": "twenty",
+  "start": 39.51,
+  "end": 39.89
+ },
+ {
+  "word": "fifty-one",
+  "start": 39.89,
+  "end": 40.7
+ },
+ {
+  "word": "But",
+  "start": 40.7,
+  "end": 41.0
+ },
+ {
+  "word": "this",
+  "start": 41.0,
+  "end": 41.18
+ },
+ {
+  "word": "is",
+  "start": 41.18,
+  "end": 41.29
+ },
+ {
+  "word": "not",
+  "start": 41.29,
+  "end": 41.68
+ },
+ {
+  "word": "law",
+  "start": 41.68,
+  "end": 42.07
+ },
+ {
+  "word": "yet",
+  "start": 42.07,
+  "end": 42.63
+ },
+ {
+  "word": "The",
+  "start": 42.63,
+  "end": 42.72
+ },
+ {
+  "word": "bill",
+  "start": 42.72,
+  "end": 42.99
+ },
+ {
+  "word": "now",
+  "start": 42.99,
+  "end": 43.19
+ },
+ {
+  "word": "goes",
+  "start": 43.19,
+  "end": 43.54
+ },
+ {
+  "word": "to",
+  "start": 43.54,
+  "end": 43.64
+ },
+ {
+  "word": "the",
+  "start": 43.64,
+  "end": 43.83
+ },
+ {
+  "word": "Rajya",
+  "start": 43.83,
+  "end": 44.22
+ },
+ {
+  "word": "Sabha",
+  "start": 44.22,
+  "end": 44.78
+ },
+ {
+  "word": "the",
+  "start": 44.78,
+  "end": 45.03
+ },
+ {
+  "word": "upper",
+  "start": 45.03,
+  "end": 45.27
+ },
+ {
+  "word": "house",
+  "start": 45.27,
+  "end": 45.77
+ },
+ {
+  "word": "and",
+  "start": 45.77,
+  "end": 45.96
+ },
+ {
+  "word": "then",
+  "start": 45.96,
+  "end": 46.28
+ },
+ {
+  "word": "needs",
+  "start": 46.28,
+  "end": 46.55
+ },
+ {
+  "word": "at",
+  "start": 46.55,
+  "end": 46.62
+ },
+ {
+  "word": "least",
+  "start": 46.62,
+  "end": 46.84
+ },
+ {
+  "word": "fourteen",
+  "start": 46.84,
+  "end": 47.59
+ },
+ {
+  "word": "state",
+  "start": 47.59,
+  "end": 47.91
+ },
+ {
+  "word": "assemblies",
+  "start": 47.91,
+  "end": 48.45
+ },
+ {
+  "word": "to",
+  "start": 48.45,
+  "end": 48.52
+ },
+ {
+  "word": "ratify",
+  "start": 48.52,
+  "end": 49.07
+ },
+ {
+  "word": "it",
+  "start": 49.07,
+  "end": 49.17
+ },
+ {
+  "word": "Supporters",
+  "start": 49.38,
+  "end": 49.95
+ },
+ {
+  "word": "call",
+  "start": 49.95,
+  "end": 50.19
+ },
+ {
+  "word": "it",
+  "start": 50.19,
+  "end": 50.33
+ },
+ {
+  "word": "long",
+  "start": 50.33,
+  "end": 50.8
+ },
+ {
+  "word": "overdue",
+  "start": 50.8,
+  "end": 51.41
+ },
+ {
+  "word": "The",
+  "start": 51.41,
+  "end": 51.63
+ },
+ {
+  "word": "number",
+  "start": 51.63,
+  "end": 51.93
+ },
+ {
+  "word": "of",
+  "start": 51.93,
+  "end": 51.99
+ },
+ {
+  "word": "seats",
+  "start": 51.99,
+  "end": 52.31
+ },
+ {
+  "word": "has",
+  "start": 52.31,
+  "end": 52.46
+ },
+ {
+  "word": "barely",
+  "start": 52.46,
+  "end": 53.08
+ },
+ {
+  "word": "changed",
+  "start": 53.08,
+  "end": 53.6
+ },
+ {
+  "word": "since",
+  "start": 53.6,
+  "end": 53.9
+ },
+ {
+  "word": "nineteen",
+  "start": 53.9,
+  "end": 54.33
+ },
+ {
+  "word": "seventy-one",
+  "start": 54.33,
+  "end": 55.08
+ },
+ {
+  "word": "while",
+  "start": 55.08,
+  "end": 55.46
+ },
+ {
+  "word": "India's",
+  "start": 55.46,
+  "end": 55.8
+ },
+ {
+  "word": "population",
+  "start": 55.8,
+  "end": 56.42
+ },
+ {
+  "word": "has",
+  "start": 56.42,
+  "end": 56.56
+ },
+ {
+  "word": "more",
+  "start": 56.56,
+  "end": 56.72
+ },
+ {
+  "word": "than",
+  "start": 56.72,
+  "end": 56.89
+ },
+ {
+  "word": "doubled",
+  "start": 56.89,
+  "end": 57.52
+ },
+ {
+  "word": "Eight",
+  "start": 57.69,
+  "end": 57.89
+ },
+ {
+  "word": "hundred",
+  "start": 57.89,
+  "end": 58.18
+ },
+ {
+  "word": "and",
+  "start": 58.18,
+  "end": 58.27
+ },
+ {
+  "word": "fifty",
+  "start": 58.27,
+  "end": 58.61
+ },
+ {
+  "word": "seats",
+  "start": 58.61,
+  "end": 59.18
+ },
+ {
+  "word": "A",
+  "start": 59.18,
+  "end": 59.25
+ },
+ {
+  "word": "bigger",
+  "start": 59.25,
+  "end": 59.61
+ },
+ {
+  "word": "parliament",
+  "start": 59.61,
+  "end": 60.24
+ },
+ {
+  "word": "a",
+  "start": 60.24,
+  "end": 60.31
+ },
+ {
+  "word": "new",
+  "start": 60.31,
+  "end": 60.53
+ },
+ {
+  "word": "map",
+  "start": 60.53,
+  "end": 61.01
+ },
+ {
+  "word": "and",
+  "start": 61.01,
+  "end": 61.19
+ },
+ {
+  "word": "a",
+  "start": 61.19,
+  "end": 61.24
+ },
+ {
+  "word": "vote",
+  "start": 61.24,
+  "end": 61.68
+ },
+ {
+  "word": "that",
+  "start": 61.68,
+  "end": 61.93
+ },
+ {
+  "word": "could",
+  "start": 61.93,
+  "end": 62.23
+ },
+ {
+  "word": "reshape",
+  "start": 62.23,
+  "end": 62.8
+ },
+ {
+  "word": "Indian",
+  "start": 62.8,
+  "end": 63.19
+ },
+ {
+  "word": "politics",
+  "start": 63.19,
+  "end": 63.77
+ },
+ {
+  "word": "for",
+  "start": 63.77,
+  "end": 63.91
+ },
+ {
+  "word": "a",
+  "start": 63.91,
+  "end": 63.94
+ },
+ {
+  "word": "generation",
+  "start": 63.94,
+  "end": 64.83
+ },
+ {
+  "word": "The",
+  "start": 64.97,
+  "end": 65.06
+ },
+ {
+  "word": "Daily",
+  "start": 65.06,
+  "end": 65.56
+ },
+ {
+  "word": "Toon",
+  "start": 65.56,
+  "end": 65.99
+ },
+ {
+  "word": "News",
+  "start": 65.99,
+  "end": 66.63
+ }
+]
