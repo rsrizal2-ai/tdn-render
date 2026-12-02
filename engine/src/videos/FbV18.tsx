@@ -113,9 +113,9 @@ const S1 = ({ t, f }: Ctx) => {
     <Floor kind="tile" a="#1a2036" b="#141a2c" unit={2.6} w={56} d={46} />
     {/* dusk Christmas market: two stalls, police tape across the square */}
     <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#101d33" line={0} />
-    <Stall p={[-5.2, 0, -5.6]} awn="#7a1f2b" />
-    <Stall p={[5.2, 0, -5.6]} awn="#1d4a3a" flip />
-    <Tape p={[0, 0, -3.2]} w={10} />
+    <Stall p={[-4.6, 0, -5.6]} awn="#7a1f2b" />
+    <Stall p={[4.6, 0, -5.6]} awn="#1d4a3a" flip />
+    <Tape p={[0, 0, -5.2]} w={10} />
     <Person p={[-3.6, 0, -4.4]} h={3.85} look={officer} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5 }} />
     <Person p={[3.6, 0, -4.4]} h={3.85} look={resident} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.5, hunch: 0.3, nerv: 0.25 }} />
     <Plant p={[-9.2, 0, -3.6]} />
@@ -166,12 +166,12 @@ const S3 = ({ t, f }: Ctx) => {
     <Floor kind="tile" a="#1d2a44" b="#182338" unit={2.6} w={58} d={48} />
     <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#26334d" line={0} />
     {/* a student room at night: desk, glowing phone in hand, bookshelf */}
-    <Box p={[-6.0, 1.0, -5.4]} s={[2.4, 2.0, 1.2]} color="#5a3a1e" line={2} />
-    <Box p={[6.2, 1.4, -6.0]} s={[2.2, 2.8, 1.0]} color="#2c4a6e" line={2} />
-    <Box p={[6.2, 2.2, -5.4]} s={[1.8, 0.12, 0.8]} color="#ffd36a" line={1} />
-    <Box p={[6.2, 1.5, -5.4]} s={[1.8, 0.12, 0.8]} color="#8ae8ff" line={1} />
+    <Box p={[-5.2, 1.0, -5.4]} s={[2.4, 2.0, 1.2]} color="#5a3a1e" line={2} />
+    <Box p={[5.6, 1.4, -6.0]} s={[2.2, 2.8, 1.0]} color="#2c4a6e" line={2} />
+    <Box p={[5.6, 2.2, -5.4]} s={[1.8, 0.12, 0.8]} color="#ffd36a" line={1} />
+    <Box p={[5.6, 1.5, -5.4]} s={[1.8, 0.12, 0.8]} color="#8ae8ff" line={1} />
     <Person p={[-1.2, 0, -4.8]} h={3.85} look={student} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.7, armR: [0.7, 0.5], lookX: 0.5 }} />
-    <Box p={[0.6, 2.6, -4.2]} s={[0.9, 1.5, 0.12]} color="#0b0d1a" line={2} />
+    <Box p={[0.6, 2.6, -4.2]} s={[0.9, 1.5, 0.12]} color="#9fd8ff" line={2} />
     <Glow p={[0.6, 2.6, -3.9]} r={1.6} color="#8ae8ff" o={0.5} />
     <Person p={[4.6, 0, -4.6]} h={3.7} look={official} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.5, hunch: 0.25 }} />
     <Plant p={[-9.2, 0, -3.6]} />
@@ -233,7 +233,7 @@ const S5 = ({ t, f }: Ctx) => {
     <Plant p={[-9.2, 0, -3.6]} />
     <Plant p={[9.2, 0, -3.6]} />
     {bK > 0.02 && t < 28.95 ? <group position={[0, 12.8, -10.2]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#2a0f14" frame="#e5233a" lines={[{ t: "AN ATTACK", s: 76, c: "#ff9a8a" }, { t: "ANNOUNCED", s: 76, c: "#f5f7fa" }]} /></group> : null}
-    {stK > 0.02 ? <group position={[0, 7.0, -9.4]} scale={[stK, stK, 1]}><Stamp p={[0, 0, 0]} w={12.6} text="NOT CONFIRMED" color="#38b6d9" /></group> : null}
+    {stK > 0.02 ? <group position={[0, 7.0, -8.8]} scale={[stK, stK, 1]}><Stamp p={[0, 0, 0]} w={12.6} text="NOT CONFIRMED" color="#38b6d9" /></group> : null}
   </>);
 };
 
@@ -252,8 +252,8 @@ const S6 = ({ t, f }: Ctx) => {
     <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#2e2114" line={0} />
     <Glow p={[6.5, 8.5, -9.5]} r={4.0} color="#ffd36a" o={0.5} />
     {/* the market lights come back on: stalls lit, people return */}
-    <Stall p={[-5.2, 0, -5.6]} awn="#7a1f2b" />
-    <Stall p={[5.2, 0, -5.6]} awn="#1d4a3a" flip />
+    <Stall p={[-4.6, 0, -5.6]} awn="#7a1f2b" />
+    <Stall p={[4.6, 0, -5.6]} awn="#1d4a3a" flip />
     <Person p={[-3.4, 0, -4.4]} h={3.7} look={resident} f={f} pose={{ mood: "deadpan", arms: "down", lookX: 0.5 }} />
     <Person p={[3.4, 0, -4.4]} h={3.7} look={officer} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.5 }} />
     <Person p={[0, 0, -3.6]} h={3.6} look={student} f={f} pose={{ mood: "deadpan", arms: "down", lookX: 0.2 }} />
