@@ -102,7 +102,7 @@ const S1 = ({ t, f }: Ctx) => {
     <Chart p={[0, 8.6, -9.8]} w={10.0} />
     <Coins p={[-3.6, 2.0, -5.0]} n={4} />
     <Coins p={[3.6, 2.0, -5.0]} n={6} />
-    <Person p={[0, 0, -4.2]} h={3.85} look={elder} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5 }} />
+    <Person p={[0, 0, -3.2]} h={3.85} look={elder} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5 }} />
     <Person p={[-5.8, 0, -4.4]} h={3.7} look={exec2} f={f} pose={{ mood: "worry", arms: "down", lookX: 0.5, hunch: 0.3 }} />
     <Person p={[5.8, 0, -4.4]} h={3.7} look={exec1} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.5, hunch: 0.3 }} />
     {bK > 0.02 && t < 3.32 ? <group position={[0, 13.4, -10.4]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#101828" frame="#c9a227" lines={[{ t: "96 YEARS", s: 88, c: "#ffd36a" }, { t: "$1.2 TRILLION", s: 88, c: "#f5f7fa" }]} /></group> : null}
@@ -129,9 +129,6 @@ const S2 = ({ t, f }: Ctx) => {
     <Box p={[-5.4, 1.6, -6.4]} s={[3.4, 3.2, 2.4]} color="#8a6a4a" line={2} />
     <Cyl p={[-6.2, 4.4, -6.4]} rt={0.4} h={2.4} color="#5a3a1e" line={2} />
     <Box p={[5.4, 3.4, -6.4]} s={[3.4, 6.8, 2.4]} color="#2f6fb2" line={2} />
-    <CanvasPlane p={[5.4, 7.6, -5.0]} s={[2.8, 0.8]} px={[512, 146]} draw={(c, W, H) => {
-      c.clearRect(0, 0, W, H); c.fillStyle = "#f5f7fa"; c.font = "900 84px Inter, Arial"; c.textAlign = "center"; c.textBaseline = "middle"; c.fillText("$1.2T", W / 2, H / 2);
-    }} />
     <Person p={[-2.2, 1.2, -5.6]} h={3.85} look={exec1} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.85, armR: [0.9, 0.4], lookX: 0.5 }} />
     <Person p={[2.6, 0, -4.4]} h={3.7} look={exec2} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.5 }} />
     <Glow p={[0, 7.0, -9.0]} r={5.0} color="#ffd36a" o={0.18} />
@@ -159,8 +156,8 @@ const S3 = ({ t, f }: Ctx) => {
     <Box p={[0, 1.0, -5.2]} s={[9.0, 2.0, 2.4]} color="#5a3a1e" line={2} />
     <Box p={[0, 2.5, -5.0]} s={[3.2, 1.0, 1.6]} color="#1d2f4d" line={2} />
     <Box p={[-3.4, 3.4, -5.0]} s={[1.6, 2.2, 0.3]} color="#2c2c38" line={2} />
-    <Person p={[-3.4, 0, -4.2]} h={3.85} look={elder} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5 }} />
-    <Person p={[3.4, 0, -4.2]} h={3.85} look={exec1} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: -0.5 }} />
+    <Person p={[-3.4, 0, -3.0]} h={3.85} look={elder} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5 }} />
+    <Person p={[3.4, 0, -3.0]} h={3.85} look={exec1} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: -0.5 }} />
     <Person p={[6.4, 0, -4.6]} h={3.7} look={exec3} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.5 }} />
     <Plant p={[-9.2, 0, -3.6]} />
     {aK > 0.02 && t < 19.9 ? <group position={[0, 13.4, -10.4]} scale={[aK, aK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#101828" frame="#38b6d9" lines={[{ t: "GREG ABEL", s: 76, c: "#8ae8ff" }, { t: "TAKES OVER", s: 76, c: "#f5f7fa" }]} /></group> : null}
@@ -190,9 +187,9 @@ const S4 = ({ t, f }: Ctx) => {
     <Person p={[5.2, 0, -4.6]} h={3.85} look={exec3} f={f} pose={{ mood: "sad", arms: "down", lookX: -0.3 }} />
     <Glow p={[0, 7.0, -9.0]} r={5.0} color="#8a7bff" o={0.18} />
     {bK > 0.02 && t < 25.84 ? <group position={[0, 13.4, -10.4]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#160d18" frame="#8a7bff" lines={[{ t: "TRIBUTES", s: 84, c: "#c9b8ff" }, { t: "POURED IN", s: 84, c: "#f5f7fa" }]} /></group> : null}
-    {cK > 0.02 && t < 27.75 ? <group position={[-5.2, 9.6, -9.0]} scale={[cK, cK, 1]}><Sign p={[0, 0, 0]} s={[4.4, 0.95]} text="TIM COOK" bg="#0d2f47" fg="#8ae8ff" size={96} frame="#38b6d9" /></group> : null}
-    {gK > 0.02 && t < 31.15 ? <group position={[0, 9.6, -9.0]} scale={[gK, gK, 1]}><Sign p={[0, 0, 0]} s={[4.8, 0.95]} text="BILL GATES" bg="#0d2f1a" fg="#8affc1" size={92} frame="#2fd46a" /></group> : null}
-    {dK > 0.02 ? <group position={[5.2, 9.6, -9.0]} scale={[dK, dK, 1]}><Sign p={[0, 0, 0]} s={[5.2, 0.95]} text="JAMIE DIMON" bg="#2a0f14" fg="#ff9a8a" size={84} frame="#e5233a" /></group> : null}
+    {cK > 0.02 && t < 27.75 ? <group position={[-5.2, 5.6, -6.0]} scale={[cK, cK, 1]}><Sign p={[0, 0, 0]} s={[5.0, 1.0]} text="TIM COOK" bg="#0d2f47" fg="#8ae8ff" size={96} frame="#38b6d9" /></group> : null}
+    {gK > 0.02 && t < 31.15 ? <group position={[0, 5.6, -6.0]} scale={[gK, gK, 1]}><Sign p={[0, 0, 0]} s={[5.4, 1.0]} text="BILL GATES" bg="#0d2f1a" fg="#8affc1" size={92} frame="#2fd46a" /></group> : null}
+    {dK > 0.02 ? <group position={[5.2, 5.6, -6.0]} scale={[dK, dK, 1]}><Sign p={[0, 0, 0]} s={[5.8, 1.0]} text="JAMIE DIMON" bg="#2a0f14" fg="#ff9a8a" size={84} frame="#e5233a" /></group> : null}
   </>);
 };
 
@@ -248,7 +245,7 @@ const S6 = ({ t, f }: Ctx) => {
     <Plant p={[-9.2, 0, -3.6]} />
     <Plant p={[9.2, 0, -3.6]} />
     {oK > 0.02 && t < 40.86 ? <group position={[0, 13.4, -10.4]} scale={[oK, oK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#101828" frame="#c9a227" lines={[{ t: "THE ORACLE IS GONE", s: 64, c: "#ffd36a" }]} /></group> : null}
-    {eK > 0.02 && t < 42.25 ? <group position={[0, 7.2, -9.6]} scale={[eK, eK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#0d2f1a" frame="#2fd46a" lines={[{ t: "THE EMPIRE", s: 76, c: "#8affc1" }, { t: "KEEPS GOING", s: 76, c: "#f5f7fa" }]} /></group> : null}
+    {eK > 0.02 && t < 42.25 ? <group position={[0, 13.4, -10.4]} scale={[eK, eK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#0d2f1a" frame="#2fd46a" lines={[{ t: "THE EMPIRE", s: 76, c: "#8affc1" }, { t: "KEEPS GOING", s: 76, c: "#f5f7fa" }]} /></group> : null}
     {brandK > 0.02 ? <group position={[0, 13.4, -9.4]} scale={[brandK, brandK, 1]}><Sign p={[0, 0, 0]} s={[8.6, 0.95]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={100} frame="#7a4a8c" /></group> : null}
   </>);
 };
