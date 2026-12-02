@@ -29,6 +29,6 @@ Title: "Nvidia Is Down. The CEO's Own Words Did It"
 Kit: ~/workspace/market-wire/eighteenth-reel/
 Production only — the 10:00 session releases. NFA final-frame check mandatory.
 
-## Final render (run 46934994585, triggered 3 Dec 2026 ~17:54 WITA)
+## Final render (run 46934994585, triggered 3 Dec 2026 ~01:54 WITA)
 - Stills QA round 1: PASS (run 46934586063). Note: stills frames 840/1590 landed just before their boards appeared (timing misses); verify "CHIPS DIVERTED TO CHINA" and "WHAT ELSE DID HE FORGET?" boards from final MP4 grabs.
 - Pending.

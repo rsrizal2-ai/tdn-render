@@ -26,6 +26,6 @@ Title: "Six Dead at a Bus Station"
 Kit: ~/workspace/the-daily-toon-news/thirty-fifth-video/
 Production only — the 10:00 session releases (YouTube/TikTok/Instagram).
 
-## Final render (run 46934993085, triggered 3 Dec 2026 ~17:54 WITA)
+## Final render (run 46934993085, triggered 3 Dec 2026 ~01:54 WITA)
 - Stills QA round 1: PASS (run 46934578604).
 - Pending.

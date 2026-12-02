@@ -31,10 +31,10 @@ Production only — the FB 10:00 session releases (parent).
 - FAIL: S5 quote board "NONE OF THE SENSORS / DETECTED IT" — board at [0, 11.6, -10.6] sat behind the background wall (wall top y=11.6, front z=-10.2), so the wall occluded the bottom half (line 2 "DETECTED IT" invisible).
 - FIX: moved board to [0, 13.4, -11] (same height/z as the other boards, above the wall top). Re-running stills round 2 to verify.
 
-## Stills QA — round 2 (run 46934990619, triggered 3 Dec 2026 ~17:54 WITA, after S5 board fix)
+## Stills QA — round 2 (run 46934990619, triggered 3 Dec 2026 ~01:54 WITA, after S5 board fix)
 - Pending check.
 - Round 2 VERDICT: PASS — frame 915 shows "NONE OF THE SENSORS / DETECTED IT" fully, board entirely above the wall. Fix verified.
 
-## Final render (run TBD, triggered 3 Dec 2026 ~18:02 WITA)
+## Final render (run 46935326014, triggered 3 Dec 2026 ~02:00 WITA)
 - Stills QA: round 1 FAIL (S5 board occluded) → fix → round 2 PASS (run 46934990619).
 - Pending.
