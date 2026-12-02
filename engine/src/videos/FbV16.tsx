@@ -239,7 +239,7 @@ const S6 = ({ t, f }: Ctx) => {
     <Person p={[5.6, 0, -3.0]} h={3.8} look={guard} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.4 }} />
     {bK > 0.02 && t < 41.0 ? <group position={[0, 13.4, -10.4]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#101828" frame="#c9a227" lines={[{ t: "NO NEW MILITARY", s: 60, c: "#ffd36a" }, { t: "TREATY", s: 76, c: "#f5f7fa" }]} /></group> : null}
     {b2K > 0.02 && t < 44.6 ? <group position={[0, 10.0, -10]} scale={[b2K, b2K, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#2a0f14" frame="#e5233a" lines={[{ t: "TWO NEIGHBOURS,", s: 60, c: "#ff9a8a" }, { t: "STANDING TOGETHER", s: 56, c: "#f5f7fa" }]} /></group> : null}
-    {brandK > 0.02 ? <group position={[0, 6.6, -9.4]} scale={[brandK, brandK, 1]}><Sign p={[0, 0, 0]} s={[8.6, 0.95]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={100} frame="#7a4a8c" /></group> : null}
+    {brandK > 0.02 ? <group position={[0, 10.0, -10]} scale={[brandK, brandK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#12081f" frame="#7a4a8c" lines={[{ t: "THE DAILY TOON NEWS", s: 64, c: "#ffd36a" }]} /></group> : null}
   </>);
 };
 
