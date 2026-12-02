@@ -33,3 +33,8 @@ Production only — the FB 10:00 session releases (parent).
 
 ## Stills QA — round 2 (run 46934990619, triggered 3 Dec 2026 ~17:54 WITA, after S5 board fix)
 - Pending check.
+- Round 2 VERDICT: PASS — frame 915 shows "NONE OF THE SENSORS / DETECTED IT" fully, board entirely above the wall. Fix verified.
+
+## Final render (run TBD, triggered 3 Dec 2026 ~18:02 WITA)
+- Stills QA: round 1 FAIL (S5 board occluded) → fix → round 2 PASS (run 46934990619).
+- Pending.
