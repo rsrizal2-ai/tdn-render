@@ -29,3 +29,7 @@ Production only — the 10:00 session releases (YouTube/TikTok/Instagram).
 ## Final render (run 46934993085, triggered 3 Dec 2026 ~01:54 WITA)
 - Stills QA round 1: PASS (run 46934578604).
 - Pending.
+
+## Final MP4 check — render 46934993085 (completed/success)
+- Specs: 1080x1920, 30 fps, H.264, 61.85 s, 17.9 MB; loudnorm -15.65 LUFS / -4.28 dBTP.
+- Frame grabs verified: hook "6 DEAD AT A BUS STATION" (1 s) ✓, "FAST. HARD TO INTERCEPT." (25 s) ✓, closer "THE DAILY TOON NEWS" (61 s) ✓. Kit assembled in ~/workspace/the-daily-toon-news/thirty-fifth-video/ (MP4 + SRTs + metadata + story.md). Status file: premade-2026-12-03-tdn35.md — SELESAI.
