@@ -100,8 +100,8 @@ const S1 = ({ t, f }: Ctx) => {
     <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#2c1218" line={0} />
     <Glow p={[0, 6.5, -9.5]} r={5.0} color="#e5233a" o={0.28} />
     <EngineNozzle p={[0, 0, -5.4]} s={1.05} flame={seg(t, 0.6, 1.4)} />
-    <Person p={[-5.2, 0, -3.4]} h={3.8} look={russian} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5 }} />
-    <Person p={[5.2, 0, -3.4]} h={3.8} look={iranian} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.5, nerv: 0.25 }} />
+    <Person p={[-4.6, 0, -3.4]} h={3.8} look={russian} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5 }} />
+    <Person p={[4.6, 0, -3.4]} h={3.8} look={iranian} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.5, nerv: 0.25 }} />
     <Sign p={[0, 17.4, -12]} s={[11.2, 0.95]} text="DECEMBER 2, 2026" bg="#101828" fg="#ffd36a" size={76} frame="#c9a227" />
     {bK > 0.02 && t < 4.3 ? <group position={[0, 13.4, -11]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#2a0f14" frame="#e5233a" lines={[{ t: "RD-250", s: 150, c: "#ff9a8a" }]} /></group> : null}
     {rK > 0.02 && t < 5.5 ? <group position={[0, 13.4, -11]} scale={[rK, rK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#101828" frame="#e5233a" lines={[{ t: "COULD PUT AMERICA", s: 64, c: "#ff9a8a" }, { t: "IN RANGE", s: 72, c: "#f5f7fa" }]} /></group> : null}
@@ -155,13 +155,13 @@ const S3 = ({ t, f }: Ctx) => {
     <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#26334d" line={0} />
     {/* factory floor: a crane lifts a second engine */}
     <Box p={[0, 9.6, -8.8]} s={[14, 0.8, 1.0]} color="#c9a227" line={2} />
-    <Box p={[4.2, 7.6, -8.8]} s={[0.5, 4.4, 0.5]} color="#8a8f9c" line={1} />
+    <Box p={[4.2, 4.8, -8.8]} s={[0.5, 9.6, 0.5]} color="#8a8f9c" line={1} />
     <EngineNozzle p={[0, 2.6, -7.6]} s={0.72} flame={0} />
-    <Box p={[-4.4, 0.9, -5.4]} s={[3.2, 1.8, 1.6]} color="#3a2c1c" line={2} />
-    <CanvasPlane p={[-4.4, 2.6, -4.5]} s={[2.8, 1.5]} px={[256, 138]} draw={(c, W, H) => { c.clearRect(0, 0, W, H); c.strokeStyle = "#38b6d9"; c.lineWidth = 5; c.beginPath(); c.moveTo(20, 120); c.lineTo(128, 20); c.lineTo(236, 120); c.stroke(); c.fillStyle = "#8ae8ff"; c.font = "900 34px Inter, Arial"; c.textAlign = "center"; c.fillText("BLUEPRINT", W / 2, H - 12); }} />
+    <Box p={[-3.4, 0.9, -5.4]} s={[3.2, 1.8, 1.6]} color="#3a2c1c" line={2} />
+    <CanvasPlane p={[-3.4, 2.6, -4.5]} s={[2.8, 1.5]} px={[256, 138]} draw={(c, W, H) => { c.clearRect(0, 0, W, H); c.strokeStyle = "#38b6d9"; c.lineWidth = 5; c.beginPath(); c.moveTo(20, 120); c.lineTo(128, 20); c.lineTo(236, 120); c.stroke(); c.fillStyle = "#8ae8ff"; c.font = "900 34px Inter, Arial"; c.textAlign = "center"; c.fillText("BLUEPRINT", W / 2, H - 12); }} />
     <Person p={[-3.2, 0, -2.6]} h={3.85} look={engineer} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5 }} />
     <Person p={[3.2, 0, -2.6]} h={3.8} look={iranian} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.5 }} />
-    <Person p={[5.6, 0, -3.4]} h={3.8} look={russian} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.4 }} />
+    <Person p={[4.6, 0, -3.4]} h={3.8} look={russian} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.4 }} />
     <Plant p={[-9.2, 0, -3.6]} />
     {bK > 0.02 && t < 19.6 ? <group position={[0, 13.6, -11]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#0d2f47" frame="#38b6d9" lines={[{ t: "ROSCOSMOS", s: 76, c: "#8ae8ff" }, { t: "+ ARMS-EXPORT AGENCY", s: 56, c: "#f5f7fa" }]} /></group> : null}
     {sK > 0.02 ? <group position={[0, 9.6, -10.2]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[12.2, 0.95]} text="ENGINES FOR LONGER-RANGE ROCKETS" bg="#101828" fg="#ffd36a" size={56} frame="#c9a227" /></group> : null}
@@ -183,8 +183,8 @@ const S4 = ({ t, f }: Ctx) => {
     <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#2c1218" line={0} />
     <Glow p={[0, 7.0, -9.5]} r={4.5} color="#ffb03a" o={0.3} />
     <EngineNozzle p={[0, 0, -5.2]} s={1.15} flame={seg(t, 24.0, 24.9)} />
-    <Person p={[-5.4, 0, -3.2]} h={3.85} look={engineer} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.85, armR: [0.9, 0.4], lookX: 0.5 }} />
-    <Person p={[5.4, 0, -3.2]} h={3.8} look={iranian} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.5, nerv: 0.25 }} />
+    <Person p={[-4.6, 0, -3.2]} h={3.85} look={engineer} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.85, armR: [0.9, 0.4], lookX: 0.5 }} />
+    <Person p={[4.6, 0, -3.2]} h={3.8} look={iranian} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.5, nerv: 0.25 }} />
     {bK > 0.02 && t < 30.6 ? <group position={[0, 13.6, -11]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#101828" frame="#c9a227" lines={[{ t: "SOVIET-DESIGNED ENGINE", s: 60, c: "#ffd36a" }, { t: "POWERS RUSSIA'S ICBMS", s: 60, c: "#f5f7fa" }]} /></group> : null}
     {sK > 0.02 ? <group position={[0, 9.6, -10.2]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[12.2, 0.95]} text="THE DESIGN CAME FROM NORTH KOREA · 2011" bg="#0d2f47" fg="#8ae8ff" size={52} frame="#38b6d9" /></group> : null}
   </>);
@@ -203,12 +203,12 @@ const S5 = ({ t, f }: Ctx) => {
     <Lights warm="#c9d9ff" />
     <Floor kind="tile" a="#0d2f47" b="#0a2438" unit={2.6} w={60} d={52} />
     <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#1d3a52" line={0} />
-    <Calendar p={[0, 7.2, -7.2]} month="MARCH" day="2025" s={2.0} mark="X" markK={1} />
-    <Box p={[-5.6, 1.0, -5.4]} s={[2.6, 2.0, 1.4]} color="#2a1846" line={2} />
-    <CanvasPlane p={[-5.6, 2.9, -4.6]} s={[2.2, 1.2]} px={[256, 140]} draw={(c, W, H) => { c.clearRect(0, 0, W, H); c.fillStyle = "#8ae8ff"; c.textAlign = "center"; c.textBaseline = "middle"; c.font = "900 56px Inter, Arial"; c.fillText("TEST 1", W / 2, H / 2); }} />
+    <Calendar p={[0, 7.2, -7.2]} month="MARCH" day="25" s={2.0} mark="X" markK={1} />
+    <Box p={[-4.4, 1.0, -5.4]} s={[2.6, 2.0, 1.4]} color="#2a1846" line={2} />
+    <CanvasPlane p={[-4.4, 2.9, -4.6]} s={[2.2, 1.2]} px={[256, 140]} draw={(c, W, H) => { c.clearRect(0, 0, W, H); c.fillStyle = "#8ae8ff"; c.textAlign = "center"; c.textBaseline = "middle"; c.font = "900 56px Inter, Arial"; c.fillText("TEST 1", W / 2, H / 2); }} />
     <Person p={[-3.0, 0, -2.6]} h={3.85} look={russian} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5 }} />
     <Person p={[3.0, 0, -2.6]} h={3.8} look={engineer} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.5 }} />
-    <Person p={[5.8, 0, -3.4]} h={3.8} look={iranian} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.4 }} />
+    <Person p={[4.6, 0, -3.4]} h={3.8} look={iranian} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.4 }} />
     <Plant p={[-9.2, 0, -3.6]} />
     {sK > 0.02 && t < 37.6 ? <group position={[0, 13.6, -11]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[12.0, 0.95]} text="NPO ENERGOMASH" bg="#101828" fg="#ffd36a" size={96} frame="#c9a227" /></group> : null}
     {bK > 0.02 ? <group position={[0, 10.0, -10]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#2a0f14" frame="#e5233a" lines={[{ t: "FIRST TEST", s: 76, c: "#ff9a8a" }, { t: "MARCH 2025", s: 72, c: "#f5f7fa" }]} /></group> : null}
@@ -245,10 +245,10 @@ const S6 = ({ t, f }: Ctx) => {
       c.fillStyle = "#ffd36a"; c.font = "900 44px Inter, Arial"; c.textAlign = "center"; c.fillText("SARIR", W / 2, H - 18);
       c.fillStyle = "#f5f7fa"; c.font = "900 34px Inter, Arial"; c.fillText("PLANNED", W / 2, 250);
     }} />
-    <Person p={[-5.6, 0, -3.2]} h={3.85} look={iranian} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.85, armR: [0.9, 0.4], lookX: 0.5 }} />
-    <Person p={[5.6, 0, -3.2]} h={3.8} look={russian} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.5 }} />
+    <Person p={[-4.6, 0, -3.2]} h={3.85} look={iranian} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.85, armR: [0.9, 0.4], lookX: 0.5 }} />
+    <Person p={[4.6, 0, -3.2]} h={3.8} look={russian} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.5 }} />
     {bK > 0.02 && t < 44.6 ? <group position={[0, 13.6, -11]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#101828" frame="#c9a227" lines={[{ t: "JUNE: IRANIAN OFFICIALS", s: 56, c: "#ffd36a" }, { t: "IN RUSSIA", s: 68, c: "#f5f7fa" }]} /></group> : null}
-    {sK > 0.02 && t < 50.5 ? <group position={[0, 9.6, -10.2]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[12.2, 0.95]} text="NPO TECHNOMASH · SIMORGH → SARIR" bg="#0d2f47" fg="#8ae8ff" size={52} frame="#38b6d9" /></group> : null}
+    {sK > 0.02 && t < 50.5 ? <group position={[0, 13.6, -11]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[12.2, 0.95]} text="NPO TECHNOMASH · SIMORGH → SARIR" bg="#0d2f47" fg="#8ae8ff" size={52} frame="#38b6d9" /></group> : null}
     {pK > 0.02 ? <group position={[0, 13.6, -11]} scale={[pK, pK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#2a0f14" frame="#e5233a" lines={[{ t: "FASTEST PATH", s: 76, c: "#ff9a8a" }, { t: "TO A MISSILE", s: 68, c: "#f5f7fa" }]} /></group> : null}
   </>);
 };
