@@ -61,4 +61,13 @@ Production only — the 04:00 session releases (YouTube/TikTok/Instagram).
   TOON NEWS (71.0).
 
 ## Stills QA
-- (to be filled)
+- Round 1 run 46933142142 — side figures half-cut at frame edges; S5 calendar day
+  "2025" clipped by red X; S6 sign overlapping rocket panels; S3 blueprint box
+  clipped at left edge; crane support pillar floating. Round 2 run 46933406663 —
+  figures inward (±4.6), calendar day 2025→25, S6 sign moved to top slot, crane leg
+  to floor, TEST box inward; remaining: TEST 1 prop still half-clipped at left edge.
+  Round 3 run 46933625872 — TEST 1 prop dropped; frame 1100 verified clean.
+  STILLS QA PASSED (3 rounds).
+- Final render: run 46933854652 — SUCCESS. MP4 1080x1920, 30 fps, 72.49 s,
+  -15.50 LUFS / -4.54 dBTP. Hook/mid/closing frame grabs verified clean (brand sign
+  verified in stills frame 2150).
