@@ -38,4 +38,6 @@ Production only — the FB 17:00 session releases (parent).
 Stills QA: passed after 2 rounds (runs 46933142529, 46933379225; round 2 fixed
 S1 tape behind figures, S3 desk/shelf + phone screen in frame, S5 stamp in
 front of phone — all verified on round-2 stills).
-Final render: (run id logged below)
+Final render: run 46933884650 SUCCESS — fb-18-trier-christmas-market.mp4,
+1080x1920, 30 fps, 1328 frames, 44.31 s, 15.0 MB, -15.4 LUFS / -4.6 dBTP,
+ffprobe-verified; hook/mid/closing frames checked.

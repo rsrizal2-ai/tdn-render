@@ -40,4 +40,6 @@ Stills QA: passed after 3 rounds (runs 46933888429, 46934174709, 46934597152;
 round 2 fixed S1 hook board to 0.25 s and the euro/sterling tile pill
 clipping; round 3 dropped the S1 source chip, which covered the hook board's
 first line — verified on round-3 stills).
-Final render: (run id logged below)
+Final render: run 46934742566 SUCCESS — market-wire-19-dollar-21-month-high.mp4,
+1080x1920, 30 fps, 1628 frames, 54.31 s, 14.6 MB, -15.6 LUFS / -4.6 dBTP,
+ffprobe-verified; hook/mid/closing frames checked, NFA board clear of the bull.

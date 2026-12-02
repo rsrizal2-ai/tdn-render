@@ -36,4 +36,8 @@ Stills QA: passed after 2 rounds (runs 46933894096, 46934177222; round 2 fixed
 the harbour clock hands to 2:30, the rescue cabin behind the sailors, the S7
 tally board clear of the wall, and the S1 sailors in frame — all verified on
 round-2 stills).
-Final render: (run id logged below)
+Final render: run 46934745371 SUCCESS — fb-19-anzali-ship-sinks.mp4,
+1080x1920, 30 fps, 1224 frames, 40.85 s, 16.2 MB, -15.7 LUFS / -4.5 dBTP,
+ffprobe-verified; hook/mid/closing frames checked.
+Minor deviation: S1 sailors stand partly behind the listing ship (hull depth
+in front of them) — same accepted class as FB #2/#3's half-hidden-figure notes.
