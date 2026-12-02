@@ -58,4 +58,12 @@ Production only — the MARKET WIRE 04:00 session releases (Sai Fu profile).
   (54.2) — big, centred, bull far left at s=0.72, fully clear.
 
 ## Stills QA
-- (to be filled)
+- Round 1 run 46934454290 — S3 ADP bottom label overlapped the red bar; hook board
+  not visible at frame 15 (scale-in at 0.5 s).
+- Round 2 run 46934619248 — bars fixed, label clear; hook board still covered by
+  the HTML source chip (top:260).
+- Round 3 run 46934919359 — chip moved to top:700; frame 45 verified: hook board
+  "BELOW $60K / AGAIN." fully visible. STILLS QA PASSED (3 rounds).
+  Known minor defect: the S1 chip (0.4-2.3 s) crosses the bull host's head at the
+  left edge for ~2 s.
+- Final render: run <id> — <result>
