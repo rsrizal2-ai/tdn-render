@@ -55,4 +55,10 @@ Production only — the FB 04:00 session releases (TDN Page only).
   ABOVE US? (39.4); brand sign THE DAILY TOON NEWS (44.6).
 
 ## Stills QA
-- (to be filled)
+- Round 1 run 46933655886 — no code defects; frames 12/700/900 caught boards at
+  scale-in start (scale 0). Round 2 run 46933908042 with frames
+  [30, 180, 330, 500, 750, 930, 1100, 1330] — all boards visible ("ONE SATELLITE",
+  "SPACE IS NOW A WARFIGHTING DOMAIN", "AMERICA IS WATCHING"). STILLS QA PASSED
+  (2 rounds).
+- Final render: run 46934080477 — SUCCESS. MP4 1080x1920, 30 fps, 45.99 s,
+  -15.51 LUFS / -4.28 dBTP. Hook/mid/closing frame grabs verified clean.
