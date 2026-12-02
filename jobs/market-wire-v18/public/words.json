@@ -1,0 +1,827 @@
+[
+ {
+  "word": "Nvidia",
+  "start": 0.0,
+  "end": 0.51
+ },
+ {
+  "word": "is",
+  "start": 0.51,
+  "end": 0.69
+ },
+ {
+  "word": "down",
+  "start": 0.69,
+  "end": 0.98
+ },
+ {
+  "word": "three",
+  "start": 0.98,
+  "end": 1.36
+ },
+ {
+  "word": "percent",
+  "start": 1.36,
+  "end": 1.9
+ },
+ {
+  "word": "The",
+  "start": 1.9,
+  "end": 2.04
+ },
+ {
+  "word": "reason",
+  "start": 2.04,
+  "end": 2.43
+ },
+ {
+  "word": "is",
+  "start": 2.43,
+  "end": 2.7
+ },
+ {
+  "word": "not",
+  "start": 2.7,
+  "end": 2.91
+ },
+ {
+  "word": "a",
+  "start": 2.91,
+  "end": 2.96
+ },
+ {
+  "word": "chip",
+  "start": 2.96,
+  "end": 3.24
+ },
+ {
+  "word": "it",
+  "start": 3.24,
+  "end": 3.37
+ },
+ {
+  "word": "is",
+  "start": 3.37,
+  "end": 3.6
+ },
+ {
+  "word": "the",
+  "start": 3.6,
+  "end": 3.74
+ },
+ {
+  "word": "chief",
+  "start": 3.74,
+  "end": 4.09
+ },
+ {
+  "word": "executive's",
+  "start": 4.09,
+  "end": 4.61
+ },
+ {
+  "word": "testimony",
+  "start": 4.61,
+  "end": 5.32
+ },
+ {
+  "word": "Stick",
+  "start": 5.32,
+  "end": 5.5
+ },
+ {
+  "word": "around",
+  "start": 5.5,
+  "end": 5.95
+ },
+ {
+  "word": "his",
+  "start": 5.95,
+  "end": 6.29
+ },
+ {
+  "word": "admission",
+  "start": 6.29,
+  "end": 6.84
+ },
+ {
+  "word": "changes",
+  "start": 6.84,
+  "end": 7.35
+ },
+ {
+  "word": "everything",
+  "start": 7.46,
+  "end": 8.02
+ },
+ {
+  "word": "On",
+  "start": 8.16,
+  "end": 8.3
+ },
+ {
+  "word": "Tuesday",
+  "start": 8.3,
+  "end": 8.77
+ },
+ {
+  "word": "Jensen",
+  "start": 8.92,
+  "end": 9.31
+ },
+ {
+  "word": "Huang",
+  "start": 9.31,
+  "end": 9.6
+ },
+ {
+  "word": "faced",
+  "start": 9.6,
+  "end": 9.9
+ },
+ {
+  "word": "Congress",
+  "start": 9.9,
+  "end": 10.29
+ },
+ {
+  "word": "behind",
+  "start": 10.29,
+  "end": 10.58
+ },
+ {
+  "word": "closed",
+  "start": 10.58,
+  "end": 10.97
+ },
+ {
+  "word": "doors",
+  "start": 10.97,
+  "end": 11.31
+ },
+ {
+  "word": "for",
+  "start": 11.31,
+  "end": 11.59
+ },
+ {
+  "word": "nearly",
+  "start": 11.59,
+  "end": 11.93
+ },
+ {
+  "word": "twelve",
+  "start": 11.93,
+  "end": 12.46
+ },
+ {
+  "word": "hours",
+  "start": 12.46,
+  "end": 12.94
+ },
+ {
+  "word": "over",
+  "start": 12.94,
+  "end": 13.1
+ },
+ {
+  "word": "his",
+  "start": 13.1,
+  "end": 13.39
+ },
+ {
+  "word": "affair",
+  "start": 13.39,
+  "end": 13.8
+ },
+ {
+  "word": "with",
+  "start": 13.8,
+  "end": 13.96
+ },
+ {
+  "word": "Alice",
+  "start": 13.96,
+  "end": 14.33
+ },
+ {
+  "word": "Huang",
+  "start": 14.33,
+  "end": 14.69
+ },
+ {
+  "word": "a",
+  "start": 14.84,
+  "end": 14.91
+ },
+ {
+  "word": "data",
+  "start": 14.91,
+  "end": 15.19
+ },
+ {
+  "word": "centre",
+  "start": 15.19,
+  "end": 15.49
+ },
+ {
+  "word": "executive",
+  "start": 15.49,
+  "end": 16.06
+ },
+ {
+  "word": "reportedly",
+  "start": 16.06,
+  "end": 16.76
+ },
+ {
+  "word": "suspected",
+  "start": 16.76,
+  "end": 17.26
+ },
+ {
+  "word": "of",
+  "start": 17.26,
+  "end": 17.41
+ },
+ {
+  "word": "working",
+  "start": 17.41,
+  "end": 17.73
+ },
+ {
+  "word": "for",
+  "start": 17.73,
+  "end": 17.86
+ },
+ {
+  "word": "Chinese",
+  "start": 17.86,
+  "end": 18.36
+ },
+ {
+  "word": "intelligence",
+  "start": 18.36,
+  "end": 19.05
+ },
+ {
+  "word": "Lawmakers",
+  "start": 19.23,
+  "end": 19.72
+ },
+ {
+  "word": "say",
+  "start": 19.72,
+  "end": 20.01
+ },
+ {
+  "word": "he",
+  "start": 20.01,
+  "end": 20.21
+ },
+ {
+  "word": "answered",
+  "start": 20.21,
+  "end": 20.71
+ },
+ {
+  "word": "I",
+  "start": 20.71,
+  "end": 20.92
+ },
+ {
+  "word": "do",
+  "start": 20.92,
+  "end": 21.1
+ },
+ {
+  "word": "not",
+  "start": 21.1,
+  "end": 21.41
+ },
+ {
+  "word": "recall",
+  "start": 21.41,
+  "end": 22.11
+ },
+ {
+  "word": "again",
+  "start": 22.11,
+  "end": 22.69
+ },
+ {
+  "word": "and",
+  "start": 22.69,
+  "end": 22.88
+ },
+ {
+  "word": "again",
+  "start": 22.88,
+  "end": 23.39
+ },
+ {
+  "word": "One",
+  "start": 23.53,
+  "end": 23.73
+ },
+ {
+  "word": "called",
+  "start": 23.73,
+  "end": 23.96
+ },
+ {
+  "word": "it",
+  "start": 23.96,
+  "end": 24.13
+ },
+ {
+  "word": "wilful",
+  "start": 24.13,
+  "end": 24.71
+ },
+ {
+  "word": "blindness",
+  "start": 24.71,
+  "end": 25.44
+ },
+ {
+  "word": "Then",
+  "start": 25.67,
+  "end": 26.0
+ },
+ {
+  "word": "came",
+  "start": 26.0,
+  "end": 26.2
+ },
+ {
+  "word": "the",
+  "start": 26.2,
+  "end": 26.31
+ },
+ {
+  "word": "admission",
+  "start": 26.31,
+  "end": 26.88
+ },
+ {
+  "word": "Huang",
+  "start": 26.88,
+  "end": 27.15
+ },
+ {
+  "word": "agreed",
+  "start": 27.15,
+  "end": 27.58
+ },
+ {
+  "word": "under",
+  "start": 27.58,
+  "end": 27.88
+ },
+ {
+  "word": "oath",
+  "start": 27.88,
+  "end": 28.26
+ },
+ {
+  "word": "that",
+  "start": 28.26,
+  "end": 28.55
+ },
+ {
+  "word": "some",
+  "start": 28.55,
+  "end": 28.91
+ },
+ {
+  "word": "Nvidia",
+  "start": 28.91,
+  "end": 29.3
+ },
+ {
+  "word": "chips",
+  "start": 29.3,
+  "end": 29.62
+ },
+ {
+  "word": "had",
+  "start": 29.62,
+  "end": 29.73
+ },
+ {
+  "word": "been",
+  "start": 29.73,
+  "end": 29.96
+ },
+ {
+  "word": "diverted",
+  "start": 29.96,
+  "end": 30.52
+ },
+ {
+  "word": "to",
+  "start": 30.52,
+  "end": 30.61
+ },
+ {
+  "word": "China",
+  "start": 30.61,
+  "end": 31.17
+ },
+ {
+  "word": "the",
+  "start": 31.17,
+  "end": 31.46
+ },
+ {
+  "word": "opposite",
+  "start": 31.46,
+  "end": 32.01
+ },
+ {
+  "word": "of",
+  "start": 32.01,
+  "end": 32.15
+ },
+ {
+  "word": "what",
+  "start": 32.15,
+  "end": 32.28
+ },
+ {
+  "word": "he",
+  "start": 32.28,
+  "end": 32.36
+ },
+ {
+  "word": "had",
+  "start": 32.36,
+  "end": 32.46
+ },
+ {
+  "word": "said",
+  "start": 32.46,
+  "end": 32.67
+ },
+ {
+  "word": "before",
+  "start": 32.67,
+  "end": 33.14
+ },
+ {
+  "word": "He",
+  "start": 33.29,
+  "end": 33.38
+ },
+ {
+  "word": "insists",
+  "start": 33.38,
+  "end": 34.0
+ },
+ {
+  "word": "he",
+  "start": 34.0,
+  "end": 34.19
+ },
+ {
+  "word": "gave",
+  "start": 34.19,
+  "end": 34.4
+ },
+ {
+  "word": "her",
+  "start": 34.4,
+  "end": 34.52
+ },
+ {
+  "word": "no",
+  "start": 34.52,
+  "end": 34.92
+ },
+ {
+  "word": "confidential",
+  "start": 34.92,
+  "end": 35.47
+ },
+ {
+  "word": "information",
+  "start": 35.47,
+  "end": 36.01
+ },
+ {
+  "word": "and",
+  "start": 36.01,
+  "end": 36.53
+ },
+ {
+  "word": "Nvidia",
+  "start": 36.53,
+  "end": 36.89
+ },
+ {
+  "word": "followed",
+  "start": 36.89,
+  "end": 37.33
+ },
+ {
+  "word": "every",
+  "start": 37.33,
+  "end": 37.75
+ },
+ {
+  "word": "export",
+  "start": 37.75,
+  "end": 38.15
+ },
+ {
+  "word": "law",
+  "start": 38.15,
+  "end": 38.43
+ },
+ {
+  "word": "Investors",
+  "start": 38.59,
+  "end": 39.13
+ },
+ {
+  "word": "did",
+  "start": 39.13,
+  "end": 39.37
+ },
+ {
+  "word": "not",
+  "start": 39.37,
+  "end": 39.75
+ },
+ {
+  "word": "wait",
+  "start": 39.75,
+  "end": 40.19
+ },
+ {
+  "word": "Nvidia",
+  "start": 40.19,
+  "end": 40.56
+ },
+ {
+  "word": "slid",
+  "start": 40.56,
+  "end": 40.89
+ },
+ {
+  "word": "three",
+  "start": 40.89,
+  "end": 41.31
+ },
+ {
+  "word": "percent",
+  "start": 41.31,
+  "end": 41.73
+ },
+ {
+  "word": "early",
+  "start": 41.73,
+  "end": 42.2
+ },
+ {
+  "word": "to",
+  "start": 42.2,
+  "end": 42.29
+ },
+ {
+  "word": "around",
+  "start": 42.29,
+  "end": 42.65
+ },
+ {
+  "word": "a",
+  "start": 42.65,
+  "end": 42.71
+ },
+ {
+  "word": "hundred",
+  "start": 42.71,
+  "end": 43.07
+ },
+ {
+  "word": "and",
+  "start": 43.07,
+  "end": 43.17
+ },
+ {
+  "word": "fifty",
+  "start": 43.17,
+  "end": 43.44
+ },
+ {
+  "word": "one",
+  "start": 43.44,
+  "end": 43.78
+ },
+ {
+  "word": "Chip",
+  "start": 43.9,
+  "end": 44.09
+ },
+ {
+  "word": "stocks",
+  "start": 44.09,
+  "end": 44.45
+ },
+ {
+  "word": "fell",
+  "start": 44.45,
+  "end": 44.67
+ },
+ {
+  "word": "with",
+  "start": 44.67,
+  "end": 44.88
+ },
+ {
+  "word": "it",
+  "start": 44.88,
+  "end": 45.18
+ },
+ {
+  "word": "Nasdaq",
+  "start": 45.18,
+  "end": 45.61
+ },
+ {
+  "word": "futures",
+  "start": 45.61,
+  "end": 45.99
+ },
+ {
+  "word": "slid",
+  "start": 45.99,
+  "end": 46.51
+ },
+ {
+  "word": "and",
+  "start": 46.51,
+  "end": 46.68
+ },
+ {
+  "word": "the",
+  "start": 46.68,
+  "end": 46.86
+ },
+ {
+  "word": "ten",
+  "start": 46.86,
+  "end": 47.18
+ },
+ {
+  "word": "year",
+  "start": 47.18,
+  "end": 47.37
+ },
+ {
+  "word": "yield",
+  "start": 47.37,
+  "end": 47.71
+ },
+ {
+  "word": "sat",
+  "start": 47.71,
+  "end": 47.97
+ },
+ {
+  "word": "near",
+  "start": 47.97,
+  "end": 48.13
+ },
+ {
+  "word": "five",
+  "start": 48.13,
+  "end": 48.6
+ },
+ {
+  "word": "point",
+  "start": 48.6,
+  "end": 48.89
+ },
+ {
+  "word": "zero",
+  "start": 48.89,
+  "end": 49.26
+ },
+ {
+  "word": "six",
+  "start": 49.26,
+  "end": 49.62
+ },
+ {
+  "word": "percent",
+  "start": 49.62,
+  "end": 50.28
+ },
+ {
+  "word": "Huang",
+  "start": 50.28,
+  "end": 50.54
+ },
+ {
+  "word": "testifies",
+  "start": 50.54,
+  "end": 51.04
+ },
+ {
+  "word": "in",
+  "start": 51.04,
+  "end": 51.15
+ },
+ {
+  "word": "public",
+  "start": 51.15,
+  "end": 51.56
+ },
+ {
+  "word": "on",
+  "start": 51.56,
+  "end": 51.7
+ },
+ {
+  "word": "Thursday",
+  "start": 51.7,
+  "end": 52.32
+ },
+ {
+  "word": "Until",
+  "start": 52.45,
+  "end": 52.71
+ },
+ {
+  "word": "then",
+  "start": 52.71,
+  "end": 53.03
+ },
+ {
+  "word": "one",
+  "start": 53.2,
+  "end": 53.46
+ },
+ {
+  "word": "question",
+  "start": 53.46,
+  "end": 53.89
+ },
+ {
+  "word": "what",
+  "start": 54.05,
+  "end": 54.48
+ },
+ {
+  "word": "else",
+  "start": 54.48,
+  "end": 54.81
+ },
+ {
+  "word": "did",
+  "start": 54.81,
+  "end": 54.95
+ },
+ {
+  "word": "he",
+  "start": 54.95,
+  "end": 55.06
+ },
+ {
+  "word": "forget",
+  "start": 55.06,
+  "end": 55.69
+ },
+ {
+  "word": "Not",
+  "start": 55.69,
+  "end": 56.08
+ },
+ {
+  "word": "financial",
+  "start": 56.08,
+  "end": 56.58
+ },
+ {
+  "word": "advice",
+  "start": 56.58,
+  "end": 57.01
+ },
+ {
+  "word": "The",
+  "start": 57.19,
+  "end": 57.28
+ },
+ {
+  "word": "Market",
+  "start": 57.28,
+  "end": 57.7
+ },
+ {
+  "word": "Wire",
+  "start": 57.7,
+  "end": 58.18
+ }
+]
