@@ -37,5 +37,10 @@ Title: "BlackRock Flips Back to Overweight in Seven Weeks"
 Kit: ~/workspace/market-wire/twentieth-reel/
 Production only — the 23:00 session releases. NFA final-frame check mandatory.
 
-Stills QA: (pending)
+Stills QA:
+- Round 1 — run 46933769906 (frames 15/350/650/900/1150/1400/1580): hook DEFECT — S1 chip "1 DEC 2026 · BLACKROCK 2027 OUTLOOK" (top 260) overlapped the "7 WEEKS / OF DOUBT" board through its scale-in; S2 "EARLY ADOPTERS" clean, chart label "USE IT" partly behind purple bars (minor, readable); S3 towers dark, windows low-contrast; S4 ADP sign visible at f900 (30s), tiles not yet up (pop 33.0s); S5 "DECEMBER 4 / PAYROLLS" clean; S6 NFA board "NOT FINANCIAL ADVICE" visible and NOT covered by the bull (bull far left, small) — mandatory check PASS.
+- Fix commit 6ae9419: chip top 260 → 70; S3 towers #16233a → #22314e.
+- Round 2 — run 46934980307 (frames 15/570/750/1020/1260/1580): f750 towers lighter, windows visible, "$1.25 TRILLION BY 2030" clean; f1020 ADP tiles "+76K / 4K SHORT" + "+80K / MISS" clean (S4 sign hides at 33.0s by design, tiles carry the labels); f1260 "DECEMBER 4" clean; f1580 NFA board clear. BUT f15: chip at top 70 now overlaps the "THE MARKET WIRE" brand sign — fix moved the collision, did not clear it.
+- Fix commit e86d7db: chip top 70 → 180 (clear gap between brand sign bottom ~115px and hook board top ~275px).
+- Round 3 — run 46935293545 (frames 15/570/750/1020/1260/1580): (pending)
 Final render: (pending)
