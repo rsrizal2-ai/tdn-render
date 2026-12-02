@@ -28,3 +28,9 @@ Composition: FbV13, 1342 frames. CUTS = [0, 3.31, 8.25, 13.26, 19.56, 24.28, 29.
 Title: "125,000 Files Stolen"
 Kit: ~/workspace/the-daily-toon-news/fb-13-video/
 Production only — the 20:00 session releases (parent).
+
+Stills QA: 2 rounds (46824943374, 46825977642) — round 2 grounded the floating
+monitors/file stacks (desk top is y=1.1, not 1.9) and enlarged sign text.
+Final render: run 46826492904 SUCCESS (62 min) but the final-MP4 frame check
+found the closing brand sign hidden behind the shadow figure — brand sign
+raised to y=5.4 and re-rendered as run 46836631007.

@@ -27,3 +27,9 @@ Composition: FbV14, 1162 frames. CUTS = [0, 5.22, 10.95, 15.95, 21.43, 28.48, 34
 Title: "A Baby's First Days. And Last."
 Kit: ~/workspace/the-daily-toon-news/fb-14-video/
 Production only — the 23:00 session releases (parent).
+
+Stills QA: 2 rounds (46824948934, 46825984262) — round 2 enlarged sign text,
+lowered the Grant County map so it no longer stacks under the board.
+Final render: run 46826497964 SUCCESS — 1080x1920, 30 fps, 1162 frames,
+38.78 s, 14.0 MB, -15.69 LUFS / -4.26 dBTP, ffprobe-verified; hook/mid/
+closing frames checked, brand sign fully visible above the crib.

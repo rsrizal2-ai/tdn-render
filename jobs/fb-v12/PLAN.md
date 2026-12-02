@@ -32,3 +32,10 @@ Composition: FbV12, 1298 frames. CUTS = [0, 3.78, 12.19, 17.67, 25.87, 30.74, 37
 Title: "Two Car Bombs, One Day"
 Kit: ~/workspace/the-daily-toon-news/fb-12-video/
 Production only — the 17:00 session releases (parent).
+
+Stills QA: 2 rounds (46824878068, 46825972174) — round 2 enlarged sign text,
+added "AT FIRST, OFFICIALS SAID" sign in S3.
+Final render: run 46830083170 SUCCESS (2nd attempt; 1st attempt 46826486786
+failed on Remotion 30s frame timeout at frame 109, retry with no code change
+succeeded) — 1080x1920, 30 fps, 1298 frames, 43.33 s, 14.2 MB, -15.76 LUFS /
+-4.82 dBTP, ffprobe-verified; hook/mid/closing frames checked.
