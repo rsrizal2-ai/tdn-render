@@ -46,3 +46,7 @@ Production only — the 10:00 session releases. NFA final-frame check mandatory.
 ## Stills QA — round 3 (run 46942946134, completed/success)
 - Frame 60 (t=2.0 s, the exact overlap moment): hook board "-3% / NVIDIA DOWN" fully visible AND the "2 DEC 2026 · BARRON'S" chip sits cleanly BELOW the board with clear separation. FIX VERIFIED — PASS.
 - Triggering final re-render (render 2).
+
+## Final render 2 (run 46943609595, triggered 3 Dec 2026 ~02:45 WITA)
+- Stills QA round 3 PASS (run 46942946134) — chip fix verified.
+- Pending.
