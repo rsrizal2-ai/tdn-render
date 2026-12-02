@@ -1,0 +1,28 @@
+{
+ "composition": "MarketWireV19",
+ "durationInFrames": 1628,
+ "fps": 30,
+ "height": 1280,
+ "job": "market-wire-v19",
+ "output": "market-wire-19-dollar-21-month-high.mp4",
+ "render": {
+  "concurrency": 3,
+  "gl": "swangle",
+  "scale": 1.5
+ },
+ "stills": {
+  "frames": [
+   15,
+   105,
+   225,
+   315,
+   765,
+   1110,
+   1470,
+   1614
+  ],
+  "scale": 0.4
+ },
+ "video": "MARKET WIRE #19 — The Dollar's Twenty-One-Month High (DXY 104.78, yen past 160, 2 Dec 2026)",
+ "width": 720
+}

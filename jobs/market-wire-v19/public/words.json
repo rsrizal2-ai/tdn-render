@@ -1,0 +1,822 @@
+[
+ {
+  "word": "The",
+  "start": 0.0,
+  "end": 0.14
+ },
+ {
+  "word": "dollar",
+  "start": 0.14,
+  "end": 0.48
+ },
+ {
+  "word": "just",
+  "start": 0.48,
+  "end": 0.72
+ },
+ {
+  "word": "hit",
+  "start": 0.72,
+  "end": 0.86
+ },
+ {
+  "word": "a",
+  "start": 0.86,
+  "end": 1.03
+ },
+ {
+  "word": "twenty-one-month",
+  "start": 1.03,
+  "end": 1.95
+ },
+ {
+  "word": "high",
+  "start": 1.95,
+  "end": 2.25
+ },
+ {
+  "word": "And",
+  "start": 2.25,
+  "end": 2.62
+ },
+ {
+  "word": "the",
+  "start": 2.62,
+  "end": 2.69
+ },
+ {
+  "word": "yen",
+  "start": 2.69,
+  "end": 3.21
+ },
+ {
+  "word": "just",
+  "start": 3.21,
+  "end": 3.43
+ },
+ {
+  "word": "broke",
+  "start": 3.43,
+  "end": 3.78
+ },
+ {
+  "word": "the",
+  "start": 3.78,
+  "end": 3.85
+ },
+ {
+  "word": "line",
+  "start": 3.85,
+  "end": 4.25
+ },
+ {
+  "word": "Japan",
+  "start": 4.25,
+  "end": 4.67
+ },
+ {
+  "word": "swore",
+  "start": 4.67,
+  "end": 5.11
+ },
+ {
+  "word": "it",
+  "start": 5.11,
+  "end": 5.17
+ },
+ {
+  "word": "would",
+  "start": 5.17,
+  "end": 5.31
+ },
+ {
+  "word": "defend",
+  "start": 5.31,
+  "end": 5.98
+ },
+ {
+  "word": "The",
+  "start": 5.98,
+  "end": 6.05
+ },
+ {
+  "word": "dollar",
+  "start": 6.05,
+  "end": 6.39
+ },
+ {
+  "word": "index",
+  "start": 6.39,
+  "end": 6.78
+ },
+ {
+  "word": "touched",
+  "start": 6.78,
+  "end": 7.1
+ },
+ {
+  "word": "one",
+  "start": 7.1,
+  "end": 7.41
+ },
+ {
+  "word": "hundred",
+  "start": 7.41,
+  "end": 7.66
+ },
+ {
+  "word": "four",
+  "start": 7.66,
+  "end": 7.95
+ },
+ {
+  "word": "point",
+  "start": 7.95,
+  "end": 8.24
+ },
+ {
+  "word": "seven",
+  "start": 8.24,
+  "end": 8.68
+ },
+ {
+  "word": "eight",
+  "start": 8.68,
+  "end": 9.06
+ },
+ {
+  "word": "its",
+  "start": 9.06,
+  "end": 9.29
+ },
+ {
+  "word": "strongest",
+  "start": 9.29,
+  "end": 9.92
+ },
+ {
+  "word": "since",
+  "start": 9.92,
+  "end": 10.17
+ },
+ {
+  "word": "March",
+  "start": 10.17,
+  "end": 10.62
+ },
+ {
+  "word": "twenty",
+  "start": 10.62,
+  "end": 10.88
+ },
+ {
+  "word": "twenty-five",
+  "start": 10.88,
+  "end": 11.48
+ },
+ {
+  "word": "It",
+  "start": 11.67,
+  "end": 11.76
+ },
+ {
+  "word": "is",
+  "start": 11.76,
+  "end": 11.87
+ },
+ {
+  "word": "up",
+  "start": 11.87,
+  "end": 12.0
+ },
+ {
+  "word": "three",
+  "start": 12.0,
+  "end": 12.43
+ },
+ {
+  "word": "percent",
+  "start": 12.43,
+  "end": 12.89
+ },
+ {
+  "word": "from",
+  "start": 12.89,
+  "end": 13.05
+ },
+ {
+  "word": "its",
+  "start": 13.05,
+  "end": 13.19
+ },
+ {
+  "word": "November",
+  "start": 13.19,
+  "end": 13.65
+ },
+ {
+  "word": "low",
+  "start": 13.65,
+  "end": 14.05
+ },
+ {
+  "word": "and",
+  "start": 14.05,
+  "end": 14.28
+ },
+ {
+  "word": "six",
+  "start": 14.28,
+  "end": 14.7
+ },
+ {
+  "word": "percent",
+  "start": 14.7,
+  "end": 15.07
+ },
+ {
+  "word": "for",
+  "start": 15.07,
+  "end": 15.16
+ },
+ {
+  "word": "the",
+  "start": 15.16,
+  "end": 15.25
+ },
+ {
+  "word": "year",
+  "start": 15.25,
+  "end": 15.73
+ },
+ {
+  "word": "The",
+  "start": 15.73,
+  "end": 15.84
+ },
+ {
+  "word": "move",
+  "start": 15.84,
+  "end": 16.07
+ },
+ {
+  "word": "is",
+  "start": 16.07,
+  "end": 16.25
+ },
+ {
+  "word": "all",
+  "start": 16.25,
+  "end": 16.75
+ },
+ {
+  "word": "about",
+  "start": 16.75,
+  "end": 16.99
+ },
+ {
+  "word": "the",
+  "start": 16.99,
+  "end": 17.06
+ },
+ {
+  "word": "Fed",
+  "start": 17.06,
+  "end": 17.58
+ },
+ {
+  "word": "Strong",
+  "start": 17.58,
+  "end": 17.98
+ },
+ {
+  "word": "jobs",
+  "start": 17.98,
+  "end": 18.32
+ },
+ {
+  "word": "data",
+  "start": 18.32,
+  "end": 18.57
+ },
+ {
+  "word": "and",
+  "start": 18.57,
+  "end": 18.96
+ },
+ {
+  "word": "factory",
+  "start": 18.96,
+  "end": 19.38
+ },
+ {
+  "word": "numbers",
+  "start": 19.38,
+  "end": 19.9
+ },
+ {
+  "word": "have",
+  "start": 19.9,
+  "end": 20.05
+ },
+ {
+  "word": "traders",
+  "start": 20.05,
+  "end": 20.43
+ },
+ {
+  "word": "betting",
+  "start": 20.43,
+  "end": 20.78
+ },
+ {
+  "word": "on",
+  "start": 20.78,
+  "end": 20.88
+ },
+ {
+  "word": "a",
+  "start": 20.88,
+  "end": 20.99
+ },
+ {
+  "word": "more",
+  "start": 20.99,
+  "end": 21.26
+ },
+ {
+  "word": "hawkish",
+  "start": 21.26,
+  "end": 21.84
+ },
+ {
+  "word": "Fed",
+  "start": 21.84,
+  "end": 22.17
+ },
+ {
+  "word": "and",
+  "start": 22.17,
+  "end": 22.62
+ },
+ {
+  "word": "a",
+  "start": 22.62,
+  "end": 22.67
+ },
+ {
+  "word": "bigger",
+  "start": 22.67,
+  "end": 22.96
+ },
+ {
+  "word": "hike",
+  "start": 22.96,
+  "end": 23.3
+ },
+ {
+  "word": "next",
+  "start": 23.3,
+  "end": 23.56
+ },
+ {
+  "word": "week",
+  "start": 23.56,
+  "end": 24.06
+ },
+ {
+  "word": "The",
+  "start": 24.06,
+  "end": 24.13
+ },
+ {
+  "word": "chance",
+  "start": 24.13,
+  "end": 24.43
+ },
+ {
+  "word": "of",
+  "start": 24.43,
+  "end": 24.51
+ },
+ {
+  "word": "a",
+  "start": 24.51,
+  "end": 24.56
+ },
+ {
+  "word": "fifty-basis-point",
+  "start": 24.56,
+  "end": 25.62
+ },
+ {
+  "word": "hike",
+  "start": 25.62,
+  "end": 25.92
+ },
+ {
+  "word": "jumped",
+  "start": 25.92,
+  "end": 26.31
+ },
+ {
+  "word": "to",
+  "start": 26.31,
+  "end": 26.45
+ },
+ {
+  "word": "eleven",
+  "start": 26.45,
+  "end": 27.06
+ },
+ {
+  "word": "percent",
+  "start": 27.06,
+  "end": 27.62
+ },
+ {
+  "word": "from",
+  "start": 27.62,
+  "end": 27.82
+ },
+ {
+  "word": "under",
+  "start": 27.82,
+  "end": 27.98
+ },
+ {
+  "word": "five",
+  "start": 27.98,
+  "end": 28.49
+ },
+ {
+  "word": "A",
+  "start": 28.69,
+  "end": 28.75
+ },
+ {
+  "word": "quarter-point",
+  "start": 28.75,
+  "end": 29.42
+ },
+ {
+  "word": "rise",
+  "start": 29.42,
+  "end": 29.78
+ },
+ {
+  "word": "is",
+  "start": 29.78,
+  "end": 30.05
+ },
+ {
+  "word": "now",
+  "start": 30.05,
+  "end": 30.24
+ },
+ {
+  "word": "seen",
+  "start": 30.24,
+  "end": 30.53
+ },
+ {
+  "word": "as",
+  "start": 30.53,
+  "end": 30.69
+ },
+ {
+  "word": "near",
+  "start": 30.69,
+  "end": 31.06
+ },
+ {
+  "word": "certain",
+  "start": 31.06,
+  "end": 31.75
+ },
+ {
+  "word": "The",
+  "start": 31.75,
+  "end": 31.84
+ },
+ {
+  "word": "yen",
+  "start": 31.84,
+  "end": 32.21
+ },
+ {
+  "word": "paid",
+  "start": 32.21,
+  "end": 32.42
+ },
+ {
+  "word": "the",
+  "start": 32.42,
+  "end": 32.48
+ },
+ {
+  "word": "price",
+  "start": 32.48,
+  "end": 32.92
+ },
+ {
+  "word": "It",
+  "start": 33.07,
+  "end": 33.22
+ },
+ {
+  "word": "slid",
+  "start": 33.22,
+  "end": 33.6
+ },
+ {
+  "word": "past",
+  "start": 33.6,
+  "end": 33.91
+ },
+ {
+  "word": "one",
+  "start": 33.91,
+  "end": 34.27
+ },
+ {
+  "word": "hundred",
+  "start": 34.27,
+  "end": 34.53
+ },
+ {
+  "word": "sixty",
+  "start": 34.53,
+  "end": 34.91
+ },
+ {
+  "word": "per",
+  "start": 34.91,
+  "end": 35.07
+ },
+ {
+  "word": "dollar",
+  "start": 35.07,
+  "end": 35.56
+ },
+ {
+  "word": "to",
+  "start": 35.56,
+  "end": 35.76
+ },
+ {
+  "word": "one",
+  "start": 35.76,
+  "end": 36.02
+ },
+ {
+  "word": "hundred",
+  "start": 36.02,
+  "end": 36.25
+ },
+ {
+  "word": "sixty-one",
+  "start": 36.25,
+  "end": 36.96
+ },
+ {
+  "word": "point",
+  "start": 36.96,
+  "end": 37.2
+ },
+ {
+  "word": "four",
+  "start": 37.2,
+  "end": 37.54
+ },
+ {
+  "word": "seven",
+  "start": 37.54,
+  "end": 38.04
+ },
+ {
+  "word": "a",
+  "start": 38.04,
+  "end": 38.1
+ },
+ {
+  "word": "four-month",
+  "start": 38.1,
+  "end": 38.76
+ },
+ {
+  "word": "low",
+  "start": 38.76,
+  "end": 39.11
+ },
+ {
+  "word": "That",
+  "start": 39.26,
+  "end": 39.6
+ },
+ {
+  "word": "is",
+  "start": 39.6,
+  "end": 39.73
+ },
+ {
+  "word": "the",
+  "start": 39.73,
+  "end": 39.8
+ },
+ {
+  "word": "level",
+  "start": 39.8,
+  "end": 40.1
+ },
+ {
+  "word": "where",
+  "start": 40.1,
+  "end": 40.3
+ },
+ {
+  "word": "Tokyo",
+  "start": 40.3,
+  "end": 40.82
+ },
+ {
+  "word": "usually",
+  "start": 40.82,
+  "end": 41.37
+ },
+ {
+  "word": "steps",
+  "start": 41.37,
+  "end": 41.75
+ },
+ {
+  "word": "in",
+  "start": 41.75,
+  "end": 42.13
+ },
+ {
+  "word": "Finance",
+  "start": 42.13,
+  "end": 42.51
+ },
+ {
+  "word": "Minister",
+  "start": 42.51,
+  "end": 42.9
+ },
+ {
+  "word": "Katayama",
+  "start": 42.9,
+  "end": 43.54
+ },
+ {
+  "word": "says",
+  "start": 43.54,
+  "end": 43.91
+ },
+ {
+  "word": "Japan",
+  "start": 43.91,
+  "end": 44.37
+ },
+ {
+  "word": "is",
+  "start": 44.37,
+  "end": 44.48
+ },
+ {
+  "word": "ready",
+  "start": 44.48,
+  "end": 44.9
+ },
+ {
+  "word": "to",
+  "start": 44.9,
+  "end": 45.01
+ },
+ {
+  "word": "act",
+  "start": 45.01,
+  "end": 45.4
+ },
+ {
+  "word": "The",
+  "start": 45.6,
+  "end": 45.68
+ },
+ {
+  "word": "euro",
+  "start": 45.68,
+  "end": 46.18
+ },
+ {
+  "word": "fell",
+  "start": 46.18,
+  "end": 46.45
+ },
+ {
+  "word": "to",
+  "start": 46.45,
+  "end": 46.57
+ },
+ {
+  "word": "its",
+  "start": 46.57,
+  "end": 46.7
+ },
+ {
+  "word": "weakest",
+  "start": 46.7,
+  "end": 47.35
+ },
+ {
+  "word": "since",
+  "start": 47.35,
+  "end": 47.57
+ },
+ {
+  "word": "April",
+  "start": 47.57,
+  "end": 47.99
+ },
+ {
+  "word": "Sterling",
+  "start": 48.14,
+  "end": 48.76
+ },
+ {
+  "word": "is",
+  "start": 48.76,
+  "end": 48.97
+ },
+ {
+  "word": "near",
+  "start": 48.97,
+  "end": 49.2
+ },
+ {
+  "word": "a",
+  "start": 49.2,
+  "end": 49.26
+ },
+ {
+  "word": "twenty-month",
+  "start": 49.26,
+  "end": 50.07
+ },
+ {
+  "word": "low",
+  "start": 50.07,
+  "end": 50.46
+ },
+ {
+  "word": "The",
+  "start": 50.6,
+  "end": 50.68
+ },
+ {
+  "word": "Fed",
+  "start": 50.68,
+  "end": 50.96
+ },
+ {
+  "word": "meets",
+  "start": 50.96,
+  "end": 51.3
+ },
+ {
+  "word": "December",
+  "start": 51.3,
+  "end": 51.76
+ },
+ {
+  "word": "eighth",
+  "start": 51.76,
+  "end": 52.05
+ },
+ {
+  "word": "and",
+  "start": 52.05,
+  "end": 52.15
+ },
+ {
+  "word": "ninth",
+  "start": 52.15,
+  "end": 52.59
+ },
+ {
+  "word": "Not",
+  "start": 52.74,
+  "end": 53.17
+ },
+ {
+  "word": "financial",
+  "start": 53.17,
+  "end": 53.69
+ },
+ {
+  "word": "advice",
+  "start": 53.69,
+  "end": 54.19
+ }
+]
