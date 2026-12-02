@@ -36,5 +36,8 @@ Title: "The Dollar's Twenty-One-Month High"
 Kit: ~/workspace/market-wire/nineteenth-reel/
 Production only — the MARKET WIRE 17:00 session releases (parent).
 
-Stills QA: (runs logged below)
+Stills QA: passed after 3 rounds (runs 46933888429, 46934174709, 46934597152;
+round 2 fixed S1 hook board to 0.25 s and the euro/sterling tile pill
+clipping; round 3 dropped the S1 source chip, which covered the hook board's
+first line — verified on round-3 stills).
 Final render: (run id logged below)

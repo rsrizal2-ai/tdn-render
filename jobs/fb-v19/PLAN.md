@@ -32,5 +32,8 @@ Title: "Fifteen Missing in the Dark"
 Kit: ~/workspace/the-daily-toon-news/fb-19-video/
 Production only — the FB 20:00 session releases (parent).
 
-Stills QA: (runs logged below)
+Stills QA: passed after 2 rounds (runs 46933894096, 46934177222; round 2 fixed
+the harbour clock hands to 2:30, the rescue cabin behind the sailors, the S7
+tally board clear of the wall, and the S1 sailors in frame — all verified on
+round-2 stills).
 Final render: (run id logged below)
