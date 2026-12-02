@@ -183,7 +183,7 @@ const S4 = ({ t, f }: Ctx) => {
     <Box p={[0, 0.6, -6.0]} s={[10.0, 1.2, 3.0]} color="#2c2c38" line={2} />
     <Statuette p={[-3.2, 1.2, -5.6]} />
     <Statuette p={[3.2, 1.2, -5.6]} />
-    <Box p={[0.2, 2.4, -4.2]} s={[2.2, 0.16, 1.4]} color="#c9a227" line={2} />
+    {aK > 0.02 ? <Box p={[1.6, 1.9, -4.2]} s={[2.2, 0.16, 1.4]} color="#c9a227" line={2} /> : null}
     <Person p={[0, 0, -4.4]} h={3.85} look={actor} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5 }} />
     <Person p={[-5.8, 0, -4.4]} h={3.7} look={exec1} f={f} pose={{ mood: "deadpan", arms: "down", lookX: 0.5 }} />
     <Person p={[5.8, 0, -4.4]} h={3.7} look={woman} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.5 }} />
@@ -238,10 +238,6 @@ const S6 = ({ t, f }: Ctx) => {
     <Floor kind="tile" a="#0c1626" b="#0a1220" unit={2.6} w={60} d={52} />
     <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#16233a" line={0} />
     {/* a night marquee: the cinema sign glows, one figure looks up */}
-    <CanvasPlane p={[0, 8.6, -9.8]} s={[11.0, 2.2]} px={[1024, 205]} frame="#c9a227" draw={(c, W, H) => {
-      c.fillStyle = "#101828"; c.fillRect(0, 0, W, H);
-      c.fillStyle = "#ffd36a"; c.font = "900 92px Inter, Arial"; c.textAlign = "center"; c.textBaseline = "middle"; c.fillText("★ MICHAEL CAINE ★", W / 2, H / 2);
-    }} />
     <Reel p={[-5.6, 0, -5.0]} />
     <Reel p={[5.6, 0, -5.0]} />
     <Person p={[0, 0, -3.4]} h={3.85} look={actor} f={f} pose={{ mood: "sad", arms: "down", lookX: 0 }} />
