@@ -1,0 +1,1002 @@
+[
+ {
+  "word": "Three",
+  "start": 0.0,
+  "end": 0.27
+ },
+ {
+  "word": "tankers",
+  "start": 0.27,
+  "end": 0.78
+ },
+ {
+  "word": "hit",
+  "start": 0.78,
+  "end": 0.97
+ },
+ {
+  "word": "mines",
+  "start": 0.97,
+  "end": 1.59
+ },
+ {
+  "word": "in",
+  "start": 1.59,
+  "end": 1.67
+ },
+ {
+  "word": "the",
+  "start": 1.67,
+  "end": 1.74
+ },
+ {
+  "word": "Strait",
+  "start": 1.74,
+  "end": 2.06
+ },
+ {
+  "word": "of",
+  "start": 2.06,
+  "end": 2.15
+ },
+ {
+  "word": "Hormuz",
+  "start": 2.15,
+  "end": 2.89
+ },
+ {
+  "word": "and",
+  "start": 2.89,
+  "end": 3.3
+ },
+ {
+  "word": "oil",
+  "start": 3.3,
+  "end": 3.57
+ },
+ {
+  "word": "prices",
+  "start": 3.57,
+  "end": 3.98
+ },
+ {
+  "word": "jumped",
+  "start": 3.98,
+  "end": 4.28
+ },
+ {
+  "word": "almost",
+  "start": 4.28,
+  "end": 4.68
+ },
+ {
+  "word": "five",
+  "start": 4.68,
+  "end": 5.17
+ },
+ {
+  "word": "percent",
+  "start": 5.17,
+  "end": 5.71
+ },
+ {
+  "word": "in",
+  "start": 5.71,
+  "end": 5.81
+ },
+ {
+  "word": "one",
+  "start": 5.81,
+  "end": 6.21
+ },
+ {
+  "word": "day",
+  "start": 6.21,
+  "end": 6.57
+ },
+ {
+  "word": "Iran's",
+  "start": 6.76,
+  "end": 7.15
+ },
+ {
+  "word": "Revolutionary",
+  "start": 7.15,
+  "end": 7.81
+ },
+ {
+  "word": "Guards",
+  "start": 7.81,
+  "end": 8.19
+ },
+ {
+  "word": "navy",
+  "start": 8.19,
+  "end": 8.7
+ },
+ {
+  "word": "says",
+  "start": 8.7,
+  "end": 9.1
+ },
+ {
+  "word": "three",
+  "start": 9.1,
+  "end": 9.55
+ },
+ {
+  "word": "oil",
+  "start": 9.55,
+  "end": 9.85
+ },
+ {
+  "word": "tankers",
+  "start": 9.85,
+  "end": 10.26
+ },
+ {
+  "word": "struck",
+  "start": 10.26,
+  "end": 10.61
+ },
+ {
+  "word": "naval",
+  "start": 10.61,
+  "end": 11.06
+ },
+ {
+  "word": "mines",
+  "start": 11.06,
+  "end": 11.42
+ },
+ {
+  "word": "on",
+  "start": 11.42,
+  "end": 11.56
+ },
+ {
+  "word": "Tuesday",
+  "start": 11.56,
+  "end": 12.1
+ },
+ {
+  "word": "while",
+  "start": 12.22,
+  "end": 12.52
+ },
+ {
+  "word": "trying",
+  "start": 12.52,
+  "end": 12.82
+ },
+ {
+  "word": "to",
+  "start": 12.82,
+  "end": 12.9
+ },
+ {
+  "word": "leave",
+  "start": 12.9,
+  "end": 13.32
+ },
+ {
+  "word": "the",
+  "start": 13.32,
+  "end": 13.41
+ },
+ {
+  "word": "strait",
+  "start": 13.41,
+  "end": 13.86
+ },
+ {
+  "word": "through",
+  "start": 13.86,
+  "end": 14.24
+ },
+ {
+  "word": "a",
+  "start": 14.24,
+  "end": 14.3
+ },
+ {
+  "word": "route",
+  "start": 14.3,
+  "end": 14.75
+ },
+ {
+  "word": "Iran",
+  "start": 14.75,
+  "end": 15.14
+ },
+ {
+  "word": "calls",
+  "start": 15.14,
+  "end": 15.52
+ },
+ {
+  "word": "unauthorised",
+  "start": 15.64,
+  "end": 16.51
+ },
+ {
+  "word": "Two",
+  "start": 16.68,
+  "end": 17.03
+ },
+ {
+  "word": "exploded",
+  "start": 17.03,
+  "end": 18.02
+ },
+ {
+  "word": "A",
+  "start": 18.02,
+  "end": 18.09
+ },
+ {
+  "word": "third",
+  "start": 18.09,
+  "end": 18.48
+ },
+ {
+  "word": "caught",
+  "start": 18.48,
+  "end": 18.73
+ },
+ {
+  "word": "fire",
+  "start": 18.73,
+  "end": 19.25
+ },
+ {
+  "word": "north",
+  "start": 19.25,
+  "end": 19.62
+ },
+ {
+  "word": "of",
+  "start": 19.62,
+  "end": 19.9
+ },
+ {
+  "word": "Oman's",
+  "start": 19.9,
+  "end": 20.42
+ },
+ {
+  "word": "Musandam",
+  "start": 20.42,
+  "end": 20.99
+ },
+ {
+  "word": "peninsula",
+  "start": 20.99,
+  "end": 21.55
+ },
+ {
+  "word": "Iran",
+  "start": 21.73,
+  "end": 22.13
+ },
+ {
+  "word": "named",
+  "start": 22.13,
+  "end": 22.52
+ },
+ {
+  "word": "none",
+  "start": 22.52,
+  "end": 22.98
+ },
+ {
+  "word": "of",
+  "start": 22.98,
+  "end": 23.08
+ },
+ {
+  "word": "the",
+  "start": 23.08,
+  "end": 23.15
+ },
+ {
+  "word": "ships",
+  "start": 23.15,
+  "end": 23.64
+ },
+ {
+  "word": "and",
+  "start": 23.64,
+  "end": 23.94
+ },
+ {
+  "word": "said",
+  "start": 23.94,
+  "end": 24.23
+ },
+ {
+  "word": "nothing",
+  "start": 24.23,
+  "end": 24.84
+ },
+ {
+  "word": "about",
+  "start": 24.84,
+  "end": 25.06
+ },
+ {
+  "word": "the",
+  "start": 25.06,
+  "end": 25.13
+ },
+ {
+  "word": "crews",
+  "start": 25.13,
+  "end": 25.7
+ },
+ {
+  "word": "And",
+  "start": 25.7,
+  "end": 26.15
+ },
+ {
+  "word": "no",
+  "start": 26.15,
+  "end": 26.59
+ },
+ {
+  "word": "outside",
+  "start": 26.59,
+  "end": 27.03
+ },
+ {
+  "word": "authority",
+  "start": 27.03,
+  "end": 27.53
+ },
+ {
+  "word": "has",
+  "start": 27.53,
+  "end": 27.75
+ },
+ {
+  "word": "confirmed",
+  "start": 27.75,
+  "end": 28.4
+ },
+ {
+  "word": "the",
+  "start": 28.4,
+  "end": 28.46
+ },
+ {
+  "word": "mine",
+  "start": 28.46,
+  "end": 28.76
+ },
+ {
+  "word": "strikes",
+  "start": 28.76,
+  "end": 29.19
+ },
+ {
+  "word": "But",
+  "start": 29.19,
+  "end": 29.46
+ },
+ {
+  "word": "the",
+  "start": 29.46,
+  "end": 29.62
+ },
+ {
+  "word": "markets",
+  "start": 29.62,
+  "end": 30.01
+ },
+ {
+  "word": "moved",
+  "start": 30.01,
+  "end": 30.29
+ },
+ {
+  "word": "anyway",
+  "start": 30.29,
+  "end": 30.77
+ },
+ {
+  "word": "Brent",
+  "start": 30.93,
+  "end": 31.22
+ },
+ {
+  "word": "crude",
+  "start": 31.22,
+  "end": 31.61
+ },
+ {
+  "word": "jumped",
+  "start": 31.61,
+  "end": 31.95
+ },
+ {
+  "word": "nearly",
+  "start": 31.95,
+  "end": 32.26
+ },
+ {
+  "word": "five",
+  "start": 32.26,
+  "end": 32.79
+ },
+ {
+  "word": "percent",
+  "start": 32.79,
+  "end": 33.38
+ },
+ {
+  "word": "to",
+  "start": 33.38,
+  "end": 33.56
+ },
+ {
+  "word": "about",
+  "start": 33.56,
+  "end": 33.88
+ },
+ {
+  "word": "ninety-five",
+  "start": 33.88,
+  "end": 34.74
+ },
+ {
+  "word": "dollars",
+  "start": 34.74,
+  "end": 35.12
+ },
+ {
+  "word": "a",
+  "start": 35.12,
+  "end": 35.15
+ },
+ {
+  "word": "barrel",
+  "start": 35.15,
+  "end": 35.74
+ },
+ {
+  "word": "American",
+  "start": 35.74,
+  "end": 36.2
+ },
+ {
+  "word": "oil",
+  "start": 36.2,
+  "end": 36.56
+ },
+ {
+  "word": "rose",
+  "start": 36.56,
+  "end": 36.97
+ },
+ {
+  "word": "almost",
+  "start": 36.97,
+  "end": 37.31
+ },
+ {
+  "word": "as",
+  "start": 37.31,
+  "end": 37.43
+ },
+ {
+  "word": "much",
+  "start": 37.43,
+  "end": 37.84
+ },
+ {
+  "word": "to",
+  "start": 37.84,
+  "end": 37.98
+ },
+ {
+  "word": "about",
+  "start": 37.98,
+  "end": 38.34
+ },
+ {
+  "word": "eighty-six",
+  "start": 38.34,
+  "end": 39.04
+ },
+ {
+  "word": "fifty",
+  "start": 39.04,
+  "end": 39.5
+ },
+ {
+  "word": "Here",
+  "start": 39.68,
+  "end": 39.95
+ },
+ {
+  "word": "is",
+  "start": 39.95,
+  "end": 40.06
+ },
+ {
+  "word": "why",
+  "start": 40.06,
+  "end": 40.29
+ },
+ {
+  "word": "one",
+  "start": 40.29,
+  "end": 40.77
+ },
+ {
+  "word": "narrow",
+  "start": 40.77,
+  "end": 41.35
+ },
+ {
+  "word": "strait",
+  "start": 41.35,
+  "end": 41.84
+ },
+ {
+  "word": "matters",
+  "start": 41.84,
+  "end": 42.34
+ },
+ {
+  "word": "so",
+  "start": 42.34,
+  "end": 42.72
+ },
+ {
+  "word": "much",
+  "start": 42.72,
+  "end": 43.13
+ },
+ {
+  "word": "About",
+  "start": 43.27,
+  "end": 43.58
+ },
+ {
+  "word": "twenty",
+  "start": 43.58,
+  "end": 44.21
+ },
+ {
+  "word": "million",
+  "start": 44.21,
+  "end": 44.93
+ },
+ {
+  "word": "barrels",
+  "start": 44.93,
+  "end": 45.36
+ },
+ {
+  "word": "of",
+  "start": 45.36,
+  "end": 45.46
+ },
+ {
+  "word": "oil",
+  "start": 45.46,
+  "end": 45.93
+ },
+ {
+  "word": "and",
+  "start": 45.93,
+  "end": 46.05
+ },
+ {
+  "word": "fuel",
+  "start": 46.05,
+  "end": 46.49
+ },
+ {
+  "word": "pass",
+  "start": 46.49,
+  "end": 46.82
+ },
+ {
+  "word": "through",
+  "start": 46.82,
+  "end": 47.05
+ },
+ {
+  "word": "Hormuz",
+  "start": 47.05,
+  "end": 47.62
+ },
+ {
+  "word": "every",
+  "start": 47.62,
+  "end": 48.09
+ },
+ {
+  "word": "day",
+  "start": 48.09,
+  "end": 48.55
+ },
+ {
+  "word": "It",
+  "start": 48.55,
+  "end": 48.65
+ },
+ {
+  "word": "is",
+  "start": 48.65,
+  "end": 48.78
+ },
+ {
+  "word": "the",
+  "start": 48.78,
+  "end": 49.04
+ },
+ {
+  "word": "only",
+  "start": 49.04,
+  "end": 49.52
+ },
+ {
+  "word": "sea",
+  "start": 49.52,
+  "end": 49.86
+ },
+ {
+  "word": "exit",
+  "start": 49.86,
+  "end": 50.25
+ },
+ {
+  "word": "from",
+  "start": 50.25,
+  "end": 50.43
+ },
+ {
+  "word": "the",
+  "start": 50.43,
+  "end": 50.49
+ },
+ {
+  "word": "Persian",
+  "start": 50.49,
+  "end": 50.88
+ },
+ {
+  "word": "Gulf",
+  "start": 50.88,
+  "end": 51.25
+ },
+ {
+  "word": "Iran's",
+  "start": 51.48,
+  "end": 52.06
+ },
+ {
+  "word": "top",
+  "start": 52.06,
+  "end": 52.4
+ },
+ {
+  "word": "negotiator",
+  "start": 52.4,
+  "end": 53.09
+ },
+ {
+  "word": "went",
+  "start": 53.09,
+  "end": 53.31
+ },
+ {
+  "word": "further",
+  "start": 53.31,
+  "end": 53.89
+ },
+ {
+  "word": "If",
+  "start": 54.05,
+  "end": 54.3
+ },
+ {
+  "word": "Iran",
+  "start": 54.3,
+  "end": 54.82
+ },
+ {
+  "word": "cannot",
+  "start": 54.82,
+  "end": 55.39
+ },
+ {
+  "word": "sell",
+  "start": 55.39,
+  "end": 55.69
+ },
+ {
+  "word": "its",
+  "start": 55.69,
+  "end": 55.83
+ },
+ {
+  "word": "oil",
+  "start": 55.83,
+  "end": 56.22
+ },
+ {
+  "word": "he",
+  "start": 56.22,
+  "end": 56.33
+ },
+ {
+  "word": "warned",
+  "start": 56.33,
+  "end": 56.83
+ },
+ {
+  "word": "no",
+  "start": 56.83,
+  "end": 57.3
+ },
+ {
+  "word": "one",
+  "start": 57.3,
+  "end": 57.5
+ },
+ {
+  "word": "in",
+  "start": 57.5,
+  "end": 57.59
+ },
+ {
+  "word": "the",
+  "start": 57.59,
+  "end": 57.67
+ },
+ {
+  "word": "Gulf",
+  "start": 57.67,
+  "end": 58.01
+ },
+ {
+  "word": "will",
+  "start": 58.01,
+  "end": 58.29
+ },
+ {
+  "word": "America's",
+  "start": 58.55,
+  "end": 59.0
+ },
+ {
+  "word": "military",
+  "start": 59.0,
+  "end": 59.7
+ },
+ {
+  "word": "says",
+  "start": 59.7,
+  "end": 60.04
+ },
+ {
+  "word": "the",
+  "start": 60.04,
+  "end": 60.27
+ },
+ {
+  "word": "main",
+  "start": 60.27,
+  "end": 60.65
+ },
+ {
+  "word": "shipping",
+  "start": 60.65,
+  "end": 61.07
+ },
+ {
+  "word": "lanes",
+  "start": 61.07,
+  "end": 61.36
+ },
+ {
+  "word": "are",
+  "start": 61.36,
+  "end": 61.42
+ },
+ {
+  "word": "still",
+  "start": 61.42,
+  "end": 61.71
+ },
+ {
+  "word": "clear",
+  "start": 61.71,
+  "end": 62.22
+ },
+ {
+  "word": "Two",
+  "start": 62.37,
+  "end": 62.57
+ },
+ {
+  "word": "days",
+  "start": 62.57,
+  "end": 62.84
+ },
+ {
+  "word": "earlier",
+  "start": 62.84,
+  "end": 63.4
+ },
+ {
+  "word": "it",
+  "start": 63.4,
+  "end": 63.6
+ },
+ {
+  "word": "destroyed",
+  "start": 63.6,
+  "end": 64.18
+ },
+ {
+  "word": "an",
+  "start": 64.18,
+  "end": 64.37
+ },
+ {
+  "word": "Iranian",
+  "start": 64.37,
+  "end": 64.9
+ },
+ {
+  "word": "sea",
+  "start": 64.9,
+  "end": 65.21
+ },
+ {
+  "word": "drone",
+  "start": 65.21,
+  "end": 65.67
+ },
+ {
+  "word": "it",
+  "start": 65.67,
+  "end": 65.83
+ },
+ {
+  "word": "says",
+  "start": 65.83,
+  "end": 66.14
+ },
+ {
+  "word": "was",
+  "start": 66.14,
+  "end": 66.44
+ },
+ {
+  "word": "about",
+  "start": 66.44,
+  "end": 66.77
+ },
+ {
+  "word": "to",
+  "start": 66.77,
+  "end": 66.87
+ },
+ {
+  "word": "lay",
+  "start": 66.87,
+  "end": 67.08
+ },
+ {
+  "word": "mines",
+  "start": 67.08,
+  "end": 67.72
+ },
+ {
+  "word": "Three",
+  "start": 67.87,
+  "end": 68.26
+ },
+ {
+  "word": "explosions",
+  "start": 68.26,
+  "end": 69.17
+ },
+ {
+  "word": "No",
+  "start": 69.17,
+  "end": 69.61
+ },
+ {
+  "word": "names",
+  "start": 69.61,
+  "end": 70.17
+ },
+ {
+  "word": "No",
+  "start": 70.17,
+  "end": 70.5
+ },
+ {
+  "word": "confirmation",
+  "start": 70.5,
+  "end": 71.32
+ },
+ {
+  "word": "And",
+  "start": 71.32,
+  "end": 71.74
+ },
+ {
+  "word": "the",
+  "start": 71.74,
+  "end": 71.83
+ },
+ {
+  "word": "world's",
+  "start": 71.83,
+  "end": 72.22
+ },
+ {
+  "word": "most",
+  "start": 72.22,
+  "end": 72.45
+ },
+ {
+  "word": "important",
+  "start": 72.45,
+  "end": 73.23
+ },
+ {
+  "word": "oil",
+  "start": 73.23,
+  "end": 73.54
+ },
+ {
+  "word": "chokepoint",
+  "start": 73.54,
+  "end": 74.3
+ },
+ {
+  "word": "suddenly",
+  "start": 74.3,
+  "end": 74.91
+ },
+ {
+  "word": "on",
+  "start": 74.91,
+  "end": 75.12
+ },
+ {
+  "word": "edge",
+  "start": 75.12,
+  "end": 75.57
+ },
+ {
+  "word": "The",
+  "start": 75.73,
+  "end": 75.82
+ },
+ {
+  "word": "Daily",
+  "start": 75.82,
+  "end": 76.28
+ },
+ {
+  "word": "Toon",
+  "start": 76.28,
+  "end": 76.68
+ },
+ {
+  "word": "News",
+  "start": 76.68,
+  "end": 77.18
+ }
+]
