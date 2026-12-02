@@ -39,4 +39,4 @@ Stills QA:
 - Round 1 — run 46933763354 (frames 15/200/400/650/850/1050/1250/1380): hook "704,000 FORDS" clean; S2 board not yet up at f200 (pops 7.2s); S3 "CRACKED CATALYST" + converter OK; S4 "2 DEATHS / POSSIBLY LINKED" clean; S4 DEFECT at f850 — sign "FIRST SEEN: JANUARY 2023" hidden behind the calendar (same height, calendar z in front); S5 "CALL A DEALER NOW" clean; S6 "ENGINE LOUDER?" clean; closing brand sign clean.
 - Fix commit 6ae9419: S4 sign moved y 6.6 → 3.6 (below calendar, in the clear band above the floor).
 - Round 2 — run 46934971990 (frames 15/260/400/850/1250/1380): f260 "704,152 / RECALLED" board now visible; f850 sign fully visible below calendar — FIX VERIFIED; f400/f1250/f1380 clean. PASS.
-Final render: run 46935283932 (pending)
+Final render: run 46935283932 (pending) — SUCCESS. 1080x1920, 30 fps, 47.25 s, 13.96 MB, −15.6 LUFS. Frame grabs verified: hook "704,000 FORDS" readable, mid calendar + report stack clean, closing brand sign clean.

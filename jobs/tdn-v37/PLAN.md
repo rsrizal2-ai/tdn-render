@@ -40,4 +40,4 @@ Stills QA:
 - Round 1 — run 46933756694 (frames 15/300/600/1050/1450/1750/1930): hook board clean; S2 bars not yet grown at f300 (timing); S3 OK; S4 DEFECT — month tiles overflow frame edges (5 tiles x -8.4..8.4, w 3.6 cut both sides); S5 "12 OF 27" board not yet up at f1450 (timing, pops 48.6s); S6 minor — leftmost grey car (x -4.6) cut at edge; closing board clean, brand sign not yet up at f1930 (pops 64.8s).
 - Fix commit 6ae9419: S4 tiles shrunk (x -6.4..6.4, w 2.9, fonts 56/72); S6 cars nudged in (-4.2/-1.0/2.2/4.6), characters to ±5.4.
 - Round 2 — run 46934966263 (frames 15/510/1200/1500/1970): f510 bars grown, 23% vs 22% clean; f1200 all 5 month tiles + checkmarks fit, board clean; f1500 "12 OF 27 COUNTRIES" board + map clean; f1970 brand sign up, all 4 cars in frame. PASS. Minor known: S4/S2 edge characters' outer shoulders slightly cut (faces fully readable).
-Final render: run 46935275989 (pending)
+Final render: run 46935275989 (pending) — SUCCESS. 1080x1920, 30 fps, 66.39 s, 21.05 MB, −15.7 LUFS. Frame grabs verified: hook "2.6M ELECTRIC / 2.5M PETROL" readable, mid "HYBRIDS BURN PETROL TOO" + stacks clean, closing brand sign + 4 cars in frame.
