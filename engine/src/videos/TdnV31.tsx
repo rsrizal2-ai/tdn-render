@@ -129,9 +129,9 @@ const S2 = ({ t, f }: Ctx) => {
     <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#26334d" line={0} />
     <Lectern p={[0, 0, -5.4]} h={2.2} color="#2a1846" label="SPEAKER" />
     <Person p={[-3.4, 0, -4.6]} h={3.85} look={speaker} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.7, armR: [0.8, 0.5], lookX: 0.5 }} />
-    <Person p={[-5.6, 0, -2.6]} h={3.7} look={mpGreen} f={f} pose={{ mood: "deadpan", arms: "up", armK: 0.7, armR: [0.5, 1.2], lookX: 0.4 }} />
+    <Person p={[-4.8, 0, -2.6]} h={3.7} look={mpGreen} f={f} pose={{ mood: "deadpan", arms: "up", armK: 0.7, armR: [0.5, 1.2], lookX: 0.4 }} />
     <Person p={[3.6, 0, -2.6]} h={3.7} look={mpRed} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.5, nerv: 0.3 }} />
-    <Person p={[5.8, 0, -2.6]} h={3.7} look={mpGreen} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.4 }} />
+    <Person p={[4.8, 0, -2.6]} h={3.7} look={mpGreen} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.4 }} />
     <Sign p={[0, 17.4, -12]} s={[10.8, 0.95]} text="TUESDAY — DECEMBER 1" bg="#101828" fg="#ffd36a" size={84} frame="#c9a227" />
     {bK > 0.02 && t < 9.7 ? <group position={[0, 13.6, -11]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#101828" frame="#c9a227" lines={[{ t: "LOK SABHA PASSES", s: 64, c: "#ffd36a" }, { t: "132ND AMENDMENT", s: 64, c: "#f5f7fa" }]} /></group> : null}
     {vK > 0.02 && t < 13.1 ? <group position={[0, 10.2, -10]} scale={[vK, vK, 1]}><Stamp p={[0, 0, 0]} w={11.2} text="363 – 166" color="#2fd46a" /></group> : null}
@@ -181,7 +181,7 @@ const S4 = ({ t, f }: Ctx) => {
     <Lights warm="#ffd9c4" />
     <Floor kind="tile" a="#1d1426" b="#150e1d" unit={2.6} w={60} d={52} />
     <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#241430" line={0} />
-    <Calendar p={[0, 7.0, -7.0]} month="APRIL" day="2026" s={2.6} mark="X" markK={1} />
+    <Calendar p={[0, 7.0, -7.0]} month="APRIL" day="17" s={2.6} mark="X" markK={1} />
     <Person p={[-3.6, 0, -2.6]} h={3.85} look={mpRed} f={f} pose={{ mood: "worry", arms: "down", lookX: 0.5, hunch: 0.3, nerv: 0.3 }} />
     <Person p={[3.6, 0, -2.6]} h={3.85} look={mpGreen} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: -0.5 }} />
     <Plant p={[-8.6, 0, -4.4]} />
