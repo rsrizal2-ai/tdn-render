@@ -1,0 +1,802 @@
+[
+ {
+  "word": "Yesterday",
+  "start": 0.0,
+  "end": 0.58
+ },
+ {
+  "word": "Alphabet",
+  "start": 0.58,
+  "end": 1.06
+ },
+ {
+  "word": "jumped",
+  "start": 1.06,
+  "end": 1.44
+ },
+ {
+  "word": "seven",
+  "start": 1.44,
+  "end": 1.91
+ },
+ {
+  "word": "point",
+  "start": 1.91,
+  "end": 2.24
+ },
+ {
+  "word": "three",
+  "start": 2.24,
+  "end": 2.59
+ },
+ {
+  "word": "five",
+  "start": 2.59,
+  "end": 2.93
+ },
+ {
+  "word": "percent",
+  "start": 2.93,
+  "end": 3.45
+ },
+ {
+  "word": "in",
+  "start": 3.45,
+  "end": 3.54
+ },
+ {
+  "word": "a",
+  "start": 3.54,
+  "end": 3.59
+ },
+ {
+  "word": "single",
+  "start": 3.59,
+  "end": 4.1
+ },
+ {
+  "word": "day",
+  "start": 4.1,
+  "end": 4.52
+ },
+ {
+  "word": "its",
+  "start": 4.52,
+  "end": 4.63
+ },
+ {
+  "word": "biggest",
+  "start": 4.63,
+  "end": 5.01
+ },
+ {
+  "word": "gain",
+  "start": 5.01,
+  "end": 5.26
+ },
+ {
+  "word": "in",
+  "start": 5.26,
+  "end": 5.37
+ },
+ {
+  "word": "years",
+  "start": 5.37,
+  "end": 5.97
+ },
+ {
+  "word": "and",
+  "start": 5.97,
+  "end": 6.19
+ },
+ {
+  "word": "it",
+  "start": 6.19,
+  "end": 6.31
+ },
+ {
+  "word": "lit",
+  "start": 6.31,
+  "end": 6.65
+ },
+ {
+  "word": "the",
+  "start": 6.65,
+  "end": 6.73
+ },
+ {
+  "word": "fuse",
+  "start": 6.73,
+  "end": 7.2
+ },
+ {
+  "word": "for",
+  "start": 7.2,
+  "end": 7.28
+ },
+ {
+  "word": "the",
+  "start": 7.28,
+  "end": 7.35
+ },
+ {
+  "word": "whole",
+  "start": 7.35,
+  "end": 7.65
+ },
+ {
+  "word": "market",
+  "start": 7.65,
+  "end": 8.24
+ },
+ {
+  "word": "Today",
+  "start": 8.24,
+  "end": 8.65
+ },
+ {
+  "word": "the",
+  "start": 8.65,
+  "end": 8.75
+ },
+ {
+  "word": "rally",
+  "start": 8.75,
+  "end": 9.07
+ },
+ {
+  "word": "spread",
+  "start": 9.07,
+  "end": 9.63
+ },
+ {
+  "word": "The",
+  "start": 9.63,
+  "end": 9.91
+ },
+ {
+  "word": "Nasdaq",
+  "start": 9.91,
+  "end": 10.47
+ },
+ {
+  "word": "climbed",
+  "start": 10.47,
+  "end": 10.88
+ },
+ {
+  "word": "one",
+  "start": 10.88,
+  "end": 11.21
+ },
+ {
+  "word": "point",
+  "start": 11.21,
+  "end": 11.5
+ },
+ {
+  "word": "three",
+  "start": 11.5,
+  "end": 11.8
+ },
+ {
+  "word": "percent",
+  "start": 11.8,
+  "end": 12.31
+ },
+ {
+  "word": "to",
+  "start": 12.31,
+  "end": 12.56
+ },
+ {
+  "word": "twenty-four",
+  "start": 12.56,
+  "end": 13.06
+ },
+ {
+  "word": "thousand",
+  "start": 13.06,
+  "end": 13.45
+ },
+ {
+  "word": "eight",
+  "start": 13.45,
+  "end": 13.58
+ },
+ {
+  "word": "hundred",
+  "start": 13.58,
+  "end": 14.0
+ },
+ {
+  "word": "the",
+  "start": 14.0,
+  "end": 14.42
+ },
+ {
+  "word": "S",
+  "start": 14.42,
+  "end": 14.64
+ },
+ {
+  "word": "and",
+  "start": 14.64,
+  "end": 14.74
+ },
+ {
+  "word": "P",
+  "start": 14.74,
+  "end": 14.9
+ },
+ {
+  "word": "five",
+  "start": 14.9,
+  "end": 15.18
+ },
+ {
+  "word": "hundred",
+  "start": 15.18,
+  "end": 15.63
+ },
+ {
+  "word": "added",
+  "start": 15.63,
+  "end": 16.01
+ },
+ {
+  "word": "zero",
+  "start": 16.01,
+  "end": 16.4
+ },
+ {
+  "word": "point",
+  "start": 16.4,
+  "end": 16.75
+ },
+ {
+  "word": "eight",
+  "start": 16.75,
+  "end": 16.96
+ },
+ {
+  "word": "percent",
+  "start": 16.96,
+  "end": 17.47
+ },
+ {
+  "word": "to",
+  "start": 17.47,
+  "end": 17.77
+ },
+ {
+  "word": "seven",
+  "start": 17.77,
+  "end": 18.15
+ },
+ {
+  "word": "thousand",
+  "start": 18.15,
+  "end": 18.53
+ },
+ {
+  "word": "four",
+  "start": 18.53,
+  "end": 18.78
+ },
+ {
+  "word": "hundred",
+  "start": 18.78,
+  "end": 19.02
+ },
+ {
+  "word": "four",
+  "start": 19.02,
+  "end": 19.4
+ },
+ {
+  "word": "and",
+  "start": 19.4,
+  "end": 19.64
+ },
+ {
+  "word": "the",
+  "start": 19.64,
+  "end": 19.7
+ },
+ {
+  "word": "Dow",
+  "start": 19.7,
+  "end": 20.16
+ },
+ {
+  "word": "edged",
+  "start": 20.16,
+  "end": 20.45
+ },
+ {
+  "word": "up",
+  "start": 20.45,
+  "end": 20.61
+ },
+ {
+  "word": "zero",
+  "start": 20.61,
+  "end": 21.08
+ },
+ {
+  "word": "point",
+  "start": 21.08,
+  "end": 21.37
+ },
+ {
+  "word": "two",
+  "start": 21.37,
+  "end": 21.76
+ },
+ {
+  "word": "percent",
+  "start": 21.76,
+  "end": 22.27
+ },
+ {
+  "word": "The",
+  "start": 22.44,
+  "end": 22.52
+ },
+ {
+  "word": "chip",
+  "start": 22.52,
+  "end": 22.8
+ },
+ {
+  "word": "makers",
+  "start": 22.8,
+  "end": 23.16
+ },
+ {
+  "word": "led",
+  "start": 23.16,
+  "end": 23.44
+ },
+ {
+  "word": "the",
+  "start": 23.44,
+  "end": 23.51
+ },
+ {
+  "word": "charge",
+  "start": 23.51,
+  "end": 23.96
+ },
+ {
+  "word": "A",
+  "start": 24.1,
+  "end": 24.26
+ },
+ {
+  "word": "M",
+  "start": 24.26,
+  "end": 24.41
+ },
+ {
+  "word": "D",
+  "start": 24.41,
+  "end": 24.65
+ },
+ {
+  "word": "jumped",
+  "start": 24.65,
+  "end": 24.94
+ },
+ {
+  "word": "more",
+  "start": 24.94,
+  "end": 25.09
+ },
+ {
+  "word": "than",
+  "start": 25.09,
+  "end": 25.26
+ },
+ {
+  "word": "eight",
+  "start": 25.42,
+  "end": 25.64
+ },
+ {
+  "word": "percent",
+  "start": 25.64,
+  "end": 26.33
+ },
+ {
+  "word": "Micron",
+  "start": 26.33,
+  "end": 26.84
+ },
+ {
+  "word": "climbed",
+  "start": 26.84,
+  "end": 27.16
+ },
+ {
+  "word": "six",
+  "start": 27.16,
+  "end": 27.84
+ },
+ {
+  "word": "Lam",
+  "start": 27.95,
+  "end": 28.25
+ },
+ {
+  "word": "Research",
+  "start": 28.25,
+  "end": 28.74
+ },
+ {
+  "word": "nearly",
+  "start": 28.74,
+  "end": 29.0
+ },
+ {
+  "word": "five",
+  "start": 29.0,
+  "end": 29.57
+ },
+ {
+  "word": "and",
+  "start": 29.57,
+  "end": 29.83
+ },
+ {
+  "word": "Nvidia",
+  "start": 29.83,
+  "end": 30.3
+ },
+ {
+  "word": "rose",
+  "start": 30.3,
+  "end": 30.64
+ },
+ {
+  "word": "almost",
+  "start": 30.64,
+  "end": 30.97
+ },
+ {
+  "word": "three",
+  "start": 30.97,
+  "end": 31.37
+ },
+ {
+  "word": "percent",
+  "start": 31.37,
+  "end": 32.03
+ },
+ {
+  "word": "even",
+  "start": 32.03,
+  "end": 32.27
+ },
+ {
+  "word": "as",
+  "start": 32.27,
+  "end": 32.4
+ },
+ {
+  "word": "its",
+  "start": 32.4,
+  "end": 32.65
+ },
+ {
+  "word": "chief",
+  "start": 32.65,
+  "end": 32.97
+ },
+ {
+  "word": "executive",
+  "start": 32.97,
+  "end": 33.58
+ },
+ {
+  "word": "briefed",
+  "start": 33.58,
+  "end": 33.97
+ },
+ {
+  "word": "House",
+  "start": 33.97,
+  "end": 34.3
+ },
+ {
+  "word": "lawmakers",
+  "start": 34.3,
+  "end": 34.91
+ },
+ {
+  "word": "behind",
+  "start": 34.91,
+  "end": 35.2
+ },
+ {
+  "word": "closed",
+  "start": 35.2,
+  "end": 35.56
+ },
+ {
+  "word": "doors",
+  "start": 35.56,
+  "end": 35.99
+ },
+ {
+  "word": "Anthropic",
+  "start": 36.14,
+  "end": 36.86
+ },
+ {
+  "word": "added",
+  "start": 36.86,
+  "end": 37.14
+ },
+ {
+  "word": "four",
+  "start": 37.14,
+  "end": 37.46
+ },
+ {
+  "word": "percent",
+  "start": 37.46,
+  "end": 38.06
+ },
+ {
+  "word": "one",
+  "start": 38.06,
+  "end": 38.35
+ },
+ {
+  "word": "day",
+  "start": 38.35,
+  "end": 38.54
+ },
+ {
+  "word": "after",
+  "start": 38.54,
+  "end": 38.8
+ },
+ {
+  "word": "soaring",
+  "start": 38.8,
+  "end": 39.18
+ },
+ {
+  "word": "sixteen",
+  "start": 39.18,
+  "end": 39.99
+ },
+ {
+  "word": "percent",
+  "start": 39.99,
+  "end": 40.5
+ },
+ {
+  "word": "Meta",
+  "start": 40.66,
+  "end": 40.91
+ },
+ {
+  "word": "and",
+  "start": 40.91,
+  "end": 41.17
+ },
+ {
+  "word": "Tesla",
+  "start": 41.17,
+  "end": 41.63
+ },
+ {
+  "word": "each",
+  "start": 41.63,
+  "end": 41.87
+ },
+ {
+  "word": "rose",
+  "start": 41.87,
+  "end": 42.16
+ },
+ {
+  "word": "more",
+  "start": 42.16,
+  "end": 42.32
+ },
+ {
+  "word": "than",
+  "start": 42.32,
+  "end": 42.51
+ },
+ {
+  "word": "two",
+  "start": 42.51,
+  "end": 42.76
+ },
+ {
+  "word": "percent",
+  "start": 42.76,
+  "end": 43.34
+ },
+ {
+  "word": "But",
+  "start": 43.34,
+  "end": 43.66
+ },
+ {
+  "word": "November",
+  "start": 43.66,
+  "end": 44.18
+ },
+ {
+  "word": "still",
+  "start": 44.18,
+  "end": 44.65
+ },
+ {
+  "word": "ended",
+  "start": 44.65,
+  "end": 44.92
+ },
+ {
+  "word": "in",
+  "start": 44.92,
+  "end": 45.02
+ },
+ {
+  "word": "the",
+  "start": 45.02,
+  "end": 45.09
+ },
+ {
+  "word": "red",
+  "start": 45.09,
+  "end": 45.53
+ },
+ {
+  "word": "the",
+  "start": 45.53,
+  "end": 45.78
+ },
+ {
+  "word": "S",
+  "start": 45.78,
+  "end": 45.94
+ },
+ {
+  "word": "and",
+  "start": 45.94,
+  "end": 46.04
+ },
+ {
+  "word": "P",
+  "start": 46.04,
+  "end": 46.19
+ },
+ {
+  "word": "five",
+  "start": 46.19,
+  "end": 46.45
+ },
+ {
+  "word": "hundred's",
+  "start": 46.45,
+  "end": 46.85
+ },
+ {
+  "word": "third",
+  "start": 46.85,
+  "end": 47.36
+ },
+ {
+  "word": "monthly",
+  "start": 47.36,
+  "end": 47.79
+ },
+ {
+  "word": "loss",
+  "start": 47.79,
+  "end": 48.18
+ },
+ {
+  "word": "in",
+  "start": 48.18,
+  "end": 48.31
+ },
+ {
+  "word": "a",
+  "start": 48.31,
+  "end": 48.34
+ },
+ {
+  "word": "row",
+  "start": 48.34,
+  "end": 48.91
+ },
+ {
+  "word": "So",
+  "start": 49.04,
+  "end": 49.45
+ },
+ {
+  "word": "is",
+  "start": 49.45,
+  "end": 49.59
+ },
+ {
+  "word": "this",
+  "start": 49.59,
+  "end": 49.75
+ },
+ {
+  "word": "the",
+  "start": 49.75,
+  "end": 49.82
+ },
+ {
+  "word": "comeback",
+  "start": 49.82,
+  "end": 50.58
+ },
+ {
+  "word": "or",
+  "start": 50.58,
+  "end": 50.84
+ },
+ {
+  "word": "just",
+  "start": 50.84,
+  "end": 51.09
+ },
+ {
+  "word": "a",
+  "start": 51.09,
+  "end": 51.14
+ },
+ {
+  "word": "bounce",
+  "start": 51.14,
+  "end": 51.67
+ },
+ {
+  "word": "before",
+  "start": 51.67,
+  "end": 51.99
+ },
+ {
+  "word": "Friday's",
+  "start": 51.99,
+  "end": 52.48
+ },
+ {
+  "word": "jobs",
+  "start": 52.48,
+  "end": 52.84
+ },
+ {
+  "word": "report",
+  "start": 52.84,
+  "end": 53.41
+ },
+ {
+  "word": "Not",
+  "start": 53.41,
+  "end": 53.98
+ },
+ {
+  "word": "financial",
+  "start": 53.98,
+  "end": 54.57
+ },
+ {
+  "word": "advice",
+  "start": 54.57,
+  "end": 55.09
+ }
+]
