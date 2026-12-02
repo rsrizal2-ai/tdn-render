@@ -204,8 +204,6 @@ const S5 = ({ t, f }: Ctx) => {
     <Floor kind="tile" a="#0d2f47" b="#0a2438" unit={2.6} w={60} d={52} />
     <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#1d3a52" line={0} />
     <Calendar p={[0, 7.2, -7.2]} month="MARCH" day="25" s={2.0} mark="X" markK={1} />
-    <Box p={[-4.4, 1.0, -5.4]} s={[2.6, 2.0, 1.4]} color="#2a1846" line={2} />
-    <CanvasPlane p={[-4.4, 2.9, -4.6]} s={[2.2, 1.2]} px={[256, 140]} draw={(c, W, H) => { c.clearRect(0, 0, W, H); c.fillStyle = "#8ae8ff"; c.textAlign = "center"; c.textBaseline = "middle"; c.font = "900 56px Inter, Arial"; c.fillText("TEST 1", W / 2, H / 2); }} />
     <Person p={[-3.0, 0, -2.6]} h={3.85} look={russian} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5 }} />
     <Person p={[3.0, 0, -2.6]} h={3.8} look={engineer} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.5 }} />
     <Person p={[4.6, 0, -3.4]} h={3.8} look={iranian} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.4 }} />
