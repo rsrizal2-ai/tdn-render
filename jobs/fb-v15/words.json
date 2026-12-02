@@ -1,0 +1,702 @@
+[
+ {
+  "word": "One",
+  "start": 0.0,
+  "end": 0.36
+ },
+ {
+  "word": "satellite",
+  "start": 0.36,
+  "end": 0.91
+ },
+ {
+  "word": "One",
+  "start": 0.91,
+  "end": 1.24
+ },
+ {
+  "word": "shot",
+  "start": 1.24,
+  "end": 1.73
+ },
+ {
+  "word": "And",
+  "start": 1.73,
+  "end": 2.1
+ },
+ {
+  "word": "a",
+  "start": 2.1,
+  "end": 2.13
+ },
+ {
+  "word": "war",
+  "start": 2.13,
+  "end": 2.45
+ },
+ {
+  "word": "in",
+  "start": 2.45,
+  "end": 2.52
+ },
+ {
+  "word": "space",
+  "start": 2.52,
+  "end": 2.92
+ },
+ {
+  "word": "just",
+  "start": 2.92,
+  "end": 3.26
+ },
+ {
+  "word": "got",
+  "start": 3.26,
+  "end": 3.44
+ },
+ {
+  "word": "real",
+  "start": 3.44,
+  "end": 3.77
+ },
+ {
+  "word": "The",
+  "start": 3.88,
+  "end": 3.96
+ },
+ {
+  "word": "Pentagon",
+  "start": 3.96,
+  "end": 4.52
+ },
+ {
+  "word": "has",
+  "start": 4.52,
+  "end": 4.75
+ },
+ {
+  "word": "confirmed",
+  "start": 4.75,
+  "end": 5.22
+ },
+ {
+  "word": "China",
+  "start": 5.22,
+  "end": 5.65
+ },
+ {
+  "word": "recently",
+  "start": 5.65,
+  "end": 6.18
+ },
+ {
+  "word": "tested",
+  "start": 6.18,
+  "end": 6.54
+ },
+ {
+  "word": "a",
+  "start": 6.54,
+  "end": 6.64
+ },
+ {
+  "word": "space-based",
+  "start": 6.64,
+  "end": 7.35
+ },
+ {
+  "word": "weapon",
+  "start": 7.35,
+  "end": 7.71
+ },
+ {
+  "word": "built",
+  "start": 7.85,
+  "end": 8.12
+ },
+ {
+  "word": "to",
+  "start": 8.12,
+  "end": 8.33
+ },
+ {
+  "word": "hunt",
+  "start": 8.33,
+  "end": 8.71
+ },
+ {
+  "word": "other",
+  "start": 8.71,
+  "end": 8.94
+ },
+ {
+  "word": "satellites",
+  "start": 8.94,
+  "end": 9.46
+ },
+ {
+  "word": "in",
+  "start": 9.46,
+  "end": 9.54
+ },
+ {
+  "word": "orbit",
+  "start": 9.54,
+  "end": 10.02
+ },
+ {
+  "word": "Reuters",
+  "start": 10.02,
+  "end": 10.53
+ },
+ {
+  "word": "first",
+  "start": 10.53,
+  "end": 10.78
+ },
+ {
+  "word": "reported",
+  "start": 10.78,
+  "end": 11.16
+ },
+ {
+  "word": "it",
+  "start": 11.16,
+  "end": 11.39
+ },
+ {
+  "word": "the",
+  "start": 11.39,
+  "end": 11.68
+ },
+ {
+  "word": "test",
+  "start": 11.68,
+  "end": 11.96
+ },
+ {
+  "word": "happened",
+  "start": 11.96,
+  "end": 12.27
+ },
+ {
+  "word": "in",
+  "start": 12.27,
+  "end": 12.46
+ },
+ {
+  "word": "late",
+  "start": 12.46,
+  "end": 12.72
+ },
+ {
+  "word": "October",
+  "start": 12.72,
+  "end": 13.29
+ },
+ {
+  "word": "a",
+  "start": 13.41,
+  "end": 13.46
+ },
+ {
+  "word": "few",
+  "start": 13.46,
+  "end": 13.71
+ },
+ {
+  "word": "hundred",
+  "start": 13.71,
+  "end": 14.13
+ },
+ {
+  "word": "kilometres",
+  "start": 14.13,
+  "end": 14.67
+ },
+ {
+  "word": "up",
+  "start": 14.67,
+  "end": 14.84
+ },
+ {
+  "word": "It",
+  "start": 14.84,
+  "end": 15.02
+ },
+ {
+  "word": "is",
+  "start": 15.02,
+  "end": 15.23
+ },
+ {
+  "word": "a",
+  "start": 15.23,
+  "end": 15.41
+ },
+ {
+  "word": "kinetic",
+  "start": 15.41,
+  "end": 15.97
+ },
+ {
+  "word": "weapon",
+  "start": 15.97,
+  "end": 16.32
+ },
+ {
+  "word": "able",
+  "start": 16.45,
+  "end": 16.65
+ },
+ {
+  "word": "to",
+  "start": 16.65,
+  "end": 16.81
+ },
+ {
+  "word": "strike",
+  "start": 16.81,
+  "end": 17.24
+ },
+ {
+  "word": "another",
+  "start": 17.24,
+  "end": 17.61
+ },
+ {
+  "word": "satellite",
+  "start": 17.61,
+  "end": 18.1
+ },
+ {
+  "word": "with",
+  "start": 18.1,
+  "end": 18.25
+ },
+ {
+  "word": "a",
+  "start": 18.25,
+  "end": 18.35
+ },
+ {
+  "word": "missile",
+  "start": 18.35,
+  "end": 19.0
+ },
+ {
+  "word": "or",
+  "start": 19.0,
+  "end": 19.15
+ },
+ {
+  "word": "a",
+  "start": 19.15,
+  "end": 19.2
+ },
+ {
+  "word": "projectile",
+  "start": 19.2,
+  "end": 19.94
+ },
+ {
+  "word": "and",
+  "start": 19.94,
+  "end": 20.15
+ },
+ {
+  "word": "it",
+  "start": 20.15,
+  "end": 20.21
+ },
+ {
+  "word": "left",
+  "start": 20.21,
+  "end": 20.48
+ },
+ {
+  "word": "no",
+  "start": 20.48,
+  "end": 20.99
+ },
+ {
+  "word": "debris",
+  "start": 20.99,
+  "end": 21.34
+ },
+ {
+  "word": "field",
+  "start": 21.34,
+  "end": 21.59
+ },
+ {
+  "word": "behind",
+  "start": 21.59,
+  "end": 22.24
+ },
+ {
+  "word": "The",
+  "start": 22.24,
+  "end": 22.3
+ },
+ {
+  "word": "Pentagon",
+  "start": 22.3,
+  "end": 22.74
+ },
+ {
+  "word": "says",
+  "start": 22.74,
+  "end": 23.15
+ },
+ {
+  "word": "it",
+  "start": 23.15,
+  "end": 23.33
+ },
+ {
+  "word": "proves",
+  "start": 23.33,
+  "end": 23.81
+ },
+ {
+  "word": "space",
+  "start": 23.81,
+  "end": 24.29
+ },
+ {
+  "word": "is",
+  "start": 24.29,
+  "end": 24.45
+ },
+ {
+  "word": "now",
+  "start": 24.45,
+  "end": 24.68
+ },
+ {
+  "word": "a",
+  "start": 24.68,
+  "end": 24.82
+ },
+ {
+  "word": "warfighting",
+  "start": 24.82,
+  "end": 25.63
+ },
+ {
+  "word": "domain",
+  "start": 25.63,
+  "end": 26.09
+ },
+ {
+  "word": "and",
+  "start": 26.09,
+  "end": 26.52
+ },
+ {
+  "word": "China",
+  "start": 26.52,
+  "end": 26.91
+ },
+ {
+  "word": "is",
+  "start": 26.91,
+  "end": 27.07
+ },
+ {
+  "word": "building",
+  "start": 27.07,
+  "end": 27.38
+ },
+ {
+  "word": "weapons",
+  "start": 27.38,
+  "end": 27.77
+ },
+ {
+  "word": "that",
+  "start": 27.77,
+  "end": 27.96
+ },
+ {
+  "word": "threaten",
+  "start": 27.96,
+  "end": 28.49
+ },
+ {
+  "word": "American",
+  "start": 28.49,
+  "end": 28.92
+ },
+ {
+  "word": "security",
+  "start": 28.92,
+  "end": 29.47
+ },
+ {
+  "word": "President",
+  "start": 29.58,
+  "end": 29.95
+ },
+ {
+  "word": "Trump",
+  "start": 29.95,
+  "end": 30.28
+ },
+ {
+  "word": "said",
+  "start": 30.28,
+  "end": 30.65
+ },
+ {
+  "word": "America",
+  "start": 30.65,
+  "end": 31.05
+ },
+ {
+  "word": "is",
+  "start": 31.05,
+  "end": 31.19
+ },
+ {
+  "word": "watching",
+  "start": 31.19,
+  "end": 31.54
+ },
+ {
+  "word": "closely",
+  "start": 31.54,
+  "end": 32.13
+ },
+ {
+  "word": "and",
+  "start": 32.13,
+  "end": 32.38
+ },
+ {
+  "word": "added",
+  "start": 32.38,
+  "end": 32.66
+ },
+ {
+  "word": "that",
+  "start": 32.66,
+  "end": 32.85
+ },
+ {
+  "word": "the",
+  "start": 32.85,
+  "end": 32.98
+ },
+ {
+  "word": "United",
+  "start": 32.98,
+  "end": 33.29
+ },
+ {
+  "word": "States",
+  "start": 33.29,
+  "end": 33.63
+ },
+ {
+  "word": "tests",
+  "start": 33.63,
+  "end": 33.96
+ },
+ {
+  "word": "weapons",
+  "start": 33.96,
+  "end": 34.33
+ },
+ {
+  "word": "in",
+  "start": 34.33,
+  "end": 34.41
+ },
+ {
+  "word": "space",
+  "start": 34.41,
+  "end": 34.78
+ },
+ {
+  "word": "too",
+  "start": 34.78,
+  "end": 35.08
+ },
+ {
+  "word": "Trump",
+  "start": 35.27,
+  "end": 35.67
+ },
+ {
+  "word": "and",
+  "start": 35.67,
+  "end": 35.89
+ },
+ {
+  "word": "the",
+  "start": 35.89,
+  "end": 35.95
+ },
+ {
+  "word": "Pentagon",
+  "start": 35.95,
+  "end": 36.43
+ },
+ {
+  "word": "say",
+  "start": 36.43,
+  "end": 36.77
+ },
+ {
+  "word": "this",
+  "start": 36.77,
+  "end": 37.12
+ },
+ {
+  "word": "is",
+  "start": 37.12,
+  "end": 37.26
+ },
+ {
+  "word": "why",
+  "start": 37.26,
+  "end": 37.41
+ },
+ {
+  "word": "the",
+  "start": 37.41,
+  "end": 37.5
+ },
+ {
+  "word": "Space",
+  "start": 37.5,
+  "end": 37.95
+ },
+ {
+  "word": "Force",
+  "start": 37.95,
+  "end": 38.23
+ },
+ {
+  "word": "was",
+  "start": 38.23,
+  "end": 38.39
+ },
+ {
+  "word": "created",
+  "start": 38.39,
+  "end": 39.06
+ },
+ {
+  "word": "The",
+  "start": 39.06,
+  "end": 39.12
+ },
+ {
+  "word": "question",
+  "start": 39.12,
+  "end": 39.44
+ },
+ {
+  "word": "now",
+  "start": 39.44,
+  "end": 39.83
+ },
+ {
+  "word": "if",
+  "start": 39.94,
+  "end": 40.07
+ },
+ {
+  "word": "a",
+  "start": 40.07,
+  "end": 40.1
+ },
+ {
+  "word": "satellite",
+  "start": 40.1,
+  "end": 40.68
+ },
+ {
+  "word": "can",
+  "start": 40.68,
+  "end": 40.81
+ },
+ {
+  "word": "be",
+  "start": 40.81,
+  "end": 40.9
+ },
+ {
+  "word": "shot",
+  "start": 40.9,
+  "end": 41.28
+ },
+ {
+  "word": "down",
+  "start": 41.28,
+  "end": 41.54
+ },
+ {
+  "word": "in",
+  "start": 41.54,
+  "end": 41.66
+ },
+ {
+  "word": "silence",
+  "start": 41.66,
+  "end": 42.35
+ },
+ {
+  "word": "who",
+  "start": 42.52,
+  "end": 42.69
+ },
+ {
+  "word": "protects",
+  "start": 42.69,
+  "end": 43.14
+ },
+ {
+  "word": "the",
+  "start": 43.14,
+  "end": 43.23
+ },
+ {
+  "word": "sky",
+  "start": 43.23,
+  "end": 43.63
+ },
+ {
+  "word": "above",
+  "start": 43.63,
+  "end": 44.0
+ },
+ {
+  "word": "us",
+  "start": 44.0,
+  "end": 44.26
+ },
+ {
+  "word": "The",
+  "start": 44.44,
+  "end": 44.52
+ },
+ {
+  "word": "Daily",
+  "start": 44.52,
+  "end": 44.98
+ },
+ {
+  "word": "Toon",
+  "start": 44.98,
+  "end": 45.37
+ },
+ {
+  "word": "News",
+  "start": 45.37,
+  "end": 45.85
+ }
+]
