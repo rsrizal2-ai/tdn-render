@@ -1,0 +1,782 @@
+[
+ {
+  "word": "A",
+  "start": 0.0,
+  "end": 0.1
+ },
+ {
+  "word": "Federal",
+  "start": 0.1,
+  "end": 0.49
+ },
+ {
+  "word": "Reserve",
+  "start": 0.49,
+  "end": 0.91
+ },
+ {
+  "word": "rate",
+  "start": 0.91,
+  "end": 1.11
+ },
+ {
+  "word": "hike",
+  "start": 1.11,
+  "end": 1.35
+ },
+ {
+  "word": "next",
+  "start": 1.35,
+  "end": 1.61
+ },
+ {
+  "word": "week",
+  "start": 1.61,
+  "end": 1.87
+ },
+ {
+  "word": "is",
+  "start": 1.87,
+  "end": 2.02
+ },
+ {
+  "word": "now",
+  "start": 2.02,
+  "end": 2.21
+ },
+ {
+  "word": "ninety-four",
+  "start": 2.21,
+  "end": 3.33
+ },
+ {
+  "word": "percent",
+  "start": 3.33,
+  "end": 3.77
+ },
+ {
+  "word": "certain",
+  "start": 3.77,
+  "end": 4.2
+ },
+ {
+  "word": "Markets",
+  "start": 4.37,
+  "end": 4.7
+ },
+ {
+  "word": "price",
+  "start": 4.7,
+  "end": 5.0
+ },
+ {
+  "word": "a",
+  "start": 5.0,
+  "end": 5.2
+ },
+ {
+  "word": "quarter-point",
+  "start": 5.2,
+  "end": 5.93
+ },
+ {
+  "word": "rise",
+  "start": 5.93,
+  "end": 6.35
+ },
+ {
+  "word": "on",
+  "start": 6.35,
+  "end": 6.56
+ },
+ {
+  "word": "December",
+  "start": 6.56,
+  "end": 6.98
+ },
+ {
+  "word": "ninth",
+  "start": 6.98,
+  "end": 7.42
+ },
+ {
+  "word": "at",
+  "start": 7.42,
+  "end": 7.55
+ },
+ {
+  "word": "ninety-four",
+  "start": 7.55,
+  "end": 8.34
+ },
+ {
+  "word": "percent",
+  "start": 8.34,
+  "end": 8.92
+ },
+ {
+  "word": "according",
+  "start": 8.92,
+  "end": 9.23
+ },
+ {
+  "word": "to",
+  "start": 9.23,
+  "end": 9.29
+ },
+ {
+  "word": "the",
+  "start": 9.29,
+  "end": 9.49
+ },
+ {
+  "word": "C",
+  "start": 9.49,
+  "end": 9.73
+ },
+ {
+  "word": "M",
+  "start": 9.73,
+  "end": 9.88
+ },
+ {
+  "word": "E",
+  "start": 9.88,
+  "end": 10.01
+ },
+ {
+  "word": "FedWatch",
+  "start": 10.01,
+  "end": 10.61
+ },
+ {
+  "word": "tool",
+  "start": 10.61,
+  "end": 11.06
+ },
+ {
+  "word": "The",
+  "start": 11.06,
+  "end": 11.15
+ },
+ {
+  "word": "reason",
+  "start": 11.15,
+  "end": 11.77
+ },
+ {
+  "word": "landed",
+  "start": 11.77,
+  "end": 12.14
+ },
+ {
+  "word": "on",
+  "start": 12.14,
+  "end": 12.31
+ },
+ {
+  "word": "Tuesday",
+  "start": 12.31,
+  "end": 12.92
+ },
+ {
+  "word": "the",
+  "start": 12.92,
+  "end": 13.19
+ },
+ {
+  "word": "ten-year",
+  "start": 13.19,
+  "end": 13.74
+ },
+ {
+  "word": "Treasury",
+  "start": 13.74,
+  "end": 14.22
+ },
+ {
+  "word": "yield",
+  "start": 14.22,
+  "end": 14.57
+ },
+ {
+  "word": "jumped",
+  "start": 14.57,
+  "end": 14.92
+ },
+ {
+  "word": "back",
+  "start": 14.92,
+  "end": 15.31
+ },
+ {
+  "word": "above",
+  "start": 15.31,
+  "end": 15.61
+ },
+ {
+  "word": "five",
+  "start": 15.61,
+  "end": 15.95
+ },
+ {
+  "word": "percent",
+  "start": 15.95,
+  "end": 16.56
+ },
+ {
+  "word": "its",
+  "start": 16.56,
+  "end": 16.7
+ },
+ {
+  "word": "highest",
+  "start": 16.7,
+  "end": 17.16
+ },
+ {
+  "word": "in",
+  "start": 17.16,
+  "end": 17.27
+ },
+ {
+  "word": "two",
+  "start": 17.27,
+  "end": 17.55
+ },
+ {
+  "word": "weeks",
+  "start": 17.55,
+  "end": 17.99
+ },
+ {
+  "word": "Factory",
+  "start": 18.14,
+  "end": 18.59
+ },
+ {
+  "word": "activity",
+  "start": 18.59,
+  "end": 19.02
+ },
+ {
+  "word": "beat",
+  "start": 19.02,
+  "end": 19.3
+ },
+ {
+  "word": "forecasts",
+  "start": 19.3,
+  "end": 20.08
+ },
+ {
+  "word": "with",
+  "start": 20.08,
+  "end": 20.28
+ },
+ {
+  "word": "the",
+  "start": 20.28,
+  "end": 20.63
+ },
+ {
+  "word": "I",
+  "start": 20.63,
+  "end": 20.79
+ },
+ {
+  "word": "S",
+  "start": 20.79,
+  "end": 21.03
+ },
+ {
+  "word": "M",
+  "start": 21.03,
+  "end": 21.21
+ },
+ {
+  "word": "manufacturing",
+  "start": 21.21,
+  "end": 22.04
+ },
+ {
+  "word": "index",
+  "start": 22.04,
+  "end": 22.46
+ },
+ {
+  "word": "at",
+  "start": 22.46,
+  "end": 22.6
+ },
+ {
+  "word": "fifty-five",
+  "start": 22.6,
+  "end": 23.43
+ },
+ {
+  "word": "point",
+  "start": 23.43,
+  "end": 23.68
+ },
+ {
+  "word": "four",
+  "start": 23.68,
+  "end": 24.07
+ },
+ {
+  "word": "and",
+  "start": 24.07,
+  "end": 24.48
+ },
+ {
+  "word": "job",
+  "start": 24.48,
+  "end": 24.81
+ },
+ {
+  "word": "openings",
+  "start": 24.81,
+  "end": 25.21
+ },
+ {
+  "word": "surged",
+  "start": 25.21,
+  "end": 26.01
+ },
+ {
+  "word": "to",
+  "start": 26.01,
+  "end": 26.23
+ },
+ {
+  "word": "seven",
+  "start": 26.23,
+  "end": 26.74
+ },
+ {
+  "word": "point",
+  "start": 26.74,
+  "end": 27.02
+ },
+ {
+  "word": "seven",
+  "start": 27.02,
+  "end": 27.44
+ },
+ {
+  "word": "three",
+  "start": 27.44,
+  "end": 27.68
+ },
+ {
+  "word": "nine",
+  "start": 27.68,
+  "end": 27.98
+ },
+ {
+  "word": "million",
+  "start": 27.98,
+  "end": 28.52
+ },
+ {
+  "word": "the",
+  "start": 28.52,
+  "end": 28.72
+ },
+ {
+  "word": "most",
+  "start": 28.72,
+  "end": 29.18
+ },
+ {
+  "word": "since",
+  "start": 29.18,
+  "end": 29.41
+ },
+ {
+  "word": "May",
+  "start": 29.41,
+  "end": 29.78
+ },
+ {
+  "word": "twenty",
+  "start": 29.78,
+  "end": 30.08
+ },
+ {
+  "word": "twenty-four",
+  "start": 30.08,
+  "end": 30.87
+ },
+ {
+  "word": "A",
+  "start": 30.87,
+  "end": 30.94
+ },
+ {
+  "word": "hot",
+  "start": 30.94,
+  "end": 31.24
+ },
+ {
+  "word": "economy",
+  "start": 31.24,
+  "end": 31.88
+ },
+ {
+  "word": "a",
+  "start": 31.88,
+  "end": 32.02
+ },
+ {
+  "word": "hawkish",
+  "start": 32.02,
+  "end": 32.61
+ },
+ {
+  "word": "Fed",
+  "start": 32.61,
+  "end": 33.12
+ },
+ {
+  "word": "and",
+  "start": 33.12,
+  "end": 33.42
+ },
+ {
+  "word": "gold",
+  "start": 33.42,
+  "end": 33.83
+ },
+ {
+  "word": "felt",
+  "start": 33.83,
+  "end": 34.26
+ },
+ {
+  "word": "it",
+  "start": 34.26,
+  "end": 34.49
+ },
+ {
+  "word": "Gold",
+  "start": 34.49,
+  "end": 34.78
+ },
+ {
+  "word": "slipped",
+  "start": 34.78,
+  "end": 35.23
+ },
+ {
+  "word": "to",
+  "start": 35.23,
+  "end": 35.35
+ },
+ {
+  "word": "about",
+  "start": 35.35,
+  "end": 35.62
+ },
+ {
+  "word": "three",
+  "start": 35.62,
+  "end": 35.97
+ },
+ {
+  "word": "thousand",
+  "start": 35.97,
+  "end": 36.41
+ },
+ {
+  "word": "six",
+  "start": 36.41,
+  "end": 36.73
+ },
+ {
+  "word": "hundred",
+  "start": 36.73,
+  "end": 36.99
+ },
+ {
+  "word": "six",
+  "start": 36.99,
+  "end": 37.4
+ },
+ {
+  "word": "dollars",
+  "start": 37.4,
+  "end": 37.78
+ },
+ {
+  "word": "an",
+  "start": 37.78,
+  "end": 37.87
+ },
+ {
+  "word": "ounce",
+  "start": 37.87,
+  "end": 38.23
+ },
+ {
+  "word": "while",
+  "start": 38.23,
+  "end": 38.53
+ },
+ {
+  "word": "silver",
+  "start": 38.53,
+  "end": 39.01
+ },
+ {
+  "word": "held",
+  "start": 39.01,
+  "end": 39.28
+ },
+ {
+  "word": "near",
+  "start": 39.28,
+  "end": 39.48
+ },
+ {
+  "word": "forty-three",
+  "start": 39.48,
+  "end": 40.22
+ },
+ {
+  "word": "dollars",
+  "start": 40.22,
+  "end": 40.72
+ },
+ {
+  "word": "Oil",
+  "start": 40.92,
+  "end": 41.21
+ },
+ {
+  "word": "jumped",
+  "start": 41.21,
+  "end": 41.53
+ },
+ {
+  "word": "too",
+  "start": 41.53,
+  "end": 41.93
+ },
+ {
+  "word": "Brent",
+  "start": 41.93,
+  "end": 42.31
+ },
+ {
+  "word": "up",
+  "start": 42.31,
+  "end": 42.47
+ },
+ {
+  "word": "more",
+  "start": 42.47,
+  "end": 42.66
+ },
+ {
+  "word": "than",
+  "start": 42.66,
+  "end": 42.8
+ },
+ {
+  "word": "four",
+  "start": 42.8,
+  "end": 43.25
+ },
+ {
+  "word": "percent",
+  "start": 43.25,
+  "end": 43.9
+ },
+ {
+  "word": "on",
+  "start": 43.9,
+  "end": 44.06
+ },
+ {
+  "word": "reports",
+  "start": 44.06,
+  "end": 44.46
+ },
+ {
+  "word": "of",
+  "start": 44.46,
+  "end": 44.54
+ },
+ {
+  "word": "a",
+  "start": 44.54,
+  "end": 44.61
+ },
+ {
+  "word": "possible",
+  "start": 44.61,
+  "end": 45.06
+ },
+ {
+  "word": "strike",
+  "start": 45.06,
+  "end": 45.54
+ },
+ {
+  "word": "on",
+  "start": 45.54,
+  "end": 45.66
+ },
+ {
+  "word": "Iran",
+  "start": 45.66,
+  "end": 46.14
+ },
+ {
+  "word": "Stocks",
+  "start": 46.36,
+  "end": 46.73
+ },
+ {
+  "word": "still",
+  "start": 46.73,
+  "end": 46.98
+ },
+ {
+  "word": "rose",
+  "start": 46.98,
+  "end": 47.51
+ },
+ {
+  "word": "but",
+  "start": 47.51,
+  "end": 47.77
+ },
+ {
+  "word": "the",
+  "start": 47.77,
+  "end": 47.93
+ },
+ {
+  "word": "message",
+  "start": 47.93,
+  "end": 48.3
+ },
+ {
+  "word": "from",
+  "start": 48.3,
+  "end": 48.49
+ },
+ {
+  "word": "bonds",
+  "start": 48.49,
+  "end": 48.92
+ },
+ {
+  "word": "is",
+  "start": 48.92,
+  "end": 49.05
+ },
+ {
+  "word": "clear",
+  "start": 49.05,
+  "end": 49.79
+ },
+ {
+  "word": "the",
+  "start": 49.79,
+  "end": 49.91
+ },
+ {
+  "word": "cheap-money",
+  "start": 49.91,
+  "end": 50.68
+ },
+ {
+  "word": "era",
+  "start": 50.68,
+  "end": 50.98
+ },
+ {
+  "word": "is",
+  "start": 50.98,
+  "end": 51.22
+ },
+ {
+  "word": "not",
+  "start": 51.22,
+  "end": 51.74
+ },
+ {
+  "word": "coming",
+  "start": 51.74,
+  "end": 52.04
+ },
+ {
+  "word": "back",
+  "start": 52.04,
+  "end": 52.31
+ },
+ {
+  "word": "next",
+  "start": 52.31,
+  "end": 52.59
+ },
+ {
+  "word": "week",
+  "start": 52.59,
+  "end": 53.01
+ },
+ {
+  "word": "The",
+  "start": 53.01,
+  "end": 53.09
+ },
+ {
+  "word": "Fed",
+  "start": 53.09,
+  "end": 53.37
+ },
+ {
+  "word": "meets",
+  "start": 53.37,
+  "end": 53.65
+ },
+ {
+  "word": "December",
+  "start": 53.65,
+  "end": 54.18
+ },
+ {
+  "word": "eighth",
+  "start": 54.18,
+  "end": 54.56
+ },
+ {
+  "word": "and",
+  "start": 54.56,
+  "end": 54.68
+ },
+ {
+  "word": "ninth",
+  "start": 54.68,
+  "end": 55.16
+ },
+ {
+  "word": "Not",
+  "start": 55.28,
+  "end": 55.62
+ },
+ {
+  "word": "financial",
+  "start": 55.62,
+  "end": 56.14
+ },
+ {
+  "word": "advice",
+  "start": 56.14,
+  "end": 56.68
+ }
+]
