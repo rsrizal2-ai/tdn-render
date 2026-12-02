@@ -235,7 +235,7 @@ const BtcClimb: React.FC<{ p: V3; w: number }> = ({ p, w }) => (
     for (const [x, y] of [pts[0], pts[pts.length - 1]]) { c.fillStyle = "#ffd36a"; c.beginPath(); c.arc(x, y, 13, 0, 7); c.fill(); }
     c.fillStyle = "#f5f7fa"; c.textAlign = "left"; c.textBaseline = "middle";
     c.font = "900 44px Inter, Arial"; c.fillText("LOW · $57,800", 40, H - 52);
-    c.fillStyle = "#8affc1"; c.textAlign = "right"; c.fillText("HIGH · $61,428", W - 36, 52);
+    c.fillStyle = "#8affc1"; c.textAlign = "right"; c.fillText("HIGH · $61,428", W - 36, H - 52);
     c.fillStyle = "#2fd46a"; c.textAlign = "left"; c.font = "900 40px Inter, Arial"; c.fillText("BITCOIN — THE BOUNCE", 40, 52);
   }} />
 );
@@ -255,22 +255,22 @@ const S1 = ({ t }: Ctx) => {
     <Lights warm="#ffe9c4" />
     <Floor kind="tile" a="#241a12" b="#1b140c" unit={2.4} w={60} d={56} />
     <Box p={[0, 6.2, -12.5]} s={[30, 12.4, 0.4]} color="#2e2114" line={0} />
-    <group position={[4.2, 6.6, -10.8]} rotation={[0, spin, 0]}>
-      <Cyl p={[0, 0, 0]} rt={2.5} h={0.5} color="#f7931a" rot={[Math.PI / 2, 0, 0]} />
-      <CanvasPlane p={[0, 0, 0.28]} s={[4.1, 4.1]} px={[256, 256]} draw={(c, W, H) => {
+    <group position={[5.4, 4.6, -10.8]} rotation={[0, spin, 0]}>
+      <Cyl p={[0, 0, 0]} rt={2.0} h={0.5} color="#f7931a" rot={[Math.PI / 2, 0, 0]} />
+      <CanvasPlane p={[0, 0, 0.28]} s={[3.3, 3.3]} px={[256, 256]} draw={(c, W, H) => {
         c.clearRect(0, 0, W, H);
         c.fillStyle = "#ffffff"; c.font = "900 168px Inter, Arial"; c.textAlign = "center"; c.textBaseline = "middle";
         c.fillText("B", W / 2, H / 2 + 8);
         c.fillRect(W / 2 - 52, 24, 14, H - 48); c.fillRect(W / 2 + 38, 24, 14, H - 48);
       }} />
-      <CanvasPlane p={[0, 0, -0.28]} s={[4.1, 4.1]} px={[256, 256]} rot={[0, Math.PI, 0]} draw={(c, W, H) => {
+      <CanvasPlane p={[0, 0, -0.28]} s={[3.3, 3.3]} px={[256, 256]} rot={[0, Math.PI, 0]} draw={(c, W, H) => {
         c.clearRect(0, 0, W, H);
         c.fillStyle = "#ffffff"; c.font = "900 168px Inter, Arial"; c.textAlign = "center"; c.textBaseline = "middle";
         c.fillText("B", W / 2, H / 2 + 8);
         c.fillRect(W / 2 - 52, 24, 14, H - 48); c.fillRect(W / 2 + 38, 24, 14, H - 48);
       }} />
     </group>
-    <Glow p={[4.2, 6.6, -10.2]} r={4.6} color="#f7931a" o={0.28} />
+    <Glow p={[5.4, 4.6, -10.2]} r={3.8} color="#f7931a" o={0.28} />
     <Sign p={[0, 17.2, -12]} s={[11.8, 0.95]} text="THE MARKET WIRE — DECEMBER" bg="#101828" fg="#ffd36a" size={88} frame="#c9a227" />
     {bK > 0.02 ? <group position={[-0.9, 12.4, -10.6]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={11.4} bg="#2a0f14" frame="#e5233a" lines={[{ t: "BITCOIN CRASHED", s: 72, c: "#ff9a8a" }, { t: "ON A RUMOUR", s: 76, c: "#f5f7fa" }]} /></group> : null}
     {sK > 0.02 ? <group position={[-0.9, 8.6, -10.5]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[10.6, 0.9]} text="THEN BOUNCED" bg="#0d2f1a" fg="#8affc1" size={88} frame="#2fd46a" /></group> : null}
