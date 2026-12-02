@@ -1,0 +1,14 @@
+[
+ {"t": 0.25, "sfx": "impact", "db": 0.0},
+ {"t": 4.64, "sfx": "whoosh", "db": 0.0},
+ {"t": 9.8, "sfx": "impact", "db": 0.0},
+ {"t": 16.0, "sfx": "whoosh", "db": 0.0},
+ {"t": 20.0, "sfx": "impact", "db": 0.0},
+ {"t": 24.78, "sfx": "whoosh", "db": 0.0},
+ {"t": 25.9, "sfx": "ding", "db": -1.0},
+ {"t": 27.9, "sfx": "ding", "db": -1.0},
+ {"t": 31.3, "sfx": "ding", "db": -1.0},
+ {"t": 34.04, "sfx": "whoosh", "db": 0.0},
+ {"t": 35.2, "sfx": "impact", "db": 0.0},
+ {"t": 39.7, "sfx": "whoosh", "db": 0.0}
+]

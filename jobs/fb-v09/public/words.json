@@ -1,0 +1,692 @@
+[
+ {
+  "word": "Ninety-six",
+  "start": 0.08,
+  "end": 0.64
+ },
+ {
+  "word": "years",
+  "start": 0.64,
+  "end": 1.09
+ },
+ {
+  "word": "One",
+  "start": 1.09,
+  "end": 1.42
+ },
+ {
+  "word": "point",
+  "start": 1.42,
+  "end": 1.71
+ },
+ {
+  "word": "two",
+  "start": 1.71,
+  "end": 2.06
+ },
+ {
+  "word": "trillion",
+  "start": 2.06,
+  "end": 2.68
+ },
+ {
+  "word": "dollars",
+  "start": 2.68,
+  "end": 3.16
+ },
+ {
+  "word": "Warren",
+  "start": 3.32,
+  "end": 3.58
+ },
+ {
+  "word": "Buffett",
+  "start": 3.58,
+  "end": 3.95
+ },
+ {
+  "word": "is",
+  "start": 3.95,
+  "end": 4.1
+ },
+ {
+  "word": "gone",
+  "start": 4.1,
+  "end": 4.64
+ },
+ {
+  "word": "On",
+  "start": 4.64,
+  "end": 4.78
+ },
+ {
+  "word": "Tuesday",
+  "start": 4.78,
+  "end": 5.37
+ },
+ {
+  "word": "Berkshire",
+  "start": 5.37,
+  "end": 5.73
+ },
+ {
+  "word": "Hathaway",
+  "start": 5.73,
+  "end": 6.11
+ },
+ {
+  "word": "announced",
+  "start": 6.11,
+  "end": 6.58
+ },
+ {
+  "word": "the",
+  "start": 6.58,
+  "end": 6.75
+ },
+ {
+  "word": "Oracle",
+  "start": 6.75,
+  "end": 7.18
+ },
+ {
+  "word": "of",
+  "start": 7.18,
+  "end": 7.25
+ },
+ {
+  "word": "Omaha",
+  "start": 7.25,
+  "end": 7.69
+ },
+ {
+  "word": "died",
+  "start": 7.69,
+  "end": 8.04
+ },
+ {
+  "word": "peacefully",
+  "start": 8.04,
+  "end": 8.67
+ },
+ {
+  "word": "at",
+  "start": 8.67,
+  "end": 8.74
+ },
+ {
+  "word": "ninety-six",
+  "start": 8.74,
+  "end": 9.45
+ },
+ {
+  "word": "In",
+  "start": 9.63,
+  "end": 9.72
+ },
+ {
+  "word": "nineteen",
+  "start": 9.72,
+  "end": 10.06
+ },
+ {
+  "word": "sixty-five",
+  "start": 10.06,
+  "end": 10.87
+ },
+ {
+  "word": "he",
+  "start": 10.87,
+  "end": 10.96
+ },
+ {
+  "word": "took",
+  "start": 10.96,
+  "end": 11.13
+ },
+ {
+  "word": "over",
+  "start": 11.13,
+  "end": 11.38
+ },
+ {
+  "word": "a",
+  "start": 11.38,
+  "end": 11.43
+ },
+ {
+  "word": "struggling",
+  "start": 11.43,
+  "end": 12.0
+ },
+ {
+  "word": "textile",
+  "start": 12.0,
+  "end": 12.52
+ },
+ {
+  "word": "mill",
+  "start": 12.52,
+  "end": 12.83
+ },
+ {
+  "word": "and",
+  "start": 12.83,
+  "end": 12.97
+ },
+ {
+  "word": "turned",
+  "start": 12.97,
+  "end": 13.26
+ },
+ {
+  "word": "it",
+  "start": 13.26,
+  "end": 13.33
+ },
+ {
+  "word": "into",
+  "start": 13.33,
+  "end": 13.55
+ },
+ {
+  "word": "a",
+  "start": 13.55,
+  "end": 13.58
+ },
+ {
+  "word": "one",
+  "start": 13.58,
+  "end": 13.94
+ },
+ {
+  "word": "point",
+  "start": 13.94,
+  "end": 14.22
+ },
+ {
+  "word": "two",
+  "start": 14.22,
+  "end": 14.47
+ },
+ {
+  "word": "trillion",
+  "start": 14.47,
+  "end": 15.07
+ },
+ {
+  "word": "dollar",
+  "start": 15.07,
+  "end": 15.37
+ },
+ {
+  "word": "empire",
+  "start": 15.37,
+  "end": 15.85
+ },
+ {
+  "word": "He",
+  "start": 16.0,
+  "end": 16.08
+ },
+ {
+  "word": "stepped",
+  "start": 16.08,
+  "end": 16.33
+ },
+ {
+  "word": "down",
+  "start": 16.33,
+  "end": 16.55
+ },
+ {
+  "word": "as",
+  "start": 16.55,
+  "end": 16.72
+ },
+ {
+  "word": "chief",
+  "start": 16.72,
+  "end": 16.94
+ },
+ {
+  "word": "executive",
+  "start": 16.94,
+  "end": 17.38
+ },
+ {
+  "word": "last",
+  "start": 17.38,
+  "end": 17.66
+ },
+ {
+  "word": "year",
+  "start": 17.66,
+  "end": 17.95
+ },
+ {
+  "word": "handing",
+  "start": 18.07,
+  "end": 18.33
+ },
+ {
+  "word": "the",
+  "start": 18.33,
+  "end": 18.4
+ },
+ {
+  "word": "reins",
+  "start": 18.4,
+  "end": 18.74
+ },
+ {
+  "word": "to",
+  "start": 18.74,
+  "end": 18.87
+ },
+ {
+  "word": "Greg",
+  "start": 18.87,
+  "end": 19.22
+ },
+ {
+  "word": "Abel",
+  "start": 19.22,
+  "end": 19.74
+ },
+ {
+  "word": "then",
+  "start": 19.74,
+  "end": 20.0
+ },
+ {
+  "word": "gave",
+  "start": 20.0,
+  "end": 20.28
+ },
+ {
+  "word": "up",
+  "start": 20.28,
+  "end": 20.38
+ },
+ {
+  "word": "the",
+  "start": 20.38,
+  "end": 20.46
+ },
+ {
+  "word": "chairman's",
+  "start": 20.46,
+  "end": 20.87
+ },
+ {
+  "word": "seat",
+  "start": 20.87,
+  "end": 21.13
+ },
+ {
+  "word": "to",
+  "start": 21.13,
+  "end": 21.25
+ },
+ {
+  "word": "his",
+  "start": 21.25,
+  "end": 21.36
+ },
+ {
+  "word": "son",
+  "start": 21.36,
+  "end": 21.62
+ },
+ {
+  "word": "Howard",
+  "start": 21.62,
+  "end": 22.08
+ },
+ {
+  "word": "in",
+  "start": 22.08,
+  "end": 22.25
+ },
+ {
+  "word": "September",
+  "start": 22.25,
+  "end": 22.98
+ },
+ {
+  "word": "The",
+  "start": 22.98,
+  "end": 23.04
+ },
+ {
+  "word": "company",
+  "start": 23.04,
+  "end": 23.32
+ },
+ {
+  "word": "was",
+  "start": 23.32,
+  "end": 23.57
+ },
+ {
+  "word": "already",
+  "start": 23.57,
+  "end": 23.97
+ },
+ {
+  "word": "in",
+  "start": 23.97,
+  "end": 24.04
+ },
+ {
+  "word": "new",
+  "start": 24.04,
+  "end": 24.24
+ },
+ {
+  "word": "hands",
+  "start": 24.24,
+  "end": 24.64
+ },
+ {
+  "word": "Tributes",
+  "start": 24.78,
+  "end": 25.18
+ },
+ {
+  "word": "poured",
+  "start": 25.18,
+  "end": 25.5
+ },
+ {
+  "word": "in",
+  "start": 25.5,
+  "end": 25.84
+ },
+ {
+  "word": "Tim",
+  "start": 25.84,
+  "end": 26.06
+ },
+ {
+  "word": "Cook",
+  "start": 26.06,
+  "end": 26.35
+ },
+ {
+  "word": "called",
+  "start": 26.35,
+  "end": 26.6
+ },
+ {
+  "word": "him",
+  "start": 26.6,
+  "end": 26.81
+ },
+ {
+  "word": "one",
+  "start": 26.81,
+  "end": 27.02
+ },
+ {
+  "word": "of",
+  "start": 27.02,
+  "end": 27.1
+ },
+ {
+  "word": "a",
+  "start": 27.1,
+  "end": 27.14
+ },
+ {
+  "word": "kind",
+  "start": 27.14,
+  "end": 27.75
+ },
+ {
+  "word": "Bill",
+  "start": 27.75,
+  "end": 27.95
+ },
+ {
+  "word": "Gates",
+  "start": 27.95,
+  "end": 28.25
+ },
+ {
+  "word": "called",
+  "start": 28.25,
+  "end": 28.46
+ },
+ {
+  "word": "him",
+  "start": 28.46,
+  "end": 28.59
+ },
+ {
+  "word": "a",
+  "start": 28.59,
+  "end": 28.66
+ },
+ {
+  "word": "friend",
+  "start": 28.66,
+  "end": 29.28
+ },
+ {
+  "word": "mentor",
+  "start": 29.28,
+  "end": 29.85
+ },
+ {
+  "word": "and",
+  "start": 29.85,
+  "end": 30.17
+ },
+ {
+  "word": "father",
+  "start": 30.17,
+  "end": 30.56
+ },
+ {
+  "word": "figure",
+  "start": 30.56,
+  "end": 31.15
+ },
+ {
+  "word": "Jamie",
+  "start": 31.15,
+  "end": 31.41
+ },
+ {
+  "word": "Dimon",
+  "start": 31.41,
+  "end": 31.82
+ },
+ {
+  "word": "called",
+  "start": 31.82,
+  "end": 32.04
+ },
+ {
+  "word": "him",
+  "start": 32.04,
+  "end": 32.14
+ },
+ {
+  "word": "the",
+  "start": 32.14,
+  "end": 32.29
+ },
+ {
+  "word": "best",
+  "start": 32.29,
+  "end": 32.73
+ },
+ {
+  "word": "of",
+  "start": 32.73,
+  "end": 32.81
+ },
+ {
+  "word": "American",
+  "start": 32.81,
+  "end": 33.22
+ },
+ {
+  "word": "capitalism",
+  "start": 33.22,
+  "end": 33.84
+ },
+ {
+  "word": "His",
+  "start": 34.04,
+  "end": 34.17
+ },
+ {
+  "word": "rule",
+  "start": 34.17,
+  "end": 34.39
+ },
+ {
+  "word": "was",
+  "start": 34.39,
+  "end": 34.53
+ },
+ {
+  "word": "simple",
+  "start": 34.53,
+  "end": 34.91
+ },
+ {
+  "word": "Rule",
+  "start": 35.1,
+  "end": 35.29
+ },
+ {
+  "word": "number",
+  "start": 35.29,
+  "end": 35.53
+ },
+ {
+  "word": "one",
+  "start": 35.53,
+  "end": 35.87
+ },
+ {
+  "word": "never",
+  "start": 35.87,
+  "end": 36.35
+ },
+ {
+  "word": "lose",
+  "start": 36.35,
+  "end": 36.67
+ },
+ {
+  "word": "money",
+  "start": 36.67,
+  "end": 37.02
+ },
+ {
+  "word": "Rule",
+  "start": 37.1,
+  "end": 37.26
+ },
+ {
+  "word": "number",
+  "start": 37.26,
+  "end": 37.45
+ },
+ {
+  "word": "two",
+  "start": 37.45,
+  "end": 37.81
+ },
+ {
+  "word": "never",
+  "start": 37.94,
+  "end": 38.41
+ },
+ {
+  "word": "forget",
+  "start": 38.41,
+  "end": 38.77
+ },
+ {
+  "word": "rule",
+  "start": 38.77,
+  "end": 38.98
+ },
+ {
+  "word": "number",
+  "start": 38.98,
+  "end": 39.2
+ },
+ {
+  "word": "one",
+  "start": 39.2,
+  "end": 39.53
+ },
+ {
+  "word": "The",
+  "start": 39.7,
+  "end": 39.81
+ },
+ {
+  "word": "Oracle",
+  "start": 39.81,
+  "end": 40.2
+ },
+ {
+  "word": "is",
+  "start": 40.2,
+  "end": 40.3
+ },
+ {
+  "word": "gone",
+  "start": 40.3,
+  "end": 40.86
+ },
+ {
+  "word": "The",
+  "start": 40.86,
+  "end": 40.99
+ },
+ {
+  "word": "empire",
+  "start": 40.99,
+  "end": 41.45
+ },
+ {
+  "word": "keeps",
+  "start": 41.45,
+  "end": 41.7
+ },
+ {
+  "word": "going",
+  "start": 41.7,
+  "end": 42.06
+ },
+ {
+  "word": "The",
+  "start": 42.25,
+  "end": 42.33
+ },
+ {
+  "word": "Daily",
+  "start": 42.33,
+  "end": 42.75
+ },
+ {
+  "word": "Toon",
+  "start": 42.75,
+  "end": 43.15
+ },
+ {
+  "word": "News",
+  "start": 43.15,
+  "end": 43.64
+ }
+]
