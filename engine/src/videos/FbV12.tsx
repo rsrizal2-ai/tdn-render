@@ -154,8 +154,8 @@ const S2 = ({ t, f }: Ctx) => {
     <Person p={[-5.6, 0, -5.4]} h={3.85} look={resident} f={f} pose={{ mood: "worry", arms: "down", lookX: 0.5, hunch: 0.3, nerv: 0.3 }} />
     <Person p={[5.6, 0, -5.4]} h={3.85} look={official} f={f} pose={{ mood: "worry", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: -0.5 }} />
     <Plant p={[-9.2, 0, -3.6]} />
-    {sK > 0.02 && t < 4.82 ? <group position={[0, 13.4, -10.4]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[10.4, 0.95]} text="TUESDAY MORNING" bg="#101828" fg="#ffd36a" size={84} frame="#c9a227" /></group> : null}
-    {s2K > 0.02 && t < 8.94 ? <group position={[0, 13.4, -10.4]} scale={[s2K, s2K, 1]}><Sign p={[0, 0, 0]} s={[11.2, 0.95]} text="VILLANUEVA, ZACATECAS" bg="#101828" fg="#ffd36a" size={72} frame="#c9a227" /></group> : null}
+    {sK > 0.02 && t < 4.82 ? <group position={[0, 13.4, -10.4]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[10.4, 0.95]} text="TUESDAY MORNING" bg="#101828" fg="#ffd36a" size={110} frame="#c9a227" /></group> : null}
+    {s2K > 0.02 && t < 8.94 ? <group position={[0, 13.4, -10.4]} scale={[s2K, s2K, 1]}><Sign p={[0, 0, 0]} s={[11.2, 0.95]} text="VILLANUEVA, ZACATECAS" bg="#101828" fg="#ffd36a" size={110} frame="#c9a227" /></group> : null}
     {bK > 0.02 && t < 10.28 ? <group position={[0, 10.0, -10]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#0d2f1a" frame="#2fd46a" lines={[{ t: "NO ONE HURT", s: 72, c: "#8affc1" }]} /></group> : null}
     {b2K > 0.02 ? <group position={[0, 6.6, -9.4]} scale={[b2K, b2K, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#2a0f14" frame="#e5233a" lines={[{ t: "BUILDINGS BURNED", s: 64, c: "#ff9a8a" }]} /></group> : null}
   </>);
@@ -167,6 +167,7 @@ const K3: Key[] = [
   { t: 17.67, pos: [0.8, 4.2, 15.4], look: [0, 4.4, -6], fov: 57 },
 ];
 const S3 = ({ t, f }: Ctx) => {
+  const s0K = seg(t, 12.19, 12.74, Easing.out(Easing.back(1.7)));
   const bK = seg(t, 13.43, 13.98, Easing.out(Easing.back(1.7)));
   const stK = seg(t, 15.87, 16.42, Easing.out(Easing.back(2.2)));
   return (<>
@@ -178,6 +179,7 @@ const S3 = ({ t, f }: Ctx) => {
     <Person p={[-4.4, 0, -5.6]} h={3.85} look={official} f={f} pose={{ mood: "worry", arms: "point", armK: 0.85, armR: [0.9, 0.4], lookX: 0.5 }} />
     <Person p={[5.8, 0, -5.4]} h={3.85} look={reporter} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.5, hunch: 0.3, nerv: 0.25 }} />
     <Plant p={[-9.2, 0, -3.6]} />
+    {s0K > 0.02 && t < 13.43 ? <group position={[0, 13.4, -10.4]} scale={[s0K, s0K, 1]}><Sign p={[0, 0, 0]} s={[11.0, 0.95]} text="AT FIRST, OFFICIALS SAID" bg="#101828" fg="#ffd36a" size={95} frame="#c9a227" /></group> : null}
     {bK > 0.02 && t < 15.87 ? <group position={[0, 13.4, -10.4]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#101828" frame="#8a96b8" lines={[{ t: "MECHANICAL", s: 68, c: "#8a96b8" }, { t: "FAILURE?", s: 68, c: "#f5f7fa" }]} /></group> : null}
     {stK > 0.02 ? <group position={[0, 7.2, -9.0]} scale={[stK, stK, 1]}><Stamp p={[0, 0, 0]} w={12.6} text="IT WAS AN IED" /></group> : null}
   </>);
@@ -206,8 +208,8 @@ const S4 = ({ t, f }: Ctx) => {
     <Barrier p={[6.8, 0, -3.2]} w={3.0} />
     <Person p={[-6.2, 0, -5.4]} h={3.85} look={resident} f={f} pose={{ mood: "worry", arms: "down", lookX: 0.5, hunch: 0.45, nerv: 0.35 }} />
     <Person p={[6.2, 0, -5.4]} h={3.85} look={official} f={f} pose={{ mood: "worry", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: -0.5 }} />
-    {sK > 0.02 && t < 21.12 ? <group position={[0, 13.4, -10.4]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[9.4, 0.95]} text="65 KM AWAY" bg="#101828" fg="#ffd36a" size={92} frame="#c9a227" /></group> : null}
-    {s2K > 0.02 && t < 22.55 ? <group position={[0, 13.4, -10.4]} scale={[s2K, s2K, 1]}><Sign p={[0, 0, 0]} s={[9.4, 0.95]} text="TABASCO" bg="#101828" fg="#ffd36a" size={96} frame="#c9a227" /></group> : null}
+    {sK > 0.02 && t < 21.12 ? <group position={[0, 13.4, -10.4]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[9.4, 0.95]} text="65 KM AWAY" bg="#101828" fg="#ffd36a" size={120} frame="#c9a227" /></group> : null}
+    {s2K > 0.02 && t < 22.55 ? <group position={[0, 13.4, -10.4]} scale={[s2K, s2K, 1]}><Sign p={[0, 0, 0]} s={[9.4, 0.95]} text="TABASCO" bg="#101828" fg="#ffd36a" size={120} frame="#c9a227" /></group> : null}
     {bK > 0.02 && t < 23.48 ? <group position={[0, 10.0, -10]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#101828" frame="#c9a227" lines={[{ t: "ONE PERSON HURT", s: 64, c: "#ffd36a" }]} /></group> : null}
     {b2K > 0.02 ? <group position={[0, 6.6, -9.4]} scale={[b2K, b2K, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#101828" frame="#38b6d9" lines={[{ t: "TWO VEHICLES", s: 64, c: "#8ae8ff" }, { t: "DAMAGED", s: 64, c: "#f5f7fa" }]} /></group> : null}
   </>);

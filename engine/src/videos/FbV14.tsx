@@ -129,9 +129,9 @@ const S2 = ({ t, f }: Ctx) => {
     <Person p={[-4.4, 0, -5.6]} h={3.85} look={official} f={f} pose={{ mood: "worry", arms: "point", armK: 0.85, armR: [0.9, 0.4], lookX: 0.5 }} />
     <Person p={[5.8, 0, -5.4]} h={3.85} look={doctor} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.5, hunch: 0.3 }} />
     <Plant p={[-9.2, 0, -3.6]} />
-    {sK > 0.02 && t < 7.78 ? <group position={[0, 13.4, -10.4]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[11.0, 0.95]} text="HEALTH DEPARTMENT" bg="#101828" fg="#ffd36a" size={76} frame="#c9a227" /></group> : null}
+    {sK > 0.02 && t < 7.78 ? <group position={[0, 13.4, -10.4]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[11.0, 0.95]} text="HEALTH DEPARTMENT" bg="#101828" fg="#ffd36a" size={105} frame="#c9a227" /></group> : null}
     {bK > 0.02 && t < 8.97 ? <group position={[0, 10.0, -10]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#101828" frame="#c9a227" lines={[{ t: "FIRST IN AMERICA", s: 68, c: "#ffd36a" }]} /></group> : null}
-    {s2K > 0.02 ? <group position={[0, 6.6, -9.4]} scale={[s2K, s2K, 1]}><Sign p={[0, 0, 0]} s={[10.4, 0.95]} text="BORN WITH MEASLES" bg="#0d2f47" fg="#8ae8ff" size={80} frame="#38b6d9" /></group> : null}
+    {s2K > 0.02 ? <group position={[0, 6.6, -9.4]} scale={[s2K, s2K, 1]}><Sign p={[0, 0, 0]} s={[10.4, 0.95]} text="BORN WITH MEASLES" bg="#0d2f47" fg="#8ae8ff" size={110} frame="#38b6d9" /></group> : null}
   </>);
 };
 
@@ -149,7 +149,7 @@ const S3 = ({ t, f }: Ctx) => {
     <Lights warm="#ffe9c4" />
     <Floor kind="tile" a="#16233a" b="#121c30" unit={2.6} w={58} d={48} />
     <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#1d2c49" line={0} />
-    <CanvasPlane p={[0, 6.2, -9.8]} s={[11, 5.77]} px={[1024, 537]} frame="#c9a227" draw={(c, W, H) => {
+    <CanvasPlane p={[0, 5.2, -9.8]} s={[11, 5.77]} px={[1024, 537]} frame="#c9a227" draw={(c, W, H) => {
       c.fillStyle = "#0e1630"; c.fillRect(0, 0, W, H);
       c.strokeStyle = "rgba(120,160,255,.4)"; c.lineWidth = 3;
       c.beginPath(); c.moveTo(80, 420); c.quadraticCurveTo(400, 300, 940, 380); c.stroke();
@@ -164,9 +164,9 @@ const S3 = ({ t, f }: Ctx) => {
     <Person p={[5.4, 0, -5.4]} h={3.85} look={doctor} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.5 }} />
     <Plant p={[-9.2, 0, -3.6]} />
     <Plant p={[9.2, 0, -3.6]} />
-    {sK > 0.02 && t < 12.6 ? <group position={[0, 13.4, -10.4]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[10.0, 0.95]} text="GRANT COUNTY" bg="#101828" fg="#ffd36a" size={88} frame="#c9a227" /></group> : null}
+    {sK > 0.02 && t < 12.6 ? <group position={[0, 13.4, -10.4]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[10.0, 0.95]} text="GRANT COUNTY" bg="#101828" fg="#ffd36a" size={120} frame="#c9a227" /></group> : null}
     {bK > 0.02 && t < 15.31 ? <group position={[0, 10.0, -10]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#101828" frame="#38b6d9" lines={[{ t: "NO MORE DETAILS", s: 64, c: "#8ae8ff" }, { t: "SHARED", s: 64, c: "#f5f7fa" }]} /></group> : null}
-    {s2K > 0.02 ? <group position={[0, 6.6, -9.4]} scale={[s2K, s2K, 1]}><Sign p={[0, 0, 0]} s={[10.4, 0.95]} text="PRIVACY, FOR THE FAMILY" bg="#101828" fg="#ffd36a" size={64} frame="#c9a227" /></group> : null}
+    {s2K > 0.02 ? <group position={[0, 6.6, -9.4]} scale={[s2K, s2K, 1]}><Sign p={[0, 0, 0]} s={[10.4, 0.95]} text="PRIVACY, FOR THE FAMILY" bg="#101828" fg="#ffd36a" size={85} frame="#c9a227" /></group> : null}
   </>);
 };
 
@@ -214,7 +214,7 @@ const S5 = ({ t, f }: Ctx) => {
     <Plant p={[-9.2, 0, -3.6]} />
     {bK > 0.02 && t < 25.99 ? <group position={[0, 13.4, -10.4]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#101828" frame="#c9a227" lines={[{ t: "1,141 CASES", s: 84, c: "#ffd36a" }]} /></group> : null}
     {b2K > 0.02 && t < 27.69 ? <group position={[0, 10.0, -10]} scale={[b2K, b2K, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#101828" frame="#38b6d9" lines={[{ t: "28 COUNTIES", s: 72, c: "#8ae8ff" }]} /></group> : null}
-    {b3K > 0.02 ? <group position={[0, 6.6, -9.4]} scale={[b3K, b3K, 1]}><Sign p={[0, 0, 0]} s={[10.4, 0.95]} text="26 HOSPITALIZED" bg="#101828" fg="#ffd36a" size={80} frame="#c9a227" /></group> : null}
+    {b3K > 0.02 ? <group position={[0, 6.6, -9.4]} scale={[b3K, b3K, 1]}><Sign p={[0, 0, 0]} s={[10.4, 0.95]} text="26 HOSPITALIZED" bg="#101828" fg="#ffd36a" size={110} frame="#c9a227" /></group> : null}
   </>);
 };
 

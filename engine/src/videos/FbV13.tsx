@@ -128,12 +128,12 @@ const S2 = ({ t, f }: Ctx) => {
     <Floor kind="tile" a="#14263e" b="#101e33" unit={2.6} w={58} d={48} />
     <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#1d2c49" line={0} />
     <Desk p={[0, 0, -5.2]} w={5.2} />
-    <Monitor p={[-3.4, 1.9, -5.6]} s={1.4} screen="#1c2a5a" />
-    <Monitor p={[3.4, 1.9, -5.6]} s={1.4} screen="#3a0f14" />
+    <Monitor p={[-2.2, 1.1, -5.6]} s={1.4} screen="#1c2a5a" />
+    <Monitor p={[2.2, 1.1, -5.6]} s={1.4} screen="#3a0f14" />
     <Person p={[0, 0, -4.2]} h={4.1} look={pm} f={f} pose={{ mood: "worry", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.3 }} />
     <Person p={[-5.8, 0, -5.4]} h={3.85} look={analyst} f={f} pose={{ mood: "worry", arms: "down", lookX: 0.5, hunch: 0.25 }} />
     <Person p={[5.8, 0, -5.4]} h={3.85} look={minister} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.5, hunch: 0.25 }} />
-    {sK > 0.02 && t < 5.45 ? <group position={[0, 13.4, -10.4]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[11.4, 0.95]} text="PRIME MINISTER CARNEY" bg="#101828" fg="#ffd36a" size={68} frame="#c9a227" /></group> : null}
+    {sK > 0.02 && t < 5.45 ? <group position={[0, 13.4, -10.4]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[11.4, 0.95]} text="PRIME MINISTER CARNEY" bg="#101828" fg="#ffd36a" size={100} frame="#c9a227" /></group> : null}
     {bK > 0.02 ? <group position={[0, 10.0, -10]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#2a0f14" frame="#e5233a" lines={[{ t: "HACKERS BROKE IN", s: 64, c: "#ff9a8a" }, { t: "WITH AI TOOLS", s: 64, c: "#f5f7fa" }]} /></group> : null}
   </>);
 };
@@ -153,15 +153,15 @@ const S3 = ({ t, f }: Ctx) => {
     <Floor kind="tile" a="#0d1a2e" b="#0a1424" unit={2.6} w={58} d={48} />
     <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#101d33" line={0} />
     <Desk p={[0, 0, -5.2]} w={6.4} />
-    <Monitor p={[0, 1.9, -5.6]} s={2.2} screen="#0d2f47" />
-    <FileStack p={[-5.2, 1.9, -5.2]} n={5} />
-    <FileStack p={[5.2, 1.9, -5.2]} n={5} />
+    <Monitor p={[0, 1.1, -5.6]} s={2.2} screen="#0d2f47" />
+    <FileStack p={[-5.2, 0, -5.2]} n={5} />
+    <FileStack p={[5.2, 0, -5.2]} n={5} />
     <Person p={[-4.4, 0, -4.4]} h={3.85} look={analyst} f={f} pose={{ mood: "worry", arms: "point", armK: 0.85, armR: [0.9, 0.4], lookX: 0.5 }} />
     <Person p={[4.4, 0, -4.4]} h={3.85} look={minister} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.5, hunch: 0.3 }} />
     <Plant p={[-9.2, 0, -3.6]} />
     {sK > 0.02 && t < 11.35 ? <group position={[0, 13.4, -10.4]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[9.4, 0.95]} text="NEXCOL" bg="#0d2f47" fg="#8ae8ff" size={96} frame="#38b6d9" /></group> : null}
     {bK > 0.02 && t < 12.38 ? <group position={[0, 10.0, -10]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#101828" frame="#c9a227" lines={[{ t: "EXPORT + IMPORT", s: 64, c: "#ffd36a" }, { t: "PERMITS", s: 64, c: "#f5f7fa" }]} /></group> : null}
-    {s2K > 0.02 ? <group position={[0, 6.6, -9.4]} scale={[s2K, s2K, 1]}><Sign p={[0, 0, 0]} s={[10.4, 0.95]} text="MILITARY GOODS" bg="#101828" fg="#ffd36a" size={84} frame="#c9a227" /></group> : null}
+    {s2K > 0.02 ? <group position={[0, 6.6, -9.4]} scale={[s2K, s2K, 1]}><Sign p={[0, 0, 0]} s={[10.4, 0.95]} text="MILITARY GOODS" bg="#101828" fg="#ffd36a" size={110} frame="#c9a227" /></group> : null}
   </>);
 };
 
@@ -179,9 +179,9 @@ const S4 = ({ t, f }: Ctx) => {
     <Floor kind="tile" a="#1a1214" b="#140d0f" unit={2.6} w={58} d={48} />
     <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#3d1a22" line={0} />
     <Desk p={[0, 0, -5.2]} w={7.0} />
-    <FileStack p={[-4.6, 1.9, -5.2]} n={7} />
-    <FileStack p={[0, 1.9, -5.2]} n={7} />
-    <FileStack p={[4.6, 1.9, -5.2]} n={7} />
+    <FileStack p={[-5.6, 0, -5.2]} n={7} />
+    <FileStack p={[0, 1.1, -5.2]} n={7} />
+    <FileStack p={[5.6, 0, -5.2]} n={7} />
     <Glow p={[0, 3.4, -5.2]} r={4.0} color="#ff3b3b" o={0.22} />
     <Person p={[-6.4, 0, -4.4]} h={3.85} look={analyst} f={f} pose={{ mood: "worry", arms: "down", lookX: 0.5, hunch: 0.3, nerv: 0.25 }} />
     <Person p={[6.4, 0, -4.4]} h={3.85} look={minister} f={f} pose={{ mood: "worry", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: -0.5 }} />
@@ -261,7 +261,7 @@ const S7 = ({ t, f }: Ctx) => {
     <Person p={[5.4, 0, -5.4]} h={3.85} look={minister} f={f} pose={{ mood: "worry", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: -0.5 }} />
     {bK > 0.02 && t < 32.77 ? <group position={[0, 13.4, -10.4]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#2a0f14" frame="#e5233a" lines={[{ t: "MINISTRIES HIT", s: 72, c: "#ff9a8a" }]} /></group> : null}
     {b2K > 0.02 && t < 35.01 ? <group position={[0, 10.0, -10]} scale={[b2K, b2K, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#101828" frame="#c9a227" lines={[{ t: "WEBSITES SHUT DOWN", s: 56, c: "#ffd36a" }]} /></group> : null}
-    {sK > 0.02 ? <group position={[0, 6.6, -9.4]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[11.4, 0.95]} text="DEFENCE RECRUITMENT SITE" bg="#101828" fg="#ffd36a" size={62} frame="#c9a227" /></group> : null}
+    {sK > 0.02 ? <group position={[0, 6.6, -9.4]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[11.4, 0.95]} text="DEFENCE RECRUITMENT SITE" bg="#101828" fg="#ffd36a" size={90} frame="#c9a227" /></group> : null}
   </>);
 };
 
