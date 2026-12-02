@@ -73,7 +73,9 @@ const Tile: React.FC<{ p: V3; w?: number; label: string; value: string; pct: str
     const col = up ? "#2fd46a" : "#ff5a4c";
     c.fillStyle = col; const pw = 300, ph = 92, px = (W - pw) / 2, py = 268;
     c.beginPath(); c.roundRect(px, py, pw, ph, 40); c.fill();
-    c.fillStyle = "#0b0d1a"; c.font = "900 62px Inter, Arial"; c.fillText((up ? "▲ " : "▼ ") + pct, W / 2, py + ph / 2 + 4);
+    c.fillStyle = "#0b0d1a"; let pfs = 62; c.font = `900 ${pfs}px Inter, Arial`;
+    while (c.measureText((up ? "▲ " : "▼ ") + pct).width > pw - 24 && pfs > 26) { pfs -= 4; c.font = `900 ${pfs}px Inter, Arial`; }
+    c.fillText((up ? "▲ " : "▼ ") + pct, W / 2, py + ph / 2 + 4);
     c.fillStyle = dim ? "#5a7292" : col; c.font = "900 44px Inter, Arial"; c.fillText(up ? "▲" : "▼", W / 2, H - 34);
   }} />
 );
@@ -195,7 +197,7 @@ const K1: Key[] = [
   { t: 5.98, pos: [0, 4.2, 16.2], look: [0, 4.2, -6], fov: 58 },
 ];
 const S1 = ({ t }: Ctx) => {
-  const bK = seg(t, 1.95, 2.5, Easing.out(Easing.back(1.7)));
+  const bK = seg(t, 0.25, 0.8, Easing.out(Easing.back(1.7)));
   const sK = seg(t, 2.69, 3.24, Easing.out(Easing.back(1.7)));
   return (<>
     <Cam t={t} keys={K1} impacts={[[2.0, 0.08]]} />

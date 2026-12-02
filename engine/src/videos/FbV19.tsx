@@ -91,7 +91,7 @@ const Clock: React.FC<{ p: V3; s?: number }> = ({ p, s = 1 }) => (
     <Cyl p={[0, 0, 0]} rt={1.6} h={0.2} color="#f5f7fa" rot={[Math.PI / 2, 0, 0]} line={2} />
     <CanvasPlane p={[0, 0, 0.12]} s={[3.0, 3.0]} px={[256, 256]} draw={(c, W, H) => {
       c.clearRect(0, 0, W, H); c.strokeStyle = "#14141f"; c.lineWidth = 10; c.lineCap = "round";
-      c.beginPath(); c.moveTo(W / 2, H / 2); c.lineTo(W / 2 + 52, H / 2 + 60); c.stroke();
+      c.beginPath(); c.moveTo(W / 2, H / 2); c.lineTo(W / 2 + 62, H / 2 - 48); c.stroke();
       c.beginPath(); c.moveTo(W / 2, H / 2); c.lineTo(W / 2, H / 2 + 88); c.stroke();
       c.fillStyle = "#14141f"; c.beginPath(); c.arc(W / 2, H / 2, 12, 0, 7); c.fill();
     }} />
@@ -116,8 +116,8 @@ const S1 = ({ t, f }: Ctx) => {
     <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#0d1a2e" line={0} />
     <Glow p={[-6.5, 9.5, -9.5]} r={3.0} color="#8ae8ff" o={0.4} />
     <Ship p={[0, 1.6, -5.2]} list={list} />
-    <Person p={[-4.6, 0, -4.4]} h={3.6} look={sailor} f={f} pose={{ mood: "worry", arms: "down", lookX: 0.5, hunch: 0.3, nerv: 0.3 }} />
-    <Person p={[4.6, 0, -4.4]} h={3.6} look={sailor2} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.5, hunch: 0.3 }} />
+    <Person p={[-4.0, 0, -4.4]} h={3.6} look={sailor} f={f} pose={{ mood: "worry", arms: "down", lookX: 0.5, hunch: 0.3, nerv: 0.3 }} />
+    <Person p={[4.0, 0, -4.4]} h={3.6} look={sailor2} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.5, hunch: 0.3 }} />
     {bK > 0.02 && t < 2.16 ? <group position={[0, 12.6, -10.2]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#2a0f14" frame="#e5233a" lines={[{ t: "15 SAILORS", s: 92, c: "#ff3b3b" }, { t: "MISSING", s: 92, c: "#f5f7fa" }]} /></group> : null}
     {b2K > 0.02 ? <group position={[0, 7.0, -9.6]} scale={[b2K, b2K, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#101828" frame="#38b6d9" lines={[{ t: "GONE IN", s: 72, c: "#8ae8ff" }, { t: "MINUTES", s: 80, c: "#f5f7fa" }]} /></group> : null}
   </>);
@@ -192,11 +192,11 @@ const S4 = ({ t, f }: Ctx) => {
     <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#1d3a52" line={0} />
     {/* a rescue boat pulls three sailors from the water */}
     <Box p={[0, 0.7, -4.6]} s={[7.0, 1.0, 2.4]} color="#c22e2e" line={2} />
-    <Box p={[0, 1.5, -4.6]} s={[2.2, 1.0, 1.8]} color="#f5f7fa" line={2} />
+    <Box p={[0, 1.5, -5.2]} s={[2.2, 1.0, 1.8]} color="#f5f7fa" line={2} />
     <Person p={[-2.2, 1.2, -4.6]} h={3.2} look={sailor} f={f} pose={{ mood: "worry", arms: "down", lookX: 0.5, hunch: 0.3 }} />
     <Person p={[0, 1.2, -4.6]} h={3.2} look={sailor2} f={f} pose={{ mood: "deadpan", arms: "down", lookX: 0.2 }} />
     <Person p={[2.2, 1.2, -4.6]} h={3.2} look={sailor} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.5 }} />
-    <Person p={[5.4, 0, -4.4]} h={3.7} look={rescuer} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: -0.5 }} />
+    <Person p={[4.8, 0, -4.4]} h={3.7} look={rescuer} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: -0.5 }} />
     <Glow p={[0, 3.4, -4.6]} r={2.8} color="#ffd36a" o={0.3} />
     {bK > 0.02 && t < 22.36 ? <group position={[0, 13.0, -10.2]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#2a0f14" frame="#e5233a" lines={[{ t: "15 REPORTED", s: 72, c: "#ff9a8a" }, { t: "MISSING", s: 72, c: "#f5f7fa" }]} /></group> : null}
     {sK > 0.02 && t < 22.93 ? <group position={[0, 9.6, -10]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[11.6, 0.95]} text="THE PICTURE CHANGED" bg="#101828" fg="#ffd36a" size={76} frame="#c9a227" /></group> : null}
@@ -282,7 +282,7 @@ const S7 = ({ t, f }: Ctx) => {
     <Person p={[5.4, 0, -5.4]} h={3.85} look={rescuer} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.5 }} />
     <Plant p={[-9.2, 0, -3.6]} />
     <Plant p={[9.2, 0, -3.6]} />
-    {bK > 0.02 ? <group position={[0, 11.6, -10.2]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#101828" frame="#c9a227" lines={[{ t: "15 MISSING · 3 SAVED", s: 60, c: "#ffd36a" }, { t: "11 STILL LOST", s: 68, c: "#ff9a8a" }]} /></group> : null}
+    {bK > 0.02 ? <group position={[0, 12.4, -10.0]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#101828" frame="#c9a227" lines={[{ t: "15 MISSING · 3 SAVED", s: 60, c: "#ffd36a" }, { t: "11 STILL LOST", s: 68, c: "#ff9a8a" }]} /></group> : null}
     {brandK > 0.02 ? <group position={[0, 3.0, -6.5]} scale={[brandK, brandK, 1]}><Sign p={[0, 0, 0]} s={[8.6, 0.95]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={100} frame="#7a4a8c" /></group> : null}
   </>);
 };
