@@ -1,0 +1,687 @@
+[
+ {
+  "word": "Four",
+  "start": 0.0,
+  "end": 0.21
+ },
+ {
+  "word": "hundred",
+  "start": 0.21,
+  "end": 0.43
+ },
+ {
+  "word": "nineteen",
+  "start": 0.43,
+  "end": 0.87
+ },
+ {
+  "word": "to",
+  "start": 0.87,
+  "end": 0.97
+ },
+ {
+  "word": "four",
+  "start": 0.97,
+  "end": 1.53
+ },
+ {
+  "word": "The",
+  "start": 1.53,
+  "end": 1.77
+ },
+ {
+  "word": "House",
+  "start": 1.77,
+  "end": 2.09
+ },
+ {
+  "word": "voted",
+  "start": 2.09,
+  "end": 2.36
+ },
+ {
+  "word": "to",
+  "start": 2.36,
+  "end": 2.48
+ },
+ {
+  "word": "force",
+  "start": 2.48,
+  "end": 2.87
+ },
+ {
+  "word": "out",
+  "start": 2.87,
+  "end": 3.03
+ },
+ {
+  "word": "the",
+  "start": 3.03,
+  "end": 3.16
+ },
+ {
+  "word": "Epstein",
+  "start": 3.16,
+  "end": 3.49
+ },
+ {
+  "word": "files",
+  "start": 3.49,
+  "end": 3.87
+ },
+ {
+  "word": "On",
+  "start": 4.04,
+  "end": 4.15
+ },
+ {
+  "word": "Tuesday",
+  "start": 4.15,
+  "end": 4.63
+ },
+ {
+  "word": "the",
+  "start": 4.63,
+  "end": 4.87
+ },
+ {
+  "word": "House",
+  "start": 4.87,
+  "end": 5.13
+ },
+ {
+  "word": "passed",
+  "start": 5.13,
+  "end": 5.47
+ },
+ {
+  "word": "the",
+  "start": 5.47,
+  "end": 5.69
+ },
+ {
+  "word": "Epstein",
+  "start": 5.69,
+  "end": 6.14
+ },
+ {
+  "word": "Files",
+  "start": 6.14,
+  "end": 6.5
+ },
+ {
+  "word": "Transparency",
+  "start": 6.5,
+  "end": 7.11
+ },
+ {
+  "word": "Act",
+  "start": 7.11,
+  "end": 7.36
+ },
+ {
+  "word": "Two",
+  "start": 7.36,
+  "end": 7.74
+ },
+ {
+  "word": "four",
+  "start": 7.74,
+  "end": 8.04
+ },
+ {
+  "word": "hundred",
+  "start": 8.04,
+  "end": 8.23
+ },
+ {
+  "word": "nineteen",
+  "start": 8.23,
+  "end": 8.59
+ },
+ {
+  "word": "to",
+  "start": 8.59,
+  "end": 8.65
+ },
+ {
+  "word": "four",
+  "start": 8.65,
+  "end": 9.04
+ },
+ {
+  "word": "Four",
+  "start": 9.15,
+  "end": 9.42
+ },
+ {
+  "word": "Republicans",
+  "start": 9.42,
+  "end": 9.98
+ },
+ {
+  "word": "voted",
+  "start": 9.98,
+  "end": 10.27
+ },
+ {
+  "word": "no",
+  "start": 10.27,
+  "end": 10.58
+ },
+ {
+  "word": "The",
+  "start": 10.69,
+  "end": 10.78
+ },
+ {
+  "word": "bill",
+  "start": 10.78,
+  "end": 11.17
+ },
+ {
+  "word": "led",
+  "start": 11.17,
+  "end": 11.42
+ },
+ {
+  "word": "by",
+  "start": 11.42,
+  "end": 11.69
+ },
+ {
+  "word": "Thomas",
+  "start": 11.69,
+  "end": 12.03
+ },
+ {
+  "word": "Massie",
+  "start": 12.03,
+  "end": 12.41
+ },
+ {
+  "word": "of",
+  "start": 12.41,
+  "end": 12.49
+ },
+ {
+  "word": "Kentucky",
+  "start": 12.49,
+  "end": 12.98
+ },
+ {
+  "word": "lets",
+  "start": 13.1,
+  "end": 13.32
+ },
+ {
+  "word": "survivors",
+  "start": 13.32,
+  "end": 14.08
+ },
+ {
+  "word": "state",
+  "start": 14.08,
+  "end": 14.32
+ },
+ {
+  "word": "attorneys",
+  "start": 14.32,
+  "end": 14.68
+ },
+ {
+  "word": "general",
+  "start": 14.68,
+  "end": 15.15
+ },
+ {
+  "word": "and",
+  "start": 15.15,
+  "end": 15.36
+ },
+ {
+  "word": "members",
+  "start": 15.36,
+  "end": 15.66
+ },
+ {
+  "word": "of",
+  "start": 15.66,
+  "end": 15.72
+ },
+ {
+  "word": "Congress",
+  "start": 15.72,
+  "end": 16.3
+ },
+ {
+  "word": "sue",
+  "start": 16.3,
+  "end": 16.66
+ },
+ {
+  "word": "the",
+  "start": 16.66,
+  "end": 16.74
+ },
+ {
+  "word": "Justice",
+  "start": 16.74,
+  "end": 17.12
+ },
+ {
+  "word": "Department",
+  "start": 17.12,
+  "end": 17.61
+ },
+ {
+  "word": "over",
+  "start": 17.61,
+  "end": 17.94
+ },
+ {
+  "word": "files",
+  "start": 17.94,
+  "end": 18.38
+ },
+ {
+  "word": "it",
+  "start": 18.38,
+  "end": 18.44
+ },
+ {
+  "word": "withheld",
+  "start": 18.44,
+  "end": 18.97
+ },
+ {
+  "word": "or",
+  "start": 18.97,
+  "end": 19.11
+ },
+ {
+  "word": "redacted",
+  "start": 19.11,
+  "end": 19.85
+ },
+ {
+  "word": "Survivors",
+  "start": 19.85,
+  "end": 20.36
+ },
+ {
+  "word": "could",
+  "start": 20.36,
+  "end": 20.58
+ },
+ {
+  "word": "get",
+  "start": 20.58,
+  "end": 20.85
+ },
+ {
+  "word": "their",
+  "start": 20.85,
+  "end": 21.07
+ },
+ {
+  "word": "unredacted",
+  "start": 21.15,
+  "end": 21.78
+ },
+ {
+  "word": "FBI",
+  "start": 21.78,
+  "end": 22.18
+ },
+ {
+  "word": "reports",
+  "start": 22.18,
+  "end": 22.67
+ },
+ {
+  "word": "The",
+  "start": 22.67,
+  "end": 22.89
+ },
+ {
+  "word": "first",
+  "start": 22.89,
+  "end": 23.15
+ },
+ {
+  "word": "law",
+  "start": 23.15,
+  "end": 23.41
+ },
+ {
+  "word": "forced",
+  "start": 23.41,
+  "end": 23.82
+ },
+ {
+  "word": "out",
+  "start": 23.82,
+  "end": 24.0
+ },
+ {
+  "word": "three",
+  "start": 24.0,
+  "end": 24.33
+ },
+ {
+  "word": "point",
+  "start": 24.33,
+  "end": 24.57
+ },
+ {
+  "word": "five",
+  "start": 24.57,
+  "end": 24.87
+ },
+ {
+  "word": "million",
+  "start": 24.87,
+  "end": 25.36
+ },
+ {
+  "word": "pages",
+  "start": 25.36,
+  "end": 25.81
+ },
+ {
+  "word": "But",
+  "start": 25.81,
+  "end": 26.15
+ },
+ {
+  "word": "two",
+  "start": 26.15,
+  "end": 26.46
+ },
+ {
+  "word": "point",
+  "start": 26.46,
+  "end": 26.73
+ },
+ {
+  "word": "five",
+  "start": 26.73,
+  "end": 26.97
+ },
+ {
+  "word": "million",
+  "start": 26.97,
+  "end": 27.27
+ },
+ {
+  "word": "pages",
+  "start": 27.27,
+  "end": 27.62
+ },
+ {
+  "word": "are",
+  "start": 27.62,
+  "end": 27.82
+ },
+ {
+  "word": "still",
+  "start": 27.82,
+  "end": 28.13
+ },
+ {
+  "word": "hidden",
+  "start": 28.13,
+  "end": 28.48
+ },
+ {
+  "word": "and",
+  "start": 28.48,
+  "end": 28.87
+ },
+ {
+  "word": "many",
+  "start": 28.87,
+  "end": 29.15
+ },
+ {
+  "word": "released",
+  "start": 29.15,
+  "end": 29.54
+ },
+ {
+  "word": "pages",
+  "start": 29.54,
+  "end": 29.89
+ },
+ {
+  "word": "are",
+  "start": 29.89,
+  "end": 29.95
+ },
+ {
+  "word": "blacked",
+  "start": 29.95,
+  "end": 30.37
+ },
+ {
+  "word": "out",
+  "start": 30.37,
+  "end": 30.61
+ },
+ {
+  "word": "The",
+  "start": 30.61,
+  "end": 30.84
+ },
+ {
+  "word": "Justice",
+  "start": 30.84,
+  "end": 31.17
+ },
+ {
+  "word": "Department",
+  "start": 31.17,
+  "end": 31.59
+ },
+ {
+  "word": "says",
+  "start": 31.59,
+  "end": 31.95
+ },
+ {
+  "word": "it",
+  "start": 31.95,
+  "end": 32.06
+ },
+ {
+  "word": "complied",
+  "start": 32.06,
+  "end": 32.7
+ },
+ {
+  "word": "and",
+  "start": 32.7,
+  "end": 32.93
+ },
+ {
+  "word": "calls",
+  "start": 32.93,
+  "end": 33.22
+ },
+ {
+  "word": "the",
+  "start": 33.22,
+  "end": 33.29
+ },
+ {
+  "word": "new",
+  "start": 33.29,
+  "end": 33.49
+ },
+ {
+  "word": "bill",
+  "start": 33.49,
+  "end": 33.75
+ },
+ {
+  "word": "deeply",
+  "start": 33.75,
+  "end": 34.32
+ },
+ {
+  "word": "flawed",
+  "start": 34.32,
+  "end": 34.96
+ },
+ {
+  "word": "Now",
+  "start": 34.96,
+  "end": 35.33
+ },
+ {
+  "word": "the",
+  "start": 35.33,
+  "end": 35.55
+ },
+ {
+  "word": "bill",
+  "start": 35.55,
+  "end": 35.78
+ },
+ {
+  "word": "heads",
+  "start": 35.78,
+  "end": 35.99
+ },
+ {
+  "word": "to",
+  "start": 35.99,
+  "end": 36.07
+ },
+ {
+  "word": "the",
+  "start": 36.07,
+  "end": 36.14
+ },
+ {
+  "word": "Senate",
+  "start": 36.14,
+  "end": 36.62
+ },
+ {
+  "word": "and",
+  "start": 36.62,
+  "end": 36.98
+ },
+ {
+  "word": "it",
+  "start": 36.98,
+  "end": 37.07
+ },
+ {
+  "word": "needs",
+  "start": 37.07,
+  "end": 37.33
+ },
+ {
+  "word": "Trump's",
+  "start": 37.33,
+  "end": 37.68
+ },
+ {
+  "word": "signature",
+  "start": 37.68,
+  "end": 38.16
+ },
+ {
+  "word": "before",
+  "start": 38.16,
+  "end": 38.49
+ },
+ {
+  "word": "Congress",
+  "start": 38.49,
+  "end": 38.89
+ },
+ {
+  "word": "adjourns",
+  "start": 38.89,
+  "end": 39.47
+ },
+ {
+  "word": "Four",
+  "start": 39.47,
+  "end": 39.78
+ },
+ {
+  "word": "hundred",
+  "start": 39.78,
+  "end": 40.03
+ },
+ {
+  "word": "nineteen",
+  "start": 40.03,
+  "end": 40.44
+ },
+ {
+  "word": "to",
+  "start": 40.44,
+  "end": 40.5
+ },
+ {
+  "word": "four",
+  "start": 40.5,
+  "end": 40.87
+ },
+ {
+  "word": "Will",
+  "start": 41.07,
+  "end": 41.21
+ },
+ {
+  "word": "the",
+  "start": 41.21,
+  "end": 41.41
+ },
+ {
+  "word": "files",
+  "start": 41.41,
+  "end": 41.86
+ },
+ {
+  "word": "finally",
+  "start": 41.86,
+  "end": 42.33
+ },
+ {
+  "word": "come",
+  "start": 42.33,
+  "end": 42.54
+ },
+ {
+  "word": "out",
+  "start": 42.54,
+  "end": 42.85
+ },
+ {
+  "word": "The",
+  "start": 42.85,
+  "end": 42.98
+ },
+ {
+  "word": "Daily",
+  "start": 42.98,
+  "end": 43.34
+ },
+ {
+  "word": "Toon",
+  "start": 43.34,
+  "end": 43.72
+ },
+ {
+  "word": "News",
+  "start": 43.72,
+  "end": 44.17
+ }
+]

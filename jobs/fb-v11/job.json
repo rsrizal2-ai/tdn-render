@@ -1,0 +1,28 @@
+{
+ "composition": "FbV11",
+ "durationInFrames": 1328,
+ "fps": 30,
+ "height": 1280,
+ "job": "fb-v11",
+ "output": "fb-11-epstein-files-419-4.mp4",
+ "render": {
+  "concurrency": 3,
+  "gl": "swangle",
+  "scale": 1.5
+ },
+ "stills": {
+  "frames": [
+   18,
+   200,
+   420,
+   640,
+   800,
+   960,
+   1120,
+   1280
+  ],
+  "scale": 0.4
+ },
+ "video": "FB REEL #11 — House Passes Second Epstein Files Bill 419-4 (1 Dec 2026)",
+ "width": 720
+}
