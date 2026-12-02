@@ -38,3 +38,7 @@ Production only — the FB 10:00 session releases (parent).
 ## Final render (run 46935326014, triggered 3 Dec 2026 ~02:00 WITA)
 - Stills QA: round 1 FAIL (S5 board occluded) → fix → round 2 PASS (run 46934990619).
 - Pending.
+
+## Final MP4 check — render 46935326014 (completed/success)
+- Specs: 1080x1920, 30 fps, H.264, 47.36 s, 13.8 MB; loudnorm -15.77 LUFS / -4.41 dBTP.
+- Frame grabs verified: hook "6 SOLDIERS DEAD" (1 s) ✓, quote board "NONE OF THE SENSORS / DETECTED IT" (30.5 s) fully visible — fix confirmed in the final render ✓, closer "THE DAILY TOON NEWS" ✓. Kit assembled in ~/workspace/the-daily-toon-news/fb-17-video/ (MP4 + SRTs + metadata + story.md). Status file: premade-2026-12-03-fb17.md — SELESAI.
