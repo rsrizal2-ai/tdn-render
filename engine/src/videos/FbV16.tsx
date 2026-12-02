@@ -146,7 +146,6 @@ const S3 = ({ t, f }: Ctx) => {
   const bK = seg(t, 12.4, 12.95, Easing.out(Easing.back(1.7)));
   const sK = seg(t, 14.2, 14.75, Easing.out(Easing.back(1.7)));
   const s2K = seg(t, 17.2, 17.75, Easing.out(Easing.back(1.7)));
-  const flash = seg(t, 14.2, 14.35) * (1 - seg(t, 14.35, 14.7));
   return (<>
     <Cam t={t} keys={K3} impacts={[[14.3, 0.08]]} />
     <Lights warm="#ffe9c4" />
@@ -157,7 +156,6 @@ const S3 = ({ t, f }: Ctx) => {
     <Person p={[-4.6, 0, -3.2]} h={3.85} look={kim} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5 }} />
     <Person p={[4.6, 0, -3.2]} h={3.8} look={guard} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.5 }} />
     <Plant p={[-9.2, 0, -3.6]} />
-    {flash > 0.02 ? <AbsoluteFill style={{ background: "#fff", opacity: flash * 0.5 }} /> : null}
     {bK > 0.02 && t < 14.2 ? <group position={[0, 13.4, -10.4]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#101828" frame="#c9a227" lines={[{ t: "ARMOURED TRAIN", s: 68, c: "#ffd36a" }]} /></group> : null}
     {sK > 0.02 && t < 17.2 ? <group position={[0, 10.0, -10]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[12.2, 0.95]} text="21-GUN SALUTE" bg="#2a0f14" fg="#ff9a8a" size={96} frame="#e5233a" /></group> : null}
     {s2K > 0.02 ? <group position={[0, 6.6, -9.4]} scale={[s2K, s2K, 1]}><Sign p={[0, 0, 0]} s={[10.4, 0.95]} text="SEVENTH VISIT SINCE TAKING POWER" bg="#101828" fg="#ffd36a" size={64} frame="#c9a227" /></group> : null}
