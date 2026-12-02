@@ -1,0 +1,697 @@
+[
+ {
+  "word": "Seven",
+  "start": 0.07,
+  "end": 0.38
+ },
+ {
+  "word": "hundred",
+  "start": 0.38,
+  "end": 0.67
+ },
+ {
+  "word": "and",
+  "start": 0.67,
+  "end": 0.86
+ },
+ {
+  "word": "four",
+  "start": 0.86,
+  "end": 1.25
+ },
+ {
+  "word": "thousand",
+  "start": 1.25,
+  "end": 1.73
+ },
+ {
+  "word": "Fords",
+  "start": 1.73,
+  "end": 2.22
+ },
+ {
+  "word": "And",
+  "start": 2.22,
+  "end": 2.5
+ },
+ {
+  "word": "the",
+  "start": 2.5,
+  "end": 2.56
+ },
+ {
+  "word": "danger",
+  "start": 2.56,
+  "end": 2.97
+ },
+ {
+  "word": "is",
+  "start": 2.97,
+  "end": 3.19
+ },
+ {
+  "word": "not",
+  "start": 3.19,
+  "end": 3.53
+ },
+ {
+  "word": "on",
+  "start": 3.53,
+  "end": 3.64
+ },
+ {
+  "word": "the",
+  "start": 3.64,
+  "end": 3.7
+ },
+ {
+  "word": "road",
+  "start": 3.7,
+  "end": 4.07
+ },
+ {
+  "word": "It",
+  "start": 4.07,
+  "end": 4.15
+ },
+ {
+  "word": "is",
+  "start": 4.15,
+  "end": 4.42
+ },
+ {
+  "word": "inside",
+  "start": 4.55,
+  "end": 5.33
+ },
+ {
+  "word": "the",
+  "start": 5.33,
+  "end": 5.41
+ },
+ {
+  "word": "cabin",
+  "start": 5.41,
+  "end": 5.94
+ },
+ {
+  "word": "Ford",
+  "start": 6.12,
+  "end": 6.43
+ },
+ {
+  "word": "is",
+  "start": 6.43,
+  "end": 6.6
+ },
+ {
+  "word": "recalling",
+  "start": 6.6,
+  "end": 7.06
+ },
+ {
+  "word": "seven",
+  "start": 7.18,
+  "end": 7.56
+ },
+ {
+  "word": "hundred",
+  "start": 7.56,
+  "end": 7.8
+ },
+ {
+  "word": "and",
+  "start": 7.8,
+  "end": 7.91
+ },
+ {
+  "word": "four",
+  "start": 7.91,
+  "end": 8.28
+ },
+ {
+  "word": "thousand",
+  "start": 8.28,
+  "end": 8.84
+ },
+ {
+  "word": "one",
+  "start": 8.84,
+  "end": 9.19
+ },
+ {
+  "word": "hundred",
+  "start": 9.19,
+  "end": 9.44
+ },
+ {
+  "word": "and",
+  "start": 9.44,
+  "end": 9.54
+ },
+ {
+  "word": "fifty-two",
+  "start": 9.54,
+  "end": 10.28
+ },
+ {
+  "word": "Escape",
+  "start": 10.28,
+  "end": 10.79
+ },
+ {
+  "word": "and",
+  "start": 10.79,
+  "end": 11.09
+ },
+ {
+  "word": "Bronco",
+  "start": 11.09,
+  "end": 11.48
+ },
+ {
+  "word": "Sport",
+  "start": 11.48,
+  "end": 11.89
+ },
+ {
+  "word": "S",
+  "start": 11.89,
+  "end": 12.07
+ },
+ {
+  "word": "U",
+  "start": 12.07,
+  "end": 12.18
+ },
+ {
+  "word": "V",
+  "start": 12.18,
+  "end": 12.32
+ },
+ {
+  "word": "models",
+  "start": 12.32,
+  "end": 12.75
+ },
+ {
+  "word": "A",
+  "start": 12.93,
+  "end": 12.99
+ },
+ {
+  "word": "crack",
+  "start": 12.99,
+  "end": 13.57
+ },
+ {
+  "word": "can",
+  "start": 13.57,
+  "end": 13.88
+ },
+ {
+  "word": "form",
+  "start": 13.88,
+  "end": 14.28
+ },
+ {
+  "word": "in",
+  "start": 14.28,
+  "end": 14.39
+ },
+ {
+  "word": "the",
+  "start": 14.39,
+  "end": 14.57
+ },
+ {
+  "word": "catalytic",
+  "start": 14.57,
+  "end": 15.11
+ },
+ {
+  "word": "converter",
+  "start": 15.11,
+  "end": 15.64
+ },
+ {
+  "word": "letting",
+  "start": 15.76,
+  "end": 16.02
+ },
+ {
+  "word": "carbon",
+  "start": 16.02,
+  "end": 16.41
+ },
+ {
+  "word": "monoxide",
+  "start": 16.41,
+  "end": 17.0
+ },
+ {
+  "word": "leak",
+  "start": 17.0,
+  "end": 17.42
+ },
+ {
+  "word": "into",
+  "start": 17.42,
+  "end": 17.66
+ },
+ {
+  "word": "the",
+  "start": 17.66,
+  "end": 17.74
+ },
+ {
+  "word": "cabin",
+  "start": 17.74,
+  "end": 18.35
+ },
+ {
+  "word": "especially",
+  "start": 18.35,
+  "end": 18.97
+ },
+ {
+  "word": "while",
+  "start": 18.97,
+  "end": 19.15
+ },
+ {
+  "word": "the",
+  "start": 19.15,
+  "end": 19.21
+ },
+ {
+  "word": "car",
+  "start": 19.21,
+  "end": 19.44
+ },
+ {
+  "word": "sits",
+  "start": 19.44,
+  "end": 19.71
+ },
+ {
+  "word": "idling",
+  "start": 19.71,
+  "end": 20.16
+ },
+ {
+  "word": "Ford",
+  "start": 20.31,
+  "end": 20.65
+ },
+ {
+  "word": "knows",
+  "start": 20.65,
+  "end": 20.98
+ },
+ {
+  "word": "of",
+  "start": 20.98,
+  "end": 21.13
+ },
+ {
+  "word": "two",
+  "start": 21.13,
+  "end": 21.53
+ },
+ {
+  "word": "deaths",
+  "start": 21.53,
+  "end": 21.94
+ },
+ {
+  "word": "possibly",
+  "start": 21.94,
+  "end": 22.57
+ },
+ {
+  "word": "linked",
+  "start": 22.57,
+  "end": 22.84
+ },
+ {
+  "word": "to",
+  "start": 22.84,
+  "end": 22.91
+ },
+ {
+  "word": "the",
+  "start": 22.91,
+  "end": 22.98
+ },
+ {
+  "word": "defect",
+  "start": 22.98,
+  "end": 23.61
+ },
+ {
+  "word": "and",
+  "start": 23.61,
+  "end": 23.71
+ },
+ {
+  "word": "about",
+  "start": 23.71,
+  "end": 23.9
+ },
+ {
+  "word": "seven",
+  "start": 23.9,
+  "end": 24.37
+ },
+ {
+  "word": "thousand",
+  "start": 24.37,
+  "end": 25.0
+ },
+ {
+  "word": "reports",
+  "start": 25.0,
+  "end": 25.45
+ },
+ {
+  "word": "of",
+  "start": 25.45,
+  "end": 25.55
+ },
+ {
+  "word": "cracked",
+  "start": 25.55,
+  "end": 25.94
+ },
+ {
+  "word": "converters",
+  "start": 25.94,
+  "end": 26.5
+ },
+ {
+  "word": "It",
+  "start": 26.67,
+  "end": 26.81
+ },
+ {
+  "word": "first",
+  "start": 26.81,
+  "end": 27.1
+ },
+ {
+  "word": "saw",
+  "start": 27.1,
+  "end": 27.26
+ },
+ {
+  "word": "the",
+  "start": 27.26,
+  "end": 27.35
+ },
+ {
+  "word": "problem",
+  "start": 27.35,
+  "end": 27.74
+ },
+ {
+  "word": "in",
+  "start": 27.74,
+  "end": 27.96
+ },
+ {
+  "word": "twenty",
+  "start": 27.96,
+  "end": 28.25
+ },
+ {
+  "word": "twenty-three",
+  "start": 28.25,
+  "end": 28.9
+ },
+ {
+  "word": "Here",
+  "start": 29.06,
+  "end": 29.25
+ },
+ {
+  "word": "is",
+  "start": 29.25,
+  "end": 29.33
+ },
+ {
+  "word": "the",
+  "start": 29.33,
+  "end": 29.4
+ },
+ {
+  "word": "catch",
+  "start": 29.4,
+  "end": 29.87
+ },
+ {
+  "word": "there",
+  "start": 29.87,
+  "end": 30.06
+ },
+ {
+  "word": "is",
+  "start": 30.06,
+  "end": 30.23
+ },
+ {
+  "word": "no",
+  "start": 30.23,
+  "end": 30.75
+ },
+ {
+  "word": "fix",
+  "start": 30.75,
+  "end": 31.15
+ },
+ {
+  "word": "yet",
+  "start": 31.15,
+  "end": 31.54
+ },
+ {
+  "word": "Ford",
+  "start": 31.54,
+  "end": 31.91
+ },
+ {
+  "word": "is",
+  "start": 31.91,
+  "end": 32.03
+ },
+ {
+  "word": "still",
+  "start": 32.03,
+  "end": 32.54
+ },
+ {
+  "word": "developing",
+  "start": 32.54,
+  "end": 33.08
+ },
+ {
+  "word": "one",
+  "start": 33.08,
+  "end": 33.29
+ },
+ {
+  "word": "Warning",
+  "start": 33.47,
+  "end": 33.79
+ },
+ {
+  "word": "letters",
+  "start": 33.79,
+  "end": 34.11
+ },
+ {
+  "word": "go",
+  "start": 34.11,
+  "end": 34.32
+ },
+ {
+  "word": "out",
+  "start": 34.32,
+  "end": 34.49
+ },
+ {
+  "word": "on",
+  "start": 34.49,
+  "end": 34.73
+ },
+ {
+  "word": "December",
+  "start": 34.73,
+  "end": 35.14
+ },
+ {
+  "word": "eleventh",
+  "start": 35.14,
+  "end": 35.66
+ },
+ {
+  "word": "The",
+  "start": 35.66,
+  "end": 35.85
+ },
+ {
+  "word": "repair",
+  "start": 35.85,
+  "end": 36.26
+ },
+ {
+  "word": "is",
+  "start": 36.26,
+  "end": 36.4
+ },
+ {
+  "word": "not",
+  "start": 36.4,
+  "end": 36.78
+ },
+ {
+  "word": "expected",
+  "start": 36.78,
+  "end": 37.25
+ },
+ {
+  "word": "until",
+  "start": 37.25,
+  "end": 37.49
+ },
+ {
+  "word": "August",
+  "start": 37.49,
+  "end": 38.12
+ },
+ {
+  "word": "twenty",
+  "start": 38.12,
+  "end": 38.42
+ },
+ {
+  "word": "twenty-seven",
+  "start": 38.42,
+  "end": 39.19
+ },
+ {
+  "word": "If",
+  "start": 39.31,
+  "end": 39.42
+ },
+ {
+  "word": "you",
+  "start": 39.42,
+  "end": 39.53
+ },
+ {
+  "word": "smell",
+  "start": 39.53,
+  "end": 39.88
+ },
+ {
+  "word": "exhaust",
+  "start": 39.88,
+  "end": 40.42
+ },
+ {
+  "word": "inside",
+  "start": 40.42,
+  "end": 40.98
+ },
+ {
+  "word": "or",
+  "start": 40.98,
+  "end": 41.25
+ },
+ {
+  "word": "your",
+  "start": 41.25,
+  "end": 41.42
+ },
+ {
+  "word": "engine",
+  "start": 41.42,
+  "end": 41.74
+ },
+ {
+  "word": "sounds",
+  "start": 41.74,
+  "end": 42.03
+ },
+ {
+  "word": "louder",
+  "start": 42.03,
+  "end": 42.59
+ },
+ {
+  "word": "or",
+  "start": 42.72,
+  "end": 42.89
+ },
+ {
+  "word": "the",
+  "start": 42.89,
+  "end": 43.22
+ },
+ {
+  "word": "check-engine",
+  "start": 43.22,
+  "end": 43.8
+ },
+ {
+  "word": "light",
+  "start": 43.8,
+  "end": 44.04
+ },
+ {
+  "word": "comes",
+  "start": 44.04,
+  "end": 44.27
+ },
+ {
+  "word": "on",
+  "start": 44.27,
+  "end": 44.57
+ },
+ {
+  "word": "call",
+  "start": 44.67,
+  "end": 44.9
+ },
+ {
+  "word": "a",
+  "start": 44.9,
+  "end": 44.93
+ },
+ {
+  "word": "dealer",
+  "start": 44.93,
+  "end": 45.32
+ },
+ {
+  "word": "The",
+  "start": 45.51,
+  "end": 45.7
+ },
+ {
+  "word": "Daily",
+  "start": 45.7,
+  "end": 46.18
+ },
+ {
+  "word": "Toon",
+  "start": 46.18,
+  "end": 46.63
+ },
+ {
+  "word": "News",
+  "start": 46.63,
+  "end": 47.12
+ }
+]
