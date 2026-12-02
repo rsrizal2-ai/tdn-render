@@ -179,7 +179,7 @@ const S4 = ({ t, f }: Ctx) => {
     <Plant p={[-9.2, 0, -3.6]} />
     {bK > 0.02 && t < 24.0 ? <group position={[0, 13.4, -10.4]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#2a0f14" frame="#e5233a" lines={[{ t: "2 DEATHS", s: 72, c: "#ff9a8a" }, { t: "POSSIBLY LINKED", s: 60, c: "#f5f7fa" }]} /></group> : null}
     {rK > 0.02 && t < 27.0 ? <group position={[0, 10.0, -10]} scale={[rK, rK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#101828" frame="#c9a227" lines={[{ t: "7,000 REPORTS", s: 72, c: "#ffd36a" }, { t: "OF CRACKED CONVERTERS", s: 52, c: "#f5f7fa" }]} /></group> : null}
-    {sK > 0.02 ? <group position={[0, 6.6, -9.4]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[11.0, 0.95]} text="FIRST SEEN: JANUARY 2023" bg="#101828" fg="#8ae8ff" size={88} frame="#38b6d9" /></group> : null}
+    {sK > 0.02 ? <group position={[0, 3.6, -9.4]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[11.0, 0.95]} text="FIRST SEEN: JANUARY 2023" bg="#101828" fg="#8ae8ff" size={88} frame="#38b6d9" /></group> : null}
   </>);
 };
 

@@ -1,1 +1,26 @@
-{"composition":"FbV20","durationInFrames":1416,"fps":30,"height":1280,"job":"fb-v20","output":"fb-20-ford-recall-704000.mp4","render":{"concurrency":3,"gl":"swangle","scale":1.5},"stills":{"frames":[15,200,400,650,850,1050,1250,1380],"scale":0.4},"video":"FB REEL #20 — 704,000 Fords. The Danger Is Inside. (Ford CO recall, 2 Dec 2026)","width":720}
+{
+ "composition": "FbV20",
+ "durationInFrames": 1416,
+ "fps": 30,
+ "height": 1280,
+ "job": "fb-v20",
+ "output": "fb-20-ford-recall-704000.mp4",
+ "render": {
+  "concurrency": 3,
+  "gl": "swangle",
+  "scale": 1.5
+ },
+ "stills": {
+  "frames": [
+   15,
+   260,
+   400,
+   850,
+   1250,
+   1380
+  ],
+  "scale": 0.4
+ },
+ "video": "FB REEL #20 \u2014 704,000 Fords. The Danger Is Inside. (Ford CO recall, 2 Dec 2026)",
+ "width": 720
+}

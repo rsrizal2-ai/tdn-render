@@ -202,11 +202,11 @@ const S4 = ({ t, f }: Ctx) => {
     {months.map((m, i) => {
       const on = clamp(seg(t, 34.9 + i * 1.1, 35.5 + i * 1.1));
       return (
-        <CanvasPlane key={m} p={[-8.4 + i * 4.2, 6.4, -8.6]} s={[3.6, 3.6]} px={[256, 256]} frame={on > 0.5 ? "#2fd46a" : "#3a4a63"} draw={(c, W, H) => {
+        <CanvasPlane key={m} p={[-6.4 + i * 3.2, 6.4, -8.6]} s={[2.9, 2.9]} px={[256, 256]} frame={on > 0.5 ? "#2fd46a" : "#3a4a63"} draw={(c, W, H) => {
           c.fillStyle = on > 0.5 ? "#0d2f1a" : "#101828"; c.fillRect(0, 0, W, H);
           c.fillStyle = on > 0.5 ? "#8affc1" : "#5a7292"; c.textAlign = "center"; c.textBaseline = "middle";
-          c.font = "900 64px Inter, Arial"; c.fillText(m, W / 2, H / 2 - 20);
-          if (on > 0.5) { c.fillStyle = "#ffd36a"; c.font = "900 88px Inter, Arial"; c.fillText("✓", W / 2, H / 2 + 62); }
+          c.font = "900 56px Inter, Arial"; c.fillText(m, W / 2, H / 2 - 20);
+          if (on > 0.5) { c.fillStyle = "#ffd36a"; c.font = "900 72px Inter, Arial"; c.fillText("✓", W / 2, H / 2 + 62); }
         }} />
       );
     })}
@@ -268,12 +268,12 @@ const S6 = ({ t, f }: Ctx) => {
     <Floor kind="tile" a="#16233a" b="#121c30" unit={2.6} w={60} d={52} />
     <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#1d2c49" line={0} />
     {/* a night street: grey petrol cars everywhere, one glowing green EV */}
-    <ToonCar p={[-4.6, 0, -4.6]} color="#5a6a7a" t={t} />
-    <ToonCar p={[-1.2, 0, -5.2]} color="#6a5a4a" t={t} />
-    <ToonCar p={[2.4, 0, -4.6]} color="#2fd46a" ev t={t} />
-    <ToonCar p={[5.4, 0, -5.2]} color="#4a4a58" t={t} />
-    <Person p={[-5.8, 0, -2.4]} h={3.85} look={driver} f={f} pose={{ mood: "worry", arms: "down", lookX: 0.5, hunch: 0.3 }} />
-    <Person p={[5.8, 0, -2.4]} h={3.8} look={dealer} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: -0.5 }} />
+    <ToonCar p={[-4.2, 0, -4.6]} color="#5a6a7a" t={t} />
+    <ToonCar p={[-1.0, 0, -5.2]} color="#6a5a4a" t={t} />
+    <ToonCar p={[2.2, 0, -4.6]} color="#2fd46a" ev t={t} />
+    <ToonCar p={[4.6, 0, -5.2]} color="#4a4a58" t={t} />
+    <Person p={[-5.4, 0, -2.4]} h={3.85} look={driver} f={f} pose={{ mood: "worry", arms: "down", lookX: 0.5, hunch: 0.3 }} />
+    <Person p={[5.4, 0, -2.4]} h={3.8} look={dealer} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: -0.5 }} />
     {bK > 0.02 && t < 61.3 ? <group position={[0, 13.6, -11]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#101828" frame="#c9a227" lines={[{ t: "LESS THAN 3%", s: 76, c: "#ffd36a" }, { t: "OF CARS ON THE ROAD", s: 56, c: "#f5f7fa" }]} /></group> : null}
     {qK > 0.02 && t < 64.8 ? <group position={[0, 13.6, -11]} scale={[qK, qK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#0d2f1a" frame="#2fd46a" lines={[{ t: "SHOWROOMS FLIPPED —", s: 60, c: "#8affc1" }, { t: "STREETS NEXT?", s: 60, c: "#ffd36a" }]} /></group> : null}
     {brandK > 0.02 ? <group position={[0, 10.0, -9.2]} scale={[brandK, brandK, 1]}><Sign p={[0, 0, 0]} s={[8.6, 0.95]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={100} frame="#7a4a8c" /></group> : null}

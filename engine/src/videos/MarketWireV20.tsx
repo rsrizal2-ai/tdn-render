@@ -210,7 +210,7 @@ const S3 = ({ t }: Ctx) => {
     {/* server towers for the hyperscalers, lights blinking deterministically */}
     {[0, 1, 2].map((i) => (
       <group key={i} position={[-4.4 + i * 4.4, 0, -5.4]}>
-        <Box p={[0, 2.2, 0]} s={[2.6, 4.4, 1.6]} color="#16233a" line={2} />
+        <Box p={[0, 2.2, 0]} s={[2.6, 4.4, 1.6]} color="#22314e" line={2} />
         {[0, 1, 2, 3].map((r) => (
           <Box key={r} p={[-0.6 + (r % 2) * 1.2, 0.8 + r * 0.9, 0.85]} s={[0.9, 0.4, 0.08]} color={((i + r) % 2 === 0) ? "#2fd46a" : "#38b6d9"} line={0} />
         ))}
@@ -306,7 +306,7 @@ export const MarketWireV20: React.FC = () => {
       <Grade t={t} shaft={false} tint={t < 11.43 ? "rgba(255,200,110,.06)" : t < 21.59 ? "rgba(120,190,255,.06)" : t < 29.57 ? "rgba(255,200,110,.06)" : t < 39.11 ? "rgba(255,80,60,.07)" : t < 46.36 ? "rgba(120,190,255,.06)" : "rgba(255,200,110,.06)"} />
       {/* S1 chip: data basis */}
       {t > 0.4 && t < 2.3 ? (
-        <div style={{ position: "absolute", left: 0, right: 0, top: 260, textAlign: "center" }}>
+        <div style={{ position: "absolute", left: 0, right: 0, top: 70, textAlign: "center" }}>
           <span style={{ display: "inline-block", background: "rgba(10,16,30,.88)", color: "#ffd36a", fontFamily: "Inter, Arial", fontWeight: 900, fontSize: 38, padding: "16px 30px", borderRadius: 18 }}>
             1 DEC 2026 · BLACKROCK 2027 OUTLOOK
           </span>

@@ -1,1 +1,25 @@
-{"composition":"TdnV37","durationInFrames":1990,"fps":30,"height":1280,"job":"tdn-v37","output":"tdn-37-europe-evs-beat-petrol.mp4","render":{"concurrency":3,"gl":"swangle","scale":1.5},"stills":{"frames":[15,300,600,1050,1450,1750,1930],"scale":0.4},"video":"TDN #37 — Europe Bought More Electrics Than Petrol, For a Full Year (2 Dec 2026)","width":720}
+{
+ "composition": "TdnV37",
+ "durationInFrames": 1990,
+ "fps": 30,
+ "height": 1280,
+ "job": "tdn-v37",
+ "output": "tdn-37-europe-evs-beat-petrol.mp4",
+ "render": {
+  "concurrency": 3,
+  "gl": "swangle",
+  "scale": 1.5
+ },
+ "stills": {
+  "frames": [
+   15,
+   510,
+   1200,
+   1500,
+   1970
+  ],
+  "scale": 0.4
+ },
+ "video": "TDN #37 \u2014 Europe Bought More Electrics Than Petrol, For a Full Year (2 Dec 2026)",
+ "width": 720
+}
