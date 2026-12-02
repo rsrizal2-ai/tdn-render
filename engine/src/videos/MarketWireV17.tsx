@@ -350,7 +350,7 @@ export const MarketWireV17: React.FC = () => {
       <Grade t={t} shaft={false} tint={t < 5.13 ? "rgba(255,80,60,.07)" : t < 10.85 ? "rgba(120,190,255,.06)" : t < 18.81 ? "rgba(255,200,110,.06)" : t < 26.83 ? "rgba(255,80,60,.07)" : t < 39.33 ? "rgba(120,190,255,.06)" : t < 47.85 ? "rgba(255,200,110,.06)" : "rgba(255,200,110,.06)"} />
       {/* S1 chip: data basis */}
       {t > 0.4 && t < 2.3 ? (
-        <div style={{ position: "absolute", left: 0, right: 0, top: 260, textAlign: "center" }}>
+        <div style={{ position: "absolute", left: 0, right: 0, top: 700, textAlign: "center" }}>
           <span style={{ display: "inline-block", background: "rgba(10,16,30,.88)", color: "#ffd36a", fontFamily: "Inter, Arial", fontWeight: 900, fontSize: 38, padding: "16px 30px", borderRadius: 18 }}>
             2 DEC 2026 · BINANCE MARKET UPDATE
           </span>
