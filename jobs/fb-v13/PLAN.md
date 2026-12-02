@@ -34,3 +34,8 @@ monitors/file stacks (desk top is y=1.1, not 1.9) and enlarged sign text.
 Final render: run 46826492904 SUCCESS (62 min) but the final-MP4 frame check
 found the closing brand sign hidden behind the shadow figure — brand sign
 raised to y=5.4 and re-rendered as run 46836631007.
+
+Re-render run 46836631007 SUCCESS but its closing frame showed the brand sign
+overlapping the "NOBODY KNOWS" board — the board had no t < 43.42 cutoff, so
+it stayed up under the raised brand sign. Fixed: board now leaves at 43.42
+when the brand arrives. Re-rendered as run (see below).

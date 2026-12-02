@@ -288,7 +288,7 @@ const S8 = ({ t, f }: Ctx) => {
     {bK > 0.02 && t < 39.42 ? <group position={[0, 13.4, -10.4]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#101828" frame="#c9a227" lines={[{ t: "WHO DID IT?", s: 84, c: "#ffd36a" }]} /></group> : null}
     {stK > 0.02 && t < 39.42 ? <group position={[0, 7.2, -9.0]} scale={[stK, stK, 1]}><Stamp p={[0, 0, 0]} w={11.0} text="UNKNOWN" /></group> : null}
     {b2K > 0.02 && t < 42.07 ? <group position={[0, 10.0, -10]} scale={[b2K, b2K, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#2a0f14" frame="#e5233a" lines={[{ t: "125,000 FILES, GONE", s: 60, c: "#ff9a8a" }]} /></group> : null}
-    {b3K > 0.02 ? <group position={[0, 6.6, -9.4]} scale={[b3K, b3K, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#0d2f47" frame="#38b6d9" lines={[{ t: "NOBODY KNOWS", s: 64, c: "#8ae8ff" }, { t: "WHO HAS THEM", s: 64, c: "#f5f7fa" }]} /></group> : null}
+    {b3K > 0.02 && t < 43.42 ? <group position={[0, 6.6, -9.4]} scale={[b3K, b3K, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#0d2f47" frame="#38b6d9" lines={[{ t: "NOBODY KNOWS", s: 64, c: "#8ae8ff" }, { t: "WHO HAS THEM", s: 64, c: "#f5f7fa" }]} /></group> : null}
     {/* brand sign rides high: the shadow figure (h 4.2) hid it at y 3.0 — found on final MP4 frame check */}
     {brandK > 0.02 ? <group position={[0, 5.4, -6.5]} scale={[brandK, brandK, 1]}><Sign p={[0, 0, 0]} s={[8.6, 0.95]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={100} frame="#7a4a8c" /></group> : null}
   </>);
