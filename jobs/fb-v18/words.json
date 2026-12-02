@@ -1,0 +1,702 @@
+[
+ {
+  "word": "A",
+  "start": 0.0,
+  "end": 0.22
+ },
+ {
+  "word": "Christmas",
+  "start": 0.22,
+  "end": 0.56
+ },
+ {
+  "word": "market",
+  "start": 0.56,
+  "end": 0.95
+ },
+ {
+  "word": "shut",
+  "start": 0.95,
+  "end": 1.28
+ },
+ {
+  "word": "down",
+  "start": 1.28,
+  "end": 1.78
+ },
+ {
+  "word": "And",
+  "start": 1.78,
+  "end": 2.15
+ },
+ {
+  "word": "one",
+  "start": 2.15,
+  "end": 2.41
+ },
+ {
+  "word": "student",
+  "start": 2.41,
+  "end": 3.01
+ },
+ {
+  "word": "arrested",
+  "start": 3.01,
+  "end": 3.62
+ },
+ {
+  "word": "before",
+  "start": 3.62,
+  "end": 3.92
+ },
+ {
+  "word": "anything",
+  "start": 4.01,
+  "end": 4.4
+ },
+ {
+  "word": "happened",
+  "start": 4.4,
+  "end": 4.95
+ },
+ {
+  "word": "On",
+  "start": 4.95,
+  "end": 5.11
+ },
+ {
+  "word": "Monday",
+  "start": 5.11,
+  "end": 5.53
+ },
+ {
+  "word": "police",
+  "start": 5.53,
+  "end": 5.94
+ },
+ {
+  "word": "in",
+  "start": 5.94,
+  "end": 6.16
+ },
+ {
+  "word": "Trier",
+  "start": 6.16,
+  "end": 6.53
+ },
+ {
+  "word": "Germany",
+  "start": 6.53,
+  "end": 7.03
+ },
+ {
+  "word": "closed",
+  "start": 7.03,
+  "end": 7.42
+ },
+ {
+  "word": "the",
+  "start": 7.42,
+  "end": 7.48
+ },
+ {
+  "word": "city's",
+  "start": 7.48,
+  "end": 7.76
+ },
+ {
+  "word": "Christmas",
+  "start": 7.76,
+  "end": 8.14
+ },
+ {
+  "word": "market",
+  "start": 8.14,
+  "end": 8.48
+ },
+ {
+  "word": "after",
+  "start": 8.48,
+  "end": 8.73
+ },
+ {
+  "word": "a",
+  "start": 8.73,
+  "end": 8.76
+ },
+ {
+  "word": "warning",
+  "start": 8.76,
+  "end": 9.17
+ },
+ {
+  "word": "that",
+  "start": 9.17,
+  "end": 9.28
+ },
+ {
+  "word": "a",
+  "start": 9.28,
+  "end": 9.42
+ },
+ {
+  "word": "twenty-two-year-old",
+  "start": 9.42,
+  "end": 10.34
+ },
+ {
+  "word": "student",
+  "start": 10.34,
+  "end": 10.82
+ },
+ {
+  "word": "posed",
+  "start": 10.82,
+  "end": 11.1
+ },
+ {
+  "word": "a",
+  "start": 11.1,
+  "end": 11.14
+ },
+ {
+  "word": "serious",
+  "start": 11.14,
+  "end": 11.82
+ },
+ {
+  "word": "threat",
+  "start": 11.82,
+  "end": 12.31
+ },
+ {
+  "word": "The",
+  "start": 12.31,
+  "end": 12.38
+ },
+ {
+  "word": "student",
+  "start": 12.38,
+  "end": 12.84
+ },
+ {
+  "word": "from",
+  "start": 12.84,
+  "end": 13.12
+ },
+ {
+  "word": "Jordan",
+  "start": 13.12,
+  "end": 13.56
+ },
+ {
+  "word": "studies",
+  "start": 13.69,
+  "end": 14.05
+ },
+ {
+  "word": "at",
+  "start": 14.05,
+  "end": 14.16
+ },
+ {
+  "word": "Trier",
+  "start": 14.16,
+  "end": 14.43
+ },
+ {
+  "word": "University",
+  "start": 14.43,
+  "end": 15.13
+ },
+ {
+  "word": "Police",
+  "start": 15.13,
+  "end": 15.43
+ },
+ {
+  "word": "say",
+  "start": 15.43,
+  "end": 15.65
+ },
+ {
+  "word": "he",
+  "start": 15.65,
+  "end": 15.89
+ },
+ {
+  "word": "posted",
+  "start": 15.89,
+  "end": 16.28
+ },
+ {
+  "word": "material",
+  "start": 16.28,
+  "end": 16.73
+ },
+ {
+  "word": "online",
+  "start": 16.73,
+  "end": 17.24
+ },
+ {
+  "word": "that",
+  "start": 17.24,
+  "end": 17.45
+ },
+ {
+  "word": "set",
+  "start": 17.45,
+  "end": 17.67
+ },
+ {
+  "word": "off",
+  "start": 17.67,
+  "end": 17.85
+ },
+ {
+  "word": "the",
+  "start": 17.85,
+  "end": 17.95
+ },
+ {
+  "word": "alarm",
+  "start": 17.95,
+  "end": 18.52
+ },
+ {
+  "word": "Officers",
+  "start": 18.52,
+  "end": 19.13
+ },
+ {
+  "word": "searched",
+  "start": 19.13,
+  "end": 19.43
+ },
+ {
+  "word": "his",
+  "start": 19.43,
+  "end": 19.55
+ },
+ {
+  "word": "apartment",
+  "start": 19.55,
+  "end": 19.97
+ },
+ {
+  "word": "in",
+  "start": 19.97,
+  "end": 20.03
+ },
+ {
+  "word": "the",
+  "start": 20.03,
+  "end": 20.14
+ },
+ {
+  "word": "afternoon",
+  "start": 20.14,
+  "end": 20.83
+ },
+ {
+  "word": "He",
+  "start": 20.83,
+  "end": 20.95
+ },
+ {
+  "word": "was",
+  "start": 20.95,
+  "end": 21.16
+ },
+ {
+  "word": "not",
+  "start": 21.16,
+  "end": 21.5
+ },
+ {
+  "word": "there",
+  "start": 21.5,
+  "end": 21.85
+ },
+ {
+  "word": "Hours",
+  "start": 22.05,
+  "end": 22.37
+ },
+ {
+  "word": "later",
+  "start": 22.37,
+  "end": 22.72
+ },
+ {
+  "word": "they",
+  "start": 22.72,
+  "end": 22.87
+ },
+ {
+  "word": "found",
+  "start": 22.87,
+  "end": 23.19
+ },
+ {
+  "word": "him",
+  "start": 23.19,
+  "end": 23.27
+ },
+ {
+  "word": "in",
+  "start": 23.27,
+  "end": 23.34
+ },
+ {
+  "word": "the",
+  "start": 23.34,
+  "end": 23.41
+ },
+ {
+  "word": "centre",
+  "start": 23.41,
+  "end": 23.89
+ },
+ {
+  "word": "and",
+  "start": 23.89,
+  "end": 24.06
+ },
+ {
+  "word": "brought",
+  "start": 24.06,
+  "end": 24.37
+ },
+ {
+  "word": "him",
+  "start": 24.37,
+  "end": 24.46
+ },
+ {
+  "word": "to",
+  "start": 24.46,
+  "end": 24.53
+ },
+ {
+  "word": "the",
+  "start": 24.53,
+  "end": 24.6
+ },
+ {
+  "word": "ground",
+  "start": 24.6,
+  "end": 25.19
+ },
+ {
+  "word": "Reports",
+  "start": 25.19,
+  "end": 25.53
+ },
+ {
+  "word": "say",
+  "start": 25.53,
+  "end": 25.71
+ },
+ {
+  "word": "he",
+  "start": 25.71,
+  "end": 25.94
+ },
+ {
+  "word": "had",
+  "start": 25.94,
+  "end": 26.2
+ },
+ {
+  "word": "announced",
+  "start": 26.2,
+  "end": 26.62
+ },
+ {
+  "word": "an",
+  "start": 26.62,
+  "end": 26.71
+ },
+ {
+  "word": "attack",
+  "start": 26.71,
+  "end": 27.28
+ },
+ {
+  "word": "in",
+  "start": 27.28,
+  "end": 27.42
+ },
+ {
+  "word": "a",
+  "start": 27.42,
+  "end": 27.46
+ },
+ {
+  "word": "video",
+  "start": 27.46,
+  "end": 27.91
+ },
+ {
+  "word": "Police",
+  "start": 27.91,
+  "end": 28.35
+ },
+ {
+  "word": "have",
+  "start": 28.35,
+  "end": 28.49
+ },
+ {
+  "word": "not",
+  "start": 28.49,
+  "end": 28.95
+ },
+ {
+  "word": "confirmed",
+  "start": 28.95,
+  "end": 29.37
+ },
+ {
+  "word": "that",
+  "start": 29.37,
+  "end": 29.66
+ },
+ {
+  "word": "and",
+  "start": 29.66,
+  "end": 30.1
+ },
+ {
+  "word": "say",
+  "start": 30.1,
+  "end": 30.28
+ },
+ {
+  "word": "the",
+  "start": 30.28,
+  "end": 30.34
+ },
+ {
+  "word": "motive",
+  "start": 30.34,
+  "end": 30.71
+ },
+ {
+  "word": "is",
+  "start": 30.71,
+  "end": 30.83
+ },
+ {
+  "word": "still",
+  "start": 30.83,
+  "end": 31.41
+ },
+ {
+  "word": "under",
+  "start": 31.41,
+  "end": 31.6
+ },
+ {
+  "word": "investigation",
+  "start": 31.6,
+  "end": 32.46
+ },
+ {
+  "word": "By",
+  "start": 32.46,
+  "end": 32.67
+ },
+ {
+  "word": "six",
+  "start": 32.67,
+  "end": 33.01
+ },
+ {
+  "word": "in",
+  "start": 33.01,
+  "end": 33.09
+ },
+ {
+  "word": "the",
+  "start": 33.09,
+  "end": 33.19
+ },
+ {
+  "word": "evening",
+  "start": 33.19,
+  "end": 33.66
+ },
+ {
+  "word": "the",
+  "start": 33.66,
+  "end": 33.82
+ },
+ {
+  "word": "market",
+  "start": 33.82,
+  "end": 34.1
+ },
+ {
+  "word": "was",
+  "start": 34.1,
+  "end": 34.36
+ },
+ {
+  "word": "open",
+  "start": 34.36,
+  "end": 34.61
+ },
+ {
+  "word": "again",
+  "start": 34.61,
+  "end": 34.96
+ },
+ {
+  "word": "and",
+  "start": 34.96,
+  "end": 35.14
+ },
+ {
+  "word": "the",
+  "start": 35.14,
+  "end": 35.31
+ },
+ {
+  "word": "danger",
+  "start": 35.31,
+  "end": 35.66
+ },
+ {
+  "word": "has",
+  "start": 35.66,
+  "end": 35.8
+ },
+ {
+  "word": "passed",
+  "start": 35.8,
+  "end": 36.44
+ },
+ {
+  "word": "Almost",
+  "start": 36.44,
+  "end": 36.82
+ },
+ {
+  "word": "six",
+  "start": 36.82,
+  "end": 37.28
+ },
+ {
+  "word": "years",
+  "start": 37.28,
+  "end": 37.7
+ },
+ {
+  "word": "to",
+  "start": 37.7,
+  "end": 37.8
+ },
+ {
+  "word": "the",
+  "start": 37.8,
+  "end": 37.89
+ },
+ {
+  "word": "day",
+  "start": 37.89,
+  "end": 38.4
+ },
+ {
+  "word": "after",
+  "start": 38.4,
+  "end": 38.73
+ },
+ {
+  "word": "a",
+  "start": 38.73,
+  "end": 38.79
+ },
+ {
+  "word": "deadly",
+  "start": 38.79,
+  "end": 39.31
+ },
+ {
+  "word": "rampage",
+  "start": 39.31,
+  "end": 39.83
+ },
+ {
+  "word": "in",
+  "start": 39.83,
+  "end": 39.9
+ },
+ {
+  "word": "the",
+  "start": 39.9,
+  "end": 39.97
+ },
+ {
+  "word": "same",
+  "start": 39.97,
+  "end": 40.34
+ },
+ {
+  "word": "streets",
+  "start": 40.34,
+  "end": 40.81
+ },
+ {
+  "word": "This",
+  "start": 40.97,
+  "end": 41.13
+ },
+ {
+  "word": "time",
+  "start": 41.13,
+  "end": 41.44
+ },
+ {
+  "word": "the",
+  "start": 41.44,
+  "end": 41.61
+ },
+ {
+  "word": "warning",
+  "start": 41.61,
+  "end": 41.91
+ },
+ {
+  "word": "came",
+  "start": 41.91,
+  "end": 42.13
+ },
+ {
+  "word": "first",
+  "start": 42.13,
+  "end": 42.7
+ },
+ {
+  "word": "The",
+  "start": 42.7,
+  "end": 42.84
+ },
+ {
+  "word": "Daily",
+  "start": 42.84,
+  "end": 43.24
+ },
+ {
+  "word": "Toon",
+  "start": 43.24,
+  "end": 43.61
+ },
+ {
+  "word": "News",
+  "start": 43.61,
+  "end": 44.18
+ }
+]

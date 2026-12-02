@@ -1,0 +1,28 @@
+{
+ "composition": "FbV18",
+ "durationInFrames": 1328,
+ "fps": 30,
+ "height": 1280,
+ "job": "fb-v18",
+ "output": "fb-18-trier-christmas-market.mp4",
+ "render": {
+  "concurrency": 3,
+  "gl": "swangle",
+  "scale": 1.5
+ },
+ "stills": {
+  "frames": [
+   15,
+   105,
+   195,
+   345,
+   450,
+   660,
+   885,
+   1305
+  ],
+  "scale": 0.4
+ },
+ "video": "FB REEL #18 — Shut Down Before Anything Happened (Trier Christmas market threat, 30 Nov 2026)",
+ "width": 720
+}
