@@ -1,11 +1,32 @@
 {
-  "job": "fb-v16",
-  "composition": "FbV16",
-  "durationInFrames": 1378,
-  "fps": 30,
-  "width": 720,
-  "height": 1280,
-  "render": { "scale": 1.5, "gl": "swangle", "concurrency": 3 },
-  "stills": { "frames": [30, 200, 450, 650, 850, 1050, 1250, 1350], "scale": 0.4 },
-  "captions": { "file": "words.json", "y": 0.69 }
+ "job": "fb-v16",
+ "composition": "FbV16",
+ "durationInFrames": 1378,
+ "fps": 30,
+ "width": 720,
+ "height": 1280,
+ "render": {
+  "scale": 1.5,
+  "gl": "swangle",
+  "concurrency": 3
+ },
+ "stills": {
+  "frames": [
+   30,
+   200,
+   450,
+   650,
+   850,
+   1050,
+   1250,
+   1350
+  ],
+  "scale": 0.4
+ },
+ "captions": {
+  "file": "words.json",
+  "y": 0.69
+ },
+ "output": "fb-16-kim-state-visit-china.mp4",
+ "video": "FB REEL #16 \u2014 Forty-Four Years. One Train. (Kim Jong Un first state visit to China, 1 Dec 2026)"
 }
