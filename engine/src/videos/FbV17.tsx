@@ -215,7 +215,7 @@ const S5 = ({ t, f }: Ctx) => {
     <Person p={[-5.4, 0, -5.4]} h={3.85} look={officer} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5 }} />
     <Person p={[5.4, 0, -5.4]} h={3.85} look={soldier} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.5, hunch: 0.3 }} />
     {sK > 0.02 && t < 30.2 ? <group position={[0, 13.4, -10.4]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[12.2, 0.95]} text="ONE PERSON FAMILIAR WITH THE INQUIRY" bg="#101828" fg="#ffd36a" size={56} frame="#c9a227" /></group> : null}
-    {bK > 0.02 ? <group position={[0, 11.6, -10.6]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#0d2f47" frame="#38b6d9" lines={[{ t: "NONE OF THE SENSORS", s: 58, c: "#8ae8ff" }, { t: "DETECTED IT", s: 72, c: "#f5f7fa" }]} /></group> : null}
+    {bK > 0.02 ? <group position={[0, 13.4, -11]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#0d2f47" frame="#38b6d9" lines={[{ t: "NONE OF THE SENSORS", s: 58, c: "#8ae8ff" }, { t: "DETECTED IT", s: 72, c: "#f5f7fa" }]} /></group> : null}
   </>);
 };
 
