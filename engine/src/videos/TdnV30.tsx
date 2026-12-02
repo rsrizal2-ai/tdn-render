@@ -87,7 +87,7 @@ const Tanker: React.FC<{ p: V3; hull?: string; fire?: number; t: number }> = ({ 
     <Box p={[2.6, 1.7, 0]} s={[1.2, 1.4, 1.8]} color="#f5f7fa" line={2} />
     <Cyl p={[3.4, 2.2, 0]} rt={0.32} rb={0.32} h={1.2} color="#c9a227" line={2} />
     {[-1.2, 0.4, 1.6].map((x, i) => <Cyl key={i} p={[x, 1.7, 0]} rt={0.55} rb={0.55} h={1.0} color="#8a8f9c" line={1} />)}
-    {fire > 0 ? <><Glow p={[0, 3.4, 0.6]} r={3.2 * fire} color="#ff5a3c" o={0.55 * fire} /><Ball p={[Math.sin(t * 3) * 0.4, 3.2, 0.6]} r={0.7 * fire} color="#ffb13a" /></> : null}
+    {fire > 0 ? <><Glow p={[0, 2.6, 0.6]} r={2.6 * fire} color="#ff5a3c" o={0.55 * fire} /><Ball p={[Math.sin(t * 3) * 0.3, 2.1, 0.6]} r={0.45 * fire} color="#ffb13a" /></> : null}
   </group>
 );
 /* a naval mine: dark spiked ball, half-submerged */
@@ -99,17 +99,6 @@ const Mine: React.FC<{ p: V3 }> = ({ p }) => (
     ))}
   </group>
 );
-/* deterministic smoke wisps: pure function of t and index */
-const Smoke: React.FC<{ t: number; p?: V3 }> = ({ t, p = [0, 0, 0] }) => (
-  <group position={p}>
-    {Array.from({ length: 6 }, (_, i) => {
-      const y = 2 + (((i * 1.7) + t * 0.9) % 6);
-      const x = Math.sin(t * 0.7 + i * 1.9) * 0.8;
-      return <Box key={i} p={[x + (i - 2.5) * 0.9, y, -0.5 - (i % 3) * 0.4]} s={[0.9 - i * 0.06, 0.9 - i * 0.06, 0.3]} color="#8a8f9c" line={0} />;
-    })}
-  </group>
-);
-
 /* =================== S1 0 – 6.76  hook: three tankers hit mines =================== */
 const K1: Key[] = [
   { t: 0, pos: [0, 4.6, 17.5], look: [0, 3.6, -6], fov: 60 },
@@ -124,10 +113,9 @@ const S1 = ({ t, f }: Ctx) => {
     <Floor kind="tile" a="#0e2a44" b="#0a2036" unit={2.6} w={60} d={52} />
     <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#1a2f47" line={0} />
     <Glow p={[0, 8.5, -9.5]} r={4.0} color="#ff8a3c" o={0.3} />
-    <Tanker p={[-4.4, 0, -5.6]} hull="#5a2a2a" fire={0.9} t={t} />
-    <Smoke t={t} p={[-4.4, 2.6, -5.2]} />
-    <Tanker p={[4.6, 0, -6.4]} hull="#2a3a5a" fire={0} t={t} />
-    <Tanker p={[0.4, 0, -8.6]} hull="#3a3a48" fire={0.5} t={t} />
+    <Tanker p={[-4.4, 0, -4.8]} hull="#5a2a2a" fire={0.9} t={t} />
+    <Tanker p={[4.6, 0, -5.4]} hull="#2a3a5a" fire={0} t={t} />
+    <Tanker p={[0.4, 0, -7.2]} hull="#3a3a48" fire={0.5} t={t} />
     <Mine p={[-1.6, 0, -3.4]} />
     <Mine p={[2.8, 0, -4.2]} />
     <Mine p={[-6.8, 0, -4.0]} />
@@ -154,12 +142,11 @@ const S2 = ({ t, f }: Ctx) => {
     <Floor kind="tile" a="#1d2a44" b="#182338" unit={2.6} w={60} d={52} />
     <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#26334d" line={0} />
     <Lectern p={[0, 0, -5.4]} h={2.2} color="#2a1846" label="IRGC" />
-    <Person p={[0, 0, -6.4]} h={3.85} look={official} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.7, armR: [0.8, 0.5], lookX: 0.2 }} />
-    <Tanker p={[-5.6, 0, -7.6]} hull="#5a2a2a" fire={0.85} t={t} />
-    <Smoke t={t} p={[-5.6, 2.6, -7.2]} />
-    <Tanker p={[5.8, 0, -7.8]} hull="#2a3a5a" fire={0.4} t={t} />
-    <Mine p={[5.8, 0, -4.6]} />
-    <Person p={[-3.4, 0, -2.6]} h={3.7} look={sailor} f={f} pose={{ mood: "worry", arms: "down", lookX: 0.5, nerv: 0.3 }} />
+    <Person p={[-3.2, 0, -4.6]} h={3.85} look={official} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.7, armR: [0.8, 0.5], lookX: 0.5 }} />
+    <Tanker p={[-6.2, 0, -6.4]} hull="#5a2a2a" fire={0.85} t={t} />
+    <Tanker p={[6.2, 0, -6.6]} hull="#2a3a5a" fire={0.4} t={t} />
+    <Mine p={[6.2, 0, -4.2]} />
+    <Person p={[-5.8, 0, -2.6]} h={3.7} look={sailor} f={f} pose={{ mood: "worry", arms: "down", lookX: 0.5, nerv: 0.3 }} />
     <Person p={[3.6, 0, -2.6]} h={3.7} look={analyst} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.5, hunch: 0.3, nerv: 0.3 }} />
     <Sign p={[0, 17.4, -12]} s={[11.2, 0.95]} text="IRAN'S REVOLUTIONARY GUARDS NAVY" bg="#101828" fg="#ffd36a" size={76} frame="#c9a227" />
     {bK > 0.02 && t < 16.8 ? <group position={[0, 13.4, -11]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#2a0f14" frame="#e5233a" lines={[{ t: "IRAN SAYS: THREE TANKERS", s: 56, c: "#ff9a8a" }, { t: "STRUCK NAVAL MINES", s: 60, c: "#f5f7fa" }]} /></group> : null}
@@ -182,7 +169,7 @@ const S3 = ({ t, f }: Ctx) => {
     <Floor kind="tile" a="#0e2a44" b="#0a2036" unit={2.6} w={60} d={52} />
     <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#16233a" line={0} />
     {/* an empty sea: one distant tanker silhouette, question marks over the water */}
-    <Tanker p={[0, 0, -7.8]} hull="#2c2c38" fire={0} t={t} />
+    <Tanker p={[0, 0, -5.0]} hull="#2c2c38" fire={0} t={t} />
     <Mine p={[-3.4, 0, -4.4]} />
     <Mine p={[3.6, 0, -4.8]} />
     <CanvasPlane p={[-5.4, 5.4, -6.0]} s={[2.4, 2.4]} px={[256, 256]} draw={(c, W, H) => { c.clearRect(0, 0, W, H); c.fillStyle = "#8ae8ff"; c.textAlign = "center"; c.textBaseline = "middle"; c.font = "900 200px Inter, Arial"; c.fillText("?", W / 2, H / 2); }} />
@@ -208,14 +195,14 @@ const S4 = ({ t, f }: Ctx) => {
     <Lights warm="#ffe9c4" />
     <Floor kind="tile" a="#1d1608" b="#150f05" unit={2.6} w={60} d={52} />
     <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#2e2114" line={0} />
-    <ChartScreen p={[0, 8.6, -8.6]} s={[13.5, 7.6]} prog={prog} up label="BRENT CRUDE" big="$95" bigK={seg(t, 33.9, 34.4)} />
-    <Arrow3D p={[6.8, 5.2, -6.0]} rot={[0, 0, 0.5]} L={3.2} color="#2fd46a" />
+    <ChartScreen p={[0, 7.4, -8.6]} s={[13.5, 7.6]} prog={prog} up label="BRENT CRUDE" big="$95" bigK={seg(t, 33.9, 34.4)} />
+    <Arrow3D p={[5.4, 5.2, -6.0]} rot={[0, 0, 0.5]} L={3.2} color="#2fd46a" />
     <Person p={[-3.4, 0, -2.6]} h={3.85} look={analyst} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5 }} />
     <Person p={[3.4, 0, -2.6]} h={3.8} look={guard} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.5, nerv: 0.3 }} />
     <Plant p={[-8.6, 0, -4.4]} />
     <Plant p={[8.6, 0, -4.4]} />
-    {bK > 0.02 && t < 36.0 ? <group position={[0, 13.6, -11]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#0d2f1a" frame="#2fd46a" lines={[{ t: "BRENT +5%", s: 76, c: "#8affc1" }, { t: "ABOUT $95 A BARREL", s: 60, c: "#f5f7fa" }]} /></group> : null}
-    {wK > 0.02 ? <group position={[0, 9.6, -10.2]} scale={[wK, wK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#1d1608" frame="#c9a227" lines={[{ t: "AMERICAN OIL", s: 68, c: "#ffd36a" }, { t: "ABOUT $86.50", s: 72, c: "#f5f7fa" }]} /></group> : null}
+    {bK > 0.02 && t < 36.0 ? <group position={[0, 15.2, -11]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#0d2f1a" frame="#2fd46a" lines={[{ t: "BRENT +5%", s: 76, c: "#8affc1" }, { t: "ABOUT $95 A BARREL", s: 60, c: "#f5f7fa" }]} /></group> : null}
+    {wK > 0.02 ? <group position={[0, 11.6, -10.2]} scale={[wK, wK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#1d1608" frame="#c9a227" lines={[{ t: "AMERICAN OIL", s: 68, c: "#ffd36a" }, { t: "ABOUT $86.50", s: 72, c: "#f5f7fa" }]} /></group> : null}
   </>);
 };
 
@@ -235,21 +222,21 @@ const S5 = ({ t, f }: Ctx) => {
     <Floor kind="tile" a="#0e2a44" b="#0a2036" unit={2.6} w={60} d={52} />
     <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#16233a" line={0} />
     {/* stylised strait map: two land masses, a narrow gap, tanker dots flowing through */}
-    <CanvasPlane p={[0, 8.8, -8.8]} s={[13.6, 8.2]} px={[1024, 616]} frame="#c9a227" draw={(c, W, H) => {
+    <CanvasPlane p={[0, 7.2, -8.8]} s={[13.6, 8.2]} px={[1024, 616]} frame="#c9a227" draw={(c, W, H) => {
       c.fillStyle = "#0e2a44"; c.fillRect(0, 0, W, H);
       c.fillStyle = "#c9a227"; c.fillRect(0, 0, W, 190); c.fillRect(0, H - 190, W, 190);
       c.fillStyle = "#8a6d1a"; c.font = "900 44px Inter, Arial"; c.textAlign = "left";
       c.fillText("IRAN", 30, 110); c.fillText("OMAN", 30, H - 60);
       c.fillStyle = "#38b6d9"; c.fillRect(W / 2 - 46, 190, 92, H - 380);
-      c.fillStyle = "#f5f7fa"; c.font = "900 40px Inter, Arial"; c.textAlign = "center";
-      c.save(); c.translate(W / 2, H / 2); c.rotate(-Math.PI / 2); c.fillText("STRAIT OF HORMUZ", 0, 14); c.restore();
+      c.fillStyle = "#f5f7fa"; c.font = "900 34px Inter, Arial"; c.textAlign = "center";
+      c.save(); c.translate(W / 2, H / 2); c.rotate(-Math.PI / 2); c.fillText("HORMUZ", 0, 12); c.restore();
       c.fillStyle = "#2fd46a";
-      for (let i = 0; i < 5; i++) { const y = 210 + ((((i * 0.2) + flow) % 1) * (H - 420)); c.beginPath(); c.arc(W / 2, y, 16, 0, 7); c.fill(); }
+      for (let i = 0; i < 5; i++) { const y = 210 + ((((i * 0.2) + flow) % 1) * (H - 420)); c.beginPath(); c.arc(W / 2, y, 20, 0, 7); c.fill(); }
     }} />
     <Person p={[-3.6, 0, -2.6]} h={3.8} look={analyst} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5 }} />
     <Person p={[3.6, 0, -2.6]} h={3.8} look={sailor} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.5, nerv: 0.3 }} />
-    {wK > 0.02 && t < 43.4 ? <group position={[0, 15.6, -11.4]} scale={[wK, wK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#0d2f47" frame="#38b6d9" lines={[{ t: "WHY THIS STRAIT", s: 68, c: "#8ae8ff" }, { t: "MATTERS", s: 68, c: "#f5f7fa" }]} /></group> : null}
-    {mK > 0.02 && t < 48.7 ? <group position={[0, 13.6, -11]} scale={[mK, mK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#101828" frame="#c9a227" lines={[{ t: "20 MILLION BARRELS", s: 64, c: "#ffd36a" }, { t: "EVERY DAY", s: 72, c: "#f5f7fa" }]} /></group> : null}
+    {wK > 0.02 && t < 43.4 ? <group position={[0, 16.4, -11.4]} scale={[wK, wK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#0d2f47" frame="#38b6d9" lines={[{ t: "WHY THIS STRAIT", s: 68, c: "#8ae8ff" }, { t: "MATTERS", s: 68, c: "#f5f7fa" }]} /></group> : null}
+    {mK > 0.02 && t < 48.7 ? <group position={[0, 14.6, -11]} scale={[mK, mK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#101828" frame="#c9a227" lines={[{ t: "20 MILLION BARRELS", s: 64, c: "#ffd36a" }, { t: "EVERY DAY", s: 72, c: "#f5f7fa" }]} /></group> : null}
     {eK > 0.02 ? <group position={[0, 6.4, -9.6]} scale={[eK, eK, 1]}><Sign p={[0, 0, 0]} s={[12.0, 0.95]} text="THE ONLY SEA EXIT" bg="#2a0f14" fg="#ff9a8a" size={84} frame="#e5233a" /></group> : null}
   </>);
 };
@@ -272,24 +259,26 @@ const S6 = ({ t, f }: Ctx) => {
     <Floor kind="tile" a="#16233a" b="#121c30" unit={2.6} w={60} d={52} />
     <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#1d2c49" line={0} />
     <Lectern p={[-4.2, 0, -5.4]} h={2.2} color="#2a1846" label="IRAN" />
-    <Person p={[-4.2, 0, -6.4]} h={3.85} look={official} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.7, armR: [0.8, 0.5], lookX: 0.4 }} />
+    <Person p={[-6.6, 0, -4.8]} h={3.85} look={official} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.7, armR: [0.8, 0.5], lookX: 0.5 }} />
     {/* a small sea drone on a stand, US side */}
-    <Box p={[4.6, 1.2, -5.2]} s={[2.6, 0.5, 1.6]} color="#3a2c1c" line={2} />
-    <CanvasPlane p={[4.6, 2.6, -5.0]} s={[2.8, 2.0]} px={[256, 192]} draw={(c, W, H) => {
+    <Box p={[4.6, 1.2, -4.6]} s={[2.6, 0.5, 1.6]} color="#3a2c1c" line={2} />
+    <CanvasPlane p={[4.6, 3.0, -4.4]} s={[3.6, 2.6]} px={[256, 192]} draw={(c, W, H) => {
       c.clearRect(0, 0, W, H);
-      c.strokeStyle = "#f5f7fa"; c.lineWidth = 8;
+      c.strokeStyle = "#f5f7fa"; c.lineWidth = 10;
       c.beginPath(); c.moveTo(W / 2 - 70, H / 2); c.lineTo(W / 2 + 70, H / 2); c.stroke();
       c.beginPath(); c.moveTo(W / 2, H / 2 - 40); c.lineTo(W / 2, H / 2 + 40); c.stroke();
       c.fillStyle = "#8a8f9c"; c.beginPath(); c.arc(W / 2, H / 2, 26, 0, 7); c.fill();
+      c.fillStyle = "#e5233a"; c.beginPath(); c.arc(W / 2 - 70, H / 2, 14, 0, 7); c.fill();
+      c.beginPath(); c.arc(W / 2 + 70, H / 2, 14, 0, 7); c.fill();
     }} />
-    <Person p={[4.6, 0, -2.8]} h={3.85} look={guard} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.4 }} />
+    <Person p={[4.6, 0, -2.6]} h={3.85} look={guard} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.4 }} />
     <Person p={[0.4, 0, -2.6]} h={3.7} look={analyst} f={f} pose={{ mood: "worry", arms: "down", lookX: 0.2, nerv: 0.3 }} />
     {wK > 0.02 && t < 54.1 ? <group position={[0, 15.6, -11.4]} scale={[wK, wK, 1]}><Sign p={[0, 0, 0]} s={[12.4, 0.95]} text="IRAN'S TOP NEGOTIATOR WARNS" bg="#101828" fg="#ffd36a" size={72} frame="#c9a227" /></group> : null}
     {qK > 0.02 && t < 58.7 ? <group position={[0, 13.4, -11]} scale={[qK, qK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#2a0f14" frame="#e5233a" lines={[{ t: "IF IRAN CAN'T SELL ITS OIL", s: 48, c: "#ff9a8a" }, { t: "NO ONE IN THE GULF WILL", s: 56, c: "#f5f7fa" }]} /></group> : null}
     {uK > 0.02 && t < 62.5 ? <group position={[0, 10.0, -10]} scale={[uK, uK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#0d2f1a" frame="#2fd46a" lines={[{ t: "US: LANES STILL CLEAR", s: 64, c: "#8affc1" }, { t: "MAIN SHIPPING LANES", s: 52, c: "#f5f7fa" }]} /></group> : null}
     {dK > 0.02 && t < 68.0 ? <group position={[0, 6.6, -9.8]} scale={[dK, dK, 1]}><Sign p={[0, 0, 0]} s={[12.2, 0.95]} text="SEA DRONE DESTROYED — NOV 29" bg="#0d2f47" fg="#8ae8ff" size={72} frame="#38b6d9" /></group> : null}
     {cK > 0.02 && t < 75.7 ? <group position={[0, 13.4, -11]} scale={[cK, cK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#101828" frame="#c9a227" lines={[{ t: "THREE EXPLOSIONS.", s: 64, c: "#ffd36a" }, { t: "NO NAMES. NO CONFIRMATION.", s: 48, c: "#f5f7fa" }]} /></group> : null}
-    {brandK > 0.02 ? <group position={[0, 5.6, -9.2]} scale={[brandK, brandK, 1]}><Sign p={[0, 0, 0]} s={[8.6, 0.95]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={100} frame="#7a4a8c" /></group> : null}
+    {brandK > 0.02 ? <group position={[0, 10.0, -9.2]} scale={[brandK, brandK, 1]}><Sign p={[0, 0, 0]} s={[8.6, 0.95]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={100} frame="#7a4a8c" /></group> : null}
   </>);
 };
 
