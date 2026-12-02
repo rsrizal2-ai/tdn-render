@@ -1,0 +1,62 @@
+[
+ {
+  "t": 0.25,
+  "sfx": "impact",
+  "gain": 0.9
+ },
+ {
+  "t": 3.86,
+  "sfx": "whoosh",
+  "gain": 0.7
+ },
+ {
+  "t": 6.0,
+  "sfx": "ding",
+  "gain": 0.7
+ },
+ {
+  "t": 11.93,
+  "sfx": "whoosh",
+  "gain": 0.7
+ },
+ {
+  "t": 12.4,
+  "sfx": "impact",
+  "gain": 0.8
+ },
+ {
+  "t": 19.45,
+  "sfx": "whoosh",
+  "gain": 0.7
+ },
+ {
+  "t": 20.5,
+  "sfx": "impact",
+  "gain": 0.9
+ },
+ {
+  "t": 28.0,
+  "sfx": "ding",
+  "gain": 0.7
+ },
+ {
+  "t": 32.13,
+  "sfx": "whoosh",
+  "gain": 0.7
+ },
+ {
+  "t": 38.02,
+  "sfx": "whoosh",
+  "gain": 0.7
+ },
+ {
+  "t": 41.0,
+  "sfx": "riser",
+  "gain": 0.6
+ },
+ {
+  "t": 44.6,
+  "sfx": "sparkle",
+  "gain": 0.8
+ }
+]

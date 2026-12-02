@@ -1,0 +1,702 @@
+[
+ {
+  "word": "Forty-four",
+  "start": 0.0,
+  "end": 0.6
+ },
+ {
+  "word": "years",
+  "start": 0.6,
+  "end": 0.97
+ },
+ {
+  "word": "That",
+  "start": 1.1,
+  "end": 1.44
+ },
+ {
+  "word": "is",
+  "start": 1.44,
+  "end": 1.59
+ },
+ {
+  "word": "how",
+  "start": 1.59,
+  "end": 1.75
+ },
+ {
+  "word": "long",
+  "start": 1.75,
+  "end": 2.07
+ },
+ {
+  "word": "the",
+  "start": 2.07,
+  "end": 2.13
+ },
+ {
+  "word": "world",
+  "start": 2.13,
+  "end": 2.43
+ },
+ {
+  "word": "waited",
+  "start": 2.43,
+  "end": 2.78
+ },
+ {
+  "word": "for",
+  "start": 2.78,
+  "end": 2.92
+ },
+ {
+  "word": "this",
+  "start": 2.92,
+  "end": 3.29
+ },
+ {
+  "word": "train",
+  "start": 3.29,
+  "end": 3.71
+ },
+ {
+  "word": "Kim",
+  "start": 3.86,
+  "end": 4.06
+ },
+ {
+  "word": "Jong",
+  "start": 4.06,
+  "end": 4.37
+ },
+ {
+  "word": "Un",
+  "start": 4.37,
+  "end": 4.63
+ },
+ {
+  "word": "arrived",
+  "start": 4.63,
+  "end": 5.01
+ },
+ {
+  "word": "in",
+  "start": 5.01,
+  "end": 5.12
+ },
+ {
+  "word": "Beijing",
+  "start": 5.12,
+  "end": 5.63
+ },
+ {
+  "word": "on",
+  "start": 5.63,
+  "end": 5.77
+ },
+ {
+  "word": "his",
+  "start": 5.77,
+  "end": 5.94
+ },
+ {
+  "word": "first",
+  "start": 5.94,
+  "end": 6.34
+ },
+ {
+  "word": "state",
+  "start": 6.34,
+  "end": 6.68
+ },
+ {
+  "word": "visit",
+  "start": 6.68,
+  "end": 6.96
+ },
+ {
+  "word": "to",
+  "start": 6.96,
+  "end": 7.06
+ },
+ {
+  "word": "China",
+  "start": 7.06,
+  "end": 7.48
+ },
+ {
+  "word": "the",
+  "start": 7.61,
+  "end": 7.69
+ },
+ {
+  "word": "first",
+  "start": 7.69,
+  "end": 8.06
+ },
+ {
+  "word": "by",
+  "start": 8.06,
+  "end": 8.25
+ },
+ {
+  "word": "a",
+  "start": 8.25,
+  "end": 8.35
+ },
+ {
+  "word": "North",
+  "start": 8.35,
+  "end": 8.6
+ },
+ {
+  "word": "Korean",
+  "start": 8.6,
+  "end": 8.95
+ },
+ {
+  "word": "leader",
+  "start": 8.95,
+  "end": 9.26
+ },
+ {
+  "word": "since",
+  "start": 9.26,
+  "end": 9.49
+ },
+ {
+  "word": "his",
+  "start": 9.49,
+  "end": 9.63
+ },
+ {
+  "word": "grandfather",
+  "start": 9.63,
+  "end": 10.29
+ },
+ {
+  "word": "went",
+  "start": 10.29,
+  "end": 10.64
+ },
+ {
+  "word": "in",
+  "start": 10.64,
+  "end": 10.79
+ },
+ {
+  "word": "nineteen",
+  "start": 10.79,
+  "end": 11.21
+ },
+ {
+  "word": "eighty-two",
+  "start": 11.21,
+  "end": 11.93
+ },
+ {
+  "word": "Kim",
+  "start": 11.93,
+  "end": 12.14
+ },
+ {
+  "word": "travelled",
+  "start": 12.14,
+  "end": 12.47
+ },
+ {
+  "word": "by",
+  "start": 12.47,
+  "end": 12.64
+ },
+ {
+  "word": "armoured",
+  "start": 12.64,
+  "end": 13.03
+ },
+ {
+  "word": "train",
+  "start": 13.03,
+  "end": 13.44
+ },
+ {
+  "word": "welcomed",
+  "start": 13.57,
+  "end": 13.88
+ },
+ {
+  "word": "with",
+  "start": 13.88,
+  "end": 14.02
+ },
+ {
+  "word": "a",
+  "start": 14.02,
+  "end": 14.13
+ },
+ {
+  "word": "twenty-one-gun",
+  "start": 14.13,
+  "end": 15.03
+ },
+ {
+  "word": "salute",
+  "start": 15.03,
+  "end": 15.47
+ },
+ {
+  "word": "at",
+  "start": 15.47,
+  "end": 15.6
+ },
+ {
+  "word": "the",
+  "start": 15.6,
+  "end": 15.77
+ },
+ {
+  "word": "Great",
+  "start": 15.77,
+  "end": 16.12
+ },
+ {
+  "word": "Hall",
+  "start": 16.12,
+  "end": 16.36
+ },
+ {
+  "word": "of",
+  "start": 16.36,
+  "end": 16.44
+ },
+ {
+  "word": "the",
+  "start": 16.44,
+  "end": 16.5
+ },
+ {
+  "word": "People",
+  "start": 16.5,
+  "end": 16.93
+ },
+ {
+  "word": "His",
+  "start": 17.05,
+  "end": 17.19
+ },
+ {
+  "word": "seventh",
+  "start": 17.19,
+  "end": 17.67
+ },
+ {
+  "word": "visit",
+  "start": 17.67,
+  "end": 17.97
+ },
+ {
+  "word": "to",
+  "start": 17.97,
+  "end": 18.07
+ },
+ {
+  "word": "China",
+  "start": 18.07,
+  "end": 18.44
+ },
+ {
+  "word": "since",
+  "start": 18.44,
+  "end": 18.66
+ },
+ {
+  "word": "taking",
+  "start": 18.66,
+  "end": 18.95
+ },
+ {
+  "word": "power",
+  "start": 18.95,
+  "end": 19.45
+ },
+ {
+  "word": "Kim",
+  "start": 19.45,
+  "end": 19.78
+ },
+ {
+  "word": "and",
+  "start": 19.78,
+  "end": 19.97
+ },
+ {
+  "word": "Xi",
+  "start": 19.97,
+  "end": 20.17
+ },
+ {
+  "word": "Jinping",
+  "start": 20.17,
+  "end": 20.74
+ },
+ {
+  "word": "agreed",
+  "start": 20.88,
+  "end": 21.17
+ },
+ {
+  "word": "to",
+  "start": 21.17,
+  "end": 21.32
+ },
+ {
+  "word": "jointly",
+  "start": 21.32,
+  "end": 21.86
+ },
+ {
+  "word": "defend",
+  "start": 21.86,
+  "end": 22.22
+ },
+ {
+  "word": "sovereignty",
+  "start": 22.22,
+  "end": 22.92
+ },
+ {
+  "word": "and",
+  "start": 22.92,
+  "end": 23.01
+ },
+ {
+  "word": "security",
+  "start": 23.01,
+  "end": 23.56
+ },
+ {
+  "word": "Kim",
+  "start": 23.56,
+  "end": 23.95
+ },
+ {
+  "word": "called",
+  "start": 23.95,
+  "end": 24.23
+ },
+ {
+  "word": "closer",
+  "start": 24.23,
+  "end": 24.7
+ },
+ {
+  "word": "ties",
+  "start": 24.7,
+  "end": 25.01
+ },
+ {
+  "word": "with",
+  "start": 25.01,
+  "end": 25.12
+ },
+ {
+  "word": "China",
+  "start": 25.12,
+  "end": 25.45
+ },
+ {
+  "word": "his",
+  "start": 25.45,
+  "end": 25.69
+ },
+ {
+  "word": "first",
+  "start": 25.69,
+  "end": 26.19
+ },
+ {
+  "word": "strategic",
+  "start": 26.19,
+  "end": 26.81
+ },
+ {
+  "word": "task",
+  "start": 26.81,
+  "end": 27.26
+ },
+ {
+  "word": "and",
+  "start": 27.26,
+  "end": 27.53
+ },
+ {
+  "word": "called",
+  "start": 27.53,
+  "end": 27.82
+ },
+ {
+  "word": "twenty",
+  "start": 27.82,
+  "end": 28.09
+ },
+ {
+  "word": "twenty-six",
+  "start": 28.09,
+  "end": 28.72
+ },
+ {
+  "word": "the",
+  "start": 28.72,
+  "end": 28.9
+ },
+ {
+  "word": "most",
+  "start": 28.9,
+  "end": 29.34
+ },
+ {
+  "word": "significant",
+  "start": 29.34,
+  "end": 30.13
+ },
+ {
+  "word": "year",
+  "start": 30.13,
+  "end": 30.45
+ },
+ {
+  "word": "in",
+  "start": 30.45,
+  "end": 30.56
+ },
+ {
+  "word": "the",
+  "start": 30.56,
+  "end": 30.63
+ },
+ {
+  "word": "history",
+  "start": 30.63,
+  "end": 31.15
+ },
+ {
+  "word": "of",
+  "start": 31.15,
+  "end": 31.23
+ },
+ {
+  "word": "the",
+  "start": 31.23,
+  "end": 31.3
+ },
+ {
+  "word": "relationship",
+  "start": 31.3,
+  "end": 32.13
+ },
+ {
+  "word": "Xi",
+  "start": 32.13,
+  "end": 32.37
+ },
+ {
+  "word": "promised",
+  "start": 32.37,
+  "end": 32.84
+ },
+ {
+  "word": "China's",
+  "start": 32.84,
+  "end": 33.16
+ },
+ {
+  "word": "support",
+  "start": 33.16,
+  "end": 33.52
+ },
+ {
+  "word": "will",
+  "start": 33.52,
+  "end": 33.71
+ },
+ {
+  "word": "not",
+  "start": 33.71,
+  "end": 34.13
+ },
+ {
+  "word": "change",
+  "start": 34.13,
+  "end": 34.67
+ },
+ {
+  "word": "no",
+  "start": 34.67,
+  "end": 34.74
+ },
+ {
+  "word": "matter",
+  "start": 34.74,
+  "end": 34.97
+ },
+ {
+  "word": "how",
+  "start": 34.97,
+  "end": 35.41
+ },
+ {
+  "word": "the",
+  "start": 35.41,
+  "end": 35.49
+ },
+ {
+  "word": "world",
+  "start": 35.49,
+  "end": 35.78
+ },
+ {
+  "word": "changes",
+  "start": 35.78,
+  "end": 36.38
+ },
+ {
+  "word": "and",
+  "start": 36.38,
+  "end": 36.52
+ },
+ {
+  "word": "called",
+  "start": 36.52,
+  "end": 36.72
+ },
+ {
+  "word": "for",
+  "start": 36.72,
+  "end": 36.83
+ },
+ {
+  "word": "closer",
+  "start": 36.83,
+  "end": 37.39
+ },
+ {
+  "word": "unity",
+  "start": 37.39,
+  "end": 37.85
+ },
+ {
+  "word": "No",
+  "start": 38.02,
+  "end": 38.22
+ },
+ {
+  "word": "new",
+  "start": 38.22,
+  "end": 38.41
+ },
+ {
+  "word": "military",
+  "start": 38.41,
+  "end": 38.93
+ },
+ {
+  "word": "treaty",
+  "start": 38.93,
+  "end": 39.25
+ },
+ {
+  "word": "was",
+  "start": 39.25,
+  "end": 39.41
+ },
+ {
+  "word": "announced",
+  "start": 39.41,
+  "end": 39.99
+ },
+ {
+  "word": "But",
+  "start": 39.99,
+  "end": 40.13
+ },
+ {
+  "word": "the",
+  "start": 40.13,
+  "end": 40.2
+ },
+ {
+  "word": "message",
+  "start": 40.2,
+  "end": 40.61
+ },
+ {
+  "word": "was",
+  "start": 40.61,
+  "end": 40.77
+ },
+ {
+  "word": "clear",
+  "start": 40.77,
+  "end": 41.36
+ },
+ {
+  "word": "two",
+  "start": 41.36,
+  "end": 41.57
+ },
+ {
+  "word": "neighbours",
+  "start": 41.57,
+  "end": 42.15
+ },
+ {
+  "word": "standing",
+  "start": 42.15,
+  "end": 42.66
+ },
+ {
+  "word": "together",
+  "start": 42.66,
+  "end": 43.15
+ },
+ {
+  "word": "while",
+  "start": 43.28,
+  "end": 43.39
+ },
+ {
+  "word": "the",
+  "start": 43.39,
+  "end": 43.45
+ },
+ {
+  "word": "world",
+  "start": 43.45,
+  "end": 43.84
+ },
+ {
+  "word": "watches",
+  "start": 43.84,
+  "end": 44.49
+ },
+ {
+  "word": "The",
+  "start": 44.49,
+  "end": 44.6
+ },
+ {
+  "word": "Daily",
+  "start": 44.6,
+  "end": 45.01
+ },
+ {
+  "word": "Toon",
+  "start": 45.01,
+  "end": 45.38
+ },
+ {
+  "word": "News",
+  "start": 45.38,
+  "end": 45.86
+ }
+]
