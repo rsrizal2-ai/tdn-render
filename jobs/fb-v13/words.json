@@ -1,0 +1,692 @@
+[
+ {
+  "word": "One",
+  "start": 0.0,
+  "end": 0.29
+ },
+ {
+  "word": "hundred",
+  "start": 0.29,
+  "end": 0.6
+ },
+ {
+  "word": "twenty",
+  "start": 0.6,
+  "end": 0.93
+ },
+ {
+  "word": "five",
+  "start": 0.93,
+  "end": 1.19
+ },
+ {
+  "word": "thousand",
+  "start": 1.19,
+  "end": 1.63
+ },
+ {
+  "word": "files",
+  "start": 1.63,
+  "end": 2.0
+ },
+ {
+  "word": "stolen",
+  "start": 2.0,
+  "end": 2.36
+ },
+ {
+  "word": "from",
+  "start": 2.36,
+  "end": 2.49
+ },
+ {
+  "word": "Canada's",
+  "start": 2.49,
+  "end": 2.84
+ },
+ {
+  "word": "government",
+  "start": 2.84,
+  "end": 3.31
+ },
+ {
+  "word": "On",
+  "start": 3.31,
+  "end": 3.46
+ },
+ {
+  "word": "Tuesday",
+  "start": 3.46,
+  "end": 3.93
+ },
+ {
+  "word": "Prime",
+  "start": 3.93,
+  "end": 4.2
+ },
+ {
+  "word": "Minister",
+  "start": 4.2,
+  "end": 4.46
+ },
+ {
+  "word": "Mark",
+  "start": 4.46,
+  "end": 4.69
+ },
+ {
+  "word": "Carney",
+  "start": 4.69,
+  "end": 5.03
+ },
+ {
+  "word": "confirmed",
+  "start": 5.03,
+  "end": 5.45
+ },
+ {
+  "word": "hackers",
+  "start": 5.45,
+  "end": 5.95
+ },
+ {
+  "word": "using",
+  "start": 5.95,
+  "end": 6.2
+ },
+ {
+  "word": "AI",
+  "start": 6.2,
+  "end": 6.56
+ },
+ {
+  "word": "tools",
+  "start": 6.56,
+  "end": 6.89
+ },
+ {
+  "word": "broke",
+  "start": 6.89,
+  "end": 7.35
+ },
+ {
+  "word": "into",
+  "start": 7.35,
+  "end": 7.51
+ },
+ {
+  "word": "government",
+  "start": 7.51,
+  "end": 7.86
+ },
+ {
+  "word": "data",
+  "start": 7.86,
+  "end": 8.25
+ },
+ {
+  "word": "The",
+  "start": 8.25,
+  "end": 8.33
+ },
+ {
+  "word": "target",
+  "start": 8.33,
+  "end": 8.8
+ },
+ {
+  "word": "NEXCOL",
+  "start": 8.8,
+  "end": 9.6
+ },
+ {
+  "word": "the",
+  "start": 9.6,
+  "end": 9.79
+ },
+ {
+  "word": "system",
+  "start": 9.79,
+  "end": 10.13
+ },
+ {
+  "word": "for",
+  "start": 10.13,
+  "end": 10.37
+ },
+ {
+  "word": "export",
+  "start": 10.37,
+  "end": 10.87
+ },
+ {
+  "word": "and",
+  "start": 10.87,
+  "end": 11.01
+ },
+ {
+  "word": "import",
+  "start": 11.01,
+  "end": 11.35
+ },
+ {
+  "word": "permits",
+  "start": 11.35,
+  "end": 11.86
+ },
+ {
+  "word": "including",
+  "start": 11.86,
+  "end": 12.38
+ },
+ {
+  "word": "military",
+  "start": 12.38,
+  "end": 12.79
+ },
+ {
+  "word": "goods",
+  "start": 12.79,
+  "end": 13.13
+ },
+ {
+  "word": "Foreign",
+  "start": 13.26,
+  "end": 13.51
+ },
+ {
+  "word": "Minister",
+  "start": 13.51,
+  "end": 13.95
+ },
+ {
+  "word": "Anita",
+  "start": 13.95,
+  "end": 14.24
+ },
+ {
+  "word": "Anand",
+  "start": 14.24,
+  "end": 14.63
+ },
+ {
+  "word": "says",
+  "start": 14.63,
+  "end": 14.91
+ },
+ {
+  "word": "at",
+  "start": 14.91,
+  "end": 15.12
+ },
+ {
+  "word": "least",
+  "start": 15.12,
+  "end": 15.33
+ },
+ {
+  "word": "one",
+  "start": 15.33,
+  "end": 15.65
+ },
+ {
+  "word": "hundred",
+  "start": 15.65,
+  "end": 16.0
+ },
+ {
+  "word": "twenty",
+  "start": 16.0,
+  "end": 16.33
+ },
+ {
+  "word": "five",
+  "start": 16.33,
+  "end": 16.56
+ },
+ {
+  "word": "thousand",
+  "start": 16.56,
+  "end": 17.08
+ },
+ {
+  "word": "files",
+  "start": 17.08,
+  "end": 17.54
+ },
+ {
+  "word": "military",
+  "start": 17.54,
+  "end": 18.15
+ },
+ {
+  "word": "and",
+  "start": 18.15,
+  "end": 18.33
+ },
+ {
+  "word": "commercial",
+  "start": 18.33,
+  "end": 18.78
+ },
+ {
+  "word": "were",
+  "start": 18.78,
+  "end": 18.92
+ },
+ {
+  "word": "stolen",
+  "start": 18.92,
+  "end": 19.56
+ },
+ {
+  "word": "Four",
+  "start": 19.56,
+  "end": 19.78
+ },
+ {
+  "word": "thousand",
+  "start": 19.78,
+  "end": 20.13
+ },
+ {
+  "word": "six",
+  "start": 20.13,
+  "end": 20.5
+ },
+ {
+  "word": "hundred",
+  "start": 20.5,
+  "end": 20.82
+ },
+ {
+  "word": "people",
+  "start": 20.82,
+  "end": 21.21
+ },
+ {
+  "word": "and",
+  "start": 21.21,
+  "end": 21.34
+ },
+ {
+  "word": "organisations",
+  "start": 21.34,
+  "end": 21.96
+ },
+ {
+  "word": "were",
+  "start": 21.96,
+  "end": 22.07
+ },
+ {
+  "word": "affected",
+  "start": 22.07,
+  "end": 22.54
+ },
+ {
+  "word": "and",
+  "start": 22.54,
+  "end": 22.94
+ },
+ {
+  "word": "all",
+  "start": 22.94,
+  "end": 23.28
+ },
+ {
+  "word": "are",
+  "start": 23.28,
+  "end": 23.34
+ },
+ {
+  "word": "being",
+  "start": 23.34,
+  "end": 23.56
+ },
+ {
+  "word": "contacted",
+  "start": 23.56,
+  "end": 24.28
+ },
+ {
+  "word": "The",
+  "start": 24.28,
+  "end": 24.36
+ },
+ {
+  "word": "breach",
+  "start": 24.36,
+  "end": 24.64
+ },
+ {
+  "word": "was",
+  "start": 24.64,
+  "end": 24.78
+ },
+ {
+  "word": "found",
+  "start": 24.78,
+  "end": 25.02
+ },
+ {
+  "word": "on",
+  "start": 25.02,
+  "end": 25.26
+ },
+ {
+  "word": "November",
+  "start": 25.26,
+  "end": 25.62
+ },
+ {
+  "word": "twenty",
+  "start": 25.62,
+  "end": 25.87
+ },
+ {
+  "word": "fifth",
+  "start": 25.87,
+  "end": 26.27
+ },
+ {
+  "word": "The",
+  "start": 26.27,
+  "end": 26.38
+ },
+ {
+  "word": "system",
+  "start": 26.38,
+  "end": 26.65
+ },
+ {
+  "word": "went",
+  "start": 26.65,
+  "end": 26.8
+ },
+ {
+  "word": "offline",
+  "start": 26.8,
+  "end": 27.49
+ },
+ {
+  "word": "Services",
+  "start": 27.49,
+  "end": 27.9
+ },
+ {
+  "word": "were",
+  "start": 27.9,
+  "end": 28.09
+ },
+ {
+  "word": "restored",
+  "start": 28.09,
+  "end": 28.68
+ },
+ {
+  "word": "on",
+  "start": 28.68,
+  "end": 28.78
+ },
+ {
+  "word": "November",
+  "start": 28.78,
+  "end": 29.07
+ },
+ {
+  "word": "twenty",
+  "start": 29.07,
+  "end": 29.36
+ },
+ {
+  "word": "eighth",
+  "start": 29.36,
+  "end": 29.57
+ },
+ {
+  "word": "But",
+  "start": 29.57,
+  "end": 29.88
+ },
+ {
+  "word": "it",
+  "start": 29.88,
+  "end": 29.99
+ },
+ {
+  "word": "did",
+  "start": 29.99,
+  "end": 30.13
+ },
+ {
+  "word": "not",
+  "start": 30.13,
+  "end": 30.45
+ },
+ {
+  "word": "stop",
+  "start": 30.45,
+  "end": 30.74
+ },
+ {
+  "word": "there",
+  "start": 30.74,
+  "end": 30.98
+ },
+ {
+  "word": "Numerous",
+  "start": 31.18,
+  "end": 31.73
+ },
+ {
+  "word": "ministries",
+  "start": 31.73,
+  "end": 32.13
+ },
+ {
+  "word": "were",
+  "start": 32.13,
+  "end": 32.23
+ },
+ {
+  "word": "hit",
+  "start": 32.23,
+  "end": 32.51
+ },
+ {
+  "word": "and",
+  "start": 32.51,
+  "end": 32.77
+ },
+ {
+  "word": "websites",
+  "start": 32.77,
+  "end": 33.3
+ },
+ {
+  "word": "shut",
+  "start": 33.3,
+  "end": 33.54
+ },
+ {
+  "word": "down",
+  "start": 33.54,
+  "end": 34.02
+ },
+ {
+  "word": "including",
+  "start": 34.02,
+  "end": 34.45
+ },
+ {
+  "word": "a",
+  "start": 34.45,
+  "end": 34.57
+ },
+ {
+  "word": "National",
+  "start": 34.57,
+  "end": 35.01
+ },
+ {
+  "word": "Defence",
+  "start": 35.01,
+  "end": 35.36
+ },
+ {
+  "word": "recruitment",
+  "start": 35.36,
+  "end": 35.86
+ },
+ {
+  "word": "site",
+  "start": 35.86,
+  "end": 36.26
+ },
+ {
+  "word": "And",
+  "start": 36.26,
+  "end": 36.5
+ },
+ {
+  "word": "officials",
+  "start": 36.5,
+  "end": 36.86
+ },
+ {
+  "word": "have",
+  "start": 36.86,
+  "end": 36.98
+ },
+ {
+  "word": "not",
+  "start": 36.98,
+  "end": 37.34
+ },
+ {
+  "word": "said",
+  "start": 37.34,
+  "end": 37.55
+ },
+ {
+  "word": "who",
+  "start": 37.55,
+  "end": 37.74
+ },
+ {
+  "word": "did",
+  "start": 37.74,
+  "end": 37.9
+ },
+ {
+  "word": "it",
+  "start": 37.9,
+  "end": 38.06
+ },
+ {
+  "word": "or",
+  "start": 38.06,
+  "end": 38.32
+ },
+ {
+  "word": "what",
+  "start": 38.32,
+  "end": 38.58
+ },
+ {
+  "word": "else",
+  "start": 38.58,
+  "end": 38.76
+ },
+ {
+  "word": "was",
+  "start": 38.76,
+  "end": 38.89
+ },
+ {
+  "word": "taken",
+  "start": 38.89,
+  "end": 39.24
+ },
+ {
+  "word": "One",
+  "start": 39.42,
+  "end": 39.66
+ },
+ {
+  "word": "hundred",
+  "start": 39.66,
+  "end": 39.96
+ },
+ {
+  "word": "twenty",
+  "start": 39.96,
+  "end": 40.27
+ },
+ {
+  "word": "five",
+  "start": 40.27,
+  "end": 40.51
+ },
+ {
+  "word": "thousand",
+  "start": 40.51,
+  "end": 40.97
+ },
+ {
+  "word": "files",
+  "start": 40.97,
+  "end": 41.41
+ },
+ {
+  "word": "gone",
+  "start": 41.41,
+  "end": 42.07
+ },
+ {
+  "word": "Nobody",
+  "start": 42.07,
+  "end": 42.55
+ },
+ {
+  "word": "knows",
+  "start": 42.55,
+  "end": 42.77
+ },
+ {
+  "word": "who",
+  "start": 42.77,
+  "end": 42.87
+ },
+ {
+  "word": "has",
+  "start": 42.87,
+  "end": 43.09
+ },
+ {
+  "word": "them",
+  "start": 43.09,
+  "end": 43.24
+ },
+ {
+  "word": "The",
+  "start": 43.42,
+  "end": 43.5
+ },
+ {
+  "word": "Daily",
+  "start": 43.5,
+  "end": 43.88
+ },
+ {
+  "word": "Toon",
+  "start": 43.88,
+  "end": 44.15
+ },
+ {
+  "word": "News",
+  "start": 44.15,
+  "end": 44.65
+ }
+]

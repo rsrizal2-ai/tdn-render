@@ -1,0 +1,19 @@
+{
+ "composition": "FbV12",
+ "durationInFrames": 1298,
+ "fps": 30,
+ "height": 1280,
+ "job": "fb-v12",
+ "output": "fb-12-mexico-car-bombs.mp4",
+ "render": {
+  "concurrency": 3,
+  "gl": "swangle",
+  "scale": 1.5
+ },
+ "stills": {
+  "frames": [18, 150, 280, 400, 560, 800, 1000, 1222],
+  "scale": 0.4
+ },
+ "video": "FB REEL #12 — Two Car Bombs, One Day (Zacatecas, Mexico, 1 Dec 2026)",
+ "width": 720
+}

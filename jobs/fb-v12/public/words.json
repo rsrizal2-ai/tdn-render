@@ -1,0 +1,682 @@
+[
+ {
+  "word": "Two",
+  "start": 0.0,
+  "end": 0.29
+ },
+ {
+  "word": "car",
+  "start": 0.29,
+  "end": 0.49
+ },
+ {
+  "word": "bombs",
+  "start": 0.49,
+  "end": 0.93
+ },
+ {
+  "word": "One",
+  "start": 0.93,
+  "end": 1.22
+ },
+ {
+  "word": "day",
+  "start": 1.22,
+  "end": 1.48
+ },
+ {
+  "word": "Mexico's",
+  "start": 1.59,
+  "end": 2.03
+ },
+ {
+  "word": "cartel",
+  "start": 2.03,
+  "end": 2.44
+ },
+ {
+  "word": "war",
+  "start": 2.44,
+  "end": 2.65
+ },
+ {
+  "word": "just",
+  "start": 2.65,
+  "end": 2.93
+ },
+ {
+  "word": "hit",
+  "start": 2.93,
+  "end": 3.12
+ },
+ {
+  "word": "the",
+  "start": 3.12,
+  "end": 3.18
+ },
+ {
+  "word": "streets",
+  "start": 3.18,
+  "end": 3.65
+ },
+ {
+  "word": "Tuesday",
+  "start": 3.78,
+  "end": 4.03
+ },
+ {
+  "word": "morning",
+  "start": 4.03,
+  "end": 4.52
+ },
+ {
+  "word": "in",
+  "start": 4.52,
+  "end": 4.82
+ },
+ {
+  "word": "Villanueva",
+  "start": 4.82,
+  "end": 5.4
+ },
+ {
+  "word": "Zacatecas",
+  "start": 5.4,
+  "end": 6.04
+ },
+ {
+  "word": "a",
+  "start": 6.17,
+  "end": 6.25
+ },
+ {
+  "word": "bomb",
+  "start": 6.25,
+  "end": 6.66
+ },
+ {
+  "word": "hidden",
+  "start": 6.66,
+  "end": 6.89
+ },
+ {
+  "word": "inside",
+  "start": 6.89,
+  "end": 7.14
+ },
+ {
+  "word": "a",
+  "start": 7.14,
+  "end": 7.18
+ },
+ {
+  "word": "parked",
+  "start": 7.18,
+  "end": 7.52
+ },
+ {
+  "word": "car",
+  "start": 7.52,
+  "end": 7.8
+ },
+ {
+  "word": "exploded",
+  "start": 7.8,
+  "end": 8.61
+ },
+ {
+  "word": "No",
+  "start": 8.61,
+  "end": 8.73
+ },
+ {
+  "word": "one",
+  "start": 8.73,
+  "end": 8.82
+ },
+ {
+  "word": "was",
+  "start": 8.82,
+  "end": 8.94
+ },
+ {
+  "word": "hurt",
+  "start": 8.94,
+  "end": 9.24
+ },
+ {
+  "word": "but",
+  "start": 9.24,
+  "end": 9.59
+ },
+ {
+  "word": "nearby",
+  "start": 9.59,
+  "end": 9.91
+ },
+ {
+  "word": "buildings",
+  "start": 9.91,
+  "end": 10.28
+ },
+ {
+  "word": "burned",
+  "start": 10.28,
+  "end": 10.72
+ },
+ {
+  "word": "and",
+  "start": 10.72,
+  "end": 10.89
+ },
+ {
+  "word": "smoke",
+  "start": 10.89,
+  "end": 11.33
+ },
+ {
+  "word": "filled",
+  "start": 11.33,
+  "end": 11.64
+ },
+ {
+  "word": "the",
+  "start": 11.64,
+  "end": 11.7
+ },
+ {
+  "word": "street",
+  "start": 11.7,
+  "end": 12.19
+ },
+ {
+  "word": "At",
+  "start": 12.19,
+  "end": 12.31
+ },
+ {
+  "word": "first",
+  "start": 12.31,
+  "end": 12.61
+ },
+ {
+  "word": "officials",
+  "start": 12.61,
+  "end": 13.04
+ },
+ {
+  "word": "blamed",
+  "start": 13.04,
+  "end": 13.34
+ },
+ {
+  "word": "a",
+  "start": 13.34,
+  "end": 13.43
+ },
+ {
+  "word": "mechanical",
+  "start": 13.43,
+  "end": 13.86
+ },
+ {
+  "word": "failure",
+  "start": 13.86,
+  "end": 14.24
+ },
+ {
+  "word": "Then",
+  "start": 14.24,
+  "end": 14.47
+ },
+ {
+  "word": "they",
+  "start": 14.47,
+  "end": 14.57
+ },
+ {
+  "word": "corrected",
+  "start": 14.57,
+  "end": 14.94
+ },
+ {
+  "word": "themselves",
+  "start": 14.94,
+  "end": 15.5
+ },
+ {
+  "word": "it",
+  "start": 15.5,
+  "end": 15.61
+ },
+ {
+  "word": "was",
+  "start": 15.61,
+  "end": 15.78
+ },
+ {
+  "word": "an",
+  "start": 15.78,
+  "end": 15.87
+ },
+ {
+  "word": "improvised",
+  "start": 15.87,
+  "end": 16.58
+ },
+ {
+  "word": "explosive",
+  "start": 16.58,
+  "end": 17.12
+ },
+ {
+  "word": "device",
+  "start": 17.12,
+  "end": 17.51
+ },
+ {
+  "word": "Just",
+  "start": 17.67,
+  "end": 17.87
+ },
+ {
+  "word": "after",
+  "start": 17.87,
+  "end": 18.03
+ },
+ {
+  "word": "midday",
+  "start": 18.03,
+  "end": 18.63
+ },
+ {
+  "word": "sixty",
+  "start": 18.63,
+  "end": 19.01
+ },
+ {
+  "word": "five",
+  "start": 19.01,
+  "end": 19.24
+ },
+ {
+  "word": "kilometres",
+  "start": 19.24,
+  "end": 19.66
+ },
+ {
+  "word": "away",
+  "start": 19.66,
+  "end": 20.06
+ },
+ {
+  "word": "a",
+  "start": 20.06,
+  "end": 20.13
+ },
+ {
+  "word": "second",
+  "start": 20.13,
+  "end": 20.62
+ },
+ {
+  "word": "blast",
+  "start": 20.62,
+  "end": 20.97
+ },
+ {
+  "word": "hit",
+  "start": 20.97,
+  "end": 21.12
+ },
+ {
+  "word": "Tabasco",
+  "start": 21.12,
+  "end": 21.71
+ },
+ {
+  "word": "One",
+  "start": 21.89,
+  "end": 22.03
+ },
+ {
+  "word": "person",
+  "start": 22.03,
+  "end": 22.33
+ },
+ {
+  "word": "was",
+  "start": 22.33,
+  "end": 22.55
+ },
+ {
+  "word": "lightly",
+  "start": 22.55,
+  "end": 22.92
+ },
+ {
+  "word": "hurt",
+  "start": 22.92,
+  "end": 23.22
+ },
+ {
+  "word": "Two",
+  "start": 23.22,
+  "end": 23.48
+ },
+ {
+  "word": "vehicles",
+  "start": 23.48,
+  "end": 23.83
+ },
+ {
+  "word": "were",
+  "start": 23.83,
+  "end": 23.92
+ },
+ {
+  "word": "damaged",
+  "start": 23.92,
+  "end": 24.36
+ },
+ {
+  "word": "including",
+  "start": 24.36,
+  "end": 24.69
+ },
+ {
+  "word": "a",
+  "start": 24.69,
+  "end": 24.94
+ },
+ {
+  "word": "transport",
+  "start": 24.94,
+  "end": 25.43
+ },
+ {
+  "word": "unit",
+  "start": 25.43,
+  "end": 25.87
+ },
+ {
+  "word": "Officials",
+  "start": 25.87,
+  "end": 26.21
+ },
+ {
+  "word": "believe",
+  "start": 26.21,
+  "end": 26.6
+ },
+ {
+  "word": "the",
+  "start": 26.6,
+  "end": 26.67
+ },
+ {
+  "word": "second",
+  "start": 26.67,
+  "end": 26.96
+ },
+ {
+  "word": "blast",
+  "start": 26.96,
+  "end": 27.27
+ },
+ {
+  "word": "was",
+  "start": 27.27,
+  "end": 27.41
+ },
+ {
+  "word": "a",
+  "start": 27.41,
+  "end": 27.57
+ },
+ {
+  "word": "car",
+  "start": 27.57,
+  "end": 27.81
+ },
+ {
+  "word": "bomb",
+  "start": 27.81,
+  "end": 28.01
+ },
+ {
+  "word": "too",
+  "start": 28.01,
+  "end": 28.33
+ },
+ {
+  "word": "but",
+  "start": 28.33,
+  "end": 28.7
+ },
+ {
+  "word": "they",
+  "start": 28.7,
+  "end": 28.79
+ },
+ {
+  "word": "have",
+  "start": 28.79,
+  "end": 28.94
+ },
+ {
+  "word": "not",
+  "start": 28.94,
+  "end": 29.31
+ },
+ {
+  "word": "confirmed",
+  "start": 29.31,
+  "end": 29.79
+ },
+ {
+  "word": "the",
+  "start": 29.79,
+  "end": 29.86
+ },
+ {
+  "word": "two",
+  "start": 29.86,
+  "end": 30.02
+ },
+ {
+  "word": "are",
+  "start": 30.02,
+  "end": 30.11
+ },
+ {
+  "word": "connected",
+  "start": 30.11,
+  "end": 30.56
+ },
+ {
+  "word": "Zacatecas",
+  "start": 30.74,
+  "end": 31.34
+ },
+ {
+  "word": "is",
+  "start": 31.34,
+  "end": 31.48
+ },
+ {
+  "word": "a",
+  "start": 31.48,
+  "end": 31.6
+ },
+ {
+  "word": "battleground",
+  "start": 31.6,
+  "end": 32.35
+ },
+ {
+  "word": "for",
+  "start": 32.35,
+  "end": 32.62
+ },
+ {
+  "word": "the",
+  "start": 32.62,
+  "end": 32.86
+ },
+ {
+  "word": "Jalisco",
+  "start": 32.86,
+  "end": 33.52
+ },
+ {
+  "word": "and",
+  "start": 33.52,
+  "end": 33.71
+ },
+ {
+  "word": "Sinaloa",
+  "start": 33.71,
+  "end": 34.16
+ },
+ {
+  "word": "cartels",
+  "start": 34.16,
+  "end": 34.77
+ },
+ {
+  "word": "both",
+  "start": 34.77,
+  "end": 35.1
+ },
+ {
+  "word": "now",
+  "start": 35.1,
+  "end": 35.28
+ },
+ {
+  "word": "labeled",
+  "start": 35.28,
+  "end": 35.66
+ },
+ {
+  "word": "terrorist",
+  "start": 35.66,
+  "end": 36.24
+ },
+ {
+  "word": "groups",
+  "start": 36.24,
+  "end": 36.51
+ },
+ {
+  "word": "by",
+  "start": 36.51,
+  "end": 36.61
+ },
+ {
+  "word": "Washington",
+  "start": 36.61,
+  "end": 37.16
+ },
+ {
+  "word": "And",
+  "start": 37.16,
+  "end": 37.55
+ },
+ {
+  "word": "bomb",
+  "start": 37.55,
+  "end": 37.91
+ },
+ {
+  "word": "attacks",
+  "start": 37.91,
+  "end": 38.26
+ },
+ {
+  "word": "are",
+  "start": 38.26,
+  "end": 38.5
+ },
+ {
+  "word": "on",
+  "start": 38.5,
+  "end": 38.67
+ },
+ {
+  "word": "the",
+  "start": 38.67,
+  "end": 38.73
+ },
+ {
+  "word": "rise",
+  "start": 38.73,
+  "end": 39.29
+ },
+ {
+  "word": "Two",
+  "start": 39.29,
+  "end": 39.51
+ },
+ {
+  "word": "bombs",
+  "start": 39.51,
+  "end": 39.91
+ },
+ {
+  "word": "one",
+  "start": 39.91,
+  "end": 40.26
+ },
+ {
+  "word": "day",
+  "start": 40.26,
+  "end": 40.51
+ },
+ {
+  "word": "Who",
+  "start": 40.65,
+  "end": 40.75
+ },
+ {
+  "word": "stops",
+  "start": 40.75,
+  "end": 41.03
+ },
+ {
+  "word": "the",
+  "start": 41.03,
+  "end": 41.11
+ },
+ {
+  "word": "next",
+  "start": 41.11,
+  "end": 41.41
+ },
+ {
+  "word": "one",
+  "start": 41.41,
+  "end": 41.65
+ },
+ {
+  "word": "The",
+  "start": 41.78,
+  "end": 41.88
+ },
+ {
+  "word": "Daily",
+  "start": 41.88,
+  "end": 42.3
+ },
+ {
+  "word": "Toon",
+  "start": 42.3,
+  "end": 42.6
+ },
+ {
+  "word": "News",
+  "start": 42.6,
+  "end": 43.17
+ }
+]

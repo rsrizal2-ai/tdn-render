@@ -1,0 +1,19 @@
+{
+ "composition": "FbV14",
+ "durationInFrames": 1162,
+ "fps": 30,
+ "height": 1280,
+ "job": "fb-v14",
+ "output": "fb-14-measles-newborn.mp4",
+ "render": {
+  "concurrency": 3,
+  "gl": "swangle",
+  "scale": 1.5
+ },
+ "stills": {
+  "frames": [18, 120, 250, 400, 550, 750, 950, 1100],
+  "scale": 0.4
+ },
+ "video": "FB REEL #14 — A Baby's First Days. And Last. (Wisconsin congenital measles, 1 Dec 2026)",
+ "width": 720
+}

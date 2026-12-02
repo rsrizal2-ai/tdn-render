@@ -1,0 +1,19 @@
+{
+ "composition": "FbV13",
+ "durationInFrames": 1342,
+ "fps": 30,
+ "height": 1280,
+ "job": "fb-v13",
+ "output": "fb-13-canada-cyberattack.mp4",
+ "render": {
+  "concurrency": 3,
+  "gl": "swangle",
+  "scale": 1.5
+ },
+ "stills": {
+  "frames": [18, 150, 300, 450, 600, 780, 950, 1150],
+  "scale": 0.4
+ },
+ "video": "FB REEL #13 — 125,000 Files Stolen (Canada government breach, 1 Dec 2026)",
+ "width": 720
+}

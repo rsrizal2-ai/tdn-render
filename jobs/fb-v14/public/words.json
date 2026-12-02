@@ -1,0 +1,672 @@
+[
+ {
+  "word": "A",
+  "start": 0.0,
+  "end": 0.13
+ },
+ {
+  "word": "baby's",
+  "start": 0.13,
+  "end": 0.5
+ },
+ {
+  "word": "first",
+  "start": 0.5,
+  "end": 0.74
+ },
+ {
+  "word": "days",
+  "start": 0.74,
+  "end": 1.17
+ },
+ {
+  "word": "And",
+  "start": 1.17,
+  "end": 1.38
+ },
+ {
+  "word": "last",
+  "start": 1.38,
+  "end": 1.79
+ },
+ {
+  "word": "In",
+  "start": 1.94,
+  "end": 2.05
+ },
+ {
+  "word": "Wisconsin",
+  "start": 2.05,
+  "end": 2.74
+ },
+ {
+  "word": "a",
+  "start": 2.74,
+  "end": 2.81
+ },
+ {
+  "word": "newborn",
+  "start": 2.81,
+  "end": 3.24
+ },
+ {
+  "word": "has",
+  "start": 3.24,
+  "end": 3.39
+ },
+ {
+  "word": "died",
+  "start": 3.39,
+  "end": 3.67
+ },
+ {
+  "word": "of",
+  "start": 3.67,
+  "end": 3.76
+ },
+ {
+  "word": "measles",
+  "start": 3.76,
+  "end": 4.21
+ },
+ {
+  "word": "caught",
+  "start": 4.21,
+  "end": 4.45
+ },
+ {
+  "word": "before",
+  "start": 4.45,
+  "end": 4.73
+ },
+ {
+  "word": "birth",
+  "start": 4.73,
+  "end": 5.22
+ },
+ {
+  "word": "The",
+  "start": 5.22,
+  "end": 5.3
+ },
+ {
+  "word": "state's",
+  "start": 5.3,
+  "end": 5.53
+ },
+ {
+  "word": "health",
+  "start": 5.53,
+  "end": 5.71
+ },
+ {
+  "word": "department",
+  "start": 5.71,
+  "end": 6.12
+ },
+ {
+  "word": "announced",
+  "start": 6.12,
+  "end": 6.5
+ },
+ {
+  "word": "the",
+  "start": 6.5,
+  "end": 6.56
+ },
+ {
+  "word": "death",
+  "start": 6.56,
+  "end": 6.8
+ },
+ {
+  "word": "on",
+  "start": 6.8,
+  "end": 6.92
+ },
+ {
+  "word": "Tuesday",
+  "start": 6.92,
+  "end": 7.33
+ },
+ {
+  "word": "It",
+  "start": 7.33,
+  "end": 7.5
+ },
+ {
+  "word": "is",
+  "start": 7.5,
+  "end": 7.7
+ },
+ {
+  "word": "the",
+  "start": 7.7,
+  "end": 7.78
+ },
+ {
+  "word": "first",
+  "start": 7.78,
+  "end": 8.17
+ },
+ {
+  "word": "time",
+  "start": 8.17,
+  "end": 8.37
+ },
+ {
+  "word": "in",
+  "start": 8.37,
+  "end": 8.43
+ },
+ {
+  "word": "America",
+  "start": 8.43,
+  "end": 8.87
+ },
+ {
+  "word": "a",
+  "start": 8.87,
+  "end": 8.97
+ },
+ {
+  "word": "baby",
+  "start": 8.97,
+  "end": 9.36
+ },
+ {
+  "word": "born",
+  "start": 9.36,
+  "end": 9.72
+ },
+ {
+  "word": "with",
+  "start": 9.72,
+  "end": 9.85
+ },
+ {
+  "word": "measles",
+  "start": 9.85,
+  "end": 10.29
+ },
+ {
+  "word": "has",
+  "start": 10.29,
+  "end": 10.44
+ },
+ {
+  "word": "died",
+  "start": 10.44,
+  "end": 10.95
+ },
+ {
+  "word": "The",
+  "start": 10.95,
+  "end": 11.08
+ },
+ {
+  "word": "infant",
+  "start": 11.08,
+  "end": 11.36
+ },
+ {
+  "word": "was",
+  "start": 11.36,
+  "end": 11.56
+ },
+ {
+  "word": "from",
+  "start": 11.56,
+  "end": 11.81
+ },
+ {
+  "word": "Grant",
+  "start": 11.81,
+  "end": 12.08
+ },
+ {
+  "word": "County",
+  "start": 12.08,
+  "end": 12.46
+ },
+ {
+  "word": "Officials",
+  "start": 12.6,
+  "end": 12.98
+ },
+ {
+  "word": "shared",
+  "start": 12.98,
+  "end": 13.29
+ },
+ {
+  "word": "no",
+  "start": 13.29,
+  "end": 13.58
+ },
+ {
+  "word": "more",
+  "start": 13.58,
+  "end": 13.75
+ },
+ {
+  "word": "details",
+  "start": 13.75,
+  "end": 14.24
+ },
+ {
+  "word": "to",
+  "start": 14.24,
+  "end": 14.46
+ },
+ {
+  "word": "protect",
+  "start": 14.46,
+  "end": 14.85
+ },
+ {
+  "word": "the",
+  "start": 14.85,
+  "end": 14.91
+ },
+ {
+  "word": "family's",
+  "start": 14.91,
+  "end": 15.31
+ },
+ {
+  "word": "privacy",
+  "start": 15.31,
+  "end": 15.8
+ },
+ {
+  "word": "This",
+  "start": 15.95,
+  "end": 16.09
+ },
+ {
+  "word": "is",
+  "start": 16.09,
+  "end": 16.18
+ },
+ {
+  "word": "the",
+  "start": 16.18,
+  "end": 16.24
+ },
+ {
+  "word": "fourth",
+  "start": 16.24,
+  "end": 16.7
+ },
+ {
+  "word": "measles",
+  "start": 16.7,
+  "end": 17.08
+ },
+ {
+  "word": "death",
+  "start": 17.08,
+  "end": 17.32
+ },
+ {
+  "word": "in",
+  "start": 17.32,
+  "end": 17.41
+ },
+ {
+  "word": "Wisconsin",
+  "start": 17.41,
+  "end": 17.89
+ },
+ {
+  "word": "this",
+  "start": 17.89,
+  "end": 18.04
+ },
+ {
+  "word": "year",
+  "start": 18.04,
+  "end": 18.21
+ },
+ {
+  "word": "and",
+  "start": 18.21,
+  "end": 18.44
+ },
+ {
+  "word": "the",
+  "start": 18.44,
+  "end": 18.5
+ },
+ {
+  "word": "state's",
+  "start": 18.5,
+  "end": 18.75
+ },
+ {
+  "word": "largest",
+  "start": 18.75,
+  "end": 19.34
+ },
+ {
+  "word": "outbreak",
+  "start": 19.34,
+  "end": 19.76
+ },
+ {
+  "word": "in",
+  "start": 19.76,
+  "end": 19.99
+ },
+ {
+  "word": "more",
+  "start": 19.99,
+  "end": 20.19
+ },
+ {
+  "word": "than",
+  "start": 20.19,
+  "end": 20.31
+ },
+ {
+  "word": "thirty",
+  "start": 20.31,
+  "end": 20.64
+ },
+ {
+  "word": "five",
+  "start": 20.64,
+  "end": 20.9
+ },
+ {
+  "word": "years",
+  "start": 20.9,
+  "end": 21.27
+ },
+ {
+  "word": "Since",
+  "start": 21.43,
+  "end": 21.61
+ },
+ {
+  "word": "August",
+  "start": 21.61,
+  "end": 22.08
+ },
+ {
+  "word": "one",
+  "start": 22.08,
+  "end": 22.46
+ },
+ {
+  "word": "thousand",
+  "start": 22.46,
+  "end": 22.85
+ },
+ {
+  "word": "one",
+  "start": 22.85,
+  "end": 23.08
+ },
+ {
+  "word": "hundred",
+  "start": 23.08,
+  "end": 23.31
+ },
+ {
+  "word": "forty",
+  "start": 23.31,
+  "end": 23.67
+ },
+ {
+  "word": "one",
+  "start": 23.67,
+  "end": 23.89
+ },
+ {
+  "word": "cases",
+  "start": 23.89,
+  "end": 24.3
+ },
+ {
+  "word": "have",
+  "start": 24.3,
+  "end": 24.39
+ },
+ {
+  "word": "been",
+  "start": 24.39,
+  "end": 24.53
+ },
+ {
+  "word": "confirmed",
+  "start": 24.53,
+  "end": 24.97
+ },
+ {
+  "word": "across",
+  "start": 24.97,
+  "end": 25.29
+ },
+ {
+  "word": "twenty",
+  "start": 25.29,
+  "end": 25.81
+ },
+ {
+  "word": "eight",
+  "start": 25.81,
+  "end": 25.99
+ },
+ {
+  "word": "counties",
+  "start": 25.99,
+  "end": 26.59
+ },
+ {
+  "word": "Twenty",
+  "start": 26.59,
+  "end": 26.88
+ },
+ {
+  "word": "six",
+  "start": 26.88,
+  "end": 27.18
+ },
+ {
+  "word": "people",
+  "start": 27.18,
+  "end": 27.49
+ },
+ {
+  "word": "have",
+  "start": 27.49,
+  "end": 27.58
+ },
+ {
+  "word": "been",
+  "start": 27.58,
+  "end": 27.69
+ },
+ {
+  "word": "hospitalized",
+  "start": 27.69,
+  "end": 28.48
+ },
+ {
+  "word": "Almost",
+  "start": 28.48,
+  "end": 28.9
+ },
+ {
+  "word": "every",
+  "start": 28.9,
+  "end": 29.25
+ },
+ {
+  "word": "case",
+  "start": 29.25,
+  "end": 29.56
+ },
+ {
+  "word": "has",
+  "start": 29.56,
+  "end": 29.7
+ },
+ {
+  "word": "been",
+  "start": 29.7,
+  "end": 29.87
+ },
+ {
+  "word": "in",
+  "start": 29.87,
+  "end": 30.0
+ },
+ {
+  "word": "people",
+  "start": 30.0,
+  "end": 30.29
+ },
+ {
+  "word": "who",
+  "start": 30.29,
+  "end": 30.35
+ },
+ {
+  "word": "were",
+  "start": 30.35,
+  "end": 30.47
+ },
+ {
+  "word": "not",
+  "start": 30.47,
+  "end": 30.87
+ },
+ {
+  "word": "vaccinated",
+  "start": 30.87,
+  "end": 31.63
+ },
+ {
+  "word": "Health",
+  "start": 31.63,
+  "end": 31.79
+ },
+ {
+  "word": "officials",
+  "start": 31.79,
+  "end": 32.13
+ },
+ {
+  "word": "say",
+  "start": 32.13,
+  "end": 32.36
+ },
+ {
+  "word": "vaccination",
+  "start": 32.36,
+  "end": 33.03
+ },
+ {
+  "word": "is",
+  "start": 33.03,
+  "end": 33.23
+ },
+ {
+  "word": "the",
+  "start": 33.23,
+  "end": 33.51
+ },
+ {
+  "word": "protection",
+  "start": 33.51,
+  "end": 34.05
+ },
+ {
+  "word": "A",
+  "start": 34.19,
+  "end": 34.24
+ },
+ {
+  "word": "life",
+  "start": 34.24,
+  "end": 34.52
+ },
+ {
+  "word": "that",
+  "start": 34.52,
+  "end": 34.62
+ },
+ {
+  "word": "had",
+  "start": 34.62,
+  "end": 34.76
+ },
+ {
+  "word": "barely",
+  "start": 34.76,
+  "end": 35.21
+ },
+ {
+  "word": "begun",
+  "start": 35.21,
+  "end": 35.63
+ },
+ {
+  "word": "How",
+  "start": 35.83,
+  "end": 35.92
+ },
+ {
+  "word": "many",
+  "start": 35.92,
+  "end": 36.08
+ },
+ {
+  "word": "more",
+  "start": 36.08,
+  "end": 36.37
+ },
+ {
+  "word": "warnings",
+  "start": 36.37,
+  "end": 36.87
+ },
+ {
+  "word": "will",
+  "start": 36.87,
+  "end": 36.98
+ },
+ {
+  "word": "it",
+  "start": 36.98,
+  "end": 37.05
+ },
+ {
+  "word": "take",
+  "start": 37.05,
+  "end": 37.43
+ },
+ {
+  "word": "The",
+  "start": 37.58,
+  "end": 37.65
+ },
+ {
+  "word": "Daily",
+  "start": 37.65,
+  "end": 37.93
+ },
+ {
+  "word": "Toon",
+  "start": 37.93,
+  "end": 38.2
+ },
+ {
+  "word": "News",
+  "start": 38.2,
+  "end": 38.64
+ }
+]
