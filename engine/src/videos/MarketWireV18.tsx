@@ -299,9 +299,11 @@ export const MarketWireV18: React.FC = () => {
       <Scene start={CUTS[4]} end={CUTS[5]} bg="#0a1120" trans="ghost">{(c) => <S5 {...c} />}</Scene>
       <Scene start={CUTS[5]} end={CUTS[6]} bg="#131c2e" trans="whip">{(c) => <S6 {...c} />}</Scene>
       <Grade t={t} shaft={false} tint={t < 8.16 ? "rgba(255,80,60,.07)" : t < 25.67 ? "rgba(120,190,255,.06)" : t < 38.59 ? "rgba(255,80,60,.07)" : t < 50.28 ? "rgba(255,200,110,.06)" : t < 55.69 ? "rgba(120,190,255,.06)" : "rgba(255,200,110,.06)"} />
-      {/* S1 chip: data basis */}
+      {/* S1 chip: data basis — placed BELOW the hook board (board bottom ≈ y 427
+          in 720x1280 space; chip at top 460 clears it even at back-ease overshoot).
+          Was top:260, which overlapped the "-3%" line during t 1.0–2.3. */}
       {t > 0.4 && t < 2.3 ? (
-        <div style={{ position: "absolute", left: 0, right: 0, top: 260, textAlign: "center" }}>
+        <div style={{ position: "absolute", left: 0, right: 0, top: 460, textAlign: "center" }}>
           <span style={{ display: "inline-block", background: "rgba(10,16,30,.88)", color: "#ffd36a", fontFamily: "Inter, Arial", fontWeight: 900, fontSize: 38, padding: "16px 30px", borderRadius: 18 }}>
             2 DEC 2026 · BARRON'S
           </span>

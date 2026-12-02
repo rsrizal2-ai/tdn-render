@@ -32,3 +32,9 @@ Production only — the 10:00 session releases. NFA final-frame check mandatory.
 ## Final render (run 46934994585, triggered 3 Dec 2026 ~01:54 WITA)
 - Stills QA round 1: PASS (run 46934586063). Note: stills frames 840/1590 landed just before their boards appeared (timing misses); verify "CHIPS DIVERTED TO CHINA" and "WHAT ELSE DID HE FORGET?" boards from final MP4 grabs.
 - Pending.
+
+## Final MP4 check — render 1 (run 46934994585, completed/success)
+- Specs: 1080x1920, 30 fps, H.264, 58.27 s, 14.16 MB; loudnorm -15.77 LUFS / -4.39 dBTP.
+- Frame grabs verified: "CHIPS DIVERTED TO CHINA" board (30 s) ✓, "WHAT ELSE DID HE FORGET?" board (53.5 s) ✓, NFA final frame big + NOT covered by the bull ✓.
+- DEFECT found in hook: the "2 DEC 2026 · BARRON'S" overlay chip (top:260, t 0.4–2.3) overlaps the hook board's "-3%" line during t 1.0–2.3. Stills frame 90 (t=3.0 s) missed it because the chip is gone by then.
+- FIX: moved the chip to top:460 (below the board; board bottom ≈427 even at back-ease overshoot). Re-running stills round 2 (frame 60 = t 2.0 s, the exact overlap moment) to verify, then re-rendering.
