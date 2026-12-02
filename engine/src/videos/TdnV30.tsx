@@ -259,7 +259,7 @@ const S6 = ({ t, f }: Ctx) => {
     <Floor kind="tile" a="#16233a" b="#121c30" unit={2.6} w={60} d={52} />
     <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#1d2c49" line={0} />
     <Lectern p={[-4.2, 0, -5.4]} h={2.2} color="#2a1846" label="IRAN" />
-    <Person p={[-6.6, 0, -4.8]} h={3.85} look={official} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.7, armR: [0.8, 0.5], lookX: 0.5 }} />
+    <Person p={[-5.2, 0, -4.8]} h={3.85} look={official} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.7, armR: [0.8, 0.5], lookX: 0.5 }} />
     {/* a small sea drone on a stand, US side */}
     <Box p={[4.6, 1.2, -4.6]} s={[2.6, 0.5, 1.6]} color="#3a2c1c" line={2} />
     <CanvasPlane p={[4.6, 3.0, -4.4]} s={[3.6, 2.6]} px={[256, 192]} draw={(c, W, H) => {
