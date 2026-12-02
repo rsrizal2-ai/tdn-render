@@ -1,0 +1,952 @@
+[
+ {
+  "word": "Two",
+  "start": 0.0,
+  "end": 0.29
+ },
+ {
+  "word": "point",
+  "start": 0.29,
+  "end": 0.58
+ },
+ {
+  "word": "six",
+  "start": 0.58,
+  "end": 0.87
+ },
+ {
+  "word": "million",
+  "start": 0.87,
+  "end": 1.47
+ },
+ {
+  "word": "electric",
+  "start": 1.47,
+  "end": 1.92
+ },
+ {
+  "word": "cars",
+  "start": 1.92,
+  "end": 2.3
+ },
+ {
+  "word": "Two",
+  "start": 2.3,
+  "end": 2.59
+ },
+ {
+  "word": "point",
+  "start": 2.59,
+  "end": 2.8
+ },
+ {
+  "word": "five",
+  "start": 2.8,
+  "end": 3.19
+ },
+ {
+  "word": "million",
+  "start": 3.19,
+  "end": 3.59
+ },
+ {
+  "word": "petrol",
+  "start": 3.59,
+  "end": 3.95
+ },
+ {
+  "word": "cars",
+  "start": 3.95,
+  "end": 4.34
+ },
+ {
+  "word": "For",
+  "start": 4.49,
+  "end": 4.56
+ },
+ {
+  "word": "the",
+  "start": 4.56,
+  "end": 4.63
+ },
+ {
+  "word": "first",
+  "start": 4.63,
+  "end": 4.98
+ },
+ {
+  "word": "time",
+  "start": 4.98,
+  "end": 5.19
+ },
+ {
+  "word": "ever",
+  "start": 5.19,
+  "end": 5.66
+ },
+ {
+  "word": "over",
+  "start": 5.66,
+  "end": 5.9
+ },
+ {
+  "word": "a",
+  "start": 5.9,
+  "end": 5.93
+ },
+ {
+  "word": "full",
+  "start": 5.93,
+  "end": 6.34
+ },
+ {
+  "word": "year",
+  "start": 6.34,
+  "end": 6.67
+ },
+ {
+  "word": "Europe",
+  "start": 6.78,
+  "end": 7.09
+ },
+ {
+  "word": "bought",
+  "start": 7.09,
+  "end": 7.36
+ },
+ {
+  "word": "more",
+  "start": 7.36,
+  "end": 7.78
+ },
+ {
+  "word": "electrics",
+  "start": 7.78,
+  "end": 8.31
+ },
+ {
+  "word": "than",
+  "start": 8.31,
+  "end": 8.45
+ },
+ {
+  "word": "petrol",
+  "start": 8.45,
+  "end": 8.88
+ },
+ {
+  "word": "The",
+  "start": 8.88,
+  "end": 9.06
+ },
+ {
+  "word": "numbers",
+  "start": 9.06,
+  "end": 9.38
+ },
+ {
+  "word": "come",
+  "start": 9.38,
+  "end": 9.59
+ },
+ {
+  "word": "from",
+  "start": 9.59,
+  "end": 9.87
+ },
+ {
+  "word": "Ember",
+  "start": 9.87,
+  "end": 10.41
+ },
+ {
+  "word": "published",
+  "start": 10.41,
+  "end": 10.89
+ },
+ {
+  "word": "on",
+  "start": 10.89,
+  "end": 11.13
+ },
+ {
+  "word": "December",
+  "start": 11.13,
+  "end": 11.49
+ },
+ {
+  "word": "second",
+  "start": 11.49,
+  "end": 12.11
+ },
+ {
+  "word": "In",
+  "start": 12.11,
+  "end": 12.2
+ },
+ {
+  "word": "the",
+  "start": 12.2,
+  "end": 12.27
+ },
+ {
+  "word": "twelve",
+  "start": 12.27,
+  "end": 12.67
+ },
+ {
+  "word": "months",
+  "start": 12.67,
+  "end": 12.93
+ },
+ {
+  "word": "to",
+  "start": 12.93,
+  "end": 13.05
+ },
+ {
+  "word": "October",
+  "start": 13.05,
+  "end": 13.73
+ },
+ {
+  "word": "battery",
+  "start": 13.73,
+  "end": 14.15
+ },
+ {
+  "word": "electrics",
+  "start": 14.15,
+  "end": 14.67
+ },
+ {
+  "word": "took",
+  "start": 14.67,
+  "end": 14.9
+ },
+ {
+  "word": "twenty-three",
+  "start": 14.9,
+  "end": 15.84
+ },
+ {
+  "word": "percent",
+  "start": 15.84,
+  "end": 16.33
+ },
+ {
+  "word": "of",
+  "start": 16.33,
+  "end": 16.42
+ },
+ {
+  "word": "new",
+  "start": 16.42,
+  "end": 16.6
+ },
+ {
+  "word": "car",
+  "start": 16.6,
+  "end": 16.83
+ },
+ {
+  "word": "sales",
+  "start": 16.83,
+  "end": 17.2
+ },
+ {
+  "word": "Petrol",
+  "start": 17.2,
+  "end": 17.69
+ },
+ {
+  "word": "took",
+  "start": 17.69,
+  "end": 17.94
+ },
+ {
+  "word": "twenty-two",
+  "start": 17.94,
+  "end": 18.63
+ },
+ {
+  "word": "The",
+  "start": 18.76,
+  "end": 19.08
+ },
+ {
+  "word": "industry",
+  "start": 19.08,
+  "end": 19.41
+ },
+ {
+  "word": "group",
+  "start": 19.41,
+  "end": 19.8
+ },
+ {
+  "word": "A",
+  "start": 19.8,
+  "end": 19.96
+ },
+ {
+  "word": "C",
+  "start": 19.96,
+  "end": 20.36
+ },
+ {
+  "word": "E",
+  "start": 20.36,
+  "end": 20.43
+ },
+ {
+  "word": "A",
+  "start": 20.43,
+  "end": 20.81
+ },
+ {
+  "word": "tells",
+  "start": 20.81,
+  "end": 21.03
+ },
+ {
+  "word": "the",
+  "start": 21.03,
+  "end": 21.11
+ },
+ {
+  "word": "same",
+  "start": 21.11,
+  "end": 21.46
+ },
+ {
+  "word": "story",
+  "start": 21.46,
+  "end": 21.9
+ },
+ {
+  "word": "Over",
+  "start": 21.9,
+  "end": 22.13
+ },
+ {
+  "word": "the",
+  "start": 22.13,
+  "end": 22.2
+ },
+ {
+  "word": "first",
+  "start": 22.2,
+  "end": 22.58
+ },
+ {
+  "word": "ten",
+  "start": 22.58,
+  "end": 22.92
+ },
+ {
+  "word": "months",
+  "start": 22.92,
+  "end": 23.19
+ },
+ {
+  "word": "of",
+  "start": 23.19,
+  "end": 23.27
+ },
+ {
+  "word": "the",
+  "start": 23.27,
+  "end": 23.36
+ },
+ {
+  "word": "year",
+  "start": 23.36,
+  "end": 23.77
+ },
+ {
+  "word": "electrics",
+  "start": 23.77,
+  "end": 24.25
+ },
+ {
+  "word": "beat",
+  "start": 24.25,
+  "end": 24.6
+ },
+ {
+  "word": "petrol",
+  "start": 24.6,
+  "end": 25.01
+ },
+ {
+  "word": "by",
+  "start": 25.01,
+  "end": 25.21
+ },
+ {
+  "word": "nearly",
+  "start": 25.37,
+  "end": 25.7
+ },
+ {
+  "word": "two",
+  "start": 25.7,
+  "end": 26.11
+ },
+ {
+  "word": "hundred",
+  "start": 26.11,
+  "end": 26.4
+ },
+ {
+  "word": "and",
+  "start": 26.4,
+  "end": 26.49
+ },
+ {
+  "word": "fifty",
+  "start": 26.49,
+  "end": 26.89
+ },
+ {
+  "word": "thousand",
+  "start": 26.89,
+  "end": 27.44
+ },
+ {
+  "word": "cars",
+  "start": 27.44,
+  "end": 27.91
+ },
+ {
+  "word": "Hybrids",
+  "start": 28.08,
+  "end": 28.52
+ },
+ {
+  "word": "still",
+  "start": 28.52,
+  "end": 28.89
+ },
+ {
+  "word": "lead",
+  "start": 28.89,
+  "end": 29.12
+ },
+ {
+  "word": "the",
+  "start": 29.12,
+  "end": 29.18
+ },
+ {
+  "word": "market",
+  "start": 29.18,
+  "end": 29.49
+ },
+ {
+  "word": "overall",
+  "start": 29.49,
+  "end": 30.11
+ },
+ {
+  "word": "at",
+  "start": 30.11,
+  "end": 30.32
+ },
+ {
+  "word": "thirty-six",
+  "start": 30.32,
+  "end": 30.84
+ },
+ {
+  "word": "percent",
+  "start": 30.84,
+  "end": 31.35
+ },
+ {
+  "word": "But",
+  "start": 31.35,
+  "end": 31.67
+ },
+ {
+  "word": "hybrids",
+  "start": 31.67,
+  "end": 32.09
+ },
+ {
+  "word": "burn",
+  "start": 32.09,
+  "end": 32.41
+ },
+ {
+  "word": "petrol",
+  "start": 32.41,
+  "end": 32.78
+ },
+ {
+  "word": "too",
+  "start": 32.78,
+  "end": 33.15
+ },
+ {
+  "word": "Electrics",
+  "start": 33.26,
+  "end": 33.74
+ },
+ {
+  "word": "led",
+  "start": 33.74,
+  "end": 34.1
+ },
+ {
+  "word": "every",
+  "start": 34.1,
+  "end": 34.49
+ },
+ {
+  "word": "month",
+  "start": 34.49,
+  "end": 34.8
+ },
+ {
+  "word": "from",
+  "start": 34.8,
+  "end": 34.97
+ },
+ {
+  "word": "June",
+  "start": 34.97,
+  "end": 35.36
+ },
+ {
+  "word": "to",
+  "start": 35.36,
+  "end": 35.5
+ },
+ {
+  "word": "October",
+  "start": 35.5,
+  "end": 36.02
+ },
+ {
+  "word": "And",
+  "start": 36.02,
+  "end": 36.25
+ },
+ {
+  "word": "from",
+  "start": 36.25,
+  "end": 36.37
+ },
+ {
+  "word": "August",
+  "start": 36.37,
+  "end": 37.03
+ },
+ {
+  "word": "they",
+  "start": 37.03,
+  "end": 37.31
+ },
+ {
+  "word": "outsold",
+  "start": 37.31,
+  "end": 37.89
+ },
+ {
+  "word": "petrol",
+  "start": 37.89,
+  "end": 38.36
+ },
+ {
+  "word": "and",
+  "start": 38.36,
+  "end": 38.73
+ },
+ {
+  "word": "diesel",
+  "start": 38.73,
+  "end": 39.08
+ },
+ {
+  "word": "combined",
+  "start": 39.08,
+  "end": 39.98
+ },
+ {
+  "word": "October",
+  "start": 39.98,
+  "end": 40.44
+ },
+ {
+  "word": "alone",
+  "start": 40.44,
+  "end": 40.82
+ },
+ {
+  "word": "was",
+  "start": 40.82,
+  "end": 41.08
+ },
+ {
+  "word": "almost",
+  "start": 41.08,
+  "end": 41.4
+ },
+ {
+  "word": "thirty",
+  "start": 41.4,
+  "end": 41.84
+ },
+ {
+  "word": "percent",
+  "start": 41.84,
+  "end": 42.24
+ },
+ {
+  "word": "electric",
+  "start": 42.24,
+  "end": 42.91
+ },
+ {
+  "word": "September",
+  "start": 42.91,
+  "end": 43.35
+ },
+ {
+  "word": "set",
+  "start": 43.35,
+  "end": 43.54
+ },
+ {
+  "word": "the",
+  "start": 43.54,
+  "end": 43.61
+ },
+ {
+  "word": "record",
+  "start": 43.61,
+  "end": 44.13
+ },
+ {
+  "word": "twenty-nine",
+  "start": 44.13,
+  "end": 44.76
+ },
+ {
+  "word": "point",
+  "start": 44.76,
+  "end": 44.98
+ },
+ {
+  "word": "seven",
+  "start": 44.98,
+  "end": 45.46
+ },
+ {
+  "word": "percent",
+  "start": 45.46,
+  "end": 46.1
+ },
+ {
+  "word": "Germany",
+  "start": 46.1,
+  "end": 46.53
+ },
+ {
+  "word": "and",
+  "start": 46.53,
+  "end": 46.66
+ },
+ {
+  "word": "France",
+  "start": 46.66,
+  "end": 47.09
+ },
+ {
+  "word": "drove",
+  "start": 47.09,
+  "end": 47.33
+ },
+ {
+  "word": "most",
+  "start": 47.33,
+  "end": 47.77
+ },
+ {
+  "word": "of",
+  "start": 47.77,
+  "end": 47.86
+ },
+ {
+  "word": "the",
+  "start": 47.86,
+  "end": 47.93
+ },
+ {
+  "word": "growth",
+  "start": 47.93,
+  "end": 48.44
+ },
+ {
+  "word": "In",
+  "start": 48.44,
+  "end": 48.55
+ },
+ {
+  "word": "twelve",
+  "start": 48.55,
+  "end": 49.09
+ },
+ {
+  "word": "of",
+  "start": 49.09,
+  "end": 49.19
+ },
+ {
+  "word": "the",
+  "start": 49.19,
+  "end": 49.26
+ },
+ {
+  "word": "twenty-seven",
+  "start": 49.26,
+  "end": 49.93
+ },
+ {
+  "word": "countries",
+  "start": 49.93,
+  "end": 50.48
+ },
+ {
+  "word": "electrics",
+  "start": 50.48,
+  "end": 50.91
+ },
+ {
+  "word": "already",
+  "start": 50.91,
+  "end": 51.44
+ },
+ {
+  "word": "beat",
+  "start": 51.44,
+  "end": 51.69
+ },
+ {
+  "word": "petrol",
+  "start": 51.69,
+  "end": 52.13
+ },
+ {
+  "word": "In",
+  "start": 52.24,
+  "end": 52.37
+ },
+ {
+  "word": "Denmark",
+  "start": 52.37,
+  "end": 52.99
+ },
+ {
+  "word": "eight",
+  "start": 52.99,
+  "end": 53.21
+ },
+ {
+  "word": "in",
+  "start": 53.21,
+  "end": 53.38
+ },
+ {
+  "word": "ten",
+  "start": 53.38,
+  "end": 53.77
+ },
+ {
+  "word": "new",
+  "start": 53.77,
+  "end": 54.02
+ },
+ {
+  "word": "cars",
+  "start": 54.02,
+  "end": 54.38
+ },
+ {
+  "word": "are",
+  "start": 54.38,
+  "end": 54.48
+ },
+ {
+  "word": "electric",
+  "start": 54.48,
+  "end": 55.08
+ },
+ {
+  "word": "But",
+  "start": 55.08,
+  "end": 55.37
+ },
+ {
+  "word": "here",
+  "start": 55.37,
+  "end": 55.68
+ },
+ {
+  "word": "is",
+  "start": 55.68,
+  "end": 55.77
+ },
+ {
+  "word": "the",
+  "start": 55.77,
+  "end": 55.87
+ },
+ {
+  "word": "twist",
+  "start": 55.87,
+  "end": 56.54
+ },
+ {
+  "word": "Electrics",
+  "start": 56.54,
+  "end": 57.02
+ },
+ {
+  "word": "are",
+  "start": 57.02,
+  "end": 57.08
+ },
+ {
+  "word": "still",
+  "start": 57.08,
+  "end": 57.4
+ },
+ {
+  "word": "less",
+  "start": 57.4,
+  "end": 57.85
+ },
+ {
+  "word": "than",
+  "start": 57.85,
+  "end": 58.02
+ },
+ {
+  "word": "three",
+  "start": 58.02,
+  "end": 58.49
+ },
+ {
+  "word": "percent",
+  "start": 58.49,
+  "end": 58.96
+ },
+ {
+  "word": "of",
+  "start": 58.96,
+  "end": 59.07
+ },
+ {
+  "word": "all",
+  "start": 59.19,
+  "end": 59.54
+ },
+ {
+  "word": "the",
+  "start": 59.54,
+  "end": 59.62
+ },
+ {
+  "word": "cars",
+  "start": 59.62,
+  "end": 60.01
+ },
+ {
+  "word": "on",
+  "start": 60.01,
+  "end": 60.11
+ },
+ {
+  "word": "European",
+  "start": 60.11,
+  "end": 60.6
+ },
+ {
+  "word": "roads",
+  "start": 60.6,
+  "end": 61.01
+ },
+ {
+  "word": "The",
+  "start": 61.16,
+  "end": 61.24
+ },
+ {
+  "word": "showrooms",
+  "start": 61.24,
+  "end": 61.89
+ },
+ {
+  "word": "have",
+  "start": 61.89,
+  "end": 61.99
+ },
+ {
+  "word": "flipped",
+  "start": 61.99,
+  "end": 62.5
+ },
+ {
+  "word": "The",
+  "start": 62.5,
+  "end": 62.7
+ },
+ {
+  "word": "streets",
+  "start": 62.7,
+  "end": 63.21
+ },
+ {
+  "word": "have",
+  "start": 63.21,
+  "end": 63.35
+ },
+ {
+  "word": "not",
+  "start": 63.35,
+  "end": 63.96
+ },
+ {
+  "word": "not",
+  "start": 63.96,
+  "end": 64.12
+ },
+ {
+  "word": "yet",
+  "start": 64.12,
+  "end": 64.71
+ },
+ {
+  "word": "The",
+  "start": 64.71,
+  "end": 64.8
+ },
+ {
+  "word": "Daily",
+  "start": 64.8,
+  "end": 65.22
+ },
+ {
+  "word": "Toon",
+  "start": 65.22,
+  "end": 65.67
+ },
+ {
+  "word": "News",
+  "start": 65.67,
+  "end": 66.25
+ }
+]
