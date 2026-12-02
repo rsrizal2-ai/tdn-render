@@ -44,5 +44,7 @@ S5 Xi's promise / S6 no treaty + brand
 - Stills frames: [30, 200, 450, 650, 850, 1050, 1250, 1350].
 
 ## QA / render (fill in)
-- Stills QA: run <id> — <rounds/notes>
+- Stills QA: round 1 run 46934803709 — no code defects; all boards readable.
+  Round 2 run 46935110856 — closing brand sign replaced with full Board; frame 1350
+  verified: "THE DAILY TOON NEWS" big and readable. STILLS QA PASSED (2 rounds).
 - Final render: run <id> — <result>
