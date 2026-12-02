@@ -126,10 +126,10 @@ const S2 = ({ t, f }: Ctx) => {
     {/* the House chamber: a vote tally board, green for yes, red for no */}
     <CanvasPlane p={[0, 8.6, -9.8]} s={[10.0, 3.0]} px={[1024, 307]} frame="#2fd46a" draw={(c, W, H) => {
       c.fillStyle = "#101828"; c.fillRect(0, 0, W, H);
-      c.fillStyle = "#2fd46a"; c.fillRect(40, 60, 760, 90);
+      c.fillStyle = "#2fd46a"; c.fillRect(40, 60, 580, 90);
       c.fillStyle = "#e5233a"; c.fillRect(40, 180, 60, 90);
       c.fillStyle = "#f5f7fa"; c.font = "900 64px Inter, Arial"; c.textAlign = "left"; c.textBaseline = "middle";
-      c.fillText("YES 419", 840, 105); c.fillText("NO 4", 150, 225);
+      c.fillText("YES 419", 660, 105); c.fillText("NO 4", 150, 225);
     }} />
     <Box p={[0, 0.6, -6.0]} s={[10.0, 1.2, 3.0]} color="#2c2c38" line={2} />
     <Person p={[-3.4, 1.2, -5.6]} h={3.85} look={rep1} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.85, armR: [0.9, 0.4], lookX: 0.5 }} />
