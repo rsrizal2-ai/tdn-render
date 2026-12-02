@@ -1,0 +1,28 @@
+{
+ "composition": "FbV19",
+ "durationInFrames": 1224,
+ "fps": 30,
+ "height": 1280,
+ "job": "fb-v19",
+ "output": "fb-19-anzali-ship-sinks.mp4",
+ "render": {
+  "concurrency": 3,
+  "gl": "swangle",
+  "scale": 1.5
+ },
+ "stills": {
+  "frames": [
+   15,
+   81,
+   210,
+   435,
+   705,
+   855,
+   930,
+   1200
+  ],
+  "scale": 0.4
+ },
+ "video": "FB REEL #19 — Fifteen Missing in the Dark (Anzali cargo ship sinks, 2 Dec 2026)",
+ "width": 720
+}

@@ -35,5 +35,7 @@ Title: "Shut Down Before Anything Happened"
 Kit: ~/workspace/the-daily-toon-news/fb-18-video/
 Production only — the FB 17:00 session releases (parent).
 
-Stills QA: (runs logged below)
+Stills QA: passed after 2 rounds (runs 46933142529, 46933379225; round 2 fixed
+S1 tape behind figures, S3 desk/shelf + phone screen in frame, S5 stamp in
+front of phone — all verified on round-2 stills).
 Final render: (run id logged below)

@@ -1,0 +1,612 @@
+[
+ {
+  "word": "Fifteen",
+  "start": 0.0,
+  "end": 0.44
+ },
+ {
+  "word": "sailors",
+  "start": 0.44,
+  "end": 1.1
+ },
+ {
+  "word": "missing",
+  "start": 1.1,
+  "end": 1.51
+ },
+ {
+  "word": "in",
+  "start": 1.51,
+  "end": 1.59
+ },
+ {
+  "word": "the",
+  "start": 1.59,
+  "end": 1.65
+ },
+ {
+  "word": "dark",
+  "start": 1.65,
+  "end": 2.16
+ },
+ {
+  "word": "A",
+  "start": 2.16,
+  "end": 2.24
+ },
+ {
+  "word": "cargo",
+  "start": 2.24,
+  "end": 2.63
+ },
+ {
+  "word": "ship",
+  "start": 2.63,
+  "end": 3.02
+ },
+ {
+  "word": "gone",
+  "start": 3.02,
+  "end": 3.42
+ },
+ {
+  "word": "in",
+  "start": 3.42,
+  "end": 3.7
+ },
+ {
+  "word": "minutes",
+  "start": 3.7,
+  "end": 4.22
+ },
+ {
+  "word": "At",
+  "start": 4.38,
+  "end": 4.49
+ },
+ {
+  "word": "half",
+  "start": 4.49,
+  "end": 4.69
+ },
+ {
+  "word": "past",
+  "start": 4.69,
+  "end": 4.99
+ },
+ {
+  "word": "two",
+  "start": 4.99,
+  "end": 5.17
+ },
+ {
+  "word": "in",
+  "start": 5.17,
+  "end": 5.23
+ },
+ {
+  "word": "the",
+  "start": 5.23,
+  "end": 5.29
+ },
+ {
+  "word": "morning",
+  "start": 5.29,
+  "end": 5.64
+ },
+ {
+  "word": "the",
+  "start": 5.64,
+  "end": 5.98
+ },
+ {
+  "word": "Darya-ye",
+  "start": 5.98,
+  "end": 6.7
+ },
+ {
+  "word": "Morvarid",
+  "start": 6.7,
+  "end": 7.32
+ },
+ {
+  "word": "capsized",
+  "start": 7.32,
+  "end": 8.05
+ },
+ {
+  "word": "at",
+  "start": 8.05,
+  "end": 8.17
+ },
+ {
+  "word": "anchor",
+  "start": 8.17,
+  "end": 8.53
+ },
+ {
+  "word": "off",
+  "start": 8.53,
+  "end": 8.65
+ },
+ {
+  "word": "the",
+  "start": 8.65,
+  "end": 8.86
+ },
+ {
+  "word": "Iranian",
+  "start": 8.86,
+  "end": 9.34
+ },
+ {
+  "word": "port",
+  "start": 9.34,
+  "end": 9.62
+ },
+ {
+  "word": "of",
+  "start": 9.62,
+  "end": 9.7
+ },
+ {
+  "word": "Anzali",
+  "start": 9.7,
+  "end": 10.38
+ },
+ {
+  "word": "on",
+  "start": 10.38,
+  "end": 10.55
+ },
+ {
+  "word": "the",
+  "start": 10.55,
+  "end": 10.68
+ },
+ {
+  "word": "Caspian",
+  "start": 10.68,
+  "end": 11.14
+ },
+ {
+  "word": "Sea",
+  "start": 11.14,
+  "end": 11.46
+ },
+ {
+  "word": "The",
+  "start": 11.64,
+  "end": 11.72
+ },
+ {
+  "word": "ship",
+  "start": 11.72,
+  "end": 11.95
+ },
+ {
+  "word": "was",
+  "start": 11.95,
+  "end": 12.06
+ },
+ {
+  "word": "carrying",
+  "start": 12.06,
+  "end": 12.43
+ },
+ {
+  "word": "two",
+  "start": 12.43,
+  "end": 12.71
+ },
+ {
+  "word": "thousand",
+  "start": 12.71,
+  "end": 13.29
+ },
+ {
+  "word": "eight",
+  "start": 13.29,
+  "end": 13.5
+ },
+ {
+  "word": "hundred",
+  "start": 13.5,
+  "end": 13.93
+ },
+ {
+  "word": "tonnes",
+  "start": 13.93,
+  "end": 14.32
+ },
+ {
+  "word": "of",
+  "start": 14.32,
+  "end": 14.42
+ },
+ {
+  "word": "corn",
+  "start": 14.42,
+  "end": 14.85
+ },
+ {
+  "word": "from",
+  "start": 14.85,
+  "end": 15.02
+ },
+ {
+  "word": "Russia",
+  "start": 15.02,
+  "end": 15.56
+ },
+ {
+  "word": "A",
+  "start": 15.56,
+  "end": 15.63
+ },
+ {
+  "word": "storm",
+  "start": 15.63,
+  "end": 16.11
+ },
+ {
+  "word": "was",
+  "start": 16.11,
+  "end": 16.24
+ },
+ {
+  "word": "raging",
+  "start": 16.24,
+  "end": 16.81
+ },
+ {
+  "word": "And",
+  "start": 16.81,
+  "end": 17.16
+ },
+ {
+  "word": "something",
+  "start": 17.16,
+  "end": 17.67
+ },
+ {
+  "word": "on",
+  "start": 17.67,
+  "end": 17.82
+ },
+ {
+  "word": "board",
+  "start": 17.82,
+  "end": 18.06
+ },
+ {
+  "word": "went",
+  "start": 18.06,
+  "end": 18.25
+ },
+ {
+  "word": "wrong",
+  "start": 18.25,
+  "end": 18.59
+ },
+ {
+  "word": "At",
+  "start": 18.81,
+  "end": 18.89
+ },
+ {
+  "word": "first",
+  "start": 18.89,
+  "end": 19.5
+ },
+ {
+  "word": "fifteen",
+  "start": 19.5,
+  "end": 20.05
+ },
+ {
+  "word": "crew",
+  "start": 20.05,
+  "end": 20.33
+ },
+ {
+  "word": "were",
+  "start": 20.33,
+  "end": 20.52
+ },
+ {
+  "word": "reported",
+  "start": 20.52,
+  "end": 20.92
+ },
+ {
+  "word": "missing",
+  "start": 20.92,
+  "end": 21.33
+ },
+ {
+  "word": "Then",
+  "start": 21.5,
+  "end": 21.86
+ },
+ {
+  "word": "the",
+  "start": 21.86,
+  "end": 22.05
+ },
+ {
+  "word": "picture",
+  "start": 22.05,
+  "end": 22.36
+ },
+ {
+  "word": "changed",
+  "start": 22.36,
+  "end": 22.93
+ },
+ {
+  "word": "Three",
+  "start": 22.93,
+  "end": 23.27
+ },
+ {
+  "word": "sailors",
+  "start": 23.27,
+  "end": 23.73
+ },
+ {
+  "word": "were",
+  "start": 23.73,
+  "end": 23.89
+ },
+ {
+  "word": "pulled",
+  "start": 23.89,
+  "end": 24.18
+ },
+ {
+  "word": "from",
+  "start": 24.18,
+  "end": 24.31
+ },
+ {
+  "word": "the",
+  "start": 24.31,
+  "end": 24.37
+ },
+ {
+  "word": "water",
+  "start": 24.37,
+  "end": 24.67
+ },
+ {
+  "word": "alive",
+  "start": 24.67,
+  "end": 25.24
+ },
+ {
+  "word": "But",
+  "start": 25.24,
+  "end": 25.49
+ },
+ {
+  "word": "ten",
+  "start": 25.49,
+  "end": 25.93
+ },
+ {
+  "word": "are",
+  "start": 25.93,
+  "end": 26.07
+ },
+ {
+  "word": "still",
+  "start": 26.07,
+  "end": 26.52
+ },
+ {
+  "word": "missing",
+  "start": 26.52,
+  "end": 26.95
+ },
+ {
+  "word": "and",
+  "start": 26.95,
+  "end": 27.34
+ },
+ {
+  "word": "so",
+  "start": 27.34,
+  "end": 27.56
+ },
+ {
+  "word": "is",
+  "start": 27.56,
+  "end": 27.65
+ },
+ {
+  "word": "one",
+  "start": 27.65,
+  "end": 27.91
+ },
+ {
+  "word": "rescue",
+  "start": 27.91,
+  "end": 28.37
+ },
+ {
+  "word": "worker",
+  "start": 28.37,
+  "end": 28.72
+ },
+ {
+  "word": "who",
+  "start": 28.72,
+  "end": 28.9
+ },
+ {
+  "word": "went",
+  "start": 28.9,
+  "end": 29.18
+ },
+ {
+  "word": "in",
+  "start": 29.18,
+  "end": 29.27
+ },
+ {
+  "word": "after",
+  "start": 29.27,
+  "end": 29.55
+ },
+ {
+  "word": "them",
+  "start": 29.55,
+  "end": 29.74
+ },
+ {
+  "word": "Officials",
+  "start": 29.94,
+  "end": 30.31
+ },
+ {
+  "word": "say",
+  "start": 30.31,
+  "end": 30.45
+ },
+ {
+  "word": "the",
+  "start": 30.45,
+  "end": 30.54
+ },
+ {
+  "word": "storm",
+  "start": 30.54,
+  "end": 31.1
+ },
+ {
+  "word": "and",
+  "start": 31.1,
+  "end": 31.34
+ },
+ {
+  "word": "technical",
+  "start": 31.34,
+  "end": 31.77
+ },
+ {
+  "word": "problems",
+  "start": 31.77,
+  "end": 32.35
+ },
+ {
+  "word": "are",
+  "start": 32.35,
+  "end": 32.42
+ },
+ {
+  "word": "the",
+  "start": 32.42,
+  "end": 32.58
+ },
+ {
+  "word": "early",
+  "start": 32.68,
+  "end": 33.07
+ },
+ {
+  "word": "explanation",
+  "start": 33.07,
+  "end": 33.77
+ },
+ {
+  "word": "The",
+  "start": 33.94,
+  "end": 34.01
+ },
+ {
+  "word": "search",
+  "start": 34.01,
+  "end": 34.34
+ },
+ {
+  "word": "goes",
+  "start": 34.34,
+  "end": 34.59
+ },
+ {
+  "word": "on",
+  "start": 34.59,
+  "end": 34.92
+ },
+ {
+  "word": "Fifteen",
+  "start": 34.92,
+  "end": 35.53
+ },
+ {
+  "word": "reported",
+  "start": 35.53,
+  "end": 35.89
+ },
+ {
+  "word": "missing",
+  "start": 35.89,
+  "end": 36.31
+ },
+ {
+  "word": "Three",
+  "start": 36.31,
+  "end": 36.82
+ },
+ {
+  "word": "saved",
+  "start": 36.82,
+  "end": 37.28
+ },
+ {
+  "word": "Eleven",
+  "start": 37.41,
+  "end": 37.93
+ },
+ {
+  "word": "still",
+  "start": 37.93,
+  "end": 38.4
+ },
+ {
+  "word": "lost",
+  "start": 38.4,
+  "end": 38.75
+ },
+ {
+  "word": "at",
+  "start": 38.75,
+  "end": 38.84
+ },
+ {
+  "word": "sea",
+  "start": 38.84,
+  "end": 39.33
+ },
+ {
+  "word": "The",
+  "start": 39.33,
+  "end": 39.42
+ },
+ {
+  "word": "Daily",
+  "start": 39.42,
+  "end": 39.86
+ },
+ {
+  "word": "Toon",
+  "start": 39.86,
+  "end": 40.18
+ },
+ {
+  "word": "News",
+  "start": 40.18,
+  "end": 40.71
+ }
+]
