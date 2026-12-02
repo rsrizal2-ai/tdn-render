@@ -39,3 +39,9 @@ Re-render run 46836631007 SUCCESS but its closing frame showed the brand sign
 overlapping the "NOBODY KNOWS" board — the board had no t < 43.42 cutoff, so
 it stayed up under the raised brand sign. Fixed: board now leaves at 43.42
 when the brand arrives. Re-rendered as run (see below).
+
+Final render: run 46845549697 SUCCESS (3rd attempt; 2nd attempt 46836631007
+also succeeded but its closing frame had the brand sign overlapping the
+"NOBODY KNOWS" board — fixed by the 43.42 cutoff) — 1080x1920, 30 fps,
+1342 frames, 44.78 s, 16.1 MB, -15.72 LUFS / -4.47 dBTP, ffprobe-verified;
+hook/mid/closing frames checked, brand sign fully visible, no stacking.
