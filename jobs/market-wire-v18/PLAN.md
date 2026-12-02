@@ -38,3 +38,7 @@ Production only — the 10:00 session releases. NFA final-frame check mandatory.
 - Frame grabs verified: "CHIPS DIVERTED TO CHINA" board (30 s) ✓, "WHAT ELSE DID HE FORGET?" board (53.5 s) ✓, NFA final frame big + NOT covered by the bull ✓.
 - DEFECT found in hook: the "2 DEC 2026 · BARRON'S" overlay chip (top:260, t 0.4–2.3) overlaps the hook board's "-3%" line during t 1.0–2.3. Stills frame 90 (t=3.0 s) missed it because the chip is gone by then.
 - FIX: moved the chip to top:460 (below the board; board bottom ≈427 even at back-ease overshoot). Re-running stills round 2 (frame 60 = t 2.0 s, the exact overlap moment) to verify, then re-rendering.
+
+## Stills QA — round 2 (run 46941707574, completed/success)
+- NOTE: round 2 stills used the old frame list [90,390,840,1260,1590,1710] — frame 60 (t=2.0 s, the chip/board overlap moment) was NOT captured, so the fix is still unverified.
+- Added frame 60 to job.json stills frames; round 3 will capture it.
