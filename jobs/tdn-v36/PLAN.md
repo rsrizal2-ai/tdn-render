@@ -32,3 +32,7 @@ Composition: TdnV36, 720x1280, render scale 1.5, gl swangle, concurrency 3.
 Title: "Three Towns. Three Dead. One Night."
 Kit: ~/workspace/the-daily-toon-news/thirty-sixth-video/
 Production only — the 17:00 session releases (YouTube/TikTok/Instagram).
+
+## Final render (run 46934996930, triggered 3 Dec 2026 ~17:54 WITA)
+- Stills QA round 1: PASS (run 46934588692).
+- Pending.

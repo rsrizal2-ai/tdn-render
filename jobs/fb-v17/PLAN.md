@@ -30,3 +30,6 @@ Production only — the FB 10:00 session releases (parent).
 - PASS: hook (frame 60 caught board→stamp handoff at t=2.0s, timing artifact), S2 March 1 + Shahed drone, S3 6 killed, S4 radar "AIR DEFENCE — NO CONTACT", S6 "103RD EXPEDITIONARY SUSTAINMENT COMMAND", S7 "SIX FAMILIES STILL WAITING".
 - FAIL: S5 quote board "NONE OF THE SENSORS / DETECTED IT" — board at [0, 11.6, -10.6] sat behind the background wall (wall top y=11.6, front z=-10.2), so the wall occluded the bottom half (line 2 "DETECTED IT" invisible).
 - FIX: moved board to [0, 13.4, -11] (same height/z as the other boards, above the wall top). Re-running stills round 2 to verify.
+
+## Stills QA — round 2 (run 46934990619, triggered 3 Dec 2026 ~17:54 WITA, after S5 board fix)
+- Pending check.
