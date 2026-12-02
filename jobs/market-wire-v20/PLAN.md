@@ -42,5 +42,5 @@ Stills QA:
 - Fix commit 6ae9419: chip top 260 → 70; S3 towers #16233a → #22314e.
 - Round 2 — run 46934980307 (frames 15/570/750/1020/1260/1580): f750 towers lighter, windows visible, "$1.25 TRILLION BY 2030" clean; f1020 ADP tiles "+76K / 4K SHORT" + "+80K / MISS" clean (S4 sign hides at 33.0s by design, tiles carry the labels); f1260 "DECEMBER 4" clean; f1580 NFA board clear. BUT f15: chip at top 70 now overlaps the "THE MARKET WIRE" brand sign — fix moved the collision, did not clear it.
 - Fix commit e86d7db: chip top 70 → 180 (clear gap between brand sign bottom ~115px and hook board top ~275px).
-- Round 3 — run 46935293545 (frames 15/570/750/1020/1260/1580): (pending)
-Final render: (pending)
+- Round 3 — run 46935293545 (frames 15/570/750/1020/1260/1580): f15 chip now clear of both brand sign and hook board (tight ~15px gap to board top during scale-in, no overlap — better than MW16's accepted transient). Other scenes unchanged from round 2. PASS — stills QA complete (3 rounds).
+Final render: run 46935568470 (pending)
