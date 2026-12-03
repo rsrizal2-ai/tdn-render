@@ -1,0 +1,115 @@
+{
+ "original_duration": 50.185,
+ "trimmed_duration": 46.204,
+ "removed_total": 3.981,
+ "cuts": [
+  {
+   "orig_pause_start": 4.572,
+   "orig_pause_len": 0.475,
+   "new_pause_len": 0.213,
+   "removed": 0.263
+  },
+  {
+   "orig_pause_start": 8.68,
+   "orig_pause_len": 0.263,
+   "new_pause_len": 0.149,
+   "removed": 0.114
+  },
+  {
+   "orig_pause_start": 11.923,
+   "orig_pause_len": 0.544,
+   "new_pause_len": 0.233,
+   "removed": 0.311
+  },
+  {
+   "orig_pause_start": 13.682,
+   "orig_pause_len": 0.23,
+   "new_pause_len": 0.139,
+   "removed": 0.091
+  },
+  {
+   "orig_pause_start": 16.834,
+   "orig_pause_len": 0.465,
+   "new_pause_len": 0.21,
+   "removed": 0.256
+  },
+  {
+   "orig_pause_start": 19.105,
+   "orig_pause_len": 0.469,
+   "new_pause_len": 0.211,
+   "removed": 0.258
+  },
+  {
+   "orig_pause_start": 21.679,
+   "orig_pause_len": 0.265,
+   "new_pause_len": 0.15,
+   "removed": 0.116
+  },
+  {
+   "orig_pause_start": 22.574,
+   "orig_pause_len": 0.386,
+   "new_pause_len": 0.186,
+   "removed": 0.2
+  },
+  {
+   "orig_pause_start": 24.786,
+   "orig_pause_len": 0.541,
+   "new_pause_len": 0.232,
+   "removed": 0.309
+  },
+  {
+   "orig_pause_start": 26.0,
+   "orig_pause_len": 0.462,
+   "new_pause_len": 0.209,
+   "removed": 0.253
+  },
+  {
+   "orig_pause_start": 29.576,
+   "orig_pause_len": 0.324,
+   "new_pause_len": 0.167,
+   "removed": 0.157
+  },
+  {
+   "orig_pause_start": 33.925,
+   "orig_pause_len": 0.47,
+   "new_pause_len": 0.211,
+   "removed": 0.259
+  },
+  {
+   "orig_pause_start": 35.457,
+   "orig_pause_len": 0.397,
+   "new_pause_len": 0.189,
+   "removed": 0.208
+  },
+  {
+   "orig_pause_start": 38.994,
+   "orig_pause_len": 0.201,
+   "new_pause_len": 0.13,
+   "removed": 0.071
+  },
+  {
+   "orig_pause_start": 42.035,
+   "orig_pause_len": 0.589,
+   "new_pause_len": 0.247,
+   "removed": 0.342
+  },
+  {
+   "orig_pause_start": 44.594,
+   "orig_pause_len": 0.423,
+   "new_pause_len": 0.197,
+   "removed": 0.226
+  },
+  {
+   "orig_pause_start": 46.988,
+   "orig_pause_len": 0.551,
+   "new_pause_len": 0.235,
+   "removed": 0.316
+  },
+  {
+   "orig_pause_start": 48.324,
+   "orig_pause_len": 0.431,
+   "new_pause_len": 0.199,
+   "removed": 0.232
+  }
+ ]
+}
