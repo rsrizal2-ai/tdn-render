@@ -159,8 +159,8 @@ const S3 = ({ t, f }: Ctx) => {
     {/* the briefing room: a big dark screen, the official at the lectern */}
     <Box p={[0, 7.2, -9.8]} s={[10.5, 5.2, 0.3]} color="#0b0d1a" line={2} />
     <Glow p={[0, 7.2, -9.2]} r={3.4} color="#38b6d9" o={0.25} />
-    <Lectern p={[0, 0, -4.6]} h={2.3} color="#1d2f4d" label="NSA" />
-    <Person p={[0, 0, -5.6]} h={3.85} look={official} f={f} pose={{ mood: "deadpan", arms: "down", lookX: 0.2 }} />
+    <Lectern p={[2.9, 0, -4.6]} h={2.3} color="#1d2f4d" label="NSA" />
+    <Person p={[-1.9, 0, -5.0]} h={3.85} look={official} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.4 }} />
     <Person p={[-5.2, 0, -4.4]} h={3.7} look={trader2} f={f} pose={{ mood: "deadpan", arms: "hold", lookX: 0.5 }} />
     <Person p={[5.2, 0, -4.4]} h={3.7} look={trader} f={f} pose={{ mood: "deadpan", arms: "hold", lookX: -0.5 }} />
     <PressCam p={[-8.6, 1.4, -3.4]} s={1.6} />
@@ -190,11 +190,11 @@ const S4 = ({ t, f }: Ctx) => {
     <Box p={[0, 3.1, -5.5]} s={[4.8, 3.8, 1.2]} color="#b8912a" line={2} />
     <Cyl p={[0, 3.6, -4.85]} rt={0.42} rb={0.42} h={0.25} color="#14141f" rot={[Math.PI / 2, 0, 0]} line={1} />
     <Box p={[0, 2.6, -4.85]} s={[0.5, 1.1, 0.2]} color="#14141f" line={1} />
-    <Box p={[7.0, 1.7, -5.2]} s={[2.8, 3.4, 1.6]} color="#23233a" line={2} />
-    <Box p={[7.0, 2.2, -4.35]} s={[2.2, 1.8, 0.15]} color="#38b6d9" line={1} />
-    <Glow p={[7.0, 2.2, -4.2]} r={2.0} color="#38b6d9" o={0.45} />
-    <Person p={[-5.6, 0, -4.2]} h={3.7} look={trader} f={f} pose={{ mood: "gulp", arms: "hold", lookX: 0.5, nerv: 0.35 }} />
-    <Coin p={[-5.6, 1.15, -3.6]} r={0.85} />
+    <Box p={[6.3, 1.7, -5.2]} s={[2.8, 3.4, 1.6]} color="#23233a" line={2} />
+    <Box p={[6.3, 2.2, -4.35]} s={[2.2, 1.8, 0.15]} color="#38b6d9" line={1} />
+    <Glow p={[6.3, 2.2, -4.2]} r={2.0} color="#38b6d9" o={0.45} />
+    <Person p={[-4.5, 0, -4.2]} h={3.7} look={trader} f={f} pose={{ mood: "gulp", arms: "hold", lookX: 0.5, nerv: 0.35 }} />
+    <Coin p={[-4.5, 1.15, -3.6]} r={0.85} />
     {bK > 0.02 && t < 22.52 ? <group position={[0, 12.9, -10.2]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#101828" frame="#c9a227" lines={[{ t: "NEVER NAMED", s: 76, c: "#ffd36a" }, { t: "BITCOIN", s: 84, c: "#f5f7fa" }]} /></group> : null}
     {sK > 0.02 ? <group position={[0, 8.4, -9.4]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[12.4, 0.95]} text="COULD PICK THIS LOCK" bg="#2a0f14" fg="#ff9a8a" size={72} frame="#e5233a" /></group> : null}
   </>);
