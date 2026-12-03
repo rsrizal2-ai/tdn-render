@@ -34,5 +34,5 @@ Title: "100–0. One Signature Decides Everything."
 Kit: ~/workspace/the-daily-toon-news/fb-24-video/
 Production only — the FB 17:00 session releases (parent).
 
-Stills QA: (to be filled)
-Final render: (to be filled)
+Stills QA: round 1 run 47165281849 — 3 defects found (S3 board second line hidden behind screen; S6 sign hidden behind centre column; S7 board hidden behind facade beam; plus S1 empty middle and S5 figure half-hidden). All fixed and verified in round 2 run 47166232880 — all frames pass (f420 board both lines visible, f1100 sign readable, f1250 board fully visible, f80 centre desk in place).
+Final render: run 47166921784 dispatched 17:49 UTC 3 Dec on branch prod/premake-1204-fb24-r2 — IN FLIGHT at last check (18:04 UTC); download blocked by GitHub API rate limit (403, user ID 355400911, 18:06 UTC) — polling stopped per rate-limit rule. RESUME: once the limit resets, `gh run download 47166921784 --repo rsrizal2-ai/tdn-render -D <dir>`, verify the MP4 (1080x1920, 46.20 s, ~-15.6 LUFS), place it in the kit as fb-24-epstein-files-act-two-100-0.mp4, grab hook/mid/closing frames, then fill in the render line above and in the kit story.md.
