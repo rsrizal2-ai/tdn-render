@@ -43,5 +43,34 @@ Kit: ~/workspace/the-daily-toon-news/thirty-ninth-video/
 Production only — the 10:00 session releases (YouTube/TikTok/Instagram only, no FB).
 
 Stills QA:
-- Round 1 — run (pending)
-Final render: run (pending)
+- Round 1 — run 47163531615 (frames 15/300/600/900/1200/1350/1620/1800/2050/2130):
+  hook board "FIRST TIME IN / 125 YEARS" clean, medal + sign clean;
+  S2 sign clean but ballot box read as a plain red block; S4 lectern
+  occluded by Stalsett (book hidden); S5 island small; DEFECT (all
+  scenes) — edge figures half/out of frame (S1 ±5.8, S2/S5 ±5.6 nearly
+  fully out at f1620, S6 analyst at 6.0 only a sliver). Captions clean,
+  no DOM elements in ThreeCanvas.
+- Fix commit: figures nudged inward (S1 ±5.2, S2/S5 ±5.0, S3 analyst
+  5.2, S4 Frydnes 4.2, S6 analyst 5.0); ballot box enlarged 4.0 wide
+  and moved to z -4.6; lectern moved to x -4.8 clear of Stalsett;
+  island rt 5.2 at z -4.8.
+- Round 2 — run 47164448563 (frames 15/300/600/900/1200/1350/1620/1800/2050/2130):
+  all frames pass — figures fully in frame, ballot box bigger with slot
+  visible, lectern + book visible beside Stalsett, island bigger,
+  calendar DEC 10 clean, brand sign clean. PASS. Minor known: S6
+  analyst's outer shoulder slightly cut at the closing frame.
+- Final render: run 47165039907 SUCCESS — tdn-39-nobel-chair-thrown-out.mp4,
+  1080x1920, 30 fps, 71.66 s, 21.16 MB, −15.7 LUFS / −4.4 dBTP,
+  ffprobe-verified; hook (0.5 s), mid (36 s) and closing (71 s) frames
+  checked on the final file. Render took ~98 min (vs v37's 44 min) —
+  slower runner, step stayed alive throughout.
+- Worked in a separate clone ~/workspace/tdn-render-clones/tdn-v39
+  (branch prod/premake-1204-tdn39) because the main checkout
+  (prod/fb-v20) held other agents' uncommitted changes and a branch
+  switch was blocked. Only this job's files were committed; the
+  pre-existing jobs/fb-v01/ deletions in the main checkout were NOT
+  committed. Note: the first push went to the clone's local-path origin
+  and had to be re-pushed to GitHub after fixing the remote URL.
+- The gh API core rate limit (5000/hr) was exhausted by 1-minute
+  polling during the render wait; lesson: poll renders at most every
+  5–10 minutes.
