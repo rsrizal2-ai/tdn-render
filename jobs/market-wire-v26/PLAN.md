@@ -46,4 +46,7 @@ Stills QA: round 1 run 47163605727 — hook/mid/payoff/NFA clean; one defect:
 tile pills "HEARING DAY"/"DAY BEFORE" clipped at the pill edges (same class
 as V19/V22). Round 2 run 47165197145 (pills shortened to DOWN) — pill reads
 "▼ DOWN" fully. PASS.
-Final render: (to fill)
+Final render: run 47165635532 — success. MP4 downloaded + verified 4 Dec
+2026: 1080x1920, 30 fps, 56.15 s, 17.27 MB, −15.5 LUFS; hook/mid payoff
+quote board/closing NFA frame grabs PASS (NFA board NOT covered by the
+bull). Kit story.md + upload-metadata.txt FILE lines filled.
