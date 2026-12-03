@@ -45,3 +45,7 @@ Beat plan:
 - S6 closing (49.37-53.36) — signs THE QUARTER WAS A WIN / THE OUTLOOK
   WAS THE WARNING; board NOT FINANCIAL / ADVICE big and centred, bull
   stepped far left and small.
+
+Stills QA:
+- Run 47047794015 (frames 15/45/300/690/840/960/1350/1590): all clean in ONE round — hook "-11% / BEAT EVERYTHING" fully readable, S2 revenue tile clean, S3 guide tiles "$12.14-12.29B MISS" vs "$12.34B EST" clean, S4 FCF tile clean, S5 "-28% THIS YEAR" clean, S6 NFA board big and NOT covered by the bull. No DOM chips anywhere, so no MW20-style stills/final mismatch risk.
+Final render: run 47048426684 — SUCCESS (first final render). 1080x1920, 30 fps, 53.48 s, 14.96 MB, -15.6 LUFS (ebur128). Frame grabs from the final MP4: hook 0.5 s clean, mid 23.0 s guide tiles clean, final 52.9 s NFA board big and uncovered by the bull — mandatory check PASS.
