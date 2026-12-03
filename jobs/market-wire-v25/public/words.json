@@ -1,0 +1,812 @@
+[
+ {
+  "word": "Three",
+  "start": 0.0,
+  "end": 0.29
+ },
+ {
+  "word": "point",
+  "start": 0.29,
+  "end": 0.56
+ },
+ {
+  "word": "four",
+  "start": 0.56,
+  "end": 0.85
+ },
+ {
+  "word": "trillion",
+  "start": 0.85,
+  "end": 1.5
+ },
+ {
+  "word": "dollars",
+  "start": 1.5,
+  "end": 2.03
+ },
+ {
+  "word": "and",
+  "start": 2.03,
+  "end": 2.33
+ },
+ {
+  "word": "nobody",
+  "start": 2.33,
+  "end": 2.88
+ },
+ {
+  "word": "at",
+  "start": 2.88,
+  "end": 2.96
+ },
+ {
+  "word": "Tesla's",
+  "start": 2.96,
+  "end": 3.31
+ },
+ {
+  "word": "meeting",
+  "start": 3.31,
+  "end": 3.58
+ },
+ {
+  "word": "today",
+  "start": 3.58,
+  "end": 3.82
+ },
+ {
+  "word": "votes",
+  "start": 3.82,
+  "end": 4.17
+ },
+ {
+  "word": "on",
+  "start": 4.17,
+  "end": 4.34
+ },
+ {
+  "word": "it",
+  "start": 4.34,
+  "end": 4.58
+ },
+ {
+  "word": "Tesla's",
+  "start": 4.58,
+  "end": 5.0
+ },
+ {
+  "word": "shareholders",
+  "start": 5.0,
+  "end": 5.6
+ },
+ {
+  "word": "meet",
+  "start": 5.6,
+  "end": 5.81
+ },
+ {
+  "word": "in",
+  "start": 5.81,
+  "end": 5.94
+ },
+ {
+  "word": "Texas",
+  "start": 5.94,
+  "end": 6.4
+ },
+ {
+  "word": "today",
+  "start": 6.4,
+  "end": 6.81
+ },
+ {
+  "word": "with",
+  "start": 6.81,
+  "end": 7.05
+ },
+ {
+  "word": "Tesla",
+  "start": 7.05,
+  "end": 7.52
+ },
+ {
+  "word": "plus",
+  "start": 7.52,
+  "end": 7.85
+ },
+ {
+  "word": "SpaceX",
+  "start": 7.85,
+  "end": 8.55
+ },
+ {
+  "word": "hanging",
+  "start": 8.55,
+  "end": 8.86
+ },
+ {
+  "word": "over",
+  "start": 8.86,
+  "end": 9.0
+ },
+ {
+  "word": "the",
+  "start": 9.0,
+  "end": 9.09
+ },
+ {
+  "word": "room",
+  "start": 9.09,
+  "end": 9.44
+ },
+ {
+  "word": "three",
+  "start": 9.44,
+  "end": 9.83
+ },
+ {
+  "word": "point",
+  "start": 9.83,
+  "end": 10.1
+ },
+ {
+  "word": "four",
+  "start": 10.1,
+  "end": 10.32
+ },
+ {
+  "word": "trillion",
+  "start": 10.32,
+  "end": 11.02
+ },
+ {
+  "word": "dollars",
+  "start": 11.02,
+  "end": 11.39
+ },
+ {
+  "word": "combined",
+  "start": 11.39,
+  "end": 11.92
+ },
+ {
+  "word": "But",
+  "start": 11.92,
+  "end": 12.24
+ },
+ {
+  "word": "the",
+  "start": 12.24,
+  "end": 12.37
+ },
+ {
+  "word": "merger",
+  "start": 12.37,
+  "end": 12.76
+ },
+ {
+  "word": "is",
+  "start": 12.76,
+  "end": 12.91
+ },
+ {
+  "word": "not",
+  "start": 12.91,
+  "end": 13.37
+ },
+ {
+  "word": "on",
+  "start": 13.37,
+  "end": 13.53
+ },
+ {
+  "word": "the",
+  "start": 13.53,
+  "end": 13.61
+ },
+ {
+  "word": "ballot",
+  "start": 13.61,
+  "end": 13.97
+ },
+ {
+  "word": "It",
+  "start": 13.97,
+  "end": 14.14
+ },
+ {
+  "word": "is",
+  "start": 14.14,
+  "end": 14.32
+ },
+ {
+  "word": "only",
+  "start": 14.47,
+  "end": 14.76
+ },
+ {
+  "word": "in",
+  "start": 14.76,
+  "end": 14.9
+ },
+ {
+  "word": "talks",
+  "start": 14.9,
+  "end": 15.43
+ },
+ {
+  "word": "no",
+  "start": 15.43,
+  "end": 15.81
+ },
+ {
+  "word": "signed",
+  "start": 15.81,
+  "end": 16.2
+ },
+ {
+  "word": "deal",
+  "start": 16.2,
+  "end": 16.62
+ },
+ {
+  "word": "no",
+  "start": 16.62,
+  "end": 16.8
+ },
+ {
+  "word": "agreed",
+  "start": 16.8,
+  "end": 17.09
+ },
+ {
+  "word": "price",
+  "start": 17.09,
+  "end": 17.52
+ },
+ {
+  "word": "So",
+  "start": 17.69,
+  "end": 17.9
+ },
+ {
+  "word": "what",
+  "start": 17.9,
+  "end": 18.22
+ },
+ {
+  "word": "are",
+  "start": 18.22,
+  "end": 18.31
+ },
+ {
+  "word": "they",
+  "start": 18.31,
+  "end": 18.42
+ },
+ {
+  "word": "voting",
+  "start": 18.42,
+  "end": 18.71
+ },
+ {
+  "word": "on",
+  "start": 18.71,
+  "end": 18.91
+ },
+ {
+  "word": "Three",
+  "start": 19.01,
+  "end": 19.28
+ },
+ {
+  "word": "things",
+  "start": 19.28,
+  "end": 19.66
+ },
+ {
+  "word": "Re-electing",
+  "start": 19.84,
+  "end": 20.5
+ },
+ {
+  "word": "Elon",
+  "start": 20.5,
+  "end": 20.79
+ },
+ {
+  "word": "Musk",
+  "start": 20.79,
+  "end": 21.39
+ },
+ {
+  "word": "chair",
+  "start": 21.39,
+  "end": 21.74
+ },
+ {
+  "word": "Robyn",
+  "start": 21.74,
+  "end": 22.13
+ },
+ {
+  "word": "Denholm",
+  "start": 22.13,
+  "end": 22.73
+ },
+ {
+  "word": "and",
+  "start": 22.73,
+  "end": 23.06
+ },
+ {
+  "word": "JB",
+  "start": 23.06,
+  "end": 23.35
+ },
+ {
+  "word": "Straubel",
+  "start": 23.35,
+  "end": 23.97
+ },
+ {
+  "word": "An",
+  "start": 23.97,
+  "end": 24.07
+ },
+ {
+  "word": "advisory",
+  "start": 24.07,
+  "end": 24.62
+ },
+ {
+  "word": "vote",
+  "start": 24.62,
+  "end": 24.9
+ },
+ {
+  "word": "on",
+  "start": 24.9,
+  "end": 25.04
+ },
+ {
+  "word": "Musk's",
+  "start": 25.04,
+  "end": 25.36
+ },
+ {
+  "word": "pay",
+  "start": 25.36,
+  "end": 25.91
+ },
+ {
+  "word": "one",
+  "start": 25.91,
+  "end": 26.12
+ },
+ {
+  "word": "hundred",
+  "start": 26.12,
+  "end": 26.37
+ },
+ {
+  "word": "fifty-eight",
+  "start": 26.37,
+  "end": 26.97
+ },
+ {
+  "word": "billion",
+  "start": 26.97,
+  "end": 27.71
+ },
+ {
+  "word": "up",
+  "start": 27.71,
+  "end": 27.83
+ },
+ {
+  "word": "to",
+  "start": 27.83,
+  "end": 27.98
+ },
+ {
+  "word": "one",
+  "start": 27.98,
+  "end": 28.28
+ },
+ {
+  "word": "trillion",
+  "start": 28.28,
+  "end": 28.93
+ },
+ {
+  "word": "if",
+  "start": 28.93,
+  "end": 29.06
+ },
+ {
+  "word": "Tesla",
+  "start": 29.06,
+  "end": 29.38
+ },
+ {
+  "word": "hits",
+  "start": 29.38,
+  "end": 29.59
+ },
+ {
+  "word": "every",
+  "start": 29.59,
+  "end": 29.94
+ },
+ {
+  "word": "milestone",
+  "start": 29.94,
+  "end": 30.53
+ },
+ {
+  "word": "And",
+  "start": 30.53,
+  "end": 31.07
+ },
+ {
+  "word": "ratifying",
+  "start": 31.07,
+  "end": 31.65
+ },
+ {
+  "word": "PwC",
+  "start": 31.65,
+  "end": 32.42
+ },
+ {
+  "word": "as",
+  "start": 32.42,
+  "end": 32.55
+ },
+ {
+  "word": "auditor",
+  "start": 32.55,
+  "end": 33.16
+ },
+ {
+  "word": "The",
+  "start": 33.16,
+  "end": 33.24
+ },
+ {
+  "word": "number",
+  "start": 33.24,
+  "end": 33.53
+ },
+ {
+  "word": "that",
+  "start": 33.53,
+  "end": 33.65
+ },
+ {
+  "word": "matters",
+  "start": 33.65,
+  "end": 34.35
+ },
+ {
+  "word": "A",
+  "start": 34.35,
+  "end": 34.41
+ },
+ {
+  "word": "merger",
+  "start": 34.41,
+  "end": 34.82
+ },
+ {
+  "word": "would",
+  "start": 34.82,
+  "end": 34.99
+ },
+ {
+  "word": "need",
+  "start": 34.99,
+  "end": 35.19
+ },
+ {
+  "word": "more",
+  "start": 35.19,
+  "end": 35.55
+ },
+ {
+  "word": "than",
+  "start": 35.55,
+  "end": 35.7
+ },
+ {
+  "word": "half",
+  "start": 35.7,
+  "end": 36.11
+ },
+ {
+  "word": "of",
+  "start": 36.11,
+  "end": 36.23
+ },
+ {
+  "word": "ALL",
+  "start": 36.23,
+  "end": 36.75
+ },
+ {
+  "word": "Tesla",
+  "start": 36.75,
+  "end": 37.1
+ },
+ {
+  "word": "shares",
+  "start": 37.1,
+  "end": 37.52
+ },
+ {
+  "word": "one",
+  "start": 37.52,
+  "end": 37.91
+ },
+ {
+  "word": "point",
+  "start": 37.91,
+  "end": 38.14
+ },
+ {
+  "word": "nine",
+  "start": 38.14,
+  "end": 38.51
+ },
+ {
+  "word": "eight",
+  "start": 38.51,
+  "end": 38.69
+ },
+ {
+  "word": "billion",
+  "start": 38.69,
+  "end": 39.3
+ },
+ {
+  "word": "yes",
+  "start": 39.3,
+  "end": 39.57
+ },
+ {
+  "word": "votes",
+  "start": 39.57,
+  "end": 39.9
+ },
+ {
+  "word": "at",
+  "start": 39.9,
+  "end": 40.12
+ },
+ {
+  "word": "its",
+  "start": 40.12,
+  "end": 40.26
+ },
+ {
+  "word": "own",
+  "start": 40.35,
+  "end": 40.6
+ },
+ {
+  "word": "meeting",
+  "start": 40.6,
+  "end": 40.96
+ },
+ {
+  "word": "Denholm's",
+  "start": 41.1,
+  "end": 41.6
+ },
+ {
+  "word": "seat",
+  "start": 41.6,
+  "end": 41.85
+ },
+ {
+  "word": "is",
+  "start": 41.85,
+  "end": 42.1
+ },
+ {
+  "word": "the",
+  "start": 42.1,
+  "end": 42.25
+ },
+ {
+  "word": "one",
+  "start": 42.25,
+  "end": 42.6
+ },
+ {
+  "word": "fight",
+  "start": 42.6,
+  "end": 43.13
+ },
+ {
+  "word": "Both",
+  "start": 43.13,
+  "end": 43.46
+ },
+ {
+  "word": "advisers",
+  "start": 43.46,
+  "end": 44.15
+ },
+ {
+  "word": "ISS",
+  "start": 44.15,
+  "end": 44.76
+ },
+ {
+  "word": "and",
+  "start": 44.76,
+  "end": 44.91
+ },
+ {
+  "word": "Glass",
+  "start": 44.91,
+  "end": 45.3
+ },
+ {
+  "word": "Lewis",
+  "start": 45.3,
+  "end": 45.64
+ },
+ {
+  "word": "urge",
+  "start": 45.8,
+  "end": 46.04
+ },
+ {
+  "word": "a",
+  "start": 46.04,
+  "end": 46.08
+ },
+ {
+  "word": "vote",
+  "start": 46.08,
+  "end": 46.44
+ },
+ {
+  "word": "against",
+  "start": 46.44,
+  "end": 46.95
+ },
+ {
+  "word": "her",
+  "start": 46.95,
+  "end": 47.08
+ },
+ {
+  "word": "Norway's",
+  "start": 47.28,
+  "end": 47.72
+ },
+ {
+  "word": "two",
+  "start": 47.72,
+  "end": 47.95
+ },
+ {
+  "word": "point",
+  "start": 47.95,
+  "end": 48.2
+ },
+ {
+  "word": "two",
+  "start": 48.2,
+  "end": 48.4
+ },
+ {
+  "word": "trillion",
+  "start": 48.4,
+  "end": 48.98
+ },
+ {
+  "word": "dollar",
+  "start": 48.98,
+  "end": 49.22
+ },
+ {
+  "word": "fund",
+  "start": 49.22,
+  "end": 49.58
+ },
+ {
+  "word": "votes",
+  "start": 49.58,
+  "end": 49.85
+ },
+ {
+  "word": "no",
+  "start": 49.85,
+  "end": 50.15
+ },
+ {
+  "word": "on",
+  "start": 50.15,
+  "end": 50.35
+ },
+ {
+  "word": "pay",
+  "start": 50.35,
+  "end": 50.83
+ },
+ {
+  "word": "yes",
+  "start": 50.83,
+  "end": 51.18
+ },
+ {
+  "word": "on",
+  "start": 51.18,
+  "end": 51.28
+ },
+ {
+  "word": "the",
+  "start": 51.28,
+  "end": 51.34
+ },
+ {
+  "word": "directors",
+  "start": 51.34,
+  "end": 51.93
+ },
+ {
+  "word": "Today",
+  "start": 52.07,
+  "end": 52.34
+ },
+ {
+  "word": "decides",
+  "start": 52.34,
+  "end": 52.67
+ },
+ {
+  "word": "the",
+  "start": 52.67,
+  "end": 52.74
+ },
+ {
+  "word": "board",
+  "start": 52.74,
+  "end": 53.18
+ },
+ {
+  "word": "The",
+  "start": 53.18,
+  "end": 53.41
+ },
+ {
+  "word": "merger",
+  "start": 53.41,
+  "end": 53.82
+ },
+ {
+  "word": "waits",
+  "start": 53.82,
+  "end": 54.33
+ },
+ {
+  "word": "Not",
+  "start": 54.45,
+  "end": 54.82
+ },
+ {
+  "word": "financial",
+  "start": 54.82,
+  "end": 55.29
+ },
+ {
+  "word": "advice",
+  "start": 55.29,
+  "end": 55.76
+ }
+]
