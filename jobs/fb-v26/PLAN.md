@@ -36,5 +36,14 @@ Title: "$21.95 Billion. The Rebuild Bill."
 Kit: ~/workspace/the-daily-toon-news/fb-26-video/
 Production only — the FB 23:00 session releases (parent).
 
-Stills QA: (pending)
+Stills QA: round 1 run 47163099592 — defect found: S7 brand sign
+"THE DAILY TOON NEWS" bisected by the crane mast (frame 1260); all other
+frames pass (hook "$21.95 BILLION" readable, JUNE 24 sign, candles,
+$17B homes board, UN board, 7%→6.62% chart all clean). Fixed: brand sign
+y 3.2 → 8.2, commit 2423854. Round 1.5 run 47163983923 FAILED on bundle
+error (sibling FbV24 commit had landed on this branch with Root.tsx
+referencing uncommitted TdnV37/MarketWireV20 — fixed in 26b06d6, Root
+restored + FbV24 kept). Round 2 run 47164680060 PASS — brand sign clear
+(frame 1260), toll board (frame 420), 7.2/7.5 board (frame 250) all
+verified.
 Final render: (pending)
