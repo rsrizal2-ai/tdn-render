@@ -44,5 +44,14 @@ jobs/market-wire-v23/ — the mass "D" entries in git status are files never
 checked out in this clone, NOT deletions.
 
 Stills QA:
-- Round 1 — run TBD
+- Round 1 — run 47167766854: hook "$50,700 / BITCOIN'S WORST DAY" clean, no
+  overlay; $2B board clean; BTC tile -13.66% clean, pill "▼ DOWN" full;
+  payoff board "$2B LIQUIDATED / IN 24 HOURS" clean; 90% board clean;
+  $42.1M board clean; ETH board clean; twist board clean; +$190M green board
+  clean; floor board + THE MARKET WIRE sign clean; NFA board big and NOT
+  covered by the bull — mandatory check PASS. One gap: frame 460 caught
+  tile2 mid pop-in (scale ~0.03), so its full-size state was unverified.
+- Round 2 — run 47168409330 (frames 510, 645): tile2 "LOWEST SINCE /
+  AUG 2024 / ▼ LOW" fully readable, pill not clipped; tile3 -60% + sign
+  "BIGGEST ONE-DAY DROP SINCE NOV 2022" clean. PASS — no code changes.
 Final render: run TBD
