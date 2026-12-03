@@ -134,8 +134,8 @@ const S1 = ({ t, f }: Ctx) => {
     <Rain t={t} n={14} />
     <ToonHouse p={[-4.6, 0.5, -5.6]} />
     <ToonHouse p={[4.8, 0.5, -5.8]} color="#d9c9a8" />
-    <Person p={[-5.6, 0, -2.2]} h={3.85} look={resident} f={f} pose={{ mood: "worry", arms: "down", lookX: 0.5, hunch: 0.3 }} />
-    <Person p={[5.6, 0, -2.2]} h={3.8} look={reporter} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: -0.5 }} />
+    <Person p={[-5.2, 0, -2.2]} h={3.85} look={resident} f={f} pose={{ mood: "worry", arms: "down", lookX: 0.5, hunch: 0.3 }} />
+    <Person p={[5.2, 0, -2.2]} h={3.8} look={reporter} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: -0.5 }} />
     <Plant p={[8.8, 0, -3.8]} />
     <Sign p={[0, 17.4, -12]} s={[11.2, 0.95]} text="NWS — DECEMBER 1" bg="#101828" fg="#8ae8ff" size={76} frame="#38b6d9" />
     {bK > 0.02 ? <group position={[0, 13.4, -11]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#0d2f47" frame="#38b6d9" lines={[{ t: "13 MILLION", s: 76, c: "#8ae8ff" }, { t: "PEOPLE", s: 76, c: "#f5f7fa" }]} /></group> : null}
@@ -191,13 +191,17 @@ const S3 = ({ t, f }: Ctx) => {
     <Floor kind="tile" a="#241a12" b="#1b140c" unit={2.6} w={60} d={52} />
     <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#2e2114" line={0} />
     {/* the hillside gave way: brown slope + mud flow over the road */}
-    <Box p={[-3.0, 3.2, -7.0]} s={[9.0, 6.4, 0.6]} color="#5a3d22" line={0} rot={[0, 0, 0.42]} />
+    <Box p={[-3.4, 3.6, -7.2]} s={[7.5, 5.2, 0.6]} color="#5a3d22" line={0} rot={[0, 0, 0.42]} />
     <Box p={[0.5, 0.5, -4.6]} s={[12, 1.0, 4]} color="#6e4a28" line={0} />
     <Box p={[2.5, 1.1, -4.4]} s={[5, 0.8, 3]} color="#7d5630" line={0} />
+    <Box p={[-4.5, 0.9, -4.4]} s={[3.5, 0.7, 2.5]} color="#7d5630" line={0} />
+    <Ball p={[-1.5, 1.2, -4.2]} r={0.55} color="#8a6a3e" ink={0.02} />
+    <Ball p={[1.0, 1.2, -4.0]} r={0.45} color="#8a6a3e" ink={0.02} />
+    <Ball p={[4.2, 1.2, -4.2]} r={0.5} color="#8a6a3e" ink={0.02} />
     <Rain t={t} n={10} color="#8a7a5a" />
     <ToonHouse p={[3.8, 1.0, -5.2]} tilt={0.14} />
-    <Person p={[-5.4, 0, -2.4]} h={3.85} look={rescuer} f={f} pose={{ mood: "worry", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5 }} />
-    <Person p={[5.6, 0, -2.4]} h={3.8} look={resident} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.5, hunch: 0.3 }} />
+    <Person p={[-4.9, 0, -2.4]} h={3.85} look={rescuer} f={f} pose={{ mood: "worry", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5 }} />
+    <Person p={[4.9, 0, -2.4]} h={3.8} look={resident} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.5, hunch: 0.3 }} />
     {sK > 0.02 && t < 23.71 ? <group position={[0, 13.6, -11]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[12.0, 0.95]} text="LAKE SHERWOOD — DEBRIS FLOW" bg="#101828" fg="#ffd36a" size={72} frame="#c9a227" /></group> : null}
     {bK > 0.02 ? <group position={[0, 10.2, -10]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#101828" frame="#c9a227" lines={[{ t: "72 — PRESUMED DEAD", s: 60, c: "#ffd36a" }, { t: "ONE MAN MISSING", s: 60, c: "#f5f7fa" }]} /></group> : null}
   </>);
@@ -225,8 +229,8 @@ const S4 = ({ t, f }: Ctx) => {
     <Boat p={[0, 0.5, -2.6]} t={t} />
     <Person p={[-1.2, 1.3, -2.6]} h={3.2} look={rescuer} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5 }} />
     <Person p={[1.4, 1.3, -2.6]} h={3.0} look={resident} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.5 }} />
-    <Person p={[-5.6, 0, -2.2]} h={3.85} look={rescuer} f={f} pose={{ mood: "deadpan", arms: "down", lookX: 0.5 }} />
-    <Person p={[5.6, 0, -2.2]} h={3.8} look={official} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.5 }} />
+    <Person p={[-5.2, 0, -2.2]} h={3.85} look={rescuer} f={f} pose={{ mood: "deadpan", arms: "down", lookX: 0.5 }} />
+    <Person p={[5.2, 0, -2.2]} h={3.8} look={official} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.5 }} />
     {sK > 0.02 && t < 31.09 ? <group position={[0, 13.6, -11]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[12.0, 0.95]} text="CAMARILLO — 190 HOMES FLOODED" bg="#101828" fg="#8ae8ff" size={72} frame="#38b6d9" /></group> : null}
     {bK > 0.02 && t < 36.95 ? <group position={[0, 10.2, -10]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#0d2f47" frame="#38b6d9" lines={[{ t: "16 PEOPLE + 11 PETS", s: 60, c: "#8ae8ff" }, { t: "ONE RESCUE", s: 60, c: "#f5f7fa" }]} /></group> : null}
     {rK > 0.02 ? <group position={[0, 10.2, -10]} scale={[rK, rK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#0d2f47" frame="#38b6d9" lines={[{ t: "5 PEOPLE + A DOG", s: 60, c: "#8ae8ff" }, { t: "SANTA CLARA RIVER", s: 60, c: "#f5f7fa" }]} /></group> : null}
@@ -249,12 +253,12 @@ const S5 = ({ t, f }: Ctx) => {
     <Lights warm="#ffd9a8" />
     <Floor kind="tile" a="#241a12" b="#1b140c" unit={2.6} w={60} d={52} />
     <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#2e2114" line={0} />
-    {/* city hall facade with columns */}
-    <Box p={[0, 6.0, -8.6]} s={[14, 9.0, 0.6]} color="#3a3a4a" line={0} />
+    {/* city hall facade with columns — wall set back behind the boards (z -11.5) so boards at z -10 stay visible */}
+    <Box p={[0, 6.0, -11.5]} s={[14, 9.0, 0.6]} color="#3a3a4a" line={0} />
     {[[-5.2], [-1.8], [1.8], [5.2]].map(([x], i) => (
       <Cyl key={i} p={[x, 3.0, -8.0]} rt={0.55} h={6.0} color="#c9d4e8" line={1} />
     ))}
-    <Box p={[0, 11.0, -8.4]} s={[15, 1.0, 0.8]} color="#2a2a3a" line={0} />
+    <Box p={[0, 11.0, -11.4]} s={[15, 1.0, 0.8]} color="#2a2a3a" line={0} />
     <Person p={[-5.6, 0, -2.6]} h={3.85} look={official} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.85, armR: [0.9, 0.4], lookX: 0.5 }} />
     <Person p={[5.6, 0, -2.6]} h={3.8} look={reporter} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.5 }} />
     <Plant p={[-9.2, 0, -3.6]} />
@@ -278,21 +282,22 @@ const S6 = ({ t, f }: Ctx) => {
   return (<>
     <Cam t={t} keys={K6} />
     <Lights warm="#d8c9ff" />
-    <Floor kind="tile" a="#1d1426" b="#150e1d" unit={2.6} w={60} d={52} />
+    <Floor kind="tile" a="#241a30" b="#1a1226" unit={2.6} w={60} d={52} />
     <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#241430" line={0} />
-    {/* charred hillside: black slope + bare burnt trunks, rain falling on it */}
-    <Box p={[0, 3.4, -7.0]} s={[20, 6.8, 0.6]} color="#1c1410" line={0} rot={[0, 0, 0.18]} />
-    <Box p={[-2, 0.6, -4.8]} s={[10, 1.2, 3]} color="#3a2c1c" line={0} />
+    {/* charred hillside: lighter burnt slope + bare trunks, moon glow so the set reads */}
+    <Box p={[0, 3.4, -7.0]} s={[20, 6.8, 0.6]} color="#4a3423" line={0} rot={[0, 0, 0.18]} />
+    <Glow p={[0, 8.0, -6.5]} r={5.0} color="#8a6fb8" o={0.35} />
+    <Box p={[-2, 0.6, -4.8]} s={[10, 1.2, 3]} color="#54402a" line={0} />
     {[[-6.2], [-3.4], [-0.6], [2.2], [5.0]].map(([x], i) => (
       <group key={i}>
-        <Cyl p={[x, 4.6, -6.4]} rt={0.16} h={5.2} color="#0e0a08" line={0} />
-        <Cyl p={[x - 0.5, 7.0, -6.4]} rt={0.09} h={1.8} color="#0e0a08" line={0} rot={[0, 0, 0.7]} />
-        <Cyl p={[x + 0.5, 7.0, -6.4]} rt={0.09} h={1.8} color="#0e0a08" line={0} rot={[0, 0, -0.7]} />
+        <Cyl p={[x, 4.6, -6.4]} rt={0.16} h={5.2} color="#241608" line={0} />
+        <Cyl p={[x - 0.5, 7.0, -6.4]} rt={0.09} h={1.8} color="#241608" line={0} rot={[0, 0, 0.7]} />
+        <Cyl p={[x + 0.5, 7.0, -6.4]} rt={0.09} h={1.8} color="#241608" line={0} rot={[0, 0, -0.7]} />
       </group>
     ))}
     <Rain t={t} n={12} color="#8a7fb8" />
-    <Person p={[-5.4, 0, -2.4]} h={3.85} look={resident} f={f} pose={{ mood: "worry", arms: "down", lookX: 0.5, hunch: 0.3 }} />
-    <Person p={[5.4, 0, -2.4]} h={3.8} look={reporter} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: -0.5 }} />
+    <Person p={[-5.2, 0, -2.4]} h={3.85} look={resident} f={f} pose={{ mood: "worry", arms: "down", lookX: 0.5, hunch: 0.3 }} />
+    <Person p={[5.2, 0, -2.4]} h={3.8} look={reporter} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: -0.5 }} />
     {bK > 0.02 && t < 61.82 ? <group position={[0, 13.6, -11]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#101828" frame="#c9a227" lines={[{ t: "THE HILLS COULD NOT", s: 60, c: "#ffd36a" }, { t: "HOLD THE RAIN", s: 60, c: "#f5f7fa" }]} /></group> : null}
     {qK > 0.02 && t < 65.72 ? <group position={[0, 13.6, -11]} scale={[qK, qK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#0d2f1a" frame="#2fd46a" lines={[{ t: "BURNED IN JANUARY", s: 60, c: "#8affc1" }, { t: "DROWNED IN DECEMBER", s: 60, c: "#ffd36a" }]} /></group> : null}
     {brandK > 0.02 ? <group position={[0, 10.0, -9.2]} scale={[brandK, brandK, 1]}><Sign p={[0, 0, 0]} s={[8.6, 0.95]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={100} frame="#7a4a8c" /></group> : null}

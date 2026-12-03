@@ -54,6 +54,8 @@ Production only — the 04:00 session releases (YouTube/TikTok/Instagram;
 NOT Facebook).
 
 Stills QA:
-- Round 1 — run (pending)
+- Round 1 — run 47163173624 (frames 15/400/700/1110/1530/1990): S1 hook board + NWS sign clean; S2 gauge + "10+ INCHES / THOUSAND OAKS" board clean; S4 rescue boards clean; DEFECTS — S5 boards occluded by city hall facade (wall at z -8.6 in front of boards at z -10); S6 nearly black (hill #1c1410, trunks #0e0a08, no light); S3 slope too dominant/empty, side characters nearly cut.
+- Fix commit (pending): S5 facade wall + trim moved back to z -11.5/-11.4; S6 hill lightened to #4a3423 + moon glow + lighter floor/trunks; S3 slope shrunk + mud mounds/rocks added, characters nudged in to ±4.9; S1/S4/S6 side characters nudged to ±5.2.
+- Round 2 — run (pending)
 
 Final render: run (pending)
