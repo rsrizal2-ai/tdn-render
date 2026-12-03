@@ -1,0 +1,982 @@
+[
+ {
+  "word": "Thirteen",
+  "start": 0.0,
+  "end": 0.66
+ },
+ {
+  "word": "million",
+  "start": 0.66,
+  "end": 1.18
+ },
+ {
+  "word": "people",
+  "start": 1.18,
+  "end": 1.66
+ },
+ {
+  "word": "That",
+  "start": 1.66,
+  "end": 1.95
+ },
+ {
+  "word": "is",
+  "start": 1.95,
+  "end": 2.07
+ },
+ {
+  "word": "how",
+  "start": 2.07,
+  "end": 2.17
+ },
+ {
+  "word": "many",
+  "start": 2.17,
+  "end": 2.44
+ },
+ {
+  "word": "the",
+  "start": 2.44,
+  "end": 2.51
+ },
+ {
+  "word": "National",
+  "start": 2.51,
+  "end": 2.96
+ },
+ {
+  "word": "Weather",
+  "start": 2.96,
+  "end": 3.21
+ },
+ {
+  "word": "Service",
+  "start": 3.21,
+  "end": 3.6
+ },
+ {
+  "word": "put",
+  "start": 3.6,
+  "end": 3.84
+ },
+ {
+  "word": "under",
+  "start": 3.84,
+  "end": 4.05
+ },
+ {
+  "word": "its",
+  "start": 4.05,
+  "end": 4.17
+ },
+ {
+  "word": "rarest",
+  "start": 4.17,
+  "end": 4.88
+ },
+ {
+  "word": "flood",
+  "start": 4.88,
+  "end": 5.14
+ },
+ {
+  "word": "warning",
+  "start": 5.14,
+  "end": 5.52
+ },
+ {
+  "word": "level",
+  "start": 5.63,
+  "end": 5.86
+ },
+ {
+  "word": "four",
+  "start": 5.86,
+  "end": 6.35
+ },
+ {
+  "word": "out",
+  "start": 6.35,
+  "end": 6.48
+ },
+ {
+  "word": "of",
+  "start": 6.48,
+  "end": 6.59
+ },
+ {
+  "word": "four",
+  "start": 6.59,
+  "end": 6.91
+ },
+ {
+  "word": "On",
+  "start": 7.15,
+  "end": 7.48
+ },
+ {
+  "word": "Tuesday",
+  "start": 7.48,
+  "end": 8.05
+ },
+ {
+  "word": "December",
+  "start": 8.05,
+  "end": 8.39
+ },
+ {
+  "word": "first",
+  "start": 8.39,
+  "end": 8.88
+ },
+ {
+  "word": "an",
+  "start": 8.88,
+  "end": 9.14
+ },
+ {
+  "word": "El",
+  "start": 9.14,
+  "end": 9.34
+ },
+ {
+  "word": "Nino",
+  "start": 9.34,
+  "end": 9.7
+ },
+ {
+  "word": "storm",
+  "start": 9.7,
+  "end": 10.09
+ },
+ {
+  "word": "slammed",
+  "start": 10.09,
+  "end": 10.71
+ },
+ {
+  "word": "Southern",
+  "start": 10.71,
+  "end": 11.01
+ },
+ {
+  "word": "California",
+  "start": 11.01,
+  "end": 11.73
+ },
+ {
+  "word": "In",
+  "start": 11.73,
+  "end": 11.98
+ },
+ {
+  "word": "Thousand",
+  "start": 11.98,
+  "end": 12.38
+ },
+ {
+  "word": "Oaks",
+  "start": 12.38,
+  "end": 12.67
+ },
+ {
+  "word": "more",
+  "start": 12.67,
+  "end": 12.81
+ },
+ {
+  "word": "than",
+  "start": 12.81,
+  "end": 12.95
+ },
+ {
+  "word": "ten",
+  "start": 12.95,
+  "end": 13.45
+ },
+ {
+  "word": "inches",
+  "start": 13.45,
+  "end": 13.87
+ },
+ {
+  "word": "of",
+  "start": 13.87,
+  "end": 13.98
+ },
+ {
+  "word": "rain",
+  "start": 13.98,
+  "end": 14.28
+ },
+ {
+  "word": "fell",
+  "start": 14.28,
+  "end": 14.56
+ },
+ {
+  "word": "shattering",
+  "start": 14.56,
+  "end": 15.19
+ },
+ {
+  "word": "records",
+  "start": 15.19,
+  "end": 15.76
+ },
+ {
+  "word": "Streets",
+  "start": 15.76,
+  "end": 16.18
+ },
+ {
+  "word": "turned",
+  "start": 16.18,
+  "end": 16.39
+ },
+ {
+  "word": "into",
+  "start": 16.39,
+  "end": 16.53
+ },
+ {
+  "word": "rivers",
+  "start": 16.53,
+  "end": 17.23
+ },
+ {
+  "word": "Cars",
+  "start": 17.23,
+  "end": 17.63
+ },
+ {
+  "word": "floated",
+  "start": 17.63,
+  "end": 18.05
+ },
+ {
+  "word": "away",
+  "start": 18.05,
+  "end": 18.45
+ },
+ {
+  "word": "In",
+  "start": 18.66,
+  "end": 18.96
+ },
+ {
+  "word": "Ventura",
+  "start": 18.96,
+  "end": 19.37
+ },
+ {
+  "word": "County",
+  "start": 19.37,
+  "end": 19.89
+ },
+ {
+  "word": "a",
+  "start": 19.89,
+  "end": 20.0
+ },
+ {
+  "word": "river",
+  "start": 20.0,
+  "end": 20.38
+ },
+ {
+  "word": "of",
+  "start": 20.38,
+  "end": 20.46
+ },
+ {
+  "word": "mud",
+  "start": 20.46,
+  "end": 20.96
+ },
+ {
+  "word": "and",
+  "start": 20.96,
+  "end": 21.09
+ },
+ {
+  "word": "rocks",
+  "start": 21.09,
+  "end": 21.6
+ },
+ {
+  "word": "tore",
+  "start": 21.6,
+  "end": 22.08
+ },
+ {
+  "word": "through",
+  "start": 22.08,
+  "end": 22.3
+ },
+ {
+  "word": "a",
+  "start": 22.3,
+  "end": 22.33
+ },
+ {
+  "word": "home",
+  "start": 22.33,
+  "end": 22.64
+ },
+ {
+  "word": "in",
+  "start": 22.64,
+  "end": 22.8
+ },
+ {
+  "word": "Lake",
+  "start": 22.8,
+  "end": 23.01
+ },
+ {
+  "word": "Sherwood",
+  "start": 23.01,
+  "end": 23.66
+ },
+ {
+  "word": "A",
+  "start": 23.66,
+  "end": 23.71
+ },
+ {
+  "word": "seventy-two-year-old",
+  "start": 23.71,
+  "end": 24.69
+ },
+ {
+  "word": "man",
+  "start": 24.69,
+  "end": 24.93
+ },
+ {
+  "word": "is",
+  "start": 24.93,
+  "end": 25.05
+ },
+ {
+  "word": "missing",
+  "start": 25.05,
+  "end": 25.62
+ },
+ {
+  "word": "presumed",
+  "start": 25.62,
+  "end": 26.21
+ },
+ {
+  "word": "dead",
+  "start": 26.21,
+  "end": 26.74
+ },
+ {
+  "word": "In",
+  "start": 26.74,
+  "end": 27.02
+ },
+ {
+  "word": "Camarillo",
+  "start": 27.02,
+  "end": 27.71
+ },
+ {
+  "word": "floodwater",
+  "start": 27.71,
+  "end": 28.24
+ },
+ {
+  "word": "swamped",
+  "start": 28.24,
+  "end": 28.65
+ },
+ {
+  "word": "nearly",
+  "start": 28.65,
+  "end": 28.94
+ },
+ {
+  "word": "two",
+  "start": 28.94,
+  "end": 29.41
+ },
+ {
+  "word": "hundred",
+  "start": 29.41,
+  "end": 29.8
+ },
+ {
+  "word": "homes",
+  "start": 29.8,
+  "end": 30.31
+ },
+ {
+  "word": "Firefighters",
+  "start": 30.31,
+  "end": 30.87
+ },
+ {
+  "word": "pulled",
+  "start": 30.87,
+  "end": 31.09
+ },
+ {
+  "word": "sixteen",
+  "start": 31.09,
+  "end": 31.81
+ },
+ {
+  "word": "people",
+  "start": 31.81,
+  "end": 32.21
+ },
+ {
+  "word": "and",
+  "start": 32.21,
+  "end": 32.38
+ },
+ {
+  "word": "eleven",
+  "start": 32.38,
+  "end": 33.04
+ },
+ {
+  "word": "pets",
+  "start": 33.04,
+  "end": 33.43
+ },
+ {
+  "word": "from",
+  "start": 33.43,
+  "end": 33.58
+ },
+ {
+  "word": "the",
+  "start": 33.58,
+  "end": 33.64
+ },
+ {
+  "word": "water",
+  "start": 33.64,
+  "end": 34.15
+ },
+ {
+  "word": "Down",
+  "start": 34.15,
+  "end": 34.32
+ },
+ {
+  "word": "the",
+  "start": 34.32,
+  "end": 34.38
+ },
+ {
+  "word": "road",
+  "start": 34.38,
+  "end": 34.83
+ },
+ {
+  "word": "five",
+  "start": 34.83,
+  "end": 35.24
+ },
+ {
+  "word": "people",
+  "start": 35.24,
+  "end": 35.63
+ },
+ {
+  "word": "and",
+  "start": 35.63,
+  "end": 35.76
+ },
+ {
+  "word": "a",
+  "start": 35.76,
+  "end": 35.79
+ },
+ {
+  "word": "dog",
+  "start": 35.79,
+  "end": 36.23
+ },
+ {
+  "word": "were",
+  "start": 36.23,
+  "end": 36.4
+ },
+ {
+  "word": "pulled",
+  "start": 36.4,
+  "end": 36.69
+ },
+ {
+  "word": "from",
+  "start": 36.69,
+  "end": 36.84
+ },
+ {
+  "word": "the",
+  "start": 36.84,
+  "end": 36.95
+ },
+ {
+  "word": "Santa",
+  "start": 36.95,
+  "end": 37.28
+ },
+ {
+  "word": "Clara",
+  "start": 37.28,
+  "end": 37.59
+ },
+ {
+  "word": "River",
+  "start": 37.59,
+  "end": 38.01
+ },
+ {
+  "word": "Los",
+  "start": 38.22,
+  "end": 38.45
+ },
+ {
+  "word": "Angeles",
+  "start": 38.45,
+  "end": 38.89
+ },
+ {
+  "word": "declared",
+  "start": 38.89,
+  "end": 39.24
+ },
+ {
+  "word": "a",
+  "start": 39.24,
+  "end": 39.33
+ },
+ {
+  "word": "local",
+  "start": 39.33,
+  "end": 39.8
+ },
+ {
+  "word": "emergency",
+  "start": 39.8,
+  "end": 40.35
+ },
+ {
+  "word": "before",
+  "start": 40.35,
+  "end": 40.62
+ },
+ {
+  "word": "the",
+  "start": 40.62,
+  "end": 40.69
+ },
+ {
+  "word": "rain",
+  "start": 40.69,
+  "end": 40.92
+ },
+ {
+  "word": "arrived",
+  "start": 40.92,
+  "end": 41.35
+ },
+ {
+  "word": "The",
+  "start": 41.35,
+  "end": 41.52
+ },
+ {
+  "word": "governor",
+  "start": 41.52,
+  "end": 41.97
+ },
+ {
+  "word": "declared",
+  "start": 41.97,
+  "end": 42.32
+ },
+ {
+  "word": "a",
+  "start": 42.32,
+  "end": 42.36
+ },
+ {
+  "word": "state",
+  "start": 42.36,
+  "end": 42.81
+ },
+ {
+  "word": "of",
+  "start": 42.81,
+  "end": 42.9
+ },
+ {
+  "word": "emergency",
+  "start": 42.9,
+  "end": 43.43
+ },
+ {
+  "word": "for",
+  "start": 43.43,
+  "end": 43.7
+ },
+ {
+  "word": "Los",
+  "start": 43.7,
+  "end": 43.99
+ },
+ {
+  "word": "Angeles",
+  "start": 43.99,
+  "end": 44.47
+ },
+ {
+  "word": "and",
+  "start": 44.47,
+  "end": 44.62
+ },
+ {
+  "word": "Ventura",
+  "start": 44.62,
+  "end": 45.02
+ },
+ {
+  "word": "counties",
+  "start": 45.02,
+  "end": 45.46
+ },
+ {
+  "word": "More",
+  "start": 45.61,
+  "end": 45.72
+ },
+ {
+  "word": "than",
+  "start": 45.72,
+  "end": 45.84
+ },
+ {
+  "word": "two",
+  "start": 45.84,
+  "end": 46.28
+ },
+ {
+  "word": "hundred",
+  "start": 46.28,
+  "end": 46.66
+ },
+ {
+  "word": "properties",
+  "start": 46.66,
+  "end": 47.2
+ },
+ {
+  "word": "near",
+  "start": 47.2,
+  "end": 47.52
+ },
+ {
+  "word": "old",
+  "start": 47.52,
+  "end": 47.73
+ },
+ {
+  "word": "burn",
+  "start": 47.73,
+  "end": 48.08
+ },
+ {
+  "word": "scars",
+  "start": 48.08,
+  "end": 48.49
+ },
+ {
+  "word": "were",
+  "start": 48.49,
+  "end": 48.7
+ },
+ {
+  "word": "ordered",
+  "start": 48.7,
+  "end": 48.94
+ },
+ {
+  "word": "to",
+  "start": 48.94,
+  "end": 49.07
+ },
+ {
+  "word": "evacuate",
+  "start": 49.07,
+  "end": 49.83
+ },
+ {
+  "word": "Universal",
+  "start": 49.83,
+  "end": 50.23
+ },
+ {
+  "word": "Studios",
+  "start": 50.23,
+  "end": 50.81
+ },
+ {
+  "word": "closed",
+  "start": 50.81,
+  "end": 51.44
+ },
+ {
+  "word": "The",
+  "start": 51.44,
+  "end": 51.57
+ },
+ {
+  "word": "zoo",
+  "start": 51.57,
+  "end": 52.04
+ },
+ {
+  "word": "closed",
+  "start": 52.04,
+  "end": 52.62
+ },
+ {
+  "word": "The",
+  "start": 52.62,
+  "end": 52.71
+ },
+ {
+  "word": "Getty",
+  "start": 52.71,
+  "end": 53.1
+ },
+ {
+  "word": "closed",
+  "start": 53.1,
+  "end": 53.65
+ },
+ {
+  "word": "At",
+  "start": 53.65,
+  "end": 53.89
+ },
+ {
+  "word": "LAX",
+  "start": 53.89,
+  "end": 54.44
+ },
+ {
+  "word": "nearly",
+  "start": 54.44,
+  "end": 54.7
+ },
+ {
+  "word": "four",
+  "start": 54.7,
+  "end": 55.09
+ },
+ {
+  "word": "hundred",
+  "start": 55.09,
+  "end": 55.53
+ },
+ {
+  "word": "flights",
+  "start": 55.53,
+  "end": 55.88
+ },
+ {
+  "word": "were",
+  "start": 55.88,
+  "end": 55.97
+ },
+ {
+  "word": "delayed",
+  "start": 55.97,
+  "end": 56.59
+ },
+ {
+  "word": "Here",
+  "start": 56.59,
+  "end": 56.85
+ },
+ {
+  "word": "is",
+  "start": 56.85,
+  "end": 56.95
+ },
+ {
+  "word": "the",
+  "start": 56.95,
+  "end": 57.03
+ },
+ {
+  "word": "twist",
+  "start": 57.03,
+  "end": 57.49
+ },
+ {
+  "word": "The",
+  "start": 57.49,
+  "end": 57.7
+ },
+ {
+  "word": "hills",
+  "start": 57.7,
+  "end": 58.11
+ },
+ {
+  "word": "that",
+  "start": 58.11,
+  "end": 58.27
+ },
+ {
+  "word": "burned",
+  "start": 58.27,
+  "end": 58.72
+ },
+ {
+  "word": "in",
+  "start": 58.72,
+  "end": 58.82
+ },
+ {
+  "word": "the",
+  "start": 58.82,
+  "end": 58.97
+ },
+ {
+  "word": "January",
+  "start": 58.97,
+  "end": 59.45
+ },
+ {
+  "word": "wildfires",
+  "start": 59.45,
+  "end": 60.15
+ },
+ {
+  "word": "could",
+  "start": 60.15,
+  "end": 60.36
+ },
+ {
+  "word": "no",
+  "start": 60.36,
+  "end": 60.62
+ },
+ {
+  "word": "longer",
+  "start": 60.62,
+  "end": 61.03
+ },
+ {
+  "word": "hold",
+  "start": 61.03,
+  "end": 61.25
+ },
+ {
+  "word": "the",
+  "start": 61.25,
+  "end": 61.31
+ },
+ {
+  "word": "rain",
+  "start": 61.31,
+  "end": 61.67
+ },
+ {
+  "word": "The",
+  "start": 61.67,
+  "end": 61.82
+ },
+ {
+  "word": "ground",
+  "start": 61.82,
+  "end": 62.21
+ },
+ {
+  "word": "gave",
+  "start": 62.21,
+  "end": 62.46
+ },
+ {
+  "word": "way",
+  "start": 62.46,
+  "end": 62.83
+ },
+ {
+  "word": "and",
+  "start": 62.83,
+  "end": 63.03
+ },
+ {
+  "word": "the",
+  "start": 63.03,
+  "end": 63.13
+ },
+ {
+  "word": "water",
+  "start": 63.13,
+  "end": 63.46
+ },
+ {
+  "word": "ran",
+  "start": 63.46,
+  "end": 63.84
+ },
+ {
+  "word": "down",
+  "start": 63.84,
+  "end": 64.28
+ },
+ {
+  "word": "through",
+  "start": 64.28,
+  "end": 64.62
+ },
+ {
+  "word": "the",
+  "start": 64.62,
+  "end": 64.7
+ },
+ {
+  "word": "towns",
+  "start": 64.7,
+  "end": 65.05
+ },
+ {
+  "word": "below",
+  "start": 65.05,
+  "end": 65.48
+ },
+ {
+  "word": "The",
+  "start": 65.65,
+  "end": 65.72
+ },
+ {
+  "word": "Daily",
+  "start": 65.72,
+  "end": 66.11
+ },
+ {
+  "word": "Toon",
+  "start": 66.11,
+  "end": 66.44
+ },
+ {
+  "word": "News",
+  "start": 66.44,
+  "end": 67.02
+ }
+]
