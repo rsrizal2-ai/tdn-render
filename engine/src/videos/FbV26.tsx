@@ -265,7 +265,8 @@ const S7 = ({ t, f }: Ctx) => {
     <Floor kind="tile" a="#16233a" b="#121c30" unit={2.6} w={60} d={52} />
     <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#1d2c49" line={0} />
     <Glow p={[6.5, 8.5, -9.5]} r={3.2} color="#ffd36a" o={0.4} />
-    {/* dawn over the skyline: cranes and scaffolds, the rebuild ahead */}
+    {/* dawn over the skyline: cranes and scaffolds, the rebuild ahead — kept
+        clear of the brand sign, which now sits high at y=8.2 */}
     <Building p={[-8.6, 0, -11.5]} s={[3.6, 7.5, 3]} color="#23233a" seed={3} />
     <Building p={[8.8, 0, -11.5]} s={[3.4, 9.0, 3]} color="#1d1d30" seed={7} />
     <Building p={[-4.6, 0, -12]} s={[3.0, 5.5, 3]} color="#282840" seed={5} />
@@ -280,7 +281,7 @@ const S7 = ({ t, f }: Ctx) => {
     {bK > 0.02 && t < 37.58 ? <group position={[0, 12.4, -10.0]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#101828" frame="#c9a227" lines={[{ t: "TECHNICAL", s: 76, c: "#ffd36a" }, { t: "ESTIMATE ONLY", s: 76, c: "#f5f7fa" }]} /></group> : null}
     {sK > 0.02 && t < 39.23 ? <group position={[0, 9.4, -9.6]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[12.2, 0.95]} text="NOT MONEY PROMISED" bg="#2a0f14" fg="#ff9a8a" size={72} frame="#e5233a" /></group> : null}
     {s2K > 0.02 && t < 41.25 ? <group position={[0, 6.6, -9.2]} scale={[s2K, s2K, 1]}><Sign p={[0, 0, 0]} s={[12.2, 0.95]} text="REBUILDING BARELY BEGUN" bg="#101828" fg="#8ae8ff" size={64} frame="#38b6d9" /></group> : null}
-    {brandK > 0.02 ? <group position={[0, 3.2, -6.5]} scale={[brandK, brandK, 1]}><Sign p={[0, 0, 0]} s={[8.6, 0.95]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={100} frame="#7a4a8c" /></group> : null}
+    {brandK > 0.02 ? <group position={[0, 8.2, -6.5]} scale={[brandK, brandK, 1]}><Sign p={[0, 0, 0]} s={[8.6, 0.95]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={100} frame="#7a4a8c" /></group> : null}
   </>);
 };
 
