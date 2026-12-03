@@ -39,6 +39,15 @@ Branch: prod/premake-1204-mw28 (sparse worktree
 ~/workspace/tdn-render-wt-mw28; full checkout hits disk quota).
 
 Stills QA:
-- (pending)
+- Round 1 — run 47163697938: hook "$450 MILLION" clean, no overlay;
+  "THE PRICE: KEYS TO THE VAULT", "ABSOLUTE PROPERTY", Coinbase
+  $250M tile, "WILL SELL UNPLEDGED BITCOIN", "THE DEBT IS GONE",
+  NFA board big and NOT covered by the bull — all clean. Three boards
+  caught only at pop-in start (frames 345/940/1210) — re-checked in
+  round 2. No defects found. S4 red arrow reads abstract (pillar-like)
+  but covers nothing — left as is.
+- Round 2 — run 47164470578 (frames 375/975/1245): "$883.5 MILLION /
+  DUE ALL AT ONCE", mid-payoff "ONLY A PROMISE / UNSECURED CLAIM",
+  "STILL HOLDS 15,649 BTC" — all full-size and clean. PASS.
 
 Final render: (pending)
