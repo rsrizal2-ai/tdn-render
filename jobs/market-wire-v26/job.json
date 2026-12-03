@@ -1,0 +1,28 @@
+{
+ "composition": "MarketWireV26",
+ "durationInFrames": 1683,
+ "fps": 30,
+ "height": 1280,
+ "job": "market-wire-v26",
+ "output": "market-wire-26-huang-admits-smuggling.mp4",
+ "render": {
+  "concurrency": 3,
+  "gl": "swangle",
+  "scale": 1.5
+ },
+ "stills": {
+  "frames": [
+   15,
+   300,
+   465,
+   750,
+   1275,
+   1540,
+   1650,
+   1680
+  ],
+  "scale": 0.4
+ },
+ "video": "MARKET WIRE #26 — Huang Admits the Chips Were Smuggled (Senate Banking hearing, 3 Dec 2026)",
+ "width": 720
+}

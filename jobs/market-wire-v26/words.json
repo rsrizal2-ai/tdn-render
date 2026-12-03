@@ -1,0 +1,802 @@
+[
+ {
+  "word": "Nvidia's",
+  "start": 0.0,
+  "end": 0.46
+ },
+ {
+  "word": "CEO",
+  "start": 0.46,
+  "end": 1.05
+ },
+ {
+  "word": "just",
+  "start": 1.05,
+  "end": 1.4
+ },
+ {
+  "word": "admitted",
+  "start": 1.4,
+  "end": 1.99
+ },
+ {
+  "word": "under",
+  "start": 1.99,
+  "end": 2.24
+ },
+ {
+  "word": "oath",
+  "start": 2.24,
+  "end": 2.64
+ },
+ {
+  "word": "that",
+  "start": 2.64,
+  "end": 2.91
+ },
+ {
+  "word": "computers",
+  "start": 2.91,
+  "end": 3.47
+ },
+ {
+  "word": "carrying",
+  "start": 3.47,
+  "end": 3.89
+ },
+ {
+  "word": "his",
+  "start": 3.89,
+  "end": 4.11
+ },
+ {
+  "word": "chips",
+  "start": 4.11,
+  "end": 4.44
+ },
+ {
+  "word": "are",
+  "start": 4.44,
+  "end": 4.53
+ },
+ {
+  "word": "being",
+  "start": 4.53,
+  "end": 4.82
+ },
+ {
+  "word": "smuggled",
+  "start": 4.82,
+  "end": 5.52
+ },
+ {
+  "word": "And",
+  "start": 5.52,
+  "end": 5.83
+ },
+ {
+  "word": "the",
+  "start": 5.83,
+  "end": 5.9
+ },
+ {
+  "word": "stock",
+  "start": 5.9,
+  "end": 6.28
+ },
+ {
+  "word": "paid",
+  "start": 6.28,
+  "end": 6.51
+ },
+ {
+  "word": "for",
+  "start": 6.51,
+  "end": 6.72
+ },
+ {
+  "word": "it",
+  "start": 6.72,
+  "end": 7.0
+ },
+ {
+  "word": "Jensen",
+  "start": 7.0,
+  "end": 7.42
+ },
+ {
+  "word": "Huang",
+  "start": 7.42,
+  "end": 7.77
+ },
+ {
+  "word": "faced",
+  "start": 7.77,
+  "end": 8.13
+ },
+ {
+  "word": "the",
+  "start": 8.13,
+  "end": 8.31
+ },
+ {
+  "word": "Senate",
+  "start": 8.31,
+  "end": 8.66
+ },
+ {
+  "word": "Banking",
+  "start": 8.66,
+  "end": 8.99
+ },
+ {
+  "word": "Committee",
+  "start": 8.99,
+  "end": 9.31
+ },
+ {
+  "word": "on",
+  "start": 9.31,
+  "end": 9.43
+ },
+ {
+  "word": "Thursday",
+  "start": 9.43,
+  "end": 9.92
+ },
+ {
+  "word": "in",
+  "start": 10.06,
+  "end": 10.15
+ },
+ {
+  "word": "his",
+  "start": 10.15,
+  "end": 10.32
+ },
+ {
+  "word": "first",
+  "start": 10.32,
+  "end": 10.66
+ },
+ {
+  "word": "public",
+  "start": 10.66,
+  "end": 10.96
+ },
+ {
+  "word": "hearing",
+  "start": 10.96,
+  "end": 11.4
+ },
+ {
+  "word": "Elizabeth",
+  "start": 11.4,
+  "end": 11.75
+ },
+ {
+  "word": "Warren",
+  "start": 11.75,
+  "end": 12.15
+ },
+ {
+  "word": "led",
+  "start": 12.15,
+  "end": 12.52
+ },
+ {
+  "word": "the",
+  "start": 12.52,
+  "end": 12.58
+ },
+ {
+  "word": "grilling",
+  "start": 12.58,
+  "end": 13.02
+ },
+ {
+  "word": "Huang",
+  "start": 13.19,
+  "end": 13.42
+ },
+ {
+  "word": "said",
+  "start": 13.42,
+  "end": 13.8
+ },
+ {
+  "word": "regretfully",
+  "start": 13.95,
+  "end": 14.88
+ },
+ {
+  "word": "I",
+  "start": 14.88,
+  "end": 15.04
+ },
+ {
+  "word": "do",
+  "start": 15.04,
+  "end": 15.42
+ },
+ {
+  "word": "believe",
+  "start": 15.42,
+  "end": 15.85
+ },
+ {
+  "word": "that",
+  "start": 15.85,
+  "end": 15.97
+ },
+ {
+  "word": "computers",
+  "start": 15.97,
+  "end": 16.54
+ },
+ {
+  "word": "are",
+  "start": 16.54,
+  "end": 16.73
+ },
+ {
+  "word": "being",
+  "start": 16.73,
+  "end": 16.96
+ },
+ {
+  "word": "smuggled",
+  "start": 16.96,
+  "end": 17.42
+ },
+ {
+  "word": "with",
+  "start": 17.42,
+  "end": 17.58
+ },
+ {
+  "word": "our",
+  "start": 17.58,
+  "end": 17.69
+ },
+ {
+  "word": "chips",
+  "start": 17.69,
+  "end": 18.0
+ },
+ {
+  "word": "in",
+  "start": 18.0,
+  "end": 18.14
+ },
+ {
+  "word": "it",
+  "start": 18.14,
+  "end": 18.33
+ },
+ {
+  "word": "He",
+  "start": 18.33,
+  "end": 18.46
+ },
+ {
+  "word": "denied",
+  "start": 18.46,
+  "end": 18.91
+ },
+ {
+  "word": "lying",
+  "start": 18.91,
+  "end": 19.4
+ },
+ {
+  "word": "and",
+  "start": 19.4,
+  "end": 19.74
+ },
+ {
+  "word": "denied",
+  "start": 19.74,
+  "end": 20.25
+ },
+ {
+  "word": "ever",
+  "start": 20.25,
+  "end": 20.58
+ },
+ {
+  "word": "giving",
+  "start": 20.58,
+  "end": 20.85
+ },
+ {
+  "word": "sensitive",
+  "start": 20.85,
+  "end": 21.24
+ },
+ {
+  "word": "information",
+  "start": 21.24,
+  "end": 21.76
+ },
+ {
+  "word": "to",
+  "start": 21.76,
+  "end": 22.01
+ },
+ {
+  "word": "Alice",
+  "start": 22.01,
+  "end": 22.43
+ },
+ {
+  "word": "Huang",
+  "start": 22.43,
+  "end": 22.8
+ },
+ {
+  "word": "Alice",
+  "start": 22.98,
+  "end": 23.31
+ },
+ {
+  "word": "Huang",
+  "start": 23.31,
+  "end": 23.58
+ },
+ {
+  "word": "is",
+  "start": 23.58,
+  "end": 23.69
+ },
+ {
+  "word": "a",
+  "start": 23.69,
+  "end": 23.92
+ },
+ {
+  "word": "former",
+  "start": 23.92,
+  "end": 24.31
+ },
+ {
+  "word": "executive",
+  "start": 24.31,
+  "end": 24.8
+ },
+ {
+  "word": "at",
+  "start": 24.8,
+  "end": 24.93
+ },
+ {
+  "word": "Megaspeed",
+  "start": 24.93,
+  "end": 25.9
+ },
+ {
+  "word": "a",
+  "start": 25.9,
+  "end": 26.09
+ },
+ {
+  "word": "Singapore",
+  "start": 26.09,
+  "end": 26.57
+ },
+ {
+  "word": "firm",
+  "start": 26.57,
+  "end": 26.99
+ },
+ {
+  "word": "under",
+  "start": 26.99,
+  "end": 27.23
+ },
+ {
+  "word": "investigation",
+  "start": 27.23,
+  "end": 27.9
+ },
+ {
+  "word": "for",
+  "start": 27.9,
+  "end": 28.21
+ },
+ {
+  "word": "moving",
+  "start": 28.21,
+  "end": 28.6
+ },
+ {
+  "word": "Nvidia",
+  "start": 28.6,
+  "end": 28.98
+ },
+ {
+  "word": "chips",
+  "start": 28.98,
+  "end": 29.29
+ },
+ {
+  "word": "to",
+  "start": 29.29,
+  "end": 29.37
+ },
+ {
+  "word": "China",
+  "start": 29.37,
+  "end": 29.83
+ },
+ {
+  "word": "Senators",
+  "start": 30.01,
+  "end": 30.44
+ },
+ {
+  "word": "call",
+  "start": 30.44,
+  "end": 30.67
+ },
+ {
+  "word": "her",
+  "start": 30.67,
+  "end": 30.9
+ },
+ {
+  "word": "a",
+  "start": 30.9,
+  "end": 31.07
+ },
+ {
+  "word": "suspected",
+  "start": 31.07,
+  "end": 31.67
+ },
+ {
+  "word": "Chinese",
+  "start": 31.67,
+  "end": 32.13
+ },
+ {
+  "word": "spy",
+  "start": 32.13,
+  "end": 32.63
+ },
+ {
+  "word": "Huang",
+  "start": 32.81,
+  "end": 33.01
+ },
+ {
+  "word": "says",
+  "start": 33.01,
+  "end": 33.23
+ },
+ {
+  "word": "he",
+  "start": 33.23,
+  "end": 33.43
+ },
+ {
+  "word": "never",
+  "start": 33.43,
+  "end": 33.83
+ },
+ {
+  "word": "believed",
+  "start": 33.83,
+  "end": 34.2
+ },
+ {
+  "word": "it",
+  "start": 34.2,
+  "end": 34.49
+ },
+ {
+  "word": "The",
+  "start": 34.49,
+  "end": 34.58
+ },
+ {
+  "word": "probes",
+  "start": 34.58,
+  "end": 34.94
+ },
+ {
+  "word": "are",
+  "start": 34.94,
+  "end": 35.01
+ },
+ {
+  "word": "widening",
+  "start": 35.01,
+  "end": 35.53
+ },
+ {
+  "word": "The",
+  "start": 35.53,
+  "end": 35.82
+ },
+ {
+  "word": "Justice",
+  "start": 35.82,
+  "end": 36.21
+ },
+ {
+  "word": "Department",
+  "start": 36.21,
+  "end": 36.66
+ },
+ {
+  "word": "has",
+  "start": 36.66,
+  "end": 36.82
+ },
+ {
+  "word": "sent",
+  "start": 36.82,
+  "end": 37.16
+ },
+ {
+  "word": "Nvidia",
+  "start": 37.16,
+  "end": 37.52
+ },
+ {
+  "word": "subpoenas",
+  "start": 37.52,
+  "end": 38.2
+ },
+ {
+  "word": "The",
+  "start": 38.2,
+  "end": 38.56
+ },
+ {
+  "word": "Securities",
+  "start": 38.56,
+  "end": 39.09
+ },
+ {
+  "word": "and",
+  "start": 39.09,
+  "end": 39.18
+ },
+ {
+  "word": "Exchange",
+  "start": 39.18,
+  "end": 39.62
+ },
+ {
+  "word": "Commission",
+  "start": 39.62,
+  "end": 40.07
+ },
+ {
+  "word": "is",
+  "start": 40.07,
+  "end": 40.32
+ },
+ {
+  "word": "investigating",
+  "start": 40.32,
+  "end": 40.94
+ },
+ {
+  "word": "its",
+  "start": 40.94,
+  "end": 41.05
+ },
+ {
+  "word": "accounting",
+  "start": 41.05,
+  "end": 41.7
+ },
+ {
+  "word": "after",
+  "start": 41.7,
+  "end": 42.08
+ },
+ {
+  "word": "twenty-three",
+  "start": 42.08,
+  "end": 42.77
+ },
+ {
+  "word": "point",
+  "start": 42.77,
+  "end": 42.99
+ },
+ {
+  "word": "seven",
+  "start": 42.99,
+  "end": 43.34
+ },
+ {
+  "word": "billion",
+  "start": 43.34,
+  "end": 43.95
+ },
+ {
+  "word": "dollars",
+  "start": 43.95,
+  "end": 44.38
+ },
+ {
+  "word": "in",
+  "start": 44.38,
+  "end": 44.49
+ },
+ {
+  "word": "Singapore",
+  "start": 44.49,
+  "end": 44.97
+ },
+ {
+  "word": "sales",
+  "start": 44.97,
+  "end": 45.32
+ },
+ {
+  "word": "vanished",
+  "start": 45.32,
+  "end": 45.99
+ },
+ {
+  "word": "from",
+  "start": 45.99,
+  "end": 46.14
+ },
+ {
+  "word": "its",
+  "start": 46.14,
+  "end": 46.26
+ },
+ {
+  "word": "reports",
+  "start": 46.26,
+  "end": 46.78
+ },
+ {
+  "word": "Trump",
+  "start": 46.98,
+  "end": 47.23
+ },
+ {
+  "word": "defended",
+  "start": 47.23,
+  "end": 47.8
+ },
+ {
+  "word": "him",
+  "start": 47.8,
+  "end": 47.97
+ },
+ {
+  "word": "in",
+  "start": 47.97,
+  "end": 48.06
+ },
+ {
+  "word": "the",
+  "start": 48.06,
+  "end": 48.13
+ },
+ {
+  "word": "hearing",
+  "start": 48.13,
+  "end": 48.53
+ },
+ {
+  "word": "It",
+  "start": 48.72,
+  "end": 48.79
+ },
+ {
+  "word": "did",
+  "start": 48.79,
+  "end": 48.96
+ },
+ {
+  "word": "not",
+  "start": 48.96,
+  "end": 49.35
+ },
+ {
+  "word": "save",
+  "start": 49.35,
+  "end": 49.6
+ },
+ {
+  "word": "the",
+  "start": 49.6,
+  "end": 49.69
+ },
+ {
+  "word": "stock",
+  "start": 49.69,
+  "end": 50.25
+ },
+ {
+  "word": "Nvidia",
+  "start": 50.25,
+  "end": 50.6
+ },
+ {
+  "word": "slipped",
+  "start": 50.6,
+  "end": 50.96
+ },
+ {
+  "word": "two",
+  "start": 50.96,
+  "end": 51.35
+ },
+ {
+  "word": "percent",
+  "start": 51.35,
+  "end": 51.81
+ },
+ {
+  "word": "on",
+  "start": 51.81,
+  "end": 51.9
+ },
+ {
+  "word": "the",
+  "start": 51.9,
+  "end": 51.96
+ },
+ {
+  "word": "day",
+  "start": 51.96,
+  "end": 52.26
+ },
+ {
+  "word": "after",
+  "start": 52.4,
+  "end": 52.58
+ },
+ {
+  "word": "falling",
+  "start": 52.58,
+  "end": 52.88
+ },
+ {
+  "word": "three",
+  "start": 52.88,
+  "end": 53.32
+ },
+ {
+  "word": "percent",
+  "start": 53.32,
+  "end": 53.75
+ },
+ {
+  "word": "on",
+  "start": 53.75,
+  "end": 53.85
+ },
+ {
+  "word": "Wednesday",
+  "start": 53.85,
+  "end": 54.39
+ },
+ {
+  "word": "Not",
+  "start": 54.59,
+  "end": 54.97
+ },
+ {
+  "word": "financial",
+  "start": 54.97,
+  "end": 55.47
+ },
+ {
+  "word": "advice",
+  "start": 55.47,
+  "end": 56.0
+ }
+]
