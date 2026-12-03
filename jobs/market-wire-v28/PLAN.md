@@ -1,0 +1,44 @@
+# Market Wire v28 — Trump Media Handed Over Its Bitcoin
+
+Story: Trump Media borrowed $450M against its bitcoin to retire $883.5M
+of convertible notes (CoinDesk 1 Dec 2026; CoinTelegraph; TheStreet).
+The Dec 3 CoinDesk follow-up: Blockchain.com's BVI arm lent $200M at
+8.15% and took OWNERSHIP of the pledged bitcoin ("absolute property" —
+it can sell, lend or stake the coins without telling Trump Media; Trump
+Media keeps only an unsecured claim for the same bitcoin). Coinbase
+Credit lent the other $250M as a normal secured loan (Fed funds ceiling
++ 1.5pp, matures 27 Sep 2027). Trump Media still holds 15,649 BTC
+(end-Sep, ~$930M); interim CEO Kevin McGurn says it will sell
+unpledged bitcoin to fund operations. Payoff (only a promise /
+unsecured claim) delivered mid-video (~31.4 s board). Ends "Not
+financial advice."
+Verified 4 Dec 2026 (CoinDesk 1 + 3 Dec 2026; CoinTelegraph 1 Dec 2026;
+TheStreet 1 Dec 2026). The exact amount of bitcoin pledged to the two
+new lenders was NOT disclosed in the filings — the script does not state
+one (CoinDesk's implied ~$627M / ~10,600 BTC estimate is logged in
+story.md only, not narrated).
+
+Script: 165 words, Helio avocado_v2:MAI_03 speed 110, trimmed 55.65 s.
+Alignment 165/165 tokens (pocketsphinx, .venv-align; spoken.json
+overrides: forty-nine, eighty-three, unpledged, Coinbase, Social's,
+Blockchain's).
+Mix: -15.7 LUFS integrated, TP -1.4 dBTP, 15 SFX events (mix_sfx.py
+--lufs -15).
+CUTS = [0, 17.32, 31.25, 44.38, 48.55, 55.65] — 1672 frames @30fps.
+Composition: MarketWireV28, 720x1280, render scale 1.5, gl swangle,
+concurrency 3.
+Hook frame 1: board "$450 MILLION / TRUMP MEDIA'S BITCOIN LOAN" big
+text, NO chip/overlay over the hook board (MW #18/#20 lesson).
+Payoff mid-video: S3 opens (~31.4 s) with board "ONLY A PROMISE /
+UNSECURED CLAIM" — the ownership transfer + Coinbase contrast delivered
+mid-video.
+Title: "Trump Media Handed Over Its Bitcoin"
+Kit: ~/workspace/market-wire/twenty-eighth-reel/
+Production only — DO NOT RELEASE. NFA final-frame check mandatory.
+Branch: prod/premake-1204-mw28 (sparse worktree
+~/workspace/tdn-render-wt-mw28; full checkout hits disk quota).
+
+Stills QA:
+- (pending)
+
+Final render: (pending)

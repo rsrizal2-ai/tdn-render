@@ -1,0 +1,827 @@
+[
+ {
+  "word": "Four",
+  "start": 0.0,
+  "end": 0.27
+ },
+ {
+  "word": "hundred",
+  "start": 0.27,
+  "end": 0.54
+ },
+ {
+  "word": "fifty",
+  "start": 0.54,
+  "end": 0.88
+ },
+ {
+  "word": "million",
+  "start": 0.88,
+  "end": 1.39
+ },
+ {
+  "word": "dollars",
+  "start": 1.39,
+  "end": 1.82
+ },
+ {
+  "word": "That",
+  "start": 1.96,
+  "end": 2.22
+ },
+ {
+  "word": "is",
+  "start": 2.22,
+  "end": 2.34
+ },
+ {
+  "word": "what",
+  "start": 2.34,
+  "end": 2.5
+ },
+ {
+  "word": "Trump",
+  "start": 2.5,
+  "end": 2.77
+ },
+ {
+  "word": "Media",
+  "start": 2.77,
+  "end": 3.14
+ },
+ {
+  "word": "just",
+  "start": 3.14,
+  "end": 3.36
+ },
+ {
+  "word": "borrowed",
+  "start": 3.36,
+  "end": 3.89
+ },
+ {
+  "word": "against",
+  "start": 3.89,
+  "end": 4.22
+ },
+ {
+  "word": "its",
+  "start": 4.22,
+  "end": 4.34
+ },
+ {
+  "word": "own",
+  "start": 4.34,
+  "end": 4.65
+ },
+ {
+  "word": "bitcoin",
+  "start": 4.65,
+  "end": 5.22
+ },
+ {
+  "word": "The",
+  "start": 5.22,
+  "end": 5.3
+ },
+ {
+  "word": "price",
+  "start": 5.3,
+  "end": 5.71
+ },
+ {
+  "word": "handing",
+  "start": 5.85,
+  "end": 6.18
+ },
+ {
+  "word": "over",
+  "start": 6.18,
+  "end": 6.32
+ },
+ {
+  "word": "the",
+  "start": 6.32,
+  "end": 6.4
+ },
+ {
+  "word": "keys",
+  "start": 6.4,
+  "end": 6.82
+ },
+ {
+  "word": "to",
+  "start": 6.82,
+  "end": 6.94
+ },
+ {
+  "word": "the",
+  "start": 6.94,
+  "end": 7.02
+ },
+ {
+  "word": "vault",
+  "start": 7.02,
+  "end": 7.48
+ },
+ {
+  "word": "Truth",
+  "start": 7.66,
+  "end": 7.91
+ },
+ {
+  "word": "Social's",
+  "start": 7.91,
+  "end": 8.27
+ },
+ {
+  "word": "parent",
+  "start": 8.27,
+  "end": 8.69
+ },
+ {
+  "word": "needed",
+  "start": 8.69,
+  "end": 9.05
+ },
+ {
+  "word": "cash",
+  "start": 9.05,
+  "end": 9.65
+ },
+ {
+  "word": "On",
+  "start": 9.65,
+  "end": 9.8
+ },
+ {
+  "word": "Monday",
+  "start": 9.8,
+  "end": 10.24
+ },
+ {
+  "word": "every",
+  "start": 10.35,
+  "end": 10.66
+ },
+ {
+  "word": "noteholder",
+  "start": 10.66,
+  "end": 11.17
+ },
+ {
+  "word": "demanded",
+  "start": 11.17,
+  "end": 11.76
+ },
+ {
+  "word": "their",
+  "start": 11.76,
+  "end": 11.87
+ },
+ {
+  "word": "money",
+  "start": 11.87,
+  "end": 12.12
+ },
+ {
+  "word": "back",
+  "start": 12.12,
+  "end": 12.57
+ },
+ {
+  "word": "eight",
+  "start": 12.57,
+  "end": 12.74
+ },
+ {
+  "word": "hundred",
+  "start": 12.74,
+  "end": 13.07
+ },
+ {
+  "word": "eighty-three",
+  "start": 13.07,
+  "end": 13.54
+ },
+ {
+  "word": "point",
+  "start": 13.54,
+  "end": 13.78
+ },
+ {
+  "word": "five",
+  "start": 13.78,
+  "end": 14.02
+ },
+ {
+  "word": "million",
+  "start": 14.02,
+  "end": 14.57
+ },
+ {
+  "word": "dollars",
+  "start": 14.57,
+  "end": 15.01
+ },
+ {
+  "word": "all",
+  "start": 15.01,
+  "end": 15.38
+ },
+ {
+  "word": "at",
+  "start": 15.38,
+  "end": 15.45
+ },
+ {
+  "word": "once",
+  "start": 15.45,
+  "end": 15.83
+ },
+ {
+  "word": "Trump",
+  "start": 16.04,
+  "end": 16.25
+ },
+ {
+  "word": "Media",
+  "start": 16.25,
+  "end": 16.54
+ },
+ {
+  "word": "paid",
+  "start": 16.54,
+  "end": 16.79
+ },
+ {
+  "word": "them",
+  "start": 16.79,
+  "end": 16.94
+ },
+ {
+  "word": "off",
+  "start": 16.94,
+  "end": 17.32
+ },
+ {
+  "word": "But",
+  "start": 17.32,
+  "end": 17.63
+ },
+ {
+  "word": "read",
+  "start": 17.63,
+  "end": 17.9
+ },
+ {
+  "word": "the",
+  "start": 17.9,
+  "end": 17.96
+ },
+ {
+  "word": "fine",
+  "start": 17.96,
+  "end": 18.26
+ },
+ {
+  "word": "print",
+  "start": 18.26,
+  "end": 18.57
+ },
+ {
+  "word": "Blockchain's",
+  "start": 18.71,
+  "end": 19.29
+ },
+ {
+  "word": "offshore",
+  "start": 19.29,
+  "end": 19.88
+ },
+ {
+  "word": "arm",
+  "start": 19.88,
+  "end": 20.13
+ },
+ {
+  "word": "lent",
+  "start": 20.13,
+  "end": 20.43
+ },
+ {
+  "word": "two",
+  "start": 20.43,
+  "end": 20.77
+ },
+ {
+  "word": "hundred",
+  "start": 20.77,
+  "end": 21.03
+ },
+ {
+  "word": "million",
+  "start": 21.03,
+  "end": 21.43
+ },
+ {
+  "word": "at",
+  "start": 21.43,
+  "end": 21.81
+ },
+ {
+  "word": "eight",
+  "start": 21.81,
+  "end": 22.02
+ },
+ {
+  "word": "point",
+  "start": 22.02,
+  "end": 22.24
+ },
+ {
+  "word": "one",
+  "start": 22.24,
+  "end": 22.52
+ },
+ {
+  "word": "five",
+  "start": 22.52,
+  "end": 22.8
+ },
+ {
+  "word": "percent",
+  "start": 22.8,
+  "end": 23.36
+ },
+ {
+  "word": "and",
+  "start": 23.36,
+  "end": 23.74
+ },
+ {
+  "word": "took",
+  "start": 23.74,
+  "end": 24.0
+ },
+ {
+  "word": "ownership",
+  "start": 24.0,
+  "end": 24.54
+ },
+ {
+  "word": "of",
+  "start": 24.54,
+  "end": 24.64
+ },
+ {
+  "word": "the",
+  "start": 24.64,
+  "end": 24.72
+ },
+ {
+  "word": "pledged",
+  "start": 24.72,
+  "end": 25.13
+ },
+ {
+  "word": "bitcoin",
+  "start": 25.13,
+  "end": 25.72
+ },
+ {
+  "word": "Those",
+  "start": 25.72,
+  "end": 25.93
+ },
+ {
+  "word": "coins",
+  "start": 25.93,
+  "end": 26.23
+ },
+ {
+  "word": "are",
+  "start": 26.23,
+  "end": 26.31
+ },
+ {
+  "word": "now",
+  "start": 26.31,
+  "end": 26.54
+ },
+ {
+  "word": "its",
+  "start": 26.54,
+  "end": 26.75
+ },
+ {
+  "word": "absolute",
+  "start": 26.75,
+  "end": 27.41
+ },
+ {
+  "word": "property",
+  "start": 27.41,
+  "end": 27.98
+ },
+ {
+  "word": "It",
+  "start": 27.98,
+  "end": 28.08
+ },
+ {
+  "word": "can",
+  "start": 28.08,
+  "end": 28.26
+ },
+ {
+  "word": "sell",
+  "start": 28.26,
+  "end": 28.73
+ },
+ {
+  "word": "or",
+  "start": 28.73,
+  "end": 28.91
+ },
+ {
+  "word": "stake",
+  "start": 28.91,
+  "end": 29.31
+ },
+ {
+  "word": "them",
+  "start": 29.31,
+  "end": 29.56
+ },
+ {
+  "word": "without",
+  "start": 29.67,
+  "end": 30.11
+ },
+ {
+  "word": "telling",
+  "start": 30.11,
+  "end": 30.44
+ },
+ {
+  "word": "Trump",
+  "start": 30.44,
+  "end": 30.68
+ },
+ {
+  "word": "Media",
+  "start": 30.68,
+  "end": 31.04
+ },
+ {
+  "word": "Trump",
+  "start": 31.25,
+  "end": 31.48
+ },
+ {
+  "word": "Media",
+  "start": 31.48,
+  "end": 31.81
+ },
+ {
+  "word": "gets",
+  "start": 31.81,
+  "end": 32.06
+ },
+ {
+  "word": "only",
+  "start": 32.06,
+  "end": 32.32
+ },
+ {
+  "word": "a",
+  "start": 32.32,
+  "end": 32.37
+ },
+ {
+  "word": "promise",
+  "start": 32.37,
+  "end": 33.05
+ },
+ {
+  "word": "an",
+  "start": 33.17,
+  "end": 33.26
+ },
+ {
+  "word": "unsecured",
+  "start": 33.4,
+  "end": 33.96
+ },
+ {
+  "word": "claim",
+  "start": 33.96,
+  "end": 34.3
+ },
+ {
+  "word": "for",
+  "start": 34.3,
+  "end": 34.39
+ },
+ {
+  "word": "the",
+  "start": 34.39,
+  "end": 34.48
+ },
+ {
+  "word": "same",
+  "start": 34.48,
+  "end": 34.92
+ },
+ {
+  "word": "bitcoin",
+  "start": 34.92,
+  "end": 35.49
+ },
+ {
+  "word": "someday",
+  "start": 35.61,
+  "end": 36.01
+ },
+ {
+  "word": "Coinbase",
+  "start": 36.3,
+  "end": 36.77
+ },
+ {
+  "word": "lent",
+  "start": 36.77,
+  "end": 37.01
+ },
+ {
+  "word": "the",
+  "start": 37.01,
+  "end": 37.22
+ },
+ {
+  "word": "other",
+  "start": 37.22,
+  "end": 37.46
+ },
+ {
+  "word": "two",
+  "start": 37.46,
+  "end": 37.64
+ },
+ {
+  "word": "hundred",
+  "start": 37.64,
+  "end": 37.86
+ },
+ {
+  "word": "fifty",
+  "start": 37.86,
+  "end": 38.13
+ },
+ {
+  "word": "million",
+  "start": 38.13,
+  "end": 38.51
+ },
+ {
+  "word": "secured",
+  "start": 38.67,
+  "end": 39.42
+ },
+ {
+  "word": "not",
+  "start": 39.42,
+  "end": 39.75
+ },
+ {
+  "word": "owned",
+  "start": 39.75,
+  "end": 40.31
+ },
+ {
+  "word": "Trump",
+  "start": 40.31,
+  "end": 40.52
+ },
+ {
+  "word": "Media",
+  "start": 40.52,
+  "end": 40.78
+ },
+ {
+  "word": "still",
+  "start": 40.78,
+  "end": 41.21
+ },
+ {
+  "word": "holds",
+  "start": 41.21,
+  "end": 41.53
+ },
+ {
+  "word": "fifteen",
+  "start": 41.53,
+  "end": 42.1
+ },
+ {
+  "word": "thousand",
+  "start": 42.1,
+  "end": 42.52
+ },
+ {
+  "word": "six",
+  "start": 42.52,
+  "end": 42.88
+ },
+ {
+  "word": "hundred",
+  "start": 42.88,
+  "end": 43.11
+ },
+ {
+  "word": "forty-nine",
+  "start": 43.11,
+  "end": 43.76
+ },
+ {
+  "word": "bitcoin",
+  "start": 43.76,
+  "end": 44.24
+ },
+ {
+  "word": "Its",
+  "start": 44.38,
+  "end": 44.63
+ },
+ {
+  "word": "chief",
+  "start": 44.63,
+  "end": 44.87
+ },
+ {
+  "word": "executive",
+  "start": 44.87,
+  "end": 45.38
+ },
+ {
+  "word": "says",
+  "start": 45.38,
+  "end": 45.65
+ },
+ {
+  "word": "it",
+  "start": 45.65,
+  "end": 45.72
+ },
+ {
+  "word": "will",
+  "start": 45.72,
+  "end": 45.85
+ },
+ {
+  "word": "sell",
+  "start": 45.85,
+  "end": 46.31
+ },
+ {
+  "word": "unpledged",
+  "start": 46.31,
+  "end": 46.93
+ },
+ {
+  "word": "bitcoin",
+  "start": 46.93,
+  "end": 47.36
+ },
+ {
+  "word": "to",
+  "start": 47.36,
+  "end": 47.51
+ },
+ {
+  "word": "fund",
+  "start": 47.51,
+  "end": 47.82
+ },
+ {
+  "word": "the",
+  "start": 47.82,
+  "end": 47.9
+ },
+ {
+  "word": "business",
+  "start": 47.9,
+  "end": 48.37
+ },
+ {
+  "word": "The",
+  "start": 48.55,
+  "end": 48.64
+ },
+ {
+  "word": "debt",
+  "start": 48.64,
+  "end": 48.96
+ },
+ {
+  "word": "that",
+  "start": 48.96,
+  "end": 49.12
+ },
+ {
+  "word": "bought",
+  "start": 49.12,
+  "end": 49.47
+ },
+ {
+  "word": "the",
+  "start": 49.47,
+  "end": 49.55
+ },
+ {
+  "word": "bitcoin",
+  "start": 49.55,
+  "end": 49.98
+ },
+ {
+  "word": "is",
+  "start": 49.98,
+  "end": 50.09
+ },
+ {
+  "word": "gone",
+  "start": 50.09,
+  "end": 50.55
+ },
+ {
+  "word": "The",
+  "start": 50.74,
+  "end": 50.94
+ },
+ {
+  "word": "bitcoin",
+  "start": 50.94,
+  "end": 51.43
+ },
+ {
+  "word": "behind",
+  "start": 51.43,
+  "end": 51.67
+ },
+ {
+  "word": "the",
+  "start": 51.67,
+  "end": 51.73
+ },
+ {
+  "word": "new",
+  "start": 51.73,
+  "end": 52.02
+ },
+ {
+  "word": "loan",
+  "start": 52.02,
+  "end": 52.46
+ },
+ {
+  "word": "may",
+  "start": 52.46,
+  "end": 52.7
+ },
+ {
+  "word": "already",
+  "start": 52.7,
+  "end": 53.33
+ },
+ {
+  "word": "be",
+  "start": 53.33,
+  "end": 53.48
+ },
+ {
+  "word": "gone",
+  "start": 53.48,
+  "end": 53.77
+ },
+ {
+  "word": "too",
+  "start": 53.77,
+  "end": 54.07
+ },
+ {
+  "word": "Not",
+  "start": 54.27,
+  "end": 54.63
+ },
+ {
+  "word": "financial",
+  "start": 54.63,
+  "end": 55.12
+ },
+ {
+  "word": "advice",
+  "start": 55.12,
+  "end": 55.65
+ }
+]
