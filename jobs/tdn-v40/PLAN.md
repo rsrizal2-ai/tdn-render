@@ -41,5 +41,25 @@ Production only — the 17:00 session releases (YouTube/TikTok/Instagram;
 NOT Facebook).
 
 Stills QA:
-- Round 1 — run (pending)
+- Round 1 — run 47164461387 (frames 75/420/660/780/1230/1680/1830/2190):
+  DEFECTS — S3 stamp "ONE RING, ONE VOTE" text fragmented/cut at both
+  edges (CanvasPlane measureText font race); S4 board "53 CONSTITUENCIES /
+  7 CANDIDATES" 2nd line clipped by counting panel; S1 stamp "WITH
+  MARBLES" top clipped by hook board; S2/S4/S5/S6 side persons out of
+  frame; S5 drums cut at edges.
+- Fix commit cac58bf: deterministic stamp font size (no measureText);
+  S1 stamp y 9.2 -> 8.2; S4 counting panel y 6.4 -> 4.8; S5 drums
+  +-4.4 -> +-4.0; persons +-5.6 -> +-4.8 (S2/S4/S5/S6); S4 drum -4.4 -> -3.6.
+- Round 2 — run 47166171007: S4 FIXED (board + panel + persons clean);
+  S6 stamp correct size; S1 stamp clear; S5/S2 persons in frame. STILL
+  BROKEN — S3 gold stamp still fragmented (same as round 1).
+- Fix commit 5190dbd: S3 + S5 gold stamps replaced by Boards (proven
+  component); added still frame 1520 (S5 board check).
+- Round 3 — run 47168129140 (frames +1520): S5 board "HE PROMISED / ONE
+  TERM" PERFECT; S2/S4/S6/S7 clean; S3 board "ONE RING, / ONE VOTE"
+  both lines legible BUT a dark rectangle overlays the board's
+  center-top, dimming the middle letters of "ONE RING," (no frame
+  visible on that board). Suspected still-only texture artifact —
+  VERIFY on final MP4 frame grabs (authoritative check); fix if it
+  persists there.
 Final render: run (pending)
