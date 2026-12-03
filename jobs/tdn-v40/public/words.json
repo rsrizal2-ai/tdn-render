@@ -1,0 +1,1002 @@
+[
+ {
+  "word": "One",
+  "start": 0.0,
+  "end": 0.42
+ },
+ {
+  "word": "point",
+  "start": 0.42,
+  "end": 0.68
+ },
+ {
+  "word": "one",
+  "start": 0.68,
+  "end": 0.94
+ },
+ {
+  "word": "million",
+  "start": 0.94,
+  "end": 1.5
+ },
+ {
+  "word": "voters",
+  "start": 1.5,
+  "end": 2.03
+ },
+ {
+  "word": "Zero",
+  "start": 2.15,
+  "end": 2.56
+ },
+ {
+  "word": "ballot",
+  "start": 2.56,
+  "end": 2.85
+ },
+ {
+  "word": "papers",
+  "start": 2.85,
+  "end": 3.42
+ },
+ {
+  "word": "On",
+  "start": 3.42,
+  "end": 3.59
+ },
+ {
+  "word": "Saturday",
+  "start": 3.59,
+  "end": 4.12
+ },
+ {
+  "word": "The",
+  "start": 4.12,
+  "end": 4.34
+ },
+ {
+  "word": "Gambia",
+  "start": 4.34,
+  "end": 4.84
+ },
+ {
+  "word": "picks",
+  "start": 4.84,
+  "end": 5.15
+ },
+ {
+  "word": "its",
+  "start": 5.15,
+  "end": 5.29
+ },
+ {
+  "word": "next",
+  "start": 5.29,
+  "end": 5.58
+ },
+ {
+  "word": "president",
+  "start": 5.58,
+  "end": 6.18
+ },
+ {
+  "word": "with",
+  "start": 6.18,
+  "end": 6.51
+ },
+ {
+  "word": "marbles",
+  "start": 6.51,
+  "end": 7.29
+ },
+ {
+  "word": "One",
+  "start": 7.29,
+  "end": 7.58
+ },
+ {
+  "word": "marble",
+  "start": 7.58,
+  "end": 7.99
+ },
+ {
+  "word": "could",
+  "start": 7.99,
+  "end": 8.26
+ },
+ {
+  "word": "decide",
+  "start": 8.26,
+  "end": 8.74
+ },
+ {
+  "word": "everything",
+  "start": 8.74,
+  "end": 9.3
+ },
+ {
+  "word": "Mainland",
+  "start": 9.49,
+  "end": 9.91
+ },
+ {
+  "word": "Africa's",
+  "start": 9.91,
+  "end": 10.28
+ },
+ {
+  "word": "smallest",
+  "start": 10.28,
+  "end": 10.85
+ },
+ {
+  "word": "country",
+  "start": 10.85,
+  "end": 11.23
+ },
+ {
+  "word": "runs",
+  "start": 11.35,
+  "end": 11.56
+ },
+ {
+  "word": "the",
+  "start": 11.56,
+  "end": 11.62
+ },
+ {
+  "word": "world's",
+  "start": 11.62,
+  "end": 11.95
+ },
+ {
+  "word": "last",
+  "start": 11.95,
+  "end": 12.44
+ },
+ {
+  "word": "marble",
+  "start": 12.44,
+  "end": 12.95
+ },
+ {
+  "word": "election",
+  "start": 12.95,
+  "end": 13.41
+ },
+ {
+  "word": "No",
+  "start": 13.51,
+  "end": 13.68
+ },
+ {
+  "word": "paper",
+  "start": 13.68,
+  "end": 14.24
+ },
+ {
+  "word": "No",
+  "start": 14.24,
+  "end": 14.47
+ },
+ {
+  "word": "machines",
+  "start": 14.47,
+  "end": 15.02
+ },
+ {
+  "word": "No",
+  "start": 15.02,
+  "end": 15.28
+ },
+ {
+  "word": "screens",
+  "start": 15.28,
+  "end": 15.98
+ },
+ {
+  "word": "Here's",
+  "start": 15.98,
+  "end": 16.14
+ },
+ {
+  "word": "how",
+  "start": 16.14,
+  "end": 16.25
+ },
+ {
+  "word": "it",
+  "start": 16.25,
+  "end": 16.31
+ },
+ {
+  "word": "works",
+  "start": 16.31,
+  "end": 16.62
+ },
+ {
+  "word": "Each",
+  "start": 16.8,
+  "end": 17.03
+ },
+ {
+  "word": "voter",
+  "start": 17.03,
+  "end": 17.48
+ },
+ {
+  "word": "gets",
+  "start": 17.48,
+  "end": 17.66
+ },
+ {
+  "word": "a",
+  "start": 17.66,
+  "end": 17.71
+ },
+ {
+  "word": "single",
+  "start": 17.71,
+  "end": 18.28
+ },
+ {
+  "word": "glass",
+  "start": 18.28,
+  "end": 18.65
+ },
+ {
+  "word": "marble",
+  "start": 18.65,
+  "end": 19.04
+ },
+ {
+  "word": "They",
+  "start": 19.04,
+  "end": 19.26
+ },
+ {
+  "word": "drop",
+  "start": 19.26,
+  "end": 19.55
+ },
+ {
+  "word": "it",
+  "start": 19.55,
+  "end": 19.62
+ },
+ {
+  "word": "into",
+  "start": 19.62,
+  "end": 19.84
+ },
+ {
+  "word": "a",
+  "start": 19.84,
+  "end": 19.87
+ },
+ {
+  "word": "metal",
+  "start": 19.87,
+  "end": 20.21
+ },
+ {
+  "word": "drum",
+  "start": 20.21,
+  "end": 20.71
+ },
+ {
+  "word": "carrying",
+  "start": 20.71,
+  "end": 21.08
+ },
+ {
+  "word": "their",
+  "start": 21.08,
+  "end": 21.19
+ },
+ {
+  "word": "candidate's",
+  "start": 21.19,
+  "end": 21.66
+ },
+ {
+  "word": "photo",
+  "start": 21.66,
+  "end": 22.07
+ },
+ {
+  "word": "Inside",
+  "start": 22.27,
+  "end": 22.96
+ },
+ {
+  "word": "the",
+  "start": 22.96,
+  "end": 23.03
+ },
+ {
+  "word": "marble",
+  "start": 23.03,
+  "end": 23.34
+ },
+ {
+  "word": "strikes",
+  "start": 23.34,
+  "end": 23.73
+ },
+ {
+  "word": "a",
+  "start": 23.73,
+  "end": 23.77
+ },
+ {
+  "word": "bicycle",
+  "start": 23.77,
+  "end": 24.33
+ },
+ {
+  "word": "bell",
+  "start": 24.33,
+  "end": 24.75
+ },
+ {
+  "word": "Ding",
+  "start": 24.75,
+  "end": 25.37
+ },
+ {
+  "word": "One",
+  "start": 25.37,
+  "end": 25.64
+ },
+ {
+  "word": "ring",
+  "start": 25.64,
+  "end": 26.18
+ },
+ {
+  "word": "one",
+  "start": 26.18,
+  "end": 26.43
+ },
+ {
+  "word": "vote",
+  "start": 26.43,
+  "end": 26.94
+ },
+ {
+  "word": "It",
+  "start": 26.94,
+  "end": 27.05
+ },
+ {
+  "word": "started",
+  "start": 27.05,
+  "end": 27.39
+ },
+ {
+  "word": "in",
+  "start": 27.39,
+  "end": 27.48
+ },
+ {
+  "word": "the",
+  "start": 27.48,
+  "end": 27.65
+ },
+ {
+  "word": "nineteen",
+  "start": 27.65,
+  "end": 28.1
+ },
+ {
+  "word": "sixties",
+  "start": 28.1,
+  "end": 28.72
+ },
+ {
+  "word": "so",
+  "start": 28.72,
+  "end": 29.04
+ },
+ {
+  "word": "people",
+  "start": 29.04,
+  "end": 29.34
+ },
+ {
+  "word": "who",
+  "start": 29.34,
+  "end": 29.47
+ },
+ {
+  "word": "could",
+  "start": 29.47,
+  "end": 29.69
+ },
+ {
+  "word": "not",
+  "start": 29.69,
+  "end": 29.89
+ },
+ {
+  "word": "read",
+  "start": 29.89,
+  "end": 30.28
+ },
+ {
+  "word": "could",
+  "start": 30.28,
+  "end": 30.51
+ },
+ {
+  "word": "still",
+  "start": 30.51,
+  "end": 30.79
+ },
+ {
+  "word": "vote",
+  "start": 30.79,
+  "end": 31.29
+ },
+ {
+  "word": "When",
+  "start": 31.29,
+  "end": 31.49
+ },
+ {
+  "word": "polls",
+  "start": 31.49,
+  "end": 31.79
+ },
+ {
+  "word": "close",
+  "start": 31.79,
+  "end": 32.27
+ },
+ {
+  "word": "officials",
+  "start": 32.27,
+  "end": 32.7
+ },
+ {
+  "word": "pour",
+  "start": 32.7,
+  "end": 33.07
+ },
+ {
+  "word": "the",
+  "start": 33.07,
+  "end": 33.15
+ },
+ {
+  "word": "marbles",
+  "start": 33.15,
+  "end": 33.59
+ },
+ {
+  "word": "onto",
+  "start": 33.59,
+  "end": 33.89
+ },
+ {
+  "word": "boards",
+  "start": 33.89,
+  "end": 34.38
+ },
+ {
+  "word": "drilled",
+  "start": 34.38,
+  "end": 34.72
+ },
+ {
+  "word": "with",
+  "start": 34.72,
+  "end": 34.83
+ },
+ {
+  "word": "holes",
+  "start": 34.83,
+  "end": 35.36
+ },
+ {
+  "word": "and",
+  "start": 35.36,
+  "end": 35.57
+ },
+ {
+  "word": "count",
+  "start": 35.57,
+  "end": 35.87
+ },
+ {
+  "word": "them",
+  "start": 35.87,
+  "end": 35.98
+ },
+ {
+  "word": "in",
+  "start": 35.98,
+  "end": 36.07
+ },
+ {
+  "word": "front",
+  "start": 36.07,
+  "end": 36.34
+ },
+ {
+  "word": "of",
+  "start": 36.34,
+  "end": 36.4
+ },
+ {
+  "word": "everyone",
+  "start": 36.4,
+  "end": 36.93
+ },
+ {
+  "word": "Seventeen",
+  "start": 37.08,
+  "end": 37.7
+ },
+ {
+  "word": "hundred",
+  "start": 37.7,
+  "end": 38.03
+ },
+ {
+  "word": "and",
+  "start": 38.03,
+  "end": 38.15
+ },
+ {
+  "word": "seventy-three",
+  "start": 38.15,
+  "end": 39.01
+ },
+ {
+  "word": "polling",
+  "start": 39.01,
+  "end": 39.34
+ },
+ {
+  "word": "stations",
+  "start": 39.34,
+  "end": 39.92
+ },
+ {
+  "word": "Fifty-three",
+  "start": 39.92,
+  "end": 40.61
+ },
+ {
+  "word": "constituencies",
+  "start": 40.61,
+  "end": 41.56
+ },
+ {
+  "word": "Seven",
+  "start": 41.56,
+  "end": 42.12
+ },
+ {
+  "word": "candidates",
+  "start": 42.12,
+  "end": 42.67
+ },
+ {
+  "word": "President",
+  "start": 42.83,
+  "end": 43.3
+ },
+ {
+  "word": "Adama",
+  "start": 43.3,
+  "end": 43.68
+ },
+ {
+  "word": "Barrow",
+  "start": 43.68,
+  "end": 44.22
+ },
+ {
+  "word": "sixty-one",
+  "start": 44.22,
+  "end": 45.04
+ },
+ {
+  "word": "is",
+  "start": 45.04,
+  "end": 45.15
+ },
+ {
+  "word": "chasing",
+  "start": 45.15,
+  "end": 45.46
+ },
+ {
+  "word": "a",
+  "start": 45.46,
+  "end": 45.51
+ },
+ {
+  "word": "third",
+  "start": 45.51,
+  "end": 46.02
+ },
+ {
+  "word": "term",
+  "start": 46.02,
+  "end": 46.39
+ },
+ {
+  "word": "He",
+  "start": 46.54,
+  "end": 46.68
+ },
+ {
+  "word": "ended",
+  "start": 46.68,
+  "end": 47.03
+ },
+ {
+  "word": "twenty-two",
+  "start": 47.03,
+  "end": 47.79
+ },
+ {
+  "word": "years",
+  "start": 47.79,
+  "end": 48.21
+ },
+ {
+  "word": "of",
+  "start": 48.21,
+  "end": 48.3
+ },
+ {
+  "word": "dictatorship",
+  "start": 48.3,
+  "end": 48.99
+ },
+ {
+  "word": "in",
+  "start": 48.99,
+  "end": 49.1
+ },
+ {
+  "word": "twenty",
+  "start": 49.1,
+  "end": 49.39
+ },
+ {
+  "word": "sixteen",
+  "start": 49.39,
+  "end": 50.06
+ },
+ {
+  "word": "promising",
+  "start": 50.06,
+  "end": 50.51
+ },
+ {
+  "word": "just",
+  "start": 50.51,
+  "end": 50.78
+ },
+ {
+  "word": "one",
+  "start": 50.78,
+  "end": 51.17
+ },
+ {
+  "word": "term",
+  "start": 51.17,
+  "end": 51.52
+ },
+ {
+  "word": "His",
+  "start": 51.69,
+  "end": 51.82
+ },
+ {
+  "word": "rivals",
+  "start": 51.82,
+  "end": 52.31
+ },
+ {
+  "word": "say",
+  "start": 52.31,
+  "end": 52.54
+ },
+ {
+  "word": "he",
+  "start": 52.54,
+  "end": 52.7
+ },
+ {
+  "word": "broke",
+  "start": 52.7,
+  "end": 53.08
+ },
+ {
+  "word": "that",
+  "start": 53.08,
+  "end": 53.27
+ },
+ {
+  "word": "promise",
+  "start": 53.27,
+  "end": 53.75
+ },
+ {
+  "word": "His",
+  "start": 53.89,
+  "end": 54.03
+ },
+ {
+  "word": "challengers",
+  "start": 54.03,
+  "end": 54.63
+ },
+ {
+  "word": "Ousainou",
+  "start": 54.78,
+  "end": 55.25
+ },
+ {
+  "word": "Darboe",
+  "start": 55.25,
+  "end": 55.75
+ },
+ {
+  "word": "seventy-eight",
+  "start": 55.75,
+  "end": 56.6
+ },
+ {
+  "word": "and",
+  "start": 56.6,
+  "end": 56.94
+ },
+ {
+  "word": "Talib",
+  "start": 56.94,
+  "end": 57.51
+ },
+ {
+  "word": "Bensouda",
+  "start": 57.51,
+  "end": 58.1
+ },
+ {
+  "word": "forty",
+  "start": 58.1,
+  "end": 58.59
+ },
+ {
+  "word": "One",
+  "start": 58.78,
+  "end": 58.94
+ },
+ {
+  "word": "recent",
+  "start": 58.94,
+  "end": 59.27
+ },
+ {
+  "word": "poll",
+  "start": 59.27,
+  "end": 59.53
+ },
+ {
+  "word": "has",
+  "start": 59.53,
+  "end": 59.82
+ },
+ {
+  "word": "the",
+  "start": 59.82,
+  "end": 59.91
+ },
+ {
+  "word": "top",
+  "start": 59.91,
+  "end": 60.24
+ },
+ {
+  "word": "three",
+  "start": 60.24,
+  "end": 60.56
+ },
+ {
+  "word": "within",
+  "start": 60.56,
+  "end": 60.82
+ },
+ {
+  "word": "four",
+  "start": 60.82,
+  "end": 61.26
+ },
+ {
+  "word": "points",
+  "start": 61.26,
+  "end": 61.59
+ },
+ {
+  "word": "of",
+  "start": 61.59,
+  "end": 61.68
+ },
+ {
+  "word": "each",
+  "start": 61.68,
+  "end": 61.84
+ },
+ {
+  "word": "other",
+  "start": 61.84,
+  "end": 62.05
+ },
+ {
+  "word": "Here",
+  "start": 62.26,
+  "end": 62.42
+ },
+ {
+  "word": "is",
+  "start": 62.42,
+  "end": 62.51
+ },
+ {
+  "word": "the",
+  "start": 62.51,
+  "end": 62.59
+ },
+ {
+  "word": "twist",
+  "start": 62.59,
+  "end": 63.06
+ },
+ {
+  "word": "Whoever",
+  "start": 63.06,
+  "end": 63.45
+ },
+ {
+  "word": "gets",
+  "start": 63.45,
+  "end": 63.63
+ },
+ {
+  "word": "the",
+  "start": 63.63,
+  "end": 63.71
+ },
+ {
+  "word": "most",
+  "start": 63.71,
+  "end": 64.15
+ },
+ {
+  "word": "marbles",
+  "start": 64.15,
+  "end": 64.66
+ },
+ {
+  "word": "wins",
+  "start": 64.66,
+  "end": 65.33
+ },
+ {
+  "word": "No",
+  "start": 65.33,
+  "end": 65.6
+ },
+ {
+  "word": "second",
+  "start": 65.6,
+  "end": 65.95
+ },
+ {
+  "word": "round",
+  "start": 65.95,
+  "end": 66.35
+ },
+ {
+  "word": "No",
+  "start": 66.35,
+  "end": 66.61
+ },
+ {
+  "word": "fifty",
+  "start": 66.61,
+  "end": 67.01
+ },
+ {
+  "word": "percent",
+  "start": 67.01,
+  "end": 67.38
+ },
+ {
+  "word": "needed",
+  "start": 67.38,
+  "end": 67.91
+ },
+ {
+  "word": "Results",
+  "start": 67.91,
+  "end": 68.27
+ },
+ {
+  "word": "land",
+  "start": 68.27,
+  "end": 68.58
+ },
+ {
+  "word": "the",
+  "start": 68.58,
+  "end": 68.67
+ },
+ {
+  "word": "day",
+  "start": 68.67,
+  "end": 69.04
+ },
+ {
+  "word": "after",
+  "start": 69.04,
+  "end": 69.56
+ },
+ {
+  "word": "One",
+  "start": 69.56,
+  "end": 69.78
+ },
+ {
+  "word": "marble",
+  "start": 69.78,
+  "end": 70.32
+ },
+ {
+  "word": "One",
+  "start": 70.32,
+  "end": 70.62
+ },
+ {
+  "word": "ring",
+  "start": 70.62,
+  "end": 70.97
+ },
+ {
+  "word": "One",
+  "start": 71.11,
+  "end": 71.43
+ },
+ {
+  "word": "president",
+  "start": 71.43,
+  "end": 72.07
+ },
+ {
+  "word": "The",
+  "start": 72.07,
+  "end": 72.19
+ },
+ {
+  "word": "Daily",
+  "start": 72.19,
+  "end": 72.67
+ },
+ {
+  "word": "Toon",
+  "start": 72.67,
+  "end": 73.11
+ },
+ {
+  "word": "News",
+  "start": 73.11,
+  "end": 73.69
+ }
+]
