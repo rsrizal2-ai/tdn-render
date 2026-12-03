@@ -96,8 +96,8 @@ const S1 = ({ t, f }: Ctx) => {
     <Cyl p={[0, 4.6, -5.6]} rt={1.15} h={0.16} color="#c9a227" line={2} rot={[Math.PI / 2, 0, 0]} />
     <Box p={[0, 6.1, -5.6]} s={[0.7, 1.4, 0.1]} color="#e5233a" line={1} />
     <CanvasPlane p={[0, 4.6, -5.4]} s={[1.6, 1.6]} px={[256, 256]} draw={(c, W, H) => { c.clearRect(0, 0, W, H); c.fillStyle = "#7a5a1a"; c.textAlign = "center"; c.textBaseline = "middle"; c.font = "900 150px Inter, Arial"; c.fillText("N", W / 2, H / 2 + 6); }} />
-    <Person p={[-5.8, 0, -2.4]} h={3.85} look={frydnes} f={f} pose={{ mood: "worry", arms: "down", lookX: 0.5, nerv: 0.3 }} />
-    <Person p={[5.8, 0, -2.4]} h={3.8} look={labour} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: -0.5 }} />
+    <Person p={[-5.2, 0, -2.4]} h={3.85} look={frydnes} f={f} pose={{ mood: "worry", arms: "down", lookX: 0.5, nerv: 0.3 }} />
+    <Person p={[5.2, 0, -2.4]} h={3.8} look={labour} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: -0.5 }} />
     <Plant p={[-9.2, 0, -3.6]} />
     <Plant p={[9.2, 0, -3.6]} />
     <Sign p={[0, 17.4, -12]} s={[11.2, 0.95]} text="THE NOBEL PEACE PRIZE" bg="#101828" fg="#ffd36a" size={76} frame="#c9a227" />
@@ -121,15 +121,15 @@ const S2 = ({ t, f }: Ctx) => {
     <Floor kind="tile" a="#2e1414" b="#241010" unit={2.6} w={60} d={52} />
     <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#3a1a1a" line={0} />
     {/* ballot box with a rejected ballot card */}
-    <Box p={[0, 1.0, -5.2]} s={[3.4, 2.0, 2.2]} color="#7a1f1f" line={1} />
-    <Box p={[0, 2.05, -5.2]} s={[2.0, 0.14, 1.0]} color="#101828" line={0} />
+    <Box p={[0, 1.2, -4.6]} s={[4.0, 2.4, 2.4]} color="#7a1f1f" line={1} />
+    <Box p={[0, 2.45, -4.6]} s={[2.4, 0.16, 1.2]} color="#101828" line={0} />
     {cK > 0.02 ? <group position={[0, 4.4, -5.0]} rotation={[0, 0, 0.2]} scale={[cK, cK, 1]}><CanvasPlane p={[0, 0, 0]} s={[2.4, 3.0]} px={[256, 320]} frame="#c9a227" draw={(c, W, H) => {
       c.fillStyle = "#f5f7fa"; c.fillRect(0, 0, W, H);
       c.fillStyle = "#e5233a"; c.textAlign = "center"; c.textBaseline = "middle"; c.font = "900 170px Inter, Arial"; c.fillText("✕", W / 2, H / 2 - 20);
       c.fillStyle = "#101828"; c.font = "900 44px Inter, Arial"; c.fillText("NO 2ND TERM", W / 2, H - 44);
     }} /></group> : null}
-    <Person p={[-5.6, 0, -2.6]} h={3.85} look={labour} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.85, armR: [0.9, 0.4], lookX: 0.5 }} />
-    <Person p={[5.6, 0, -2.6]} h={3.8} look={frydnes} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.5, nerv: 0.3 }} />
+    <Person p={[-5.0, 0, -2.6]} h={3.85} look={labour} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.85, armR: [0.9, 0.4], lookX: 0.5 }} />
+    <Person p={[5.0, 0, -2.6]} h={3.8} look={frydnes} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.5, nerv: 0.3 }} />
     <Plant p={[8.6, 0, -4.4]} />
     {sK > 0.02 && t < 15.6 ? <group position={[0, 13.6, -11]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[12.0, 0.95]} text="WEDNESDAY — DECEMBER 2" bg="#101828" fg="#ff9a9a" size={84} frame="#e5233a" /></group> : null}
     {bK > 0.02 ? <group position={[0, 13.6, -11]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#2e1414" frame="#e5233a" lines={[{ t: "NO REASON GIVEN", s: 68, c: "#ff9a9a" }, { t: "TERM ENDS DEC 31", s: 68, c: "#f5f7fa" }]} /></group> : null}
@@ -156,7 +156,7 @@ const S3 = ({ t, f }: Ctx) => {
       c.font = "900 340px Inter, Arial"; c.fillText("42", W / 2, H / 2 + 10);
     }} />
     <Person p={[1.8, 0, -3.2]} h={4.1} look={frydnes} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.5, nerv: 0.3 }} />
-    <Person p={[5.9, 0, -2.6]} h={3.8} look={analyst} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: -0.5 }} />
+    <Person p={[5.2, 0, -2.6]} h={3.8} look={analyst} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: -0.5 }} />
     <Plant p={[-9.0, 0, -3.6]} />
     {bK > 0.02 && t < 25.9 ? <group position={[0, 13.6, -11]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#241a12" frame="#c9a227" lines={[{ t: "YOUNGEST CHAIRMAN", s: 64, c: "#ffd36a" }, { t: "EVER", s: 64, c: "#f5f7fa" }]} /></group> : null}
     {gK > 0.02 && t < 25.9 ? <group position={[0, 10.0, -10]} scale={[gK, gK, 1]}><Sign p={[0, 0, 0]} s={[12.0, 0.95]} text="2021 JOINED — 2024 CHAIRMAN" bg="#101828" fg="#8ae8ff" size={72} frame="#38b6d9" /></group> : null}
@@ -178,10 +178,10 @@ const S4 = ({ t, f }: Ctx) => {
     <Floor kind="tile" a="#14242e" b="#0f1c24" unit={2.6} w={60} d={52} />
     <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#1d2c3a" line={0} />
     {/* lectern with the theologian's book */}
-    <Box p={[-3.2, 1.1, -5.0]} s={[1.6, 2.2, 1.2]} color="#5e4632" line={1} />
-    <Box p={[-3.2, 2.35, -5.0]} s={[1.5, 0.22, 1.0]} color="#3a2c5e" line={1} />
+    <Box p={[-4.8, 1.1, -5.0]} s={[1.6, 2.2, 1.2]} color="#5e4632" line={1} />
+    <Box p={[-4.8, 2.35, -5.0]} s={[1.5, 0.22, 1.0]} color="#3a2c5e" line={1} />
     <Person p={[-3.2, 0, -3.4]} h={3.85} look={stalsett} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5 }} />
-    <Person p={[4.6, 0, -2.6]} h={3.8} look={frydnes} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.5, hunch: 0.3, nerv: 0.3 }} />
+    <Person p={[4.2, 0, -2.6]} h={3.8} look={frydnes} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.5, hunch: 0.3, nerv: 0.3 }} />
     <Plant p={[8.8, 0, -4.4]} />
     <Plant p={[-8.8, 0, -4.4]} />
     {sK > 0.02 && t < 36.1 ? <group position={[0, 13.6, -11]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[12.2, 0.95]} text="STURLA STALSETT — THEOLOGIAN" bg="#101828" fg="#8ae8ff" size={72} frame="#38b6d9" /></group> : null}
@@ -204,13 +204,13 @@ const S5 = ({ t, f }: Ctx) => {
     <Floor kind="tile" a="#0e2a3e" b="#0a2030" unit={2.6} w={60} d={52} />
     <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#16233a" line={0} />
     {/* Utoya island: green isle, small house being rebuilt */}
-    <Cyl p={[0, 0.25, -5.4]} rt={4.6} h={0.5} color="#2f7a4a" line={1} />
-    <Box p={[-1.2, 1.1, -5.4]} s={[2.0, 1.6, 1.6]} color="#e8d9b0" line={1} />
-    <Box p={[-1.2, 2.2, -5.4]} s={[2.4, 0.9, 1.9]} color="#8a2a2a" line={1} rot={[0, 0, 0]} />
-    <Ball p={[1.8, 0.9, -5.4]} r={0.5} color="#5e8a3a" ink={0.02} />
-    <Ball p={[2.6, 0.8, -4.6]} r={0.4} color="#5e8a3a" ink={0.02} />
-    <Person p={[-5.6, 0, -2.6]} h={3.85} look={frydnes} f={f} pose={{ mood: "worry", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5, nerv: 0.3 }} />
-    <Person p={[5.6, 0, -2.6]} h={3.8} look={analyst} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.5 }} />
+    <Cyl p={[0, 0.25, -4.8]} rt={5.2} h={0.5} color="#2f7a4a" line={1} />
+    <Box p={[-1.2, 1.1, -4.8]} s={[2.0, 1.6, 1.6]} color="#e8d9b0" line={1} />
+    <Box p={[-1.2, 2.2, -4.8]} s={[2.4, 0.9, 1.9]} color="#8a2a2a" line={1} rot={[0, 0, 0]} />
+    <Ball p={[1.8, 0.9, -4.8]} r={0.5} color="#5e8a3a" ink={0.02} />
+    <Ball p={[2.6, 0.8, -4.2]} r={0.4} color="#5e8a3a" ink={0.02} />
+    <Person p={[-5.0, 0, -2.6]} h={3.85} look={frydnes} f={f} pose={{ mood: "worry", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5, nerv: 0.3 }} />
+    <Person p={[5.0, 0, -2.6]} h={3.8} look={analyst} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.5 }} />
     {bK > 0.02 && t < 53.4 ? <group position={[0, 13.6, -11]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#0e2a3e" frame="#e5233a" lines={[{ t: "ACCUSATIONS —", s: 68, c: "#ff9a9a" }, { t: "HE DENIES IT", s: 68, c: "#f5f7fa" }]} /></group> : null}
     {cK > 0.02 ? <group position={[0, 6.4, -8.4]} scale={[cK, cK, 1]}><Calendar p={[0, 0, 0]} month="DEC" day="10" s={2.4} /></group> : null}
     {dK > 0.02 ? <group position={[0, 13.6, -11]} scale={[dK, dK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#0d2f47" frame="#c9a227" lines={[{ t: "8 DAYS — DECEMBER 10", s: 64, c: "#ffd36a" }, { t: "NAVI PILLAY", s: 64, c: "#f5f7fa" }]} /></group> : null}
@@ -234,7 +234,7 @@ const S6 = ({ t, f }: Ctx) => {
     <Glow p={[0, 8.5, -9.5]} r={4.0} color="#e5233a" o={0.25} />
     <Person p={[-3.4, 0, -3.0]} h={4.0} look={trump} f={f} pose={{ mood: "laugh", arms: "up", armK: 0.9, lookX: 0.3 }} />
     <Person p={[3.4, 0, -3.0]} h={3.8} look={crowd} f={f} pose={{ mood: "grin", arms: "up", armK: 0.85, lookX: -0.3 }} />
-    <Person p={[6.0, 0, -2.4]} h={3.7} look={analyst} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.5 }} />
+    <Person p={[5.0, 0, -2.4]} h={3.7} look={analyst} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.5 }} />
     <Plant p={[-8.8, 0, -4.4]} />
     {bK > 0.02 && t < 67.5 ? <group position={[0, 13.6, -11]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#2e1a12" frame="#e5233a" lines={[{ t: "TRUMP: PROOF IT'S", s: 64, c: "#ff9a9a" }, { t: "POLITICAL", s: 64, c: "#ffd36a" }]} /></group> : null}
     {qK > 0.02 && t < 69.9 ? <group position={[0, 13.6, -11]} scale={[qK, qK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#101828" frame="#c9a227" lines={[{ t: "WHO CONTROLS", s: 68, c: "#f5f7fa" }, { t: "THE PRIZE?", s: 68, c: "#ffd36a" }]} /></group> : null}
