@@ -207,8 +207,8 @@ const S3 = ({ t }: Ctx) => {
       <Box p={[0, 1.3, 0]} s={[4.4, 2.6, 3.0]} color="#1d2a44" line={2} />
       <Box p={[0, 2.75, 0]} s={[4.8, 0.35, 3.4]} color="#c9a227" line={1} />
       <Box p={[0, 3.05, 0]} s={[1.6, 0.3, 0.6]} color="#0b0d1a" line={1} />
-      <Box p={[-1.2, 3.6, 0]} s={[1.4, 1.0, 0.06]} color="#f5f7fa" line={1} rot={[0, 0, 0.2]} />
-      <Box p={[1.2, 3.7, 0]} s={[1.4, 1.0, 0.06]} color="#f5f7fa" line={1} rot={[0, 0, -0.25]} />
+      <Box p={[-1.2, 3.18, 0]} s={[1.4, 1.0, 0.06]} color="#f5f7fa" line={1} rot={[0, 0, 0.2]} />
+      <Box p={[1.2, 3.28, 0]} s={[1.4, 1.0, 0.06]} color="#f5f7fa" line={1} rot={[0, 0, -0.25]} />
     </group>
     {/* THE PAYOFF, delivered mid-video: the votes a merger would actually need */}
     {pK > 0.02 && t < 39.9 ? <group position={[0, 12.3, -10.6]} scale={[pK, pK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#101828" frame="#c9a227" lines={[{ t: "1.98B YES VOTES", s: 92, c: "#ffd36a" }, { t: "MORE THAN HALF OF ALL SHARES", s: 48, c: "#f5f7fa" }]} /></group> : null}
