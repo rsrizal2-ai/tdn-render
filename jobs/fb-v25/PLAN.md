@@ -33,8 +33,8 @@ Title: "Four Injured in the Heart of Riyadh"
 Kit: ~/workspace/the-daily-toon-news/fb-25-video/
 Production only — the FB 20:00 session releases (parent).
 
-Stills QA: (to fill)
-Final render: (to fill)
+Stills QA: round 1 run 47162572073 — defects found: S2 sign "JUST BEFORE 2 AM" hidden behind smoke balls; S5 board "A FEW BLOCKS / AWAY" hidden behind the Faisaliah Tower front face (and its sign would be too); stray debris boxes visible in S3 before the burst. Fixed (sign y 13.4 → 15.0; S5 board/sign z → -8.6; debris hidden until t > 17.95; commit de8eea1). Round 2 run 47163773503 — all three fixes verified, all frames pass.
+Final render: run 47164268526 SUCCESS — fb-25-riyadh-missile-debris.mp4, 1080x1920, 30 fps, 1273 frames, 42.50 s, 13.94 MB, -15.62 LUFS / -4.60 dBTP, ffprobe-verified; hook (0.5 s), mid (20 s) and closing (42.3 s) frames checked on the final file.
 
 Notes:
 - Worktree ~/workspace/tdn-render-wt-fb25, branch prod/premake-1204-fb25,
