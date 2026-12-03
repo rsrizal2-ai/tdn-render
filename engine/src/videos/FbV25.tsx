@@ -131,7 +131,7 @@ const S2 = ({ t, f }: Ctx) => {
     <StreetLamp p={[8.2, 0, -4.6]} flip />
     <Person p={[-4.4, 0, -4.2]} h={3.7} look={resident} f={f} pose={{ mood: "shock", arms: "head", lookX: 0.5, nerv: 0.5, sweat: 0.5 }} />
     <Person p={[4.6, 0, -4.2]} h={3.7} look={resident2} f={f} pose={{ mood: "shock", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: -0.5, nerv: 0.4 }} />
-    {sK > 0.02 && t < 8.28 ? <group position={[0, 13.4, -10.4]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[11.8, 0.95]} text="JUST BEFORE 2 AM" bg="#2a0f14" fg="#ff9a8a" size={88} frame="#e5233a" /></group> : null}
+    {sK > 0.02 && t < 8.28 ? <group position={[0, 15.0, -10.4]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[11.8, 0.95]} text="JUST BEFORE 2 AM" bg="#2a0f14" fg="#ff9a8a" size={88} frame="#e5233a" /></group> : null}
     {bK > 0.02 ? <group position={[0, 8.4, -9.6]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#101828" frame="#c9a227" lines={[{ t: "SMOKE OVER", s: 76, c: "#ffd36a" }, { t: "OLAYA", s: 84, c: "#f5f7fa" }]} /></group> : null}
   </>);
 };
@@ -160,10 +160,10 @@ const S3 = ({ t, f }: Ctx) => {
     <Box p={[-4.5, 8.6, -8.5]} s={[2.4, 0.18, 0.18]} color="#ffd36a" rot={[0, 0, 0.6]} line={0} />
     <Box p={[4.2, 9.2, -8.5]} s={[2.4, 0.18, 0.18]} color="#ffd36a" rot={[0, 0, -0.55]} line={0} />
     <Glow p={[0, 10.2, -8.5]} r={2.6 + burstK * 2.4} color="#ffb347" o={0.3 + burstK * 0.5} />
-    {/* falling debris after the burst */}
-    {debris.map(([x, dy], i) => (
+    {/* falling debris after the burst — hidden until the burst */}
+    {t > 17.95 ? debris.map(([x, dy], i) => (
       <Box key={i} p={[x, 9.5 - fallK * 7.5 + dy, -7.5]} s={[0.5, 0.5, 0.5]} color="#3a3a48" rot={[fallK * 1.2, 0, fallK * 0.8]} line={2} />
-    ))}
+    )) : null}
     <Person p={[-4.5, 0, -4.2]} h={3.7} look={resident} f={f} pose={{ mood: "shock", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5, nerv: 0.4 }} />
     <Person p={[4.5, 0, -4.2]} h={3.7} look={resident2} f={f} pose={{ mood: "worry", arms: "head", lookX: -0.5, hunch: 0.3, nerv: 0.4 }} />
     {sK > 0.02 && t < 17.95 ? <group position={[0, 13.2, -10.2]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[12.2, 0.95]} text="INTERCEPTED IN THE SKY" bg="#101828" fg="#8ae8ff" size={80} frame="#38b6d9" /></group> : null}
@@ -224,8 +224,8 @@ const S5 = ({ t, f }: Ctx) => {
     <Glow p={[0, 15.2, -9.6]} r={2.6 + orbK * 1.2} color="#8ae8ff" o={0.35 + orbK * 0.25} />
     <Person p={[-5.4, 0, -5.2]} h={3.85} look={resident} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5 }} />
     <Person p={[5.4, 0, -5.2]} h={3.85} look={resident2} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.5, hunch: 0.2 }} />
-    {bK > 0.02 && t < 27.35 ? <group position={[0, 12.9, -10.2]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#101828" frame="#c9a227" lines={[{ t: "A FEW BLOCKS", s: 76, c: "#ffd36a" }, { t: "AWAY", s: 84, c: "#f5f7fa" }]} /></group> : null}
-    {sK > 0.02 ? <group position={[0, 8.4, -9.4]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[12.4, 0.95]} text="FAISALIAH TOWER · 250 M" bg="#101828" fg="#8ae8ff" size={68} frame="#38b6d9" /></group> : null}
+    {bK > 0.02 && t < 27.35 ? <group position={[0, 12.9, -8.6]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#101828" frame="#c9a227" lines={[{ t: "A FEW BLOCKS", s: 76, c: "#ffd36a" }, { t: "AWAY", s: 84, c: "#f5f7fa" }]} /></group> : null}
+    {sK > 0.02 ? <group position={[0, 8.4, -8.6]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[12.4, 0.95]} text="FAISALIAH TOWER · 250 M" bg="#101828" fg="#8ae8ff" size={68} frame="#38b6d9" /></group> : null}
   </>);
 };
 
