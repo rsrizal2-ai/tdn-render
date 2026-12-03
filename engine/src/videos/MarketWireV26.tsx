@@ -269,8 +269,8 @@ const S6 = ({ t }: Ctx) => {
     <Floor kind="tile" a="#131c2e" b="#0f1624" unit={2.4} w={60} d={52} />
     <Box p={[0, 6.4, -12.5]} s={[30, 12.8, 0.4]} color="#16233a" line={0} />
     {sK > 0.02 && t < 50.6 ? <group position={[0, 14.6, -10.7]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[12.2, 0.9]} text="TRUMP DEFENDED HIM" bg="#101828" fg="#ffd36a" size={76} frame="#c9a227" /></group> : null}
-    {tK > 0.02 && t < 54.59 ? <group position={[-4.55, 9.6, -10.6]} scale={[tK, tK, 1]}><Tile p={[0, 0, 0]} w={4.0} label="TODAY" value="-2%" pct="HEARING DAY" up={false} /></group> : null}
-    {tK > 0.02 && t < 54.59 ? <group position={[4.55, 9.6, -10.6]} scale={[tK, tK, 1]}><Tile p={[0, 0, 0]} w={4.0} label="WEDNESDAY" value="-3%" pct="DAY BEFORE" up={false} /></group> : null}
+    {tK > 0.02 && t < 54.59 ? <group position={[-4.55, 9.6, -10.6]} scale={[tK, tK, 1]}><Tile p={[0, 0, 0]} w={4.0} label="TODAY" value="-2%" pct="DOWN" up={false} /></group> : null}
+    {tK > 0.02 && t < 54.59 ? <group position={[4.55, 9.6, -10.6]} scale={[tK, tK, 1]}><Tile p={[0, 0, 0]} w={4.0} label="WEDNESDAY" value="-3%" pct="DOWN" up={false} /></group> : null}
     {bK > 0.02 ? <group position={[0, 14.6, -10.7]} scale={[bK, bK, 1]}><Sign p={[0, 0, 0]} s={[12.2, 0.9]} text="THE MARKET WIRE" bg="#12081f" fg="#ffd36a" size={92} frame="#c9a227" /></group> : null}
     {/* the closer: NOT FINANCIAL ADVICE, big and centred; the bull is stepped far
         left and small so nothing covers the board (the reels #1-#4 pattern) */}
