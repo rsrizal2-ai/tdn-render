@@ -194,9 +194,9 @@ const S2 = ({ t }: Ctx) => {
       <Box p={[0, 0.9, 0]} s={[4.2, 1.1, 1.4]} color="#3a3f4a" line={2} />
       <Box p={[1.0, 1.9, 0]} s={[1.5, 1.0, 1.1]} color="#565d6b" line={2} />
     </group>
-    {bK > 0.02 && t < 20.9 ? <group position={[-2.9, 11.6, -10.6]} scale={[bK, bK, 1]}><Tile p={[0, 0, 0]} w={4.6} label="BRENT CRUDE" value="$95.53" pct="DAY 3 UP" up /></group> : null}
-    {hK > 0.02 && t < 23.2 ? <group position={[3.1, 11.6, -10.6]} scale={[hK, hK, 1]}><Tile p={[0, 0, 0]} w={4.6} label="BRENT HIGH" value="$96.55" pct="INTRADAY" up /></group> : null}
-    {wK > 0.02 && t < 27.5 ? <group position={[0, 11.6, -10.6]} scale={[wK, wK, 1]}><Tile p={[0, 0, 0]} w={4.6} label="WEST TEXAS · WTI" value="$87.16" pct="DAY 3 UP" up /></group> : null}
+    {bK > 0.02 && t < 20.9 ? <group position={[-2.9, 11.6, -10.6]} scale={[bK, bK, 1]}><Tile p={[0, 0, 0]} w={4.6} label="BRENT CRUDE" value="$95.53" pct="RISING" up /></group> : null}
+    {hK > 0.02 && t < 23.2 ? <group position={[3.1, 11.6, -10.6]} scale={[hK, hK, 1]}><Tile p={[0, 0, 0]} w={4.6} label="BRENT HIGH" value="$96.55" pct="HIGH" up /></group> : null}
+    {wK > 0.02 && t < 27.5 ? <group position={[0, 11.6, -10.6]} scale={[wK, wK, 1]}><Tile p={[0, 0, 0]} w={4.6} label="WEST TEXAS · WTI" value="$87.16" pct="RISING" up /></group> : null}
     {fK > 0.02 && t < 29.5 ? <group position={[0, 12.2, -10.6]} scale={[fK, fK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#2a0f14" frame="#e5233a" lines={[{ t: "TANKERS CAUGHT FIRE", s: 72, c: "#ff9a8a" }, { t: "IRGC — STRAIT OF HORMUZ", s: 54, c: "#f5f7fa" }]} /></group> : null}
     {mK > 0.02 ? <group position={[0, 7.4, -10.5]} scale={[mK, mK, 1]}><Sign p={[0, 0, 0]} s={[12.2, 0.9]} text="AFTER STRIKING NAVAL MINES" bg="#101828" fg="#ff9a8a" size={70} frame="#e5233a" /></group> : null}
     <Bull p={[4.5, 0, -3.4]} t={t} pose="down" s={0.8} />
