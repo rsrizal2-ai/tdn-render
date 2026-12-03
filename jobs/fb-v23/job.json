@@ -1,0 +1,31 @@
+{
+ "composition": "FbV23",
+ "durationInFrames": 1165,
+ "fps": 30,
+ "height": 1280,
+ "job": "fb-v23",
+ "output": "fb-23-kyiv-mall-strike.mp4",
+ "render": {
+  "concurrency": 3,
+  "gl": "swangle",
+  "scale": 1.5
+ },
+ "stills": {
+  "frames": [
+   15,
+   110,
+   155,
+   270,
+   390,
+   540,
+   630,
+   830,
+   960,
+   1050,
+   1140
+  ],
+  "scale": 0.4
+ },
+ "video": "FB REEL #23 — Four Killed in a Mall (Kyiv shopping centre strike, 3 Dec 2026)",
+ "width": 720
+}
