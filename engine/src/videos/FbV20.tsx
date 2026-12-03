@@ -156,7 +156,7 @@ const S3 = ({ t, f }: Ctx) => {
     <Lights warm="#ffe9c4" />
     <Floor kind="tile" a="#14202e" b="#0f1824" unit={2.6} w={58} d={48} />
     <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#182636" line={0} />
-    {/* the briefing room: a big dark screen, the official at the lectern */
+    {/* the briefing room: a big dark screen, the official at the lectern */}
     <Box p={[0, 7.2, -9.8]} s={[10.5, 5.2, 0.3]} color="#0b0d1a" line={2} />
     <Glow p={[0, 7.2, -9.2]} r={3.4} color="#38b6d9" o={0.25} />
     <Lectern p={[0, 0, -4.6]} h={2.3} color="#1d2f4d" label="NSA" />
@@ -246,7 +246,7 @@ const S6 = ({ t, f }: Ctx) => {
     <Lights warm="#ffdf9e" />
     <Floor kind="tile" a="#241708" b="#1a1005" unit={2.6} w={60} d={52} />
     <BrickWall p={[0, 5.8, -10.4]} s={[27, 11.6]} a="#4a3421" b="#38260f" />
-    {/* the old vault: four dusty chests, each with a coin from 2010 */
+    {/* the old vault: four dusty chests, each with a coin from 2010 */}
     {chests.map((x, i) => (
       <group key={i}>
         <Box p={[x, 0.8, -5.2]} s={[3.0, 1.6, 2.0]} color="#5a3a1e" line={2} />
