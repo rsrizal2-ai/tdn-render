@@ -45,5 +45,14 @@ uncommitted changes — this kit was built in the separate worktree
 anything from the shared checkout. The fb-091011/fb-121314 clones were
 already gone (removed by someone else) when checked.
 
-Stills QA: (to fill)
-Final render: (to fill)
+Stills QA: round 1 run 47164263269 (one defect: S3 empty 21.95–24.5 s —
+hawkish sign popped too late); round 2 run 47165219455 PASS after the fix
+(sign moved to 22.0 s, SFX ding moved to match, mix re-done -15.7 LUFS /
+-1.7 dBTP).
+Final render: run 47165696311 dispatched 17:43 UTC 3 Dec, last seen
+in_progress ~18:00 UTC. MP4 download + verification PENDING — GitHub API
+rate limit hit (403, 18:06 UTC) while polling; all polling stopped per the
+rate-limit hard-stop rule. Resume after the limit resets: check the run,
+download artifact market-wire-v27-render, verify MP4, write
+upload-metadata.txt, mark SELESAI in
+premade-2026-12-04-mw27.md.
