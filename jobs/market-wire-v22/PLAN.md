@@ -27,3 +27,14 @@ LOWEST SINCE 1982" — the SPR number + Hormuz context delivered mid-video.
 Title: "America's Oil Reserve Is at Its Lowest Since 1982"
 Kit: ~/workspace/market-wire/twenty-second-reel/
 Production only — DO NOT RELEASE. NFA final-frame check mandatory.
+
+Stills QA:
+- Round 1 — run 47047850502: hook "LOWEST SINCE 1982" clean, no overlay;
+  mid payoff board clean; NFA board clear. Defect: Brent/WTI tile pill
+  "DAY 3 UP" clipped at pill edge.
+- Fix: pill text shortened (RISING / HIGH). Round 2 — run 47048224815:
+  pill reads fully. PASS.
+Final render: run 47048479301 — SUCCESS (37m52s). 1080x1920, 30 fps,
+57.69 s, 17.57 MB, −15.4 LUFS (ebur128). Final-MP4 frame grabs: hook
+fully readable, mid payoff board clean, final-frame NFA board big and
+NOT covered by the bull — mandatory check PASS.
