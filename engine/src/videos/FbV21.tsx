@@ -206,7 +206,7 @@ const S4 = ({ t, f }: Ctx) => {
     {/* the announcement: the disaster chief at the lectern, cameras rolling */}
     <Box p={[0, 7.2, -9.8]} s={[10.5, 5.2, 0.3]} color="#0b0d1a" line={2} />
     <Glow p={[0, 7.2, -9.2]} r={3.4} color="#38b6d9" o={0.25} />
-    <Lectern p={[2.9, 0, -4.6]} h={2.3} color="#1d2f4d" label="NEPAL" />
+    <Lectern p={[2.9, 0, -4.6]} h={2.3} color="#1d2f4d" label="NEP" />
     <Person p={[-1.9, 0, -5.0]} h={3.85} look={official} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.4 }} />
     <Person p={[-5.2, 0, -4.4]} h={3.7} look={traveller} f={f} pose={{ mood: "deadpan", arms: "hold", lookX: 0.5 }} />
     <Person p={[5.2, 0, -4.4]} h={3.7} look={father} f={f} pose={{ mood: "deadpan", arms: "hold", lookX: -0.5 }} />
