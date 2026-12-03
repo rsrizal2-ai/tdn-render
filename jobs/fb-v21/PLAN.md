@@ -41,5 +41,20 @@ Composition: FbV21, 1301 frames. CUTS = [0, 5.69, 14.19, 18.93, 23.16,
 Title: "3,915 Declared Dead — Nepal's Flood Toll Now 5,366"
 Kit: ~/workspace/the-daily-toon-news/fb-21-video/
 Production only — the parent releases.
-Stills QA: (to be recorded)
-Final render: (to be recorded)
+Stills QA: 4 rounds (stills-v21, v21b, v21c, v21d). Round 1 fixes
+(62152af): glacier slab onto left peak, globe in frame, law books
+labelled, AUGUST 26 sign lowered. Lectern label fixes: NDRRMA -> NEPAL
+(8852552, 6-char label clipped to DRRM), NEPAL -> NEP (e94480a, clipped
+to NEPA). Final round (v21d) PASS.
+Final render: run 47184178942 (mode=render, success, 40m5s). First
+attempt 47176526654 FAILED at frame 693/1301 — SwiftShader timeout
+flake (TimeoutError at frame 691); retry with the same code succeeded.
+MP4 downloaded 3 Dec 20:03 UTC, verified from the file itself:
+1080x1920, 30 fps, 43.41 s, 1301 frames, 18.58 MB, −15.69 LUFS /
+−4.50 dBTP; hook frame 15 "3,915 / DECLARED DEAD" clean, frame 330
+"BHOTEKOSHI VALLEY" clean, frame 650 "OFFICIAL" stamp + "NEP" lectern
+clean, frame 780 "3,292 NEPALI" board clean, closing frame 1260 brand
+sign clean. Known minor: S5 globe right edge slightly clipped
+(decorative; accepted). MP4 copied to kit (sha256 308fd795...). NOTE:
+the earlier out-render/ MP4 (18:33 UTC) predates the lectern fixes and
+is STALE — do not use.
