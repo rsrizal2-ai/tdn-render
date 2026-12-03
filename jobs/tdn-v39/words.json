@@ -1,0 +1,997 @@
+[
+ {
+  "word": "One",
+  "start": 0.0,
+  "end": 0.31
+ },
+ {
+  "word": "hundred",
+  "start": 0.31,
+  "end": 0.7
+ },
+ {
+  "word": "and",
+  "start": 0.7,
+  "end": 0.86
+ },
+ {
+  "word": "twenty-five",
+  "start": 0.86,
+  "end": 1.5
+ },
+ {
+  "word": "years",
+  "start": 1.5,
+  "end": 1.91
+ },
+ {
+  "word": "Never",
+  "start": 2.02,
+  "end": 2.48
+ },
+ {
+  "word": "once",
+  "start": 2.48,
+  "end": 3.0
+ },
+ {
+  "word": "until",
+  "start": 3.0,
+  "end": 3.3
+ },
+ {
+  "word": "now",
+  "start": 3.3,
+  "end": 3.64
+ },
+ {
+  "word": "The",
+  "start": 3.8,
+  "end": 3.9
+ },
+ {
+  "word": "head",
+  "start": 3.9,
+  "end": 4.21
+ },
+ {
+  "word": "of",
+  "start": 4.21,
+  "end": 4.37
+ },
+ {
+  "word": "the",
+  "start": 4.37,
+  "end": 4.55
+ },
+ {
+  "word": "Nobel",
+  "start": 4.55,
+  "end": 4.95
+ },
+ {
+  "word": "Peace",
+  "start": 4.95,
+  "end": 5.2
+ },
+ {
+  "word": "Prize",
+  "start": 5.2,
+  "end": 5.5
+ },
+ {
+  "word": "committee",
+  "start": 5.5,
+  "end": 5.94
+ },
+ {
+  "word": "has",
+  "start": 5.94,
+  "end": 6.05
+ },
+ {
+  "word": "been",
+  "start": 6.05,
+  "end": 6.17
+ },
+ {
+  "word": "thrown",
+  "start": 6.17,
+  "end": 6.63
+ },
+ {
+  "word": "out",
+  "start": 6.63,
+  "end": 6.86
+ },
+ {
+  "word": "and",
+  "start": 6.86,
+  "end": 7.17
+ },
+ {
+  "word": "the",
+  "start": 7.17,
+  "end": 7.24
+ },
+ {
+  "word": "twist",
+  "start": 7.24,
+  "end": 7.64
+ },
+ {
+  "word": "at",
+  "start": 7.64,
+  "end": 7.7
+ },
+ {
+  "word": "the",
+  "start": 7.7,
+  "end": 7.84
+ },
+ {
+  "word": "end",
+  "start": 7.84,
+  "end": 8.18
+ },
+ {
+  "word": "changes",
+  "start": 8.18,
+  "end": 8.61
+ },
+ {
+  "word": "everything",
+  "start": 8.7,
+  "end": 9.24
+ },
+ {
+  "word": "On",
+  "start": 9.36,
+  "end": 9.55
+ },
+ {
+  "word": "Wednesday",
+  "start": 9.55,
+  "end": 10.07
+ },
+ {
+  "word": "Norway's",
+  "start": 10.18,
+  "end": 10.55
+ },
+ {
+  "word": "Labour",
+  "start": 10.55,
+  "end": 10.94
+ },
+ {
+  "word": "Party",
+  "start": 10.94,
+  "end": 11.25
+ },
+ {
+  "word": "refused",
+  "start": 11.25,
+  "end": 11.88
+ },
+ {
+  "word": "to",
+  "start": 11.88,
+  "end": 11.95
+ },
+ {
+  "word": "renominate",
+  "start": 11.95,
+  "end": 12.78
+ },
+ {
+  "word": "Jorgen",
+  "start": 12.78,
+  "end": 13.21
+ },
+ {
+  "word": "Frydnes",
+  "start": 13.21,
+  "end": 13.88
+ },
+ {
+  "word": "for",
+  "start": 13.88,
+  "end": 14.04
+ },
+ {
+  "word": "a",
+  "start": 14.04,
+  "end": 14.08
+ },
+ {
+  "word": "second",
+  "start": 14.08,
+  "end": 14.52
+ },
+ {
+  "word": "term",
+  "start": 14.52,
+  "end": 14.8
+ },
+ {
+  "word": "as",
+  "start": 14.8,
+  "end": 14.91
+ },
+ {
+  "word": "chairman",
+  "start": 14.91,
+  "end": 15.49
+ },
+ {
+  "word": "No",
+  "start": 15.49,
+  "end": 15.65
+ },
+ {
+  "word": "reason",
+  "start": 15.65,
+  "end": 15.96
+ },
+ {
+  "word": "given",
+  "start": 15.96,
+  "end": 16.22
+ },
+ {
+  "word": "His",
+  "start": 16.38,
+  "end": 16.51
+ },
+ {
+  "word": "term",
+  "start": 16.51,
+  "end": 16.76
+ },
+ {
+  "word": "ends",
+  "start": 16.76,
+  "end": 17.09
+ },
+ {
+  "word": "December",
+  "start": 17.09,
+  "end": 17.48
+ },
+ {
+  "word": "thirty-first",
+  "start": 17.48,
+  "end": 18.31
+ },
+ {
+  "word": "Frydnes",
+  "start": 18.31,
+  "end": 18.78
+ },
+ {
+  "word": "is",
+  "start": 18.78,
+  "end": 19.03
+ },
+ {
+  "word": "forty-two",
+  "start": 19.03,
+  "end": 19.62
+ },
+ {
+  "word": "He",
+  "start": 19.76,
+  "end": 19.84
+ },
+ {
+  "word": "became",
+  "start": 19.84,
+  "end": 20.12
+ },
+ {
+  "word": "its",
+  "start": 20.12,
+  "end": 20.24
+ },
+ {
+  "word": "youngest",
+  "start": 20.24,
+  "end": 20.78
+ },
+ {
+  "word": "chairman",
+  "start": 20.78,
+  "end": 21.12
+ },
+ {
+  "word": "ever",
+  "start": 21.12,
+  "end": 21.62
+ },
+ {
+  "word": "in",
+  "start": 21.62,
+  "end": 21.73
+ },
+ {
+  "word": "twenty",
+  "start": 21.73,
+  "end": 21.99
+ },
+ {
+  "word": "twenty-four",
+  "start": 21.99,
+  "end": 22.58
+ },
+ {
+  "word": "In",
+  "start": 22.73,
+  "end": 22.87
+ },
+ {
+  "word": "one",
+  "start": 22.87,
+  "end": 23.2
+ },
+ {
+  "word": "hundred",
+  "start": 23.2,
+  "end": 23.52
+ },
+ {
+  "word": "and",
+  "start": 23.52,
+  "end": 23.65
+ },
+ {
+  "word": "twenty-five",
+  "start": 23.65,
+  "end": 24.33
+ },
+ {
+  "word": "years",
+  "start": 24.33,
+  "end": 24.76
+ },
+ {
+  "word": "no",
+  "start": 24.76,
+  "end": 25.16
+ },
+ {
+  "word": "chairman",
+  "start": 25.16,
+  "end": 25.54
+ },
+ {
+  "word": "has",
+  "start": 25.54,
+  "end": 25.73
+ },
+ {
+  "word": "ever",
+  "start": 25.83,
+  "end": 26.11
+ },
+ {
+  "word": "been",
+  "start": 26.11,
+  "end": 26.3
+ },
+ {
+  "word": "denied",
+  "start": 26.3,
+  "end": 26.75
+ },
+ {
+  "word": "a",
+  "start": 26.75,
+  "end": 26.81
+ },
+ {
+  "word": "second",
+  "start": 26.81,
+  "end": 27.29
+ },
+ {
+  "word": "term",
+  "start": 27.29,
+  "end": 27.62
+ },
+ {
+  "word": "Until",
+  "start": 27.78,
+  "end": 28.14
+ },
+ {
+  "word": "this",
+  "start": 28.14,
+  "end": 28.32
+ },
+ {
+  "word": "week",
+  "start": 28.32,
+  "end": 28.8
+ },
+ {
+  "word": "His",
+  "start": 28.8,
+  "end": 28.93
+ },
+ {
+  "word": "replacement",
+  "start": 28.93,
+  "end": 29.52
+ },
+ {
+  "word": "theologian",
+  "start": 29.52,
+  "end": 30.2
+ },
+ {
+  "word": "Sturla",
+  "start": 30.2,
+  "end": 30.73
+ },
+ {
+  "word": "Stalsett",
+  "start": 30.73,
+  "end": 31.65
+ },
+ {
+  "word": "Parliament",
+  "start": 31.65,
+  "end": 32.04
+ },
+ {
+  "word": "votes",
+  "start": 32.04,
+  "end": 32.28
+ },
+ {
+  "word": "before",
+  "start": 32.28,
+  "end": 32.58
+ },
+ {
+  "word": "Christmas",
+  "start": 32.58,
+  "end": 33.09
+ },
+ {
+  "word": "But",
+  "start": 33.09,
+  "end": 33.37
+ },
+ {
+  "word": "here",
+  "start": 33.37,
+  "end": 33.79
+ },
+ {
+  "word": "is",
+  "start": 33.79,
+  "end": 33.91
+ },
+ {
+  "word": "the",
+  "start": 33.91,
+  "end": 33.98
+ },
+ {
+  "word": "part",
+  "start": 33.98,
+  "end": 34.27
+ },
+ {
+  "word": "nobody",
+  "start": 34.27,
+  "end": 34.89
+ },
+ {
+  "word": "can",
+  "start": 34.89,
+  "end": 35.04
+ },
+ {
+  "word": "explain",
+  "start": 35.04,
+  "end": 35.65
+ },
+ {
+  "word": "Labour",
+  "start": 35.65,
+  "end": 36.06
+ },
+ {
+  "word": "praised",
+  "start": 36.06,
+  "end": 36.73
+ },
+ {
+  "word": "his",
+  "start": 36.73,
+  "end": 36.93
+ },
+ {
+  "word": "excellent",
+  "start": 37.02,
+  "end": 37.51
+ },
+ {
+  "word": "work",
+  "start": 37.51,
+  "end": 38.0
+ },
+ {
+  "word": "then",
+  "start": 38.0,
+  "end": 38.25
+ },
+ {
+  "word": "pushed",
+  "start": 38.25,
+  "end": 38.63
+ },
+ {
+  "word": "him",
+  "start": 38.63,
+  "end": 38.73
+ },
+ {
+  "word": "out",
+  "start": 38.73,
+  "end": 38.9
+ },
+ {
+  "word": "anyway",
+  "start": 38.9,
+  "end": 39.45
+ },
+ {
+  "word": "without",
+  "start": 39.45,
+  "end": 39.79
+ },
+ {
+  "word": "saying",
+  "start": 39.79,
+  "end": 40.17
+ },
+ {
+  "word": "why",
+  "start": 40.17,
+  "end": 40.57
+ },
+ {
+  "word": "Frydnes",
+  "start": 40.76,
+  "end": 41.19
+ },
+ {
+  "word": "has",
+  "start": 41.19,
+  "end": 41.41
+ },
+ {
+  "word": "faced",
+  "start": 41.41,
+  "end": 41.68
+ },
+ {
+  "word": "accusations",
+  "start": 41.68,
+  "end": 42.38
+ },
+ {
+  "word": "of",
+  "start": 42.38,
+  "end": 42.48
+ },
+ {
+  "word": "financial",
+  "start": 42.48,
+  "end": 43.14
+ },
+ {
+  "word": "mismanagement",
+  "start": 43.14,
+  "end": 44.04
+ },
+ {
+  "word": "at",
+  "start": 44.04,
+  "end": 44.12
+ },
+ {
+  "word": "a",
+  "start": 44.12,
+  "end": 44.23
+ },
+ {
+  "word": "Labour-linked",
+  "start": 44.23,
+  "end": 44.89
+ },
+ {
+  "word": "charity",
+  "start": 44.89,
+  "end": 45.33
+ },
+ {
+  "word": "that",
+  "start": 45.33,
+  "end": 45.59
+ },
+ {
+  "word": "rebuilt",
+  "start": 45.59,
+  "end": 46.02
+ },
+ {
+  "word": "Utoya",
+  "start": 46.02,
+  "end": 46.67
+ },
+ {
+  "word": "Island",
+  "start": 46.67,
+  "end": 47.03
+ },
+ {
+  "word": "after",
+  "start": 47.03,
+  "end": 47.26
+ },
+ {
+  "word": "the",
+  "start": 47.26,
+  "end": 47.44
+ },
+ {
+  "word": "twenty",
+  "start": 47.44,
+  "end": 47.74
+ },
+ {
+  "word": "eleven",
+  "start": 47.74,
+  "end": 48.09
+ },
+ {
+  "word": "attacks",
+  "start": 48.09,
+  "end": 48.55
+ },
+ {
+  "word": "He",
+  "start": 48.71,
+  "end": 48.83
+ },
+ {
+  "word": "denies",
+  "start": 48.83,
+  "end": 49.26
+ },
+ {
+  "word": "any",
+  "start": 49.39,
+  "end": 49.65
+ },
+ {
+  "word": "wrongdoing",
+  "start": 49.65,
+  "end": 50.23
+ },
+ {
+  "word": "The",
+  "start": 50.35,
+  "end": 50.43
+ },
+ {
+  "word": "twenty",
+  "start": 50.43,
+  "end": 50.74
+ },
+ {
+  "word": "twenty-six",
+  "start": 50.74,
+  "end": 51.32
+ },
+ {
+  "word": "prize",
+  "start": 51.32,
+  "end": 51.72
+ },
+ {
+  "word": "goes",
+  "start": 51.72,
+  "end": 51.94
+ },
+ {
+  "word": "to",
+  "start": 51.94,
+  "end": 52.05
+ },
+ {
+  "word": "Navi",
+  "start": 52.05,
+  "end": 52.45
+ },
+ {
+  "word": "Pillay",
+  "start": 52.45,
+  "end": 52.9
+ },
+ {
+  "word": "in",
+  "start": 52.9,
+  "end": 53.14
+ },
+ {
+  "word": "just",
+  "start": 53.14,
+  "end": 53.43
+ },
+ {
+  "word": "eight",
+  "start": 53.43,
+  "end": 53.64
+ },
+ {
+  "word": "days",
+  "start": 53.64,
+  "end": 54.19
+ },
+ {
+  "word": "on",
+  "start": 54.19,
+  "end": 54.46
+ },
+ {
+  "word": "December",
+  "start": 54.46,
+  "end": 54.86
+ },
+ {
+  "word": "tenth",
+  "start": 54.86,
+  "end": 55.3
+ },
+ {
+  "word": "President",
+  "start": 55.3,
+  "end": 55.84
+ },
+ {
+  "word": "Trump",
+  "start": 55.84,
+  "end": 56.18
+ },
+ {
+  "word": "cheered",
+  "start": 56.18,
+  "end": 56.66
+ },
+ {
+  "word": "the",
+  "start": 56.66,
+  "end": 56.81
+ },
+ {
+  "word": "ouster",
+  "start": 56.81,
+  "end": 57.18
+ },
+ {
+  "word": "on",
+  "start": 57.18,
+  "end": 57.29
+ },
+ {
+  "word": "Thursday",
+  "start": 57.29,
+  "end": 57.83
+ },
+ {
+  "word": "saying",
+  "start": 57.95,
+  "end": 58.2
+ },
+ {
+  "word": "it",
+  "start": 58.2,
+  "end": 58.3
+ },
+ {
+  "word": "proves",
+  "start": 58.3,
+  "end": 58.79
+ },
+ {
+  "word": "the",
+  "start": 58.79,
+  "end": 58.86
+ },
+ {
+  "word": "prize",
+  "start": 58.86,
+  "end": 59.26
+ },
+ {
+  "word": "is",
+  "start": 59.26,
+  "end": 59.38
+ },
+ {
+  "word": "politically",
+  "start": 59.38,
+  "end": 60.01
+ },
+ {
+  "word": "controlled",
+  "start": 60.01,
+  "end": 60.66
+ },
+ {
+  "word": "He",
+  "start": 60.66,
+  "end": 60.76
+ },
+ {
+  "word": "has",
+  "start": 60.76,
+  "end": 60.89
+ },
+ {
+  "word": "wanted",
+  "start": 60.89,
+  "end": 61.14
+ },
+ {
+  "word": "it",
+  "start": 61.14,
+  "end": 61.24
+ },
+ {
+  "word": "for",
+  "start": 61.24,
+  "end": 61.4
+ },
+ {
+  "word": "years",
+  "start": 61.4,
+  "end": 62.03
+ },
+ {
+  "word": "and",
+  "start": 62.03,
+  "end": 62.24
+ },
+ {
+  "word": "never",
+  "start": 62.24,
+  "end": 62.65
+ },
+ {
+  "word": "won",
+  "start": 62.65,
+  "end": 62.94
+ },
+ {
+  "word": "it",
+  "start": 62.94,
+  "end": 63.21
+ },
+ {
+  "word": "Five",
+  "start": 63.21,
+  "end": 63.65
+ },
+ {
+  "word": "people",
+  "start": 63.65,
+  "end": 63.94
+ },
+ {
+  "word": "pick",
+  "start": 63.94,
+  "end": 64.15
+ },
+ {
+  "word": "the",
+  "start": 64.15,
+  "end": 64.22
+ },
+ {
+  "word": "winner",
+  "start": 64.22,
+  "end": 64.51
+ },
+ {
+  "word": "Six-year",
+  "start": 64.6,
+  "end": 65.14
+ },
+ {
+  "word": "terms",
+  "start": 65.14,
+  "end": 65.66
+ },
+ {
+  "word": "Appointed",
+  "start": 65.66,
+  "end": 66.17
+ },
+ {
+  "word": "by",
+  "start": 66.17,
+  "end": 66.31
+ },
+ {
+  "word": "parliament",
+  "start": 66.31,
+  "end": 67.04
+ },
+ {
+  "word": "So",
+  "start": 67.04,
+  "end": 67.42
+ },
+ {
+  "word": "who",
+  "start": 67.42,
+  "end": 67.63
+ },
+ {
+  "word": "really",
+  "start": 67.63,
+  "end": 68.18
+ },
+ {
+  "word": "controls",
+  "start": 68.18,
+  "end": 68.68
+ },
+ {
+  "word": "the",
+  "start": 68.68,
+  "end": 68.77
+ },
+ {
+  "word": "Nobel",
+  "start": 68.77,
+  "end": 69.14
+ },
+ {
+  "word": "Peace",
+  "start": 69.14,
+  "end": 69.38
+ },
+ {
+  "word": "Prize",
+  "start": 69.38,
+  "end": 69.79
+ },
+ {
+  "word": "The",
+  "start": 69.93,
+  "end": 70.05
+ },
+ {
+  "word": "Daily",
+  "start": 70.05,
+  "end": 70.55
+ },
+ {
+  "word": "Toon",
+  "start": 70.55,
+  "end": 71.01
+ },
+ {
+  "word": "News",
+  "start": 71.01,
+  "end": 71.52
+ }
+]

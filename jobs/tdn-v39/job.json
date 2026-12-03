@@ -1,0 +1,30 @@
+{
+ "composition": "TdnV39",
+ "durationInFrames": 2148,
+ "fps": 30,
+ "height": 1280,
+ "job": "tdn-v39",
+ "output": "tdn-39-nobel-chair-thrown-out.mp4",
+ "render": {
+  "concurrency": 3,
+  "gl": "swangle",
+  "scale": 1.5
+ },
+ "stills": {
+  "frames": [
+   15,
+   300,
+   600,
+   900,
+   1200,
+   1350,
+   1620,
+   1800,
+   2050,
+   2130
+  ],
+  "scale": 0.4
+ },
+ "video": "TDN #39 \u2014 First Time in 125 Years: Nobel Peace Prize Chair Thrown Out (3 Dec 2026)",
+ "width": 720
+}
