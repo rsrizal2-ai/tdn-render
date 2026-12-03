@@ -29,5 +29,12 @@ Kit: ~/workspace/market-wire/twenty-fourth-reel/
 Production only — DO NOT RELEASE. NFA final-frame check mandatory.
 
 Stills QA:
-- Round 1 — run TBD
+- Round 1 — run 47163513430: hook "7 STRAIGHT WINS / DOW +322 POINTS"
+  clean, no overlay; mid payoff board clean; NFA board big and NOT
+  covered by the bull (mandatory check PASS). Tiles (NASDAQ, S&P 500,
+  ADP, 10-year) + calendar + all boards clean. Defect: S2 arrow props —
+  red down arrow rendered as a Y-fork, green up arrow fully occluded by
+  the bull. Fix: both arrow groups removed from S2.
+- Round 2 — run 47165278052: S2 frames verified — arrows gone, NASDAQ
+  tile and MONEY ROTATES board clean. PASS.
 Final render: run TBD
