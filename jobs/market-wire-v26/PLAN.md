@@ -42,5 +42,8 @@ Kit: ~/workspace/market-wire/twenty-sixth-reel/
 Production only — the MARKET WIRE 17:00 session releases (parent).
 Branch: prod/premake-1204-mw26, worktree ~/workspace/tdn-render-wt-mw26.
 
-Stills QA: (to fill)
+Stills QA: round 1 run 47163605727 — hook/mid/payoff/NFA clean; one defect:
+tile pills "HEARING DAY"/"DAY BEFORE" clipped at the pill edges (same class
+as V19/V22). Round 2 run 47165197145 (pills shortened to DOWN) — pill reads
+"▼ DOWN" fully. PASS.
 Final render: (to fill)
