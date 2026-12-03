@@ -177,8 +177,8 @@ const S3 = ({ t, f }: Ctx) => {
     <Person p={[4.6, 0, -2.4]} h={3.8} look={official} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.5 }} />
     <Plant p={[8.6, 0, -4.4]} />
     <Sign p={[0, 17.4, -12]} s={[11.2, 0.95]} text="HOW IT WORKS" bg="#101828" fg="#8ae8ff" size={84} frame="#38b6d9" />
-    {bK > 0.02 && t < 25.37 ? <group position={[0, 13.6, -11]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#0d2f47" frame="#38b6d9" lines={[{ t: "ONE GLASS MARBLE", s: 68, c: "#8ae8ff" }, { t: "ONE VOTE", s: 68, c: "#f5f7fa" }]} /></group> : null}
-    {sK > 0.02 ? <group position={[0, 9.6, -10.2]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[12.2, 4.2]} text={"ONE RING,\nONE VOTE"} bg="#101828" fg="#ffd36a" size={300} frame="#c9a227" /></group> : null}
+    {bK > 0.02 && t < 25.37 ? <group key="s3-board-a" position={[0, 13.6, -11]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#0d2f47" frame="#38b6d9" lines={[{ t: "ONE GLASS MARBLE", s: 68, c: "#8ae8ff" }, { t: "ONE VOTE", s: 68, c: "#f5f7fa" }]} /></group> : null}
+    {sK > 0.02 ? <group key="s3-sign-b" position={[0, 9.6, -10.2]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[12.2, 4.2]} text={"ONE RING,\nONE VOTE"} bg="#101828" fg="#ffd36a" size={300} frame="#c9a227" /></group> : null}
   </>);
 };
 
