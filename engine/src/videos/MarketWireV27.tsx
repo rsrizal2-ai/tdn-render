@@ -194,7 +194,7 @@ const K3: Key[] = [
   { t: 34.81, pos: [0, 4.2, 15.4], look: [0, 4.2, -6], fov: 57 },
 ];
 const S3 = ({ t }: Ctx) => {
-  const sK = seg(t, 24.5, 25.05, Easing.out(Easing.back(1.7)));
+  const sK = seg(t, 22.0, 22.55, Easing.out(Easing.back(1.7)));
   const bK = seg(t, 27.5, 28.05, Easing.out(Easing.back(1.7)));
   const cK = seg(t, 32.4, 32.95, Easing.out(Easing.back(1.7)));
   return (<>
