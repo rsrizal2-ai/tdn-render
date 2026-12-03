@@ -37,4 +37,10 @@ Stills QA:
   the bull. Fix: both arrow groups removed from S2.
 - Round 2 — run 47165278052: S2 frames verified — arrows gone, NASDAQ
   tile and MONEY ROTATES board clean. PASS.
-Final render: run TBD
+Final render: run 47166363780 (triggered ~17:47 UTC). STATUS UNVERIFIED:
+at 18:06 UTC the GitHub API returned 403 "API rate limit exceeded"
+(user 355400911) on `gh run view` — polling stopped per the rate-limit
+hard-stop rule. The render itself keeps running on GitHub Actions;
+check the run (expected ~38 min, cf. MW22) and download the artifact
+`market-wire-v24-render` when it completes, then verify the MP4 and
+finish the kit (upload-metadata.txt + premade detail file).
