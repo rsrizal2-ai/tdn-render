@@ -1,0 +1,672 @@
+[
+ {
+  "word": "Four",
+  "start": 0.0,
+  "end": 0.25
+ },
+ {
+  "word": "people",
+  "start": 0.25,
+  "end": 0.51
+ },
+ {
+  "word": "were",
+  "start": 0.51,
+  "end": 0.65
+ },
+ {
+  "word": "injured",
+  "start": 0.65,
+  "end": 0.99
+ },
+ {
+  "word": "in",
+  "start": 0.99,
+  "end": 1.09
+ },
+ {
+  "word": "the",
+  "start": 1.09,
+  "end": 1.15
+ },
+ {
+  "word": "heart",
+  "start": 1.15,
+  "end": 1.54
+ },
+ {
+  "word": "of",
+  "start": 1.54,
+  "end": 1.66
+ },
+ {
+  "word": "Riyadh",
+  "start": 1.66,
+  "end": 2.23
+ },
+ {
+  "word": "The",
+  "start": 2.23,
+  "end": 2.3
+ },
+ {
+  "word": "missile",
+  "start": 2.3,
+  "end": 2.89
+ },
+ {
+  "word": "never",
+  "start": 2.89,
+  "end": 3.21
+ },
+ {
+  "word": "even",
+  "start": 3.21,
+  "end": 3.38
+ },
+ {
+  "word": "reached",
+  "start": 3.38,
+  "end": 3.76
+ },
+ {
+  "word": "its",
+  "start": 3.76,
+  "end": 3.91
+ },
+ {
+  "word": "target",
+  "start": 3.91,
+  "end": 4.45
+ },
+ {
+  "word": "Just",
+  "start": 4.45,
+  "end": 4.62
+ },
+ {
+  "word": "before",
+  "start": 4.62,
+  "end": 4.85
+ },
+ {
+  "word": "two",
+  "start": 4.85,
+  "end": 5.16
+ },
+ {
+  "word": "in",
+  "start": 5.16,
+  "end": 5.22
+ },
+ {
+  "word": "the",
+  "start": 5.22,
+  "end": 5.28
+ },
+ {
+  "word": "morning",
+  "start": 5.28,
+  "end": 5.66
+ },
+ {
+  "word": "a",
+  "start": 5.66,
+  "end": 5.76
+ },
+ {
+  "word": "loud",
+  "start": 5.76,
+  "end": 6.37
+ },
+ {
+  "word": "boom",
+  "start": 6.37,
+  "end": 6.93
+ },
+ {
+  "word": "shook",
+  "start": 6.93,
+  "end": 7.29
+ },
+ {
+  "word": "the",
+  "start": 7.29,
+  "end": 7.38
+ },
+ {
+  "word": "Saudi",
+  "start": 7.38,
+  "end": 7.7
+ },
+ {
+  "word": "capital",
+  "start": 7.7,
+  "end": 8.14
+ },
+ {
+  "word": "Smoke",
+  "start": 8.28,
+  "end": 8.65
+ },
+ {
+  "word": "rose",
+  "start": 8.65,
+  "end": 9.08
+ },
+ {
+  "word": "from",
+  "start": 9.08,
+  "end": 9.23
+ },
+ {
+  "word": "an",
+  "start": 9.23,
+  "end": 9.38
+ },
+ {
+  "word": "office",
+  "start": 9.38,
+  "end": 9.79
+ },
+ {
+  "word": "tower",
+  "start": 9.79,
+  "end": 10.18
+ },
+ {
+  "word": "in",
+  "start": 10.18,
+  "end": 10.27
+ },
+ {
+  "word": "the",
+  "start": 10.27,
+  "end": 10.38
+ },
+ {
+  "word": "busy",
+  "start": 10.38,
+  "end": 10.76
+ },
+ {
+  "word": "Olaya",
+  "start": 10.76,
+  "end": 11.18
+ },
+ {
+  "word": "district",
+  "start": 11.18,
+  "end": 11.83
+ },
+ {
+  "word": "Saudi",
+  "start": 11.83,
+  "end": 12.2
+ },
+ {
+  "word": "air",
+  "start": 12.2,
+  "end": 12.34
+ },
+ {
+  "word": "defenses",
+  "start": 12.34,
+  "end": 12.85
+ },
+ {
+  "word": "had",
+  "start": 12.85,
+  "end": 13.14
+ },
+ {
+  "word": "intercepted",
+  "start": 13.14,
+  "end": 13.63
+ },
+ {
+  "word": "a",
+  "start": 13.63,
+  "end": 13.67
+ },
+ {
+  "word": "cruise",
+  "start": 13.67,
+  "end": 14.13
+ },
+ {
+  "word": "missile",
+  "start": 14.13,
+  "end": 14.56
+ },
+ {
+  "word": "fired",
+  "start": 14.56,
+  "end": 14.91
+ },
+ {
+  "word": "toward",
+  "start": 14.91,
+  "end": 15.25
+ },
+ {
+  "word": "Riyadh",
+  "start": 15.25,
+  "end": 15.81
+ },
+ {
+  "word": "They",
+  "start": 15.81,
+  "end": 15.92
+ },
+ {
+  "word": "destroyed",
+  "start": 15.92,
+  "end": 16.44
+ },
+ {
+  "word": "it",
+  "start": 16.44,
+  "end": 16.54
+ },
+ {
+  "word": "in",
+  "start": 16.54,
+  "end": 16.65
+ },
+ {
+  "word": "the",
+  "start": 16.65,
+  "end": 16.71
+ },
+ {
+  "word": "sky",
+  "start": 16.71,
+  "end": 17.29
+ },
+ {
+  "word": "But",
+  "start": 17.29,
+  "end": 17.44
+ },
+ {
+  "word": "the",
+  "start": 17.44,
+  "end": 17.52
+ },
+ {
+  "word": "falling",
+  "start": 17.52,
+  "end": 17.95
+ },
+ {
+  "word": "debris",
+  "start": 17.95,
+  "end": 18.37
+ },
+ {
+  "word": "still",
+  "start": 18.37,
+  "end": 18.88
+ },
+ {
+  "word": "found",
+  "start": 18.88,
+  "end": 19.17
+ },
+ {
+  "word": "a",
+  "start": 19.17,
+  "end": 19.2
+ },
+ {
+  "word": "building",
+  "start": 19.2,
+  "end": 19.6
+ },
+ {
+  "word": "Two",
+  "start": 19.72,
+  "end": 19.92
+ },
+ {
+  "word": "Saudis",
+  "start": 19.92,
+  "end": 20.47
+ },
+ {
+  "word": "and",
+  "start": 20.47,
+  "end": 20.76
+ },
+ {
+  "word": "two",
+  "start": 20.76,
+  "end": 20.98
+ },
+ {
+  "word": "Egyptians",
+  "start": 20.98,
+  "end": 21.58
+ },
+ {
+  "word": "were",
+  "start": 21.58,
+  "end": 21.7
+ },
+ {
+  "word": "hurt",
+  "start": 21.7,
+  "end": 22.23
+ },
+ {
+  "word": "Their",
+  "start": 22.23,
+  "end": 22.59
+ },
+ {
+  "word": "injuries",
+  "start": 22.59,
+  "end": 23.06
+ },
+ {
+  "word": "were",
+  "start": 23.06,
+  "end": 23.24
+ },
+ {
+  "word": "minor",
+  "start": 23.24,
+  "end": 23.81
+ },
+ {
+  "word": "to",
+  "start": 23.81,
+  "end": 23.94
+ },
+ {
+  "word": "moderate",
+  "start": 23.94,
+  "end": 24.6
+ },
+ {
+  "word": "The",
+  "start": 24.6,
+  "end": 24.81
+ },
+ {
+  "word": "damaged",
+  "start": 24.81,
+  "end": 25.23
+ },
+ {
+  "word": "tower",
+  "start": 25.23,
+  "end": 25.6
+ },
+ {
+  "word": "stands",
+  "start": 25.6,
+  "end": 26.08
+ },
+ {
+  "word": "just",
+  "start": 26.08,
+  "end": 26.26
+ },
+ {
+  "word": "a",
+  "start": 26.26,
+  "end": 26.3
+ },
+ {
+  "word": "few",
+  "start": 26.3,
+  "end": 26.62
+ },
+ {
+  "word": "blocks",
+  "start": 26.62,
+  "end": 27.02
+ },
+ {
+  "word": "from",
+  "start": 27.02,
+  "end": 27.19
+ },
+ {
+  "word": "the",
+  "start": 27.19,
+  "end": 27.35
+ },
+ {
+  "word": "Faisaliah",
+  "start": 27.35,
+  "end": 27.93
+ },
+ {
+  "word": "Tower",
+  "start": 27.93,
+  "end": 28.32
+ },
+ {
+  "word": "the",
+  "start": 28.32,
+  "end": 28.5
+ },
+ {
+  "word": "city's",
+  "start": 28.5,
+  "end": 28.82
+ },
+ {
+  "word": "famous",
+  "start": 28.82,
+  "end": 29.26
+ },
+ {
+  "word": "landmark",
+  "start": 29.26,
+  "end": 29.82
+ },
+ {
+  "word": "topped",
+  "start": 29.82,
+  "end": 30.17
+ },
+ {
+  "word": "with",
+  "start": 30.17,
+  "end": 30.26
+ },
+ {
+  "word": "a",
+  "start": 30.26,
+  "end": 30.37
+ },
+ {
+  "word": "glass",
+  "start": 30.37,
+  "end": 30.85
+ },
+ {
+  "word": "orb",
+  "start": 30.85,
+  "end": 31.45
+ },
+ {
+  "word": "It",
+  "start": 31.45,
+  "end": 31.56
+ },
+ {
+  "word": "followed",
+  "start": 31.56,
+  "end": 31.88
+ },
+ {
+  "word": "a",
+  "start": 31.88,
+  "end": 32.0
+ },
+ {
+  "word": "day",
+  "start": 32.0,
+  "end": 32.36
+ },
+ {
+  "word": "of",
+  "start": 32.36,
+  "end": 32.44
+ },
+ {
+  "word": "attacks",
+  "start": 32.44,
+  "end": 32.97
+ },
+ {
+  "word": "on",
+  "start": 32.97,
+  "end": 33.06
+ },
+ {
+  "word": "the",
+  "start": 33.06,
+  "end": 33.12
+ },
+ {
+  "word": "kingdom",
+  "start": 33.12,
+  "end": 33.47
+ },
+ {
+  "word": "The",
+  "start": 33.66,
+  "end": 33.73
+ },
+ {
+  "word": "day",
+  "start": 33.73,
+  "end": 33.88
+ },
+ {
+  "word": "before",
+  "start": 33.88,
+  "end": 34.55
+ },
+ {
+  "word": "the",
+  "start": 34.55,
+  "end": 34.62
+ },
+ {
+  "word": "coalition",
+  "start": 34.62,
+  "end": 35.13
+ },
+ {
+  "word": "said",
+  "start": 35.13,
+  "end": 35.34
+ },
+ {
+  "word": "it",
+  "start": 35.34,
+  "end": 35.44
+ },
+ {
+  "word": "shot",
+  "start": 35.44,
+  "end": 35.69
+ },
+ {
+  "word": "down",
+  "start": 35.69,
+  "end": 35.92
+ },
+ {
+  "word": "three",
+  "start": 35.92,
+  "end": 36.41
+ },
+ {
+  "word": "drones",
+  "start": 36.41,
+  "end": 36.93
+ },
+ {
+  "word": "and",
+  "start": 36.93,
+  "end": 37.1
+ },
+ {
+  "word": "two",
+  "start": 37.1,
+  "end": 37.47
+ },
+ {
+  "word": "more",
+  "start": 37.47,
+  "end": 37.76
+ },
+ {
+  "word": "missiles",
+  "start": 37.76,
+  "end": 38.24
+ },
+ {
+  "word": "An",
+  "start": 38.4,
+  "end": 38.5
+ },
+ {
+  "word": "interception",
+  "start": 38.5,
+  "end": 39.08
+ },
+ {
+  "word": "that",
+  "start": 39.08,
+  "end": 39.25
+ },
+ {
+  "word": "still",
+  "start": 39.25,
+  "end": 39.75
+ },
+ {
+  "word": "injured",
+  "start": 39.75,
+  "end": 40.09
+ },
+ {
+  "word": "four",
+  "start": 40.09,
+  "end": 40.5
+ },
+ {
+  "word": "people",
+  "start": 40.5,
+  "end": 40.86
+ },
+ {
+  "word": "The",
+  "start": 41.04,
+  "end": 41.2
+ },
+ {
+  "word": "Daily",
+  "start": 41.2,
+  "end": 41.57
+ },
+ {
+  "word": "Toon",
+  "start": 41.57,
+  "end": 41.84
+ },
+ {
+  "word": "News",
+  "start": 41.84,
+  "end": 42.34
+ }
+]
