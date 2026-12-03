@@ -22,7 +22,7 @@ import { Box, Cyl, Ball, CanvasPlane } from "../style/toon";
 import { Look } from "../style/puppet";
 import { Person, Lights, Grade, Sign, seg, lerp, clamp, V3 } from "../style/kit";
 import { Floor, Glow, Plant } from "../style/props";
-import { Cam, Key, Stars, Arrow3D } from "../style/extra";
+import { Cam, Key, Stars } from "../style/extra";
 import { Captions } from "../Main";
 
 const FPS = 30, LEAD = 6, TAIL = 8;
@@ -71,6 +71,8 @@ const Pirogue: React.FC<{ p: V3; s?: number; tilt?: number; cap?: boolean }> = (
     <Box p={[3.9, 0.55, 0]} s={[1.3, 0.8, 1.5]} color="#6e4525" line={2} rot={[0, 0, -0.35]} />
     <Box p={[-3.9, 0.55, 0]} s={[1.3, 0.8, 1.5]} color="#6e4525" line={2} rot={[0, 0, 0.35]} />
     <Box p={[0, 1.0, 0]} s={[6.6, 0.22, 1.9]} color="#8a5a32" line={2} />
+    {/* keel strip: hidden under the hull upright, sticking up when capsized */}
+    <Box p={[0, -0.08, 0]} s={[5.6, 0.28, 0.35]} color="#4a2e16" line={1} />
     {[-2.2, 0, 2.2].map((x) => <Box key={x} p={[x, 0.75, 0]} s={[0.5, 0.3, 1.5]} color="#5a3a1e" line={1} />)}
   </group>
 );
@@ -98,16 +100,16 @@ const S1 = ({ t, f }: Ctx) => {
   const bK = seg(t, 0.25, 0.8, Easing.out(Easing.back(1.7)));
   const b2K = seg(t, 2.65, 3.2, Easing.out(Easing.back(1.7)));
   const bob = Math.sin(t * 1.1) * 0.18, bob2 = Math.sin(t * 1.1 + 1.4) * 0.15;
-  const tilt = 0.22 + seg(t, 0.6, 4.0) * 0.12;
+  const tilt = 0.12 + seg(t, 0.6, 4.0) * 0.06;
   return (<>
     <Cam t={t} keys={K1} impacts={[[0.6, 0.09]]} />
     <Lights warm="#dfe8ff" />
     <Stars p={[0, 9.5, -11]} s={[26, 12]} t={t} />
-    <Floor kind="tile" a="#0a1226" b="#080e1e" unit={2.6} w={56} d={46} />
+    <Floor kind="tile" a="#0e1a30" b="#0a1226" unit={2.6} w={56} d={46} />
     <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#0d1526" line={0} />
     <Glow p={[-6.5, 9.5, -9.8]} r={2.6} color="#dfe8ff" o={0.35} />
-    {/* the capsized pirogue, hull up in the swell */}
-    <Pirogue p={[0, 0.9 + bob, -5.2]} s={1.15} tilt={tilt} cap />
+    {/* the capsized pirogue, keel up in the swell */}
+    <Pirogue p={[0, 1.0 + bob, -5.2]} s={1.3} tilt={tilt} cap />
     <Wave p={[-6.2, 0.35 + bob2, -4.4]} s={1.2} c="#16405e" />
     <Wave p={[6.4, 0.3 - bob2, -4.6]} s={1.1} c="#16405e" />
     <Wave p={[0, 0.25 + bob, -3.4]} s={1.4} c="#1d4a6a" />
@@ -130,7 +132,7 @@ const S2 = ({ t, f }: Ctx) => {
   const s2K = seg(t, 9.36, 9.91, Easing.out(Easing.back(1.7)));
   const b2K = seg(t, 10.88, 11.43, Easing.out(Easing.back(1.7)));
   const bob = Math.sin(t * 1.0) * 0.15;
-  const sailX = lerp(-6.5, 1.5, seg(t, 4.16, 11.92, Easing.inOut(Easing.cubic)));
+  const sailX = lerp(-4.0, 1.5, seg(t, 4.16, 11.92, Easing.inOut(Easing.cubic)));
   const sunK = seg(t, 9.36, 11.0);
   return (<>
     <Cam t={t} keys={K2} impacts={[[7.6, 0.09]]} />
@@ -139,15 +141,15 @@ const S2 = ({ t, f }: Ctx) => {
     <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#f2c98a" line={0} />
     <Glow p={[7.5, 9.5, -9.8]} r={3.2} color="#ffd36a" o={0.35 + sunK * 0.25} />
     {/* the fishing town on the shore behind */}
-    <Hut p={[-8.2, 0, -8.6]} s={1.1} />
-    <Hut p={[-4.6, 0, -9.2]} s={0.9} />
-    <Box p={[7.8, 0.9, -8.4]} s={[2.6, 0.25, 1.2]} color="#8a6a44" line={2} />
-    <Box p={[7.8, 0.5, -8.4]} s={[2.2, 0.9, 1.0]} color="#c9a06a" line={1} />
+    <Hut p={[-6.8, 0, -8.6]} s={1.1} />
+    <Hut p={[-3.6, 0, -9.2]} s={0.9} />
+    <Box p={[7.2, 0.9, -8.4]} s={[2.6, 0.25, 1.2]} color="#8a6a44" line={2} />
+    <Box p={[7.2, 0.5, -8.4]} s={[2.2, 0.9, 1.0]} color="#c9a06a" line={1} />
     {/* the pirogue sails out, three aboard; the water runs dry past 9.36 */}
     <Pirogue p={[sailX, 0.6 + bob, -5.2]} s={1.05} tilt={0.06} />
-    <Person p={[sailX - 2.2, 1.35, -5.2]} h={2.1} look={fisher1} f={f} pose={{ mood: "deadpan", arms: "down", lookX: 0.4 }} />
-    <Person p={[sailX, 1.35, -5.2]} h={2.1} look={fisher2} f={f} pose={{ mood: "deadpan", arms: "down", lookX: 0.4 }} />
-    <Person p={[sailX + 2.2, 1.35, -5.2]} h={2.1} look={survivor2} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.4 }} />
+    <Person p={[sailX - 2.2, 1.15, -5.2]} h={2.1} look={fisher1} f={f} pose={{ mood: "deadpan", arms: "down", lookX: 0.4 }} />
+    <Person p={[sailX, 1.15, -5.2]} h={2.1} look={fisher2} f={f} pose={{ mood: "deadpan", arms: "down", lookX: 0.4 }} />
+    <Person p={[sailX + 2.2, 1.15, -5.2]} h={2.1} look={survivor2} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.4 }} />
     {t > 9.36 ? <><Cyl p={[sailX - 1.2, 1.35, -4.6]} rt={0.22} rb={0.22} h={0.7} color="#e8e8f0" line={1} rot={[0, 0, Math.PI / 2]} /><Cyl p={[sailX + 1.4, 1.35, -4.6]} rt={0.22} rb={0.22} h={0.7} color="#e8e8f0" line={1} rot={[0, 0, Math.PI / 2]} /></> : null}
     <Wave p={[-6.0, 0.3 + bob, -4.2]} s={1.1} c="#2a6a9a" />
     <Wave p={[6.2, 0.28 - bob, -4.4]} s={1.0} c="#2a6a9a" />
@@ -168,24 +170,24 @@ const S3 = ({ t, f }: Ctx) => {
   const bK = seg(t, 14.41, 14.96, Easing.out(Easing.back(1.7)));
   const sK = seg(t, 17.6, 18.15, Easing.out(Easing.back(1.7)));
   const bob = Math.sin(t * 1.2) * 0.16;
-  const tilt = 0.3 + seg(t, 11.92, 18.26) * 0.1;
+  const tilt = 0.16 + seg(t, 11.92, 18.26) * 0.06;
   return (<>
     <Cam t={t} keys={K3} impacts={[[12.8, 0.08]]} />
     <Lights warm="#ffe9c4" />
     <Floor kind="tile" a="#12324e" b="#0d2438" unit={2.6} w={58} d={48} />
     <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#1c3248" line={0} />
     <Glow p={[6.5, 9.0, -9.8]} r={2.8} color="#ffd36a" o={0.3} />
-    {/* the overturned hull, listing further as the seconds pass */}
-    <Pirogue p={[0, 0.85 + bob, -5.2]} s={1.15} tilt={tilt} cap />
+    {/* the overturned hull, keel up, listing further as the seconds pass */}
+    <Pirogue p={[0, 1.0 + bob, -5.2]} s={1.3} tilt={tilt} cap />
     <Wave p={[-6.4, 0.32 + bob, -4.4]} s={1.2} c="#1d4a6a" />
     <Wave p={[6.6, 0.3 - bob, -4.6]} s={1.1} c="#1d4a6a" />
     <Wave p={[0, 0.26 + bob, -3.4]} s={1.4} c="#2a6a9a" />
     {/* the shore of Nouadhibou behind: low blocks, a lighthouse shape */}
-    <Box p={[-8.4, 1.4, -9.4]} s={[3.0, 2.8, 2.0]} color="#3a3a4e" line={2} />
-    <Box p={[-4.6, 1.0, -9.6]} s={[2.4, 2.0, 2.0]} color="#2e2e42" line={2} />
-    <Box p={[8.6, 2.6, -9.4]} s={[1.2, 5.2, 1.2]} color="#c9c9d2" line={2} />
-    <Box p={[8.6, 5.5, -9.4]} s={[1.6, 0.8, 1.6]} color="#e5233a" line={2} />
-    <Glow p={[8.6, 5.5, -8.6]} r={1.6} color="#ffd36a" o={0.4} />
+    <Box p={[-7.0, 1.4, -9.4]} s={[3.0, 2.8, 2.0]} color="#3a3a4e" line={2} />
+    <Box p={[-4.0, 1.0, -9.6]} s={[2.4, 2.0, 2.0]} color="#2e2e42" line={2} />
+    <Box p={[7.6, 2.6, -9.4]} s={[1.2, 5.2, 1.2]} color="#c9c9d2" line={2} />
+    <Box p={[7.6, 5.5, -9.4]} s={[1.6, 0.8, 1.6]} color="#e5233a" line={2} />
+    <Glow p={[7.6, 5.5, -8.6]} r={1.6} color="#ffd36a" o={0.4} />
     <Person p={[-4.6, 0, -3.6]} h={3.7} look={survivor1} f={f} pose={{ mood: "shock", arms: "head", lookX: 0.5, nerv: 0.4, sweat: 0.4 }} />
     <Person p={[4.6, 0, -3.6]} h={3.7} look={aid} f={f} pose={{ mood: "worry", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: -0.5 }} />
     {bK > 0.02 && t < 17.6 ? <group position={[0, 12.9, -10.2]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#101828" frame="#2fd46a" lines={[{ t: "176 MADE IT", s: 80, c: "#8affc1" }, { t: "ASHORE", s: 80, c: "#f5f7fa" }]} /></group> : null}
@@ -215,6 +217,10 @@ const S4 = ({ t, f }: Ctx) => {
     <Person p={[-3.2, 0, -4.0]} h={3.7} look={survivor1} f={f} pose={{ mood: "worry", arms: "down", lookX: 0.4, hunch: 0.4, nerv: 0.3 }} />
     <Person p={[0.4, 0, -4.2]} h={3.7} look={survivor2} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.3, hunch: 0.35, nerv: 0.3, sweat: 0.3 }} />
     <Person p={[4.0, 0, -4.0]} h={3.8} look={aid} f={f} pose={{ mood: "deadpan", arms: "hold", lookX: -0.4 }} />
+    {/* the aid station: a white crate with a red cross */}
+    <Box p={[0, 0.7, -7.2]} s={[1.8, 1.4, 1.2]} color="#f5f7fa" line={2} />
+    <Box p={[0, 0.75, -6.55]} s={[0.9, 0.3, 0.1]} color="#e5233a" line={1} />
+    <Box p={[0, 0.75, -6.55]} s={[0.3, 0.9, 0.1]} color="#e5233a" line={1} />
     <Plant p={[-9.2, 0, -3.6]} />
     <Plant p={[9.2, 0, -3.6]} />
     {bK > 0.02 && t < 21.47 ? <group position={[0, 12.9, -10.2]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#2a0f14" frame="#e5233a" lines={[{ t: "A 2-YEAR-OLD DIED", s: 76, c: "#ff9a8a" }, { t: "ON ARRIVAL", s: 76, c: "#f5f7fa" }]} /></group> : null}
@@ -236,17 +242,15 @@ const S5 = ({ t, f }: Ctx) => {
     <Floor kind="tile" a="#1a1428" b="#140f20" unit={2.6} w={58} d={48} />
     <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#241a30" line={0} />
     {/* the count: an official at a desk of paper lists */}
-    <Box p={[-3.4, 1.0, -5.2]} s={[4.6, 0.35, 2.0]} color="#3a2a3a" line={2} />
-    <Box p={[-3.4, 0.5, -5.2]} s={[0.3, 1.0, 1.8]} color="#2b2b45" line={1} />
-    <Box p={[-3.4, 0.5, -5.2]} s={[0.3, 1.0, 1.8]} color="#2b2b45" line={1} />
-    <Box p={[-4.2, 1.3, -5.0]} s={[1.1, 0.12, 0.8]} color="#f5f7fa" line={1} rot={[0, 0.2, 0.06]} />
-    <Box p={[-3.0, 1.32, -5.1]} s={[1.1, 0.12, 0.8]} color="#e8e8f0" line={1} rot={[0, -0.15, -0.04]} />
-    <Box p={[-3.6, 1.36, -4.9]} s={[1.1, 0.12, 0.8]} color="#f5f7fa" line={1} rot={[0, 0.3, 0.08]} />
-    <Box p={[3.6, 1.3, -5.0]} s={[1.1, 0.75, 0.06]} color="#f5f7fa" line={1} rot={[0.3, 0.2, 0.5]} />
-    <Box p={[4.6, 2.6, -5.0]} s={[1.1, 0.75, 0.06]} color="#e8e8f0" line={1} rot={[-0.2, -0.3, -0.4]} />
+    <Box p={[-1.2, 1.0, -5.2]} s={[4.6, 0.35, 2.0]} color="#3a2a3a" line={2} />
+    <Box p={[-3.2, 0.5, -5.2]} s={[0.3, 1.0, 1.8]} color="#2b2b45" line={1} />
+    <Box p={[0.8, 0.5, -5.2]} s={[0.3, 1.0, 1.8]} color="#2b2b45" line={1} />
+    <Box p={[-2.0, 1.3, -5.0]} s={[1.1, 0.12, 0.8]} color="#f5f7fa" line={1} rot={[0, 0.2, 0.06]} />
+    <Box p={[-0.8, 1.32, -5.1]} s={[1.1, 0.12, 0.8]} color="#e8e8f0" line={1} rot={[0, -0.15, -0.04]} />
+    <Box p={[-1.4, 1.36, -4.9]} s={[1.1, 0.12, 0.8]} color="#f5f7fa" line={1} rot={[0, 0.3, 0.08]} />
     <Person p={[-0.6, 0, -4.2]} h={3.85} look={official} f={f} pose={{ mood: "deadpan", arms: "hold", lookX: 0.4 }} />
     <Person p={[4.8, 0, -4.2]} h={3.7} look={fisher1} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.5, hunch: 0.3, nerv: 0.3 }} />
-    <Person p={[-6.2, 0, -4.2]} h={3.7} look={aid} f={f} pose={{ mood: "deadpan", arms: "hold", lookX: 0.5 }} />
+    <Person p={[-5.0, 0, -4.4]} h={3.7} look={aid} f={f} pose={{ mood: "deadpan", arms: "hold", lookX: 0.5 }} />
     {bK > 0.02 && t < 26.04 ? <group position={[0, 12.8, -10.2]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#101828" frame="#c9a227" lines={[{ t: "TOLL STILL", s: 80, c: "#ffd36a" }, { t: "BEING COUNTED", s: 80, c: "#f5f7fa" }]} /></group> : null}
     {sK > 0.02 ? <group position={[0, 8.4, -9.4]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[12.4, 0.95]} text="OFFICIALS FEAR IT WILL RISE" bg="#2a0f14" fg="#ff9a8a" size={68} frame="#e5233a" /></group> : null}
   </>);
@@ -261,23 +265,22 @@ const S6 = ({ t, f }: Ctx) => {
   const bK = seg(t, 30.33, 30.88, Easing.out(Easing.back(1.7)));
   const sK = seg(t, 32.56, 33.11, Easing.out(Easing.back(1.7)));
   const bob = Math.sin(t * 1.0) * 0.12;
-  const marks: [number, number][] = [
-    [-8.2, -7.6], [-5.6, -6.6], [-3.0, -7.8], [-0.4, -6.8], [2.2, -7.6], [4.8, -6.6], [7.4, -7.6],
-    [-7.0, -4.6], [-4.2, -4.2], [-1.4, -4.8], [1.4, -4.2], [4.2, -4.8], [7.0, -4.4],
-  ];
+  const backRow: [number, number][] = [[-7.2, -7.0], [-4.8, -7.0], [-2.4, -7.0], [0, -7.0], [2.4, -7.0], [4.8, -7.0], [7.2, -7.0]];
+  const frontRow: [number, number][] = [[-6.0, -5.0], [-3.6, -5.0], [-1.2, -5.0], [1.2, -5.0], [3.6, -5.0], [6.0, -5.0]];
   return (<>
     <Cam t={t} keys={K6} impacts={[[30.5, 0.08]]} />
     <Lights warm="#ffdf9e" />
     <Floor kind="tile" a="#0e2238" b="#0a1828" unit={2.6} w={60} d={52} />
     <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#16283e" line={0} />
     <Glow p={[0, 9.0, -9.8]} r={3.2} color="#38b6d9" o={0.25} />
-    {/* thirteen overturned hulls, the year's tally on one stretch of sea */}
-    {marks.map(([x, z], i) => (
-      <Pirogue key={i} p={[x, 0.55 + (i % 2 ? bob : -bob), z]} s={0.42} tilt={0.25 + (i % 3) * 0.08} cap />
+    {/* thirteen overturned hulls in two neat rows, the year's tally */}
+    {backRow.map(([x, z], i) => (
+      <Pirogue key={`b${i}`} p={[x, 0.55 + (i % 2 ? bob : -bob), z]} s={0.6} tilt={0.18} cap />
     ))}
-    <Arrow3D p={[-7.5, 3.4, -8.6]} rot={[0, 0, -0.5]} L={5.2} color="#e5233a" />
-    <Arrow3D p={[7.2, 3.4, -8.6]} rot={[0, 0, -0.5]} L={3.4} color="#e5233a" />
-    <Person p={[0, 0, -3.2]} h={3.8} look={official} f={f} pose={{ mood: "deadpan", arms: "down", lookX: 0.3, hunch: 0.3 }} />
+    {frontRow.map(([x, z], i) => (
+      <Pirogue key={`f${i}`} p={[x, 0.55 + (i % 2 ? -bob : bob), z]} s={0.6} tilt={0.18} cap />
+    ))}
+    <Person p={[0, 0, -3.0]} h={3.8} look={official} f={f} pose={{ mood: "deadpan", arms: "down", lookX: 0.3, hunch: 0.3 }} />
     {bK > 0.02 && t < 32.56 ? <group position={[0, 12.9, -10.2]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#2a0f14" frame="#e5233a" lines={[{ t: "13 SHIPWRECKS", s: 80, c: "#ff9a8a" }, { t: "IN 2026", s: 80, c: "#f5f7fa" }]} /></group> : null}
     {sK > 0.02 ? <group position={[0, 8.4, -9.4]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[12.2, 0.95]} text="870+ DEAD OR MISSING" bg="#101828" fg="#ff9a8a" size={76} frame="#e5233a" /></group> : null}
   </>);
@@ -293,7 +296,7 @@ const S7 = ({ t, f }: Ctx) => {
   const b2K = seg(t, 37.12, 37.67, Easing.out(Easing.back(1.7)));
   const brandK = seg(t, 38.29, 38.84, Easing.out(Easing.back(1.7)));
   const bob = Math.sin(t * 0.9) * 0.15;
-  const sailX = lerp(-7.5, 3.5, seg(t, 35.70, 39.69, Easing.inOut(Easing.cubic)));
+  const sailX = lerp(-4.5, 3.5, seg(t, 35.70, 39.69, Easing.inOut(Easing.cubic)));
   return (<>
     <Cam t={t} keys={K7} />
     <Lights warm="#ffe9c4" />
@@ -303,7 +306,7 @@ const S7 = ({ t, f }: Ctx) => {
     <Glow p={[6.5, 8.5, -9.5]} r={3.2} color="#ffd36a" o={0.4} />
     {/* dawn over the sea: one pirogue sails on into the sunrise */}
     <Pirogue p={[sailX, 0.6 + bob, -5.2]} s={1.0} tilt={0.05} />
-    <Person p={[sailX - 1.8, 1.35, -5.2]} h={2.0} look={fisher1} f={f} pose={{ mood: "deadpan", arms: "down", lookX: 0.4 }} />
+    <Person p={[sailX - 1.8, 1.15, -5.2]} h={2.0} look={fisher1} f={f} pose={{ mood: "deadpan", arms: "down", lookX: 0.4 }} />
     <Wave p={[-6.0, 0.3 + bob, -4.2]} s={1.1} c="#2a5a82" />
     <Wave p={[6.2, 0.28 - bob, -4.4]} s={1.0} c="#2a5a82" />
     <Person p={[-5.4, 0, -3.6]} h={3.85} look={fisher2} f={f} pose={{ mood: "deadpan", arms: "down", lookX: 0.5, hunch: 0.35 }} />
