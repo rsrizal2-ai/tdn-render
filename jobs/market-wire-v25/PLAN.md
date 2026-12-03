@@ -39,3 +39,12 @@ visible from frame 0 (no scale-in), NO chip/overlay over the hook board
 Title: "Tesla's $3.4 Trillion Question Nobody Votes On"
 Kit: ~/workspace/market-wire/twenty-fifth-reel/
 Production only — the MARKET WIRE 10:00 session releases (parent).
+
+Stills QA: round 1 run 47162849758 — hook/mid/NFA clean; one defect:
+ballot papers in S3 floated above the ballot box (fixed: lowered to the
+slot) + three stills frames landed exactly on transitions (moved to
+mid-board moments). Round 2 run 47163850337 — PASS on all frames.
+Final render: run 47164459141 SUCCESS — market-wire-25-tesla-3-4-trillion-
+no-vote.mp4, 1080x1920, 30 fps, 1675 frames, 55.89 s, 16.54 MB,
+−15.5 LUFS (ebur128), ffprobe-verified; hook/mid/closing frames checked
+from the final MP4, NFA board clear of the bull.
