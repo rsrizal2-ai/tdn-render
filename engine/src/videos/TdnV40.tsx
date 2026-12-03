@@ -71,8 +71,10 @@ const Stamp: React.FC<{ p: V3; w: number; text: string; color?: string }> = ({ p
     <CanvasPlane p={[0, 0, 0]} s={[w, w * 0.3]} px={[1024, 307]} draw={(c, W, H) => {
       c.clearRect(0, 0, W, H); c.strokeStyle = color; c.lineWidth = 16; c.strokeRect(14, 14, W - 28, H - 28);
       c.fillStyle = color; c.textAlign = "center"; c.textBaseline = "middle";
-      let fs = 118; c.font = `900 ${fs}px Inter, Arial`;
-      while (c.measureText(text).width > W - 110 && fs > 30) { fs -= 6; c.font = `900 ${fs}px Inter, Arial`; }
+      // Deterministic size: Inter 900 uppercase averages ~0.66em/char; never
+      // trust canvas measureText here (font may not be loaded yet -> no shrink -> overflow).
+      const fs = Math.min(118, Math.floor(900 / (0.66 * text.length)));
+      c.font = `900 ${fs}px Inter, Arial`;
       c.fillText(text, W / 2, H / 2 + 4);
     }} />
   </group>
@@ -120,7 +122,7 @@ const S1 = ({ t, f }: Ctx) => {
     <Plant p={[9.2, 0, -3.6]} />
     <Sign p={[0, 17.4, -12]} s={[11.2, 0.95]} text="THE GAMBIA — DECEMBER 5" bg="#101828" fg="#ffd36a" size={76} frame="#c9a227" />
     {bK > 0.02 ? <group position={[0, 13.4, -11]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#0d2f1a" frame="#2fd46a" lines={[{ t: "1.1M VOTERS", s: 76, c: "#8affc1" }, { t: "ZERO BALLOT PAPERS", s: 68, c: "#f5f7fa" }]} /></group> : null}
-    {sK > 0.02 ? <group position={[0, 9.2, -10.2]} scale={[sK, sK, 1]}><Stamp p={[0, 0, 0]} w={11.6} text="WITH MARBLES" color="#2fd46a" /></group> : null}
+    {sK > 0.02 ? <group position={[0, 8.2, -10.2]} scale={[sK, sK, 1]}><Stamp p={[0, 0, 0]} w={11.6} text="WITH MARBLES" color="#2fd46a" /></group> : null}
   </>);
 };
 
@@ -142,8 +144,8 @@ const S2 = ({ t, f }: Ctx) => {
     <Box p={[3.4, 3.2, -6.4]} s={[0.4, 6.4, 3.0]} color="#7a4a2a" line={1} />
     <Box p={[0, 6.6, -6.4]} s={[7.2, 0.4, 3.0]} color="#7a4a2a" line={1} />
     <Drum p={[0, 0, -6.0]} color="#2f7a3d" dark="#1d4d2f" skin="#8a5a3b" suit="#2f7a3d" />
-    <Person p={[-5.6, 0, -2.6]} h={3.85} look={voter} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.85, armR: [0.9, 0.4], lookX: 0.5 }} />
-    <Person p={[5.6, 0, -2.6]} h={3.8} look={official} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.5 }} />
+    <Person p={[-4.8, 0, -2.6]} h={3.85} look={voter} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.85, armR: [0.9, 0.4], lookX: 0.5 }} />
+    <Person p={[4.8, 0, -2.6]} h={3.8} look={official} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.5 }} />
     <Plant p={[-9.2, 0, -3.6]} />
     {bK > 0.02 && t < 13.51 ? <group position={[0, 13.6, -11]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#0d2f1a" frame="#2fd46a" lines={[{ t: "SMALLEST COUNTRY", s: 64, c: "#8affc1" }, { t: "ON MAINLAND AFRICA", s: 64, c: "#f5f7fa" }]} /></group> : null}
     {nK > 0.02 ? <group position={[0, 10.0, -10]} scale={[nK, nK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#101828" frame="#c9a227" lines={[{ t: "NO PAPER.", s: 68, c: "#ffd36a" }, { t: "NO MACHINES. NO SCREENS.", s: 56, c: "#f5f7fa" }]} /></group> : null}
@@ -195,7 +197,7 @@ const S4 = ({ t, f }: Ctx) => {
     <Floor kind="tile" a="#241a12" b="#1b140c" unit={2.6} w={60} d={52} />
     <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#2e2114" line={0} />
     {/* the counting board: holes fill with marbles, counted in public */}
-    <CanvasPlane p={[0, 6.4, -8.6]} s={[11.5, 6.0]} px={[1024, 534]} frame="#c9a227" draw={(c, W, H) => {
+    <CanvasPlane p={[0, 4.8, -8.6]} s={[11.5, 6.0]} px={[1024, 534]} frame="#c9a227" draw={(c, W, H) => {
       c.fillStyle = "#0d1524"; c.fillRect(0, 0, W, H);
       c.fillStyle = "#ffd36a"; c.textAlign = "center"; c.textBaseline = "middle"; c.font = "900 44px Inter, Arial";
       c.fillText("COUNTED IN PUBLIC", W / 2, 46);
@@ -208,9 +210,9 @@ const S4 = ({ t, f }: Ctx) => {
         }
       }
     }} />
-    <Drum p={[-4.4, 0, -4.6]} color="#2f7a3d" dark="#1d4d2f" skin="#8a5a3b" suit="#2f7a3d" />
-    <Person p={[-5.6, 0, -2.6]} h={3.85} look={official} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5 }} />
-    <Person p={[5.6, 0, -2.6]} h={3.8} look={elder} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.5 }} />
+    <Drum p={[-3.6, 0, -4.6]} color="#2f7a3d" dark="#1d4d2f" skin="#8a5a3b" suit="#2f7a3d" />
+    <Person p={[-4.8, 0, -2.6]} h={3.85} look={official} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5 }} />
+    <Person p={[4.8, 0, -2.6]} h={3.8} look={elder} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.5 }} />
     <Plant p={[9.2, 0, -3.6]} />
     {sK > 0.02 && t < 37.08 ? <group position={[0, 13.6, -11]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[12.0, 0.95]} text="SINCE THE 1960s" bg="#101828" fg="#ffd36a" size={84} frame="#c9a227" /></group> : null}
     {bK > 0.02 && t < 39.92 ? <group position={[0, 10.2, -10]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#0d2f1a" frame="#2fd46a" lines={[{ t: "1,773 POLLING", s: 68, c: "#8affc1" }, { t: "STATIONS", s: 68, c: "#f5f7fa" }]} /></group> : null}
@@ -233,14 +235,14 @@ const S5 = ({ t, f }: Ctx) => {
     <Floor kind="tile" a="#131c2e" b="#0f1624" unit={2.6} w={60} d={52} />
     <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#16233a" line={0} />
     {/* three drums, three names: the incumbent and his two main challengers */}
-    <Drum p={[-4.4, 0, -5.2]} color="#2f7a3d" dark="#1d4d2f" skin="#6b4423" suit="#1d4d2f" />
+    <Drum p={[-4.0, 0, -5.2]} color="#2f7a3d" dark="#1d4d2f" skin="#6b4423" suit="#1d4d2f" />
     <Drum p={[0, 0, -5.6]} color="#2a4a7a" dark="#1d2f4d" skin="#7a4a28" suit="#1d2f4d" />
-    <Drum p={[4.4, 0, -5.2]} color="#7a2a2a" dark="#4d1d1d" skin="#5e3a22" suit="#5e2a2a" />
-    <Sign p={[-4.4, 5.6, -4.4]} s={[3.9, 0.85]} text="BARROW" bg="#0d2f1a" fg="#8affc1" size={72} frame="#2fd46a" />
+    <Drum p={[4.0, 0, -5.2]} color="#7a2a2a" dark="#4d1d1d" skin="#5e3a22" suit="#5e2a2a" />
+    <Sign p={[-4.0, 5.6, -4.4]} s={[3.9, 0.85]} text="BARROW" bg="#0d2f1a" fg="#8affc1" size={72} frame="#2fd46a" />
     <Sign p={[0, 5.6, -4.8]} s={[3.9, 0.85]} text="DARBOE" bg="#101828" fg="#8ae8ff" size={72} frame="#38b6d9" />
-    <Sign p={[4.4, 5.6, -4.4]} s={[3.9, 0.85]} text="BENSOUDA" bg="#101828" fg="#ffb3b3" size={60} frame="#e5233a" />
-    <Person p={[-5.6, 0, -2.6]} h={3.85} look={elder} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.85, armR: [0.9, 0.4], lookX: 0.5 }} />
-    <Person p={[5.6, 0, -2.6]} h={3.8} look={rival} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.5 }} />
+    <Sign p={[4.0, 5.6, -4.4]} s={[3.9, 0.85]} text="BENSOUDA" bg="#101828" fg="#ffb3b3" size={60} frame="#e5233a" />
+    <Person p={[-4.8, 0, -2.6]} h={3.85} look={elder} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.85, armR: [0.9, 0.4], lookX: 0.5 }} />
+    <Person p={[4.8, 0, -2.6]} h={3.8} look={rival} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.5 }} />
     <Plant p={[-9.2, 0, -3.6]} />
     {bK > 0.02 && t < 50.06 ? <group position={[0, 13.6, -11]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#0d2f1a" frame="#2fd46a" lines={[{ t: "A THIRD TERM?", s: 76, c: "#8affc1" }, { t: "BARROW, 61", s: 68, c: "#f5f7fa" }]} /></group> : null}
     {hK > 0.02 && t < 54.78 ? <group position={[0, 10.0, -10]} scale={[hK, hK, 1]}><Stamp p={[0, 0, 0]} w={12.6} text="HE PROMISED ONE TERM" color="#c9a227" /></group> : null}
@@ -280,8 +282,8 @@ const S6 = ({ t, f }: Ctx) => {
       c.fillStyle = "#8ae8ff"; c.fillText("DARBOE", 450, H - 44);
       c.fillStyle = "#ffb3b3"; c.fillText("BENSOUDA", 695, H - 44);
     }} />
-    <Person p={[-5.6, 0, -2.6]} h={3.85} look={mayor} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5 }} />
-    <Person p={[5.6, 0, -2.6]} h={3.8} look={elder} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.5 }} />
+    <Person p={[-4.8, 0, -2.6]} h={3.85} look={mayor} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5 }} />
+    <Person p={[4.8, 0, -2.6]} h={3.8} look={elder} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.5 }} />
     <Sign p={[0, 17.4, -12]} s={[12.0, 0.95]} text="GAMBIA PARTICIPATES — NOV 18" bg="#101828" fg="#ffd36a" size={68} frame="#c9a227" />
     {sK > 0.02 ? <group position={[0, 10.0, -10]} scale={[sK, sK, 1]}><Stamp p={[0, 0, 0]} w={12.6} text="WITHIN 4 POINTS" color="#2fd46a" /></group> : null}
   </>);
