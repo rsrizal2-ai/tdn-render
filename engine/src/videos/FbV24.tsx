@@ -103,7 +103,10 @@ const S1 = ({ t, f }: Ctx) => {
     {/* the Senate floor at night: two senators, one giant tally */}
     <Box p={[-5.4, 1.0, -5.2]} s={[4.6, 0.35, 2.0]} color="#3a2a3a" line={2} />
     <Box p={[5.4, 1.0, -5.2]} s={[4.6, 0.35, 2.0]} color="#3a2a3a" line={2} />
-    <Glow p={[0, 6.5, -9.5]} r={3.4} color="#ffd36a" o={0.3} />
+    {/* centre desk with the bill folder and the gavel — fills the middle */}
+    <Box p={[0, 1.0, -5.2]} s={[4.6, 0.35, 2.0]} color="#3a2a3a" line={2} />
+    <Box p={[0, 1.5, -5.2]} s={[2.6, 0.35, 2.0]} color="#f5f7fa" line={1} />
+    <Cyl p={[1.6, 1.45, -5.2]} rt={0.12} rb={0.12} h={0.9} color="#c9a227" rot={[0, 0, Math.PI / 2]} line={1} />
     <Person p={[-4.2, 0, -4.2]} h={3.7} look={senator} f={f} pose={{ mood: "shock", arms: "up", lookX: 0.5, nerv: 0.4 }} />
     <Person p={[4.2, 0, -4.2]} h={3.7} look={senator2} f={f} pose={{ mood: "shock", arms: "head", lookX: -0.5, nerv: 0.4, sweat: 0.4 }} />
     {bK > 0.02 && t < 2.73 ? <group position={[0, 12.6, -10.2]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#2a0f14" frame="#e5233a" lines={[{ t: "100–0", s: 110, c: "#f5f7fa" }, { t: "ZERO NO VOTES", s: 64, c: "#ff9a8a" }]} /></group> : null}
@@ -164,7 +167,7 @@ const S3 = ({ t, f }: Ctx) => {
     <PressCam p={[-8.6, 1.4, -3.4]} s={1.6} />
     <PressCam p={[8.6, 1.4, -3.4]} s={1.6} />
     {sK > 0.02 && t < 13.9 ? <group position={[0, 13.2, -10.2]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[12.2, 0.95]} text="SEN. JEFF MERKLEY" bg="#101828" fg="#ffd36a" size={76} frame="#c9a227" /></group> : null}
-    {bK > 0.02 && t < 15.0 ? <group position={[0, 9.8, -9.8]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#2a0f14" frame="#e5233a" lines={[{ t: "HOUSE: 419–4", s: 80, c: "#ff9a8a" }, { t: "ONE DAY EARLIER", s: 64, c: "#f5f7fa" }]} /></group> : null}
+    {bK > 0.02 && t < 15.0 ? <group position={[0, 10.6, -9.0]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#2a0f14" frame="#e5233a" lines={[{ t: "HOUSE: 419–4", s: 80, c: "#ff9a8a" }, { t: "ONE DAY EARLIER", s: 64, c: "#f5f7fa" }]} /></group> : null}
     {s2K > 0.02 ? <group position={[0, 6.4, -9.2]} scale={[s2K, s2K, 1]}><Sign p={[0, 0, 0]} s={[12.2, 0.95]} text="BROUGHT IT FORWARD" bg="#101828" fg="#8ae8ff" size={68} frame="#38b6d9" /></group> : null}
   </>);
 };
@@ -219,7 +222,7 @@ const S5 = ({ t, f }: Ctx) => {
     <Box p={[5.6, 0.28 + 12 * 0.55 + 0.3, -5.4]} s={[2.2, 0.5, 1.8]} color="#14141f" line={2} />
     <Glow p={[5.6, 4.5, -4.8]} r={2.6} color="#e5233a" o={0.3} />
     <Person p={[0, 0, -3.6]} h={3.8} look={keeper} f={f} pose={{ mood: "shock", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5, nerv: 0.35 }} />
-    <Person p={[-4.6, 0, -4.0]} h={3.7} look={senator2} f={f} pose={{ mood: "worry", arms: "head", lookX: -0.5, nerv: 0.4 }} />
+    <Person p={[-3.6, 0, -4.0]} h={3.7} look={senator2} f={f} pose={{ mood: "worry", arms: "head", lookX: -0.5, nerv: 0.4 }} />
     {sK > 0.02 && t < 24.13 ? <group position={[0, 13.4, -10.2]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[12.2, 0.95]} text="HERE IS THE STAKE" bg="#101828" fg="#ffd36a" size={84} frame="#c9a227" /></group> : null}
     {bK > 0.02 && t < 27.51 ? <group position={[0, 10.6, -10.0]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#101828" frame="#2fd46a" lines={[{ t: "3.5 MILLION PAGES", s: 68, c: "#2fd46a" }, { t: "RELEASED", s: 76, c: "#f5f7fa" }]} /></group> : null}
     {b2K > 0.02 ? <group position={[0, 7.0, -9.4]} scale={[b2K, b2K, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#2a0f14" frame="#e5233a" lines={[{ t: "2.5 MILLION PAGES", s: 68, c: "#ff9a8a" }, { t: "STILL HIDDEN", s: 76, c: "#f5f7fa" }]} /></group> : null}
@@ -252,7 +255,7 @@ const S6 = ({ t, f }: Ctx) => {
     <Person p={[4.6, 0, -3.8]} h={3.7} look={merkley} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [-0.9, 0.4], lookX: -0.5 }} />
     {bK > 0.02 && t < 33.02 ? <group position={[0, 13.0, -10.2]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#101828" frame="#c9a227" lines={[{ t: "THIS BILL", s: 80, c: "#ffd36a" }, { t: "CHANGES THAT", s: 76, c: "#f5f7fa" }]} /></group> : null}
     {b2K > 0.02 && t < 36.0 ? <group position={[0, 9.6, -9.8]} scale={[b2K, b2K, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#2a0f14" frame="#e5233a" lines={[{ t: "SUE THE", s: 76, c: "#ff9a8a" }, { t: "JUSTICE DEPARTMENT", s: 52, c: "#f5f7fa" }]} /></group> : null}
-    {sK > 0.02 ? <group position={[0, 6.6, -9.4]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[12.4, 0.95]} text="SURVIVORS · LAWMAKERS · STATE AGS" bg="#101828" fg="#8ae8ff" size={56} frame="#38b6d9" /></group> : null}
+    {sK > 0.02 ? <group position={[0, 8.6, -9.4]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[12.4, 0.95]} text="SURVIVORS · LAWMAKERS · STATE AGS" bg="#101828" fg="#8ae8ff" size={56} frame="#38b6d9" /></group> : null}
   </>);
 };
 
@@ -277,7 +280,7 @@ const S7 = ({ t, f }: Ctx) => {
     <Person p={[-4.6, 0, -4.0]} h={3.7} look={official} f={f} pose={{ mood: "deadpan", arms: "hold", lookX: 0.5 }} />
     <Person p={[4.6, 0, -4.0]} h={3.7} look={senator} f={f} pose={{ mood: "shock", arms: "head", lookX: -0.5, nerv: 0.4 }} />
     {stK > 0.02 && t < 41.53 ? <group position={[0, 10.6, -9.6]} scale={[stK, stK, 1]}><Stamp p={[0, 0, 0]} w={12.0} text="DEEPLY FLAWED" color="#e5233a" /></group> : null}
-    {bK > 0.02 ? <group position={[0, 7.2, -9.4]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#101828" frame="#2fd46a" lines={[{ t: "CONGRESS PASSED IT", s: 64, c: "#2fd46a" }, { t: "ANYWAY, UNANIMOUSLY", s: 56, c: "#f5f7fa" }]} /></group> : null}
+    {bK > 0.02 ? <group position={[0, 9.6, -9.4]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#101828" frame="#2fd46a" lines={[{ t: "CONGRESS PASSED IT", s: 64, c: "#2fd46a" }, { t: "ANYWAY, UNANIMOUSLY", s: 56, c: "#f5f7fa" }]} /></group> : null}
   </>);
 };
 
