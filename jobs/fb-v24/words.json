@@ -1,0 +1,702 @@
+[
+ {
+  "word": "One",
+  "start": 0.0,
+  "end": 0.29
+ },
+ {
+  "word": "hundred",
+  "start": 0.29,
+  "end": 0.56
+ },
+ {
+  "word": "senators",
+  "start": 0.56,
+  "end": 1.13
+ },
+ {
+  "word": "Zero",
+  "start": 1.25,
+  "end": 1.77
+ },
+ {
+  "word": "no",
+  "start": 1.77,
+  "end": 2.0
+ },
+ {
+  "word": "votes",
+  "start": 2.0,
+  "end": 2.49
+ },
+ {
+  "word": "One",
+  "start": 2.73,
+  "end": 3.01
+ },
+ {
+  "word": "signature",
+  "start": 3.01,
+  "end": 3.49
+ },
+ {
+  "word": "decides",
+  "start": 3.49,
+  "end": 3.98
+ },
+ {
+  "word": "everything",
+  "start": 4.11,
+  "end": 4.62
+ },
+ {
+  "word": "On",
+  "start": 4.75,
+  "end": 4.91
+ },
+ {
+  "word": "Wednesday",
+  "start": 4.91,
+  "end": 5.39
+ },
+ {
+  "word": "the",
+  "start": 5.39,
+  "end": 5.47
+ },
+ {
+  "word": "Senate",
+  "start": 5.47,
+  "end": 5.79
+ },
+ {
+  "word": "passed",
+  "start": 5.79,
+  "end": 6.14
+ },
+ {
+  "word": "the",
+  "start": 6.14,
+  "end": 6.35
+ },
+ {
+  "word": "Epstein",
+  "start": 6.35,
+  "end": 6.79
+ },
+ {
+  "word": "Files",
+  "start": 6.79,
+  "end": 7.17
+ },
+ {
+  "word": "Transparency",
+  "start": 7.17,
+  "end": 7.79
+ },
+ {
+  "word": "Act",
+  "start": 7.79,
+  "end": 8.05
+ },
+ {
+  "word": "Two",
+  "start": 8.05,
+  "end": 8.42
+ },
+ {
+  "word": "by",
+  "start": 8.42,
+  "end": 8.72
+ },
+ {
+  "word": "unanimous",
+  "start": 8.72,
+  "end": 9.28
+ },
+ {
+  "word": "consent",
+  "start": 9.28,
+  "end": 9.82
+ },
+ {
+  "word": "Not",
+  "start": 9.82,
+  "end": 10.06
+ },
+ {
+  "word": "a",
+  "start": 10.06,
+  "end": 10.13
+ },
+ {
+  "word": "single",
+  "start": 10.13,
+  "end": 10.7
+ },
+ {
+  "word": "senator",
+  "start": 10.7,
+  "end": 11.12
+ },
+ {
+  "word": "objected",
+  "start": 11.12,
+  "end": 11.58
+ },
+ {
+  "word": "Jeff",
+  "start": 11.79,
+  "end": 11.98
+ },
+ {
+  "word": "Merkley",
+  "start": 11.98,
+  "end": 12.34
+ },
+ {
+  "word": "brought",
+  "start": 12.34,
+  "end": 12.53
+ },
+ {
+  "word": "it",
+  "start": 12.53,
+  "end": 12.59
+ },
+ {
+  "word": "forward",
+  "start": 12.59,
+  "end": 13.13
+ },
+ {
+  "word": "a",
+  "start": 13.13,
+  "end": 13.19
+ },
+ {
+  "word": "day",
+  "start": 13.19,
+  "end": 13.48
+ },
+ {
+  "word": "after",
+  "start": 13.48,
+  "end": 13.7
+ },
+ {
+  "word": "the",
+  "start": 13.7,
+  "end": 13.76
+ },
+ {
+  "word": "House",
+  "start": 13.76,
+  "end": 14.05
+ },
+ {
+  "word": "passed",
+  "start": 14.05,
+  "end": 14.36
+ },
+ {
+  "word": "it",
+  "start": 14.36,
+  "end": 14.47
+ },
+ {
+  "word": "four",
+  "start": 14.47,
+  "end": 14.82
+ },
+ {
+  "word": "hundred",
+  "start": 14.82,
+  "end": 15.07
+ },
+ {
+  "word": "nineteen",
+  "start": 15.07,
+  "end": 15.57
+ },
+ {
+  "word": "to",
+  "start": 15.57,
+  "end": 15.67
+ },
+ {
+  "word": "four",
+  "start": 15.67,
+  "end": 16.12
+ },
+ {
+  "word": "Now",
+  "start": 16.27,
+  "end": 16.56
+ },
+ {
+  "word": "it",
+  "start": 16.56,
+  "end": 16.64
+ },
+ {
+  "word": "sits",
+  "start": 16.64,
+  "end": 16.94
+ },
+ {
+  "word": "on",
+  "start": 16.94,
+  "end": 17.15
+ },
+ {
+  "word": "President",
+  "start": 17.15,
+  "end": 17.5
+ },
+ {
+  "word": "Trump's",
+  "start": 17.5,
+  "end": 17.75
+ },
+ {
+  "word": "desk",
+  "start": 17.75,
+  "end": 18.21
+ },
+ {
+  "word": "The",
+  "start": 18.21,
+  "end": 18.31
+ },
+ {
+  "word": "White",
+  "start": 18.31,
+  "end": 18.5
+ },
+ {
+  "word": "House",
+  "start": 18.5,
+  "end": 18.68
+ },
+ {
+  "word": "will",
+  "start": 18.68,
+  "end": 18.88
+ },
+ {
+  "word": "not",
+  "start": 18.88,
+  "end": 19.29
+ },
+ {
+  "word": "say",
+  "start": 19.29,
+  "end": 19.66
+ },
+ {
+  "word": "if",
+  "start": 19.66,
+  "end": 19.77
+ },
+ {
+  "word": "he",
+  "start": 19.77,
+  "end": 19.86
+ },
+ {
+  "word": "will",
+  "start": 19.86,
+  "end": 19.98
+ },
+ {
+  "word": "sign",
+  "start": 19.98,
+  "end": 20.29
+ },
+ {
+  "word": "it",
+  "start": 20.29,
+  "end": 20.48
+ },
+ {
+  "word": "or",
+  "start": 20.48,
+  "end": 20.73
+ },
+ {
+  "word": "veto",
+  "start": 20.73,
+  "end": 21.12
+ },
+ {
+  "word": "it",
+  "start": 21.12,
+  "end": 21.33
+ },
+ {
+  "word": "Officials",
+  "start": 21.33,
+  "end": 21.71
+ },
+ {
+  "word": "say",
+  "start": 21.71,
+  "end": 22.02
+ },
+ {
+  "word": "we",
+  "start": 22.16,
+  "end": 22.37
+ },
+ {
+  "word": "will",
+  "start": 22.37,
+  "end": 22.61
+ },
+ {
+  "word": "review",
+  "start": 22.61,
+  "end": 23.06
+ },
+ {
+  "word": "it",
+  "start": 23.06,
+  "end": 23.36
+ },
+ {
+  "word": "Here",
+  "start": 23.36,
+  "end": 23.61
+ },
+ {
+  "word": "is",
+  "start": 23.61,
+  "end": 23.71
+ },
+ {
+  "word": "the",
+  "start": 23.71,
+  "end": 23.78
+ },
+ {
+  "word": "stake",
+  "start": 23.78,
+  "end": 24.13
+ },
+ {
+  "word": "The",
+  "start": 24.13,
+  "end": 24.34
+ },
+ {
+  "word": "first",
+  "start": 24.34,
+  "end": 24.66
+ },
+ {
+  "word": "law",
+  "start": 24.66,
+  "end": 24.88
+ },
+ {
+  "word": "forced",
+  "start": 24.88,
+  "end": 25.25
+ },
+ {
+  "word": "out",
+  "start": 25.25,
+  "end": 25.4
+ },
+ {
+  "word": "three",
+  "start": 25.4,
+  "end": 25.81
+ },
+ {
+  "word": "point",
+  "start": 25.81,
+  "end": 26.1
+ },
+ {
+  "word": "five",
+  "start": 26.1,
+  "end": 26.39
+ },
+ {
+  "word": "million",
+  "start": 26.39,
+  "end": 26.97
+ },
+ {
+  "word": "pages",
+  "start": 26.97,
+  "end": 27.51
+ },
+ {
+  "word": "But",
+  "start": 27.51,
+  "end": 27.78
+ },
+ {
+  "word": "about",
+  "start": 27.78,
+  "end": 28.03
+ },
+ {
+  "word": "two",
+  "start": 28.03,
+  "end": 28.3
+ },
+ {
+  "word": "point",
+  "start": 28.3,
+  "end": 28.54
+ },
+ {
+  "word": "five",
+  "start": 28.54,
+  "end": 28.74
+ },
+ {
+  "word": "million",
+  "start": 28.74,
+  "end": 29.01
+ },
+ {
+  "word": "pages",
+  "start": 29.01,
+  "end": 29.36
+ },
+ {
+  "word": "are",
+  "start": 29.36,
+  "end": 29.5
+ },
+ {
+  "word": "still",
+  "start": 29.5,
+  "end": 29.94
+ },
+ {
+  "word": "hidden",
+  "start": 29.94,
+  "end": 30.42
+ },
+ {
+  "word": "or",
+  "start": 30.42,
+  "end": 30.76
+ },
+ {
+  "word": "never",
+  "start": 30.76,
+  "end": 31.14
+ },
+ {
+  "word": "released",
+  "start": 31.14,
+  "end": 31.77
+ },
+ {
+  "word": "This",
+  "start": 31.77,
+  "end": 31.97
+ },
+ {
+  "word": "bill",
+  "start": 31.97,
+  "end": 32.17
+ },
+ {
+  "word": "changes",
+  "start": 32.17,
+  "end": 32.63
+ },
+ {
+  "word": "that",
+  "start": 32.63,
+  "end": 33.02
+ },
+ {
+  "word": "It",
+  "start": 33.02,
+  "end": 33.14
+ },
+ {
+  "word": "lets",
+  "start": 33.14,
+  "end": 33.43
+ },
+ {
+  "word": "survivors",
+  "start": 33.43,
+  "end": 34.2
+ },
+ {
+  "word": "lawmakers",
+  "start": 34.2,
+  "end": 34.87
+ },
+ {
+  "word": "and",
+  "start": 34.87,
+  "end": 35.17
+ },
+ {
+  "word": "state",
+  "start": 35.17,
+  "end": 35.49
+ },
+ {
+  "word": "attorneys",
+  "start": 35.49,
+  "end": 35.86
+ },
+ {
+  "word": "general",
+  "start": 35.86,
+  "end": 36.32
+ },
+ {
+  "word": "sue",
+  "start": 36.32,
+  "end": 36.76
+ },
+ {
+  "word": "the",
+  "start": 36.76,
+  "end": 36.84
+ },
+ {
+  "word": "Justice",
+  "start": 36.84,
+  "end": 37.2
+ },
+ {
+  "word": "Department",
+  "start": 37.2,
+  "end": 37.66
+ },
+ {
+  "word": "over",
+  "start": 37.66,
+  "end": 37.86
+ },
+ {
+  "word": "files",
+  "start": 37.86,
+  "end": 38.27
+ },
+ {
+  "word": "still",
+  "start": 38.27,
+  "end": 38.71
+ },
+ {
+  "word": "withheld",
+  "start": 38.71,
+  "end": 39.38
+ },
+ {
+  "word": "The",
+  "start": 39.38,
+  "end": 39.45
+ },
+ {
+  "word": "Justice",
+  "start": 39.45,
+  "end": 39.75
+ },
+ {
+  "word": "Department",
+  "start": 39.75,
+  "end": 40.1
+ },
+ {
+  "word": "calls",
+  "start": 40.1,
+  "end": 40.3
+ },
+ {
+  "word": "it",
+  "start": 40.3,
+  "end": 40.42
+ },
+ {
+  "word": "deeply",
+  "start": 40.42,
+  "end": 40.99
+ },
+ {
+  "word": "flawed",
+  "start": 40.99,
+  "end": 41.53
+ },
+ {
+  "word": "Congress",
+  "start": 41.53,
+  "end": 41.95
+ },
+ {
+  "word": "passed",
+  "start": 41.95,
+  "end": 42.29
+ },
+ {
+  "word": "it",
+  "start": 42.29,
+  "end": 42.37
+ },
+ {
+  "word": "anyway",
+  "start": 42.37,
+  "end": 42.77
+ },
+ {
+  "word": "unanimously",
+  "start": 42.77,
+  "end": 43.61
+ },
+ {
+  "word": "Will",
+  "start": 43.77,
+  "end": 43.87
+ },
+ {
+  "word": "Trump",
+  "start": 43.87,
+  "end": 44.11
+ },
+ {
+  "word": "sign",
+  "start": 44.11,
+  "end": 44.41
+ },
+ {
+  "word": "it",
+  "start": 44.41,
+  "end": 44.72
+ },
+ {
+  "word": "The",
+  "start": 44.72,
+  "end": 44.84
+ },
+ {
+  "word": "Daily",
+  "start": 44.84,
+  "end": 45.3
+ },
+ {
+  "word": "Toon",
+  "start": 45.3,
+  "end": 45.64
+ },
+ {
+  "word": "News",
+  "start": 45.64,
+  "end": 46.2
+ }
+]
