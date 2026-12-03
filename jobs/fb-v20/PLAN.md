@@ -39,6 +39,16 @@ fifty-one/fifty-five/quantum-proof split for the cmudict).
 Mix: -15.7 LUFS integrated, TP -1.6 dBTP, 15 SFX events (mix_sfx.py
 --lufs -15).
 Composition: FbV20, 1356 frames. CUTS = [0, 4.67, 12.33, 18.25, 24.46, 33.35, 40.52, 45.12].
-Title: "Bitcoin Below $51,000"
-Kit: ~/workspace/the-daily-toon-news/fb-20-video/
-Production only — the parent releases (FB 23:00 session / manual).
+Title: "Bitcoin Below $51,000 — The Quantum Scare Crash"
+Kit: ~/workspace/the-daily-toon-news/fb-btc-special-video/ (moved out of
+fb-20-video/, which already holds the scheduled FB #20 Ford-recall kit
+for the 23:00 session; that kit is untouched — see the BTC kit's
+story.md for the collision record).
+Production only — the parent releases.
+Stills QA: passed after 2 rounds (runs 47115662314, 47116175513; round 2
+moved the NSA official out from behind the lectern and brought the S4
+coin-holder fully into frame).
+Final render: run 47116578451 SUCCESS — fb-20-bitcoin-below-51000.mp4,
+1080x1920, 30 fps, 1356 frames, 45.25 s, 16.9 MB, -15.75 LUFS / -4.63
+dBTP, ffprobe-verified; hook (0.5 s) and closing (44.6 s) frames checked
+on the final file.
