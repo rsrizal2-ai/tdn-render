@@ -108,8 +108,8 @@ const S1 = ({ t, f }: Ctx) => {
       bars.forEach((h, i) => { const bw = 14; c.fillRect(12 + i * 22, H - 40 - h * 120, bw, h * 120); });
       c.fillStyle = "#8ae8ff"; c.font = "900 26px Inter, Arial"; c.textAlign = "center"; c.fillText("0.39s", W / 2, 40);
     }} />
-    <Person p={[-5.4, 0, -2.4]} h={3.85} look={user} f={f} pose={{ mood: "shock", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5 }} />
-    <Person p={[5.4, 0, -2.4]} h={3.8} look={analyst} f={f} pose={{ mood: "grin", arms: "down", lookX: -0.5 }} />
+    <Person p={[-4.6, 0, -2.4]} h={3.85} look={user} f={f} pose={{ mood: "shock", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5 }} />
+    <Person p={[4.6, 0, -2.4]} h={3.8} look={analyst} f={f} pose={{ mood: "grin", arms: "down", lookX: -0.5 }} />
     <Plant p={[-9.2, 0, -3.6]} />
     <Plant p={[9.2, 0, -3.6]} />
     {sK > 0.02 ? <group position={[0, 17.4, -12]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[11.2, 0.95]} text="GOOGLE — DECEMBER 2" bg="#101828" fg="#8ae8ff" size={76} frame="#38b6d9" /></group> : null}
@@ -150,8 +150,8 @@ const S2 = ({ t, f }: Ctx) => {
       c.fillStyle = "#8affc1"; c.textAlign = "center"; c.font = "900 44px Inter, Arial";
       c.fillText("TIME TO FIRST REPLY", W / 2, H - 40);
     }} />
-    <Person p={[-5.4, 0, -2.6]} h={3.85} look={analyst} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.85, armR: [0.9, 0.4], lookX: 0.5 }} />
-    <Person p={[5.4, 0, -2.6]} h={3.8} look={user} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.5 }} />
+    <Person p={[-4.6, 0, -2.6]} h={3.85} look={analyst} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.85, armR: [0.9, 0.4], lookX: 0.5 }} />
+    <Person p={[4.6, 0, -2.6]} h={3.8} look={user} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.5 }} />
     <Plant p={[8.6, 0, -4.4]} />
     {sK > 0.02 && t < 15.3 ? <group position={[0, 13.4, -10.4]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[12.0, 0.95]} text="MORE THAN 3X FASTER" bg="#101828" fg="#8ae8ff" size={76} frame="#38b6d9" /></group> : null}
     {bK > 0.02 && t < 18.5 ? <group position={[0, 13.4, -11]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#0d2f47" frame="#38b6d9" lines={[{ t: "OLD MODEL", s: 68, c: "#c9d4e8" }, { t: "OVER 1 SECOND", s: 68, c: "#f5f7fa" }]} /></group> : null}
@@ -189,12 +189,12 @@ const S3 = ({ t, f }: Ctx) => {
       c.fillStyle = "#8affc1"; c.font = "900 44px Inter, Arial"; c.fillText("NEW", 275, H - 44);
       c.fillStyle = "#c9d4e8"; c.fillText("OLD", 625, H - 44);
     }} />
-    <Person p={[-5.4, 0, -2.6]} h={3.85} look={analyst} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.85, armR: [0.9, 0.4], lookX: 0.5 }} />
-    <Person p={[5.4, 0, -2.6]} h={3.8} look={host} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.5 }} />
+    <Person p={[-4.6, 0, -2.6]} h={3.85} look={analyst} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.85, armR: [0.9, 0.4], lookX: 0.5 }} />
+    <Person p={[4.6, 0, -2.6]} h={3.8} look={host} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.5 }} />
     <Plant p={[8.6, 0, -4.4]} />
     {stK > 0.02 ? <group position={[0, 9.6, -10.2]} scale={[stK, stK, 1]}><Stamp p={[0, 0, 0]} w={11.6} text="SMARTER TOO" color="#c9a227" /></group> : null}
     {sK > 0.02 && t < 26.0 ? <group position={[0, 13.4, -10.4]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[12.0, 0.95]} text="GOOGLE'S OWN TEST" bg="#101828" fg="#ffd36a" size={84} frame="#c9a227" /></group> : null}
-    {bK > 0.02 ? <group position={[0, 10.2, -10]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#0d2f1a" frame="#2fd46a" lines={[{ t: "79.6% vs 65.1%", s: 68, c: "#8affc1" }, { t: "TAU VOICE TEST", s: 68, c: "#f5f7fa" }]} /></group> : null}
+    {bK > 0.02 ? <group position={[0, 13.6, -11]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#0d2f1a" frame="#2fd46a" lines={[{ t: "79.6% vs 65.1%", s: 68, c: "#8affc1" }, { t: "TAU VOICE TEST", s: 68, c: "#f5f7fa" }]} /></group> : null}
   </>);
 };
 
@@ -231,11 +231,16 @@ const S4 = ({ t, f }: Ctx) => {
     </group> : null}
     {/* the watching eye: a camera that turns and speaks up */}
     <PressCam p={[3.8, 3.2, -5.0]} s={2.4} />
-    <Ball p={[3.8 + pupilX, 5.9, -5.0]} r={0.85} color="#f5f7fa" />
-    <Ball p={[3.8 + pupilX * 1.6, 5.9, -4.9]} r={0.34} color="#101828" />
+    <CanvasPlane p={[3.8, 5.9, -5.0]} s={[2.0, 2.0]} px={[256, 256]} draw={(c, W, H) => {
+      c.clearRect(0, 0, W, H);
+      c.fillStyle = "#f5f7fa"; c.beginPath(); c.arc(W / 2, H / 2, 110, 0, 7); c.fill();
+      c.strokeStyle = "#101828"; c.lineWidth = 8; c.beginPath(); c.arc(W / 2, H / 2, 110, 0, 7); c.stroke();
+      c.fillStyle = "#101828"; c.beginPath(); c.arc(W / 2 + pupilX * 90, H / 2, 44, 0, 7); c.fill();
+      c.fillStyle = "#f5f7fa"; c.beginPath(); c.arc(W / 2 + pupilX * 90 + 14, H / 2 - 14, 12, 0, 7); c.fill();
+    }} />
     <Glow p={[3.8, 5.9, -4.8]} r={1.2} color="#38b6d9" o={0.25} />
-    <Person p={[-5.4, 0, -2.6]} h={3.85} look={user} f={f} pose={{ mood: "smile", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5 }} />
-    <Person p={[5.4, 0, -2.6]} h={3.8} look={analyst} f={f} pose={{ mood: "grin", arms: "down", lookX: -0.5 }} />
+    <Person p={[-4.6, 0, -2.6]} h={3.85} look={user} f={f} pose={{ mood: "smile", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5 }} />
+    <Person p={[4.6, 0, -2.6]} h={3.8} look={analyst} f={f} pose={{ mood: "grin", arms: "down", lookX: -0.5 }} />
     {sK > 0.02 ? <group position={[0, 13.4, -10.4]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[12.0, 0.95]} text="THINKS WHILE IT TALKS" bg="#101828" fg="#8ae8ff" size={72} frame="#38b6d9" /></group> : null}
     {bK > 0.02 && t < 38.5 ? <group position={[0, 13.4, -11]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#0d2f47" frame="#38b6d9" lines={[{ t: "IT WATCHES", s: 68, c: "#8ae8ff" }, { t: "THE ROOM", s: 68, c: "#f5f7fa" }]} /></group> : null}
     {stK > 0.02 ? <group position={[0, 9.6, -10.2]} scale={[stK, stK, 1]}><Stamp p={[0, 0, 0]} w={12.2} text="SPEAKS UP FIRST" color="#2fd46a" /></group> : null}
@@ -264,7 +269,7 @@ const S5 = ({ t, f }: Ctx) => {
     <Lights warm="#bcd2ff" />
     <Floor kind="tile" a="#131c2e" b="#0f1624" unit={2.6} w={60} d={52} />
     <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#16233a" line={0} />
-    <Globe p={[0, 6.0, -6.5]} r={2.6} rotY={t * 0.35} tilt={0.25} />
+    <Globe p={[0, 5.5, -6.5]} r={2.3} rotY={t * 0.35} tilt={0.25} />
     {langs.map((L) => {
       const k = seg(t, L.t0, L.t0 + 0.5, Easing.out(Easing.back(1.7)));
       if (k <= 0.02) { return null; }
@@ -286,8 +291,8 @@ const S5 = ({ t, f }: Ctx) => {
       <CanvasPlane p={[-1.05, 0, 0.1]} s={[1.4, 0.75]} px={[192, 103]} draw={(c, W, H) => { c.clearRect(0, 0, W, H); c.fillStyle = "#38b6d9"; c.font = "900 40px Inter, Arial"; c.textAlign = "center"; c.textBaseline = "middle"; c.fillText("GEMINI", W / 2, H / 2); }} />
       <CanvasPlane p={[1.05, 0, 0.1]} s={[1.4, 0.75]} px={[192, 103]} draw={(c, W, H) => { c.clearRect(0, 0, W, H); c.fillStyle = "#8ae8ff"; c.font = "900 40px Inter, Arial"; c.textAlign = "center"; c.textBaseline = "middle"; c.fillText("LIVE", W / 2, H / 2); }} />
     </group> : null}
-    <Person p={[-5.4, 0, -2.6]} h={3.85} look={host} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.85, armR: [0.9, 0.4], lookX: 0.5 }} />
-    <Person p={[5.4, 0, -2.6]} h={3.8} look={analyst} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.5 }} />
+    <Person p={[-4.6, 0, -2.6]} h={3.85} look={host} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.85, armR: [0.9, 0.4], lookX: 0.5 }} />
+    <Person p={[4.6, 0, -2.6]} h={3.8} look={analyst} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.5 }} />
     <Plant p={[-9.2, 0, -3.6]} />
     {bK > 0.02 && t < 47.5 ? <group position={[0, 13.6, -11]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#0d2f47" frame="#38b6d9" lines={[{ t: "70+ LANGUAGES", s: 76, c: "#8ae8ff" }, { t: "LIVE TRANSLATION", s: 56, c: "#f5f7fa" }]} /></group> : null}
     {uK > 0.02 ? <group position={[0, 10.0, -10]} scale={[uK, uK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#101828" frame="#c9a227" lines={[{ t: "UNDER 2 SECONDS", s: 68, c: "#ffd36a" }, { t: "WAS 3.2 SECONDS", s: 68, c: "#f5f7fa" }]} /></group> : null}
@@ -310,8 +315,8 @@ const S6 = ({ t, f }: Ctx) => {
     <Floor kind="tile" a="#16233a" b="#121c30" unit={2.6} w={60} d={52} />
     <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#1d2c49" line={0} />
     <Orb p={[0, 6.2, -5.5]} t={t} r={1.4} />
-    <Person p={[-5.4, 0, -2.4]} h={3.85} look={user} f={f} pose={{ mood: "smile", arms: "down", lookX: 0.5 }} />
-    <Person p={[5.4, 0, -2.4]} h={3.8} look={analyst} f={f} pose={{ mood: "grin", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: -0.5 }} />
+    <Person p={[-4.6, 0, -2.4]} h={3.85} look={user} f={f} pose={{ mood: "smile", arms: "down", lookX: 0.5 }} />
+    <Person p={[4.6, 0, -2.4]} h={3.8} look={analyst} f={f} pose={{ mood: "grin", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: -0.5 }} />
     <Plant p={[-9.2, 0, -3.6]} />
     <Plant p={[9.2, 0, -3.6]} />
     {bK > 0.02 && t < 57.0 ? <group position={[0, 13.6, -11]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#101828" frame="#c9a227" lines={[{ t: "THE PAUSE", s: 76, c: "#ffd36a" }, { t: "IS GONE", s: 76, c: "#f5f7fa" }]} /></group> : null}
