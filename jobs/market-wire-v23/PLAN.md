@@ -54,4 +54,4 @@ Stills QA:
 - Round 2 — run 47168409330 (frames 510, 645): tile2 "LOWEST SINCE /
   AUG 2024 / ▼ LOW" fully readable, pill not clipped; tile3 -60% + sign
   "BIGGEST ONE-DAY DROP SINCE NOV 2022" clean. PASS — no code changes.
-Final render: run TBD
+Final render: run 47168939225 — success. MP4 downloaded + verified 4 Dec 2026: 1080x1920, 30 fps, 59.58 s, 18.56 MB, −15.5 LUFS; hook/mid payoff/closing NFA frame grabs PASS (NFA board NOT covered by the bull).
