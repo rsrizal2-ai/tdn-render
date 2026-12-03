@@ -1,1 +1,26 @@
-{"composition":"TdnV38","durationInFrames":2013,"fps":30,"height":1280,"job":"tdn-v38","output":"tdn-38-socal-storm-level-four-flood-warning.mp4","render":{"concurrency":3,"gl":"swangle","scale":1.5},"stills":{"frames":[15,400,700,1110,1560,1990],"scale":0.4},"video":"TDN #38 — Thirteen Million People Under a Level Four Flood Warning (1 Dec 2026)","width":720}
+{
+ "composition": "TdnV38",
+ "durationInFrames": 2013,
+ "fps": 30,
+ "height": 1280,
+ "job": "tdn-v38",
+ "output": "tdn-38-socal-storm-level-four-flood-warning.mp4",
+ "render": {
+  "concurrency": 1,
+  "gl": "swangle",
+  "scale": 1.5
+ },
+ "stills": {
+  "frames": [
+   15,
+   400,
+   700,
+   1110,
+   1560,
+   1990
+  ],
+  "scale": 0.4
+ },
+ "video": "TDN #38 \u2014 Thirteen Million People Under a Level Four Flood Warning (1 Dec 2026)",
+ "width": 720
+}

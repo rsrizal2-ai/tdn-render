@@ -56,6 +56,19 @@ NOT Facebook).
 Stills QA:
 - Round 1 — run 47163173624 (frames 15/400/700/1110/1530/1990): S1 hook board + NWS sign clean; S2 gauge + "10+ INCHES / THOUSAND OAKS" board clean; S4 rescue boards clean; DEFECTS — S5 boards occluded by city hall facade (wall at z -8.6 in front of boards at z -10); S6 nearly black (hill #1c1410, trunks #0e0a08, no light); S3 slope too dominant/empty, side characters nearly cut.
 - Fix commit (pending): S5 facade wall + trim moved back to z -11.5/-11.4; S6 hill lightened to #4a3423 + moon glow + lighter floor/trunks; S3 slope shrunk + mud mounds/rocks added, characters nudged in to ±4.9; S1/S4/S6 side characters nudged to ±5.2.
-- Round 2 — run (pending)
+- Round 2 — run 47164140965 (frames 15/400/700/1110/1560/1990): PASS. S5
+  closures board fully visible with the 217-properties sign; S6 hill +
+  trunks + brand sign now read; S3 slope + mud + tilted house read;
+  S1/S2/S4 boards clean. Minor known: edge characters' outer shoulders
+  slightly cut (faces readable), same as v37.
+- Round 1 — run 47163173624 (frames 15/400/700/1110/1530/1990): S1 hook board + NWS sign clean; S2 gauge + "10+ INCHES / THOUSAND OAKS" board clean; S4 rescue boards clean; DEFECTS — S5 boards occluded by city hall facade (wall at z -8.6 in front of boards at z -10); S6 nearly black (hill #1c1410, trunks #0e0a08, no light); S3 slope too dominant/empty, side characters nearly cut.
+- Fix commit 6e5f59a: S5 facade wall + trim moved back to z -11.5/-11.4; S6 hill lightened to #4a3423 + moon glow + lighter floor/trunks; S3 slope shrunk + mud mounds/rocks added, characters nudged in to ±4.9; S1/S4/S6 side characters nudged to ±5.2.
 
-Final render: run (pending)
+Final render: run 47164561280 FAILED at 18:57 WITA — "Error: Timeout
+(30000ms) exceeded rendering the component at frame 1694" (S5/S6 boundary,
+1692/2013 frames done, ~80 min in). Cause: a single frame exceeded
+Remotion's 30 s render timeout on the shared SwiftShader runner, at a
+scene-boundary frame with two ThreeCanvas scenes mounted — a known flake
+on this lane, not a composition defect (all stills passed).
+Retry: run (pending) at render concurrency 1 (job.json) to give each frame
+full CPU, per the lane's crashed-part remedy.
