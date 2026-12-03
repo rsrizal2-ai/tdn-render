@@ -70,5 +70,7 @@ Final render: run 47164561280 FAILED at 18:57 WITA — "Error: Timeout
 Remotion's 30 s render timeout on the shared SwiftShader runner, at a
 scene-boundary frame with two ThreeCanvas scenes mounted — a known flake
 on this lane, not a composition defect (all stills passed).
-Retry: run (pending) at render concurrency 1 (job.json) to give each frame
-full CPU, per the lane's crashed-part remedy.
+Retry: run 47179801315 SUCCESS (concurrency 1, commit 30e92e8) —
+tdn-38-socal-storm-level-four-flood-warning.mp4, 1080x1920, 30 fps,
+67.10 s, 23.07 MB, -15.56 LUFS / -4.23 dBTP, ffprobe-verified; hook/mid/
+closing frames checked, no black frames.
