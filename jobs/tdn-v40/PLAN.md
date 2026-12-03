@@ -71,3 +71,15 @@ Stills QA:
   VOTE" (different component, signs render clean everywhere). Re-run
   stills f780, then final render again.
 Final render: run (pending — re-render after S3 Sign fix)
+
+## QA round 4 — run 47184877798 (success)
+- S3 Board→Sign swap: sign rendered clean but as a thin label bar (too small for the payoff beat).
+## QA round 5 — run 47185882352 (success)
+- Big Sign (s [12.2,4.2], size 300): large gold "ONE RING, / ONE VOTE" BUT dark rectangle BACK over middle of line 1, with horizontal striations + thin gold top edge. Byte-identical to round-6 still after key fix => NOT component/cache/key related.
+- Diagnostic frames from old final MP4: f750 (old board) CLEAN; f800 (new board) rect present. Rect appears exactly when the new overlay mounts (t>=25.37) and persists.
+## Root cause (found 4 Dec, after round 6)
+- Round 6 (run 47187056735, key="s3-sign-b") still byte-identical rect => fiber reuse ruled out.
+- Geometry: S3 wall Box [0,5.8,-10.4] s [27,11.6,0.4] => front face at z=-10.2. S3 new overlay was at z=-10.2, UNROTATED => COPLANAR with wall front face => Z-FIGHTING (depth-buffer flicker) => dark striated rect over the sign's center. Proof: old board at z=-11 / y 13.6 (above wall top 11.6) clean; S4/S5/S6 boards at z=-10 (0.2 in front of wall) clean; S1 stamp at z=-10.2 but ROTATED -0.16 (only a line coplanar) clean.
+- Fix commit 2c45e4d: S3 sign z -10.2 -> -9.8 (0.4 in front of wall, same pattern as all clean boards).
+## QA round 7 — run 47188591341 (success)
+- f780: sign CLEAN, both lines fully legible gold, frame visible, correct position. f75 hook, f660 old board, f1830 poll bars, f2190 closing all clean. DEFECT CLOSED. Proceeding to final render.
