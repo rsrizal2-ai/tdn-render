@@ -79,7 +79,18 @@ const Mountain: React.FC<{ p: V3; w?: number; h?: number; color?: string; snow?:
     {snow ? <Extrude pts={[[-w * 0.16, h * 0.62], [0, h], [w * 0.16, h * 0.62]]} depth={0.9} color="#e8eef8" p={[0, 0, 0.1]} line={1} /> : null}
   </group>
 );
-/* a small valley house: walls + pitched roof, optionally tilted by the flood */
+/* a text label pasted on a book's front page (transparent, text only) */
+const BookLabel: React.FC<{ p: V3; text: string; sub: string; color: string; strike?: boolean }> = ({ p, text, sub, color, strike }) => (
+  <CanvasPlane p={p} s={[2.7, 3.5]} px={[512, 640]} draw={(c, W, H) => {
+    c.clearRect(0, 0, W, H); c.textAlign = "center"; c.textBaseline = "middle";
+    c.fillStyle = color; c.font = "900 92px Inter, Arial";
+    c.fillText(text, W / 2, H / 2 - 60);
+    if (strike) { c.strokeStyle = "#e5233a"; c.lineWidth = 14; c.beginPath(); c.moveTo(60, H / 2 - 60); c.lineTo(W - 60, H / 2 - 60); c.stroke(); }
+    c.fillStyle = "#3a3a4a"; c.font = "900 54px Inter, Arial";
+    c.fillText(sub, W / 2, H / 2 + 60);
+  }} />
+);
+
 const House: React.FC<{ p: V3; tilt?: number; color?: string }> = ({ p, tilt = 0, color = "#8a5a32" }) => (
   <group position={p} rotation={[0, 0, tilt]}>
     <Box p={[0, 0.9, 0]} s={[2.6, 1.8, 2.0]} color={color} line={2} />
@@ -125,7 +136,7 @@ const S2 = ({ t, f }: Ctx) => {
   const sK = seg(t, 5.84, 6.39, Easing.out(Easing.back(1.7)));
   const bK = seg(t, 9.0, 9.55, Easing.out(Easing.back(1.7)));
   const s2K = seg(t, 12.62, 13.17, Easing.out(Easing.back(1.7)));
-  /* the glacier slab slides down the peak, then the wave wall rolls in */
+  /* the glacier slab slides down the left peak, then the wave wall rolls in */
   const slide = seg(t, 6.97, 9.0, Easing.inOut(Easing.cubic));
   const waveZ = lerp(-9.2, -4.6, seg(t, 9.0, 12.6, Easing.inOut(Easing.cubic)));
   return (<>
@@ -134,9 +145,9 @@ const S2 = ({ t, f }: Ctx) => {
     <Floor kind="tile" a="#1a1428" b="#140f20" unit={2.6} w={58} d={48} />
     <Mountain p={[-7.0, 0, -9.5]} w={15} h={11} color="#2c3a55" />
     <Mountain p={[7.5, 0, -9.5]} w={13} h={8.5} color="#232c44" />
-    {/* the collapsing glacier slab */}
-    <Box p={[0, lerp(9.6, 5.2, slide), -8.6]} s={[6.5, 2.4, 1.0]} color="#dceefc" rot={[0, 0, slide * 0.18]} line={2} />
-    <Box p={[0, lerp(8.3, 4.0, slide), -8.4]} s={[4.5, 1.6, 1.0]} color="#b8dcf5" rot={[0, 0, slide * 0.22]} line={1} />
+    {/* the collapsing glacier slab, riding down the left peak */}
+    <Box p={[-7.0, lerp(9.8, 5.4, slide), -8.6]} s={[6.5, 2.4, 1.0]} color="#dceefc" rot={[0, 0, slide * 0.18]} line={2} />
+    <Box p={[-7.0, lerp(8.5, 4.2, slide), -8.4]} s={[4.5, 1.6, 1.0]} color="#b8dcf5" rot={[0, 0, slide * 0.22]} line={1} />
     {/* the wave wall rolling down the valley */}
     <Box p={[0, 2.4, waveZ]} s={[26, 4.4, 1.4]} color="#2a6db0" line={2} />
     <Box p={[0, 4.7, waveZ]} s={[26, 0.35, 1.5]} color="#e8f4ff" line={0} />
@@ -146,7 +157,7 @@ const S2 = ({ t, f }: Ctx) => {
     <House p={[6.8, 0.9, -5.6]} tilt={0.42} color="#5a3a1e" />
     <Person p={[-4.4, 0, -4.0]} h={3.7} look={father} f={f} pose={{ mood: "shock", arms: "up", lookX: 0.5, nerv: 0.5, sweat: 0.4 }} />
     <Person p={[4.6, 0, -4.0]} h={3.7} look={mourner} f={f} pose={{ mood: "shock", arms: "head", lookX: -0.5, nerv: 0.5 }} />
-    {sK > 0.02 && t < 9.0 ? <group position={[0, 13.4, -10.4]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[9.6, 0.95]} text="AUGUST 26" bg="#2a0f14" fg="#ff9a8a" size={96} frame="#e5233a" /></group> : null}
+    {sK > 0.02 && t < 9.0 ? <group position={[0, 12.8, -10.4]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[9.6, 0.95]} text="AUGUST 26" bg="#2a0f14" fg="#ff9a8a" size={96} frame="#e5233a" /></group> : null}
     {bK > 0.02 && t < 12.62 ? <group position={[0, 10.4, -10]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#101828" frame="#38b6d9" lines={[{ t: "BHOTEKOSHI", s: 76, c: "#8ae8ff" }, { t: "VALLEY", s: 76, c: "#f5f7fa" }]} /></group> : null}
     {s2K > 0.02 ? <group position={[0, 6.9, -9.4]} scale={[s2K, s2K, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#2a0f14" frame="#e5233a" lines={[{ t: "THOUSANDS OF HOMES", s: 56, c: "#ff9a8a" }, { t: "SWEPT AWAY", s: 72, c: "#f5f7fa" }]} /></group> : null}
   </>);
@@ -223,7 +234,7 @@ const S5 = ({ t, f }: Ctx) => {
     {/* two groups, one valley: Nepali families on the left, foreign travellers on the right */}
     <Mountain p={[-8.0, 0, -9.8]} w={11} h={8} color="#33202a" />
     <Mountain p={[8.0, 0, -9.8]} w={11} h={7.5} color="#2a1a24" />
-    <Globe p={[6.9, 5.6, -6.2]} r={1.7} />
+    <Globe p={[5.6, 5.6, -6.2]} r={1.7} />
     <Person p={[-5.6, 0, -4.2]} h={3.7} look={father} f={f} pose={{ mood: "worry", arms: "down", lookX: 0.5, hunch: 0.35 }} />
     <Person p={[-2.6, 0, -4.6]} h={3.7} look={mourner} f={f} pose={{ mood: "worry", arms: "head", lookX: 0.4, hunch: 0.3, nerv: 0.3 }} />
     <Person p={[3.4, 0, -4.2]} h={3.7} look={traveller} f={f} pose={{ mood: "gulp", arms: "hold", lookX: -0.4, nerv: 0.35 }} />
@@ -252,8 +263,10 @@ const S6 = ({ t, f }: Ctx) => {
     <Desk p={[0, 0, -4.6]} w={7.2} top="#e9edf7" leg="#aab7dc" />
     <Box p={[-1.4, 1.5, -4.6]} s={[3.4, 4.2, 0.5]} color="#a0202e" line={2} />
     <Box p={[-1.4, 1.5, -4.32]} s={[2.9, 3.7, 0.1]} color="#f5f2e6" line={1} />
+    <BookLabel p={[-1.4, 1.5, -4.24]} text="12 YEARS" sub="OLD RULE" color="#8a1420" strike />
     <Box p={[2.2, 1.5, -4.6]} s={[3.4, 4.2, 0.5]} color="#1d7a4a" line={2} />
     <Box p={[2.2, 1.5, -4.32]} s={[2.9, 3.7, 0.1]} color="#f5f2e6" line={1} />
+    <BookLabel p={[2.2, 1.5, -4.24]} text="6 WEEKS" sub="NEW RULE" color="#1d7a4a" />
     <Glow p={[2.2, 3.2, -4.2]} r={2.2} color="#2fd46a" o={0.3} />
     <Person p={[-5.6, 0, -4.2]} h={3.8} look={official} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5 }} />
     <Person p={[5.8, 0, -4.2]} h={3.8} look={father} f={f} pose={{ mood: "worry", arms: "hold", lookX: -0.5, hunch: 0.3 }} />
