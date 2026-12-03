@@ -29,5 +29,18 @@ Composition: FbV22, 1193 frames. CUTS = [0, 4.16, 11.92, 18.26, 23.58, 27.61, 35
 Title: "100+ Feared Dead. The Sea Is Still Counting."
 Kit: ~/workspace/the-daily-toon-news/fb-22-video/
 Production only — the parent releases (FB 07:00 session).
-Stills QA: PENDING.
-Final render: PENDING.
+Stills QA: round 1 run 47165275574 — 5 defects (S2 boat + figures cut off
+left; capsized hull read as thin plank S1/S3; S5 desk half out of frame +
+two floating papers; S6 thirteen hulls read as scattered sticks + red
+arrows unreadable; S7 boat off-frame left). Fixed, commit f19145e (keel
+strip on pirogue, sails start in frame, huts/lighthouse/blocks inward,
+desk centered, floating papers removed, 13 hulls in two neat rows, arrows
+removed). Round 2 run 47166954794 PASS — all 11 frames clean.
+Final render: run 47167549935 SUCCESS — fb-22-migrant-boat-mauritania-100-
+feared-dead.mp4, 1080x1920, 30 fps, 1193 frames, 39.77 s, 18.33 MB,
+-15.69 LUFS / -4.47 dBTP, ffprobe-verified; hook (0.5 s), mid (20.0 s) and
+closing (39.0 s) frame grabs checked on the final file. Known minor
+artifact: faint striped shadow band under each big Board (boards stay
+fully readable; accepted).
+Kit complete: ~/workspace/the-daily-toon-news/fb-22-video/ (MP4, script-en,
+captions EN+ID, upload-metadata, story.md).
