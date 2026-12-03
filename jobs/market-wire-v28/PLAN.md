@@ -50,11 +50,8 @@ Stills QA:
   DUE ALL AT ONCE", mid-payoff "ONLY A PROMISE / UNSECURED CLAIM",
   "STILL HOLDS 15,649 BTC" — all full-size and clean. PASS.
 
-Final render: run 47164968909 dispatched — at 18:05 UTC the job was in
-post-run steps (all steps incl. artifact upload finished), but `gh run
-watch` died on GitHub API rate limit (HTTP 403) before confirming
-conclusion, and the MP4 was NOT downloaded/verified. NEXT: after the
-rate limit resets, 1x `gh run view` to confirm success, download the
-market-wire-v28-render artifact, verify MP4 (ffprobe/loudness/frames),
-copy to kit, write upload-metadata.txt, mark SELESAI. Do NOT re-render
-without checking first — the artifact almost certainly exists.
+Final render: run 47164968909 — success. MP4 downloaded + verified
+4 Dec 2026: 1080x1920, 30 fps, 55.79 s, 19.78 MB, −15.6 LUFS; hook/mid
+payoff "ONLY A PROMISE / UNSECURED CLAIM"/closing NFA frame grabs PASS
+(NFA board NOT covered by the bull). Kit story.md updated +
+upload-metadata.txt written.
