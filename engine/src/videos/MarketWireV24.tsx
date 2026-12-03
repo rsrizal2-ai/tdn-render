@@ -185,17 +185,6 @@ const S2 = ({ t }: Ctx) => {
     <Lights warm="#cfd8ff" />
     <Floor kind="tile" a="#0d1b2e" b="#0a1424" unit={2.4} w={60} d={52} />
     <Box p={[0, 6.4, -12.5]} s={[30, 12.8, 0.4]} color="#12263f" line={0} />
-    {/* a red down arrow (tech falling) and a green up arrow (old economy rising) */}
-    <group position={[-5.0, 2.6, -6.2]}>
-      <Box p={[0, 0.7, 0]} s={[0.45, 2.4, 0.3]} color="#e5233a" line={1} />
-      <Box p={[-0.5, -0.75, 0]} s={[1.15, 0.45, 0.3]} color="#e5233a" line={1} rot={[0, 0, 0.7]} />
-      <Box p={[0.5, -0.75, 0]} s={[1.15, 0.45, 0.3]} color="#e5233a" line={1} rot={[0, 0, -0.7]} />
-    </group>
-    <group position={[5.0, 2.6, -6.2]}>
-      <Box p={[0, -0.7, 0]} s={[0.45, 2.4, 0.3]} color="#2fd46a" line={1} />
-      <Box p={[-0.5, 0.75, 0]} s={[1.15, 0.45, 0.3]} color="#2fd46a" line={1} rot={[0, 0, -0.7]} />
-      <Box p={[0.5, 0.75, 0]} s={[1.15, 0.45, 0.3]} color="#2fd46a" line={1} rot={[0, 0, 0.7]} />
-    </group>
     {bK > 0.02 && t < 17.6 ? <group position={[-2.9, 11.6, -10.6]} scale={[bK, bK, 1]}><Tile p={[0, 0, 0]} w={4.6} label="NASDAQ" value="24,689.01" pct="-0.5%" up={false} /></group> : null}
     {hK > 0.02 && t < 19.9 ? <group position={[3.1, 11.6, -10.6]} scale={[hK, hK, 1]}><Tile p={[0, 0, 0]} w={4.6} label="S&P 500" value="7,401.26" pct="FLAT" up={false} /></group> : null}
     {wK > 0.02 && t < 23.1 ? <group position={[0, 12.2, -10.6]} scale={[wK, wK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#101828" frame="#38b6d9" lines={[{ t: "MONEY ROTATES", s: 72, c: "#8ae8ff" }, { t: "OUT OF TECH", s: 72, c: "#f5f7fa" }]} /></group> : null}
