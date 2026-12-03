@@ -46,4 +46,10 @@ referencing uncommitted TdnV37/MarketWireV20 — fixed in 26b06d6, Root
 restored + FbV24 kept). Round 2 run 47164680060 PASS — brand sign clear
 (frame 1260), toll board (frame 420), 7.2/7.5 board (frame 250) all
 verified.
-Final render: (pending)
+Final render: run 47165232688 dispatched; outcome NOT verified — GitHub
+API rate limit 403 (user ID 355400911) blocked status/download calls
+from ~18:07 UTC 3 Dec. Resume: check run, download artifact
+`fb-v26-render`, verify 1080x1920 / ~42.8 s / loudness / hook+mid+closing
+frames, place MP4 in ~/workspace/the-daily-toon-news/fb-26-video/,
+update story.md + upload-metadata.txt, flip
+premade-2026-12-04-fb26.md to SELESAI. Do NOT re-render.
