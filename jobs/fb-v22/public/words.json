@@ -1,0 +1,632 @@
+[
+ {
+  "word": "More",
+  "start": 0.06,
+  "end": 0.28
+ },
+ {
+  "word": "than",
+  "start": 0.28,
+  "end": 0.49
+ },
+ {
+  "word": "one",
+  "start": 0.49,
+  "end": 0.72
+ },
+ {
+  "word": "hundred",
+  "start": 0.72,
+  "end": 1.08
+ },
+ {
+  "word": "people",
+  "start": 1.08,
+  "end": 1.43
+ },
+ {
+  "word": "are",
+  "start": 1.43,
+  "end": 1.55
+ },
+ {
+  "word": "feared",
+  "start": 1.55,
+  "end": 1.91
+ },
+ {
+  "word": "dead",
+  "start": 1.91,
+  "end": 2.33
+ },
+ {
+  "word": "And",
+  "start": 2.33,
+  "end": 2.65
+ },
+ {
+  "word": "the",
+  "start": 2.65,
+  "end": 2.74
+ },
+ {
+  "word": "sea",
+  "start": 2.74,
+  "end": 3.08
+ },
+ {
+  "word": "is",
+  "start": 3.08,
+  "end": 3.18
+ },
+ {
+  "word": "still",
+  "start": 3.18,
+  "end": 3.55
+ },
+ {
+  "word": "counting",
+  "start": 3.55,
+  "end": 3.98
+ },
+ {
+  "word": "A",
+  "start": 4.16,
+  "end": 4.26
+ },
+ {
+  "word": "boat",
+  "start": 4.26,
+  "end": 4.57
+ },
+ {
+  "word": "left",
+  "start": 4.57,
+  "end": 4.9
+ },
+ {
+  "word": "Bargny",
+  "start": 4.9,
+  "end": 5.37
+ },
+ {
+  "word": "Senegal",
+  "start": 5.37,
+  "end": 5.99
+ },
+ {
+  "word": "carrying",
+  "start": 5.99,
+  "end": 6.39
+ },
+ {
+  "word": "hundreds",
+  "start": 6.39,
+  "end": 6.98
+ },
+ {
+  "word": "of",
+  "start": 6.98,
+  "end": 7.05
+ },
+ {
+  "word": "people",
+  "start": 7.05,
+  "end": 7.49
+ },
+ {
+  "word": "heading",
+  "start": 7.49,
+  "end": 7.76
+ },
+ {
+  "word": "for",
+  "start": 7.76,
+  "end": 7.99
+ },
+ {
+  "word": "Spain's",
+  "start": 7.99,
+  "end": 8.39
+ },
+ {
+  "word": "Canary",
+  "start": 8.39,
+  "end": 8.76
+ },
+ {
+  "word": "Islands",
+  "start": 8.76,
+  "end": 9.19
+ },
+ {
+  "word": "Six",
+  "start": 9.36,
+  "end": 9.76
+ },
+ {
+  "word": "days",
+  "start": 9.76,
+  "end": 10.03
+ },
+ {
+  "word": "out",
+  "start": 10.03,
+  "end": 10.32
+ },
+ {
+  "word": "the",
+  "start": 10.32,
+  "end": 10.46
+ },
+ {
+  "word": "food",
+  "start": 10.46,
+  "end": 10.88
+ },
+ {
+  "word": "and",
+  "start": 10.88,
+  "end": 11.0
+ },
+ {
+  "word": "water",
+  "start": 11.0,
+  "end": 11.36
+ },
+ {
+  "word": "ran",
+  "start": 11.36,
+  "end": 11.61
+ },
+ {
+  "word": "out",
+  "start": 11.61,
+  "end": 11.92
+ },
+ {
+  "word": "Then",
+  "start": 11.92,
+  "end": 12.33
+ },
+ {
+  "word": "the",
+  "start": 12.33,
+  "end": 12.43
+ },
+ {
+  "word": "boat",
+  "start": 12.43,
+  "end": 12.68
+ },
+ {
+  "word": "capsized",
+  "start": 12.68,
+  "end": 13.37
+ },
+ {
+  "word": "off",
+  "start": 13.37,
+  "end": 13.53
+ },
+ {
+  "word": "Mauritania",
+  "start": 13.53,
+  "end": 14.14
+ },
+ {
+  "word": "One",
+  "start": 14.41,
+  "end": 14.59
+ },
+ {
+  "word": "hundred",
+  "start": 14.59,
+  "end": 14.86
+ },
+ {
+  "word": "and",
+  "start": 14.86,
+  "end": 14.97
+ },
+ {
+  "word": "seventy-six",
+  "start": 14.97,
+  "end": 15.78
+ },
+ {
+  "word": "people",
+  "start": 15.78,
+  "end": 16.06
+ },
+ {
+  "word": "were",
+  "start": 16.06,
+  "end": 16.22
+ },
+ {
+  "word": "on",
+  "start": 16.22,
+  "end": 16.34
+ },
+ {
+  "word": "board",
+  "start": 16.34,
+  "end": 16.67
+ },
+ {
+  "word": "when",
+  "start": 16.67,
+  "end": 16.81
+ },
+ {
+  "word": "it",
+  "start": 16.81,
+  "end": 16.97
+ },
+ {
+  "word": "arrived",
+  "start": 16.97,
+  "end": 17.4
+ },
+ {
+  "word": "in",
+  "start": 17.4,
+  "end": 17.6
+ },
+ {
+  "word": "Nouadhibou",
+  "start": 17.6,
+  "end": 18.26
+ },
+ {
+  "word": "But",
+  "start": 18.26,
+  "end": 18.7
+ },
+ {
+  "word": "a",
+  "start": 18.7,
+  "end": 18.77
+ },
+ {
+  "word": "two-year-old",
+  "start": 18.77,
+  "end": 19.42
+ },
+ {
+  "word": "child",
+  "start": 19.42,
+  "end": 19.82
+ },
+ {
+  "word": "died",
+  "start": 19.82,
+  "end": 20.11
+ },
+ {
+  "word": "the",
+  "start": 20.11,
+  "end": 20.18
+ },
+ {
+  "word": "moment",
+  "start": 20.18,
+  "end": 20.71
+ },
+ {
+  "word": "they",
+  "start": 20.71,
+  "end": 20.83
+ },
+ {
+  "word": "arrived",
+  "start": 20.83,
+  "end": 21.47
+ },
+ {
+  "word": "Another",
+  "start": 21.47,
+  "end": 21.78
+ },
+ {
+  "word": "survivor",
+  "start": 21.78,
+  "end": 22.2
+ },
+ {
+  "word": "died",
+  "start": 22.2,
+  "end": 22.48
+ },
+ {
+  "word": "later",
+  "start": 22.48,
+  "end": 22.83
+ },
+ {
+  "word": "in",
+  "start": 22.83,
+  "end": 22.91
+ },
+ {
+  "word": "hospital",
+  "start": 22.91,
+  "end": 23.45
+ },
+ {
+  "word": "The",
+  "start": 23.58,
+  "end": 23.68
+ },
+ {
+  "word": "true",
+  "start": 23.68,
+  "end": 24.14
+ },
+ {
+  "word": "toll",
+  "start": 24.14,
+  "end": 24.52
+ },
+ {
+  "word": "is",
+  "start": 24.52,
+  "end": 24.62
+ },
+ {
+  "word": "still",
+  "start": 24.62,
+  "end": 25.04
+ },
+ {
+  "word": "being",
+  "start": 25.04,
+  "end": 25.26
+ },
+ {
+  "word": "counted",
+  "start": 25.26,
+  "end": 25.69
+ },
+ {
+  "word": "and",
+  "start": 25.69,
+  "end": 26.04
+ },
+ {
+  "word": "officials",
+  "start": 26.04,
+  "end": 26.47
+ },
+ {
+  "word": "fear",
+  "start": 26.47,
+  "end": 26.69
+ },
+ {
+  "word": "it",
+  "start": 26.69,
+  "end": 26.76
+ },
+ {
+  "word": "will",
+  "start": 26.76,
+  "end": 26.9
+ },
+ {
+  "word": "rise",
+  "start": 26.9,
+  "end": 27.46
+ },
+ {
+  "word": "This",
+  "start": 27.61,
+  "end": 27.77
+ },
+ {
+  "word": "was",
+  "start": 27.77,
+  "end": 27.93
+ },
+ {
+  "word": "not",
+  "start": 27.93,
+  "end": 28.35
+ },
+ {
+  "word": "the",
+  "start": 28.35,
+  "end": 28.46
+ },
+ {
+  "word": "first",
+  "start": 28.46,
+  "end": 28.77
+ },
+ {
+  "word": "wreck",
+  "start": 28.77,
+  "end": 29.17
+ },
+ {
+  "word": "This",
+  "start": 29.17,
+  "end": 29.36
+ },
+ {
+  "word": "year",
+  "start": 29.36,
+  "end": 29.51
+ },
+ {
+  "word": "alone",
+  "start": 29.51,
+  "end": 29.9
+ },
+ {
+  "word": "at",
+  "start": 29.9,
+  "end": 30.09
+ },
+ {
+  "word": "least",
+  "start": 30.09,
+  "end": 30.33
+ },
+ {
+  "word": "thirteen",
+  "start": 30.33,
+  "end": 31.01
+ },
+ {
+  "word": "boats",
+  "start": 31.01,
+  "end": 31.31
+ },
+ {
+  "word": "have",
+  "start": 31.31,
+  "end": 31.42
+ },
+ {
+  "word": "gone",
+  "start": 31.42,
+  "end": 31.65
+ },
+ {
+  "word": "down",
+  "start": 31.65,
+  "end": 31.9
+ },
+ {
+  "word": "on",
+  "start": 31.9,
+  "end": 32.0
+ },
+ {
+  "word": "this",
+  "start": 32.0,
+  "end": 32.15
+ },
+ {
+  "word": "route",
+  "start": 32.15,
+  "end": 32.56
+ },
+ {
+  "word": "More",
+  "start": 32.56,
+  "end": 32.69
+ },
+ {
+  "word": "than",
+  "start": 32.69,
+  "end": 32.87
+ },
+ {
+  "word": "eight",
+  "start": 33.0,
+  "end": 33.22
+ },
+ {
+  "word": "hundred",
+  "start": 33.22,
+  "end": 33.51
+ },
+ {
+  "word": "and",
+  "start": 33.51,
+  "end": 33.64
+ },
+ {
+  "word": "seventy",
+  "start": 33.64,
+  "end": 34.21
+ },
+ {
+  "word": "people",
+  "start": 34.21,
+  "end": 34.61
+ },
+ {
+  "word": "dead",
+  "start": 34.61,
+  "end": 34.98
+ },
+ {
+  "word": "or",
+  "start": 34.98,
+  "end": 35.07
+ },
+ {
+  "word": "missing",
+  "start": 35.07,
+  "end": 35.54
+ },
+ {
+  "word": "The",
+  "start": 35.7,
+  "end": 35.77
+ },
+ {
+  "word": "sea",
+  "start": 35.77,
+  "end": 36.07
+ },
+ {
+  "word": "keeps",
+  "start": 36.07,
+  "end": 36.38
+ },
+ {
+  "word": "taking",
+  "start": 36.38,
+  "end": 36.71
+ },
+ {
+  "word": "them",
+  "start": 36.71,
+  "end": 36.96
+ },
+ {
+  "word": "The",
+  "start": 37.06,
+  "end": 37.12
+ },
+ {
+  "word": "boats",
+  "start": 37.12,
+  "end": 37.47
+ },
+ {
+  "word": "keep",
+  "start": 37.47,
+  "end": 37.66
+ },
+ {
+  "word": "coming",
+  "start": 37.66,
+  "end": 38.07
+ },
+ {
+  "word": "The",
+  "start": 38.2,
+  "end": 38.29
+ },
+ {
+  "word": "Daily",
+  "start": 38.29,
+  "end": 38.75
+ },
+ {
+  "word": "Toon",
+  "start": 38.75,
+  "end": 39.19
+ },
+ {
+  "word": "News",
+  "start": 39.19,
+  "end": 39.69
+ }
+]
