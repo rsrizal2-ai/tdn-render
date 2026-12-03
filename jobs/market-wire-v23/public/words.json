@@ -1,0 +1,842 @@
+[
+ {
+  "word": "Bitcoin",
+  "start": 0.0,
+  "end": 0.51
+ },
+ {
+  "word": "just",
+  "start": 0.51,
+  "end": 0.68
+ },
+ {
+  "word": "crashed",
+  "start": 0.68,
+  "end": 1.05
+ },
+ {
+  "word": "to",
+  "start": 1.05,
+  "end": 1.23
+ },
+ {
+  "word": "fifty",
+  "start": 1.23,
+  "end": 1.63
+ },
+ {
+  "word": "thousand",
+  "start": 1.63,
+  "end": 2.03
+ },
+ {
+  "word": "seven",
+  "start": 2.03,
+  "end": 2.34
+ },
+ {
+  "word": "hundred",
+  "start": 2.34,
+  "end": 2.58
+ },
+ {
+  "word": "dollars",
+  "start": 2.58,
+  "end": 3.19
+ },
+ {
+  "word": "its",
+  "start": 3.19,
+  "end": 3.39
+ },
+ {
+  "word": "worst",
+  "start": 3.39,
+  "end": 3.82
+ },
+ {
+  "word": "day",
+  "start": 3.82,
+  "end": 4.11
+ },
+ {
+  "word": "since",
+  "start": 4.11,
+  "end": 4.32
+ },
+ {
+  "word": "the",
+  "start": 4.32,
+  "end": 4.47
+ },
+ {
+  "word": "FTX",
+  "start": 4.47,
+  "end": 4.91
+ },
+ {
+  "word": "collapse",
+  "start": 4.91,
+  "end": 5.36
+ },
+ {
+  "word": "and",
+  "start": 5.36,
+  "end": 5.73
+ },
+ {
+  "word": "two",
+  "start": 5.73,
+  "end": 6.14
+ },
+ {
+  "word": "billion",
+  "start": 6.14,
+  "end": 6.6
+ },
+ {
+  "word": "dollars",
+  "start": 6.6,
+  "end": 7.04
+ },
+ {
+  "word": "in",
+  "start": 7.04,
+  "end": 7.15
+ },
+ {
+  "word": "leveraged",
+  "start": 7.15,
+  "end": 7.69
+ },
+ {
+  "word": "bets",
+  "start": 7.69,
+  "end": 8.06
+ },
+ {
+  "word": "vanished",
+  "start": 8.06,
+  "end": 8.65
+ },
+ {
+  "word": "with",
+  "start": 8.65,
+  "end": 8.83
+ },
+ {
+  "word": "it",
+  "start": 8.83,
+  "end": 9.12
+ },
+ {
+  "word": "Thursday",
+  "start": 9.12,
+  "end": 9.67
+ },
+ {
+  "word": "December",
+  "start": 9.67,
+  "end": 10.05
+ },
+ {
+  "word": "third",
+  "start": 10.05,
+  "end": 10.59
+ },
+ {
+  "word": "Bitcoin",
+  "start": 10.59,
+  "end": 11.01
+ },
+ {
+  "word": "plunged",
+  "start": 11.01,
+  "end": 11.41
+ },
+ {
+  "word": "thirteen",
+  "start": 11.41,
+  "end": 12.01
+ },
+ {
+  "word": "point",
+  "start": 12.01,
+  "end": 12.26
+ },
+ {
+  "word": "six",
+  "start": 12.26,
+  "end": 12.63
+ },
+ {
+  "word": "six",
+  "start": 12.63,
+  "end": 12.86
+ },
+ {
+  "word": "percent",
+  "start": 12.86,
+  "end": 13.47
+ },
+ {
+  "word": "its",
+  "start": 13.47,
+  "end": 13.62
+ },
+ {
+  "word": "biggest",
+  "start": 13.62,
+  "end": 14.06
+ },
+ {
+  "word": "one-day",
+  "start": 14.06,
+  "end": 14.49
+ },
+ {
+  "word": "drop",
+  "start": 14.49,
+  "end": 14.78
+ },
+ {
+  "word": "since",
+  "start": 14.78,
+  "end": 15.1
+ },
+ {
+  "word": "November",
+  "start": 15.1,
+  "end": 15.6
+ },
+ {
+  "word": "twenty",
+  "start": 15.6,
+  "end": 15.87
+ },
+ {
+  "word": "twenty-two",
+  "start": 15.87,
+  "end": 16.44
+ },
+ {
+  "word": "It",
+  "start": 16.57,
+  "end": 16.68
+ },
+ {
+  "word": "touched",
+  "start": 16.68,
+  "end": 16.98
+ },
+ {
+  "word": "its",
+  "start": 16.98,
+  "end": 17.13
+ },
+ {
+  "word": "lowest",
+  "start": 17.13,
+  "end": 17.64
+ },
+ {
+  "word": "price",
+  "start": 17.64,
+  "end": 17.97
+ },
+ {
+  "word": "since",
+  "start": 17.97,
+  "end": 18.26
+ },
+ {
+  "word": "August",
+  "start": 18.26,
+  "end": 18.71
+ },
+ {
+  "word": "twenty",
+  "start": 18.71,
+  "end": 18.94
+ },
+ {
+  "word": "twenty-four",
+  "start": 18.94,
+  "end": 19.52
+ },
+ {
+  "word": "nearly",
+  "start": 19.82,
+  "end": 20.05
+ },
+ {
+  "word": "sixty",
+  "start": 20.05,
+  "end": 20.6
+ },
+ {
+  "word": "percent",
+  "start": 20.6,
+  "end": 21.05
+ },
+ {
+  "word": "below",
+  "start": 21.05,
+  "end": 21.31
+ },
+ {
+  "word": "its",
+  "start": 21.31,
+  "end": 21.41
+ },
+ {
+  "word": "record",
+  "start": 21.41,
+  "end": 21.78
+ },
+ {
+  "word": "high",
+  "start": 21.78,
+  "end": 22.11
+ },
+ {
+  "word": "The",
+  "start": 22.29,
+  "end": 22.42
+ },
+ {
+  "word": "wipeout",
+  "start": 22.42,
+  "end": 22.9
+ },
+ {
+  "word": "hit",
+  "start": 22.9,
+  "end": 23.06
+ },
+ {
+  "word": "fast",
+  "start": 23.06,
+  "end": 23.84
+ },
+ {
+  "word": "More",
+  "start": 23.84,
+  "end": 23.94
+ },
+ {
+  "word": "than",
+  "start": 23.94,
+  "end": 24.05
+ },
+ {
+  "word": "two",
+  "start": 24.05,
+  "end": 24.52
+ },
+ {
+  "word": "billion",
+  "start": 24.52,
+  "end": 24.96
+ },
+ {
+  "word": "dollars",
+  "start": 24.96,
+  "end": 25.37
+ },
+ {
+  "word": "in",
+  "start": 25.37,
+  "end": 25.45
+ },
+ {
+  "word": "leveraged",
+  "start": 25.45,
+  "end": 25.93
+ },
+ {
+  "word": "positions",
+  "start": 25.93,
+  "end": 26.41
+ },
+ {
+  "word": "were",
+  "start": 26.41,
+  "end": 26.67
+ },
+ {
+  "word": "liquidated",
+  "start": 26.67,
+  "end": 27.32
+ },
+ {
+  "word": "in",
+  "start": 27.32,
+  "end": 27.44
+ },
+ {
+  "word": "twenty-four",
+  "start": 27.44,
+  "end": 28.03
+ },
+ {
+  "word": "hours",
+  "start": 28.03,
+  "end": 28.54
+ },
+ {
+  "word": "about",
+  "start": 28.54,
+  "end": 28.75
+ },
+ {
+  "word": "ninety",
+  "start": 28.75,
+  "end": 29.27
+ },
+ {
+  "word": "percent",
+  "start": 29.27,
+  "end": 29.69
+ },
+ {
+  "word": "were",
+  "start": 29.69,
+  "end": 29.81
+ },
+ {
+  "word": "bets",
+  "start": 29.81,
+  "end": 30.14
+ },
+ {
+  "word": "that",
+  "start": 30.14,
+  "end": 30.32
+ },
+ {
+  "word": "prices",
+  "start": 30.32,
+  "end": 30.73
+ },
+ {
+  "word": "would",
+  "start": 30.73,
+  "end": 30.86
+ },
+ {
+  "word": "rise",
+  "start": 30.86,
+  "end": 31.4
+ },
+ {
+  "word": "The",
+  "start": 31.54,
+  "end": 31.62
+ },
+ {
+  "word": "single",
+  "start": 31.62,
+  "end": 32.02
+ },
+ {
+  "word": "biggest",
+  "start": 32.02,
+  "end": 32.45
+ },
+ {
+  "word": "loss",
+  "start": 32.45,
+  "end": 32.84
+ },
+ {
+  "word": "one",
+  "start": 32.84,
+  "end": 33.18
+ },
+ {
+  "word": "forty-two",
+  "start": 33.18,
+  "end": 33.91
+ },
+ {
+  "word": "million",
+  "start": 33.91,
+  "end": 34.47
+ },
+ {
+  "word": "dollar",
+  "start": 34.47,
+  "end": 34.75
+ },
+ {
+  "word": "bet",
+  "start": 34.75,
+  "end": 35.07
+ },
+ {
+  "word": "gone",
+  "start": 35.07,
+  "end": 35.55
+ },
+ {
+  "word": "in",
+  "start": 35.55,
+  "end": 35.65
+ },
+ {
+  "word": "one",
+  "start": 35.65,
+  "end": 36.08
+ },
+ {
+  "word": "trade",
+  "start": 36.08,
+  "end": 36.66
+ },
+ {
+  "word": "Ethereum",
+  "start": 36.66,
+  "end": 37.18
+ },
+ {
+  "word": "fell",
+  "start": 37.18,
+  "end": 37.39
+ },
+ {
+  "word": "about",
+  "start": 37.39,
+  "end": 37.61
+ },
+ {
+  "word": "ten",
+  "start": 37.61,
+  "end": 37.85
+ },
+ {
+  "word": "percent",
+  "start": 37.85,
+  "end": 38.2
+ },
+ {
+  "word": "too",
+  "start": 38.2,
+  "end": 38.49
+ },
+ {
+  "word": "The",
+  "start": 38.59,
+  "end": 38.68
+ },
+ {
+  "word": "whole",
+  "start": 38.68,
+  "end": 39.0
+ },
+ {
+  "word": "crypto",
+  "start": 39.0,
+  "end": 39.36
+ },
+ {
+  "word": "market",
+  "start": 39.36,
+  "end": 39.69
+ },
+ {
+  "word": "lost",
+  "start": 39.69,
+  "end": 39.97
+ },
+ {
+  "word": "around",
+  "start": 39.97,
+  "end": 40.24
+ },
+ {
+  "word": "two",
+  "start": 40.24,
+  "end": 40.61
+ },
+ {
+  "word": "hundred",
+  "start": 40.61,
+  "end": 41.0
+ },
+ {
+  "word": "billion",
+  "start": 41.0,
+  "end": 41.44
+ },
+ {
+  "word": "dollars",
+  "start": 41.44,
+  "end": 41.83
+ },
+ {
+  "word": "in",
+  "start": 41.83,
+  "end": 41.92
+ },
+ {
+  "word": "a",
+  "start": 41.92,
+  "end": 41.99
+ },
+ {
+  "word": "day",
+  "start": 41.99,
+  "end": 42.52
+ },
+ {
+  "word": "And",
+  "start": 42.52,
+  "end": 42.93
+ },
+ {
+  "word": "here",
+  "start": 42.93,
+  "end": 43.13
+ },
+ {
+  "word": "is",
+  "start": 43.13,
+  "end": 43.22
+ },
+ {
+  "word": "the",
+  "start": 43.22,
+  "end": 43.29
+ },
+ {
+  "word": "twist",
+  "start": 43.29,
+  "end": 43.82
+ },
+ {
+  "word": "Wall",
+  "start": 43.82,
+  "end": 44.11
+ },
+ {
+  "word": "Street's",
+  "start": 44.11,
+  "end": 44.4
+ },
+ {
+  "word": "Bitcoin",
+  "start": 44.4,
+  "end": 44.94
+ },
+ {
+  "word": "ETFs",
+  "start": 44.94,
+  "end": 45.47
+ },
+ {
+  "word": "took",
+  "start": 45.47,
+  "end": 45.69
+ },
+ {
+  "word": "in",
+  "start": 45.69,
+  "end": 45.86
+ },
+ {
+  "word": "a",
+  "start": 45.86,
+  "end": 45.98
+ },
+ {
+  "word": "hundred",
+  "start": 45.98,
+  "end": 46.42
+ },
+ {
+  "word": "and",
+  "start": 46.42,
+  "end": 46.62
+ },
+ {
+  "word": "ninety",
+  "start": 46.62,
+  "end": 47.01
+ },
+ {
+  "word": "million",
+  "start": 47.01,
+  "end": 47.61
+ },
+ {
+  "word": "dollars",
+  "start": 47.61,
+  "end": 48.03
+ },
+ {
+  "word": "on",
+  "start": 48.03,
+  "end": 48.14
+ },
+ {
+  "word": "Wednesday",
+  "start": 48.14,
+  "end": 48.64
+ },
+ {
+  "word": "their",
+  "start": 48.73,
+  "end": 48.85
+ },
+ {
+  "word": "first",
+  "start": 48.85,
+  "end": 49.24
+ },
+ {
+  "word": "inflow",
+  "start": 49.24,
+  "end": 49.66
+ },
+ {
+  "word": "in",
+  "start": 49.66,
+  "end": 49.75
+ },
+ {
+  "word": "ten",
+  "start": 49.75,
+  "end": 50.15
+ },
+ {
+  "word": "days",
+  "start": 50.15,
+  "end": 50.6
+ },
+ {
+  "word": "The",
+  "start": 50.72,
+  "end": 50.8
+ },
+ {
+  "word": "money",
+  "start": 50.8,
+  "end": 51.02
+ },
+ {
+  "word": "came",
+  "start": 51.02,
+  "end": 51.26
+ },
+ {
+  "word": "back",
+  "start": 51.26,
+  "end": 51.82
+ },
+ {
+  "word": "The",
+  "start": 51.82,
+  "end": 51.9
+ },
+ {
+  "word": "price",
+  "start": 51.9,
+  "end": 52.26
+ },
+ {
+  "word": "crashed",
+  "start": 52.26,
+  "end": 52.67
+ },
+ {
+  "word": "anyway",
+  "start": 52.67,
+  "end": 53.11
+ },
+ {
+  "word": "Bitcoin",
+  "start": 53.29,
+  "end": 53.73
+ },
+ {
+  "word": "is",
+  "start": 53.73,
+  "end": 53.86
+ },
+ {
+  "word": "down",
+  "start": 53.86,
+  "end": 54.4
+ },
+ {
+  "word": "Is",
+  "start": 54.4,
+  "end": 54.87
+ },
+ {
+  "word": "fifty",
+  "start": 54.87,
+  "end": 55.25
+ },
+ {
+  "word": "thousand",
+  "start": 55.25,
+  "end": 55.62
+ },
+ {
+  "word": "the",
+  "start": 55.62,
+  "end": 55.68
+ },
+ {
+  "word": "floor",
+  "start": 55.68,
+  "end": 56.26
+ },
+ {
+  "word": "or",
+  "start": 56.26,
+  "end": 56.71
+ },
+ {
+  "word": "just",
+  "start": 56.71,
+  "end": 56.91
+ },
+ {
+  "word": "the",
+  "start": 56.91,
+  "end": 57.09
+ },
+ {
+  "word": "next",
+  "start": 57.09,
+  "end": 57.46
+ },
+ {
+  "word": "stop",
+  "start": 57.46,
+  "end": 57.73
+ },
+ {
+  "word": "down",
+  "start": 57.73,
+  "end": 58.09
+ },
+ {
+  "word": "Not",
+  "start": 58.26,
+  "end": 58.57
+ },
+ {
+  "word": "financial",
+  "start": 58.57,
+  "end": 59.05
+ },
+ {
+  "word": "advice",
+  "start": 59.05,
+  "end": 59.53
+ }
+]
