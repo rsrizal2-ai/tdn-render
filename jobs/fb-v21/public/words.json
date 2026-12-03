@@ -1,0 +1,692 @@
+[
+ {
+  "word": "Three",
+  "start": 0.0,
+  "end": 0.21
+ },
+ {
+  "word": "thousand",
+  "start": 0.21,
+  "end": 0.64
+ },
+ {
+  "word": "nine",
+  "start": 0.64,
+  "end": 0.89
+ },
+ {
+  "word": "hundred",
+  "start": 0.89,
+  "end": 1.18
+ },
+ {
+  "word": "and",
+  "start": 1.18,
+  "end": 1.29
+ },
+ {
+  "word": "fifteen",
+  "start": 1.29,
+  "end": 1.88
+ },
+ {
+  "word": "people",
+  "start": 1.88,
+  "end": 2.23
+ },
+ {
+  "word": "They",
+  "start": 2.34,
+  "end": 2.44
+ },
+ {
+  "word": "went",
+  "start": 2.44,
+  "end": 2.61
+ },
+ {
+  "word": "missing",
+  "start": 2.61,
+  "end": 2.95
+ },
+ {
+  "word": "in",
+  "start": 2.95,
+  "end": 3.08
+ },
+ {
+  "word": "August",
+  "start": 3.08,
+  "end": 3.72
+ },
+ {
+  "word": "Today",
+  "start": 3.72,
+  "end": 4.13
+ },
+ {
+  "word": "Nepal",
+  "start": 4.13,
+  "end": 4.48
+ },
+ {
+  "word": "declared",
+  "start": 4.48,
+  "end": 4.8
+ },
+ {
+  "word": "them",
+  "start": 4.8,
+  "end": 4.92
+ },
+ {
+  "word": "all",
+  "start": 4.92,
+  "end": 5.29
+ },
+ {
+  "word": "dead",
+  "start": 5.29,
+  "end": 5.69
+ },
+ {
+  "word": "On",
+  "start": 5.69,
+  "end": 5.84
+ },
+ {
+  "word": "August",
+  "start": 5.84,
+  "end": 6.13
+ },
+ {
+  "word": "twenty-sixth",
+  "start": 6.13,
+  "end": 6.82
+ },
+ {
+  "word": "a",
+  "start": 6.82,
+  "end": 6.97
+ },
+ {
+  "word": "glacier",
+  "start": 6.97,
+  "end": 7.43
+ },
+ {
+  "word": "collapsed",
+  "start": 7.43,
+  "end": 7.89
+ },
+ {
+  "word": "high",
+  "start": 7.89,
+  "end": 8.14
+ },
+ {
+  "word": "in",
+  "start": 8.14,
+  "end": 8.22
+ },
+ {
+  "word": "the",
+  "start": 8.22,
+  "end": 8.28
+ },
+ {
+  "word": "Himalayas",
+  "start": 8.28,
+  "end": 8.8
+ },
+ {
+  "word": "A",
+  "start": 8.93,
+  "end": 9.0
+ },
+ {
+  "word": "wall",
+  "start": 9.0,
+  "end": 9.31
+ },
+ {
+  "word": "of",
+  "start": 9.31,
+  "end": 9.4
+ },
+ {
+  "word": "water",
+  "start": 9.4,
+  "end": 9.75
+ },
+ {
+  "word": "tore",
+  "start": 9.75,
+  "end": 10.18
+ },
+ {
+  "word": "through",
+  "start": 10.18,
+  "end": 10.38
+ },
+ {
+  "word": "the",
+  "start": 10.38,
+  "end": 10.54
+ },
+ {
+  "word": "Bhotekoshi",
+  "start": 10.54,
+  "end": 11.14
+ },
+ {
+  "word": "valley",
+  "start": 11.14,
+  "end": 11.61
+ },
+ {
+  "word": "on",
+  "start": 11.61,
+  "end": 11.68
+ },
+ {
+  "word": "the",
+  "start": 11.68,
+  "end": 11.74
+ },
+ {
+  "word": "border",
+  "start": 11.74,
+  "end": 11.96
+ },
+ {
+  "word": "with",
+  "start": 11.96,
+  "end": 12.1
+ },
+ {
+  "word": "China",
+  "start": 12.1,
+  "end": 12.62
+ },
+ {
+  "word": "It",
+  "start": 12.62,
+  "end": 12.71
+ },
+ {
+  "word": "swept",
+  "start": 12.71,
+  "end": 12.99
+ },
+ {
+  "word": "away",
+  "start": 12.99,
+  "end": 13.15
+ },
+ {
+  "word": "thousands",
+  "start": 13.15,
+  "end": 13.72
+ },
+ {
+  "word": "of",
+  "start": 13.72,
+  "end": 13.79
+ },
+ {
+  "word": "homes",
+  "start": 13.79,
+  "end": 14.19
+ },
+ {
+  "word": "For",
+  "start": 14.32,
+  "end": 14.41
+ },
+ {
+  "word": "three",
+  "start": 14.41,
+  "end": 14.75
+ },
+ {
+  "word": "months",
+  "start": 14.75,
+  "end": 15.11
+ },
+ {
+  "word": "their",
+  "start": 15.11,
+  "end": 15.25
+ },
+ {
+  "word": "families",
+  "start": 15.25,
+  "end": 15.65
+ },
+ {
+  "word": "waited",
+  "start": 15.65,
+  "end": 16.13
+ },
+ {
+  "word": "No",
+  "start": 16.13,
+  "end": 16.26
+ },
+ {
+  "word": "bodies",
+  "start": 16.26,
+  "end": 16.87
+ },
+ {
+  "word": "No",
+  "start": 16.87,
+  "end": 17.02
+ },
+ {
+  "word": "answers",
+  "start": 17.02,
+  "end": 17.7
+ },
+ {
+  "word": "No",
+  "start": 17.7,
+  "end": 17.84
+ },
+ {
+  "word": "death",
+  "start": 17.84,
+  "end": 18.13
+ },
+ {
+  "word": "certificates",
+  "start": 18.13,
+  "end": 18.74
+ },
+ {
+  "word": "The",
+  "start": 18.93,
+  "end": 19.15
+ },
+ {
+  "word": "official",
+  "start": 19.15,
+  "end": 19.57
+ },
+ {
+  "word": "death",
+  "start": 19.57,
+  "end": 19.8
+ },
+ {
+  "word": "toll",
+  "start": 19.8,
+  "end": 20.08
+ },
+ {
+  "word": "now",
+  "start": 20.08,
+  "end": 20.32
+ },
+ {
+  "word": "stands",
+  "start": 20.32,
+  "end": 20.74
+ },
+ {
+  "word": "at",
+  "start": 20.74,
+  "end": 20.83
+ },
+ {
+  "word": "five",
+  "start": 20.83,
+  "end": 21.22
+ },
+ {
+  "word": "thousand",
+  "start": 21.22,
+  "end": 21.6
+ },
+ {
+  "word": "three",
+  "start": 21.6,
+  "end": 21.89
+ },
+ {
+  "word": "hundred",
+  "start": 21.89,
+  "end": 22.12
+ },
+ {
+  "word": "and",
+  "start": 22.12,
+  "end": 22.22
+ },
+ {
+  "word": "sixty-six",
+  "start": 22.22,
+  "end": 23.02
+ },
+ {
+  "word": "Three",
+  "start": 23.16,
+  "end": 23.35
+ },
+ {
+  "word": "thousand",
+  "start": 23.35,
+  "end": 23.73
+ },
+ {
+  "word": "two",
+  "start": 23.73,
+  "end": 23.92
+ },
+ {
+  "word": "hundred",
+  "start": 23.92,
+  "end": 24.13
+ },
+ {
+  "word": "and",
+  "start": 24.13,
+  "end": 24.22
+ },
+ {
+  "word": "ninety-two",
+  "start": 24.22,
+  "end": 24.86
+ },
+ {
+  "word": "were",
+  "start": 24.86,
+  "end": 24.99
+ },
+ {
+  "word": "Nepali",
+  "start": 24.99,
+  "end": 25.51
+ },
+ {
+  "word": "Six",
+  "start": 25.66,
+  "end": 25.87
+ },
+ {
+  "word": "hundred",
+  "start": 25.87,
+  "end": 26.09
+ },
+ {
+  "word": "and",
+  "start": 26.09,
+  "end": 26.18
+ },
+ {
+  "word": "twenty-three",
+  "start": 26.18,
+  "end": 26.76
+ },
+ {
+  "word": "were",
+  "start": 26.76,
+  "end": 26.88
+ },
+ {
+  "word": "foreigners",
+  "start": 26.88,
+  "end": 27.49
+ },
+ {
+  "word": "from",
+  "start": 27.49,
+  "end": 27.67
+ },
+ {
+  "word": "nineteen",
+  "start": 27.67,
+  "end": 28.22
+ },
+ {
+  "word": "countries",
+  "start": 28.22,
+  "end": 28.75
+ },
+ {
+  "word": "including",
+  "start": 28.75,
+  "end": 29.05
+ },
+ {
+  "word": "sixty-nine",
+  "start": 29.05,
+  "end": 29.86
+ },
+ {
+  "word": "Americans",
+  "start": 29.86,
+  "end": 30.42
+ },
+ {
+  "word": "Nepal",
+  "start": 30.59,
+  "end": 30.91
+ },
+ {
+  "word": "changed",
+  "start": 30.91,
+  "end": 31.31
+ },
+ {
+  "word": "its",
+  "start": 31.31,
+  "end": 31.42
+ },
+ {
+  "word": "law",
+  "start": 31.42,
+  "end": 31.76
+ },
+ {
+  "word": "to",
+  "start": 31.76,
+  "end": 31.86
+ },
+ {
+  "word": "make",
+  "start": 31.86,
+  "end": 32.02
+ },
+ {
+  "word": "this",
+  "start": 32.02,
+  "end": 32.15
+ },
+ {
+  "word": "possible",
+  "start": 32.15,
+  "end": 32.75
+ },
+ {
+  "word": "The",
+  "start": 32.75,
+  "end": 32.83
+ },
+ {
+  "word": "wait",
+  "start": 32.83,
+  "end": 33.15
+ },
+ {
+  "word": "to",
+  "start": 33.15,
+  "end": 33.39
+ },
+ {
+  "word": "declare",
+  "start": 33.39,
+  "end": 33.73
+ },
+ {
+  "word": "a",
+  "start": 33.73,
+  "end": 33.76
+ },
+ {
+  "word": "missing",
+  "start": 33.76,
+  "end": 34.08
+ },
+ {
+  "word": "person",
+  "start": 34.08,
+  "end": 34.39
+ },
+ {
+  "word": "dead",
+  "start": 34.39,
+  "end": 34.83
+ },
+ {
+  "word": "fell",
+  "start": 34.83,
+  "end": 35.01
+ },
+ {
+  "word": "from",
+  "start": 35.01,
+  "end": 35.16
+ },
+ {
+  "word": "twelve",
+  "start": 35.16,
+  "end": 35.66
+ },
+ {
+  "word": "years",
+  "start": 35.66,
+  "end": 36.03
+ },
+ {
+  "word": "to",
+  "start": 36.03,
+  "end": 36.13
+ },
+ {
+  "word": "six",
+  "start": 36.13,
+  "end": 36.53
+ },
+ {
+  "word": "weeks",
+  "start": 36.53,
+  "end": 36.95
+ },
+ {
+  "word": "One",
+  "start": 37.12,
+  "end": 37.32
+ },
+ {
+  "word": "thousand",
+  "start": 37.32,
+  "end": 37.65
+ },
+ {
+  "word": "three",
+  "start": 37.65,
+  "end": 37.89
+ },
+ {
+  "word": "hundred",
+  "start": 37.89,
+  "end": 38.09
+ },
+ {
+  "word": "and",
+  "start": 38.09,
+  "end": 38.18
+ },
+ {
+  "word": "seventy",
+  "start": 38.18,
+  "end": 38.67
+ },
+ {
+  "word": "people",
+  "start": 38.67,
+  "end": 38.93
+ },
+ {
+  "word": "are",
+  "start": 38.93,
+  "end": 39.01
+ },
+ {
+  "word": "still",
+  "start": 39.01,
+  "end": 39.41
+ },
+ {
+  "word": "missing",
+  "start": 39.41,
+  "end": 39.75
+ },
+ {
+  "word": "For",
+  "start": 39.94,
+  "end": 40.02
+ },
+ {
+  "word": "their",
+  "start": 40.02,
+  "end": 40.12
+ },
+ {
+  "word": "families",
+  "start": 40.12,
+  "end": 40.82
+ },
+ {
+  "word": "the",
+  "start": 40.82,
+  "end": 40.89
+ },
+ {
+  "word": "waiting",
+  "start": 40.89,
+  "end": 41.19
+ },
+ {
+  "word": "goes",
+  "start": 41.19,
+  "end": 41.4
+ },
+ {
+  "word": "on",
+  "start": 41.4,
+  "end": 41.64
+ },
+ {
+  "word": "The",
+  "start": 41.78,
+  "end": 41.85
+ },
+ {
+  "word": "Daily",
+  "start": 41.85,
+  "end": 42.28
+ },
+ {
+  "word": "Toon",
+  "start": 42.28,
+  "end": 42.71
+ },
+ {
+  "word": "News",
+  "start": 42.71,
+  "end": 43.27
+ }
+]
