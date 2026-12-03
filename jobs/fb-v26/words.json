@@ -1,0 +1,627 @@
+[
+ {
+  "word": "Twenty-one",
+  "start": 0.0,
+  "end": 0.67
+ },
+ {
+  "word": "point",
+  "start": 0.67,
+  "end": 0.92
+ },
+ {
+  "word": "nine",
+  "start": 0.92,
+  "end": 1.23
+ },
+ {
+  "word": "five",
+  "start": 1.23,
+  "end": 1.66
+ },
+ {
+  "word": "billion",
+  "start": 1.66,
+  "end": 2.04
+ },
+ {
+  "word": "dollars",
+  "start": 2.04,
+  "end": 2.53
+ },
+ {
+  "word": "The",
+  "start": 2.53,
+  "end": 2.7
+ },
+ {
+  "word": "price",
+  "start": 2.7,
+  "end": 3.02
+ },
+ {
+  "word": "Venezuela",
+  "start": 3.02,
+  "end": 3.62
+ },
+ {
+  "word": "just",
+  "start": 3.62,
+  "end": 3.83
+ },
+ {
+  "word": "put",
+  "start": 3.83,
+  "end": 4.02
+ },
+ {
+  "word": "on",
+  "start": 4.02,
+  "end": 4.22
+ },
+ {
+  "word": "rebuilding",
+  "start": 4.22,
+  "end": 4.87
+ },
+ {
+  "word": "after",
+  "start": 4.87,
+  "end": 5.08
+ },
+ {
+  "word": "the",
+  "start": 5.08,
+  "end": 5.23
+ },
+ {
+  "word": "earthquakes",
+  "start": 5.23,
+  "end": 5.73
+ },
+ {
+  "word": "Back",
+  "start": 5.88,
+  "end": 6.1
+ },
+ {
+  "word": "on",
+  "start": 6.1,
+  "end": 6.28
+ },
+ {
+  "word": "June",
+  "start": 6.28,
+  "end": 6.54
+ },
+ {
+  "word": "twenty-fourth",
+  "start": 6.54,
+  "end": 7.18
+ },
+ {
+  "word": "two",
+  "start": 7.18,
+  "end": 7.53
+ },
+ {
+  "word": "quakes",
+  "start": 7.53,
+  "end": 8.11
+ },
+ {
+  "word": "seven",
+  "start": 8.11,
+  "end": 8.44
+ },
+ {
+  "word": "point",
+  "start": 8.44,
+  "end": 8.68
+ },
+ {
+  "word": "two",
+  "start": 8.68,
+  "end": 9.01
+ },
+ {
+  "word": "and",
+  "start": 9.01,
+  "end": 9.13
+ },
+ {
+  "word": "seven",
+  "start": 9.13,
+  "end": 9.44
+ },
+ {
+  "word": "point",
+  "start": 9.44,
+  "end": 9.68
+ },
+ {
+  "word": "five",
+  "start": 9.68,
+  "end": 10.15
+ },
+ {
+  "word": "struck",
+  "start": 10.15,
+  "end": 10.49
+ },
+ {
+  "word": "the",
+  "start": 10.49,
+  "end": 10.57
+ },
+ {
+  "word": "northern",
+  "start": 10.57,
+  "end": 11.0
+ },
+ {
+  "word": "coast",
+  "start": 11.0,
+  "end": 11.44
+ },
+ {
+  "word": "just",
+  "start": 11.44,
+  "end": 11.73
+ },
+ {
+  "word": "thirty-nine",
+  "start": 11.73,
+  "end": 12.51
+ },
+ {
+  "word": "seconds",
+  "start": 12.51,
+  "end": 12.9
+ },
+ {
+  "word": "apart",
+  "start": 12.9,
+  "end": 13.34
+ },
+ {
+  "word": "At",
+  "start": 13.34,
+  "end": 13.45
+ },
+ {
+  "word": "least",
+  "start": 13.45,
+  "end": 13.73
+ },
+ {
+  "word": "six",
+  "start": 13.73,
+  "end": 14.15
+ },
+ {
+  "word": "thousand",
+  "start": 14.15,
+  "end": 14.5
+ },
+ {
+  "word": "five",
+  "start": 14.5,
+  "end": 14.86
+ },
+ {
+  "word": "hundred",
+  "start": 14.86,
+  "end": 15.1
+ },
+ {
+  "word": "people",
+  "start": 15.1,
+  "end": 15.4
+ },
+ {
+  "word": "were",
+  "start": 15.4,
+  "end": 15.48
+ },
+ {
+  "word": "killed",
+  "start": 15.48,
+  "end": 15.97
+ },
+ {
+  "word": "Five",
+  "start": 15.97,
+  "end": 16.23
+ },
+ {
+  "word": "months",
+  "start": 16.23,
+  "end": 16.46
+ },
+ {
+  "word": "later",
+  "start": 16.46,
+  "end": 16.91
+ },
+ {
+  "word": "the",
+  "start": 16.91,
+  "end": 16.99
+ },
+ {
+  "word": "bill",
+  "start": 16.99,
+  "end": 17.27
+ },
+ {
+  "word": "is",
+  "start": 17.27,
+  "end": 17.39
+ },
+ {
+  "word": "in",
+  "start": 17.39,
+  "end": 17.73
+ },
+ {
+  "word": "twenty-one",
+  "start": 17.73,
+  "end": 18.37
+ },
+ {
+  "word": "point",
+  "start": 18.37,
+  "end": 18.63
+ },
+ {
+  "word": "nine",
+  "start": 18.63,
+  "end": 18.98
+ },
+ {
+  "word": "five",
+  "start": 18.98,
+  "end": 19.33
+ },
+ {
+  "word": "billion",
+  "start": 19.33,
+  "end": 19.81
+ },
+ {
+  "word": "dollars",
+  "start": 19.81,
+  "end": 20.35
+ },
+ {
+  "word": "And",
+  "start": 20.35,
+  "end": 20.45
+ },
+ {
+  "word": "homes",
+  "start": 20.45,
+  "end": 20.8
+ },
+ {
+  "word": "alone",
+  "start": 20.8,
+  "end": 21.25
+ },
+ {
+  "word": "need",
+  "start": 21.25,
+  "end": 21.5
+ },
+ {
+  "word": "seventeen",
+  "start": 21.5,
+  "end": 22.41
+ },
+ {
+  "word": "billion",
+  "start": 22.41,
+  "end": 22.93
+ },
+ {
+  "word": "nearly",
+  "start": 22.93,
+  "end": 23.38
+ },
+ {
+  "word": "eight",
+  "start": 23.38,
+  "end": 23.64
+ },
+ {
+  "word": "in",
+  "start": 23.64,
+  "end": 23.77
+ },
+ {
+  "word": "every",
+  "start": 23.89,
+  "end": 24.23
+ },
+ {
+  "word": "ten",
+  "start": 24.23,
+  "end": 24.47
+ },
+ {
+  "word": "dollars",
+  "start": 24.47,
+  "end": 24.94
+ },
+ {
+  "word": "The",
+  "start": 25.09,
+  "end": 25.18
+ },
+ {
+  "word": "assessment",
+  "start": 25.18,
+  "end": 25.57
+ },
+ {
+  "word": "was",
+  "start": 25.57,
+  "end": 25.7
+ },
+ {
+  "word": "prepared",
+  "start": 25.7,
+  "end": 26.03
+ },
+ {
+  "word": "by",
+  "start": 26.03,
+  "end": 26.14
+ },
+ {
+  "word": "the",
+  "start": 26.14,
+  "end": 26.21
+ },
+ {
+  "word": "government",
+  "start": 26.21,
+  "end": 26.84
+ },
+ {
+  "word": "with",
+  "start": 26.84,
+  "end": 27.06
+ },
+ {
+  "word": "the",
+  "start": 27.06,
+  "end": 27.14
+ },
+ {
+  "word": "United",
+  "start": 27.14,
+  "end": 27.53
+ },
+ {
+  "word": "Nations",
+  "start": 27.53,
+  "end": 28.16
+ },
+ {
+  "word": "the",
+  "start": 28.16,
+  "end": 28.22
+ },
+ {
+  "word": "World",
+  "start": 28.22,
+  "end": 28.54
+ },
+ {
+  "word": "Bank",
+  "start": 28.54,
+  "end": 28.94
+ },
+ {
+  "word": "and",
+  "start": 28.94,
+  "end": 29.08
+ },
+ {
+  "word": "the",
+  "start": 29.08,
+  "end": 29.22
+ },
+ {
+  "word": "European",
+  "start": 29.22,
+  "end": 29.71
+ },
+ {
+  "word": "Union",
+  "start": 29.71,
+  "end": 30.03
+ },
+ {
+  "word": "The",
+  "start": 30.2,
+  "end": 30.27
+ },
+ {
+  "word": "quakes",
+  "start": 30.27,
+  "end": 30.59
+ },
+ {
+  "word": "also",
+  "start": 30.59,
+  "end": 31.04
+ },
+ {
+  "word": "cut",
+  "start": 31.04,
+  "end": 31.33
+ },
+ {
+  "word": "expected",
+  "start": 31.33,
+  "end": 31.84
+ },
+ {
+  "word": "growth",
+  "start": 31.84,
+  "end": 32.22
+ },
+ {
+  "word": "this",
+  "start": 32.22,
+  "end": 32.41
+ },
+ {
+  "word": "year",
+  "start": 32.41,
+  "end": 32.76
+ },
+ {
+  "word": "from",
+  "start": 32.76,
+  "end": 33.03
+ },
+ {
+  "word": "seven",
+  "start": 33.03,
+  "end": 33.41
+ },
+ {
+  "word": "percent",
+  "start": 33.41,
+  "end": 33.96
+ },
+ {
+  "word": "to",
+  "start": 33.96,
+  "end": 34.08
+ },
+ {
+  "word": "six",
+  "start": 34.08,
+  "end": 34.4
+ },
+ {
+  "word": "point",
+  "start": 34.4,
+  "end": 34.64
+ },
+ {
+  "word": "six",
+  "start": 34.64,
+  "end": 34.94
+ },
+ {
+  "word": "two",
+  "start": 34.94,
+  "end": 35.23
+ },
+ {
+  "word": "But",
+  "start": 35.23,
+  "end": 35.67
+ },
+ {
+  "word": "this",
+  "start": 35.67,
+  "end": 35.91
+ },
+ {
+  "word": "is",
+  "start": 35.91,
+  "end": 36.05
+ },
+ {
+  "word": "only",
+  "start": 36.05,
+  "end": 36.47
+ },
+ {
+  "word": "a",
+  "start": 36.47,
+  "end": 36.54
+ },
+ {
+  "word": "technical",
+  "start": 36.54,
+  "end": 37.13
+ },
+ {
+  "word": "estimate",
+  "start": 37.13,
+  "end": 37.58
+ },
+ {
+  "word": "not",
+  "start": 37.58,
+  "end": 37.87
+ },
+ {
+  "word": "money",
+  "start": 37.87,
+  "end": 38.25
+ },
+ {
+  "word": "already",
+  "start": 38.25,
+  "end": 38.56
+ },
+ {
+  "word": "promised",
+  "start": 38.56,
+  "end": 39.23
+ },
+ {
+  "word": "The",
+  "start": 39.23,
+  "end": 39.3
+ },
+ {
+  "word": "rebuilding",
+  "start": 39.3,
+  "end": 39.82
+ },
+ {
+  "word": "has",
+  "start": 39.82,
+  "end": 40.0
+ },
+ {
+  "word": "barely",
+  "start": 40.0,
+  "end": 40.63
+ },
+ {
+  "word": "begun",
+  "start": 40.63,
+  "end": 41.09
+ },
+ {
+  "word": "The",
+  "start": 41.25,
+  "end": 41.34
+ },
+ {
+  "word": "Daily",
+  "start": 41.34,
+  "end": 41.76
+ },
+ {
+  "word": "Toon",
+  "start": 41.76,
+  "end": 42.18
+ },
+ {
+  "word": "News",
+  "start": 42.18,
+  "end": 42.73
+ }
+]
