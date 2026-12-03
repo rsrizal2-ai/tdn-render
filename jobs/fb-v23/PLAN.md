@@ -34,5 +34,11 @@ Title: "Four Killed in a Mall"
 Kit: ~/workspace/the-daily-toon-news/fb-23-video/
 Production only — the FB 10:00 session releases (parent).
 
-Stills QA: (to be filled)
+Stills QA: round 1 run 47163447697 — 2 defects found: (1) S3 lectern label
+"MAYOR" clipped to "AYO" (label plane 240px canvas, 92px font — 5 caps
+overflow; fixed: label "KYIV"); (2) Smoke puffs rendered as giant solid
+grey clouds dominating S1/S2/S7 frames (fixed: smaller radii, darker
+colours, less drift; S7 flame enlarged 0.7 -> 1.0). Signs verified readable
+at full still size (OBOLON, GERMAN EMBASSY, ALMOST UNIMAGINABLE).
+Round 2: (to be filled)
 Final render: (to be filled)

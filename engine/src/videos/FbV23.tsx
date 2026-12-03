@@ -83,10 +83,10 @@ const Flame: React.FC<{ p: V3; s?: number; t: number }> = ({ p, s = 1, t }) => {
 const Smoke: React.FC<{ p: V3; t: number; t0: number }> = ({ p, t, t0 }) => {
   const k = clamp((t - t0) / 3);
   return (
-    <group position={[p[0] + k * 1.2, p[1] + k * 3.2, p[2]]} scale={[1 + k * 0.9, 1 + k * 0.9, 1]}>
-      <Ball p={[0, 0, 0]} r={0.85} color="#5a5a66" />
-      <Ball p={[0.7, 0.5, 0]} r={0.6} color="#6e6e7a" />
-      <Ball p={[-0.6, 0.6, 0]} r={0.55} color="#4a4a55" />
+    <group position={[p[0] + k * 0.8, p[1] + k * 2.2, p[2]]} scale={[0.75 + k * 0.5, 0.75 + k * 0.5, 1]}>
+      <Ball p={[0, 0, 0]} r={0.6} color="#43434e" />
+      <Ball p={[0.5, 0.35, 0]} r={0.42} color="#4e4e5a" />
+      <Ball p={[-0.42, 0.42, 0]} r={0.38} color="#38383f" />
     </group>
   );
 };
@@ -182,7 +182,7 @@ const S3 = ({ t, f }: Ctx) => {
     <StreetLamp p={[8.4, 0, -5.0]} h={5.2} flip />
     <Barrier p={[-3.4, 0, -3.2]} w={3.4} />
     <Barrier p={[3.6, 0, -3.2]} w={3.4} rotY={0.12} />
-    <Lectern p={[2.9, 0, -4.6]} h={2.3} color="#1d2f4d" label="MAYOR" />
+    <Lectern p={[2.9, 0, -4.6]} h={2.3} color="#1d2f4d" label="KYIV" />
     <Person p={[-1.9, 0, -5.0]} h={3.85} look={mayor} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.4 }} />
     <Person p={[-5.2, 0, -4.4]} h={3.7} look={civilian2} f={f} pose={{ mood: "worry", arms: "head", lookX: 0.5, nerv: 0.4, sweat: 0.4 }} />
     <Person p={[5.2, 0, -4.4]} h={3.7} look={civilian} f={f} pose={{ mood: "worry", arms: "hold", lookX: -0.5, hunch: 0.3 }} />
@@ -301,7 +301,7 @@ const S7 = ({ t, f }: Ctx) => {
     <Building p={[8.8, 0, -11.5]} s={[3.4, 9.0, 3]} color="#1d1d30" seed={7} />
     <Building p={[-4.6, 0, -12]} s={[3.0, 5.5, 3]} color="#282840" seed={5} />
     <Building p={[4.8, 0, -12]} s={[3.0, 6.2, 3]} color="#202038" seed={9} />
-    <Flame p={[0, 1.1, -5.2]} s={0.7} t={t} />
+    <Flame p={[0, 1.1, -5.2]} s={1.0} t={t} />
     <Smoke p={[0, 2.4, -5.2]} t={t} t0={32.43} />
     <Person p={[-5.4, 0, -5.2]} h={3.85} look={civilian} f={f} pose={{ mood: "deadpan", arms: "down", lookX: 0.5, hunch: 0.35 }} />
     <Person p={[5.4, 0, -5.2]} h={3.85} look={civilian2} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.5, hunch: 0.35 }} />
