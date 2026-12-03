@@ -38,4 +38,4 @@ Stills QA:
 - Fix commit (pending): S3 chart panel y 5.6 -> 4.6 so the stamp clears it.
 - Round 3 — run 47165834152 (frames 15/465/800/1000/1450/1700/1800): PASS. f800 SMARTER TOO stamp now clear of both board and chart; all frames clean.
 
-Final render: run (pending)
+Final render: run 47166253103 — triggered; gh run watch observed the job reaching the "Upload artifact" / post-run steps after ~18 min, but the final conclusion could NOT be verified: GitHub API returned HTTP 403 rate-limit (user 355400911) at 02:05 WITA when checking the run status. Per the rate-limit hard-stop rule no further GitHub API calls were made in this run. Remaining: confirm run conclusion, download the tdn-v41-render artifact, verify the MP4 (1080x1920, >=60 s, loudness), check hook/mid/closing frames, copy the MP4 into the kit folder.
