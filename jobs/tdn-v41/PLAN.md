@@ -34,6 +34,8 @@ Production only — the 23:00 session releases (YouTube/TikTok only, no IG).
 Stills QA:
 - Round 1 — run 47163718319 (frames 15/465/800/1000/1450/1700/1800): hook board + sign clean; race bars + board clean; S3 board overlapped the chart top and covered the SMARTER TOO stamp; S5 board covered the globe top; S4 eye pupil invisible (swallowed by the white ball's ink shell); persons drifted out of frame at push-in ends (x +-5.4 vs half-width ~5.3).
 - Fix commit (pending): persons to +-4.6; S3 board y 10.2 -> 13.6 (sign hides at 26.0 when it pops); S5 globe r 2.6 -> 2.3, y 6.0 -> 5.5; S4 eye rebuilt as a flat CanvasPlane (white circle + moving pupil).
-- Round 2 — run (pending)
+- Round 2 — run 47165325836 (frames 15/465/800/1000/1450/1700/1800): persons in frame everywhere; eye pupil fixed (flat CanvasPlane eye); S5 globe clear of the board; hook + closing clean. Remaining: S3 SMARTER TOO stamp crossed the chart's top edge (both readable, crowded).
+- Fix commit (pending): S3 chart panel y 5.6 -> 4.6 so the stamp clears it.
+- Round 3 — run (pending)
 
 Final render: run (pending)

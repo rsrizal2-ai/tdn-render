@@ -175,7 +175,7 @@ const S3 = ({ t, f }: Ctx) => {
     <Floor kind="tile" a="#1d1426" b="#150e1d" unit={2.6} w={60} d={52} />
     <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#241430" line={0} />
     {/* Tau Voice score bars: 79.6% towers over 65.1% */}
-    <CanvasPlane p={[0, 5.6, -8.4]} s={[10.5, 6.2]} px={[900, 531]} frame="#c9a227" draw={(c, W, H) => {
+    <CanvasPlane p={[0, 4.6, -8.4]} s={[10.5, 6.2]} px={[900, 531]} frame="#c9a227" draw={(c, W, H) => {
       c.fillStyle = "#0d1524"; c.fillRect(0, 0, W, H);
       c.strokeStyle = "#22314e"; c.lineWidth = 2;
       for (let i = 1; i < 4; i++) { c.beginPath(); c.moveTo(0, (H / 4) * i); c.lineTo(W, (H / 4) * i); c.stroke(); }
