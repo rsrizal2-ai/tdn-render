@@ -178,7 +178,7 @@ const S3 = ({ t, f }: Ctx) => {
     <Plant p={[8.6, 0, -4.4]} />
     <Sign p={[0, 17.4, -12]} s={[11.2, 0.95]} text="HOW IT WORKS" bg="#101828" fg="#8ae8ff" size={84} frame="#38b6d9" />
     {bK > 0.02 && t < 25.37 ? <group position={[0, 13.6, -11]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#0d2f47" frame="#38b6d9" lines={[{ t: "ONE GLASS MARBLE", s: 68, c: "#8ae8ff" }, { t: "ONE VOTE", s: 68, c: "#f5f7fa" }]} /></group> : null}
-    {sK > 0.02 ? <group position={[0, 9.6, -10.2]} scale={[sK, sK, 1]}><Stamp p={[0, 0, 0]} w={12.6} text="ONE RING, ONE VOTE" color="#c9a227" /></group> : null}
+    {sK > 0.02 ? <group position={[0, 9.6, -10.2]} scale={[sK, sK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#101828" frame="#c9a227" lines={[{ t: "ONE RING,", s: 68, c: "#ffd36a" }, { t: "ONE VOTE", s: 68, c: "#f5f7fa" }]} /></group> : null}
   </>);
 };
 
@@ -245,7 +245,7 @@ const S5 = ({ t, f }: Ctx) => {
     <Person p={[4.8, 0, -2.6]} h={3.8} look={rival} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.5 }} />
     <Plant p={[-9.2, 0, -3.6]} />
     {bK > 0.02 && t < 50.06 ? <group position={[0, 13.6, -11]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#0d2f1a" frame="#2fd46a" lines={[{ t: "A THIRD TERM?", s: 76, c: "#8affc1" }, { t: "BARROW, 61", s: 68, c: "#f5f7fa" }]} /></group> : null}
-    {hK > 0.02 && t < 54.78 ? <group position={[0, 10.0, -10]} scale={[hK, hK, 1]}><Stamp p={[0, 0, 0]} w={12.6} text="HE PROMISED ONE TERM" color="#c9a227" /></group> : null}
+    {hK > 0.02 && t < 54.78 ? <group position={[0, 10.0, -10]} scale={[hK, hK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#101828" frame="#c9a227" lines={[{ t: "HE PROMISED", s: 68, c: "#ffd36a" }, { t: "ONE TERM", s: 68, c: "#f5f7fa" }]} /></group> : null}
     {cK > 0.02 ? <group position={[0, 10.0, -10]} scale={[cK, cK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#101828" frame="#38b6d9" lines={[{ t: "DARBOE, 78", s: 68, c: "#8ae8ff" }, { t: "BENSOUDA, 40", s: 68, c: "#ffb3b3" }]} /></group> : null}
   </>);
 };
