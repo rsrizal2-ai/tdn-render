@@ -59,7 +59,15 @@ Stills QA:
   TERM" PERFECT; S2/S4/S6/S7 clean; S3 board "ONE RING, / ONE VOTE"
   both lines legible BUT a dark rectangle overlays the board's
   center-top, dimming the middle letters of "ONE RING," (no frame
-  visible on that board). Suspected still-only texture artifact —
-  VERIFY on final MP4 frame grabs (authoritative check); fix if it
-  persists there.
-Final render: run (pending)
+  visible on that board).
+- Final render run 47172519812 SUCCESS (1080x1920, 30 fps, 73.81 s,
+  27.10 MB, -15.7 LUFS / -4.5 dBTP). Frame grabs: hook + closing clean.
+  BUT the S3 dark rectangle is CONFIRMED REAL in the final MP4 (frame
+  780 grab) — not a stills-only artifact. Root cause unknown (suspected
+  Board->Board swap at the same tree position reusing a stale
+  CanvasPlane texture; S4's identical-pattern swap renders clean, so
+  not fully explained).
+- Fix commit (pending): S3 second beat Board -> Sign "ONE RING, ONE
+  VOTE" (different component, signs render clean everywhere). Re-run
+  stills f780, then final render again.
+Final render: run (pending — re-render after S3 Sign fix)
