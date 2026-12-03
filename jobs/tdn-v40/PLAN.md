@@ -83,3 +83,9 @@ Final render: run (pending — re-render after S3 Sign fix)
 - Fix commit 2c45e4d: S3 sign z -10.2 -> -9.8 (0.4 in front of wall, same pattern as all clean boards).
 ## QA round 7 — run 47188591341 (success)
 - f780: sign CLEAN, both lines fully legible gold, frame visible, correct position. f75 hook, f660 old board, f1830 poll bars, f2190 closing all clean. DEFECT CLOSED. Proceeding to final render.
+
+## Final render — run 47189662236 (success)
+- Dispatched after QA round 7; completed ~21:22 UTC 3 Dec 2026 (~91 min).
+- MP4: 1080x1920, h264, 30 fps, 73.81 s, 25.70 MB (26,942,856 B), -15.67 LUFS / -4.50 dBTP.
+- Frame grabs from the final MP4 verified clean: f75 hook, f780 S3 "ONE RING, ONE VOTE" (defect gone), f2190 closing.
+- Kit assembled in ~/workspace/the-daily-toon-news/fortieth-video/ (MP4 + script-en.txt + captions.en_US.srt + captions.id_ID.srt + upload-metadata.txt + story.md). Status: SELESAI.
