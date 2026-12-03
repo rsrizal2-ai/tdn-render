@@ -40,5 +40,5 @@ overflow; fixed: label "KYIV"); (2) Smoke puffs rendered as giant solid
 grey clouds dominating S1/S2/S7 frames (fixed: smaller radii, darker
 colours, less drift; S7 flame enlarged 0.7 -> 1.0). Signs verified readable
 at full still size (OBOLON, GERMAN EMBASSY, ALMOST UNIMAGINABLE).
-Round 2: (to be filled)
-Final render: (to be filled)
+Round 2 run 47164925747 PASS — lectern 'KYIV' verified, smoke small/dark, brand sign clean.
+Final render: run 47165545515 SUCCESS — fb-23-kyiv-mall-strike.mp4, 1080x1920, 30 fps, 1165 frames, 38.89 s, 13.55 MB, -15.65 LUFS / -4.54 dBTP, ffprobe-verified; hook (0.5 s), mid (19.4 s) and closing (38.2 s) frames checked on the final file.
