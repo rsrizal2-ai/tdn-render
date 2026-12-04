@@ -42,6 +42,14 @@ Branch: prod/premake-1205-tdn43 (sparse worktree ~/workspace/tdn-render-wt-tdn43
 home disk quota flaps; full checkout failed, sparse checkout engine + .github + jobs/tdn-v43 only).
 
 Stills QA:
-- Round 1 — run (pending)
+- Round 1 — run 47387132434 (frames 15/470/898/1260/1485/1940/2205): PASS.
+  f15 hook "5 DEAD / RUSSIA'S NUCLEAR LAB" + "SAROV — DECEMBER 4" sign
+  clean, both characters in frame; f470 map + "GUNPOWDER CHARGE BLEW UP"
+  clean; f898 fence + "CODE NAME: ARZAMAS-16" clean; f1260 "WAS ANYTHING
+  RADIOACTIVE?" + big "?" + monitor clean; f1485 gauge NORMAL + needle in
+  green + "CONVENTIONAL MUNITIONS ONLY" board clean; f1940 "CAUSE STILL
+  UNKNOWN" + sealed file clean; f2205 brand sign clean. Minor known: S1
+  fire reads as three floating glow balls (stylised); S3 mid-scene dark;
+  S5 needle passes near the gauge label (readable). No blocking defects.
 
 Final render: run (pending)
