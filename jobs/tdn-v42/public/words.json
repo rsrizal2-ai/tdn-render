@@ -1,0 +1,967 @@
+[
+ {
+  "word": "Sixty-two",
+  "start": 0.07,
+  "end": 0.62
+ },
+ {
+  "word": "dead",
+  "start": 0.62,
+  "end": 0.94
+ },
+ {
+  "word": "Sixty-nine",
+  "start": 1.097,
+  "end": 1.807
+ },
+ {
+  "word": "injured",
+  "start": 1.807,
+  "end": 2.237
+ },
+ {
+  "word": "More",
+  "start": 2.422,
+  "end": 2.552
+ },
+ {
+  "word": "than",
+  "start": 2.552,
+  "end": 2.672
+ },
+ {
+  "word": "eleven",
+  "start": 2.672,
+  "end": 3.132
+ },
+ {
+  "word": "thousand",
+  "start": 3.132,
+  "end": 3.622
+ },
+ {
+  "word": "people",
+  "start": 3.622,
+  "end": 3.912
+ },
+ {
+  "word": "forced",
+  "start": 3.912,
+  "end": 4.232
+ },
+ {
+  "word": "from",
+  "start": 4.232,
+  "end": 4.352
+ },
+ {
+  "word": "their",
+  "start": 4.352,
+  "end": 4.472
+ },
+ {
+  "word": "homes",
+  "start": 4.472,
+  "end": 4.842
+ },
+ {
+  "word": "And",
+  "start": 5.058,
+  "end": 5.168
+ },
+ {
+  "word": "it",
+  "start": 5.168,
+  "end": 5.228
+ },
+ {
+  "word": "all",
+  "start": 5.228,
+  "end": 5.378
+ },
+ {
+  "word": "started",
+  "start": 5.378,
+  "end": 5.758
+ },
+ {
+  "word": "with",
+  "start": 5.758,
+  "end": 5.878
+ },
+ {
+  "word": "a",
+  "start": 5.878,
+  "end": 5.918
+ },
+ {
+  "word": "lie",
+  "start": 5.918,
+  "end": 6.528
+ },
+ {
+  "word": "On",
+  "start": 6.75,
+  "end": 6.88
+ },
+ {
+  "word": "Tuesday",
+  "start": 6.88,
+  "end": 7.38
+ },
+ {
+  "word": "Papuan",
+  "start": 7.441,
+  "end": 7.831
+ },
+ {
+  "word": "students",
+  "start": 7.831,
+  "end": 8.201
+ },
+ {
+  "word": "marched",
+  "start": 8.201,
+  "end": 8.631
+ },
+ {
+  "word": "in",
+  "start": 8.631,
+  "end": 8.761
+ },
+ {
+  "word": "Kendari",
+  "start": 8.761,
+  "end": 9.421
+ },
+ {
+  "word": "on",
+  "start": 9.421,
+  "end": 9.741
+ },
+ {
+  "word": "Sulawesi",
+  "start": 9.741,
+  "end": 10.301
+ },
+ {
+  "word": "island",
+  "start": 10.301,
+  "end": 10.671
+ },
+ {
+  "word": "marking",
+  "start": 10.798,
+  "end": 11.048
+ },
+ {
+  "word": "the",
+  "start": 11.048,
+  "end": 11.178
+ },
+ {
+  "word": "anniversary",
+  "start": 11.178,
+  "end": 11.848
+ },
+ {
+  "word": "of",
+  "start": 11.848,
+  "end": 11.928
+ },
+ {
+  "word": "a",
+  "start": 11.928,
+  "end": 12.088
+ },
+ {
+  "word": "nineteen",
+  "start": 12.088,
+  "end": 12.498
+ },
+ {
+  "word": "sixty-one",
+  "start": 12.498,
+  "end": 13.138
+ },
+ {
+  "word": "independence",
+  "start": 13.138,
+  "end": 13.728
+ },
+ {
+  "word": "declaration",
+  "start": 13.728,
+  "end": 14.338
+ },
+ {
+  "word": "Police",
+  "start": 14.496,
+  "end": 14.786
+ },
+ {
+  "word": "moved",
+  "start": 14.786,
+  "end": 15.046
+ },
+ {
+  "word": "in",
+  "start": 15.046,
+  "end": 15.476
+ },
+ {
+  "word": "A",
+  "start": 15.476,
+  "end": 15.556
+ },
+ {
+  "word": "clash",
+  "start": 15.556,
+  "end": 15.936
+ },
+ {
+  "word": "followed",
+  "start": 15.936,
+  "end": 16.406
+ },
+ {
+  "word": "That",
+  "start": 16.576,
+  "end": 16.736
+ },
+ {
+  "word": "night",
+  "start": 16.736,
+  "end": 17.176
+ },
+ {
+  "word": "a",
+  "start": 17.176,
+  "end": 17.246
+ },
+ {
+  "word": "mob",
+  "start": 17.246,
+  "end": 17.646
+ },
+ {
+  "word": "stormed",
+  "start": 17.646,
+  "end": 18.166
+ },
+ {
+  "word": "the",
+  "start": 18.166,
+  "end": 18.236
+ },
+ {
+  "word": "students'",
+  "start": 18.236,
+  "end": 18.576
+ },
+ {
+  "word": "dormitory",
+  "start": 18.576,
+  "end": 19.166
+ },
+ {
+  "word": "and",
+  "start": 19.166,
+  "end": 19.366
+ },
+ {
+  "word": "set",
+  "start": 19.366,
+  "end": 19.636
+ },
+ {
+  "word": "it",
+  "start": 19.636,
+  "end": 19.706
+ },
+ {
+  "word": "alight",
+  "start": 19.706,
+  "end": 20.166
+ },
+ {
+  "word": "One",
+  "start": 20.325,
+  "end": 20.585
+ },
+ {
+  "word": "student",
+  "start": 20.585,
+  "end": 20.905
+ },
+ {
+  "word": "was",
+  "start": 20.905,
+  "end": 21.025
+ },
+ {
+  "word": "killed",
+  "start": 21.025,
+  "end": 21.595
+ },
+ {
+  "word": "Dozens",
+  "start": 21.595,
+  "end": 22.075
+ },
+ {
+  "word": "were",
+  "start": 22.075,
+  "end": 22.185
+ },
+ {
+  "word": "hurt",
+  "start": 22.185,
+  "end": 22.525
+ },
+ {
+  "word": "Then",
+  "start": 22.699,
+  "end": 23.179
+ },
+ {
+  "word": "the",
+  "start": 23.179,
+  "end": 23.269
+ },
+ {
+  "word": "rumour",
+  "start": 23.269,
+  "end": 23.699
+ },
+ {
+  "word": "spread",
+  "start": 23.699,
+  "end": 24.139
+ },
+ {
+  "word": "eighteen",
+  "start": 24.202,
+  "end": 24.702
+ },
+ {
+  "word": "students",
+  "start": 24.702,
+  "end": 25.122
+ },
+ {
+  "word": "dead",
+  "start": 25.122,
+  "end": 25.462
+ },
+ {
+  "word": "It",
+  "start": 25.652,
+  "end": 25.712
+ },
+ {
+  "word": "was",
+  "start": 25.712,
+  "end": 25.832
+ },
+ {
+  "word": "not",
+  "start": 25.832,
+  "end": 26.102
+ },
+ {
+  "word": "true",
+  "start": 26.102,
+  "end": 26.452
+ },
+ {
+  "word": "But",
+  "start": 26.574,
+  "end": 26.694
+ },
+ {
+  "word": "the",
+  "start": 26.694,
+  "end": 26.754
+ },
+ {
+  "word": "lie",
+  "start": 26.754,
+  "end": 27.184
+ },
+ {
+  "word": "travelled",
+  "start": 27.184,
+  "end": 27.544
+ },
+ {
+  "word": "faster",
+  "start": 27.544,
+  "end": 28.054
+ },
+ {
+  "word": "than",
+  "start": 28.054,
+  "end": 28.174
+ },
+ {
+  "word": "the",
+  "start": 28.174,
+  "end": 28.234
+ },
+ {
+  "word": "facts",
+  "start": 28.234,
+  "end": 28.714
+ },
+ {
+  "word": "and",
+  "start": 28.832,
+  "end": 28.952
+ },
+ {
+  "word": "anger",
+  "start": 28.952,
+  "end": 29.442
+ },
+ {
+  "word": "exploded",
+  "start": 29.442,
+  "end": 30.222
+ },
+ {
+  "word": "across",
+  "start": 30.222,
+  "end": 30.542
+ },
+ {
+  "word": "Papua",
+  "start": 30.542,
+  "end": 31.042
+ },
+ {
+  "word": "In",
+  "start": 31.19,
+  "end": 31.31
+ },
+ {
+  "word": "Wamena",
+  "start": 31.31,
+  "end": 31.95
+ },
+ {
+  "word": "Jayapura",
+  "start": 31.95,
+  "end": 32.73
+ },
+ {
+  "word": "Sorong",
+  "start": 32.73,
+  "end": 33.39
+ },
+ {
+  "word": "and",
+  "start": 33.39,
+  "end": 33.55
+ },
+ {
+  "word": "Timika",
+  "start": 33.55,
+  "end": 34.01
+ },
+ {
+  "word": "riots",
+  "start": 34.177,
+  "end": 34.637
+ },
+ {
+  "word": "broke",
+  "start": 34.637,
+  "end": 34.917
+ },
+ {
+  "word": "out",
+  "start": 34.917,
+  "end": 35.197
+ },
+ {
+  "word": "Homes",
+  "start": 35.277,
+  "end": 35.677
+ },
+ {
+  "word": "and",
+  "start": 35.677,
+  "end": 35.777
+ },
+ {
+  "word": "shops",
+  "start": 35.777,
+  "end": 36.157
+ },
+ {
+  "word": "were",
+  "start": 36.157,
+  "end": 36.277
+ },
+ {
+  "word": "burned",
+  "start": 36.277,
+  "end": 36.717
+ },
+ {
+  "word": "Police",
+  "start": 36.889,
+  "end": 37.169
+ },
+ {
+  "word": "say",
+  "start": 37.169,
+  "end": 37.339
+ },
+ {
+  "word": "thirty-nine",
+  "start": 37.339,
+  "end": 38.209
+ },
+ {
+  "word": "people",
+  "start": 38.209,
+  "end": 38.559
+ },
+ {
+  "word": "died",
+  "start": 38.559,
+  "end": 38.879
+ },
+ {
+  "word": "in",
+  "start": 38.879,
+  "end": 39.019
+ },
+ {
+  "word": "Wamena",
+  "start": 39.019,
+  "end": 39.399
+ },
+ {
+  "word": "alone",
+  "start": 39.399,
+  "end": 39.899
+ },
+ {
+  "word": "the",
+  "start": 39.999,
+  "end": 40.069
+ },
+ {
+  "word": "worst",
+  "start": 40.069,
+  "end": 40.479
+ },
+ {
+  "word": "toll",
+  "start": 40.479,
+  "end": 40.809
+ },
+ {
+  "word": "anywhere",
+  "start": 40.809,
+  "end": 41.369
+ },
+ {
+  "word": "Of",
+  "start": 41.541,
+  "end": 41.631
+ },
+ {
+  "word": "the",
+  "start": 41.631,
+  "end": 41.691
+ },
+ {
+  "word": "sixty-nine",
+  "start": 41.691,
+  "end": 42.231
+ },
+ {
+  "word": "injured",
+  "start": 42.231,
+  "end": 42.631
+ },
+ {
+  "word": "fifty-four",
+  "start": 42.722,
+  "end": 43.532
+ },
+ {
+  "word": "were",
+  "start": 43.532,
+  "end": 43.732
+ },
+ {
+  "word": "ordinary",
+  "start": 43.732,
+  "end": 44.182
+ },
+ {
+  "word": "civilians",
+  "start": 44.182,
+  "end": 44.802
+ },
+ {
+  "word": "More",
+  "start": 44.949,
+  "end": 45.069
+ },
+ {
+  "word": "than",
+  "start": 45.069,
+  "end": 45.169
+ },
+ {
+  "word": "eleven",
+  "start": 45.169,
+  "end": 45.639
+ },
+ {
+  "word": "thousand",
+  "start": 45.639,
+  "end": 46.199
+ },
+ {
+  "word": "people",
+  "start": 46.199,
+  "end": 46.489
+ },
+ {
+  "word": "fled",
+  "start": 46.489,
+  "end": 46.899
+ },
+ {
+  "word": "many",
+  "start": 46.997,
+  "end": 47.197
+ },
+ {
+  "word": "of",
+  "start": 47.197,
+  "end": 47.277
+ },
+ {
+  "word": "them",
+  "start": 47.277,
+  "end": 47.537
+ },
+ {
+  "word": "non-Papuan",
+  "start": 47.537,
+  "end": 48.337
+ },
+ {
+  "word": "families",
+  "start": 48.337,
+  "end": 48.887
+ },
+ {
+  "word": "fearing",
+  "start": 48.887,
+  "end": 49.257
+ },
+ {
+  "word": "reprisal",
+  "start": 49.257,
+  "end": 49.857
+ },
+ {
+  "word": "attacks",
+  "start": 49.857,
+  "end": 50.307
+ },
+ {
+  "word": "sheltering",
+  "start": 50.436,
+  "end": 50.906
+ },
+ {
+  "word": "in",
+  "start": 50.906,
+  "end": 51.056
+ },
+ {
+  "word": "police",
+  "start": 51.056,
+  "end": 51.536
+ },
+ {
+  "word": "and",
+  "start": 51.536,
+  "end": 51.626
+ },
+ {
+  "word": "military",
+  "start": 51.626,
+  "end": 52.116
+ },
+ {
+  "word": "posts",
+  "start": 52.116,
+  "end": 52.576
+ },
+ {
+  "word": "President",
+  "start": 52.789,
+  "end": 53.149
+ },
+ {
+  "word": "Prabowo",
+  "start": 53.149,
+  "end": 53.699
+ },
+ {
+  "word": "has",
+  "start": 53.699,
+  "end": 53.969
+ },
+ {
+  "word": "ordered",
+  "start": 53.969,
+  "end": 54.249
+ },
+ {
+  "word": "security",
+  "start": 54.249,
+  "end": 54.679
+ },
+ {
+  "word": "forces",
+  "start": 54.679,
+  "end": 55.099
+ },
+ {
+  "word": "to",
+  "start": 55.099,
+  "end": 55.289
+ },
+ {
+  "word": "restore",
+  "start": 55.289,
+  "end": 55.699
+ },
+ {
+  "word": "calm",
+  "start": 55.699,
+  "end": 56.179
+ },
+ {
+  "word": "protect",
+  "start": 56.251,
+  "end": 56.591
+ },
+ {
+  "word": "civilians",
+  "start": 56.591,
+  "end": 57.231
+ },
+ {
+  "word": "and",
+  "start": 57.343,
+  "end": 57.443
+ },
+ {
+  "word": "investigate",
+  "start": 57.443,
+  "end": 58.083
+ },
+ {
+  "word": "every",
+  "start": 58.083,
+  "end": 58.453
+ },
+ {
+  "word": "killing",
+  "start": 58.453,
+  "end": 58.853
+ },
+ {
+  "word": "every",
+  "start": 58.853,
+  "end": 59.333
+ },
+ {
+  "word": "arson",
+  "start": 59.333,
+  "end": 59.803
+ },
+ {
+  "word": "and",
+  "start": 59.934,
+  "end": 60.044
+ },
+ {
+  "word": "the",
+  "start": 60.044,
+  "end": 60.104
+ },
+ {
+  "word": "false",
+  "start": 60.104,
+  "end": 60.494
+ },
+ {
+  "word": "reports",
+  "start": 60.494,
+  "end": 60.994
+ },
+ {
+  "word": "that",
+  "start": 60.994,
+  "end": 61.124
+ },
+ {
+  "word": "lit",
+  "start": 61.124,
+  "end": 61.444
+ },
+ {
+  "word": "the",
+  "start": 61.444,
+  "end": 61.524
+ },
+ {
+  "word": "fuse",
+  "start": 61.524,
+  "end": 62.034
+ },
+ {
+  "word": "Sixty-two",
+  "start": 62.263,
+  "end": 62.993
+ },
+ {
+  "word": "lives",
+  "start": 62.993,
+  "end": 63.473
+ },
+ {
+  "word": "One",
+  "start": 63.633,
+  "end": 63.939
+ },
+ {
+  "word": "lie",
+  "start": 63.939,
+  "end": 64.349
+ },
+ {
+  "word": "And",
+  "start": 64.501,
+  "end": 64.601
+ },
+ {
+  "word": "a",
+  "start": 64.601,
+  "end": 64.631
+ },
+ {
+  "word": "region",
+  "start": 64.631,
+  "end": 65.011
+ },
+ {
+  "word": "still",
+  "start": 65.011,
+  "end": 65.491
+ },
+ {
+  "word": "counting",
+  "start": 65.491,
+  "end": 65.851
+ },
+ {
+  "word": "the",
+  "start": 65.851,
+  "end": 65.911
+ },
+ {
+  "word": "cost",
+  "start": 65.911,
+  "end": 66.401
+ },
+ {
+  "word": "The",
+  "start": 66.551,
+  "end": 66.661
+ },
+ {
+  "word": "unrest",
+  "start": 66.661,
+  "end": 67.031
+ },
+ {
+  "word": "is",
+  "start": 67.031,
+  "end": 67.121
+ },
+ {
+  "word": "still",
+  "start": 67.121,
+  "end": 67.591
+ },
+ {
+  "word": "unfolding",
+  "start": 67.591,
+  "end": 68.141
+ },
+ {
+  "word": "and",
+  "start": 68.269,
+  "end": 68.379
+ },
+ {
+  "word": "police",
+  "start": 68.379,
+  "end": 68.729
+ },
+ {
+  "word": "say",
+  "start": 68.729,
+  "end": 68.919
+ },
+ {
+  "word": "they",
+  "start": 68.919,
+  "end": 69.059
+ },
+ {
+  "word": "are",
+  "start": 69.059,
+  "end": 69.189
+ },
+ {
+  "word": "watching",
+  "start": 69.189,
+  "end": 69.589
+ },
+ {
+  "word": "every",
+  "start": 69.695,
+  "end": 70.075
+ },
+ {
+  "word": "city",
+  "start": 70.075,
+  "end": 70.435
+ },
+ {
+  "word": "in",
+  "start": 70.435,
+  "end": 70.565
+ },
+ {
+  "word": "Papua",
+  "start": 70.565,
+  "end": 71.08
+ }
+]
