@@ -69,4 +69,13 @@ clean; loudness/specs pass.
   end). Stills round 2 frames moved to push-in ends: [15, 280, 650, 1095,
   1310, 1650, 2205].
 
-Stills QA round 2 — run (pending)
+Stills QA round 2 — run 47400935653 (frames 15/280/650/1095/1310/1650/2205):
+PASS. f1095 "ROSATOM RUNS IT" stamp fully visible above the block, both
+persons in frame; f2205 closing brand sign + both persons in frame; f280
+S1 end stamp readable, persons in frame (mid ghost dissolve, expected);
+f650 "5 WORKERS KILLED" stamp + map clean; f1310 "WAS ANYTHING
+RADIOACTIVE?" + "?" clean; f1650 "FINLAND: NOTHING UNUSUAL" sign +
+"RADIATION: NORMAL" board + gauge clean, persons in frame. Both round-1
+defects fixed.
+
+Final render (round 2): run (pending)
