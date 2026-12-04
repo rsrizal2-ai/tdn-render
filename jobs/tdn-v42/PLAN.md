@@ -41,8 +41,8 @@ once quota clears). Production only — the 04:00 session releases.
 Stills QA:
 - Round 1 — run 47389014474 (frames 15/270/750/1150/1420/1900/2100): hook board + sign clean; S3 phone clean; S4 city panel + 39 DEAD board clean; S6 closing board + brand sign clean. Defects: S2 Morning Star flag clipped at the left edge (pole x -6.3); S4 bar numbers 62/69 drawn on the bar ends, low contrast / half-obscured; S5 shelter building too dark, blends into the wall; S6 desk a big white slab dominating the frame.
 - Fix commit (next): flag pole -6.3 -> -5.8, flag centre -5.55 -> -5.05; S4 bars shortened (x1 W-40 -> W-120), numbers right-aligned white at W-40; S5 floor/wall/building lightened (#12201a/#16281e/#2e3a2c -> #1a2e22/#223626/#4a5a44) + lighter roof strip; S6 desk w 5.2 -> 4.4, top #7a8698.
-- Round 2 — run (pending).
-Final render: (run id recorded here)
+- Round 2 — run 47391090197 (frames 15/270/750/1150/1420/1900/2100): PASS. Flag fully in frame; bar numbers 62/69 clean white right-aligned; shelter reads (lighter building + roof strip); desk grey-blue and narrower. No further defects.
+Final render: run (pending — dispatched after round 2 PASS).
 
 NOTE — environment: /home/hatch writes failed with "Disk quota exceeded"
 from ~17:06 UTC 4 Dec (btrfs subvolume quota; 45G free filesystem-wide).
