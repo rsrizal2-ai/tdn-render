@@ -1,0 +1,45 @@
+# FB REEL #31 — $2 Trillion. Stuck in Paperwork — Until Today.
+
+Story: On 3 Dec 2026 (US) / 4 Dec 2026 (WITA) President Donald Trump signed
+the Bipartisan American Affordability and Jobs Act (BAAJA) into law at the
+Department of the Interior — a sweeping overhaul of federal permitting.
+60-day cap on most federal reviews; lawsuits cut to 150 days; Trump says it
+unlocks $2 trillion in stalled projects and cuts approval from 10+ years to
+a few months; Senate 62-33 (19 Nov), House 249-176 (1 Dec); Trump promised
+Keystone XL — cancelled by Obama 2015, killed by Biden 2021 — "will now be
+completed"; once approved, an approval cannot be revoked.
+
+Verification: every core claim in >= 2 independent sources — Reuters
+(3 Dec 2026: signing Thursday, two-year target for major environmental
+reviews, House passed this week after Senate last week, Interior ceremony);
+Washington Examiner (BAAJA, Keystone XL "will now be completed", admin
+estimate of up to $251/yr lower electric bills — NOT in script, caption
+only); IANS via NewKerala/Hi India (60-day cap, 150-day lawsuit limit,
+$2T blocked, Senate 62-33 Nov 19, House 249-176 Dec 1 with 46 Democrats,
+sponsors Lee/Capito/Heinrich/Whitehouse, Keystone history 2008/2015/2017/
+2021, "once approved, the approval cannot be revoked"); Breitbart
+(same, "most sweeping regulatory reforms in generations"). $2T and
+bill-savings figures are Trump's / the administration's estimates and are
+attributed as such in the script. Excluded: the $251/yr bill figure
+(single-source admin estimate, kept out of the 137-word script).
+
+Script: 137 words, Helio avocado_v2:MAI_03 speed 110, trimmed 44.09 s,
+137/137 aligned (spoken overrides: sixty-two, thirty-three, forty-nine,
+seventy-six, XL -> "ex el", unlocks -> "un locks").
+Mix: -15.6 LUFS integrated, TP -1.2 dBTP, 17 SFX events (mix_sfx.py --lufs -15).
+Composition: FbV31, 1325 frames. CUTS = [0, 3.84, 9.83, 16.17, 23.87, 30.4, 36.27, 44.09].
+Title: "$2 Trillion. Stuck in Paperwork — Until Today."
+Kit: ~/workspace/the-daily-toon-news/fb-31-video/
+Production only — the FB 20:00 session releases (parent).
+
+Workspace note: home-disk quota flapped EDQUOT repeatedly during production
+(5 Dec ~01:15–01:20 WITA); all job assets were staged in /tmp/fb31 and copied
+into the repo with retries. tdn-render working tree carries uncommitted
+changes from FB #26 work (559 files, mostly old-job asset deletions) plus
+other kits' uncommitted Root.tsx edits (TdnV37/MarketWireV20) — this kit
+commits ONLY jobs/fb-v31 + engine/src/videos/FbV31.tsx + Root.tsx (HEAD
+version + FbV31 registration); the working-tree Root.tsx is restored
+untouched afterwards. Branch: prod/premake-1205-fb31.
+
+Stills QA: (fill in)
+Final render: (fill in)

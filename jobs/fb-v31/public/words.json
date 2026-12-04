@@ -1,0 +1,687 @@
+[
+ {
+  "word": "Two",
+  "start": 0.0,
+  "end": 0.3
+ },
+ {
+  "word": "trillion",
+  "start": 0.3,
+  "end": 0.82
+ },
+ {
+  "word": "dollars",
+  "start": 0.82,
+  "end": 1.32
+ },
+ {
+  "word": "Stuck",
+  "start": 1.42,
+  "end": 1.7
+ },
+ {
+  "word": "in",
+  "start": 1.7,
+  "end": 1.81
+ },
+ {
+  "word": "paperwork",
+  "start": 1.81,
+  "end": 2.26
+ },
+ {
+  "word": "for",
+  "start": 2.26,
+  "end": 2.4
+ },
+ {
+  "word": "years",
+  "start": 2.4,
+  "end": 3.05
+ },
+ {
+  "word": "until",
+  "start": 3.05,
+  "end": 3.3
+ },
+ {
+  "word": "today",
+  "start": 3.3,
+  "end": 3.66
+ },
+ {
+  "word": "Donald",
+  "start": 3.84,
+  "end": 4.13
+ },
+ {
+  "word": "Trump",
+  "start": 4.13,
+  "end": 4.39
+ },
+ {
+  "word": "just",
+  "start": 4.39,
+  "end": 4.75
+ },
+ {
+  "word": "signed",
+  "start": 4.75,
+  "end": 5.07
+ },
+ {
+  "word": "the",
+  "start": 5.07,
+  "end": 5.16
+ },
+ {
+  "word": "Bipartisan",
+  "start": 5.16,
+  "end": 5.95
+ },
+ {
+  "word": "American",
+  "start": 5.95,
+  "end": 6.5
+ },
+ {
+  "word": "Affordability",
+  "start": 6.5,
+  "end": 7.25
+ },
+ {
+  "word": "and",
+  "start": 7.25,
+  "end": 7.39
+ },
+ {
+  "word": "Jobs",
+  "start": 7.39,
+  "end": 7.78
+ },
+ {
+  "word": "Act",
+  "start": 7.78,
+  "end": 8.15
+ },
+ {
+  "word": "a",
+  "start": 8.15,
+  "end": 8.21
+ },
+ {
+  "word": "sweeping",
+  "start": 8.21,
+  "end": 8.89
+ },
+ {
+  "word": "permitting",
+  "start": 8.89,
+  "end": 9.25
+ },
+ {
+  "word": "overhaul",
+  "start": 9.25,
+  "end": 9.66
+ },
+ {
+  "word": "From",
+  "start": 9.83,
+  "end": 9.95
+ },
+ {
+  "word": "now",
+  "start": 9.95,
+  "end": 10.1
+ },
+ {
+  "word": "on",
+  "start": 10.1,
+  "end": 10.36
+ },
+ {
+  "word": "federal",
+  "start": 10.36,
+  "end": 10.73
+ },
+ {
+  "word": "agencies",
+  "start": 10.73,
+  "end": 11.15
+ },
+ {
+  "word": "get",
+  "start": 11.15,
+  "end": 11.32
+ },
+ {
+  "word": "sixty",
+  "start": 11.32,
+  "end": 11.78
+ },
+ {
+  "word": "days",
+  "start": 11.78,
+  "end": 12.1
+ },
+ {
+  "word": "to",
+  "start": 12.1,
+  "end": 12.18
+ },
+ {
+  "word": "review",
+  "start": 12.18,
+  "end": 12.45
+ },
+ {
+  "word": "most",
+  "start": 12.45,
+  "end": 12.76
+ },
+ {
+  "word": "projects",
+  "start": 12.76,
+  "end": 13.33
+ },
+ {
+  "word": "not",
+  "start": 13.33,
+  "end": 13.48
+ },
+ {
+  "word": "years",
+  "start": 13.48,
+  "end": 14.02
+ },
+ {
+  "word": "Lawsuits",
+  "start": 14.18,
+  "end": 14.61
+ },
+ {
+  "word": "get",
+  "start": 14.61,
+  "end": 14.75
+ },
+ {
+  "word": "just",
+  "start": 14.75,
+  "end": 14.95
+ },
+ {
+  "word": "one",
+  "start": 14.95,
+  "end": 15.22
+ },
+ {
+  "word": "hundred",
+  "start": 15.22,
+  "end": 15.47
+ },
+ {
+  "word": "fifty",
+  "start": 15.47,
+  "end": 15.81
+ },
+ {
+  "word": "days",
+  "start": 15.81,
+  "end": 16.17
+ },
+ {
+  "word": "Trump",
+  "start": 16.17,
+  "end": 16.57
+ },
+ {
+  "word": "says",
+  "start": 16.57,
+  "end": 16.81
+ },
+ {
+  "word": "it",
+  "start": 16.81,
+  "end": 16.91
+ },
+ {
+  "word": "unlocks",
+  "start": 16.91,
+  "end": 17.29
+ },
+ {
+  "word": "two",
+  "start": 17.29,
+  "end": 17.62
+ },
+ {
+  "word": "trillion",
+  "start": 17.62,
+  "end": 18.15
+ },
+ {
+  "word": "dollars",
+  "start": 18.15,
+  "end": 18.54
+ },
+ {
+  "word": "in",
+  "start": 18.54,
+  "end": 18.62
+ },
+ {
+  "word": "highways",
+  "start": 18.62,
+  "end": 19.24
+ },
+ {
+  "word": "pipelines",
+  "start": 19.24,
+  "end": 19.92
+ },
+ {
+  "word": "and",
+  "start": 19.92,
+  "end": 20.03
+ },
+ {
+  "word": "power",
+  "start": 20.03,
+  "end": 20.33
+ },
+ {
+  "word": "lines",
+  "start": 20.33,
+  "end": 20.82
+ },
+ {
+  "word": "and",
+  "start": 20.82,
+  "end": 21.09
+ },
+ {
+  "word": "cuts",
+  "start": 21.09,
+  "end": 21.33
+ },
+ {
+  "word": "approval",
+  "start": 21.33,
+  "end": 21.69
+ },
+ {
+  "word": "from",
+  "start": 21.69,
+  "end": 21.98
+ },
+ {
+  "word": "over",
+  "start": 21.98,
+  "end": 22.15
+ },
+ {
+  "word": "ten",
+  "start": 22.15,
+  "end": 22.49
+ },
+ {
+  "word": "years",
+  "start": 22.49,
+  "end": 22.85
+ },
+ {
+  "word": "to",
+  "start": 22.85,
+  "end": 22.97
+ },
+ {
+  "word": "a",
+  "start": 22.97,
+  "end": 23.0
+ },
+ {
+  "word": "few",
+  "start": 23.0,
+  "end": 23.27
+ },
+ {
+  "word": "months",
+  "start": 23.27,
+  "end": 23.69
+ },
+ {
+  "word": "It",
+  "start": 23.87,
+  "end": 23.97
+ },
+ {
+  "word": "passed",
+  "start": 23.97,
+  "end": 24.2
+ },
+ {
+  "word": "with",
+  "start": 24.2,
+  "end": 24.33
+ },
+ {
+  "word": "both",
+  "start": 24.33,
+  "end": 24.66
+ },
+ {
+  "word": "parties",
+  "start": 24.66,
+  "end": 25.0
+ },
+ {
+  "word": "behind",
+  "start": 25.0,
+  "end": 25.31
+ },
+ {
+  "word": "it",
+  "start": 25.31,
+  "end": 25.53
+ },
+ {
+  "word": "sixty-two",
+  "start": 25.53,
+  "end": 26.13
+ },
+ {
+  "word": "to",
+  "start": 26.13,
+  "end": 26.19
+ },
+ {
+  "word": "thirty-three",
+  "start": 26.19,
+  "end": 26.76
+ },
+ {
+  "word": "in",
+  "start": 26.76,
+  "end": 26.85
+ },
+ {
+  "word": "the",
+  "start": 26.85,
+  "end": 26.91
+ },
+ {
+  "word": "Senate",
+  "start": 26.91,
+  "end": 27.33
+ },
+ {
+  "word": "two",
+  "start": 27.33,
+  "end": 27.59
+ },
+ {
+  "word": "hundred",
+  "start": 27.59,
+  "end": 27.81
+ },
+ {
+  "word": "forty-nine",
+  "start": 27.81,
+  "end": 28.35
+ },
+ {
+  "word": "to",
+  "start": 28.35,
+  "end": 28.45
+ },
+ {
+  "word": "one",
+  "start": 28.45,
+  "end": 28.75
+ },
+ {
+  "word": "hundred",
+  "start": 28.75,
+  "end": 28.98
+ },
+ {
+  "word": "seventy-six",
+  "start": 28.98,
+  "end": 29.71
+ },
+ {
+  "word": "in",
+  "start": 29.71,
+  "end": 29.8
+ },
+ {
+  "word": "the",
+  "start": 29.8,
+  "end": 29.86
+ },
+ {
+  "word": "House",
+  "start": 29.86,
+  "end": 30.21
+ },
+ {
+  "word": "At",
+  "start": 30.4,
+  "end": 30.5
+ },
+ {
+  "word": "the",
+  "start": 30.5,
+  "end": 30.56
+ },
+ {
+  "word": "signing",
+  "start": 30.56,
+  "end": 31.03
+ },
+ {
+  "word": "Trump",
+  "start": 31.03,
+  "end": 31.33
+ },
+ {
+  "word": "made",
+  "start": 31.33,
+  "end": 31.46
+ },
+ {
+  "word": "a",
+  "start": 31.46,
+  "end": 31.5
+ },
+ {
+  "word": "promise",
+  "start": 31.5,
+  "end": 32.06
+ },
+ {
+  "word": "The",
+  "start": 32.21,
+  "end": 32.29
+ },
+ {
+  "word": "Keystone",
+  "start": 32.29,
+  "end": 32.87
+ },
+ {
+  "word": "XL",
+  "start": 32.87,
+  "end": 33.21
+ },
+ {
+  "word": "pipeline",
+  "start": 33.21,
+  "end": 33.65
+ },
+ {
+  "word": "cancelled",
+  "start": 33.65,
+  "end": 34.06
+ },
+ {
+  "word": "twice",
+  "start": 34.06,
+  "end": 34.54
+ },
+ {
+  "word": "before",
+  "start": 34.54,
+  "end": 35.07
+ },
+ {
+  "word": "will",
+  "start": 35.07,
+  "end": 35.22
+ },
+ {
+  "word": "now",
+  "start": 35.22,
+  "end": 35.58
+ },
+ {
+  "word": "be",
+  "start": 35.58,
+  "end": 35.73
+ },
+ {
+  "word": "completed",
+  "start": 35.73,
+  "end": 36.27
+ },
+ {
+  "word": "Once",
+  "start": 36.27,
+  "end": 36.57
+ },
+ {
+  "word": "a",
+  "start": 36.57,
+  "end": 36.61
+ },
+ {
+  "word": "project",
+  "start": 36.61,
+  "end": 36.99
+ },
+ {
+  "word": "is",
+  "start": 36.99,
+  "end": 37.09
+ },
+ {
+  "word": "approved",
+  "start": 37.09,
+  "end": 37.52
+ },
+ {
+  "word": "he",
+  "start": 37.52,
+  "end": 37.62
+ },
+ {
+  "word": "said",
+  "start": 37.62,
+  "end": 37.99
+ },
+ {
+  "word": "the",
+  "start": 37.99,
+  "end": 38.13
+ },
+ {
+  "word": "approval",
+  "start": 38.13,
+  "end": 38.51
+ },
+ {
+  "word": "cannot",
+  "start": 38.51,
+  "end": 39.17
+ },
+ {
+  "word": "be",
+  "start": 39.17,
+  "end": 39.32
+ },
+ {
+  "word": "revoked",
+  "start": 39.32,
+  "end": 39.99
+ },
+ {
+  "word": "Will",
+  "start": 39.99,
+  "end": 40.12
+ },
+ {
+  "word": "it",
+  "start": 40.12,
+  "end": 40.18
+ },
+ {
+  "word": "build",
+  "start": 40.18,
+  "end": 40.42
+ },
+ {
+  "word": "faster",
+  "start": 40.42,
+  "end": 40.92
+ },
+ {
+  "word": "America",
+  "start": 41.05,
+  "end": 41.46
+ },
+ {
+  "word": "is",
+  "start": 41.46,
+  "end": 41.6
+ },
+ {
+  "word": "about",
+  "start": 41.6,
+  "end": 41.94
+ },
+ {
+  "word": "to",
+  "start": 41.94,
+  "end": 42.03
+ },
+ {
+  "word": "find",
+  "start": 42.03,
+  "end": 42.34
+ },
+ {
+  "word": "out",
+  "start": 42.34,
+  "end": 42.69
+ },
+ {
+  "word": "The",
+  "start": 42.69,
+  "end": 42.79
+ },
+ {
+  "word": "Daily",
+  "start": 42.79,
+  "end": 43.18
+ },
+ {
+  "word": "Toon",
+  "start": 43.18,
+  "end": 43.57
+ },
+ {
+  "word": "News",
+  "start": 43.57,
+  "end": 44.09
+ }
+]
