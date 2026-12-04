@@ -87,9 +87,9 @@ const S1 = ({ t, f }: Ctx) => {
     <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#331512" line={0} />
     {/* the blast glow behind the plant: firelight flickers */}
     <Glow p={[0, 7.5, -9.0]} r={5.0 * flick} color="#ff7a1a" o={0.55} />
-    <Ball p={[-1.6, 5.2, -7.5]} r={1.5} color="#ff8c2e" />
-    <Ball p={[1.8, 6.2, -7.5]} r={1.1} color="#ffc23a" />
-    <Ball p={[0.2, 4.2, -7.0]} r={0.9} color="#e5233a" />
+    <Ball p={[-1.6, 4.0, -7.5]} r={1.5} color="#ff8c2e" />
+    <Ball p={[1.8, 5.0, -7.5]} r={1.1} color="#ffc23a" />
+    <Ball p={[0.2, 3.0, -7.0]} r={0.9} color="#e5233a" />
     <Glow p={[0, 3.0, -6.0]} r={3.2} color="#ff5a1a" o={0.35} />
     <Person p={[-4.0, 0, -2.4]} h={3.85} look={reporter} f={f} pose={{ mood: "shock", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5 }} />
     <Person p={[4.0, 0, -2.4]} h={3.8} look={worker} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.5 }} />
