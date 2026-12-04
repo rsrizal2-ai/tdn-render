@@ -54,7 +54,11 @@ Stills QA:
   two-line Board; (4) S3 red down-arrow read as an abstract red "T"/
   pillar (frames 920/1000/1140) — removed, tiles enlarged 4.6 -> 5.8
   and a second coin stack added to fill the scene.
-- Round 2 — (to fill)
+- Round 2 — run 47387596213: "WALL STREET JOURNAL / REPORTS" board
+  big and readable, FlatLine scratch gone (frames 240/470);
+  "SPENDING / FELL SHORT" board big and clean (frame 730); Nasdaq
+  and SoftBank tiles bigger, red arrow gone, second coin stack fills
+  S3 (frames 920/1140). All round-1 defects fixed. PASS.
 
 Final render:
 - (to fill)
