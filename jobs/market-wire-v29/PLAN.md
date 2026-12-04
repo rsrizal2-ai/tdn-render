@@ -51,4 +51,7 @@ Stills QA:
   moved x -4.85 -> -4.2, fully in frame at the NFA frame; NFA board
   big and NOT covered. PASS.
 
-Final render: run (pending).
+Final render: run 47417911979 — success (1h11m40s). MP4 downloaded + verified
+5 Dec 2026: 1080x1920, 30 fps, 55.89 s, 16.25 MB, −15.7 LUFS, TP −4.43 dBTP;
+hook/mid payoff/NFA frame grabs PASS (NFA board NOT covered by the bull).
+Kit story.md updated + upload-metadata.txt written.
