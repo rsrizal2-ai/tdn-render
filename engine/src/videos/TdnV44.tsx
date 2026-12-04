@@ -272,10 +272,10 @@ const S6 = ({ t, f }: Ctx) => {
     <Box p={[-1.4, 0.5, -5.2]} s={[0.3, 1.0, 2.6]} color="#3a2415" line={2} />
     <Box p={[1.4, 0.5, -5.2]} s={[0.3, 1.0, 2.6]} color="#3a2415" line={2} />
     {/* gray-market consoles */}
-    <Box p={[-5.0, 0.7, -3.8]} s={[2.2, 1.4, 1.4]} color="#101828" line={2} />
-    <Box p={[5.0, 0.7, -3.8]} s={[2.2, 1.4, 1.4]} color="#101828" line={2} />
-    <Glow p={[-5.0, 1.6, -3.8]} r={1.2} color="#38b6d9" o={0.3} />
-    <Glow p={[5.0, 1.6, -3.8]} r={1.2} color="#38b6d9" o={0.3} />
+    <Box p={[-3.0, 0.7, -4.4]} s={[2.2, 1.4, 1.4]} color="#101828" line={2} />
+    <Box p={[3.0, 0.7, -4.4]} s={[2.2, 1.4, 1.4]} color="#101828" line={2} />
+    <Glow p={[-3.0, 1.6, -4.4]} r={1.2} color="#38b6d9" o={0.3} />
+    <Glow p={[3.0, 1.6, -4.4]} r={1.2} color="#38b6d9" o={0.3} />
     <Person p={[-4.6, 0, -2.6]} h={3.85} look={gamer} f={f} pose={{ mood: "worry", arms: "down", lookX: 0.5 }} />
     <Person p={[4.6, 0, -2.6]} h={3.8} look={analyst} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.5 }} />
     <Plant p={[8.6, 0, -4.4]} />
