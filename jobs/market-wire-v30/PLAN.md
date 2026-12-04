@@ -67,4 +67,10 @@ Final render:
   No page crash; single-frame timeout under swangle at concurrency 3
   on the GH runner — treated as transient, retrying the same job
   unchanged.
-- Retry run — (to fill)
+- Retry run 47398655844 — SUCCESS (completed/success, ~45 min).
+  MP4 downloaded + verified 5 Dec 2026: 1080x1920, 30 fps, 57.64 s,
+  18.78 MB, -15.4 LUFS (ebur128). Final-MP4 frame grabs: hook "$50
+  BILLION / FLAT FOR TWO MONTHS" clean; mid payoff "NASDAQ FUTURES
+  -2%" tile clean; closing NOT FINANCIAL ADVICE board big and NOT
+  covered by the bull — PASS. Kit story.md updated +
+  upload-metadata.txt written. MP4 copied to kit.
