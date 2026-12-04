@@ -135,17 +135,6 @@ const CoinStack: React.FC<{ p: V3; n?: number }> = ({ p, n = 3 }) => (
   </group>
 );
 
-/* a flat red chart line on the back wall: revenue that stopped climbing */
-const FlatLine: React.FC<{ p: V3 }> = ({ p }) => (
-  <group position={p}>
-    <Box p={[-4.4, 0.6, 0]} s={[3.4, 0.34, 0.2]} color="#e5233a" line={2} rot={[0, 0, 0.22]} />
-    <Box p={[-1.4, 1.35, 0]} s={[3.4, 0.34, 0.2]} color="#e5233a" line={2} rot={[0, 0, 0.1]} />
-    <Box p={[1.8, 1.5, 0]} s={[3.6, 0.34, 0.2]} color="#e5233a" line={2} />
-    <Box p={[4.9, 1.5, 0]} s={[2.6, 0.34, 0.2]} color="#e5233a" line={2} />
-    <Box p={[6.6, 0.9, 0]} s={[0.34, 1.5, 0.2]} color="#e5233a" line={2} rot={[0, 0, 0.5]} />
-  </group>
-);
-
 /* a data-centre server rack: dark tower with glowing strips */
 const Rack: React.FC<{ p: V3 }> = ({ p }) => (
   <group position={p}>
@@ -172,11 +161,10 @@ const S1 = ({ t }: Ctx) => {
     <Floor kind="tile" a="#241a12" b="#1b140c" unit={2.4} w={60} d={56} />
     <Box p={[0, 6.2, -12.5]} s={[30, 12.4, 0.4]} color="#2e2114" line={0} />
     <Sign p={[0, 17.2, -12]} s={[11.8, 0.95]} text="THE MARKET WIRE — DECEMBER" bg="#101828" fg="#ffd36a" size={88} frame="#c9a227" />
-    <FlatLine p={[0, 8.6, -12.2]} />
     <CoinStack p={[-5.4, 0, -6.5]} n={3} />
     <CoinStack p={[5.4, 0, -6.5]} n={3} />
     {bK > 0.02 && t < 7.4 ? <group position={[0, 12.4, -10.6]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#2a0f14" frame="#e5233a" lines={[{ t: "$50 BILLION", s: 110, c: "#ffd36a" }, { t: "FLAT FOR TWO MONTHS", s: 56, c: "#f5f7fa" }]} /></group> : null}
-    {wK > 0.02 && t < 15.0 ? <group position={[0, 7.5, -10.5]} scale={[wK, wK, 1]}><Sign p={[0, 0, 0]} s={[12.2, 0.9]} text="THE WALL STREET JOURNAL REPORTS" bg="#101828" fg="#8ae8ff" size={56} frame="#8ae8ff" /></group> : null}
+    {wK > 0.02 && t < 15.0 ? <group position={[0, 12.2, -10.6]} scale={[wK, wK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#101828" frame="#8ae8ff" lines={[{ t: "WALL STREET JOURNAL", s: 76, c: "#8ae8ff" }, { t: "REPORTS", s: 76, c: "#f5f7fa" }]} /></group> : null}
     {dK > 0.02 ? <group position={[0, 12.2, -10.6]} scale={[dK, dK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#2a0f14" frame="#e5233a" lines={[{ t: "20% BELOW TARGET", s: 76, c: "#ff9a8a" }, { t: "ITS OWN Q4 GOAL", s: 58, c: "#f5f7fa" }]} /></group> : null}
     <Glow p={[0, 10, -11]} r={7} color="#c9a227" o={0.12} />
     <Bull p={[-4.55, 0, -3.6]} t={t} pose="point" />
@@ -206,7 +194,7 @@ const S2 = ({ t }: Ctx) => {
     <CoinStack p={[-5.6, 0, -6.2]} n={2} />
     <CoinStack p={[5.6, 0, -6.2]} n={2} />
     {bK > 0.02 && t < 23.6 ? <group position={[0, 12.2, -10.6]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#101828" frame="#c9a227" lines={[{ t: "GPT-6.2", s: 104, c: "#ffd36a" }, { t: "A LUKEWARM DEBUT", s: 62, c: "#f5f7fa" }]} /></group> : null}
-    {sK > 0.02 ? <group position={[0, 7.4, -10.5]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[12.2, 0.9]} text="SPENDING FELL SHORT" bg="#2a0f14" fg="#ff9a8a" size={72} frame="#e5233a" /></group> : null}
+    {sK > 0.02 ? <group position={[0, 12.2, -10.6]} scale={[sK, sK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#2a0f14" frame="#e5233a" lines={[{ t: "SPENDING", s: 104, c: "#ff9a8a" }, { t: "FELL SHORT", s: 104, c: "#f5f7fa" }]} /></group> : null}
     <Bull p={[4.5, 0, -3.4]} t={t} pose="down" s={0.8} />
     <Plant p={[-6.6, 0, -4.5]} />
   </>);
@@ -226,15 +214,11 @@ const S3 = ({ t }: Ctx) => {
     <Lights warm="#ffe9c4" />
     <Floor kind="tile" a="#241a12" b="#1b140c" unit={2.4} w={60} d={52} />
     <Box p={[0, 6.4, -12.5]} s={[30, 12.8, 0.4]} color="#2e2114" line={0} />
-    {/* a big red arrow pointing down: the market's verdict */}
-    <group position={[5.9, 2.6, -6.2]} rotation={[0, 0, Math.PI]}>
-      <Box p={[0, 0.9, 0]} s={[0.9, 3.4, 0.5]} color="#e5233a" line={2} />
-      <Box p={[0, -1.2, 0]} s={[2.6, 1.6, 0.5]} color="#e5233a" line={2} rot={[0, 0, Math.PI]} />
-    </group>
     <CoinStack p={[-5.8, 0, -6.0]} n={2} />
-    {nK > 0.02 && t < 32.0 ? <group position={[0, 11.6, -10.6]} scale={[nK, nK, 1]}><Tile p={[0, 0, 0]} w={4.6} label="NASDAQ FUTURES" value="-2%" pct="2%" up={false} /></group> : null}
-    {vK > 0.02 && t < 37.1 ? <group position={[0, 11.6, -10.6]} scale={[vK, vK, 1]}><Tile p={[0, 0, 0]} w={4.6} label="NVIDIA" value="-3%" pct="3%" up={false} /></group> : null}
-    {sK > 0.02 ? <group position={[0, 11.6, -10.6]} scale={[sK, sK, 1]}><Tile p={[0, 0, 0]} w={4.6} label="SOFTBANK" value="-7%" pct="7%" up={false} /></group> : null}
+    <CoinStack p={[5.8, 0, -6.0]} n={2} />
+    {nK > 0.02 && t < 32.0 ? <group position={[0, 11.6, -10.6]} scale={[nK, nK, 1]}><Tile p={[0, 0, 0]} w={5.8} label="NASDAQ FUTURES" value="-2%" pct="2%" up={false} /></group> : null}
+    {vK > 0.02 && t < 37.1 ? <group position={[0, 11.6, -10.6]} scale={[vK, vK, 1]}><Tile p={[0, 0, 0]} w={5.8} label="NVIDIA" value="-3%" pct="3%" up={false} /></group> : null}
+    {sK > 0.02 ? <group position={[0, 11.6, -10.6]} scale={[sK, sK, 1]}><Tile p={[0, 0, 0]} w={5.8} label="SOFTBANK" value="-7%" pct="7%" up={false} /></group> : null}
     <Bull p={[-4.5, 0, -3.4]} t={t} pose="point" s={0.8} />
   </>);
 };

@@ -42,7 +42,19 @@ Quota is shared with ~15 parallel premake agents; if the final MP4
 download fails on quota, that is the blocker to report.
 
 Stills QA:
-- (to fill)
+- Round 1 — run 47386328875: hook "$50 BILLION / FLAT FOR TWO
+  MONTHS" clean; "20% BELOW TARGET" clean; GPT-6.2 board clean;
+  question board "CAN'T GROW ITS SALES? / WHAT ABOUT THE CHIPS?"
+  clean; "THE AI TRADE'S / BIGGEST WARNING YET" clean; NFA board big
+  and NOT covered by the bull — PASS. DEFECTS (4): (1) FlatLine red
+  chart line read as a random red scratch across S1 (frames 30/240/
+  470) — removed; (2) "THE WALL STREET JOURNAL REPORTS" Sign far too
+  small to read (frame 240) — replaced with a two-line Board;
+  (3) "SPENDING FELL SHORT" Sign small (frame 730) — replaced with a
+  two-line Board; (4) S3 red down-arrow read as an abstract red "T"/
+  pillar (frames 920/1000/1140) — removed, tiles enlarged 4.6 -> 5.8
+  and a second coin stack added to fill the scene.
+- Round 2 — (to fill)
 
 Final render:
 - (to fill)
