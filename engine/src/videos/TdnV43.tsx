@@ -98,7 +98,7 @@ const S1 = ({ t, f }: Ctx) => {
     {sK > 0.02 ? <group position={[0, 17.4, -12]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[11.2, 0.95]} text="SAROV — DECEMBER 4" bg="#1d0c0a" fg="#ffb27a" size={76} frame="#e5233a" /></group> : null}
     {bK > 0.02 ? <group position={[0, 13.4, -11]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#2a0d0d" frame="#e5233a" lines={[{ t: "5 DEAD", s: 128, c: "#ff5a4a" }, { t: "RUSSIA'S NUCLEAR LAB", s: 52, c: "#f5f7fa" }]} /></group> : null}
     {b2K > 0.02 && t < 7.6 ? <group position={[0, 10.2, -10.2]} scale={[b2K, b2K, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#101828" frame="#c9a227" lines={[{ t: "NO RADIATION LEAK?", s: 72, c: "#ffd36a" }]} /></group> : null}
-    {stK > 0.02 ? <group position={[0, 8.4, -10.2]} scale={[stK, stK, 1]}><Stamp p={[0, 0, 0]} w={10.5} text="STRANGEST DETAIL COMING" color="#e5233a" /></group> : null}
+    {stK > 0.02 ? <group position={[0, 8.4, -8.5]} scale={[stK, stK, 1]}><Stamp p={[0, 0, 0]} w={10.5} text="STRANGEST DETAIL COMING" color="#e5233a" /></group> : null}
   </>);
 };
 
