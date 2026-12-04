@@ -1,0 +1,997 @@
+[
+ {
+  "word": "Five",
+  "start": 0.0,
+  "end": 0.33
+ },
+ {
+  "word": "people",
+  "start": 0.33,
+  "end": 0.61
+ },
+ {
+  "word": "are",
+  "start": 0.61,
+  "end": 0.69
+ },
+ {
+  "word": "dead",
+  "start": 0.69,
+  "end": 1.18
+ },
+ {
+  "word": "At",
+  "start": 1.18,
+  "end": 1.48
+ },
+ {
+  "word": "Russia's",
+  "start": 1.48,
+  "end": 1.91
+ },
+ {
+  "word": "top",
+  "start": 1.91,
+  "end": 2.32
+ },
+ {
+  "word": "nuclear",
+  "start": 2.32,
+  "end": 2.77
+ },
+ {
+  "word": "weapons",
+  "start": 2.77,
+  "end": 3.17
+ },
+ {
+  "word": "lab",
+  "start": 3.17,
+  "end": 3.46
+ },
+ {
+  "word": "And",
+  "start": 3.46,
+  "end": 4.02
+ },
+ {
+  "word": "officials",
+  "start": 4.02,
+  "end": 4.41
+ },
+ {
+  "word": "insist",
+  "start": 4.41,
+  "end": 4.93
+ },
+ {
+  "word": "there",
+  "start": 4.93,
+  "end": 5.06
+ },
+ {
+  "word": "was",
+  "start": 5.06,
+  "end": 5.23
+ },
+ {
+  "word": "no",
+  "start": 5.23,
+  "end": 5.56
+ },
+ {
+  "word": "radiation",
+  "start": 5.56,
+  "end": 6.16
+ },
+ {
+  "word": "leak",
+  "start": 6.16,
+  "end": 6.66
+ },
+ {
+  "word": "Stay",
+  "start": 6.66,
+  "end": 6.97
+ },
+ {
+  "word": "to",
+  "start": 6.97,
+  "end": 7.06
+ },
+ {
+  "word": "the",
+  "start": 7.06,
+  "end": 7.2
+ },
+ {
+  "word": "end",
+  "start": 7.2,
+  "end": 7.64
+ },
+ {
+  "word": "the",
+  "start": 7.64,
+  "end": 7.73
+ },
+ {
+  "word": "strangest",
+  "start": 7.73,
+  "end": 8.56
+ },
+ {
+  "word": "detail",
+  "start": 8.56,
+  "end": 8.99
+ },
+ {
+  "word": "is",
+  "start": 8.99,
+  "end": 9.07
+ },
+ {
+  "word": "coming",
+  "start": 9.07,
+  "end": 9.42
+ },
+ {
+  "word": "On",
+  "start": 9.6,
+  "end": 9.92
+ },
+ {
+  "word": "Thursday",
+  "start": 9.92,
+  "end": 10.32
+ },
+ {
+  "word": "evening",
+  "start": 10.32,
+  "end": 10.75
+ },
+ {
+  "word": "a",
+  "start": 10.75,
+  "end": 10.94
+ },
+ {
+  "word": "gunpowder",
+  "start": 10.94,
+  "end": 11.56
+ },
+ {
+  "word": "charge",
+  "start": 11.56,
+  "end": 11.95
+ },
+ {
+  "word": "blew",
+  "start": 11.95,
+  "end": 12.2
+ },
+ {
+  "word": "up",
+  "start": 12.2,
+  "end": 12.34
+ },
+ {
+  "word": "at",
+  "start": 12.34,
+  "end": 12.42
+ },
+ {
+  "word": "the",
+  "start": 12.42,
+  "end": 12.61
+ },
+ {
+  "word": "Russian",
+  "start": 12.61,
+  "end": 13.05
+ },
+ {
+  "word": "Federal",
+  "start": 13.05,
+  "end": 13.5
+ },
+ {
+  "word": "Nuclear",
+  "start": 13.5,
+  "end": 13.9
+ },
+ {
+  "word": "Centre",
+  "start": 13.9,
+  "end": 14.32
+ },
+ {
+  "word": "in",
+  "start": 14.32,
+  "end": 14.57
+ },
+ {
+  "word": "Sarov",
+  "start": 14.57,
+  "end": 15.31
+ },
+ {
+  "word": "about",
+  "start": 15.31,
+  "end": 15.59
+ },
+ {
+  "word": "four",
+  "start": 15.59,
+  "end": 15.95
+ },
+ {
+  "word": "hundred",
+  "start": 15.95,
+  "end": 16.22
+ },
+ {
+  "word": "kilometres",
+  "start": 16.22,
+  "end": 16.77
+ },
+ {
+  "word": "east",
+  "start": 16.77,
+  "end": 17.05
+ },
+ {
+  "word": "of",
+  "start": 17.05,
+  "end": 17.13
+ },
+ {
+  "word": "Moscow",
+  "start": 17.13,
+  "end": 17.68
+ },
+ {
+  "word": "The",
+  "start": 17.68,
+  "end": 17.9
+ },
+ {
+  "word": "blast",
+  "start": 17.9,
+  "end": 18.28
+ },
+ {
+  "word": "set",
+  "start": 18.28,
+  "end": 18.47
+ },
+ {
+  "word": "off",
+  "start": 18.47,
+  "end": 18.62
+ },
+ {
+  "word": "a",
+  "start": 18.62,
+  "end": 18.65
+ },
+ {
+  "word": "fire",
+  "start": 18.65,
+  "end": 19.2
+ },
+ {
+  "word": "in",
+  "start": 19.2,
+  "end": 19.3
+ },
+ {
+  "word": "an",
+  "start": 19.3,
+  "end": 19.37
+ },
+ {
+  "word": "assembly",
+  "start": 19.37,
+  "end": 19.85
+ },
+ {
+  "word": "area",
+  "start": 19.85,
+  "end": 20.23
+ },
+ {
+  "word": "Five",
+  "start": 20.37,
+  "end": 20.78
+ },
+ {
+  "word": "workers",
+  "start": 20.78,
+  "end": 21.16
+ },
+ {
+  "word": "were",
+  "start": 21.16,
+  "end": 21.26
+ },
+ {
+  "word": "killed",
+  "start": 21.26,
+  "end": 21.9
+ },
+ {
+  "word": "Sarov",
+  "start": 21.9,
+  "end": 22.42
+ },
+ {
+  "word": "is",
+  "start": 22.42,
+  "end": 22.65
+ },
+ {
+  "word": "no",
+  "start": 22.65,
+  "end": 23.18
+ },
+ {
+  "word": "ordinary",
+  "start": 23.18,
+  "end": 23.67
+ },
+ {
+  "word": "town",
+  "start": 23.67,
+  "end": 24.1
+ },
+ {
+  "word": "It",
+  "start": 24.1,
+  "end": 24.17
+ },
+ {
+  "word": "is",
+  "start": 24.17,
+  "end": 24.41
+ },
+ {
+  "word": "a",
+  "start": 24.41,
+  "end": 24.53
+ },
+ {
+  "word": "closed",
+  "start": 24.53,
+  "end": 25.21
+ },
+ {
+  "word": "city",
+  "start": 25.21,
+  "end": 25.67
+ },
+ {
+  "word": "sealed",
+  "start": 25.67,
+  "end": 26.13
+ },
+ {
+  "word": "off",
+  "start": 26.13,
+  "end": 26.36
+ },
+ {
+  "word": "from",
+  "start": 26.36,
+  "end": 26.56
+ },
+ {
+  "word": "most",
+  "start": 26.56,
+  "end": 26.88
+ },
+ {
+  "word": "Russians",
+  "start": 26.88,
+  "end": 27.39
+ },
+ {
+  "word": "Code",
+  "start": 27.39,
+  "end": 27.75
+ },
+ {
+  "word": "name",
+  "start": 27.75,
+  "end": 28.08
+ },
+ {
+  "word": "Arzamas-16",
+  "start": 28.08,
+  "end": 29.41
+ },
+ {
+  "word": "where",
+  "start": 29.41,
+  "end": 29.51
+ },
+ {
+  "word": "the",
+  "start": 29.51,
+  "end": 29.66
+ },
+ {
+  "word": "Soviet",
+  "start": 29.66,
+  "end": 30.05
+ },
+ {
+  "word": "Union",
+  "start": 30.05,
+  "end": 30.44
+ },
+ {
+  "word": "built",
+  "start": 30.44,
+  "end": 30.67
+ },
+ {
+  "word": "its",
+  "start": 30.67,
+  "end": 30.8
+ },
+ {
+  "word": "first",
+  "start": 30.8,
+  "end": 31.31
+ },
+ {
+  "word": "atomic",
+  "start": 31.31,
+  "end": 31.77
+ },
+ {
+  "word": "bomb",
+  "start": 31.77,
+  "end": 32.13
+ },
+ {
+  "word": "in",
+  "start": 32.13,
+  "end": 32.29
+ },
+ {
+  "word": "nineteen",
+  "start": 32.29,
+  "end": 32.71
+ },
+ {
+  "word": "forty-six",
+  "start": 32.71,
+  "end": 33.41
+ },
+ {
+  "word": "Today",
+  "start": 33.59,
+  "end": 34.07
+ },
+ {
+  "word": "it",
+  "start": 34.07,
+  "end": 34.17
+ },
+ {
+  "word": "is",
+  "start": 34.17,
+  "end": 34.33
+ },
+ {
+  "word": "Russia's",
+  "start": 34.33,
+  "end": 34.68
+ },
+ {
+  "word": "main",
+  "start": 34.68,
+  "end": 35.22
+ },
+ {
+  "word": "nuclear",
+  "start": 35.22,
+  "end": 35.58
+ },
+ {
+  "word": "weapons",
+  "start": 35.58,
+  "end": 35.94
+ },
+ {
+  "word": "research",
+  "start": 35.94,
+  "end": 36.38
+ },
+ {
+  "word": "centre",
+  "start": 36.38,
+  "end": 36.75
+ },
+ {
+  "word": "run",
+  "start": 36.85,
+  "end": 37.03
+ },
+ {
+  "word": "by",
+  "start": 37.03,
+  "end": 37.26
+ },
+ {
+  "word": "Rosatom",
+  "start": 37.26,
+  "end": 37.99
+ },
+ {
+  "word": "So",
+  "start": 38.17,
+  "end": 38.43
+ },
+ {
+  "word": "when",
+  "start": 38.43,
+  "end": 38.66
+ },
+ {
+  "word": "fire",
+  "start": 38.66,
+  "end": 39.07
+ },
+ {
+  "word": "broke",
+  "start": 39.07,
+  "end": 39.31
+ },
+ {
+  "word": "out",
+  "start": 39.31,
+  "end": 39.49
+ },
+ {
+  "word": "there",
+  "start": 39.49,
+  "end": 39.73
+ },
+ {
+  "word": "one",
+  "start": 39.73,
+  "end": 40.22
+ },
+ {
+  "word": "question",
+  "start": 40.22,
+  "end": 40.65
+ },
+ {
+  "word": "was",
+  "start": 40.65,
+  "end": 40.81
+ },
+ {
+  "word": "obvious",
+  "start": 40.81,
+  "end": 41.49
+ },
+ {
+  "word": "Was",
+  "start": 41.62,
+  "end": 41.82
+ },
+ {
+  "word": "anything",
+  "start": 41.91,
+  "end": 42.44
+ },
+ {
+  "word": "radioactive",
+  "start": 42.44,
+  "end": 43.23
+ },
+ {
+  "word": "involved",
+  "start": 43.23,
+  "end": 43.95
+ },
+ {
+  "word": "Officials",
+  "start": 43.95,
+  "end": 44.33
+ },
+ {
+  "word": "say",
+  "start": 44.33,
+  "end": 44.49
+ },
+ {
+  "word": "no",
+  "start": 44.49,
+  "end": 45.08
+ },
+ {
+  "word": "They",
+  "start": 45.08,
+  "end": 45.42
+ },
+ {
+  "word": "say",
+  "start": 45.42,
+  "end": 45.58
+ },
+ {
+  "word": "the",
+  "start": 45.58,
+  "end": 45.64
+ },
+ {
+  "word": "blast",
+  "start": 45.64,
+  "end": 46.08
+ },
+ {
+  "word": "hit",
+  "start": 46.08,
+  "end": 46.2
+ },
+ {
+  "word": "a",
+  "start": 46.2,
+  "end": 46.32
+ },
+ {
+  "word": "workshop",
+  "start": 46.32,
+  "end": 46.98
+ },
+ {
+  "word": "making",
+  "start": 46.98,
+  "end": 47.38
+ },
+ {
+  "word": "conventional",
+  "start": 47.38,
+  "end": 47.94
+ },
+ {
+  "word": "munitions",
+  "start": 47.94,
+  "end": 48.58
+ },
+ {
+  "word": "far",
+  "start": 48.58,
+  "end": 49.08
+ },
+ {
+  "word": "from",
+  "start": 49.08,
+  "end": 49.28
+ },
+ {
+  "word": "nuclear",
+  "start": 49.28,
+  "end": 49.65
+ },
+ {
+  "word": "work",
+  "start": 49.65,
+  "end": 50.15
+ },
+ {
+  "word": "The",
+  "start": 50.15,
+  "end": 50.21
+ },
+ {
+  "word": "fire",
+  "start": 50.21,
+  "end": 50.51
+ },
+ {
+  "word": "was",
+  "start": 50.51,
+  "end": 50.65
+ },
+ {
+  "word": "put",
+  "start": 50.65,
+  "end": 50.89
+ },
+ {
+  "word": "out",
+  "start": 50.89,
+  "end": 51.05
+ },
+ {
+  "word": "fast",
+  "start": 51.05,
+  "end": 51.71
+ },
+ {
+  "word": "Radiation",
+  "start": 51.71,
+  "end": 52.21
+ },
+ {
+  "word": "readings",
+  "start": 52.21,
+  "end": 52.53
+ },
+ {
+  "word": "are",
+  "start": 52.53,
+  "end": 52.59
+ },
+ {
+  "word": "normal",
+  "start": 52.59,
+  "end": 53.27
+ },
+ {
+  "word": "Finland",
+  "start": 53.27,
+  "end": 53.77
+ },
+ {
+  "word": "detected",
+  "start": 53.77,
+  "end": 54.18
+ },
+ {
+  "word": "nothing",
+  "start": 54.18,
+  "end": 54.77
+ },
+ {
+  "word": "unusual",
+  "start": 54.77,
+  "end": 55.41
+ },
+ {
+  "word": "But",
+  "start": 55.56,
+  "end": 55.8
+ },
+ {
+  "word": "here",
+  "start": 55.8,
+  "end": 56.21
+ },
+ {
+  "word": "is",
+  "start": 56.21,
+  "end": 56.32
+ },
+ {
+  "word": "the",
+  "start": 56.32,
+  "end": 56.41
+ },
+ {
+  "word": "twist",
+  "start": 56.41,
+  "end": 57.07
+ },
+ {
+  "word": "Officials",
+  "start": 57.07,
+  "end": 57.52
+ },
+ {
+  "word": "have",
+  "start": 57.52,
+  "end": 57.67
+ },
+ {
+  "word": "not",
+  "start": 57.67,
+  "end": 58.2
+ },
+ {
+  "word": "said",
+  "start": 58.2,
+  "end": 58.6
+ },
+ {
+  "word": "what",
+  "start": 58.6,
+  "end": 59.01
+ },
+ {
+  "word": "the",
+  "start": 59.01,
+  "end": 59.08
+ },
+ {
+  "word": "workers",
+  "start": 59.08,
+  "end": 59.51
+ },
+ {
+  "word": "were",
+  "start": 59.51,
+  "end": 59.67
+ },
+ {
+  "word": "assembling",
+  "start": 59.67,
+  "end": 60.22
+ },
+ {
+  "word": "The",
+  "start": 60.22,
+  "end": 60.41
+ },
+ {
+  "word": "cause",
+  "start": 60.41,
+  "end": 60.73
+ },
+ {
+  "word": "is",
+  "start": 60.73,
+  "end": 60.83
+ },
+ {
+  "word": "still",
+  "start": 60.83,
+  "end": 61.46
+ },
+ {
+  "word": "under",
+  "start": 61.46,
+  "end": 61.67
+ },
+ {
+  "word": "investigation",
+  "start": 61.67,
+  "end": 62.46
+ },
+ {
+  "word": "and",
+  "start": 62.46,
+  "end": 62.85
+ },
+ {
+  "word": "the",
+  "start": 62.85,
+  "end": 63.01
+ },
+ {
+  "word": "International",
+  "start": 63.01,
+  "end": 63.69
+ },
+ {
+  "word": "Atomic",
+  "start": 63.69,
+  "end": 64.08
+ },
+ {
+  "word": "Energy",
+  "start": 64.08,
+  "end": 64.54
+ },
+ {
+  "word": "Agency",
+  "start": 64.54,
+  "end": 65.15
+ },
+ {
+  "word": "is",
+  "start": 65.15,
+  "end": 65.26
+ },
+ {
+  "word": "now",
+  "start": 65.26,
+  "end": 65.61
+ },
+ {
+  "word": "asking",
+  "start": 65.61,
+  "end": 65.97
+ },
+ {
+  "word": "Moscow",
+  "start": 65.97,
+  "end": 66.4
+ },
+ {
+  "word": "for",
+  "start": 66.4,
+  "end": 66.65
+ },
+ {
+  "word": "answers",
+  "start": 66.65,
+  "end": 67.27
+ },
+ {
+  "word": "Five",
+  "start": 67.42,
+  "end": 67.79
+ },
+ {
+  "word": "dead",
+  "start": 67.79,
+  "end": 68.3
+ },
+ {
+  "word": "No",
+  "start": 68.3,
+  "end": 68.63
+ },
+ {
+  "word": "radiation",
+  "start": 68.63,
+  "end": 69.25
+ },
+ {
+  "word": "officials",
+  "start": 69.25,
+  "end": 69.63
+ },
+ {
+  "word": "insist",
+  "start": 69.63,
+  "end": 70.2
+ },
+ {
+  "word": "But",
+  "start": 70.2,
+  "end": 70.48
+ },
+ {
+  "word": "the",
+  "start": 70.48,
+  "end": 70.61
+ },
+ {
+  "word": "questions",
+  "start": 70.61,
+  "end": 71.13
+ },
+ {
+  "word": "are",
+  "start": 71.13,
+  "end": 71.26
+ },
+ {
+  "word": "only",
+  "start": 71.37,
+  "end": 71.74
+ },
+ {
+  "word": "starting",
+  "start": 71.74,
+  "end": 72.25
+ },
+ {
+  "word": "The",
+  "start": 72.43,
+  "end": 72.5
+ },
+ {
+  "word": "Daily",
+  "start": 72.5,
+  "end": 72.92
+ },
+ {
+  "word": "Toon",
+  "start": 72.92,
+  "end": 73.27
+ },
+ {
+  "word": "News",
+  "start": 73.27,
+  "end": 73.92
+ }
+]
