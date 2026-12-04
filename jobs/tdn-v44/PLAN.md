@@ -44,6 +44,6 @@ Stills QA:
 - Fix commit d7a50cc: coins to x ±5.0, z -3.8; phones to x ±4.3; newspaper/TV to x ∓3.8, w 4.2; consoles to x ±5.0, z -3.8; still frames retimed to pops [15, 300, 780, 1000, 1350, 1650, 1990].
 - Round 2 — run 47389691171 (frames 15/300/780/1000/1350/1650/1990): PASS except one item — S3 board "TAIWAN: IN / CHINA: NOT THERE" + "NO CHINA FLAG" stamp + gold ring all clean; S2 coins now visible; S4 all three phones fully visible; S5 newspaper + TV fully visible, "ADMIT IT — FIX IT" stamp clean; S6 board + "GRAY MARKET" stamp clean but consoles still occluded by the persons at x ±5.0; closing clean.
 - Fix commit 7dd8c79: consoles to x ±3.0, z -4.4, flanking the chair.
-- Round 3 — run 47391225961 (pending)
+- Round 3 — run 47391225961 (frames 15/300/780/1000/1350/1650/1990): PASS (verified 5 Dec ~01:55 WITA). Consoles visible flanking the chair; all boards, stamps, signs and captions clean.
 
-Final render: (pending)
+Final render: run 47392558407 — SUCCESS (completed; verified 5 Dec ~03:05 WITA). Artifact tdn-v44-render downloaded; MP4 tdn-44-gta-vi-taiwan-flag-46-million.mp4: 1080x1920, 30 fps, 66.75 s (2001 frames), 23,934,495 bytes (22.8 MiB), −15.6 LUFS integrated (mix −15.6 LUFS / −1.3 dBTP, LRA 1.8 LU). Frame grabs verified from the MP4 itself: hook (0.5 s) "46 MILLION VIEWS" clean, both characters in frame; mid (33 s) "46,000,000 VIEWS ON WEIBO" + all three phones clean; closing (66 s) "WILL ROCKSTAR ANSWER?" + THE DAILY TOON NEWS brand sign + gold-ringed Taiwan flag clean. MP4 copied into the kit folder. Kit SELESAI — ready for the 17:00 session.
