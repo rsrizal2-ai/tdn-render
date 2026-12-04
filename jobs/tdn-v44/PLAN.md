@@ -40,6 +40,10 @@ Kit: ~/workspace/the-daily-toon-news/forty-fourth-video/
 Production only — the 17:00 session releases (YouTube/IG/FB per schedule).
 
 Stills QA:
-- (pending)
+- Round 1 — run 47387927610 (frames 15/300/700/1000/1300/1600/1990): hook board + sign + flag wall clean; S2 board + stamp clean but gold coin stacks invisible (x ±6.4 out of frame); S3 wall + sign clean, board/ring pop just after f700 (24.40s = f732); S4 board clean but side phones at x ±5.6 half-cut; S5 board clean, newspaper left edge cut (x -4.4, w 4.6); S6 board clean, gray-market consoles invisible (x ±6.6 out of frame); closing board + brand sign + Taiwan ring clean. Persons edge-tight at push-in ends (faces fully readable — accepted per v41 precedent).
+- Fix commit d7a50cc: coins to x ±5.0, z -3.8; phones to x ±4.3; newspaper/TV to x ∓3.8, w 4.2; consoles to x ±5.0, z -3.8; still frames retimed to pops [15, 300, 780, 1000, 1350, 1650, 1990].
+- Round 2 — run 47389691171 (frames 15/300/780/1000/1350/1650/1990): PASS except one item — S3 board "TAIWAN: IN / CHINA: NOT THERE" + "NO CHINA FLAG" stamp + gold ring all clean; S2 coins now visible; S4 all three phones fully visible; S5 newspaper + TV fully visible, "ADMIT IT — FIX IT" stamp clean; S6 board + "GRAY MARKET" stamp clean but consoles still occluded by the persons at x ±5.0; closing clean.
+- Fix commit 7dd8c79: consoles to x ±3.0, z -4.4, flanking the chair.
+- Round 3 — run 47391225961 (pending)
 
 Final render: (pending)
