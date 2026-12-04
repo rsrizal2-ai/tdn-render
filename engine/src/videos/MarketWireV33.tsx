@@ -157,8 +157,8 @@ const S1 = ({ t }: Ctx) => {
       <Cyl p={[0, 3.4, 0.35]} rt={1.1} rb={1.1} h={0.3} color="#c9a227" line={2} rot={[Math.PI / 2, 0, 0]} />
     </group>
     {bK > 0.02 && t < 3.0 ? <group position={[0, 12.4, -10.6]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#2a0f14" frame="#e5233a" lines={[{ t: "50 BASIS POINTS", s: 110, c: "#ffd36a" }, { t: "RBI HIKED — STOCKS RALLIED", s: 56, c: "#f5f7fa" }]} /></group> : null}
-    {dK > 0.02 && t < 4.9 ? <group position={[0, 7.5, -10.5]} scale={[dK, dK, 1]}><Sign p={[0, 0, 0]} s={[12.2, 0.9]} text="DOUBLE WHAT ANYONE EXPECTED" bg="#101828" fg="#ffd36a" size={56} frame="#c9a227" /></group> : null}
-    {rK > 0.02 ? <group position={[0, 7.5, -10.5]} scale={[rK, rK, 1]}><Sign p={[0, 0, 0]} s={[12.2, 0.9]} text="STOCKS RALLIED ANYWAY" bg="#0d2f1a" fg="#8affc1" size={88} frame="#2fd46a" /></group> : null}
+    {dK > 0.02 && t < 4.9 ? <group position={[0, 7.5, -10.5]} scale={[dK, dK, 1]}><Sign p={[0, 0, 0]} s={[12.2, 0.9]} text="DOUBLE WHAT ANYONE EXPECTED" bg="#101828" fg="#ffd36a" size={88} frame="#c9a227" /></group> : null}
+    {rK > 0.02 ? <group position={[0, 7.5, -10.5]} scale={[rK, rK, 1]}><Sign p={[0, 0, 0]} s={[12.2, 0.9]} text="STOCKS RALLIED ANYWAY" bg="#0d2f1a" fg="#8affc1" size={110} frame="#2fd46a" /></group> : null}
     <Glow p={[0, 10, -11]} r={7} color="#c9a227" o={0.12} />
     <Bull p={[-4.55, 0, -3.6]} t={t} pose="point" />
     <Plant p={[6.6, 0, -4.5]} />
@@ -180,18 +180,18 @@ const S2 = ({ t }: Ctx) => {
     <Floor kind="tile" a="#0d1b2e" b="#0a1424" unit={2.4} w={60} d={52} />
     <Box p={[0, 6.4, -12.5]} s={[30, 12.8, 0.4]} color="#12263f" line={0} />
     {/* a rate dial: brass disc, needle swung hard up-right */}
-    <group position={[0, 5.4, -6.4]}>
-      <Cyl p={[0, 0, 0]} rt={1.7} rb={1.7} h={0.4} color="#c9a227" line={2} rot={[Math.PI / 2, 0, 0]} />
-      <Cyl p={[0, 0, 0.3]} rt={1.35} rb={1.35} h={0.2} color="#101828" line={1} rot={[Math.PI / 2, 0, 0]} />
+    <group position={[0, 4.6, -6.4]}>
+      <Cyl p={[0, 0, 0]} rt={1.45} rb={1.45} h={0.4} color="#c9a227" line={2} rot={[Math.PI / 2, 0, 0]} />
+      <Cyl p={[0, 0, 0.3]} rt={1.15} rb={1.15} h={0.2} color="#101828" line={1} rot={[Math.PI / 2, 0, 0]} />
       <group position={[0, 0, 0.45]} rotation={[0, 0, 0.85]}>
-        <Box p={[0.75, 0, 0]} s={[1.5, 0.22, 0.1]} color="#e5233a" line={1} />
+        <Box p={[0.65, 0, 0]} s={[1.3, 0.2, 0.1]} color="#e5233a" line={1} />
       </group>
-      <Ball p={[0, 0, 0.5]} r={0.22} color="#ffd36a" ink={0.02} />
+      <Ball p={[0, 0, 0.5]} r={0.2} color="#ffd36a" ink={0.02} />
     </group>
     <CoinStack p={[-5.6, 0, -6.2]} n={2} />
     <CoinStack p={[5.6, 0, -6.2]} n={2} />
     {rK > 0.02 && t < 10.6 ? <group position={[0, 11.6, -10.6]} scale={[rK, rK, 1]}><Tile p={[0, 0, 0]} w={4.6} label="REPO RATE" value="6.0%" pct="+50 BPS" up /></group> : null}
-    {hK > 0.02 && t < 13.0 ? <group position={[0, 7.4, -10.5]} scale={[hK, hK, 1]}><Sign p={[0, 0, 0]} s={[12.2, 0.9]} text="MOST EXPECTED HALF THAT" bg="#101828" fg="#ffd36a" size={68} frame="#c9a227" /></group> : null}
+    {hK > 0.02 && t < 13.0 ? <group position={[0, 8.0, -10.5]} scale={[hK, hK, 1]}><Sign p={[0, 0, 0]} s={[12.2, 0.9]} text="MOST EXPECTED HALF THAT" bg="#101828" fg="#ffd36a" size={92} frame="#c9a227" /></group> : null}
     {sK > 0.02 ? <group position={[0, 12.2, -10.6]} scale={[sK, sK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#101828" frame="#c9a227" lines={[{ t: "SECOND HIKE IN A ROW", s: 76, c: "#ffd36a" }, { t: "BIGGEST SINCE SEP 2022", s: 56, c: "#f5f7fa" }]} /></group> : null}
     <Bull p={[4.5, 0, -3.4]} t={t} pose="down" s={0.8} />
     <Plant p={[-6.6, 0, -4.5]} />
@@ -220,7 +220,7 @@ const S3 = ({ t }: Ctx) => {
     </group>
     <CoinStack p={[-5.8, 0, -6.0]} n={2} />
     {iK > 0.02 && t < 23.7 ? <group position={[0, 12.3, -10.6]} scale={[iK, iK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#2a0f14" frame="#e5233a" lines={[{ t: "OCTOBER CPI 6.1%", s: 92, c: "#ff9a8a" }, { t: "BROKE THE 6% CEILING", s: 56, c: "#f5f7fa" }]} /></group> : null}
-    {qK > 0.02 && t < 27.9 ? <group position={[0, 7.4, -10.5]} scale={[qK, qK, 1]}><Sign p={[0, 0, 0]} s={[12.2, 0.9]} text="SO WHY DID THE MARKET CHEER?" bg="#101828" fg="#8ae8ff" size={60} frame="#8ae8ff" /></group> : null}
+    {qK > 0.02 && t < 27.9 ? <group position={[0, 7.4, -10.5]} scale={[qK, qK, 1]}><Sign p={[0, 0, 0]} s={[12.2, 0.9]} text="SO WHY DID THE MARKET CHEER?" bg="#101828" fg="#8ae8ff" size={88} frame="#8ae8ff" /></group> : null}
     {/* THE PAYOFF, delivered mid-video: the hike came with a higher growth forecast */}
     {gK > 0.02 ? <group position={[0, 12.3, -10.6]} scale={[gK, gK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#0d2f1a" frame="#2fd46a" lines={[{ t: "GROWTH FORECAST 7.5%", s: 76, c: "#8affc1" }, { t: "UP FROM 7.1%", s: 72, c: "#f5f7fa" }]} /></group> : null}
     <Bull p={[-4.5, 0, -3.4]} t={t} pose="point" s={0.8} />
@@ -269,7 +269,7 @@ const S5 = ({ t }: Ctx) => {
     <Lights warm="#ffe9c4" />
     <Floor kind="tile" a="#131c2e" b="#0f1624" unit={2.4} w={60} d={52} />
     <Box p={[0, 6.4, -12.5]} s={[30, 12.8, 0.4]} color="#16233a" line={0} />
-    {sK > 0.02 && t < 49.4 ? <group position={[0, 7.4, -10.5]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[12.2, 0.9]} text="THREE LOSING SESSIONS — SNAPPED" bg="#0d2f1a" fg="#8affc1" size={56} frame="#2fd46a" /></group> : null}
+    {sK > 0.02 && t < 49.4 ? <group position={[0, 7.4, -10.5]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[12.2, 0.9]} text="THREE LOSING SESSIONS — SNAPPED" bg="#0d2f1a" fg="#8affc1" size={88} frame="#2fd46a" /></group> : null}
     {vK > 0.02 && t < 51.9 ? <group position={[0, 11.9, -10.6]} scale={[vK, vK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#101828" frame="#c9a227" lines={[{ t: "A RATE HIKE THAT READS", s: 72, c: "#ffd36a" }, { t: "LIKE A VOTE OF CONFIDENCE", s: 56, c: "#f5f7fa" }]} /></group> : null}
     {/* the closer: NOT FINANCIAL ADVICE, big and centred; the bull is stepped far
         left and small so nothing covers the board (the reels #1-#4 pattern) */}
