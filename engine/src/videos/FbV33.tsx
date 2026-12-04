@@ -225,8 +225,8 @@ const S6 = ({ t, f }: Ctx) => {
     <Box p={[0, 0.18, -8.2]} s={[19.5, 0.36, 1.0]} color="#f5f7fa" line={1} />
     <Sign p={[-4.2, 0.62, -7.2]} s={[3.2, 0.85]} text="2025" bg="#101828" fg="#8ae8ff" size={76} frame="#38b6d9" />
     <Sign p={[4.2, 0.62, -7.2]} s={[3.2, 0.85]} text="2026" bg="#2a0d05" fg="#ffb37a" size={76} frame="#e5632a" />
-    <Person p={[-7.7, 0, -4.2]} h={3.7} look={woman} f={f} pose={{ mood: "smile", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5 }} />
-    <Person p={[7.7, 0, -4.2]} h={3.7} look={reporter} f={f} pose={{ mood: "deadpan", arms: "hold", lookX: -0.5 }} />
+    <Person p={[-5.6, 0, -4.2]} h={3.7} look={woman} f={f} pose={{ mood: "smile", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5 }} />
+    <Person p={[5.6, 0, -4.2]} h={3.7} look={reporter} f={f} pose={{ mood: "deadpan", arms: "hold", lookX: -0.5 }} />
     {bK > 0.02 ? <group position={[0, 12.9, -10.2]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#101828" frame="#e5632a" lines={[{ t: "+160%", s: 100, c: "#ffb37a" }, { t: "ABOVE LAST YEAR", s: 66, c: "#f5f7fa" }]} /></group> : null}
   </>);
 };
@@ -260,7 +260,7 @@ const S7 = ({ t, f }: Ctx) => {
     <Box p={[4.9, 0.45, -7.8]} s={[0.95, 0.9, 2.25]} color="#101016" line={1} />
     <Box p={[7.5, 0.45, -7.8]} s={[0.95, 0.9, 2.25]} color="#101016" line={1} />
     <Person p={[-4.4, 0, -3.5]} h={3.7} look={farmer} f={f} pose={{ mood: "worry", arms: "hold", lookX: 0.5, hunch: 0.3 }} />
-    <Person p={[8.1, 0, -3.5]} h={3.7} look={reporter} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: -0.6 }} />
+    <Person p={[5.9, 0, -3.5]} h={3.7} look={reporter} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: -0.6 }} />
     {sK > 0.02 && t < 27.25 ? <group position={[0, 12.9, -10.2]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[13.2, 1.0]} text="THE BILL KEEPS GROWING" bg="#2a0d05" fg="#ffb37a" size={72} frame="#e5632a" /></group> : null}
     {bK > 0.02 ? <group position={[0, 12.9, -10.2]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.6} bg="#101828" frame="#c9a227" lines={[{ t: "DAMAGED CROPS", s: 76, c: "#ffd36a" }, { t: "ROADS + SUPPLY CHAINS", s: 58, c: "#f5f7fa" }]} /></group> : null}
   </>);
