@@ -62,4 +62,9 @@ trio + judge + reporter fully in frame, S3 side figures complete,
 S4 jury + dock complete, S5 judge close-up + board clean, S6 candles +
 board clean, S7 boards + brand sign THE DAILY TOON NEWS fully visible,
 clear of the crane.
-Final render: (to fill after run)
+Final render: run 47390860283 SUCCESS (55m), MP4 downloaded + verified
+5 Dec 2026: 1080x1920, 30 fps, 46.53 s, 14.3 MB, -15.7 LUFS (ebur128).
+Frame grabs from the final MP4: hook board clean, mid board "NOT JUST
+MURDER / IT IS SLAUGHTER" clean, closing brand sign fully visible,
+clear of the crane. Kit placed at
+~/workspace/the-daily-toon-news/fb-29-video/.
