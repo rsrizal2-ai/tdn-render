@@ -58,5 +58,11 @@ board-pop starts, showing empty scenes. FIXED: (1) FLASHING RED is now a
 full Board; S2 official pose point->up (arm visible above the podium desk)
 + two UN-blue flags break the empty wall; (2) S6 figures moved to ±5.8;
 (3) stills frames 560->580, 780->800, 1020->1040 (mid-pop, boards at full
-scale). Round 2 stills run: (to be filled)
-Final render: (to be filled — run ID/URL, outcome)
+scale). Round 2 stills run 47388381919 PASS — all 11 frames verified,
+including the fixed FLASHING RED board (300), MORE THAN HALF (580),
+$118M (800), NOT EVEN HALF FUNDED (1040), $2.8B GAP + figures in frame (1100).
+Final render: run 47389348446 SUCCEEDED (~50 min).
+https://github.com/rsrizal2-ai/tdn-render/actions/runs/47389348446
+MP4 verified: 1080x1920, 30 fps, 1389 frames, 46.36 s, 16.6 MB, H.264 + AAC;
+loudness −15.58 LUFS / −4.50 dBTP. Frame grabs from the MP4 itself: hook
+2.5 s, mid 23.0 s, closing 45.5 s — all boards/signs readable, brand clear.
