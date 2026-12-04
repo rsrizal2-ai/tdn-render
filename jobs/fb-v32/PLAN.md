@@ -57,5 +57,14 @@ Environment notes (5 Dec 2026, kit agent):
   prod/premake-1205-fb32). /var/tmp is a 2G tmpfs — the clone is scratch;
   the durable artifacts are the pushed branch + the kit folder.
 
-Stills QA: (to fill after run)
-Final render: (to fill after run)
+Stills QA: round 1 run 47389574756 PASS — all 10 frames verified (hook
+board "177 VOTES / FOR INDIA'S WOMEN", Rajya Sabha tally bars, 363 board,
+delimitation grid, 550/850 bars, "14 OF 28 STATES MUST RATIFY" sign,
+"GERRYMANDERING?" board, brand sign clear of the parliament dome).
+No defects found; no re-render needed.
+Final render: run 47391373249 dispatched 17:50 UTC, completed/success
+~18:55 UTC (~65 min, software GL). MP4 downloaded + verified 5 Dec:
+1080x1920, 30 fps, 47.07 s, 16.38 MB, -15.7 LUFS (loudnorm), TP -4.4 dBTP.
+Frame grabs from the final MP4 (hook 0.5s / mid 25.5s / closing 46.4s)
++ 1 fps contact sheet: all pass. Kit placed in
+~/workspace/the-daily-toon-news/fb-32-video/.
