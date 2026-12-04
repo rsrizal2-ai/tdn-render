@@ -1,0 +1,777 @@
+[
+ {
+  "word": "Down",
+  "start": 0.0,
+  "end": 0.52
+ },
+ {
+  "word": "five",
+  "start": 0.52,
+  "end": 0.95
+ },
+ {
+  "word": "percent",
+  "start": 0.95,
+  "end": 1.42
+ },
+ {
+  "word": "in",
+  "start": 1.42,
+  "end": 1.56
+ },
+ {
+  "word": "one",
+  "start": 1.56,
+  "end": 1.76
+ },
+ {
+  "word": "day",
+  "start": 1.76,
+  "end": 2.15
+ },
+ {
+  "word": "Korea's",
+  "start": 2.15,
+  "end": 2.51
+ },
+ {
+  "word": "Kospi",
+  "start": 2.51,
+  "end": 2.99
+ },
+ {
+  "word": "just",
+  "start": 2.99,
+  "end": 3.23
+ },
+ {
+  "word": "wiped",
+  "start": 3.23,
+  "end": 3.72
+ },
+ {
+  "word": "out",
+  "start": 3.72,
+  "end": 3.88
+ },
+ {
+  "word": "a",
+  "start": 3.88,
+  "end": 3.96
+ },
+ {
+  "word": "six-day",
+  "start": 3.96,
+  "end": 4.45
+ },
+ {
+  "word": "winning",
+  "start": 4.45,
+  "end": 4.75
+ },
+ {
+  "word": "streak",
+  "start": 4.75,
+  "end": 5.15
+ },
+ {
+  "word": "and",
+  "start": 5.15,
+  "end": 5.5
+ },
+ {
+  "word": "Asia",
+  "start": 5.5,
+  "end": 5.83
+ },
+ {
+  "word": "followed",
+  "start": 5.83,
+  "end": 6.19
+ },
+ {
+  "word": "it",
+  "start": 6.19,
+  "end": 6.29
+ },
+ {
+  "word": "down",
+  "start": 6.29,
+  "end": 6.61
+ },
+ {
+  "word": "One",
+  "start": 6.76,
+  "end": 7.01
+ },
+ {
+  "word": "report",
+  "start": 7.01,
+  "end": 7.4
+ },
+ {
+  "word": "did",
+  "start": 7.4,
+  "end": 7.66
+ },
+ {
+  "word": "all",
+  "start": 7.66,
+  "end": 7.91
+ },
+ {
+  "word": "of",
+  "start": 7.91,
+  "end": 8.0
+ },
+ {
+  "word": "this",
+  "start": 8.0,
+  "end": 8.43
+ },
+ {
+  "word": "Seoul",
+  "start": 8.43,
+  "end": 8.8
+ },
+ {
+  "word": "opened",
+  "start": 8.8,
+  "end": 9.02
+ },
+ {
+  "word": "higher",
+  "start": 9.02,
+  "end": 9.46
+ },
+ {
+  "word": "then",
+  "start": 9.46,
+  "end": 9.63
+ },
+ {
+  "word": "collapsed",
+  "start": 9.63,
+  "end": 10.41
+ },
+ {
+  "word": "Samsung",
+  "start": 10.41,
+  "end": 10.94
+ },
+ {
+  "word": "down",
+  "start": 10.94,
+  "end": 11.14
+ },
+ {
+  "word": "six",
+  "start": 11.14,
+  "end": 11.43
+ },
+ {
+  "word": "percent",
+  "start": 11.43,
+  "end": 12.06
+ },
+ {
+  "word": "SK",
+  "start": 12.06,
+  "end": 12.37
+ },
+ {
+  "word": "Hynix",
+  "start": 12.37,
+  "end": 12.79
+ },
+ {
+  "word": "down",
+  "start": 12.79,
+  "end": 12.99
+ },
+ {
+  "word": "six",
+  "start": 12.99,
+  "end": 13.27
+ },
+ {
+  "word": "point",
+  "start": 13.27,
+  "end": 13.52
+ },
+ {
+  "word": "three",
+  "start": 13.52,
+  "end": 14.0
+ },
+ {
+  "word": "and",
+  "start": 14.21,
+  "end": 14.53
+ },
+ {
+  "word": "the",
+  "start": 14.53,
+  "end": 14.64
+ },
+ {
+  "word": "exchange",
+  "start": 14.64,
+  "end": 15.06
+ },
+ {
+  "word": "halted",
+  "start": 15.06,
+  "end": 15.43
+ },
+ {
+  "word": "program",
+  "start": 15.43,
+  "end": 15.91
+ },
+ {
+  "word": "trading",
+  "start": 15.91,
+  "end": 16.21
+ },
+ {
+  "word": "for",
+  "start": 16.21,
+  "end": 16.32
+ },
+ {
+  "word": "five",
+  "start": 16.32,
+  "end": 16.69
+ },
+ {
+  "word": "minutes",
+  "start": 16.69,
+  "end": 17.09
+ },
+ {
+  "word": "The",
+  "start": 17.24,
+  "end": 17.31
+ },
+ {
+  "word": "trigger",
+  "start": 17.31,
+  "end": 17.81
+ },
+ {
+  "word": "a",
+  "start": 17.81,
+  "end": 17.93
+ },
+ {
+  "word": "Wall",
+  "start": 17.93,
+  "end": 18.2
+ },
+ {
+  "word": "Street",
+  "start": 18.2,
+  "end": 18.46
+ },
+ {
+  "word": "Journal",
+  "start": 18.46,
+  "end": 18.76
+ },
+ {
+  "word": "report",
+  "start": 18.76,
+  "end": 19.18
+ },
+ {
+  "word": "that",
+  "start": 19.18,
+  "end": 19.48
+ },
+ {
+  "word": "OpenAI",
+  "start": 19.48,
+  "end": 20.19
+ },
+ {
+  "word": "ended",
+  "start": 20.32,
+  "end": 20.64
+ },
+ {
+  "word": "November",
+  "start": 20.64,
+  "end": 21.14
+ },
+ {
+  "word": "with",
+  "start": 21.14,
+  "end": 21.51
+ },
+ {
+  "word": "about",
+  "start": 21.51,
+  "end": 21.74
+ },
+ {
+  "word": "fifty",
+  "start": 21.74,
+  "end": 22.24
+ },
+ {
+  "word": "billion",
+  "start": 22.24,
+  "end": 22.77
+ },
+ {
+  "word": "dollars",
+  "start": 22.77,
+  "end": 23.22
+ },
+ {
+  "word": "in",
+  "start": 23.22,
+  "end": 23.42
+ },
+ {
+  "word": "annualized",
+  "start": 23.42,
+  "end": 23.99
+ },
+ {
+  "word": "revenue",
+  "start": 23.99,
+  "end": 24.36
+ },
+ {
+  "word": "nearly",
+  "start": 24.5,
+  "end": 24.77
+ },
+ {
+  "word": "twenty",
+  "start": 24.77,
+  "end": 25.21
+ },
+ {
+  "word": "percent",
+  "start": 25.21,
+  "end": 25.63
+ },
+ {
+  "word": "below",
+  "start": 25.63,
+  "end": 25.89
+ },
+ {
+  "word": "its",
+  "start": 25.89,
+  "end": 26.01
+ },
+ {
+  "word": "own",
+  "start": 26.01,
+  "end": 26.17
+ },
+ {
+  "word": "target",
+  "start": 26.17,
+  "end": 26.75
+ },
+ {
+  "word": "In",
+  "start": 26.75,
+  "end": 26.86
+ },
+ {
+  "word": "Tokyo",
+  "start": 26.86,
+  "end": 27.43
+ },
+ {
+  "word": "the",
+  "start": 27.43,
+  "end": 27.71
+ },
+ {
+  "word": "Nikkei",
+  "start": 27.71,
+  "end": 28.09
+ },
+ {
+  "word": "fell",
+  "start": 28.09,
+  "end": 28.35
+ },
+ {
+  "word": "two",
+  "start": 28.35,
+  "end": 28.62
+ },
+ {
+  "word": "point",
+  "start": 28.62,
+  "end": 28.87
+ },
+ {
+  "word": "seven",
+  "start": 28.87,
+  "end": 29.23
+ },
+ {
+  "word": "percent",
+  "start": 29.23,
+  "end": 29.78
+ },
+ {
+  "word": "its",
+  "start": 29.78,
+  "end": 29.93
+ },
+ {
+  "word": "first",
+  "start": 29.93,
+  "end": 30.21
+ },
+ {
+  "word": "close",
+  "start": 30.21,
+  "end": 30.51
+ },
+ {
+  "word": "below",
+  "start": 30.51,
+  "end": 30.76
+ },
+ {
+  "word": "sixty",
+  "start": 30.76,
+  "end": 31.19
+ },
+ {
+  "word": "thousand",
+  "start": 31.19,
+  "end": 31.63
+ },
+ {
+  "word": "in",
+  "start": 31.63,
+  "end": 31.69
+ },
+ {
+  "word": "a",
+  "start": 31.69,
+  "end": 31.72
+ },
+ {
+  "word": "week",
+  "start": 31.72,
+  "end": 32.11
+ },
+ {
+  "word": "And",
+  "start": 32.11,
+  "end": 32.39
+ },
+ {
+  "word": "SoftBank",
+  "start": 32.39,
+  "end": 33.22
+ },
+ {
+  "word": "the",
+  "start": 33.22,
+  "end": 33.38
+ },
+ {
+  "word": "wildest",
+  "start": 33.51,
+  "end": 34.07
+ },
+ {
+  "word": "swing",
+  "start": 34.07,
+  "end": 34.31
+ },
+ {
+  "word": "of",
+  "start": 34.31,
+  "end": 34.39
+ },
+ {
+  "word": "the",
+  "start": 34.39,
+  "end": 34.46
+ },
+ {
+  "word": "day",
+  "start": 34.46,
+  "end": 34.78
+ },
+ {
+  "word": "surged",
+  "start": 34.94,
+  "end": 35.3
+ },
+ {
+  "word": "fifteen",
+  "start": 35.3,
+  "end": 35.96
+ },
+ {
+  "word": "percent",
+  "start": 35.96,
+  "end": 36.38
+ },
+ {
+  "word": "in",
+  "start": 36.38,
+  "end": 36.45
+ },
+ {
+  "word": "the",
+  "start": 36.45,
+  "end": 36.51
+ },
+ {
+  "word": "morning",
+  "start": 36.51,
+  "end": 36.93
+ },
+ {
+  "word": "then",
+  "start": 36.93,
+  "end": 37.19
+ },
+ {
+  "word": "crashed",
+  "start": 37.19,
+  "end": 37.82
+ },
+ {
+  "word": "to",
+  "start": 37.82,
+  "end": 37.9
+ },
+ {
+  "word": "down",
+  "start": 37.9,
+  "end": 38.18
+ },
+ {
+  "word": "seven",
+  "start": 38.18,
+  "end": 38.6
+ },
+ {
+  "word": "and",
+  "start": 38.6,
+  "end": 38.69
+ },
+ {
+  "word": "a",
+  "start": 38.69,
+  "end": 38.72
+ },
+ {
+  "word": "half",
+  "start": 38.72,
+  "end": 39.11
+ },
+ {
+  "word": "by",
+  "start": 39.11,
+  "end": 39.24
+ },
+ {
+  "word": "the",
+  "start": 39.24,
+  "end": 39.34
+ },
+ {
+  "word": "close",
+  "start": 39.34,
+  "end": 39.77
+ },
+ {
+  "word": "Shanghai",
+  "start": 39.95,
+  "end": 40.44
+ },
+ {
+  "word": "and",
+  "start": 40.44,
+  "end": 40.54
+ },
+ {
+  "word": "Hong",
+  "start": 40.54,
+  "end": 40.74
+ },
+ {
+  "word": "Kong",
+  "start": 40.74,
+  "end": 41.04
+ },
+ {
+  "word": "fell",
+  "start": 41.04,
+  "end": 41.34
+ },
+ {
+  "word": "more",
+  "start": 41.34,
+  "end": 41.51
+ },
+ {
+  "word": "than",
+  "start": 41.51,
+  "end": 41.62
+ },
+ {
+  "word": "one",
+  "start": 41.62,
+  "end": 41.93
+ },
+ {
+  "word": "percent",
+  "start": 41.93,
+  "end": 42.31
+ },
+ {
+  "word": "each",
+  "start": 42.31,
+  "end": 42.6
+ },
+ {
+  "word": "One",
+  "start": 42.76,
+  "end": 43.06
+ },
+ {
+  "word": "weak",
+  "start": 43.06,
+  "end": 43.35
+ },
+ {
+  "word": "number",
+  "start": 43.35,
+  "end": 43.82
+ },
+ {
+  "word": "and",
+  "start": 43.82,
+  "end": 44.13
+ },
+ {
+  "word": "the",
+  "start": 44.13,
+  "end": 44.31
+ },
+ {
+  "word": "AI",
+  "start": 44.31,
+  "end": 44.65
+ },
+ {
+  "word": "trade",
+  "start": 44.65,
+  "end": 44.98
+ },
+ {
+  "word": "cracked",
+  "start": 44.98,
+  "end": 45.42
+ },
+ {
+  "word": "across",
+  "start": 45.42,
+  "end": 45.76
+ },
+ {
+  "word": "an",
+  "start": 45.76,
+  "end": 45.83
+ },
+ {
+  "word": "entire",
+  "start": 45.83,
+  "end": 46.47
+ },
+ {
+  "word": "continent",
+  "start": 46.47,
+  "end": 47.16
+ },
+ {
+  "word": "The",
+  "start": 47.16,
+  "end": 47.23
+ },
+ {
+  "word": "question",
+  "start": 47.23,
+  "end": 47.57
+ },
+ {
+  "word": "now",
+  "start": 47.57,
+  "end": 47.98
+ },
+ {
+  "word": "was",
+  "start": 48.14,
+  "end": 48.32
+ },
+ {
+  "word": "this",
+  "start": 48.32,
+  "end": 48.49
+ },
+ {
+  "word": "a",
+  "start": 48.49,
+  "end": 48.65
+ },
+ {
+  "word": "warning",
+  "start": 48.65,
+  "end": 49.34
+ },
+ {
+  "word": "or",
+  "start": 49.34,
+  "end": 49.63
+ },
+ {
+  "word": "just",
+  "start": 49.63,
+  "end": 49.92
+ },
+ {
+  "word": "a",
+  "start": 49.92,
+  "end": 49.95
+ },
+ {
+  "word": "wobble",
+  "start": 49.95,
+  "end": 50.47
+ },
+ {
+  "word": "Not",
+  "start": 50.65,
+  "end": 50.97
+ },
+ {
+  "word": "financial",
+  "start": 50.97,
+  "end": 51.44
+ },
+ {
+  "word": "advice",
+  "start": 51.44,
+  "end": 51.9
+ }
+]
