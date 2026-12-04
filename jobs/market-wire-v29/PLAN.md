@@ -36,7 +36,19 @@ Production only — DO NOT RELEASE. NFA final-frame check mandatory.
 Branch: prod/premake-1205-mw29 (sparse worktree ~/workspace/tdn-render-wt-mw29).
 
 Stills QA:
-- Round 1 — run (pending):
-- Round 2 — run (pending):
+- Round 1 — run 47415857963: hook "-8% / IN ONE DAY" clean, no overlay;
+  NVIDIA $138 -8.0% tile clean; "SECOND MISSED / 10-Q DEADLINE",
+  "$115.8 BILLION / DOUBLE LAST YEAR", "SOME LIKELY / SMUGGLED",
+  "THE PAYOFF / NOT THE EARNINGS" (mid payoff), "THE FEAR: / A
+  RESTATEMENT", "DOWN 40% / IN THREE MONTHS" — all full-size and clean.
+  TWO DEFECTS: (1) the four story Sign strips ("BUT THE TEN Q NEVER
+  CAME", "THIS TIME: NOTHING", "NEW MATERIAL FOR THE DRAFTERS",
+  "PUBLIC SINCE NOVEMBER 17") rendered too small at s=[12.2,0.9];
+  (2) the S5 bull drifted half out of frame by the NFA frame (camera
+  dolly). NFA board itself big and NOT covered by the bull.
+- Round 2 — run 47417327048 (frames 500/670/1055/1255/1650): all four
+  signs enlarged to s=[12.2,1.8] size 130 — big and readable; S5 bull
+  moved x -4.85 -> -4.2, fully in frame at the NFA frame; NFA board
+  big and NOT covered. PASS.
 
 Final render: run (pending).
