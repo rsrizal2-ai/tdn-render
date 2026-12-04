@@ -144,12 +144,12 @@ const S2 = ({ t, f }: Ctx) => {
     <Floor kind="tile" a="#241a12" b="#1b140c" unit={2.6} w={60} d={52} />
     <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#2e2114" line={0} />
     {/* gold coin stacks */}
-    <Cyl p={[-6.4, 0.5 + bob, -4.6]} rt={0.9} h={1.0} color="#ffd36a" line={2} />
-    <Cyl p={[-6.4, 1.35 + bob, -4.6]} rt={0.75} h={0.7} color="#ffd36a" line={2} />
-    <Cyl p={[6.4, 0.5 - bob, -4.6]} rt={0.9} h={1.0} color="#ffd36a" line={2} />
-    <Cyl p={[6.4, 1.35 - bob, -4.6]} rt={0.75} h={0.7} color="#ffd36a" line={2} />
-    <Glow p={[-6.4, 2.2, -4.6]} r={1.6} color="#ffd36a" o={0.35} />
-    <Glow p={[6.4, 2.2, -4.6]} r={1.6} color="#ffd36a" o={0.35} />
+    <Cyl p={[-5.0, 0.5 + bob, -3.8]} rt={0.9} h={1.0} color="#ffd36a" line={2} />
+    <Cyl p={[-5.0, 1.35 + bob, -3.8]} rt={0.75} h={0.7} color="#ffd36a" line={2} />
+    <Cyl p={[5.0, 0.5 - bob, -3.8]} rt={0.9} h={1.0} color="#ffd36a" line={2} />
+    <Cyl p={[5.0, 1.35 - bob, -3.8]} rt={0.75} h={0.7} color="#ffd36a" line={2} />
+    <Glow p={[-5.0, 2.2, -3.8]} r={1.6} color="#ffd36a" o={0.35} />
+    <Glow p={[5.0, 2.2, -3.8]} r={1.6} color="#ffd36a" o={0.35} />
     <Person p={[-4.6, 0, -2.6]} h={3.85} look={gamer} f={f} pose={{ mood: "grin", arms: "point", armK: 0.85, armR: [0.9, 0.4], lookX: 0.5 }} />
     <Person p={[4.6, 0, -2.6]} h={3.8} look={analyst} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.5 }} />
     <Plant p={[8.6, 0, -4.4]} />
@@ -198,9 +198,9 @@ const S4 = ({ t, f }: Ctx) => {
     <Lights warm="#ffc9c9" />
     <Floor kind="tile" a="#2a1214" b="#1e0c0e" unit={2.6} w={60} d={52} />
     <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#331619" line={0} />
-    <Phone p={[-5.6, 4.6 + shake, -5.0]} label="WEIBO" />
+    <Phone p={[-4.3, 4.6 + shake, -5.0]} label="WEIBO" />
     <Phone p={[0, 5.2 - shake, -5.6]} label="DOUYIN" bars={[0.6, 0.5, 0.9, 0.8]} />
-    <Phone p={[5.6, 4.6 + shake, -5.0]} label="BILIBILI" bars={[0.3, 0.8, 0.6, 0.9]} />
+    <Phone p={[4.3, 4.6 + shake, -5.0]} label="BILIBILI" bars={[0.3, 0.8, 0.6, 0.9]} />
     <Person p={[-4.6, 0, -2.6]} h={3.85} look={gamer} f={f} pose={{ mood: "shock", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5 }} />
     <Person p={[4.6, 0, -2.6]} h={3.8} look={analyst} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.5 }} />
     <Plant p={[8.6, 0, -4.4]} />
@@ -225,8 +225,8 @@ const S5 = ({ t, f }: Ctx) => {
     <Floor kind="tile" a="#1d1426" b="#150e1d" unit={2.6} w={60} d={52} />
     <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#241430" line={0} />
     {/* newspaper: Global Times */}
-    <Box p={[-4.4, 4.6, -5.2]} s={[4.6, 3.4, 0.14]} color="#f5f7fa" line={2} />
-    <CanvasPlane p={[-4.4, 4.6, -5.1]} s={[4.4, 3.2]} px={[440, 320]} draw={(c, W, H) => {
+    <Box p={[-3.8, 4.6, -5.2]} s={[4.2, 3.4, 0.14]} color="#f5f7fa" line={2} />
+    <CanvasPlane p={[-3.8, 4.6, -5.1]} s={[4.0, 3.2]} px={[440, 320]} draw={(c, W, H) => {
       c.clearRect(0, 0, W, H);
       c.fillStyle = "#101828"; c.font = "900 44px Inter, Arial"; c.textAlign = "center"; c.fillText("GLOBAL TIMES", W / 2, 52);
       c.fillRect(30, 74, W - 60, 6);
@@ -235,8 +235,8 @@ const S5 = ({ t, f }: Ctx) => {
       c.fillStyle = "#5a5a6a"; c.fillRect(30, 220, W - 60, 10); c.fillRect(30, 248, W - 60, 10); c.fillRect(30, 276, W - 120, 10);
     }} />
     {/* TV: Beijing Radio & Television */}
-    <Box p={[4.4, 4.6, -5.2]} s={[4.6, 3.4, 0.14]} color="#101828" line={2} />
-    <CanvasPlane p={[4.4, 4.6, -5.1]} s={[4.4, 3.2]} px={[440, 320]} draw={(c, W, H) => {
+    <Box p={[3.8, 4.6, -5.2]} s={[4.2, 3.4, 0.14]} color="#101828" line={2} />
+    <CanvasPlane p={[3.8, 4.6, -5.1]} s={[4.0, 3.2]} px={[440, 320]} draw={(c, W, H) => {
       c.fillStyle = "#0d2f47"; c.fillRect(0, 0, W, H);
       c.fillStyle = "#8ae8ff"; c.font = "900 36px Inter, Arial"; c.textAlign = "center"; c.fillText("BEIJING TV", W / 2, 52);
       c.fillStyle = "#e5233a"; c.beginPath(); c.arc(W / 2, 160, 34, 0, 7); c.fill();
@@ -272,10 +272,10 @@ const S6 = ({ t, f }: Ctx) => {
     <Box p={[-1.4, 0.5, -5.2]} s={[0.3, 1.0, 2.6]} color="#3a2415" line={2} />
     <Box p={[1.4, 0.5, -5.2]} s={[0.3, 1.0, 2.6]} color="#3a2415" line={2} />
     {/* gray-market consoles */}
-    <Box p={[-6.6, 0.7, -4.4]} s={[2.2, 1.4, 1.4]} color="#101828" line={2} />
-    <Box p={[6.6, 0.7, -4.4]} s={[2.2, 1.4, 1.4]} color="#101828" line={2} />
-    <Glow p={[-6.6, 1.6, -4.4]} r={1.2} color="#38b6d9" o={0.3} />
-    <Glow p={[6.6, 1.6, -4.4]} r={1.2} color="#38b6d9" o={0.3} />
+    <Box p={[-5.0, 0.7, -3.8]} s={[2.2, 1.4, 1.4]} color="#101828" line={2} />
+    <Box p={[5.0, 0.7, -3.8]} s={[2.2, 1.4, 1.4]} color="#101828" line={2} />
+    <Glow p={[-5.0, 1.6, -3.8]} r={1.2} color="#38b6d9" o={0.3} />
+    <Glow p={[5.0, 1.6, -3.8]} r={1.2} color="#38b6d9" o={0.3} />
     <Person p={[-4.6, 0, -2.6]} h={3.85} look={gamer} f={f} pose={{ mood: "worry", arms: "down", lookX: 0.5 }} />
     <Person p={[4.6, 0, -2.6]} h={3.8} look={analyst} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.5 }} />
     <Plant p={[8.6, 0, -4.4]} />
