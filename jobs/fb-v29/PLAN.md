@@ -51,5 +51,15 @@ Production notes (5 Dec 2026, kit agent):
 - Kit folder + detail file cannot be written to ~/workspace until the
   quota is freed; staged under /tmp/tdn-fb29-kit/ instead.
 
-Stills QA: (to fill after run)
+Stills QA: round 1 run 47387748251 — defects found: S2/S3/S5 side
+figures cropped at horizontal frame edges (reporter x 5.8, defendants
+-6.4, juror -7.8), S2 judge too small/dark behind the bench. Hook
+board verified in-frame via visual grounding (y 13-23.5%); S4/S6/S7 +
+brand sign PASS in round 1. Fixed: figures pulled in from edges,
+judge h up + closer, S2 wall brightened, S1 steps shifted. Round 2 run
+47389770661 PASS — all 12 frames verified: hook board clean, S2 dock
+trio + judge + reporter fully in frame, S3 side figures complete,
+S4 jury + dock complete, S5 judge close-up + board clean, S6 candles +
+board clean, S7 boards + brand sign THE DAILY TOON NEWS fully visible,
+clear of the crane.
 Final render: (to fill after run)
