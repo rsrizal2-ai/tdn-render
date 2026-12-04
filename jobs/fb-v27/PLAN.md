@@ -60,4 +60,10 @@ desk + flat pencil + workers in frame (480/660), S4 walker at door +
 worker in frame (780/900), S5 wages board + bars (1050), S6 Fed
 building + officials in frame (1230), S7 question board + brand sign
 clear (1420).
-Final render: (pending — run ID to fill in)
+Final render: run 47389756346 SUCCESS (~70 min). MP4 verified:
+1080x1920, 30 fps, 1433 frames, 47.77 s, 12.1 MB, H.264 + AAC,
+-15.60 LUFS / -4.39 dBTP. Frame grabs from the MP4: hook 2.5 s
+("-6,000 JOBS / IN NOVEMBER" big + readable), mid 26.0 s
+("UNEMPLOYMENT: 4.0% / IT FELL. BUT WHY?" + walker to the door),
+closing 47.2 s ("CUT, HOLD, OR HIKE?" + brand sign, clear).
+Kit complete in ~/workspace/the-daily-toon-news/fb-27-video/.

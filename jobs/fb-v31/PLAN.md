@@ -58,5 +58,11 @@ bundle still builds. FbV27 files are harmless extra content on this
 branch; the FB #27 agent's own branch carries their kit. No force-push
 of any other branch was done. Future commits here use `git commit --only`
 to avoid sweeping staged files again.
-Stills QA round 2: (fill in)
-Final render: (fill in)
+Stills QA round 2 run 47388552008 SUCCESS — PASS: S3 board "60 DAYS, NOT
+YEARS" fully readable (frame 360); S4 sign "10 YEARS TO A FEW MONTHS"
+visible + gold bar mid-drop (frame 660); S4/S5 side workers now visible
+at the frame edges (frames 660/740). No further defects.
+Final render: run 47390228957 dispatched 17:44 UTC 4 Dec 2026; outcome
+pending — poll at most every 5-10 min, then download artifact
+`fb-v31-render`, verify 1080x1920 / 44.09 s / loudness / hook+mid+closing
+frames, place MP4 in ~/workspace/the-daily-toon-news/fb-31-video/.
