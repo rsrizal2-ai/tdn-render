@@ -203,7 +203,7 @@ const S3 = ({ t }: Ctx) => {
     <Lights warm="#ffe9c4" />
     <Floor kind="tile" a="#241114" b="#1b0d0f" unit={2.4} w={60} d={52} />
     <Box p={[0, 6.4, -12.5]} s={[30, 12.8, 0.4]} color="#2c1218" line={0} />
-    {sK > 0.02 ? <group position={[0, 15.3, -10.7]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[12.2, 1.5]} text={"A WARNING FOR THE\nWHOLE AI TRADE"} bg="#2a0f14" fg="#ff9a8a" size={68} frame="#e5233a" /></group> : null}
+    {sK > 0.02 ? <group position={[0, 15.3, -10.7]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[12.2, 1.5]} text={"A WARNING FOR THE\nWHOLE AI TRADE"} bg="#2a0f14" fg="#ff9a8a" size={92} frame="#e5233a" /></group> : null}
     {nK > 0.02 ? <group position={[-2.55, 11.4, -10.6]} scale={[nK, nK, 1]}><Tile p={[0, 0, 0]} w={4.6} label="NASDAQ" value="-1.4%" pct="AT OPEN" up={false} /></group> : null}
     {xK > 0.02 ? <group position={[2.55, 11.4, -10.6]} scale={[xK, xK, 1]}><Tile p={[0, 0, 0]} w={4.6} label="SPACEX" value="-40%" pct="FROM PEAK" up={false} /></group> : null}
     {pK > 0.02 ? <group position={[0, 7.2, -10.4]} scale={[pK, pK, 1]}><Sign p={[0, 0, 0]} s={[11.6, 0.9]} text="JUNE PEAK: $225" bg="#101828" fg="#ffd36a" size={72} frame="#c9a227" /></group> : null}
