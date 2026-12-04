@@ -48,3 +48,26 @@ worktree's branch (prod/premake-1205-fb27, fb27's uncommitted work) was
 never switched and Root.tsx was staged index-only (HEAD version +
 MarketWireV34 registration) without touching the working-tree file.
 Voice/SFX/SRT work done in /tmp/mw34 (tmpfs) and copied in.
+
+Stills QA round 1 — run 47388111641 (frames 15/320/620/950/1250/1620):
+hook clean; S2 boards clean; S3 warning sign text too small (single
+line, 32 chars at size 60).
+Fix: S3 sign two lines, size 68, then 92 (commits a485c45, 7a166cd).
+Stills QA round 2 — run 47389531434: S3 sign legible; all other frames
+unchanged and clean.
+Final render 1 — run 47390596717 (SUCCESS, ~40 min): 1080x1920, 30 fps,
+55.55 s, 14.9 MB, -15.59 LUFS / -4.49 dBTP. Frame grabs: hook f15
+"SPACEX -5.4%" clean; S3 sign legible; S4 "ANTHROPIC RECORD HIGH"
+clean; final frame f1664 NOT FINANCIAL ADVICE board big and NOT
+covered by the bull — mandatory check PASS. BUT defect: S3 tile pills
+overflow — "▼ AT OPEN" clips the ▼ and N, "▼ FROM PEAK" clips the ▼
+and K (Tile pill is fixed 300px; MW20's pills were shorter strings).
+Fix: tile pcts shortened to OPEN / PEAK (commit 5365c8c).
+Final render 2 — run 47398318956 (SUCCESS, ~55 min): 1080x1920, 30 fps,
+55.55 s, 14.9 MB, -15.59 LUFS / -4.49 dBTP. Frame grabs: hook f15
+clean; S3 tiles f1080 "▼ OPEN" / "▼ PEAK" fully inside the pills —
+overflow fixed; final frame f1664 NOT FINANCIAL ADVICE board big and
+NOT covered by the bull — mandatory check PASS. FINAL.
+Kit: ~/workspace/market-wire/thirty-fourth-reel/ (MP4 + script-en.txt +
+captions.en_US.srt + captions.id_ID.srt + upload-metadata.txt +
+story.md). Production only — the 23:00 session releases.
