@@ -1,0 +1,672 @@
+[
+ {
+  "word": "One",
+  "start": 0.0,
+  "end": 0.28
+ },
+ {
+  "word": "hundred",
+  "start": 0.28,
+  "end": 0.57
+ },
+ {
+  "word": "seventy-seven",
+  "start": 0.57,
+  "end": 1.28
+ },
+ {
+  "word": "votes",
+  "start": 1.28,
+  "end": 1.75
+ },
+ {
+  "word": "One",
+  "start": 1.75,
+  "end": 1.99
+ },
+ {
+  "word": "night",
+  "start": 1.99,
+  "end": 2.25
+ },
+ {
+  "word": "that",
+  "start": 2.25,
+  "end": 2.45
+ },
+ {
+  "word": "could",
+  "start": 2.45,
+  "end": 2.67
+ },
+ {
+  "word": "change",
+  "start": 2.67,
+  "end": 3.02
+ },
+ {
+  "word": "Indian",
+  "start": 3.02,
+  "end": 3.39
+ },
+ {
+  "word": "politics",
+  "start": 3.39,
+  "end": 3.9
+ },
+ {
+  "word": "forever",
+  "start": 3.9,
+  "end": 4.54
+ },
+ {
+  "word": "On",
+  "start": 4.54,
+  "end": 4.74
+ },
+ {
+  "word": "December",
+  "start": 4.74,
+  "end": 5.03
+ },
+ {
+  "word": "third",
+  "start": 5.03,
+  "end": 5.44
+ },
+ {
+  "word": "India's",
+  "start": 5.44,
+  "end": 5.95
+ },
+ {
+  "word": "upper",
+  "start": 5.95,
+  "end": 6.18
+ },
+ {
+  "word": "house",
+  "start": 6.18,
+  "end": 6.45
+ },
+ {
+  "word": "passed",
+  "start": 6.45,
+  "end": 6.74
+ },
+ {
+  "word": "the",
+  "start": 6.74,
+  "end": 6.8
+ },
+ {
+  "word": "bill",
+  "start": 6.8,
+  "end": 7.04
+ },
+ {
+  "word": "for",
+  "start": 7.04,
+  "end": 7.25
+ },
+ {
+  "word": "thirty-three",
+  "start": 7.25,
+  "end": 7.88
+ },
+ {
+  "word": "percent",
+  "start": 7.88,
+  "end": 8.22
+ },
+ {
+  "word": "reservation",
+  "start": 8.22,
+  "end": 8.76
+ },
+ {
+  "word": "for",
+  "start": 8.76,
+  "end": 8.89
+ },
+ {
+  "word": "women",
+  "start": 8.89,
+  "end": 9.3
+ },
+ {
+  "word": "in",
+  "start": 9.41,
+  "end": 9.55
+ },
+ {
+  "word": "Parliament",
+  "start": 9.55,
+  "end": 10.1
+ },
+ {
+  "word": "and",
+  "start": 10.1,
+  "end": 10.27
+ },
+ {
+  "word": "state",
+  "start": 10.27,
+  "end": 10.5
+ },
+ {
+  "word": "assemblies",
+  "start": 10.5,
+  "end": 11.04
+ },
+ {
+  "word": "One",
+  "start": 11.18,
+  "end": 11.37
+ },
+ {
+  "word": "hundred",
+  "start": 11.37,
+  "end": 11.61
+ },
+ {
+  "word": "seventy-seven",
+  "start": 11.61,
+  "end": 12.32
+ },
+ {
+  "word": "votes",
+  "start": 12.32,
+  "end": 12.65
+ },
+ {
+  "word": "in",
+  "start": 12.65,
+  "end": 12.8
+ },
+ {
+  "word": "favour",
+  "start": 12.8,
+  "end": 13.23
+ },
+ {
+  "word": "sixty-five",
+  "start": 13.34,
+  "end": 13.89
+ },
+ {
+  "word": "against",
+  "start": 13.89,
+  "end": 14.47
+ },
+ {
+  "word": "The",
+  "start": 14.47,
+  "end": 14.53
+ },
+ {
+  "word": "lower",
+  "start": 14.53,
+  "end": 14.81
+ },
+ {
+  "word": "house",
+  "start": 14.81,
+  "end": 15.09
+ },
+ {
+  "word": "had",
+  "start": 15.09,
+  "end": 15.35
+ },
+ {
+  "word": "already",
+  "start": 15.35,
+  "end": 15.72
+ },
+ {
+  "word": "cleared",
+  "start": 15.72,
+  "end": 16.02
+ },
+ {
+  "word": "it",
+  "start": 16.02,
+  "end": 16.19
+ },
+ {
+  "word": "three",
+  "start": 16.19,
+  "end": 16.38
+ },
+ {
+  "word": "hundred",
+  "start": 16.38,
+  "end": 16.6
+ },
+ {
+  "word": "sixty-three",
+  "start": 16.6,
+  "end": 17.21
+ },
+ {
+  "word": "to",
+  "start": 17.21,
+  "end": 17.41
+ },
+ {
+  "word": "one",
+  "start": 17.41,
+  "end": 17.62
+ },
+ {
+  "word": "hundred",
+  "start": 17.62,
+  "end": 17.84
+ },
+ {
+  "word": "sixty-six",
+  "start": 17.84,
+  "end": 18.55
+ },
+ {
+  "word": "The",
+  "start": 18.69,
+  "end": 18.78
+ },
+ {
+  "word": "quota",
+  "start": 18.78,
+  "end": 19.14
+ },
+ {
+  "word": "is",
+  "start": 19.14,
+  "end": 19.4
+ },
+ {
+  "word": "tied",
+  "start": 19.4,
+  "end": 19.76
+ },
+ {
+  "word": "to",
+  "start": 19.76,
+  "end": 19.93
+ },
+ {
+  "word": "a",
+  "start": 19.93,
+  "end": 19.99
+ },
+ {
+  "word": "fresh",
+  "start": 19.99,
+  "end": 20.49
+ },
+ {
+  "word": "delimitation",
+  "start": 20.49,
+  "end": 21.28
+ },
+ {
+  "word": "redrawing",
+  "start": 21.4,
+  "end": 21.91
+ },
+ {
+  "word": "constituency",
+  "start": 21.91,
+  "end": 22.55
+ },
+ {
+  "word": "boundaries",
+  "start": 22.55,
+  "end": 23.13
+ },
+ {
+  "word": "for",
+  "start": 23.13,
+  "end": 23.36
+ },
+ {
+  "word": "the",
+  "start": 23.36,
+  "end": 23.55
+ },
+ {
+  "word": "twenty",
+  "start": 23.55,
+  "end": 23.85
+ },
+ {
+  "word": "twenty-nine",
+  "start": 23.85,
+  "end": 24.36
+ },
+ {
+  "word": "general",
+  "start": 24.36,
+  "end": 24.69
+ },
+ {
+  "word": "election",
+  "start": 24.69,
+  "end": 25.15
+ },
+ {
+  "word": "The",
+  "start": 25.32,
+  "end": 25.39
+ },
+ {
+  "word": "plan",
+  "start": 25.39,
+  "end": 25.84
+ },
+ {
+  "word": "also",
+  "start": 25.84,
+  "end": 26.13
+ },
+ {
+  "word": "grows",
+  "start": 26.13,
+  "end": 26.59
+ },
+ {
+  "word": "Parliament",
+  "start": 26.59,
+  "end": 27.06
+ },
+ {
+  "word": "from",
+  "start": 27.06,
+  "end": 27.45
+ },
+ {
+  "word": "five",
+  "start": 27.45,
+  "end": 27.69
+ },
+ {
+  "word": "hundred",
+  "start": 27.69,
+  "end": 27.92
+ },
+ {
+  "word": "fifty",
+  "start": 27.92,
+  "end": 28.25
+ },
+ {
+  "word": "seats",
+  "start": 28.25,
+  "end": 28.61
+ },
+ {
+  "word": "to",
+  "start": 28.61,
+  "end": 28.87
+ },
+ {
+  "word": "eight",
+  "start": 29.02,
+  "end": 29.22
+ },
+ {
+  "word": "hundred",
+  "start": 29.22,
+  "end": 29.51
+ },
+ {
+  "word": "fifty",
+  "start": 29.51,
+  "end": 29.87
+ },
+ {
+  "word": "But",
+  "start": 30.0,
+  "end": 30.25
+ },
+ {
+  "word": "this",
+  "start": 30.25,
+  "end": 30.45
+ },
+ {
+  "word": "is",
+  "start": 30.45,
+  "end": 30.59
+ },
+ {
+  "word": "not",
+  "start": 30.59,
+  "end": 31.03
+ },
+ {
+  "word": "law",
+  "start": 31.03,
+  "end": 31.28
+ },
+ {
+  "word": "yet",
+  "start": 31.28,
+  "end": 31.65
+ },
+ {
+  "word": "At",
+  "start": 31.65,
+  "end": 31.88
+ },
+ {
+  "word": "least",
+  "start": 31.88,
+  "end": 32.09
+ },
+ {
+  "word": "half",
+  "start": 32.09,
+  "end": 32.45
+ },
+ {
+  "word": "of",
+  "start": 32.45,
+  "end": 32.55
+ },
+ {
+  "word": "India's",
+  "start": 32.55,
+  "end": 32.91
+ },
+ {
+  "word": "twenty-eight",
+  "start": 32.91,
+  "end": 33.48
+ },
+ {
+  "word": "states",
+  "start": 33.48,
+  "end": 33.84
+ },
+ {
+  "word": "must",
+  "start": 33.84,
+  "end": 34.26
+ },
+ {
+  "word": "ratify",
+  "start": 34.26,
+  "end": 34.72
+ },
+ {
+  "word": "it",
+  "start": 34.72,
+  "end": 34.82
+ },
+ {
+  "word": "first",
+  "start": 34.82,
+  "end": 35.27
+ },
+ {
+  "word": "and",
+  "start": 35.27,
+  "end": 35.63
+ },
+ {
+  "word": "then",
+  "start": 35.63,
+  "end": 35.78
+ },
+ {
+  "word": "the",
+  "start": 35.78,
+  "end": 35.85
+ },
+ {
+  "word": "President",
+  "start": 35.85,
+  "end": 36.35
+ },
+ {
+  "word": "must",
+  "start": 36.35,
+  "end": 36.73
+ },
+ {
+  "word": "sign",
+  "start": 36.73,
+  "end": 37.15
+ },
+ {
+  "word": "The",
+  "start": 37.31,
+  "end": 37.41
+ },
+ {
+  "word": "opposition",
+  "start": 37.41,
+  "end": 37.96
+ },
+ {
+  "word": "calls",
+  "start": 37.96,
+  "end": 38.26
+ },
+ {
+  "word": "the",
+  "start": 38.26,
+  "end": 38.41
+ },
+ {
+  "word": "redraw",
+  "start": 38.41,
+  "end": 38.89
+ },
+ {
+  "word": "gerrymandering",
+  "start": 38.89,
+  "end": 39.85
+ },
+ {
+  "word": "The",
+  "start": 39.85,
+  "end": 40.05
+ },
+ {
+  "word": "government",
+  "start": 40.05,
+  "end": 40.5
+ },
+ {
+  "word": "denies",
+  "start": 40.5,
+  "end": 40.98
+ },
+ {
+  "word": "it",
+  "start": 40.98,
+  "end": 41.26
+ },
+ {
+  "word": "One",
+  "start": 41.26,
+  "end": 41.55
+ },
+ {
+  "word": "vote",
+  "start": 41.55,
+  "end": 41.98
+ },
+ {
+  "word": "One-third",
+  "start": 41.98,
+  "end": 42.69
+ },
+ {
+  "word": "of",
+  "start": 42.69,
+  "end": 42.78
+ },
+ {
+  "word": "the",
+  "start": 42.78,
+  "end": 42.85
+ },
+ {
+  "word": "seats",
+  "start": 42.85,
+  "end": 43.26
+ },
+ {
+  "word": "A",
+  "start": 43.37,
+  "end": 43.46
+ },
+ {
+  "word": "new",
+  "start": 43.46,
+  "end": 43.81
+ },
+ {
+  "word": "map",
+  "start": 43.81,
+  "end": 44.11
+ },
+ {
+  "word": "for",
+  "start": 44.11,
+  "end": 44.33
+ },
+ {
+  "word": "Indian",
+  "start": 44.33,
+  "end": 44.77
+ },
+ {
+  "word": "democracy",
+  "start": 44.77,
+  "end": 45.48
+ },
+ {
+  "word": "The",
+  "start": 45.48,
+  "end": 45.58
+ },
+ {
+  "word": "Daily",
+  "start": 45.58,
+  "end": 46.08
+ },
+ {
+  "word": "Toon",
+  "start": 46.08,
+  "end": 46.43
+ },
+ {
+  "word": "News",
+  "start": 46.43,
+  "end": 46.97
+ }
+]
