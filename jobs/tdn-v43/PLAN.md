@@ -116,4 +116,17 @@ f240 "STRANGEST DETAIL COMING" fully readable, fits, clear of the board
 and the balls; f630 + f1095 stamps fit; f15 hook + f2205 closing clean.
 All defects from rounds 1–4 fixed.
 
-Final render (round 3): run (pending)
+Final render (round 3): run 47425157044 — FAILED after ~60 min: SwiftShader
+timeout flake, "Timeout (30000ms) exceeded rendering the component at
+frame 1136" (S3→S4 flash boundary); the runner was abnormally slow
+(~0.5 fps, 2h44m remaining at frame 1136). Same failure class as
+FbV21/TDN #38 first attempts — retried with no code change.
+Final render (round 3 retry): run 47435049892 — SUCCESS (~60 min).
+MP4 VERIFIED from the file itself: 1080x1920, h264, 30 fps, 74.05 s,
+21,894,186 bytes (20.88 MiB), -15.6 LUFS, LRA 2.0 LU, TP -4.4 dBTP.
+Frame grabs: 0.5s hook clean; 8.0s "STRANGEST DETAIL COMING" fully
+readable + fits; 21.0s "5 WORKERS KILLED" fits, map clean; 36.5s
+"ROSATOM RUNS IT" fits; 73.5s closing brand board clean, both persons
+fully in frame at every grab. All round-1/2 defects fixed. MP4 copied
+to the kit folder; story.md + upload-metadata.txt filled with real specs.
+KIT COMPLETE — production only, nothing released.
