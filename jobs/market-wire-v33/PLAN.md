@@ -38,6 +38,22 @@ room; the main tdn-render repo's uncommitted FB #26 changes were left
 untouched (this kit lives in its own worktree/branch).
 
 Stills QA:
-- Round 1 — run TBD
+- Round 1 — run 47386635843: hook "50 BASIS POINTS" clean, no overlay;
+  "SECOND HIKE IN A ROW", "OCTOBER CPI 6.1%", mid-payoff "GROWTH FORECAST
+  7.5% / UP FROM 7.1%", "SENSEX +430", "NIFTY +50", NFA board big and NOT
+  covered by the bull — all clean. ONE defect: S2 rate dial overlapped the
+  "MOST EXPECTED HALF THAT" sign, and the long signs rendered small (Sign
+  does not auto-fit; size 56 on a 12.2-wide sign fills ~36% of the bar).
+  Fixed: dial lowered to y=4.6 + shrunk (rt 1.7→1.45), sign raised to
+  y=8.0, sign type enlarged (DOUBLE 56→88, STOCKS RALLIED 88→110, MOST
+  EXPECTED 68→92, SO WHY 60→88, SNAPPED 56→88). S4 green up-arrow reads
+  abstract (T-shaped, pillar-like) but covers nothing — left as is, same
+  call as MW28's red arrow.
+- Round 2 — run 47388601210 (frames 100/165/330/750/1410): all five fixed
+  frames clean — dial clear of the sign, all signs legible. PASS.
 
-Final render: run TBD
+Final render: run 47390054907 — success (~72 min). MP4 downloaded + verified
+5 Dec 2026: 1080x1920, 30 fps, 53.25 s, 17.10 MB, −15.5 LUFS (ebur128);
+hook/mid-payoff "GROWTH FORECAST 7.5%"/SENSEX +430 (38.0 s)/NIFTY +50
+(44.0 s)/closing NFA frame grabs PASS (NFA board NOT covered by the bull).
+Kit story.md updated + upload-metadata.txt written.
