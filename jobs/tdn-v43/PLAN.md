@@ -111,4 +111,9 @@ red text. New fix: move the S1 stamp forward to z -8.5 (in front of the
 glow at z -9.0), so the text draws over the glow. Balls (z -7.5/-7.0,
 tops <= 6.1) stay clear of the text (bottom edge ~6.8 at centre).
 
-Stills QA round 5 — run (pending)
+Stills QA round 5 — run 47423712336 (frames 15/240/630/1095/2205): PASS.
+f240 "STRANGEST DETAIL COMING" fully readable, fits, clear of the board
+and the balls; f630 + f1095 stamps fit; f15 hook + f2205 closing clean.
+All defects from rounds 1–4 fixed.
+
+Final render (round 3): run (pending)
