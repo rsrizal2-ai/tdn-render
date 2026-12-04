@@ -1,0 +1,33 @@
+{
+ "composition": "MarketWireV32",
+ "durationInFrames": 1715,
+ "fps": 30,
+ "height": 1280,
+ "job": "market-wire-v32",
+ "output": "market-wire-32-fed-hike-100-percent.mp4",
+ "render": {
+  "concurrency": 3,
+  "gl": "swangle",
+  "scale": 1.5
+ },
+ "stills": {
+  "frames": [
+   15,
+   225,
+   400,
+   445,
+   590,
+   705,
+   825,
+   1005,
+   1085,
+   1330,
+   1420,
+   1680,
+   1705
+  ],
+  "scale": 0.4
+ },
+ "video": "The Market Wire #32 \u2014 Fed Hike 100% Priced, Dollar at a 21-Month High (4 Dec 2026)",
+ "width": 720
+}
