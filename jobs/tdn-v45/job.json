@@ -1,0 +1,26 @@
+{
+ "composition": "TdnV45",
+ "durationInFrames": 1940,
+ "fps": 30,
+ "height": 1280,
+ "job": "tdn-v45",
+ "output": "tdn-45-yoon-sentence-cut-23-years.mp4",
+ "render": {
+  "concurrency": 3,
+  "gl": "swangle",
+  "scale": 1.5
+ },
+ "stills": {
+  "frames": [
+   15,
+   450,
+   700,
+   1050,
+   1500,
+   1925
+  ],
+  "scale": 0.4
+ },
+ "video": "TDN #45 \u2014 South Korea Cuts Ex-President Yoon's Drone Case Sentence: 30 Years to 23 (5 Dec 2026)",
+ "width": 720
+}
