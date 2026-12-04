@@ -41,5 +41,22 @@ commits ONLY jobs/fb-v31 + engine/src/videos/FbV31.tsx + Root.tsx (HEAD
 version + FbV31 registration); the working-tree Root.tsx is restored
 untouched afterwards. Branch: prod/premake-1205-fb31.
 
-Stills QA: (fill in)
+Stills QA round 1 run 47386174537 SUCCESS — defects found: S4 and S5 side
+workers at x=+-7.6 stood outside the camera frustum (invisible in frames
+510/620/740); S3 board caught at age 0.01 s in frame 340 (invisible);
+no still captured the S4 sign + dropping bar. Fixed in edd6ac6: S4 workers
+to +-5.6, S5 workers to +-6.6; stills frames 340->360, added 660 (22.0 s,
+S4 sign + mid-drop). All other frames pass: hook board readable (frame 15),
+signing board (150/200), LAWSUITS: 150 DAYS sign readable (440, small),
+$2 TRILLION UNLOCKED board (510/620), 62-33 board + podiums (740),
+249-176 sign (850), KEYSTONE XL board + pipeline (980), APPROVED board
+(1120), brand sign clear and unbisected (1300).
+NOTE (branch hygiene): commit edd6ac6 also swept in the FB #27 agent's
+already-staged files (FbV27.tsx + jobs/fb-v27/*) because we share one
+checkout; the committed Root.tsx registers BOTH FbV27 and FbV31, so the
+bundle still builds. FbV27 files are harmless extra content on this
+branch; the FB #27 agent's own branch carries their kit. No force-push
+of any other branch was done. Future commits here use `git commit --only`
+to avoid sweeping staged files again.
+Stills QA round 2: (fill in)
 Final render: (fill in)

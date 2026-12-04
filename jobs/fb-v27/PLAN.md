@@ -53,6 +53,11 @@ vertical line; (5) S7 still frame 1400 is before the brand pop
 9.3–10.6), boards pop earlier (6.2 / 9.3); S3 stamp rebuilt as a Board
 (2 lines), desk/workers moved closer (desk z -4.6, workers ±4.8),
 pencil laid flat, camera closer; all edge workers moved to ±4.8–6.0;
-S7 still frame 1400 -> 1420; S2 still frame 200 -> 240. Round 2 run:
-(pending).
+S7 still frame 1400 -> 1420; S2 still frame 200 -> 240. Round 2 run
+47388674688 SUCCESS — all 11 frames pass: hook board readable
+(15/75), green bar + board + workers in frame (240/320), S3 boards +
+desk + flat pencil + workers in frame (480/660), S4 walker at door +
+worker in frame (780/900), S5 wages board + bars (1050), S6 Fed
+building + officials in frame (1230), S7 question board + brand sign
+clear (1420).
 Final render: (pending — run ID to fill in)
