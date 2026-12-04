@@ -97,12 +97,12 @@ const S1 = ({ t, f }: Ctx) => {
     <Building p={[8.8, 0, -11.5]} s={[3.4, 9.0, 3]} color="#1d1d30" seed={7} />
     <Building p={[-4.6, 0, -12]} s={[3.0, 5.5, 3]} color="#282840" seed={5} />
     <Building p={[4.8, 0, -12]} s={[3.0, 6.2, 3]} color="#202038" seed={9} />
-    <Box p={[-3.4, 0.35, -5.0]} s={[7.0, 0.7, 2.2]} color="#4a3a4a" line={2} />
-    <Box p={[-3.4, 1.05, -5.0]} s={[5.6, 0.7, 2.0]} color="#5a4a5a" line={2} />
+    <Box p={[-2.6, 0.35, -5.0]} s={[7.0, 0.7, 2.2]} color="#4a3a4a" line={2} />
+    <Box p={[-2.6, 1.05, -5.0]} s={[5.6, 0.7, 2.0]} color="#5a4a5a" line={2} />
     <Scales p={[4.6, 0, -5.2]} s={1.35} />
     <Glow p={[4.6, 2.6, -5.2]} r={2.2} color="#ffd36a" o={0.3} />
-    <Person p={[-7.4, 0, -4.2]} h={3.7} look={reporter} f={f} pose={{ mood: "worry", arms: "hold", lookX: 0.5 }} />
-    <Person p={[0.9, 0, -4.2]} h={3.7} look={family} f={f} pose={{ mood: "deadpan", arms: "down", lookX: 0.5, hunch: 0.3 }} />
+    <Person p={[-6.8, 0, -4.2]} h={3.7} look={reporter} f={f} pose={{ mood: "worry", arms: "hold", lookX: 0.5 }} />
+    <Person p={[1.6, 0, -4.2]} h={3.7} look={family} f={f} pose={{ mood: "deadpan", arms: "down", lookX: 0.5, hunch: 0.3 }} />
     {bK > 0.02 ? <group position={[0, 12.6, -10.2]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#2a0f14" frame="#e5233a" lines={[{ t: "THREE LIFE SENTENCES", s: 80, c: "#ff9a8a" }, { t: "JUSTICE FOR ABBY CHOI", s: 62, c: "#f5f7fa" }]} /></group> : null}
     {sK > 0.02 ? <group position={[0, 8.6, -9.6]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[7.6, 0.95]} text="HONG KONG" bg="#101828" fg="#ffd36a" size={96} frame="#c9a227" /></group> : null}
   </>);
@@ -121,17 +121,17 @@ const S2 = ({ t, f }: Ctx) => {
     <Cam t={t} keys={K2} impacts={[[3.2, 0.08], [8.2, 0.09]]} />
     <Lights warm="#ffe9c4" />
     <Floor kind="tile" a="#1a1428" b="#140f20" unit={2.6} w={58} d={48} />
-    <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#1c1830" line={0} />
+    <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#232040" line={0} />
     {/* the courtroom: the judge on the bench, three men in the dock */}
-    <Box p={[0, 1.0, -7.0]} s={[9.2, 0.35, 2.2]} color="#3a2a3a" line={2} />
-    <Box p={[0, 0.4, -7.0]} s={[9.2, 0.8, 2.2]} color="#2a2a34" line={2} />
-    <Person p={[0, 0, -8.2]} h={3.9} look={judge} f={f} pose={{ mood: "deadpan", arms: "down", lookX: 0 }} />
+    <Box p={[0, 1.0, -6.7]} s={[9.2, 0.35, 2.2]} color="#3a2a3a" line={2} />
+    <Box p={[0, 0.4, -6.7]} s={[9.2, 0.8, 2.2]} color="#2a2a34" line={2} />
+    <Person p={[0, 0, -7.6]} h={4.2} look={judge} f={f} pose={{ mood: "deadpan", arms: "down", lookX: 0 }} />
     <Box p={[-4.6, 0.9, -4.6]} s={[5.4, 0.3, 1.4]} color="#4a3421" line={2} />
     <Box p={[-4.6, 0.35, -4.6]} s={[5.4, 0.7, 1.4]} color="#38260f" line={2} />
-    <Person p={[-6.4, 0, -4.6]} h={3.5} look={defendant2} f={f} pose={{ mood: "deadpan", arms: "down", lookX: 0.4 }} />
-    <Person p={[-4.6, 0, -4.6]} h={3.5} look={defendant1} f={f} pose={{ mood: "worry", arms: "down", lookX: 0.2, nerv: 0.35 }} />
-    <Person p={[-2.8, 0, -4.6]} h={3.5} look={defendant3} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.3 }} />
-    <Person p={[5.8, 0, -4.2]} h={3.7} look={reporter} f={f} pose={{ mood: "worry", arms: "hold", lookX: -0.5 }} />
+    <Person p={[-5.8, 0, -4.6]} h={3.5} look={defendant2} f={f} pose={{ mood: "deadpan", arms: "down", lookX: 0.4 }} />
+    <Person p={[-4.4, 0, -4.6]} h={3.5} look={defendant1} f={f} pose={{ mood: "worry", arms: "down", lookX: 0.2, nerv: 0.35 }} />
+    <Person p={[-3.0, 0, -4.6]} h={3.5} look={defendant3} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.3 }} />
+    <Person p={[5.0, 0, -4.2]} h={3.7} look={reporter} f={f} pose={{ mood: "worry", arms: "hold", lookX: -0.5 }} />
     <Scales p={[7.6, 0, -6.4]} s={0.9} />
     {sK > 0.02 && t < 4.88 ? <group position={[0, 13.4, -10.4]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[9.6, 0.95]} text="DECEMBER 4" bg="#2a0f14" fg="#ff9a8a" size={96} frame="#e5233a" /></group> : null}
     {bK > 0.02 && t < 8.1 ? <group position={[0, 10.6, -10]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#101828" frame="#c9a227" lines={[{ t: "HONG KONG", s: 84, c: "#ffd36a" }, { t: "HIGH COURT", s: 84, c: "#f5f7fa" }]} /></group> : null}
@@ -163,8 +163,8 @@ const S3 = ({ t, f }: Ctx) => {
     <Box p={[-6.4, 1.2, -4.4]} s={[0.9, 1.4, 0.9]} color="#1d1d30" line={2} />
     <Box p={[6.4, 1.2, -4.4]} s={[0.9, 1.4, 0.9]} color="#1d1d30" line={2} />
     <Person p={[0, 0.25, -5.2]} h={3.9} look={model} f={f} pose={{ mood: "smile", arms: "down", lookX: 0 }} />
-    <Person p={[-5.8, 0, -4.2]} h={3.7} look={reporter} f={f} pose={{ mood: "deadpan", arms: "hold", lookX: 0.5 }} />
-    <Person p={[5.8, 0, -4.2]} h={3.7} look={family} f={f} pose={{ mood: "deadpan", arms: "hold", lookX: -0.5 }} />
+    <Person p={[-5.0, 0, -4.2]} h={3.7} look={reporter} f={f} pose={{ mood: "deadpan", arms: "hold", lookX: 0.5 }} />
+    <Person p={[5.0, 0, -4.2]} h={3.7} look={family} f={f} pose={{ mood: "deadpan", arms: "hold", lookX: -0.5 }} />
     {candleK > 0.02 ? <group>
       <Cyl p={[3.4, 0.35, -3.4]} rt={0.22} rb={0.22} h={0.7} color="#f5f7fa" line={1} />
       <Glow p={[3.4, 0.95, -3.4]} r={0.9} color="#ffd36a" o={0.55} />
@@ -191,17 +191,17 @@ const S4 = ({ t, f }: Ctx) => {
     <Floor kind="tile" a="#14202e" b="#0f1824" unit={2.6} w={58} d={48} />
     <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#182636" line={0} />
     {/* the long trial: the jury box on one side, the dock on the other */}
-    <Box p={[-6.2, 0.9, -5.6]} s={[5.6, 0.3, 1.6]} color="#4a3421" line={2} />
-    <Box p={[-6.2, 0.35, -5.6]} s={[5.6, 0.7, 1.6]} color="#38260f" line={2} />
-    <Person p={[-7.8, 0, -6.2]} h={3.0} look={jurorA} f={f} pose={{ mood: "deadpan", arms: "down", lookX: 0.4 }} />
-    <Person p={[-6.2, 0, -6.2]} h={3.0} look={jurorB} f={f} pose={{ mood: "deadpan", arms: "down", lookX: 0.3 }} />
-    <Person p={[-4.6, 0, -6.2]} h={3.0} look={jurorA} f={f} pose={{ mood: "deadpan", arms: "down", lookX: 0.2 }} />
-    <Person p={[-3.0, 0, -6.2]} h={3.0} look={jurorB} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.2 }} />
+    <Box p={[-5.0, 0.9, -5.6]} s={[5.6, 0.3, 1.6]} color="#4a3421" line={2} />
+    <Box p={[-5.0, 0.35, -5.6]} s={[5.6, 0.7, 1.6]} color="#38260f" line={2} />
+    <Person p={[-7.0, 0, -6.2]} h={3.0} look={jurorA} f={f} pose={{ mood: "deadpan", arms: "down", lookX: 0.4 }} />
+    <Person p={[-5.6, 0, -6.2]} h={3.0} look={jurorB} f={f} pose={{ mood: "deadpan", arms: "down", lookX: 0.3 }} />
+    <Person p={[-4.2, 0, -6.2]} h={3.0} look={jurorA} f={f} pose={{ mood: "deadpan", arms: "down", lookX: 0.2 }} />
+    <Person p={[-2.8, 0, -6.2]} h={3.0} look={jurorB} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.2 }} />
     <Box p={[4.6, 0.9, -4.6]} s={[5.4, 0.3, 1.4]} color="#4a3421" line={2} />
     <Box p={[4.6, 0.35, -4.6]} s={[5.4, 0.7, 1.4]} color="#38260f" line={2} />
-    <Person p={[2.8, 0, -4.6]} h={3.5} look={defendant2} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.3 }} />
-    <Person p={[4.6, 0, -4.6]} h={3.5} look={defendant1} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.2, nerv: 0.35 }} />
-    <Person p={[6.4, 0, -4.6]} h={3.5} look={defendant3} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.4 }} />
+    <Person p={[2.6, 0, -4.6]} h={3.5} look={defendant2} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.3 }} />
+    <Person p={[4.4, 0, -4.6]} h={3.5} look={defendant1} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.2, nerv: 0.35 }} />
+    <Person p={[6.0, 0, -4.6]} h={3.5} look={defendant3} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.4 }} />
     <Person p={[0, 0, -4.2]} h={3.7} look={reporter} f={f} pose={{ mood: "worry", arms: "hold", lookX: 0 }} />
     {bK > 0.02 && t < 17.9 ? <group position={[0, 13.2, -10.2]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#2a0f14" frame="#e5233a" lines={[{ t: "51+ DAYS", s: 84, c: "#ff9a8a" }, { t: "THE TRIAL", s: 72, c: "#f5f7fa" }]} /></group> : null}
     {sK > 0.02 && t < 19.9 ? <group position={[0, 9.9, -10]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[12.2, 0.95]} text="8-PERSON JURY" bg="#101828" fg="#8ae8ff" size={76} frame="#38b6d9" /></group> : null}
@@ -225,13 +225,13 @@ const S5 = ({ t, f }: Ctx) => {
     <Floor kind="tile" a="#241708" b="#1a1005" unit={2.6} w={58} d={48} />
     <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#4a3421" line={0} />
     {/* the judge, close: bench, gavel, the sentence in his own words */}
-    <Box p={[0, 1.0, -6.4]} s={[10.5, 0.35, 2.4]} color="#3a2a3a" line={2} />
-    <Box p={[0, 0.4, -6.4]} s={[10.5, 0.8, 2.4]} color="#2a2a34" line={2} />
-    <Cyl p={[-3.4, 1.35, -6.2]} rt={0.28} rb={0.28} h={0.5} color="#8a6d2a" line={1} />
-    <Box p={[-2.6, 1.3, -6.2]} s={[1.1, 0.14, 0.14]} color="#8a6d2a" line={1} rot={[0, 0, 0.5]} />
-    <Person p={[0, 0, -7.8]} h={4.3} look={judge} f={f} pose={{ mood: "angry", arms: "point", armK: 0.7, armR: [0.9, 0.3], lookX: 0 }} />
-    <Person p={[-5.6, 0, -4.2]} h={3.7} look={reporter} f={f} pose={{ mood: "shock", arms: "head", lookX: 0.5, nerv: 0.4 }} />
-    <Person p={[5.6, 0, -4.2]} h={3.7} look={family} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.5, hunch: 0.35 }} />
+    <Box p={[0, 1.0, -6.2]} s={[10.5, 0.35, 2.4]} color="#3a2a3a" line={2} />
+    <Box p={[0, 0.4, -6.2]} s={[10.5, 0.8, 2.4]} color="#2a2a34" line={2} />
+    <Cyl p={[-3.4, 1.35, -6.0]} rt={0.28} rb={0.28} h={0.5} color="#8a6d2a" line={1} />
+    <Box p={[-2.6, 1.3, -6.0]} s={[1.1, 0.14, 0.14]} color="#8a6d2a" line={1} rot={[0, 0, 0.5]} />
+    <Person p={[0, 0, -7.6]} h={4.6} look={judge} f={f} pose={{ mood: "angry", arms: "point", armK: 0.7, armR: [0.9, 0.3], lookX: 0 }} />
+    <Person p={[-4.9, 0, -4.2]} h={3.7} look={reporter} f={f} pose={{ mood: "shock", arms: "head", lookX: 0.5, nerv: 0.4 }} />
+    <Person p={[4.9, 0, -4.2]} h={3.7} look={family} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.5, hunch: 0.35 }} />
     {bK > 0.02 && t < 28.6 ? <group position={[0, 13.0, -10.2]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#2a0f14" frame="#e5233a" lines={[{ t: "NOT JUST MURDER", s: 76, c: "#ff9a8a" }, { t: "IT IS SLAUGHTER", s: 76, c: "#f5f7fa" }]} /></group> : null}
     {sK > 0.02 && t < 30.5 ? <group position={[0, 9.6, -9.8]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[11.4, 0.95]} text="KWONG KAU" bg="#101828" fg="#ffd36a" size={84} frame="#c9a227" /></group> : null}
     {s2K > 0.02 ? <group position={[0, 6.8, -9.4]} scale={[s2K, s2K, 1]}><Sign p={[0, 0, 0]} s={[12.2, 0.95]} text="DRIVING FORCE" bg="#2a0f14" fg="#ff9a8a" size={76} frame="#e5233a" /></group> : null}
