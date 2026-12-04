@@ -48,6 +48,26 @@ usual sparse worktree under ~/workspace could not be created —
 /home/hatch writes fail with "Disk quota exceeded").
 
 Stills QA:
-- Round 1 — run TBD
+- Round 1 — run 47386033424: hook "DOWN 5% / IN ONE DAY" clean, no
+  overlay; KOSPI board clean; Samsung tile clean; payoff board
+  "NEARLY 20% BELOW / ITS OWN TARGET" clean; NFA board big and NOT
+  covered by the bull. Three defects: (1) ChartScreen big "-5.01%"
+  struck through by the descending line (f345/f480); (2) the
+  "PROGRAM TRADING HALTED 5 MINUTES" sign at y 7.5 covered the
+  chart's big text (f480); (3) message signs (s=[12.2,0.9]) rendered
+  as thin strips with small text — worst the Shanghai sign (size 46,
+  light blue on navy, f1230) and the WSJ sign (f640).
+- Fix commit 4bfaf6d: chart big text dropped; halted sign moved to
+  y 12.2 (the vacated tile slot — tiles hide at 14.7 when it pops);
+  all 9 message signs widened to s=[12.2,1.3] with ~1.5x text
+  (brand sign untouched).
+- Round 2 — run 47388292212 (frames 345/480/640/1230/1450): chart
+  line clean, halted sign on top and legible, WSJ + Shanghai +
+  wobble signs all readable. PASS — stills QA complete (2 rounds).
 
-Final render: run TBD
+Final render: run 47389336344 — success. MP4 downloaded + verified
+5 Dec 2026: 1080x1920, 30 fps, 51.97 s, 16.6 MB, −15.6 LUFS
+(ebur128), TP −4.56 dBTP. Frame grabs from the final MP4: hook f15
+"DOWN 5% / IN ONE DAY" clean with no chip; mid payoff f780 "NEARLY
+20% BELOW / ITS OWN TARGET" clean; final frame f1558 NFA board big
+and NOT covered by the bull — mandatory check PASS.
