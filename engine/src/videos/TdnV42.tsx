@@ -129,8 +129,8 @@ const S2 = ({ t, f }: Ctx) => {
       <Glow p={[0, 4.9, -6.0]} r={1.6} color="#ff7a2a" o={0.35 * smokeK} />
     </>) : null}
     {/* a student holds the Morning Star flag on a pole */}
-    <Cyl p={[-6.3, 3.4, -3.0]} rt={0.06} h={4.4} color="#8a8f9c" line={0} />
-    <CanvasPlane p={[-5.55, 5.2, -2.9]} s={[1.5, 1.0]} px={[240, 160]} draw={(c, W, H) => {
+    <Cyl p={[-5.8, 3.4, -3.0]} rt={0.06} h={4.4} color="#8a8f9c" line={0} />
+    <CanvasPlane p={[-5.05, 5.2, -2.9]} s={[1.5, 1.0]} px={[240, 160]} draw={(c, W, H) => {
       c.fillStyle = "#1d4ed8"; c.fillRect(0, 0, W, H);
       c.fillStyle = "#e5233a"; c.fillRect(0, H - 44, W, 22); c.fillStyle = "#f5f7fa"; c.fillRect(0, H - 22, W, 22);
       c.fillStyle = "#f5f7fa"; c.beginPath();
@@ -221,13 +221,13 @@ const S4 = ({ t, f }: Ctx) => {
     {/* dead vs injured bars, growing with the count */}
     <CanvasPlane p={[0, 2.4, -8.4]} s={[10.5, 2.6]} px={[900, 223]} frame="#c9a227" draw={(c, W, H) => {
       c.fillStyle = "#0d1524"; c.fillRect(0, 0, W, H);
-      const x0 = 200, x1 = W - 40;
+      const x0 = 200, x1 = W - 120;
       c.fillStyle = "#e5233a"; c.fillRect(x0, 30, (x1 - x0) * (62 / 69) * prog, 60);
       c.fillStyle = "#ffb020"; c.fillRect(x0, 125, (x1 - x0) * prog, 60);
       c.fillStyle = "#f5f7fa"; c.textAlign = "left"; c.textBaseline = "middle"; c.font = "900 52px Inter, Arial";
       c.fillText("DEAD", 30, 60); c.fillText("HURT", 30, 155);
       c.textAlign = "right"; c.font = "900 56px Inter, Arial";
-      if (prog > 0.05) { c.fillStyle = "#ff8a8a"; c.fillText("62", x1, 60); c.fillStyle = "#ffd36a"; c.fillText("69", x1, 155); }
+      if (prog > 0.05) { c.fillStyle = "#f5f7fa"; c.fillText("62", W - 40, 60); c.fillText("69", W - 40, 155); }
     }} />
     <Person p={[-4.6, 0, -2.6]} h={3.85} look={reporter} f={f} pose={{ mood: "worry", arms: "point", armK: 0.85, armR: [0.9, 0.4], lookX: 0.5 }} />
     <Person p={[4.6, 0, -2.6]} h={3.8} look={police} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.5 }} />
@@ -249,10 +249,11 @@ const S5 = ({ t, f }: Ctx) => {
   return (<>
     <Cam t={t} keys={K5} impacts={[[46.6, 0.08]]} />
     <Lights warm="#bcd2ff" />
-    <Floor kind="tile" a="#12201a" b="#0e1a15" unit={2.6} w={60} d={52} />
-    <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#16281e" line={0} />
+    <Floor kind="tile" a="#1a2e22" b="#14231a" unit={2.6} w={60} d={52} />
+    <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#223626" line={0} />
     {/* the shelter: a police post with its doors open */}
-    <Box p={[0, 2.6, -6.4]} s={[8.0, 5.2, 0.6]} color="#2e3a2c" line={2} />
+    <Box p={[0, 2.6, -6.4]} s={[8.0, 5.2, 0.6]} color="#4a5a44" line={2} />
+    <Box p={[0, 5.5, -6.4]} s={[8.6, 0.5, 0.8]} color="#6a7a5a" line={2} />
     <Door p={[0, 0, -6.0]} color="#4a6a4a" label="SHELTER" w={2.4} h={3.6} open={0.6} />
     <CanvasPlane p={[0, 5.9, -6.0]} s={[4.4, 1.0]} px={[512, 117]} draw={(c, W, H) => {
       c.fillStyle = "#101828"; c.fillRect(0, 0, W, H);
@@ -286,7 +287,7 @@ const S6 = ({ t, f }: Ctx) => {
     <Lights warm="#c9d9ff" />
     <Floor kind="tile" a="#16233a" b="#121c30" unit={2.6} w={60} d={52} />
     <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#1d2c49" line={0} />
-    <Desk p={[0, 0, -2.0]} w={5.2} />
+    <Desk p={[0, 0, -2.0]} w={4.4} top="#7a8698" leg="#4a5468" />
     <Person p={[0, 0, -3.4]} h={3.9} look={president} f={f} pose={{ mood: "deadpan", arms: "down", lookX: 0 }} />
     <Person p={[-4.6, 0, -2.4]} h={3.85} look={reporter} f={f} pose={{ mood: "worry", arms: "down", lookX: 0.5 }} />
     <Person p={[4.6, 0, -2.4]} h={3.8} look={analyst} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.5 }} />
