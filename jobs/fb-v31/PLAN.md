@@ -62,7 +62,10 @@ Stills QA round 2 run 47388552008 SUCCESS — PASS: S3 board "60 DAYS, NOT
 YEARS" fully readable (frame 360); S4 sign "10 YEARS TO A FEW MONTHS"
 visible + gold bar mid-drop (frame 660); S4/S5 side workers now visible
 at the frame edges (frames 660/740). No further defects.
-Final render: run 47390228957 dispatched 17:44 UTC 4 Dec 2026; outcome
-pending — poll at most every 5-10 min, then download artifact
-`fb-v31-render`, verify 1080x1920 / 44.09 s / loudness / hook+mid+closing
-frames, place MP4 in ~/workspace/the-daily-toon-news/fb-31-video/.
+Final render: run 47390228957 SUCCESS (~70 min, completed ~18:54 UTC
+4 Dec 2026). Artifact `fb-v31-render` downloaded; MP4 verified:
+1080x1920, 30 fps, H.264 + AAC, 44.17 s, 15,270,873 bytes,
+-15.66 LUFS / -4.37 dBTP. Frame grabs from the MP4: hook 0.5 s, mid
+22.0 s, closing 43.5 s — all pass. MP4 placed in
+~/workspace/the-daily-toon-news/fb-31-video/. Kit COMPLETE, ready for
+the FB 20:00 session. Nothing released.
