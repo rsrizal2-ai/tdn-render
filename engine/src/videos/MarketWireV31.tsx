@@ -163,8 +163,8 @@ const S1 = ({ t }: Ctx) => {
     <CoinStack p={[5.4, 0, -6.5]} n={2} />
     {bK > 0.02 && t < 2.2 ? <group position={[0, 12.4, -10.6]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#2a0f14" frame="#e5233a" lines={[{ t: "DOWN 5%", s: 110, c: "#ffd36a" }, { t: "IN ONE DAY", s: 72, c: "#f5f7fa" }]} /></group> : null}
     {kK > 0.02 && t < 5.2 ? <group position={[0, 12.4, -10.6]} scale={[kK, kK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#101828" frame="#c9a227" lines={[{ t: "KOSPI WIPED OUT", s: 76, c: "#ff9a8a" }, { t: "SIX-DAY WINNING STREAK", s: 48, c: "#f5f7fa" }]} /></group> : null}
-    {aK > 0.02 && t < 6.8 ? <group position={[0, 7.5, -10.5]} scale={[aK, aK, 1]}><Sign p={[0, 0, 0]} s={[12.2, 0.9]} text="ASIA FOLLOWED IT DOWN" bg="#101828" fg="#ffd36a" size={68} frame="#c9a227" /></group> : null}
-    {oK > 0.02 ? <group position={[0, 7.5, -10.5]} scale={[oK, oK, 1]}><Sign p={[0, 0, 0]} s={[12.2, 0.9]} text="ONE REPORT DID ALL OF THIS" bg="#0d2f1a" fg="#8affc1" size={60} frame="#2fd46a" /></group> : null}
+    {aK > 0.02 && t < 6.8 ? <group position={[0, 7.5, -10.5]} scale={[aK, aK, 1]}><Sign p={[0, 0, 0]} s={[12.2, 1.3]} text="ASIA FOLLOWED IT DOWN" bg="#101828" fg="#ffd36a" size={96} frame="#c9a227" /></group> : null}
+    {oK > 0.02 ? <group position={[0, 7.5, -10.5]} scale={[oK, oK, 1]}><Sign p={[0, 0, 0]} s={[12.2, 1.3]} text="ONE REPORT DID ALL OF THIS" bg="#0d2f1a" fg="#8affc1" size={88} frame="#2fd46a" /></group> : null}
     <Glow p={[0, 10, -11]} r={7} color="#e5233a" o={0.1} />
     <Bull p={[-4.55, 0, -3.6]} t={t} pose="point" />
     <Plant p={[6.6, 0, -4.5]} />
@@ -187,11 +187,11 @@ const S2 = ({ t }: Ctx) => {
     <Lights warm="#cfd8ff" />
     <Floor kind="tile" a="#0d1b2e" b="#0a1424" unit={2.4} w={60} d={52} />
     <Box p={[0, 6.4, -12.5]} s={[30, 12.8, 0.4]} color="#12263f" line={0} />
-    <ChartScreen p={[0, 6.0, -11.8]} s={[13, 6.5]} prog={prog} up={false} label="KOSPI" big="-5.01%" bigK={1} />
-    {sK > 0.02 && t < 10.5 ? <group position={[0, 12.2, -10.5]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[12.2, 0.9]} text="SEOUL OPENED HIGHER — THEN COLLAPSED" bg="#101828" fg="#ffd36a" size={48} frame="#c9a227" /></group> : null}
+    <ChartScreen p={[0, 6.0, -11.8]} s={[13, 6.5]} prog={prog} up={false} label="KOSPI" />
+    {sK > 0.02 && t < 10.5 ? <group position={[0, 12.2, -10.5]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[12.2, 1.3]} text="SEOUL OPENED HIGHER — THEN COLLAPSED" bg="#101828" fg="#ffd36a" size={72} frame="#c9a227" /></group> : null}
     {mK > 0.02 && t < 14.7 ? <group position={[-3.1, 11.6, -10.6]} scale={[mK, mK, 1]}><Tile p={[0, 0, 0]} w={4.6} label="SAMSUNG" value="-6.07%" pct="6.07%" up={false} /></group> : null}
     {hK > 0.02 && t < 14.7 ? <group position={[3.1, 11.6, -10.6]} scale={[hK, hK, 1]}><Tile p={[0, 0, 0]} w={4.6} label="SK HYNIX" value="-6.28%" pct="6.28%" up={false} /></group> : null}
-    {pK > 0.02 ? <group position={[0, 7.5, -10.5]} scale={[pK, pK, 1]}><Sign p={[0, 0, 0]} s={[12.2, 0.9]} text="PROGRAM TRADING HALTED 5 MINUTES" bg="#2a0f14" fg="#ff9a8a" size={52} frame="#e5233a" /></group> : null}
+    {pK > 0.02 ? <group position={[0, 12.2, -10.5]} scale={[pK, pK, 1]}><Sign p={[0, 0, 0]} s={[12.2, 1.3]} text="PROGRAM TRADING HALTED 5 MINUTES" bg="#2a0f14" fg="#ff9a8a" size={78} frame="#e5233a" /></group> : null}
     <Bull p={[4.5, 0, -3.4]} t={t} pose="down" s={0.8} />
     <Plant p={[-6.6, 0, -4.5]} />
   </>);
@@ -215,9 +215,9 @@ const S3 = ({ t }: Ctx) => {
     <CoinStack p={[-5.6, 0, -6.2]} n={2} />
     <CoinStack p={[5.6, 0, -6.2]} n={2} />
     {/* THE PAYOFF, delivered mid-video: one WSJ report on OpenAI's revenue did all of this */}
-    {tK > 0.02 && t < 19.3 ? <group position={[0, 7.5, -10.5]} scale={[tK, tK, 1]}><Sign p={[0, 0, 0]} s={[12.2, 0.9]} text="THE TRIGGER" bg="#101828" fg="#ffd36a" size={88} frame="#c9a227" /></group> : null}
+    {tK > 0.02 && t < 19.3 ? <group position={[0, 7.5, -10.5]} scale={[tK, tK, 1]}><Sign p={[0, 0, 0]} s={[12.2, 1.3]} text="THE TRIGGER" bg="#101828" fg="#ffd36a" size={110} frame="#c9a227" /></group> : null}
     {bK > 0.02 && t < 24.8 ? <group position={[0, 12.2, -10.6]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#101828" frame="#c9a227" lines={[{ t: "OPENAI'S $50 BILLION", s: 76, c: "#ffd36a" }, { t: "REVENUE MISS", s: 64, c: "#f5f7fa" }]} /></group> : null}
-    {wK > 0.02 && t < 24.8 ? <group position={[0, 7.5, -10.5]} scale={[wK, wK, 1]}><Sign p={[0, 0, 0]} s={[12.2, 0.9]} text="WALL STREET JOURNAL REPORT" bg="#0d2f1a" fg="#8affc1" size={52} frame="#2fd46a" /></group> : null}
+    {wK > 0.02 && t < 24.8 ? <group position={[0, 7.5, -10.5]} scale={[wK, wK, 1]}><Sign p={[0, 0, 0]} s={[12.2, 1.3]} text="WALL STREET JOURNAL REPORT" bg="#0d2f1a" fg="#8affc1" size={78} frame="#2fd46a" /></group> : null}
     {pK > 0.02 ? <group position={[0, 12.2, -10.6]} scale={[pK, pK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#2a0f14" frame="#e5233a" lines={[{ t: "NEARLY 20% BELOW", s: 76, c: "#ff9a8a" }, { t: "ITS OWN TARGET", s: 64, c: "#f5f7fa" }]} /></group> : null}
     <Glow p={[0, 10, -11]} r={7} color="#c9a227" o={0.12} />
     <Bull p={[-4.5, 0, -3.4]} t={t} pose="point" s={0.8} />
@@ -242,11 +242,11 @@ const S4 = ({ t }: Ctx) => {
     <Floor kind="tile" a="#131c2e" b="#0f1624" unit={2.4} w={60} d={52} />
     <Box p={[0, 6.4, -12.5]} s={[30, 12.8, 0.4]} color="#16233a" line={0} />
     {nK > 0.02 && t < 29.9 ? <group position={[0, 11.6, -10.6]} scale={[nK, nK, 1]}><Tile p={[0, 0, 0]} w={4.6} label="NIKKEI" value="-2.70%" pct="2.70%" up={false} /></group> : null}
-    {fK > 0.02 && t < 32.4 ? <group position={[0, 7.5, -10.5]} scale={[fK, fK, 1]}><Sign p={[0, 0, 0]} s={[12.2, 0.9]} text="FIRST CLOSE BELOW 60,000 IN A WEEK" bg="#101828" fg="#ffd36a" size={52} frame="#c9a227" /></group> : null}
-    {sK > 0.02 && t < 35.0 ? <group position={[0, 12.2, -10.5]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[12.2, 0.9]} text="SOFTBANK: THE WILDEST SWING" bg="#101828" fg="#ffd36a" size={60} frame="#c9a227" /></group> : null}
+    {fK > 0.02 && t < 32.4 ? <group position={[0, 7.5, -10.5]} scale={[fK, fK, 1]}><Sign p={[0, 0, 0]} s={[12.2, 1.3]} text="FIRST CLOSE BELOW 60,000 IN A WEEK" bg="#101828" fg="#ffd36a" size={78} frame="#c9a227" /></group> : null}
+    {sK > 0.02 && t < 35.0 ? <group position={[0, 12.2, -10.5]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[12.2, 1.3]} text="SOFTBANK: THE WILDEST SWING" bg="#101828" fg="#ffd36a" size={88} frame="#c9a227" /></group> : null}
     {gK > 0.02 && t < 37.2 ? <group position={[0, 11.6, -10.6]} scale={[gK, gK, 1]}><Tile p={[0, 0, 0]} w={4.6} label="SOFTBANK" value="+15%" pct="15%" up /></group> : null}
     {rK > 0.02 && t < 40.0 ? <group position={[0, 11.6, -10.6]} scale={[rK, rK, 1]}><Tile p={[0, 0, 0]} w={4.6} label="SOFTBANK" value="-7.5%" pct="7.5%" up={false} /></group> : null}
-    {hK > 0.02 ? <group position={[0, 7.5, -10.5]} scale={[hK, hK, 1]}><Sign p={[0, 0, 0]} s={[12.2, 0.9]} text="SHANGHAI & HONG KONG DOWN OVER 1% EACH" bg="#101828" fg="#8ae8ff" size={46} frame="#2b3350" /></group> : null}
+    {hK > 0.02 ? <group position={[0, 7.5, -10.5]} scale={[hK, hK, 1]}><Sign p={[0, 0, 0]} s={[12.2, 1.3]} text="SHANGHAI & HONG KONG DOWN OVER 1% EACH" bg="#101828" fg="#8ae8ff" size={70} frame="#2b3350" /></group> : null}
     <Bull p={[4.5, 0, -3.4]} t={t} pose="down" s={0.8} />
     <Plant p={[-6.6, 0, -4.5]} />
   </>);
@@ -267,7 +267,7 @@ const S5 = ({ t }: Ctx) => {
     <Floor kind="tile" a="#131c2e" b="#0f1624" unit={2.4} w={60} d={52} />
     <Box p={[0, 6.4, -12.5]} s={[30, 12.8, 0.4]} color="#16233a" line={0} />
     {bK > 0.02 && t < 50.65 ? <group position={[0, 11.9, -10.6]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#2a0f14" frame="#e5233a" lines={[{ t: "ONE WEAK NUMBER", s: 92, c: "#ff9a8a" }, { t: "THE AI TRADE CRACKED", s: 56, c: "#f5f7fa" }]} /></group> : null}
-    {qK > 0.02 && t < 50.65 ? <group position={[0, 7.5, -10.5]} scale={[qK, qK, 1]}><Sign p={[0, 0, 0]} s={[12.2, 0.9]} text="WARNING, OR JUST A WOBBLE?" bg="#101828" fg="#ffd36a" size={64} frame="#c9a227" /></group> : null}
+    {qK > 0.02 && t < 50.65 ? <group position={[0, 7.5, -10.5]} scale={[qK, qK, 1]}><Sign p={[0, 0, 0]} s={[12.2, 1.3]} text="WARNING, OR JUST A WOBBLE?" bg="#101828" fg="#ffd36a" size={92} frame="#c9a227" /></group> : null}
     {/* the closer: NOT FINANCIAL ADVICE, big and centred; the bull is stepped far
         left and small so nothing covers the board (the reels #1-#4 pattern) */}
     {nK > 0.02 ? <group position={[1.2, 4.35, -9.6]} scale={[nK, nK, 1]}><Board p={[0, 0, 0]} w={10.8} bg="#2a0f14" frame="#e5233a" lines={[{ t: "NOT FINANCIAL", s: 104, c: "#ff9a8a" }, { t: "ADVICE", s: 104, c: "#ff9a8a" }]} /></group> : null}
