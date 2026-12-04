@@ -44,7 +44,7 @@ Stills QA:
 - Round 2 — run 47391090197 (frames 15/270/750/1150/1420/1900/2100): PASS. Flag fully in frame; bar numbers 62/69 clean white right-aligned; shelter reads (lighter building + roof strip); desk grey-blue and narrower. No further defects.
 Final render: run 47392623981 — SUCCESS (1h12m13s). MP4 verified: 1080x1920, 30 fps, 71.17 s, 22,461,084 bytes, -15.6 LUFS / -4.43 dBTP. Frame grabs: hook (0.5 s) 62 DEAD clean; closing (70.5 s) brand sign clean. DEFECT found in mid grab (30 s): the rumour phone covers the middle of the "THE LIE TRAVELLED / FASTER THAN FACTS" board (27.5-31.19 s) — board text unreadable in that window; stamp NOT TRUE still readable. Fix: hide phone + dots at t>=27.5, board y 10.2 -> 9.4. Stills round 3 (run pending) checks frame 900 (30 s); final render round 2 to follow.
 - Round 3 — run 47406960749 (frames 15/270/750/900/1150/1420/1900/2100): PASS. Frame 900 (30 s): phone + dots gone, "THE LIE TRAVELLED / FASTER THAN FACTS" fully readable, NOT TRUE stamp clear above it.
-NOTE: the v1 MP4 (run 47392623981) is in the kit folder as the on-time fallback for the 04:00 session; replace with the fixed re-render when it lands. Final render round 2 (run pending).
+NOTE: the v1 MP4 (run 47392623981) sat in the kit folder as the on-time fallback for the 04:00 session; the fixed file replaced it at ~05:06 WITA, after the 04:00 slot.
 
 NOTE — environment: /home/hatch writes failed with "Disk quota exceeded"
 from ~17:06 UTC 4 Dec (btrfs subvolume quota; 45G free filesystem-wide).
