@@ -1,0 +1,19 @@
+{
+ "composition": "TdnV44",
+ "durationInFrames": 2001,
+ "fps": 30,
+ "height": 1280,
+ "job": "tdn-v44",
+ "output": "tdn-44-gta-vi-taiwan-flag-46-million.mp4",
+ "render": {
+  "concurrency": 3,
+  "gl": "swangle",
+  "scale": 1.5
+ },
+ "stills": {
+  "frames": [15, 300, 700, 1000, 1300, 1600, 1990],
+  "scale": 0.4
+ },
+ "video": "TDN #44 — One Painted Flag in GTA VI: 46 Million Views of Backlash (4 Dec 2026)",
+ "width": 720
+}
