@@ -178,8 +178,8 @@ const S4 = ({ t, f }: Ctx) => {
     <Box p={[4.4, 7.5 - drop * 5.0, -8.2]} s={[3.2, 0.7, 0.9]} color="#f5f7fa" line={1} />
     <Box p={[0, 0.18, -8.2]} s={[19.5, 0.36, 1.0]} color="#f5f7fa" line={1} />
     <Glow p={[4.4, 2.6, -7.6]} r={2.6} color="#ffd36a" o={0.3} />
-    <Person p={[-7.6, 0, -4.2]} h={3.7} look={worker} f={f} pose={{ mood: "worry", arms: "head", lookX: 0.5, nerv: 0.4, sweat: 0.4 }} />
-    <Person p={[7.6, 0, -4.2]} h={3.7} look={worker2} f={f} pose={{ mood: "deadpan", arms: "up", lookX: -0.5 }} />
+    <Person p={[-5.6, 0, -4.2]} h={3.7} look={worker} f={f} pose={{ mood: "worry", arms: "head", lookX: 0.5, nerv: 0.4, sweat: 0.4 }} />
+    <Person p={[5.6, 0, -4.2]} h={3.7} look={worker2} f={f} pose={{ mood: "deadpan", arms: "up", lookX: -0.5 }} />
     {bK > 0.02 && t < 21.09 ? <group position={[0, 12.9, -10.2]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#2a0f14" frame="#c0392b" lines={[{ t: "$2 TRILLION", s: 84, c: "#ff9a8a" }, { t: "UNLOCKED", s: 84, c: "#f5f7fa" }]} /></group> : null}
     {sK > 0.02 ? <group position={[0, 9.6, -9.8]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[12.2, 0.95]} text="10 YEARS TO A FEW MONTHS" bg="#101828" fg="#ffd36a" size={60} frame="#c9a227" /></group> : null}
   </>);
@@ -205,8 +205,8 @@ const S5 = ({ t, f }: Ctx) => {
     <Box p={[4.4, 2.15, -6.4]} s={[3.6, 0.3, 1.8]} color="#f5f7fa" line={1} />
     <Person p={[-4.4, 2.3, -6.4]} h={3.2} look={official} f={f} pose={{ mood: "deadpan", arms: "up", lookX: 0.4 }} />
     <Person p={[4.4, 2.3, -6.4]} h={3.2} look={official2} f={f} pose={{ mood: "deadpan", arms: "up", lookX: -0.4 }} />
-    <Person p={[-7.6, 0, -4.2]} h={3.7} look={worker} f={f} pose={{ mood: "deadpan", arms: "up", lookX: 0.5 }} />
-    <Person p={[7.6, 0, -4.2]} h={3.7} look={worker2} f={f} pose={{ mood: "deadpan", arms: "up", lookX: -0.5 }} />
+    <Person p={[-6.6, 0, -4.2]} h={3.7} look={worker} f={f} pose={{ mood: "deadpan", arms: "up", lookX: 0.5 }} />
+    <Person p={[6.6, 0, -4.2]} h={3.7} look={worker2} f={f} pose={{ mood: "deadpan", arms: "up", lookX: -0.5 }} />
     {bK > 0.02 && t < 27.6 ? <group position={[0, 13.0, -10.2]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#101828" frame="#c9a227" lines={[{ t: "62-33", s: 88, c: "#ffd36a" }, { t: "IN THE SENATE", s: 64, c: "#f5f7fa" }]} /></group> : null}
     {sK > 0.02 ? <group position={[0, 9.6, -9.8]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[12.2, 0.95]} text="249-176 IN THE HOUSE" bg="#2a0f14" fg="#ff9a8a" size={64} frame="#c0392b" /></group> : null}
   </>);

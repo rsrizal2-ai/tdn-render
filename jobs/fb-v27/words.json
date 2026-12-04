@@ -1,0 +1,677 @@
+[
+ {
+  "word": "Minus",
+  "start": 0.0,
+  "end": 0.69
+ },
+ {
+  "word": "six",
+  "start": 0.69,
+  "end": 1.1
+ },
+ {
+  "word": "thousand",
+  "start": 1.1,
+  "end": 1.48
+ },
+ {
+  "word": "jobs",
+  "start": 1.48,
+  "end": 2.03
+ },
+ {
+  "word": "That",
+  "start": 2.03,
+  "end": 2.27
+ },
+ {
+  "word": "is",
+  "start": 2.27,
+  "end": 2.56
+ },
+ {
+  "word": "America's",
+  "start": 2.56,
+  "end": 3.06
+ },
+ {
+  "word": "November",
+  "start": 3.06,
+  "end": 3.51
+ },
+ {
+  "word": "jobs",
+  "start": 3.51,
+  "end": 3.85
+ },
+ {
+  "word": "report",
+  "start": 3.85,
+  "end": 4.23
+ },
+ {
+  "word": "and",
+  "start": 4.23,
+  "end": 4.55
+ },
+ {
+  "word": "nobody",
+  "start": 4.55,
+  "end": 5.21
+ },
+ {
+  "word": "saw",
+  "start": 5.21,
+  "end": 5.44
+ },
+ {
+  "word": "it",
+  "start": 5.44,
+  "end": 5.52
+ },
+ {
+  "word": "coming",
+  "start": 5.52,
+  "end": 5.83
+ },
+ {
+  "word": "Economists",
+  "start": 6.01,
+  "end": 6.63
+ },
+ {
+  "word": "expected",
+  "start": 6.63,
+  "end": 7.11
+ },
+ {
+  "word": "ninety",
+  "start": 7.11,
+  "end": 7.69
+ },
+ {
+  "word": "thousand",
+  "start": 7.69,
+  "end": 8.15
+ },
+ {
+  "word": "new",
+  "start": 8.15,
+  "end": 8.31
+ },
+ {
+  "word": "jobs",
+  "start": 8.31,
+  "end": 8.76
+ },
+ {
+  "word": "Instead",
+  "start": 8.89,
+  "end": 9.3
+ },
+ {
+  "word": "employers",
+  "start": 9.3,
+  "end": 9.91
+ },
+ {
+  "word": "cut",
+  "start": 9.91,
+  "end": 10.39
+ },
+ {
+  "word": "six",
+  "start": 10.39,
+  "end": 10.87
+ },
+ {
+  "word": "thousand",
+  "start": 10.87,
+  "end": 11.47
+ },
+ {
+  "word": "It",
+  "start": 11.47,
+  "end": 11.59
+ },
+ {
+  "word": "is",
+  "start": 11.59,
+  "end": 11.74
+ },
+ {
+  "word": "the",
+  "start": 11.74,
+  "end": 11.93
+ },
+ {
+  "word": "second",
+  "start": 11.93,
+  "end": 12.34
+ },
+ {
+  "word": "time",
+  "start": 12.34,
+  "end": 12.59
+ },
+ {
+  "word": "in",
+  "start": 12.59,
+  "end": 12.67
+ },
+ {
+  "word": "five",
+  "start": 12.67,
+  "end": 13.09
+ },
+ {
+  "word": "months",
+  "start": 13.09,
+  "end": 13.45
+ },
+ {
+  "word": "the",
+  "start": 13.45,
+  "end": 13.55
+ },
+ {
+  "word": "economy",
+  "start": 13.55,
+  "end": 13.91
+ },
+ {
+  "word": "has",
+  "start": 13.91,
+  "end": 14.09
+ },
+ {
+  "word": "lost",
+  "start": 14.09,
+  "end": 14.46
+ },
+ {
+  "word": "jobs",
+  "start": 14.46,
+  "end": 14.9
+ },
+ {
+  "word": "October's",
+  "start": 15.04,
+  "end": 15.49
+ },
+ {
+  "word": "gain",
+  "start": 15.49,
+  "end": 15.83
+ },
+ {
+  "word": "was",
+  "start": 15.83,
+  "end": 16.06
+ },
+ {
+  "word": "revised",
+  "start": 16.06,
+  "end": 16.45
+ },
+ {
+  "word": "down",
+  "start": 16.45,
+  "end": 16.71
+ },
+ {
+  "word": "to",
+  "start": 16.71,
+  "end": 16.88
+ },
+ {
+  "word": "a",
+  "start": 16.88,
+  "end": 16.93
+ },
+ {
+  "word": "hundred",
+  "start": 16.93,
+  "end": 17.24
+ },
+ {
+  "word": "and",
+  "start": 17.24,
+  "end": 17.33
+ },
+ {
+  "word": "forty-four",
+  "start": 17.33,
+  "end": 17.8
+ },
+ {
+  "word": "thousand",
+  "start": 17.8,
+  "end": 18.45
+ },
+ {
+  "word": "and",
+  "start": 18.45,
+  "end": 18.79
+ },
+ {
+  "word": "September's",
+  "start": 18.79,
+  "end": 19.35
+ },
+ {
+  "word": "to",
+  "start": 19.35,
+  "end": 19.52
+ },
+ {
+  "word": "just",
+  "start": 19.52,
+  "end": 19.81
+ },
+ {
+  "word": "three",
+  "start": 19.81,
+  "end": 20.16
+ },
+ {
+  "word": "thousand",
+  "start": 20.16,
+  "end": 20.76
+ },
+ {
+  "word": "Seventy-eight",
+  "start": 20.76,
+  "end": 21.59
+ },
+ {
+  "word": "thousand",
+  "start": 21.59,
+  "end": 22.1
+ },
+ {
+  "word": "jobs",
+  "start": 22.1,
+  "end": 22.49
+ },
+ {
+  "word": "wiped",
+  "start": 22.49,
+  "end": 23.01
+ },
+ {
+  "word": "from",
+  "start": 23.01,
+  "end": 23.16
+ },
+ {
+  "word": "the",
+  "start": 23.16,
+  "end": 23.23
+ },
+ {
+  "word": "record",
+  "start": 23.23,
+  "end": 23.78
+ },
+ {
+  "word": "So",
+  "start": 23.78,
+  "end": 24.06
+ },
+ {
+  "word": "why",
+  "start": 24.17,
+  "end": 24.48
+ },
+ {
+  "word": "did",
+  "start": 24.48,
+  "end": 24.68
+ },
+ {
+  "word": "unemployment",
+  "start": 24.68,
+  "end": 25.23
+ },
+ {
+  "word": "still",
+  "start": 25.23,
+  "end": 25.54
+ },
+ {
+  "word": "fall",
+  "start": 25.54,
+  "end": 26.05
+ },
+ {
+  "word": "to",
+  "start": 26.05,
+  "end": 26.23
+ },
+ {
+  "word": "four",
+  "start": 26.23,
+  "end": 26.54
+ },
+ {
+  "word": "percent",
+  "start": 26.54,
+  "end": 27.15
+ },
+ {
+  "word": "Because",
+  "start": 27.15,
+  "end": 27.55
+ },
+ {
+  "word": "a",
+  "start": 27.55,
+  "end": 27.64
+ },
+ {
+  "word": "hundred",
+  "start": 27.64,
+  "end": 28.06
+ },
+ {
+  "word": "and",
+  "start": 28.06,
+  "end": 28.15
+ },
+ {
+  "word": "seventy-eight",
+  "start": 28.15,
+  "end": 28.81
+ },
+ {
+  "word": "thousand",
+  "start": 28.81,
+  "end": 29.35
+ },
+ {
+  "word": "people",
+  "start": 29.35,
+  "end": 29.7
+ },
+ {
+  "word": "left",
+  "start": 29.7,
+  "end": 30.01
+ },
+ {
+  "word": "the",
+  "start": 30.01,
+  "end": 30.09
+ },
+ {
+  "word": "workforce",
+  "start": 30.09,
+  "end": 30.58
+ },
+ {
+  "word": "altogether",
+  "start": 30.58,
+  "end": 31.44
+ },
+ {
+  "word": "They",
+  "start": 31.44,
+  "end": 31.54
+ },
+ {
+  "word": "did",
+  "start": 31.54,
+  "end": 31.69
+ },
+ {
+  "word": "not",
+  "start": 31.69,
+  "end": 31.96
+ },
+ {
+  "word": "find",
+  "start": 31.96,
+  "end": 32.21
+ },
+ {
+  "word": "work",
+  "start": 32.21,
+  "end": 32.65
+ },
+ {
+  "word": "They",
+  "start": 32.65,
+  "end": 32.75
+ },
+ {
+  "word": "stopped",
+  "start": 32.75,
+  "end": 33.17
+ },
+ {
+  "word": "looking",
+  "start": 33.17,
+  "end": 33.58
+ },
+ {
+  "word": "Wages",
+  "start": 33.8,
+  "end": 34.14
+ },
+ {
+  "word": "grew",
+  "start": 34.14,
+  "end": 34.39
+ },
+ {
+  "word": "just",
+  "start": 34.39,
+  "end": 34.64
+ },
+ {
+  "word": "three",
+  "start": 34.64,
+  "end": 35.1
+ },
+ {
+  "word": "percent",
+  "start": 35.1,
+  "end": 35.59
+ },
+ {
+  "word": "over",
+  "start": 35.59,
+  "end": 35.71
+ },
+ {
+  "word": "the",
+  "start": 35.71,
+  "end": 35.8
+ },
+ {
+  "word": "year",
+  "start": 35.8,
+  "end": 36.17
+ },
+ {
+  "word": "and",
+  "start": 36.17,
+  "end": 36.53
+ },
+ {
+  "word": "private",
+  "start": 36.53,
+  "end": 36.89
+ },
+ {
+  "word": "hiring",
+  "start": 36.89,
+  "end": 37.3
+ },
+ {
+  "word": "barely",
+  "start": 37.3,
+  "end": 37.82
+ },
+ {
+  "word": "moved",
+  "start": 37.82,
+  "end": 38.35
+ },
+ {
+  "word": "up",
+  "start": 38.35,
+  "end": 38.65
+ },
+ {
+  "word": "only",
+  "start": 38.65,
+  "end": 38.84
+ },
+ {
+  "word": "six",
+  "start": 38.84,
+  "end": 39.23
+ },
+ {
+  "word": "thousand",
+  "start": 39.23,
+  "end": 39.89
+ },
+ {
+  "word": "The",
+  "start": 39.89,
+  "end": 40.08
+ },
+ {
+  "word": "Federal",
+  "start": 40.08,
+  "end": 40.39
+ },
+ {
+  "word": "Reserve",
+  "start": 40.39,
+  "end": 40.8
+ },
+ {
+  "word": "decides",
+  "start": 40.8,
+  "end": 41.22
+ },
+ {
+  "word": "on",
+  "start": 41.22,
+  "end": 41.36
+ },
+ {
+  "word": "rates",
+  "start": 41.36,
+  "end": 41.68
+ },
+ {
+  "word": "next",
+  "start": 41.68,
+  "end": 41.99
+ },
+ {
+  "word": "week",
+  "start": 41.99,
+  "end": 42.33
+ },
+ {
+  "word": "and",
+  "start": 42.33,
+  "end": 42.51
+ },
+ {
+  "word": "this",
+  "start": 42.51,
+  "end": 42.79
+ },
+ {
+  "word": "report",
+  "start": 42.79,
+  "end": 43.16
+ },
+ {
+  "word": "just",
+  "start": 43.16,
+  "end": 43.37
+ },
+ {
+  "word": "made",
+  "start": 43.37,
+  "end": 43.65
+ },
+ {
+  "word": "that",
+  "start": 43.65,
+  "end": 43.8
+ },
+ {
+  "word": "decision",
+  "start": 43.8,
+  "end": 44.2
+ },
+ {
+  "word": "a",
+  "start": 44.2,
+  "end": 44.23
+ },
+ {
+  "word": "whole",
+  "start": 44.23,
+  "end": 44.8
+ },
+ {
+  "word": "lot",
+  "start": 44.8,
+  "end": 45.01
+ },
+ {
+  "word": "harder",
+  "start": 45.01,
+  "end": 45.41
+ },
+ {
+  "word": "What",
+  "start": 45.58,
+  "end": 45.75
+ },
+ {
+  "word": "would",
+  "start": 45.75,
+  "end": 45.85
+ },
+ {
+  "word": "you",
+  "start": 45.85,
+  "end": 45.98
+ },
+ {
+  "word": "do",
+  "start": 45.98,
+  "end": 46.17
+ },
+ {
+  "word": "Cut",
+  "start": 46.17,
+  "end": 46.68
+ },
+ {
+  "word": "hold",
+  "start": 46.68,
+  "end": 47.07
+ },
+ {
+  "word": "or",
+  "start": 47.07,
+  "end": 47.22
+ },
+ {
+  "word": "hike",
+  "start": 47.22,
+  "end": 47.67
+ }
+]
