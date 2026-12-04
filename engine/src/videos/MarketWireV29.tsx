@@ -207,9 +207,9 @@ const S2 = ({ t }: Ctx) => {
     <PaperStack p={[-5.6, 0, -6.2]} n={3} />
     <PaperStack p={[5.6, 0, -6.2]} n={3} />
     {bK > 0.02 && t < 15.91 ? <group position={[0, 12.2, -10.6]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#101828" frame="#c9a227" lines={[{ t: "$115.8 BILLION", s: 88, c: "#ffd36a" }, { t: "DOUBLE LAST YEAR", s: 64, c: "#f5f7fa" }]} /></group> : null}
-    {nK > 0.02 && t < 17.82 ? <group position={[0, 7.5, -10.5]} scale={[nK, nK, 1]}><Sign p={[0, 0, 0]} s={[12.2, 0.9]} text="BUT THE TEN Q NEVER CAME" bg="#2a0f14" fg="#ff9a8a" size={68} frame="#e5233a" /></group> : null}
+    {nK > 0.02 && t < 17.82 ? <group position={[0, 7.5, -10.5]} scale={[nK, nK, 1]}><Sign p={[0, 0, 0]} s={[12.2, 1.8]} text="BUT THE TEN Q NEVER CAME" bg="#2a0f14" fg="#ff9a8a" size={130} frame="#e5233a" /></group> : null}
     {fK > 0.02 && t < 21.55 ? <group position={[0, 12.2, -10.6]} scale={[fK, fK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#101828" frame="#c9a227" lines={[{ t: "FIVE STRAIGHT QUARTERS", s: 64, c: "#ffd36a" }, { t: "SAME-DAY FILING", s: 72, c: "#f5f7fa" }]} /></group> : null}
-    {zK > 0.02 && t < 23.0 ? <group position={[0, 7.5, -10.5]} scale={[zK, zK, 1]}><Sign p={[0, 0, 0]} s={[12.2, 0.9]} text="THIS TIME: NOTHING" bg="#101828" fg="#ffd36a" size={88} frame="#c9a227" /></group> : null}
+    {zK > 0.02 && t < 23.0 ? <group position={[0, 7.5, -10.5]} scale={[zK, zK, 1]}><Sign p={[0, 0, 0]} s={[12.2, 1.8]} text="THIS TIME: NOTHING" bg="#101828" fg="#ffd36a" size={130} frame="#c9a227" /></group> : null}
     {oK > 0.02 ? <group position={[0, 12.2, -10.6]} scale={[oK, oK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#101828" frame="#c9a227" lines={[{ t: "NEARLY COMPLETE", s: 72, c: "#ffd36a" }, { t: "ON TRACK", s: 92, c: "#f5f7fa" }]} /></group> : null}
     <Bull p={[4.5, 0, -3.4]} t={t} pose="down" s={0.8} />
     <Plant p={[-6.6, 0, -4.5]} />
@@ -239,7 +239,7 @@ const S3 = ({ t }: Ctx) => {
     <Ball p={[0, 4.5, -6.0]} r={0.32} color="#1d2a44" ink={0.05} />
     {hK > 0.02 && t < 32.9 ? <group position={[0, 12.2, -10.6]} scale={[hK, hK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#101828" frame="#c9a227" lines={[{ t: "SENATE HEARING", s: 76, c: "#ffd36a" }, { t: "CHIPS REACHING CHINA", s: 48, c: "#f5f7fa" }]} /></group> : null}
     {sK > 0.02 && t < 34.42 ? <group position={[0, 12.2, -10.6]} scale={[sK, sK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#2a0f14" frame="#e5233a" lines={[{ t: "SOME LIKELY", s: 92, c: "#ff9a8a" }, { t: "SMUGGLED", s: 104, c: "#f5f7fa" }]} /></group> : null}
-    {mK > 0.02 ? <group position={[0, 7.4, -10.5]} scale={[mK, mK, 1]}><Sign p={[0, 0, 0]} s={[12.2, 0.9]} text="NEW MATERIAL FOR THE DRAFTERS" bg="#101828" fg="#ff9a8a" size={56} frame="#e5233a" /></group> : null}
+    {mK > 0.02 ? <group position={[0, 7.4, -10.5]} scale={[mK, mK, 1]}><Sign p={[0, 0, 0]} s={[12.2, 1.8]} text="NEW MATERIAL FOR THE DRAFTERS" bg="#101828" fg="#ff9a8a" size={130} frame="#e5233a" /></group> : null}
     <Bull p={[-4.5, 0, -3.4]} t={t} pose="point" s={0.8} />
     <Plant p={[6.6, 0, -4.5]} />
   </>);
@@ -263,7 +263,7 @@ const S4 = ({ t }: Ctx) => {
     <Chip p={[5.6, 0, -6.2]} />
     {/* THE PAYOFF, delivered mid-video: the market prices the late filing, not the earnings */}
     {pK > 0.02 && t < 41.13 ? <group position={[0, 12.3, -10.6]} scale={[pK, pK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#101828" frame="#c9a227" lines={[{ t: "THE PAYOFF", s: 92, c: "#ffd36a" }, { t: "NOT THE EARNINGS", s: 64, c: "#f5f7fa" }]} /></group> : null}
-    {uK > 0.02 && t < 43.51 ? <group position={[0, 7.4, -10.5]} scale={[uK, uK, 1]}><Sign p={[0, 0, 0]} s={[12.2, 0.9]} text="PUBLIC SINCE NOVEMBER 17" bg="#0d2f1a" fg="#8affc1" size={68} frame="#2fd46a" /></group> : null}
+    {uK > 0.02 && t < 43.51 ? <group position={[0, 7.4, -10.5]} scale={[uK, uK, 1]}><Sign p={[0, 0, 0]} s={[12.2, 1.8]} text="PUBLIC SINCE NOVEMBER 17" bg="#0d2f1a" fg="#8affc1" size={130} frame="#2fd46a" /></group> : null}
     {wK > 0.02 ? <group position={[0, 12.2, -10.6]} scale={[wK, wK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#101828" frame="#c9a227" lines={[{ t: "PRICING WHAT", s: 92, c: "#ffd36a" }, { t: "THE FILING MIGHT SAY", s: 52, c: "#f5f7fa" }]} /></group> : null}
     <Bull p={[-4.5, 0, -3.4]} t={t} pose="point" s={0.8} />
   </>);
@@ -292,7 +292,7 @@ const S5 = ({ t }: Ctx) => {
     {/* the closer: NOT FINANCIAL ADVICE, big and centred; the bull is stepped far
         left and small so nothing covers the board (the reels #1-#4 pattern) */}
     {nK > 0.02 ? <group position={[1.2, 4.35, -9.6]} scale={[nK, nK, 1]}><Board p={[0, 0, 0]} w={10.8} bg="#2a0f14" frame="#e5233a" lines={[{ t: "NOT FINANCIAL", s: 104, c: "#ff9a8a" }, { t: "ADVICE", s: 104, c: "#ff9a8a" }]} /></group> : null}
-    <Bull p={[-4.85, 0, -3.5]} t={t} pose="shrug" s={0.72} />
+    <Bull p={[-4.2, 0, -3.5]} t={t} pose="shrug" s={0.72} />
   </>);
 };
 
