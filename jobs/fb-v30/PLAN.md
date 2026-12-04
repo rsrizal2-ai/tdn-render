@@ -49,5 +49,14 @@ branch) -> ~/workspace/tdn-render/jobs/fb-v30/, and
 ~/fb30-work/detail/premade-2026-12-05-fb30.md ->
 ~/workspace/goals/the-daily-toon-news-facebook-income/hidden_files/.
 
-Stills QA: (to be filled — run, round, defects, fixes)
+Stills QA: round 1 run 47386994238 — PASS: hook $2.8B board (frame 15),
+BETWEEN LIFE AND DEATH (90), 19 MILLION (440), 2017 board (1250), brand
+sign clear (1360). DEFECTS: (1) S2 "FLASHING RED" Sign rendered as a thin
+strip, too small for a key beat; (2) S6 figures at x=±7.6 clipped out of
+frame at the K6 camera; (3) stills frames 560/780/1020 landed exactly at
+board-pop starts, showing empty scenes. FIXED: (1) FLASHING RED is now a
+full Board; S2 official pose point->up (arm visible above the podium desk)
++ two UN-blue flags break the empty wall; (2) S6 figures moved to ±5.8;
+(3) stills frames 560->580, 780->800, 1020->1040 (mid-pop, boards at full
+scale). Round 2 stills run: (to be filled)
 Final render: (to be filled — run ID/URL, outcome)

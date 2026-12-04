@@ -122,15 +122,20 @@ const S2 = ({ t, f }: Ctx) => {
     <Lights warm="#dfe8ff" />
     <Floor kind="tile" a="#14202e" b="#0f1824" unit={2.6} w={58} d={48} />
     <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#1d3a6e" line={0} />
+    {/* two UN-blue flags flanking the podium, breaking the empty wall */}
+    <Box p={[-7.5, 4.0, -9.8]} s={[0.35, 8.0, 0.35]} color="#8a7a5a" line={1} />
+    <Box p={[-7.5, 7.2, -9.8]} s={[1.6, 1.0, 0.15]} color="#38b6d9" line={1} />
+    <Box p={[7.5, 4.0, -9.8]} s={[0.35, 8.0, 0.35]} color="#8a7a5a" line={1} />
+    <Box p={[7.5, 7.2, -9.8]} s={[1.6, 1.0, 0.15]} color="#38b6d9" line={1} />
     {/* the UN podium: blue backdrop, a desk, the chief speaking */}
     <Box p={[0, 1.1, -5.2]} s={[6.4, 2.2, 2.0]} color="#2a4a8a" line={2} />
     <Box p={[0, 2.35, -5.2]} s={[6.4, 0.3, 2.0]} color="#1d3a6e" line={2} />
     <Box p={[-2.2, 2.65, -5.0]} s={[0.5, 0.6, 0.5]} color="#38b6d9" line={1} />
     <Box p={[2.2, 2.65, -5.0]} s={[0.5, 0.6, 0.5]} color="#38b6d9" line={1} />
-    <Person p={[0, 0, -3.4]} h={3.9} look={official} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.7, armR: [0.9, 0.4], lookX: 0 }} />
+    <Person p={[0, 0, -3.4]} h={3.9} look={official} f={f} pose={{ mood: "deadpan", arms: "up", lookX: 0 }} />
     <Person p={[-5.6, 0, -4.2]} h={3.7} look={parent} f={f} pose={{ mood: "worry", arms: "down", lookX: 0.5, nerv: 0.35 }} />
     <Person p={[5.6, 0, -4.2]} h={3.7} look={parent2} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.5, nerv: 0.35 }} />
-    {bK > 0.02 && t < 10.76 ? <group position={[0, 13.4, -10.4]} scale={[bK, bK, 1]}><Sign p={[0, 0, 0]} s={[10.6, 0.95]} text="FLASHING RED" bg="#2a0f14" fg="#ff9a8a" size={96} frame="#e5233a" /></group> : null}
+    {bK > 0.02 && t < 10.76 ? <group position={[0, 13.2, -10.2]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#2a0f14" frame="#e5233a" lines={[{ t: "FLASHING RED", s: 88, c: "#ff9a8a" }]} /></group> : null}
     {b2K > 0.02 ? <group position={[0, 10.4, -10]} scale={[b2K, b2K, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#101828" frame="#38b6d9" lines={[{ t: "SUDAN", s: 64, c: "#8ae8ff" }, { t: "SOUTH SUDAN + SOMALIA", s: 56, c: "#f5f7fa" }]} /></group> : null}
   </>);
 };
@@ -235,8 +240,8 @@ const S6 = ({ t, f }: Ctx) => {
     <Box p={[0, 4.0, -8.2]} s={[7.0, 8.0, 0.8]} color="#101828" line={2} />
     <Box p={[0, 1.4 + fill * 1.3, -8.2]} s={[6.2, 0.6 + fill * 2.6, 0.9]} color="#2fd46a" line={1} />
     <Box p={[0, 0.18, -8.2]} s={[19.5, 0.36, 1.0]} color="#f5f7fa" line={1} />
-    <Person p={[-7.6, 0, -4.2]} h={3.7} look={parent} f={f} pose={{ mood: "worry", arms: "head", lookX: 0.5, nerv: 0.4, sweat: 0.4 }} />
-    <Person p={[7.6, 0, -4.2]} h={3.7} look={parent2} f={f} pose={{ mood: "worry", arms: "head", lookX: -0.5, nerv: 0.4 }} />
+    <Person p={[-5.8, 0, -4.2]} h={3.7} look={parent} f={f} pose={{ mood: "worry", arms: "head", lookX: 0.5, nerv: 0.4, sweat: 0.4 }} />
+    <Person p={[5.8, 0, -4.2]} h={3.7} look={parent2} f={f} pose={{ mood: "worry", arms: "head", lookX: -0.5, nerv: 0.4 }} />
     {bK > 0.02 && t < 35.71 ? <group position={[0, 13.2, -10.2]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#2a0f14" frame="#e5233a" lines={[{ t: "NOT EVEN HALF", s: 76, c: "#ff9a8a" }, { t: "FUNDED", s: 84, c: "#f5f7fa" }]} /></group> : null}
     {sK > 0.02 && t < 37.99 ? <group position={[0, 10.2, -10]} scale={[sK, sK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#2a0f14" frame="#e5233a" lines={[{ t: "$2.8 BILLION GAP", s: 80, c: "#ff9a8a" }, { t: "STILL OPEN", s: 68, c: "#f5f7fa" }]} /></group> : null}
     {s2K > 0.02 ? <group position={[0, 6.9, -9.4]} scale={[s2K, s2K, 1]}><Sign p={[0, 0, 0]} s={[12.2, 0.95]} text="THE WORLD MUST ACT NOW" bg="#101828" fg="#ffd36a" size={62} frame="#c9a227" /></group> : null}
