@@ -98,7 +98,7 @@ const S1 = ({ t, f }: Ctx) => {
     {sK > 0.02 ? <group position={[0, 17.4, -12]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[11.2, 0.95]} text="SAROV — DECEMBER 4" bg="#1d0c0a" fg="#ffb27a" size={76} frame="#e5233a" /></group> : null}
     {bK > 0.02 ? <group position={[0, 13.4, -11]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#2a0d0d" frame="#e5233a" lines={[{ t: "5 DEAD", s: 128, c: "#ff5a4a" }, { t: "RUSSIA'S NUCLEAR LAB", s: 52, c: "#f5f7fa" }]} /></group> : null}
     {b2K > 0.02 && t < 7.6 ? <group position={[0, 10.2, -10.2]} scale={[b2K, b2K, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#101828" frame="#c9a227" lines={[{ t: "NO RADIATION LEAK?", s: 72, c: "#ffd36a" }]} /></group> : null}
-    {stK > 0.02 ? <group position={[0, 9.2, -10.2]} scale={[stK, stK, 1]}><Stamp p={[0, 0, 0]} w={12.2} text="STRANGEST DETAIL COMING" color="#e5233a" /></group> : null}
+    {stK > 0.02 ? <group position={[0, 8.4, -10.2]} scale={[stK, stK, 1]}><Stamp p={[0, 0, 0]} w={10.5} text="STRANGEST DETAIL COMING" color="#e5233a" /></group> : null}
   </>);
 };
 
@@ -139,7 +139,7 @@ const S2 = ({ t, f }: Ctx) => {
     {sK > 0.02 && t < 13.8 ? <group position={[0, 13.4, -10.4]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[12.0, 0.95]} text="THURSDAY EVENING" bg="#101828" fg="#ffd36a" size={76} frame="#c9a227" /></group> : null}
     {bK > 0.02 && t < 16.5 ? <group position={[0, 13.6, -11]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#2a0d0d" frame="#e5233a" lines={[{ t: "GUNPOWDER CHARGE", s: 68, c: "#ff8c6a" }, { t: "BLEW UP", s: 68, c: "#f5f7fa" }]} /></group> : null}
     {b2K > 0.02 && t < 20.3 ? <group position={[0, 13.6, -11]} scale={[b2K, b2K, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#101828" frame="#c9a227" lines={[{ t: "400 KM EAST", s: 76, c: "#ffd36a" }, { t: "OF MOSCOW", s: 76, c: "#f5f7fa" }]} /></group> : null}
-    {stK > 0.02 ? <group position={[0, 10.2, -10]} scale={[stK, stK, 1]}><Stamp p={[0, 0, 0]} w={12.2} text="5 WORKERS KILLED" color="#e5233a" /></group> : null}
+    {stK > 0.02 ? <group position={[0, 10.2, -10]} scale={[stK, stK, 1]}><Stamp p={[0, 0, 0]} w={10.5} text="5 WORKERS KILLED" color="#e5233a" /></group> : null}
   </>);
 };
 
@@ -171,7 +171,7 @@ const S3 = ({ t, f }: Ctx) => {
     {bK > 0.02 && t < 28.5 ? <group position={[0, 13.4, -10.4]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#0d1524" frame="#38b6d9" lines={[{ t: "CLOSED CITY", s: 84, c: "#8ae8ff" }, { t: "SEALED OFF", s: 56, c: "#f5f7fa" }]} /></group> : null}
     {sK > 0.02 && t < 31.5 ? <group position={[0, 13.4, -10.4]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[12.0, 0.95]} text="CODE NAME: ARZAMAS-16" bg="#101828" fg="#8ae8ff" size={72} frame="#38b6d9" /></group> : null}
     {b2K > 0.02 && t < 36.0 ? <group position={[0, 13.6, -11]} scale={[b2K, b2K, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#101828" frame="#c9a227" lines={[{ t: "FIRST SOVIET A-BOMB", s: 60, c: "#ffd36a" }, { t: "BUILT HERE — 1946", s: 60, c: "#f5f7fa" }]} /></group> : null}
-    {stK > 0.02 ? <group position={[0, 13.0, -10]} scale={[stK, stK, 1]}><Stamp p={[0, 0, 0]} w={12.2} text="ROSATOM RUNS IT" color="#38b6d9" /></group> : null}
+    {stK > 0.02 ? <group position={[0, 13.0, -10]} scale={[stK, stK, 1]}><Stamp p={[0, 0, 0]} w={10.5} text="ROSATOM RUNS IT" color="#38b6d9" /></group> : null}
   </>);
 };
 

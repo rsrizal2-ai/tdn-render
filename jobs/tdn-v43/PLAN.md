@@ -78,4 +78,21 @@ RADIOACTIVE?" + "?" clean; f1650 "FINLAND: NOTHING UNUSUAL" sign +
 "RADIATION: NORMAL" board + gauge clean, persons in frame. Both round-1
 defects fixed.
 
-Final render (round 2): run (pending)
+Final render (round 2): run 47402517179 — SUCCESS (~100 min) BUT MP4
+grabs found 1 remaining defect class, so this render is SUPERSEDED (do
+not use): 1080x1920, 30 fps, 74.05 s, 22,092,768 bytes, -15.6 LUFS.
+All three w=12.2 stamps overflow horizontally in the FINAL MP4 (the
+stills at scale 0.4 showed them fitting — the final render's framing is
+tighter than the stills'; MP4 grabs are authoritative): S1 "STRANGEST
+DETAIL COMING" (8.0s, right edge + "COMING" cut, overlaps the board
+edge), S2 "5 WORKERS KILLED" (21.0s, box right edge cut), S3 "ROSATOM
+RUNS IT" (36.5s + 37.2s, right edge + "IT" cut). The w=11.6 S5 stamp
+"OFFICIALS SAY NO" (45.5s) fits, as do the w 12.0–12.4 Sign/Board
+elements (29.0s, 32.0s). Persons fix VERIFIED in this MP4 (hook 0.5s,
+mid 36.5s, closing 73.5s all fully in frame); hook/mid/closing boards
+clean; loudness/specs pass.
+- Fix commit (pending): all three w=12.2 stamps -> w=10.5; S1 stamp y
+  9.2 -> 8.4 (clears the board bottom edge). Stills round 3 frames:
+  [15, 240, 630, 1095, 2205] (the three stamp moments + hook + closing).
+
+Stills QA round 3 — run (pending)
