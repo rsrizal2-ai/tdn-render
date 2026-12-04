@@ -61,4 +61,10 @@ Stills QA:
   S3 (frames 920/1140). All round-1 defects fixed. PASS.
 
 Final render:
-- (to fill)
+- Run 47388616932 — FAILURE (completed/failure). Rendered 1296/1728
+  frames (~55 min) then died: "Error: Timeout (30000ms) exceeded
+  rendering the component at frame 1298" (t≈43.3 s, S3→S4 overlap).
+  No page crash; single-frame timeout under swangle at concurrency 3
+  on the GH runner — treated as transient, retrying the same job
+  unchanged.
+- Retry run — (to fill)
