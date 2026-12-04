@@ -52,4 +52,21 @@ Stills QA:
   fire reads as three floating glow balls (stylised); S3 mid-scene dark;
   S5 needle passes near the gauge label (readable). No blocking defects.
 
-Final render: run (pending)
+Final render: run 47388914010 — SUCCESS (~60 min) BUT verification of the
+MP4 itself found 2 defects, so this render is SUPERSEDED (do not use):
+1080x1920, 30 fps, 74.05 s, 21,963,002 bytes, -15.6 LUFS / -4.36 dBTP.
+(a) Persons at x +-4.6 are half-cut at every scene push-in end (grab
+37.0s S3 end + grab 73.5s closing: faces half out of frame; half-width at
+z 13.5/fov 57 is ~4.92, person outer edge ~5.1). Same defect class as
+TdnV41 round 1. (b) S3 "ROSATOM RUNS IT" stamp at y 10.2 is occluded by
+the dark block (top y 11.0, front face z -9.0 in front of the stamp at
+z -10) — only a sliver shows at 36.2s/37.0s. Hook (0.5s), S1 end (9.3s,
+ghost dissolve), S2 end (21.8s, flash) and closing board all otherwise
+clean; loudness/specs pass.
+- Fix commit (pending): all persons +-4.6 -> +-4.0; S3 stamp y 10.2 ->
+  13.0 (above block, board hides at 36.0 when it pops); S5 stamp z -10.2
+  -> -10.0 (off the wall face); S5 sign y 17.4 -> 16.8 (margin at push-in
+  end). Stills round 2 frames moved to push-in ends: [15, 280, 650, 1095,
+  1310, 1650, 2205].
+
+Stills QA round 2 — run (pending)

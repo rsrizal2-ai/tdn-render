@@ -91,8 +91,8 @@ const S1 = ({ t, f }: Ctx) => {
     <Ball p={[1.8, 6.2, -7.5]} r={1.1} color="#ffc23a" />
     <Ball p={[0.2, 4.2, -7.0]} r={0.9} color="#e5233a" />
     <Glow p={[0, 3.0, -6.0]} r={3.2} color="#ff5a1a" o={0.35} />
-    <Person p={[-4.6, 0, -2.4]} h={3.85} look={reporter} f={f} pose={{ mood: "shock", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5 }} />
-    <Person p={[4.6, 0, -2.4]} h={3.8} look={worker} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.5 }} />
+    <Person p={[-4.0, 0, -2.4]} h={3.85} look={reporter} f={f} pose={{ mood: "shock", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5 }} />
+    <Person p={[4.0, 0, -2.4]} h={3.8} look={worker} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.5 }} />
     <Plant p={[-9.2, 0, -3.6]} />
     <Plant p={[9.2, 0, -3.6]} />
     {sK > 0.02 ? <group position={[0, 17.4, -12]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[11.2, 0.95]} text="SAROV — DECEMBER 4" bg="#1d0c0a" fg="#ffb27a" size={76} frame="#e5233a" /></group> : null}
@@ -133,8 +133,8 @@ const S2 = ({ t, f }: Ctx) => {
       c.fillStyle = "#c9d4e8"; c.font = "900 40px Inter, Arial"; c.fillText("THURSDAY EVENING", W / 2, H - 40);
     }} />
     <Glow p={[0, 3.0, -6.0]} r={2.6} color="#ff5a1a" o={0.3} />
-    <Person p={[-4.6, 0, -2.6]} h={3.85} look={reporter} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.85, armR: [0.9, 0.4], lookX: 0.5 }} />
-    <Person p={[4.6, 0, -2.6]} h={3.8} look={worker} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.5 }} />
+    <Person p={[-4.0, 0, -2.6]} h={3.85} look={reporter} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.85, armR: [0.9, 0.4], lookX: 0.5 }} />
+    <Person p={[4.0, 0, -2.6]} h={3.8} look={worker} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.5 }} />
     <Plant p={[8.6, 0, -4.4]} />
     {sK > 0.02 && t < 13.8 ? <group position={[0, 13.4, -10.4]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[12.0, 0.95]} text="THURSDAY EVENING" bg="#101828" fg="#ffd36a" size={76} frame="#c9a227" /></group> : null}
     {bK > 0.02 && t < 16.5 ? <group position={[0, 13.6, -11]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#2a0d0d" frame="#e5233a" lines={[{ t: "GUNPOWDER CHARGE", s: 68, c: "#ff8c6a" }, { t: "BLEW UP", s: 68, c: "#f5f7fa" }]} /></group> : null}
@@ -165,13 +165,13 @@ const S3 = ({ t, f }: Ctx) => {
     <Box p={[0, 7.6, -6.8]} s={[17.5, 0.3, 0.3]} color="#3a4a68" line={1} />
     <Box p={[0, 0.9, -6.8]} s={[17.5, 0.3, 0.3]} color="#3a4a68" line={1} />
     <Glow p={[0, 8.5, -9.0]} r={2.4} color="#38b6d9" o={0.25} />
-    <Person p={[-4.6, 0, -2.6]} h={3.85} look={official} f={f} pose={{ mood: "deadpan", arms: "down", lookX: 0.5 }} />
-    <Person p={[4.6, 0, -2.6]} h={3.8} look={reporter} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: -0.5 }} />
+    <Person p={[-4.0, 0, -2.6]} h={3.85} look={official} f={f} pose={{ mood: "deadpan", arms: "down", lookX: 0.5 }} />
+    <Person p={[4.0, 0, -2.6]} h={3.8} look={reporter} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: -0.5 }} />
     <Plant p={[8.6, 0, -4.4]} />
     {bK > 0.02 && t < 28.5 ? <group position={[0, 13.4, -10.4]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#0d1524" frame="#38b6d9" lines={[{ t: "CLOSED CITY", s: 84, c: "#8ae8ff" }, { t: "SEALED OFF", s: 56, c: "#f5f7fa" }]} /></group> : null}
     {sK > 0.02 && t < 31.5 ? <group position={[0, 13.4, -10.4]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[12.0, 0.95]} text="CODE NAME: ARZAMAS-16" bg="#101828" fg="#8ae8ff" size={72} frame="#38b6d9" /></group> : null}
     {b2K > 0.02 && t < 36.0 ? <group position={[0, 13.6, -11]} scale={[b2K, b2K, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#101828" frame="#c9a227" lines={[{ t: "FIRST SOVIET A-BOMB", s: 60, c: "#ffd36a" }, { t: "BUILT HERE — 1946", s: 60, c: "#f5f7fa" }]} /></group> : null}
-    {stK > 0.02 ? <group position={[0, 10.2, -10]} scale={[stK, stK, 1]}><Stamp p={[0, 0, 0]} w={12.2} text="ROSATOM RUNS IT" color="#38b6d9" /></group> : null}
+    {stK > 0.02 ? <group position={[0, 13.0, -10]} scale={[stK, stK, 1]}><Stamp p={[0, 0, 0]} w={12.2} text="ROSATOM RUNS IT" color="#38b6d9" /></group> : null}
   </>);
 };
 
@@ -201,8 +201,8 @@ const S4 = ({ t, f }: Ctx) => {
       c.fillText("?", W / 2, H / 2 - 20);
       c.fillStyle = "#8ae8ff"; c.font = "900 30px Inter, Arial"; c.fillText("RADIATION?", W / 2, H - 50);
     }} />
-    <Person p={[-4.6, 0, -2.6]} h={3.85} look={scientist} f={f} pose={{ mood: "worry", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5 }} />
-    <Person p={[4.6, 0, -2.6]} h={3.8} look={reporter} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.5 }} />
+    <Person p={[-4.0, 0, -2.6]} h={3.85} look={scientist} f={f} pose={{ mood: "worry", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5 }} />
+    <Person p={[4.0, 0, -2.6]} h={3.8} look={reporter} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.5 }} />
     {qK > 0.02 && t < 41.6 ? <group position={[0, 13.4, -10.4]} scale={[qK, qK, 1]}><Sign p={[0, 0, 0]} s={[12.0, 0.95]} text="ONE QUESTION WAS OBVIOUS" bg="#101828" fg="#ffd36a" size={68} frame="#c9a227" /></group> : null}
     {bK > 0.02 ? <group position={[0, 13.6, -11]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#241430" frame="#c9a227" lines={[{ t: "WAS ANYTHING", s: 68, c: "#ffd36a" }, { t: "RADIOACTIVE?", s: 68, c: "#f5f7fa" }]} /></group> : null}
   </>);
@@ -239,13 +239,13 @@ const S5 = ({ t, f }: Ctx) => {
       c.fillStyle = "#8affc1"; c.font = "900 64px Inter, Arial"; c.textAlign = "center"; c.fillText("NORMAL", cx, 110);
       c.fillStyle = "#c9d4e8"; c.font = "900 40px Inter, Arial"; c.fillText("RADIATION READING", cx, H - 110);
     }} />
-    <Person p={[-4.6, 0, -2.6]} h={3.85} look={official} f={f} pose={{ mood: "grin", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5 }} />
-    <Person p={[4.6, 0, -2.6]} h={3.8} look={reporter} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.5 }} />
+    <Person p={[-4.0, 0, -2.6]} h={3.85} look={official} f={f} pose={{ mood: "grin", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5 }} />
+    <Person p={[4.0, 0, -2.6]} h={3.8} look={reporter} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.5 }} />
     <Plant p={[-9.2, 0, -3.6]} />
-    {stK > 0.02 && t < 47.0 ? <group position={[0, 9.6, -10.2]} scale={[stK, stK, 1]}><Stamp p={[0, 0, 0]} w={11.6} text="OFFICIALS SAY NO" color="#2fd46a" /></group> : null}
+    {stK > 0.02 && t < 47.0 ? <group position={[0, 9.6, -10.0]} scale={[stK, stK, 1]}><Stamp p={[0, 0, 0]} w={11.6} text="OFFICIALS SAY NO" color="#2fd46a" /></group> : null}
     {bK > 0.02 && t < 52.0 ? <group position={[0, 13.6, -11]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#0d2f1a" frame="#2fd46a" lines={[{ t: "CONVENTIONAL MUNITIONS", s: 56, c: "#8affc1" }, { t: "ONLY — NO NUCLEAR WORK", s: 44, c: "#f5f7fa" }]} /></group> : null}
     {b2K > 0.02 ? <group position={[0, 13.6, -11]} scale={[b2K, b2K, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#0d2f1a" frame="#2fd46a" lines={[{ t: "RADIATION: NORMAL", s: 68, c: "#8affc1" }, { t: "FIRE OUT FAST", s: 68, c: "#f5f7fa" }]} /></group> : null}
-    {sK > 0.02 ? <group position={[0, 17.4, -12]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[12.0, 0.95]} text="FINLAND: NOTHING UNUSUAL" bg="#0d2f1a" fg="#8affc1" size={72} frame="#2fd46a" /></group> : null}
+    {sK > 0.02 ? <group position={[0, 16.8, -12]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[12.0, 0.95]} text="FINLAND: NOTHING UNUSUAL" bg="#0d2f1a" fg="#8affc1" size={72} frame="#2fd46a" /></group> : null}
   </>);
 };
 
@@ -271,8 +271,8 @@ const S6 = ({ t, f }: Ctx) => {
       c.fillStyle = "#ffd36a"; c.font = "900 190px Inter, Arial"; c.textAlign = "center"; c.textBaseline = "middle";
       c.fillText("?", W / 2, H / 2);
     }} />
-    <Person p={[-4.6, 0, -2.6]} h={3.85} look={reporter} f={f} pose={{ mood: "worry", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5 }} />
-    <Person p={[4.6, 0, -2.6]} h={3.8} look={scientist} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.5 }} />
+    <Person p={[-4.0, 0, -2.6]} h={3.85} look={reporter} f={f} pose={{ mood: "worry", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5 }} />
+    <Person p={[4.0, 0, -2.6]} h={3.8} look={scientist} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.5 }} />
     <Plant p={[-9.2, 0, -3.6]} />
     <Plant p={[9.2, 0, -3.6]} />
     {bK > 0.02 && t < 62.5 ? <group position={[0, 13.6, -11]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#241430" frame="#c9a227" lines={[{ t: "WHAT WERE THEY", s: 68, c: "#ffd36a" }, { t: "ASSEMBLING?", s: 68, c: "#f5f7fa" }]} /></group> : null}
