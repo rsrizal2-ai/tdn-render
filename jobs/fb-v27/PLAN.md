@@ -43,5 +43,16 @@ refs — backed up to /tmp/Root-dirty-20261205-fb27.tsx, base restored
 from HEAD + FbV27 registered, dirty copy to be restored after commit
 so sibling work is untouched.
 
-Stills QA: (pending — run IDs to fill in)
+Stills QA: round 1 run 47386834357 SUCCESS (bundle OK, 11/11 frames).
+Defects found: (1) S2 green bar grows too late — frame 200 (6.67 s)
+shows an almost empty black scene; (2) S3 "-78,000 WIPED FROM THE
+RECORD" Sign text unreadably small; (3) workers at x=±5.2–7.6 sit half
+out of frame in S2/S4/S5/S6/S7; (4) S3 red pencil reads as a stray
+vertical line; (5) S7 still frame 1400 is before the brand pop
+(46.9 s). Fixes: S2 bars grow from scene start (green 6.01–7.6, red
+9.3–10.6), boards pop earlier (6.2 / 9.3); S3 stamp rebuilt as a Board
+(2 lines), desk/workers moved closer (desk z -4.6, workers ±4.8),
+pencil laid flat, camera closer; all edge workers moved to ±4.8–6.0;
+S7 still frame 1400 -> 1420; S2 still frame 200 -> 240. Round 2 run:
+(pending).
 Final render: (pending — run ID to fill in)

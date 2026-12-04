@@ -98,11 +98,11 @@ const K2: Key[] = [
   { t: 15.04, pos: [0, 4.3, 15.8], look: [0, 4.5, -6], fov: 58 },
 ];
 const S2 = ({ t, f }: Ctx) => {
-  const gK = seg(t, 6.63, 7.18, Easing.out(Easing.back(1.7)));
-  const rK = seg(t, 9.91, 10.46, Easing.out(Easing.back(1.7)));
+  const gK = seg(t, 6.2, 6.75, Easing.out(Easing.back(1.7)));
+  const rK = seg(t, 9.3, 9.85, Easing.out(Easing.back(1.7)));
   const sK = seg(t, 11.93, 12.48, Easing.out(Easing.back(1.7)));
-  const greenH = 8.0 * seg(t, 6.63, 8.2, Easing.out(Easing.cubic));
-  const redH = 1.3 * seg(t, 9.91, 11.0, Easing.out(Easing.cubic));
+  const greenH = 8.0 * seg(t, 6.01, 7.6, Easing.out(Easing.cubic));
+  const redH = 1.3 * seg(t, 9.3, 10.6, Easing.out(Easing.cubic));
   return (<>
     <Cam t={t} keys={K2} impacts={[[6.7, 0.09], [10.0, 0.09]]} />
     <Lights warm="#ffe9c4" />
@@ -114,9 +114,9 @@ const S2 = ({ t, f }: Ctx) => {
     <Box p={[4.2, redH / 2, -8.2]} s={[3.2, Math.max(redH, 0.05), 0.8]} color="#e5233a" line={2} />
     <Box p={[4.2, redH + 0.35, -8.2]} s={[3.2, 0.7, 0.9]} color="#f5f7fa" line={1} />
     <Box p={[0, 0.18, -8.2]} s={[19.5, 0.36, 1.0]} color="#f5f7fa" line={1} />
-    <Person p={[-7.6, 0, -4.2]} h={3.7} look={worker} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5 }} />
-    <Person p={[7.6, 0, -4.2]} h={3.7} look={worker2} f={f} pose={{ mood: "shock", arms: "head", lookX: -0.5, nerv: 0.45, sweat: 0.4 }} />
-    {gK > 0.02 && t < 9.91 ? <group position={[-4.2, 12.9, -10.0]} scale={[gK, gK, 1]}><Board p={[0, 0, 0]} w={8.6} bg="#0e2418" frame="#2fd46a" lines={[{ t: "+90,000", s: 88, c: "#7df0a8" }, { t: "EXPECTED", s: 64, c: "#f5f7fa" }]} /></group> : null}
+    <Person p={[-6.0, 0, -4.2]} h={3.7} look={worker} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5 }} />
+    <Person p={[6.0, 0, -4.2]} h={3.7} look={worker2} f={f} pose={{ mood: "shock", arms: "head", lookX: -0.5, nerv: 0.45, sweat: 0.4 }} />
+    {gK > 0.02 && t < 9.3 ? <group position={[-4.2, 12.9, -10.0]} scale={[gK, gK, 1]}><Board p={[0, 0, 0]} w={8.6} bg="#0e2418" frame="#2fd46a" lines={[{ t: "+90,000", s: 88, c: "#7df0a8" }, { t: "EXPECTED", s: 64, c: "#f5f7fa" }]} /></group> : null}
     {rK > 0.02 && t < 11.93 ? <group position={[4.2, 12.9, -10.0]} scale={[rK, rK, 1]}><Board p={[0, 0, 0]} w={8.6} bg="#2a0f14" frame="#e5233a" lines={[{ t: "-6,000", s: 88, c: "#ff9a8a" }, { t: "ACTUAL", s: 64, c: "#f5f7fa" }]} /></group> : null}
     {sK > 0.02 ? <group position={[0, 6.9, -9.4]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[12.4, 0.95]} text="SECOND TIME IN 5 MONTHS" bg="#101828" fg="#8ae8ff" size={62} frame="#38b6d9" /></group> : null}
   </>);
@@ -124,8 +124,8 @@ const S2 = ({ t, f }: Ctx) => {
 
 /* =================== S3 15.04 – 23.78  revisions: October + September rewritten down, -78K =================== */
 const K3: Key[] = [
-  { t: 15.04, pos: [0, 4.4, 17.4], look: [0, 4.4, -6], fov: 60 },
-  { t: 23.78, pos: [0, 4.2, 15.6], look: [0, 4.4, -6], fov: 58 },
+  { t: 15.04, pos: [0, 4.4, 16.6], look: [0, 4.4, -6], fov: 60 },
+  { t: 23.78, pos: [0, 4.2, 15.2], look: [0, 4.4, -6], fov: 58 },
 ];
 const S3 = ({ t, f }: Ctx) => {
   const bK = seg(t, 15.04, 15.59, Easing.out(Easing.back(1.7)));
@@ -136,17 +136,17 @@ const S3 = ({ t, f }: Ctx) => {
     <Lights warm="#ffe9c4" />
     <Floor kind="tile" a="#1a1626" b="#130f1d" unit={2.6} w={58} d={48} />
     <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#201a30" line={0} />
-    {/* the revision desk: paper stacks, a red pencil, an official rewriting */}
-    <Box p={[0, 1.0, -5.2]} s={[9.2, 0.35, 2.2]} color="#3a2a3a" line={2} />
-    <Box p={[-2.6, 1.5, -5.2]} s={[1.6, 0.9, 1.4]} color="#f5f7fa" line={1} />
-    <Box p={[-2.5, 1.62, -5.1]} s={[1.4, 0.75, 1.2]} color="#e8e8f0" rot={[0, 0.15, 0]} line={1} />
-    <Box p={[2.6, 1.5, -5.2]} s={[1.6, 0.9, 1.4]} color="#dfe8ff" line={1} />
-    <Box p={[0.4, 1.35, -4.6]} s={[0.18, 0.18, 1.6]} color="#e5233a" rot={[0.5, 0, 0]} line={0} />
-    <Person p={[-5.6, 0, -4.4]} h={3.7} look={official} f={f} pose={{ mood: "worry", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5, nerv: 0.3 }} />
-    <Person p={[5.6, 0, -4.4]} h={3.7} look={worker2} f={f} pose={{ mood: "deadpan", arms: "hold", lookX: -0.5 }} />
+    {/* the revision desk: paper stacks, a red pencil lying flat, an official rewriting */}
+    <Box p={[0, 1.0, -4.6]} s={[9.2, 0.35, 2.2]} color="#3a2a3a" line={2} />
+    <Box p={[-2.6, 1.5, -4.6]} s={[1.6, 0.9, 1.4]} color="#f5f7fa" line={1} />
+    <Box p={[-2.5, 1.62, -4.5]} s={[1.4, 0.75, 1.2]} color="#e8e8f0" rot={[0, 0.15, 0]} line={1} />
+    <Box p={[2.6, 1.5, -4.6]} s={[1.6, 0.9, 1.4]} color="#dfe8ff" line={1} />
+    <Box p={[0.4, 1.28, -4.0]} s={[1.6, 0.16, 0.16]} color="#e5233a" rot={[0, 0.5, 0]} line={0} />
+    <Person p={[-4.8, 0, -3.8]} h={3.7} look={official} f={f} pose={{ mood: "worry", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5, nerv: 0.3 }} />
+    <Person p={[4.8, 0, -3.8]} h={3.7} look={worker2} f={f} pose={{ mood: "deadpan", arms: "hold", lookX: -0.5 }} />
     {bK > 0.02 && t < 18.79 ? <group position={[0, 13.2, -10.2]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#101828" frame="#c9a227" lines={[{ t: "OCTOBER: 165K", s: 76, c: "#ffd36a" }, { t: "DOWN TO 144K", s: 76, c: "#f5f7fa" }]} /></group> : null}
     {b2K > 0.02 && t < 21.59 ? <group position={[0, 9.6, -9.8]} scale={[b2K, b2K, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#101828" frame="#c9a227" lines={[{ t: "SEPTEMBER: 60K", s: 76, c: "#ffd36a" }, { t: "DOWN TO 3K", s: 76, c: "#f5f7fa" }]} /></group> : null}
-    {sK > 0.02 ? <group position={[0, 6.6, -9.4]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[12.4, 0.95]} text="-78,000 WIPED FROM THE RECORD" bg="#2a0f14" fg="#ff9a8a" size={56} frame="#e5233a" /></group> : null}
+    {sK > 0.02 ? <group position={[0, 6.6, -9.4]} scale={[sK, sK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#2a0f14" frame="#e5233a" lines={[{ t: "-78,000", s: 84, c: "#ff9a8a" }, { t: "WIPED FROM THE RECORD", s: 56, c: "#f5f7fa" }]} /></group> : null}
   </>);
 };
 
@@ -175,7 +175,7 @@ const S4 = ({ t, f }: Ctx) => {
     <Chair p={[-7.2, 0, -6.2]} />
     <Chair p={[-4.6, 0, -6.6]} />
     <Chair p={[7.8, 0, -6.2]} />
-    <Person p={[-5.8, 0, -4.2]} h={3.7} look={worker2} f={f} pose={{ mood: "deadpan", arms: "down", lookX: 0.5, hunch: 0.3 }} />
+    <Person p={[-5.0, 0, -4.2]} h={3.7} look={worker2} f={f} pose={{ mood: "deadpan", arms: "down", lookX: 0.5, hunch: 0.3 }} />
     <Person p={[px, 0, -6.8]} h={3.7} look={worker} f={f} pose={{ mood: "deadpan", arms: "down", walk: wk > 0.05 && wk < 0.95 ? wk * WALK * 2.2 : 0, speed: wk > 0.05 && wk < 0.95 ? 0.6 : 0, lookX: 0.6 }} />
     {bK > 0.02 && t < 27.15 ? <group position={[0, 13.2, -10.2]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#101828" frame="#38b6d9" lines={[{ t: "UNEMPLOYMENT: 4.0%", s: 80, c: "#8ae8ff" }, { t: "IT FELL. BUT WHY?", s: 64, c: "#f5f7fa" }]} /></group> : null}
     {b2K > 0.02 && t < 32.65 ? <group position={[0, 9.6, -9.8]} scale={[b2K, b2K, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#2a0f14" frame="#e5233a" lines={[{ t: "178,000 LEFT", s: 80, c: "#ff9a8a" }, { t: "THE WORKFORCE", s: 72, c: "#f5f7fa" }]} /></group> : null}
@@ -203,9 +203,9 @@ const S5 = ({ t, f }: Ctx) => {
     <Box p={[1.8, barH / 2, -8.2]} s={[2.4, Math.max(barH, 0.05), 0.8]} color="#2fd46a" line={2} />
     <Box p={[1.8, barH + 0.35, -8.2]} s={[2.4, 0.7, 0.9]} color="#f5f7fa" line={1} />
     <Box p={[-1.6, 0.18, -8.2]} s={[15.0, 0.36, 1.0]} color="#f5f7fa" line={1} />
-    <DeskSet p={[6.9, 0, -6.2]} flip />
-    <Person p={[-5.2, 0, -4.2]} h={3.7} look={worker} f={f} pose={{ mood: "deadpan", arms: "up", lookX: 0.5 }} />
-    <Person p={[5.2, 0, -4.2]} h={3.7} look={worker2} f={f} pose={{ mood: "worry", arms: "head", lookX: -0.5, nerv: 0.35 }} />
+    <DeskSet p={[6.0, 0, -6.2]} flip />
+    <Person p={[-4.8, 0, -4.2]} h={3.7} look={worker} f={f} pose={{ mood: "deadpan", arms: "up", lookX: 0.5 }} />
+    <Person p={[4.8, 0, -4.2]} h={3.7} look={worker2} f={f} pose={{ mood: "worry", arms: "head", lookX: -0.5, nerv: 0.35 }} />
     {bK > 0.02 && t < 36.53 ? <group position={[0, 13.2, -10.2]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#0e2418" frame="#2fd46a" lines={[{ t: "WAGES: +3% ONLY", s: 80, c: "#7df0a8" }, { t: "OVER THE YEAR", s: 64, c: "#f5f7fa" }]} /></group> : null}
     {sK > 0.02 ? <group position={[0, 9.6, -9.8]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[12.4, 0.95]} text="PRIVATE HIRING: +6,000" bg="#101828" fg="#8ae8ff" size={68} frame="#38b6d9" /></group> : null}
   </>);
@@ -233,8 +233,8 @@ const S6 = ({ t, f }: Ctx) => {
     <Box p={[0, 8.6, -8.0]} s={[17.0, 1.2, 1.2]} color="#d8d8e2" line={2} />
     <Box p={[0, 9.6, -8.0]} s={[12.0, 1.0, 1.2]} color="#c9a227" line={2} />
     <Person p={[0, 1.25, -4.6]} h={3.7} look={chairFed} f={f} pose={{ mood: "worry", arms: "down", lookX: 0, nerv: 0.35, hunch: 0.3 }} />
-    <Person p={[-5.4, 0, -4.2]} h={3.7} look={official} f={f} pose={{ mood: "deadpan", arms: "hold", lookX: 0.5 }} />
-    <Person p={[5.4, 0, -4.2]} h={3.7} look={official} f={f} pose={{ mood: "deadpan", arms: "hold", lookX: -0.5 }} />
+    <Person p={[-4.8, 0, -4.2]} h={3.7} look={official} f={f} pose={{ mood: "deadpan", arms: "hold", lookX: 0.5 }} />
+    <Person p={[4.8, 0, -4.2]} h={3.7} look={official} f={f} pose={{ mood: "deadpan", arms: "hold", lookX: -0.5 }} />
     {bK > 0.02 && t < 43.37 ? <group position={[0, 13.2, -10.2]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#101828" frame="#c9a227" lines={[{ t: "THE FED DECIDES", s: 80, c: "#ffd36a" }, { t: "NEXT WEEK", s: 80, c: "#f5f7fa" }]} /></group> : null}
     {sK > 0.02 ? <group position={[0, 9.6, -9.8]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[12.4, 0.95]} text="ONE REPORT. A HARDER CALL." bg="#2a0f14" fg="#ff9a8a" size={62} frame="#e5233a" /></group> : null}
   </>);
@@ -259,8 +259,8 @@ const S7 = ({ t, f }: Ctx) => {
     <Building p={[8.8, 0, -11.5]} s={[3.4, 7.5, 3]} color="#1d1d30" seed={7} />
     <Building p={[-4.6, 0, -12]} s={[3.0, 5.0, 3]} color="#282840" seed={5} />
     <Building p={[4.8, 0, -12]} s={[3.0, 5.6, 3]} color="#202038" seed={9} />
-    <Person p={[-5.4, 0, -5.2]} h={3.85} look={worker} f={f} pose={{ mood: "deadpan", arms: "down", lookX: 0.5 }} />
-    <Person p={[5.4, 0, -5.2]} h={3.85} look={worker2} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.5 }} />
+    <Person p={[-4.8, 0, -5.2]} h={3.85} look={worker} f={f} pose={{ mood: "deadpan", arms: "down", lookX: 0.5 }} />
+    <Person p={[4.8, 0, -5.2]} h={3.85} look={worker2} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.5 }} />
     <Plant p={[-9.2, 0, -3.6]} />
     <Plant p={[9.2, 0, -3.6]} />
     {bK > 0.02 ? <group position={[0, 12.4, -10.0]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.2} bg="#2a0f14" frame="#e5233a" lines={[{ t: "CUT, HOLD,", s: 84, c: "#ff9a8a" }, { t: "OR HIKE?", s: 84, c: "#f5f7fa" }]} /></group> : null}
