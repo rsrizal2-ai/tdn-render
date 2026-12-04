@@ -168,7 +168,7 @@ const S3 = ({ t, f }: Ctx) => {
     <Floor kind="tile" a="#1d1426" b="#150e1d" unit={2.6} w={60} d={52} />
     <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#241430" line={0} />
     {/* the false rumour, giant on a phone screen */}
-    {pK > 0.02 ? <group position={[0, 6.2, -5.2]} scale={[pK, pK, 1]}>
+    {pK > 0.02 && t < 27.5 ? <group position={[0, 6.2, -5.2]} scale={[pK, pK, 1]}>
       <Box p={[0, 0, 0]} s={[3.6, 6.2, 0.2]} color="#101828" line={2} />
       <CanvasPlane p={[0, 0, 0.12]} s={[3.3, 5.9]} px={[384, 686]} draw={(c, W, H) => {
         c.fillStyle = "#7a1020"; c.fillRect(0, 0, W, H);
@@ -180,14 +180,14 @@ const S3 = ({ t, f }: Ctx) => {
     {/* the lie spreads: red dots ripple out from the phone */}
     {dots.map((d, i) => {
       const k = clamp((spreadK * 6 - i) / 1);
-      if (k <= 0.02) { return null; }
+      if (k <= 0.02 || t >= 27.5) { return null; }
       return <Ball key={i} p={[d.x * (0.4 + 0.6 * k), d.y, -4.6]} r={0.22 + 0.1 * k} color="#e5233a" />;
     })}
     <Person p={[-4.6, 0, -2.6]} h={3.85} look={student} f={f} pose={{ mood: "shock", arms: "point", armK: 0.85, armR: [0.9, 0.4], lookX: 0.5 }} />
     <Person p={[4.6, 0, -2.6]} h={3.8} look={analyst} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.5 }} />
     <Plant p={[8.6, 0, -4.4]} />
     {stK > 0.02 ? <group position={[0, 13.6, -10]} scale={[stK, stK, 1]}><Stamp p={[0, 0, 0]} w={11.6} text="NOT TRUE" color="#2fd46a" /></group> : null}
-    {bK > 0.02 ? <group position={[0, 10.2, -10]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#0d2f1a" frame="#2fd46a" lines={[{ t: "THE LIE TRAVELLED", s: 60, c: "#8affc1" }, { t: "FASTER THAN FACTS", s: 60, c: "#f5f7fa" }]} /></group> : null}
+    {bK > 0.02 ? <group position={[0, 9.4, -10]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#0d2f1a" frame="#2fd46a" lines={[{ t: "THE LIE TRAVELLED", s: 60, c: "#8affc1" }, { t: "FASTER THAN FACTS", s: 60, c: "#f5f7fa" }]} /></group> : null}
   </>);
 };
 

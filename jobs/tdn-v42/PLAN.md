@@ -42,7 +42,8 @@ Stills QA:
 - Round 1 — run 47389014474 (frames 15/270/750/1150/1420/1900/2100): hook board + sign clean; S3 phone clean; S4 city panel + 39 DEAD board clean; S6 closing board + brand sign clean. Defects: S2 Morning Star flag clipped at the left edge (pole x -6.3); S4 bar numbers 62/69 drawn on the bar ends, low contrast / half-obscured; S5 shelter building too dark, blends into the wall; S6 desk a big white slab dominating the frame.
 - Fix commit (next): flag pole -6.3 -> -5.8, flag centre -5.55 -> -5.05; S4 bars shortened (x1 W-40 -> W-120), numbers right-aligned white at W-40; S5 floor/wall/building lightened (#12201a/#16281e/#2e3a2c -> #1a2e22/#223626/#4a5a44) + lighter roof strip; S6 desk w 5.2 -> 4.4, top #7a8698.
 - Round 2 — run 47391090197 (frames 15/270/750/1150/1420/1900/2100): PASS. Flag fully in frame; bar numbers 62/69 clean white right-aligned; shelter reads (lighter building + roof strip); desk grey-blue and narrower. No further defects.
-Final render: run (pending — dispatched after round 2 PASS).
+Final render: run 47392623981 — SUCCESS (1h12m13s). MP4 verified: 1080x1920, 30 fps, 71.17 s, 22,461,084 bytes, -15.6 LUFS / -4.43 dBTP. Frame grabs: hook (0.5 s) 62 DEAD clean; closing (70.5 s) brand sign clean. DEFECT found in mid grab (30 s): the rumour phone covers the middle of the "THE LIE TRAVELLED / FASTER THAN FACTS" board (27.5-31.19 s) — board text unreadable in that window; stamp NOT TRUE still readable. Fix: hide phone + dots at t>=27.5, board y 10.2 -> 9.4. Stills round 3 (run pending) checks frame 900 (30 s); final render round 2 to follow.
+NOTE: the v1 MP4 (run 47392623981) is in the kit folder as the on-time fallback for the 04:00 session; replace with the fixed re-render when it lands.
 
 NOTE — environment: /home/hatch writes failed with "Disk quota exceeded"
 from ~17:06 UTC 4 Dec (btrfs subvolume quota; 45G free filesystem-wide).
