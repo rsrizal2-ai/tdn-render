@@ -99,8 +99,8 @@ const S1 = ({ t, f }: Ctx) => {
     <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#101c36" line={0} />
     {/* night strait: moon glow + a jet silhouette trailing fire */}
     <Glow p={[6.5, 9.2, -10.6]} r={2.6} color="#e8eef7" o={0.5} />
-    <Glow p={[-3.2, 8.2, -10.5]} r={2.2} color="#ff7a2a" o={0.55} />
-    <Jet p={[-3.2, 8.0, -9.0]} rot={[0, 0, -0.5]} s={1.1} />
+    <Glow p={[-3.2, 8.2, -10.5]} r={2.8} color="#ff7a2a" o={0.7} />
+    <Jet p={[-3.2, 8.0, -9.0]} rot={[0, 0, -0.5]} s={1.1} color="#4a4a5e" />
     <Box p={[-6.4, 0.35, -6.6]} s={[10.5, 0.7, 7.5]} color="#12365e" line={2} />
     <Box p={[6.4, 0.35, -6.6]} s={[10.5, 0.7, 7.5]} color="#12365e" line={2} />
     <Person p={[-4.6, 0, -4.2]} h={3.7} look={reporter} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5 }} />
@@ -134,10 +134,12 @@ const S2 = ({ t, f }: Ctx) => {
     <Glow p={[jx + 1.6, jy + 0.9, -8.5]} r={1.1} color="#8a8a9a" o={0.4} />
     <Glow p={[jx + 2.6, jy + 1.4, -8.5]} r={0.8} color="#8a8a9a" o={0.3} />
     <Glow p={[jx + 0.9, jy + 0.4, -8.5]} r={1.4} color="#ff7a2a" o={0.35} />
-    {/* the pilot under his parachute, down on the water */}
+    {/* the pilot under his parachute, down on the water — canopy low, strings to his shoulders */}
     {chK > 0.02 ? <group position={[2.6, 0, -4.6]} scale={[chK, chK, 1]}>
-      <Box p={[0, 6.4, 0]} s={[4.6, 0.35, 0.4]} color="#e8eef7" line={2} />
-      <Box p={[0, 6.7, 0]} s={[3.4, 0.3, 0.4]} color="#e5233a" line={2} />
+      <Box p={[0, 4.35, 0]} s={[4.6, 0.35, 0.4]} color="#e8eef7" line={2} />
+      <Box p={[0, 4.65, 0]} s={[3.4, 0.3, 0.4]} color="#e5233a" line={2} />
+      <Box p={[-1.6, 3.5, 0]} s={[0.08, 1.7, 0.08]} color="#f5f7fa" line={0} />
+      <Box p={[1.6, 3.5, 0]} s={[0.08, 1.7, 0.08]} color="#f5f7fa" line={0} />
     </group> : null}
     {chK > 0.02 ? <Person p={[2.6, -0.35, -4.6]} h={3.0} look={pilot} f={f} pose={{ mood: "worry", arms: "hold", lookX: -0.5 }} /> : null}
     <Person p={[-4.8, 0, -4.2]} h={3.7} look={reporter} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5 }} />
@@ -174,7 +176,7 @@ const S3 = ({ t, f }: Ctx) => {
     </group>
     <Person p={[-2.2, 1.05, -5.2]} h={2.4} look={officer} f={f} pose={{ mood: "smile", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.6 }} />
     <Person p={[3.8, -0.35, -4.4]} h={2.8} look={pilot} f={f} pose={{ mood: "smile", arms: "hold", lookX: -0.5 }} />
-    <Box p={[3.8, 0.15, -4.4]} s={[3.0, 0.3, 2.0]} color="#e5632a" line={2} />
+    <Box p={[3.8, 0.45, -4.4]} s={[3.4, 0.45, 2.2]} color="#e5632a" line={2} />
     <Person p={[-5.2, 0, -4.2]} h={3.7} look={reporter} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5 }} />
     {bK > 0.02 ? <group position={[0, 12.8, -10.2]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#0a2436" frame="#38b6d9" lines={[{ t: "A ROBOT BOAT", s: 92, c: "#8ae8ff" }, { t: "SAVED HIM", s: 88, c: "#f5f7fa" }]} /></group> : null}
     {sK > 0.02 ? <group position={[0, 9.7, -9.8]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[12.4, 0.95]} text="THE SARONIC CORSAIR" bg="#101828" fg="#ffd36a" size={68} frame="#c9a227" /></group> : null}
