@@ -54,3 +54,7 @@ brand sign high at y=8.2.
 — from words.json sentence starts.
 **SFX:** 16 sparse events; mix normalised −15 LUFS (−15.8 LUFS / −1.5 dBTP).
 **Release slot:** FB 06:00 grid slot, 6 Dec 2026 (parent releases).
+**Render:** run 47549433849 SUCCESS (~41 min). MP4 verified: 1080x1920,
+30 fps, 45.0 s, 19.7 MB, −15.7 LUFS integrated (ebur128). MP4 frame grabs
+(0.5s hook / 22.5s mid / 44.4s closing) all PASS. Stills QA: round 1 run
+47547976956 (3 defects fixed), round 2 run 47548893420 PASS.
