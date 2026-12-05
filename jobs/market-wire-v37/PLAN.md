@@ -33,4 +33,11 @@ Cuts: [0, 8.04, 23.94, 40.36, 50.88, 54.96] — 1651 frames @30fps.
 Composition: MarketWireV37, 720x1280, render scale 1.5, gl swangle, concurrency 3.
 Title: "80% of Tesla's Future Is a Robot"
 Kit: ~/workspace/market-wire/thirty-seventh-reel/
-Production only — the 13:00 session releases. NFA final-frame check mandatory.
+Stills QA round 1 — run 47570148614 (frames 15/320/620/950/1250/1620):
+hook f15 "80% / OF TESLA'S FUTURE" big and clean; S2 "OPTIMUS / 80% OF
+REVENUE" clean; S2 "ROUGH GUESSES / BUT THE BET IS REAL" clean; S3
+"USEFUL ROBOT / END OF 2027" clean; S4 "10x HARDER / TO MAKE THAN
+DESIGN" clean; final f1620 NOT FINANCIAL ADVICE board big, bull far left
+and small, board clear — mandatory check PASS (stills; re-verify from
+the final MP4). No defects found — straight to final render.
+Final render — run 47570634974:
