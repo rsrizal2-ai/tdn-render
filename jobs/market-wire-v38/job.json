@@ -1,0 +1,29 @@
+{
+ "composition": "MarketWireV38",
+ "durationInFrames": 1632,
+ "fps": 30,
+ "height": 1280,
+ "job": "market-wire-v38",
+ "output": "market-wire-38-1-5-trillion-military-budget.mp4",
+ "render": {
+  "concurrency": 3,
+  "gl": "swangle",
+  "scale": 1.5
+ },
+ "stills": {
+  "frames": [
+   15,
+   210,
+   450,
+   750,
+   950,
+   1100,
+   1250,
+   1560,
+   1620
+  ],
+  "scale": 0.4
+ },
+ "video": "The Market Wire #38 — $1.5 Trillion. The Biggest Military Budget Ever. (4 Dec 2026)",
+ "width": 720
+}

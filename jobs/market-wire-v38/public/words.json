@@ -1,0 +1,792 @@
+[
+ {
+  "word": "One",
+  "start": 0.0,
+  "end": 0.41
+ },
+ {
+  "word": "point",
+  "start": 0.41,
+  "end": 0.69
+ },
+ {
+  "word": "five",
+  "start": 0.69,
+  "end": 1.02
+ },
+ {
+  "word": "trillion",
+  "start": 1.02,
+  "end": 1.65
+ },
+ {
+  "word": "dollars",
+  "start": 1.65,
+  "end": 2.2
+ },
+ {
+  "word": "The",
+  "start": 2.3,
+  "end": 2.39
+ },
+ {
+  "word": "biggest",
+  "start": 2.39,
+  "end": 2.85
+ },
+ {
+  "word": "military",
+  "start": 2.85,
+  "end": 3.29
+ },
+ {
+  "word": "budget",
+  "start": 3.29,
+  "end": 3.64
+ },
+ {
+  "word": "in",
+  "start": 3.64,
+  "end": 3.86
+ },
+ {
+  "word": "American",
+  "start": 3.86,
+  "end": 4.38
+ },
+ {
+  "word": "history",
+  "start": 4.38,
+  "end": 4.81
+ },
+ {
+  "word": "and",
+  "start": 4.81,
+  "end": 5.15
+ },
+ {
+  "word": "Trump",
+  "start": 5.15,
+  "end": 5.38
+ },
+ {
+  "word": "says",
+  "start": 5.38,
+  "end": 5.63
+ },
+ {
+  "word": "it",
+  "start": 5.63,
+  "end": 5.76
+ },
+ {
+  "word": "cannot",
+  "start": 5.76,
+  "end": 6.28
+ },
+ {
+  "word": "be",
+  "start": 6.28,
+  "end": 6.44
+ },
+ {
+  "word": "cut",
+  "start": 6.44,
+  "end": 6.92
+ },
+ {
+  "word": "On",
+  "start": 6.92,
+  "end": 7.07
+ },
+ {
+  "word": "Friday",
+  "start": 7.07,
+  "end": 7.51
+ },
+ {
+  "word": "Donald",
+  "start": 7.51,
+  "end": 7.86
+ },
+ {
+  "word": "Trump",
+  "start": 7.86,
+  "end": 8.06
+ },
+ {
+  "word": "became",
+  "start": 8.06,
+  "end": 8.35
+ },
+ {
+  "word": "the",
+  "start": 8.35,
+  "end": 8.42
+ },
+ {
+  "word": "first",
+  "start": 8.42,
+  "end": 8.85
+ },
+ {
+  "word": "sitting",
+  "start": 8.85,
+  "end": 9.22
+ },
+ {
+  "word": "president",
+  "start": 9.22,
+  "end": 9.7
+ },
+ {
+  "word": "at",
+  "start": 9.7,
+  "end": 9.88
+ },
+ {
+  "word": "the",
+  "start": 9.88,
+  "end": 10.05
+ },
+ {
+  "word": "Reagan",
+  "start": 10.05,
+  "end": 10.48
+ },
+ {
+  "word": "Defense",
+  "start": 10.48,
+  "end": 10.87
+ },
+ {
+  "word": "Forum",
+  "start": 10.87,
+  "end": 11.21
+ },
+ {
+  "word": "demanding",
+  "start": 11.34,
+  "end": 11.94
+ },
+ {
+  "word": "his",
+  "start": 11.94,
+  "end": 12.18
+ },
+ {
+  "word": "one",
+  "start": 12.18,
+  "end": 12.5
+ },
+ {
+  "word": "point",
+  "start": 12.5,
+  "end": 12.75
+ },
+ {
+  "word": "five",
+  "start": 12.75,
+  "end": 13.02
+ },
+ {
+  "word": "trillion",
+  "start": 13.02,
+  "end": 13.58
+ },
+ {
+  "word": "dollar",
+  "start": 13.58,
+  "end": 13.85
+ },
+ {
+  "word": "budget",
+  "start": 13.85,
+  "end": 14.39
+ },
+ {
+  "word": "The",
+  "start": 14.39,
+  "end": 14.46
+ },
+ {
+  "word": "plan",
+  "start": 14.46,
+  "end": 14.74
+ },
+ {
+  "word": "is",
+  "start": 14.74,
+  "end": 14.97
+ },
+ {
+  "word": "one",
+  "start": 14.97,
+  "end": 15.36
+ },
+ {
+  "word": "point",
+  "start": 15.36,
+  "end": 15.66
+ },
+ {
+  "word": "one",
+  "start": 15.66,
+  "end": 15.95
+ },
+ {
+  "word": "five",
+  "start": 15.95,
+  "end": 16.28
+ },
+ {
+  "word": "trillion",
+  "start": 16.28,
+  "end": 16.95
+ },
+ {
+  "word": "in",
+  "start": 16.95,
+  "end": 17.12
+ },
+ {
+  "word": "regular",
+  "start": 17.12,
+  "end": 17.5
+ },
+ {
+  "word": "funding",
+  "start": 17.5,
+  "end": 17.88
+ },
+ {
+  "word": "plus",
+  "start": 17.88,
+  "end": 18.31
+ },
+ {
+  "word": "three",
+  "start": 18.31,
+  "end": 18.62
+ },
+ {
+  "word": "hundred",
+  "start": 18.62,
+  "end": 18.87
+ },
+ {
+  "word": "fifty",
+  "start": 18.87,
+  "end": 19.24
+ },
+ {
+  "word": "billion",
+  "start": 19.24,
+  "end": 19.79
+ },
+ {
+  "word": "to",
+  "start": 19.79,
+  "end": 19.93
+ },
+ {
+  "word": "rebuild",
+  "start": 19.93,
+  "end": 20.43
+ },
+ {
+  "word": "America's",
+  "start": 20.43,
+  "end": 20.84
+ },
+ {
+  "word": "weapons",
+  "start": 20.84,
+  "end": 21.22
+ },
+ {
+  "word": "factories",
+  "start": 21.22,
+  "end": 21.74
+ },
+ {
+  "word": "forty-two",
+  "start": 21.74,
+  "end": 22.48
+ },
+ {
+  "word": "percent",
+  "start": 22.48,
+  "end": 22.86
+ },
+ {
+  "word": "more",
+  "start": 22.86,
+  "end": 23.1
+ },
+ {
+  "word": "than",
+  "start": 23.1,
+  "end": 23.25
+ },
+ {
+  "word": "this",
+  "start": 23.25,
+  "end": 23.44
+ },
+ {
+  "word": "year",
+  "start": 23.44,
+  "end": 23.71
+ },
+ {
+  "word": "It",
+  "start": 23.87,
+  "end": 23.95
+ },
+ {
+  "word": "funds",
+  "start": 23.95,
+  "end": 24.27
+ },
+ {
+  "word": "the",
+  "start": 24.27,
+  "end": 24.45
+ },
+ {
+  "word": "Golden",
+  "start": 24.45,
+  "end": 24.93
+ },
+ {
+  "word": "Dome",
+  "start": 24.93,
+  "end": 25.21
+ },
+ {
+  "word": "shield",
+  "start": 25.21,
+  "end": 25.83
+ },
+ {
+  "word": "a",
+  "start": 25.83,
+  "end": 25.94
+ },
+ {
+  "word": "Golden",
+  "start": 25.94,
+  "end": 26.41
+ },
+ {
+  "word": "Fleet",
+  "start": 26.41,
+  "end": 26.87
+ },
+ {
+  "word": "with",
+  "start": 26.87,
+  "end": 27.03
+ },
+ {
+  "word": "a",
+  "start": 27.03,
+  "end": 27.16
+ },
+ {
+  "word": "new",
+  "start": 27.16,
+  "end": 27.41
+ },
+ {
+  "word": "Trump",
+  "start": 27.41,
+  "end": 27.76
+ },
+ {
+  "word": "class",
+  "start": 27.76,
+  "end": 28.09
+ },
+ {
+  "word": "battleship",
+  "start": 28.09,
+  "end": 28.67
+ },
+ {
+  "word": "and",
+  "start": 28.67,
+  "end": 29.0
+ },
+ {
+  "word": "a",
+  "start": 29.0,
+  "end": 29.13
+ },
+ {
+  "word": "troop",
+  "start": 29.13,
+  "end": 29.46
+ },
+ {
+  "word": "pay",
+  "start": 29.46,
+  "end": 29.69
+ },
+ {
+  "word": "raise",
+  "start": 29.69,
+  "end": 30.08
+ },
+ {
+  "word": "But",
+  "start": 30.08,
+  "end": 30.46
+ },
+ {
+  "word": "here",
+  "start": 30.46,
+  "end": 30.68
+ },
+ {
+  "word": "is",
+  "start": 30.68,
+  "end": 30.78
+ },
+ {
+  "word": "the",
+  "start": 30.78,
+  "end": 30.85
+ },
+ {
+  "word": "twist",
+  "start": 30.85,
+  "end": 31.4
+ },
+ {
+  "word": "Trump",
+  "start": 31.4,
+  "end": 31.66
+ },
+ {
+  "word": "claims",
+  "start": 31.66,
+  "end": 32.01
+ },
+ {
+  "word": "China",
+  "start": 32.01,
+  "end": 32.55
+ },
+ {
+  "word": "spends",
+  "start": 32.55,
+  "end": 32.93
+ },
+ {
+  "word": "over",
+  "start": 32.93,
+  "end": 33.15
+ },
+ {
+  "word": "four",
+  "start": 33.15,
+  "end": 33.63
+ },
+ {
+  "word": "trillion",
+  "start": 33.63,
+  "end": 34.33
+ },
+ {
+  "word": "dollars",
+  "start": 34.33,
+  "end": 34.79
+ },
+ {
+  "word": "on",
+  "start": 34.79,
+  "end": 34.89
+ },
+ {
+  "word": "its",
+  "start": 34.89,
+  "end": 35.01
+ },
+ {
+  "word": "military",
+  "start": 35.01,
+  "end": 35.67
+ },
+ {
+  "word": "China's",
+  "start": 35.67,
+  "end": 36.11
+ },
+ {
+  "word": "official",
+  "start": 36.11,
+  "end": 36.5
+ },
+ {
+  "word": "budget",
+  "start": 36.5,
+  "end": 36.86
+ },
+ {
+  "word": "is",
+  "start": 36.86,
+  "end": 37.12
+ },
+ {
+  "word": "two",
+  "start": 37.12,
+  "end": 37.42
+ },
+ {
+  "word": "hundred",
+  "start": 37.42,
+  "end": 37.71
+ },
+ {
+  "word": "seventy-seven",
+  "start": 37.71,
+  "end": 38.59
+ },
+ {
+  "word": "billion",
+  "start": 38.59,
+  "end": 39.03
+ },
+ {
+  "word": "Democrats",
+  "start": 39.19,
+  "end": 39.77
+ },
+ {
+  "word": "who",
+  "start": 39.77,
+  "end": 40.01
+ },
+ {
+  "word": "just",
+  "start": 40.01,
+  "end": 40.25
+ },
+ {
+  "word": "won",
+  "start": 40.25,
+  "end": 40.47
+ },
+ {
+  "word": "both",
+  "start": 40.47,
+  "end": 40.75
+ },
+ {
+  "word": "houses",
+  "start": 40.75,
+  "end": 41.31
+ },
+ {
+  "word": "say",
+  "start": 41.31,
+  "end": 41.47
+ },
+ {
+  "word": "they",
+  "start": 41.47,
+  "end": 41.56
+ },
+ {
+  "word": "will",
+  "start": 41.56,
+  "end": 41.68
+ },
+ {
+  "word": "block",
+  "start": 41.68,
+  "end": 42.05
+ },
+ {
+  "word": "it",
+  "start": 42.05,
+  "end": 42.37
+ },
+ {
+  "word": "and",
+  "start": 42.37,
+  "end": 42.65
+ },
+ {
+  "word": "the",
+  "start": 42.65,
+  "end": 42.71
+ },
+ {
+  "word": "Pentagon",
+  "start": 42.71,
+  "end": 43.24
+ },
+ {
+  "word": "is",
+  "start": 43.24,
+  "end": 43.34
+ },
+ {
+  "word": "quietly",
+  "start": 43.34,
+  "end": 43.98
+ },
+ {
+  "word": "planning",
+  "start": 43.98,
+  "end": 44.36
+ },
+ {
+  "word": "for",
+  "start": 44.36,
+  "end": 44.52
+ },
+ {
+  "word": "a",
+  "start": 44.52,
+  "end": 44.55
+ },
+ {
+  "word": "four",
+  "start": 44.55,
+  "end": 44.96
+ },
+ {
+  "word": "hundred",
+  "start": 44.96,
+  "end": 45.34
+ },
+ {
+  "word": "billion",
+  "start": 45.34,
+  "end": 45.78
+ },
+ {
+  "word": "dollar",
+  "start": 45.78,
+  "end": 46.06
+ },
+ {
+  "word": "cut",
+  "start": 46.06,
+  "end": 46.55
+ },
+ {
+  "word": "Twenty",
+  "start": 46.55,
+  "end": 47.06
+ },
+ {
+  "word": "top",
+  "start": 47.06,
+  "end": 47.37
+ },
+ {
+  "word": "generals",
+  "start": 47.37,
+  "end": 47.85
+ },
+ {
+  "word": "signed",
+  "start": 47.85,
+  "end": 48.1
+ },
+ {
+  "word": "a",
+  "start": 48.1,
+  "end": 48.13
+ },
+ {
+  "word": "letter",
+  "start": 48.13,
+  "end": 48.44
+ },
+ {
+  "word": "begging",
+  "start": 48.44,
+  "end": 49.05
+ },
+ {
+  "word": "Congress",
+  "start": 49.05,
+  "end": 49.46
+ },
+ {
+  "word": "to",
+  "start": 49.46,
+  "end": 49.54
+ },
+ {
+  "word": "fund",
+  "start": 49.54,
+  "end": 49.82
+ },
+ {
+  "word": "it",
+  "start": 49.82,
+  "end": 50.13
+ },
+ {
+  "word": "So",
+  "start": 50.13,
+  "end": 50.36
+ },
+ {
+  "word": "will",
+  "start": 50.36,
+  "end": 50.75
+ },
+ {
+  "word": "the",
+  "start": 50.75,
+  "end": 50.86
+ },
+ {
+  "word": "biggest",
+  "start": 50.86,
+  "end": 51.3
+ },
+ {
+  "word": "budget",
+  "start": 51.3,
+  "end": 51.7
+ },
+ {
+  "word": "ever",
+  "start": 51.7,
+  "end": 52.05
+ },
+ {
+  "word": "survive",
+  "start": 52.05,
+  "end": 52.41
+ },
+ {
+  "word": "Congress",
+  "start": 52.41,
+  "end": 52.9
+ },
+ {
+  "word": "Not",
+  "start": 53.02,
+  "end": 53.36
+ },
+ {
+  "word": "financial",
+  "start": 53.36,
+  "end": 53.85
+ },
+ {
+  "word": "advice",
+  "start": 53.85,
+  "end": 54.33
+ }
+]
