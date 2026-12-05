@@ -1,0 +1,697 @@
+[
+ {
+  "word": "Twelve",
+  "start": 0.0,
+  "end": 0.41
+ },
+ {
+  "word": "years",
+  "start": 0.41,
+  "end": 0.66
+ },
+ {
+  "word": "old",
+  "start": 0.66,
+  "end": 1.05
+ },
+ {
+  "word": "That",
+  "start": 1.05,
+  "end": 1.32
+ },
+ {
+  "word": "is",
+  "start": 1.32,
+  "end": 1.47
+ },
+ {
+  "word": "the",
+  "start": 1.47,
+  "end": 1.68
+ },
+ {
+  "word": "age",
+  "start": 1.68,
+  "end": 2.02
+ },
+ {
+  "word": "of",
+  "start": 2.02,
+  "end": 2.13
+ },
+ {
+  "word": "the",
+  "start": 2.13,
+  "end": 2.34
+ },
+ {
+  "word": "boy",
+  "start": 2.34,
+  "end": 2.72
+ },
+ {
+  "word": "accused",
+  "start": 2.72,
+  "end": 3.16
+ },
+ {
+  "word": "of",
+  "start": 3.16,
+  "end": 3.26
+ },
+ {
+  "word": "killing",
+  "start": 3.26,
+  "end": 3.69
+ },
+ {
+  "word": "a",
+  "start": 3.69,
+  "end": 3.74
+ },
+ {
+  "word": "New",
+  "start": 3.74,
+  "end": 3.92
+ },
+ {
+  "word": "York",
+  "start": 3.92,
+  "end": 4.15
+ },
+ {
+  "word": "chef",
+  "start": 4.15,
+  "end": 4.55
+ },
+ {
+  "word": "who",
+  "start": 4.55,
+  "end": 4.75
+ },
+ {
+  "word": "died",
+  "start": 4.75,
+  "end": 5.0
+ },
+ {
+  "word": "one",
+  "start": 5.0,
+  "end": 5.32
+ },
+ {
+  "word": "week",
+  "start": 5.32,
+  "end": 5.56
+ },
+ {
+  "word": "later",
+  "start": 5.56,
+  "end": 5.88
+ },
+ {
+  "word": "Liang",
+  "start": 6.1,
+  "end": 6.43
+ },
+ {
+  "word": "Jie",
+  "start": 6.43,
+  "end": 6.69
+ },
+ {
+  "word": "Cai",
+  "start": 6.69,
+  "end": 7.15
+ },
+ {
+  "word": "forty",
+  "start": 7.15,
+  "end": 7.48
+ },
+ {
+  "word": "two",
+  "start": 7.48,
+  "end": 7.82
+ },
+ {
+  "word": "was",
+  "start": 7.95,
+  "end": 8.11
+ },
+ {
+  "word": "a",
+  "start": 8.11,
+  "end": 8.27
+ },
+ {
+  "word": "Chinese",
+  "start": 8.27,
+  "end": 8.79
+ },
+ {
+  "word": "immigrant",
+  "start": 8.79,
+  "end": 9.14
+ },
+ {
+  "word": "chef",
+  "start": 9.14,
+  "end": 9.6
+ },
+ {
+  "word": "heading",
+  "start": 9.6,
+  "end": 9.88
+ },
+ {
+  "word": "home",
+  "start": 9.88,
+  "end": 10.12
+ },
+ {
+  "word": "from",
+  "start": 10.12,
+  "end": 10.28
+ },
+ {
+  "word": "his",
+  "start": 10.28,
+  "end": 10.51
+ },
+ {
+  "word": "restaurant",
+  "start": 10.51,
+  "end": 10.99
+ },
+ {
+  "word": "shift",
+  "start": 10.99,
+  "end": 11.35
+ },
+ {
+  "word": "on",
+  "start": 11.35,
+  "end": 11.51
+ },
+ {
+  "word": "November",
+  "start": 11.51,
+  "end": 11.96
+ },
+ {
+  "word": "twenty",
+  "start": 11.96,
+  "end": 12.21
+ },
+ {
+  "word": "fifth",
+  "start": 12.21,
+  "end": 12.61
+ },
+ {
+  "word": "Teenagers",
+  "start": 12.76,
+  "end": 13.29
+ },
+ {
+  "word": "taunted",
+  "start": 13.29,
+  "end": 13.83
+ },
+ {
+  "word": "him",
+  "start": 13.83,
+  "end": 14.06
+ },
+ {
+  "word": "on",
+  "start": 14.06,
+  "end": 14.17
+ },
+ {
+  "word": "a",
+  "start": 14.17,
+  "end": 14.3
+ },
+ {
+  "word": "Brooklyn",
+  "start": 14.3,
+  "end": 14.7
+ },
+ {
+  "word": "subway",
+  "start": 14.7,
+  "end": 15.26
+ },
+ {
+  "word": "chased",
+  "start": 15.41,
+  "end": 15.8
+ },
+ {
+  "word": "him",
+  "start": 15.8,
+  "end": 15.91
+ },
+ {
+  "word": "onto",
+  "start": 15.91,
+  "end": 16.09
+ },
+ {
+  "word": "the",
+  "start": 16.09,
+  "end": 16.16
+ },
+ {
+  "word": "platform",
+  "start": 16.16,
+  "end": 16.8
+ },
+ {
+  "word": "and",
+  "start": 16.95,
+  "end": 17.06
+ },
+ {
+  "word": "left",
+  "start": 17.06,
+  "end": 17.28
+ },
+ {
+  "word": "him",
+  "start": 17.28,
+  "end": 17.46
+ },
+ {
+  "word": "unconscious",
+  "start": 17.46,
+  "end": 18.26
+ },
+ {
+  "word": "He",
+  "start": 18.38,
+  "end": 18.46
+ },
+ {
+  "word": "never",
+  "start": 18.46,
+  "end": 18.91
+ },
+ {
+  "word": "woke",
+  "start": 18.91,
+  "end": 19.13
+ },
+ {
+  "word": "up",
+  "start": 19.13,
+  "end": 19.5
+ },
+ {
+  "word": "Brain",
+  "start": 19.5,
+  "end": 19.83
+ },
+ {
+  "word": "surgery",
+  "start": 19.83,
+  "end": 20.23
+ },
+ {
+  "word": "could",
+  "start": 20.23,
+  "end": 20.58
+ },
+ {
+  "word": "not",
+  "start": 20.58,
+  "end": 20.79
+ },
+ {
+  "word": "save",
+  "start": 20.79,
+  "end": 21.08
+ },
+ {
+  "word": "him",
+  "start": 21.08,
+  "end": 21.39
+ },
+ {
+  "word": "He",
+  "start": 21.39,
+  "end": 21.48
+ },
+ {
+  "word": "died",
+  "start": 21.48,
+  "end": 21.75
+ },
+ {
+  "word": "on",
+  "start": 21.75,
+  "end": 21.98
+ },
+ {
+  "word": "December",
+  "start": 21.98,
+  "end": 22.36
+ },
+ {
+  "word": "fourth",
+  "start": 22.36,
+  "end": 22.86
+ },
+ {
+  "word": "Police",
+  "start": 22.86,
+  "end": 23.28
+ },
+ {
+  "word": "arrested",
+  "start": 23.28,
+  "end": 23.64
+ },
+ {
+  "word": "three",
+  "start": 23.64,
+  "end": 24.07
+ },
+ {
+  "word": "teenagers",
+  "start": 24.07,
+  "end": 24.81
+ },
+ {
+  "word": "the",
+  "start": 24.81,
+  "end": 24.91
+ },
+ {
+  "word": "youngest",
+  "start": 24.91,
+  "end": 25.34
+ },
+ {
+  "word": "just",
+  "start": 25.34,
+  "end": 25.56
+ },
+ {
+  "word": "twelve",
+  "start": 25.56,
+  "end": 26.31
+ },
+ {
+  "word": "first",
+  "start": 26.31,
+  "end": 26.68
+ },
+ {
+  "word": "charged",
+  "start": 26.68,
+  "end": 27.02
+ },
+ {
+  "word": "with",
+  "start": 27.02,
+  "end": 27.3
+ },
+ {
+  "word": "attempted",
+  "start": 27.3,
+  "end": 27.77
+ },
+ {
+  "word": "murder",
+  "start": 27.77,
+  "end": 28.39
+ },
+ {
+  "word": "Now",
+  "start": 28.39,
+  "end": 28.71
+ },
+ {
+  "word": "Brooklyn's",
+  "start": 28.71,
+  "end": 29.23
+ },
+ {
+  "word": "district",
+  "start": 29.23,
+  "end": 29.58
+ },
+ {
+  "word": "attorney",
+  "start": 29.58,
+  "end": 29.98
+ },
+ {
+  "word": "will",
+  "start": 29.98,
+  "end": 30.2
+ },
+ {
+  "word": "seek",
+  "start": 30.2,
+  "end": 30.45
+ },
+ {
+  "word": "a",
+  "start": 30.45,
+  "end": 30.51
+ },
+ {
+  "word": "murder",
+  "start": 30.51,
+  "end": 31.03
+ },
+ {
+  "word": "charge",
+  "start": 31.03,
+  "end": 31.39
+ },
+ {
+  "word": "against",
+  "start": 31.39,
+  "end": 31.66
+ },
+ {
+  "word": "the",
+  "start": 31.66,
+  "end": 31.72
+ },
+ {
+  "word": "seventeen",
+  "start": 31.72,
+  "end": 32.35
+ },
+ {
+  "word": "year",
+  "start": 32.35,
+  "end": 32.52
+ },
+ {
+  "word": "old",
+  "start": 32.52,
+  "end": 32.82
+ },
+ {
+  "word": "But",
+  "start": 32.82,
+  "end": 33.14
+ },
+ {
+  "word": "the",
+  "start": 33.14,
+  "end": 33.22
+ },
+ {
+  "word": "twelve",
+  "start": 33.22,
+  "end": 33.64
+ },
+ {
+  "word": "year",
+  "start": 33.64,
+  "end": 33.82
+ },
+ {
+  "word": "old",
+  "start": 33.82,
+  "end": 33.99
+ },
+ {
+  "word": "stays",
+  "start": 33.99,
+  "end": 34.32
+ },
+ {
+  "word": "in",
+  "start": 34.32,
+  "end": 34.43
+ },
+ {
+  "word": "family",
+  "start": 34.43,
+  "end": 34.92
+ },
+ {
+  "word": "court",
+  "start": 34.92,
+  "end": 35.23
+ },
+ {
+  "word": "where",
+  "start": 35.23,
+  "end": 35.58
+ },
+ {
+  "word": "murder",
+  "start": 35.72,
+  "end": 36.05
+ },
+ {
+  "word": "means",
+  "start": 36.05,
+  "end": 36.39
+ },
+ {
+  "word": "at",
+  "start": 36.39,
+  "end": 36.54
+ },
+ {
+  "word": "most",
+  "start": 36.54,
+  "end": 37.28
+ },
+ {
+  "word": "eighteen",
+  "start": 37.28,
+  "end": 37.71
+ },
+ {
+  "word": "months",
+  "start": 37.71,
+  "end": 38.01
+ },
+ {
+  "word": "in",
+  "start": 38.01,
+  "end": 38.1
+ },
+ {
+  "word": "detention",
+  "start": 38.1,
+  "end": 38.62
+ },
+ {
+  "word": "A",
+  "start": 38.81,
+  "end": 38.86
+ },
+ {
+  "word": "chef",
+  "start": 38.86,
+  "end": 39.29
+ },
+ {
+  "word": "who",
+  "start": 39.29,
+  "end": 39.44
+ },
+ {
+  "word": "came",
+  "start": 39.44,
+  "end": 39.68
+ },
+ {
+  "word": "to",
+  "start": 39.68,
+  "end": 39.79
+ },
+ {
+  "word": "America",
+  "start": 39.79,
+  "end": 40.17
+ },
+ {
+  "word": "to",
+  "start": 40.17,
+  "end": 40.24
+ },
+ {
+  "word": "feed",
+  "start": 40.24,
+  "end": 40.47
+ },
+ {
+  "word": "his",
+  "start": 40.47,
+  "end": 40.64
+ },
+ {
+  "word": "family",
+  "start": 40.64,
+  "end": 41.09
+ },
+ {
+  "word": "A",
+  "start": 41.22,
+  "end": 41.29
+ },
+ {
+  "word": "boy",
+  "start": 41.29,
+  "end": 41.55
+ },
+ {
+  "word": "of",
+  "start": 41.55,
+  "end": 41.64
+ },
+ {
+  "word": "twelve",
+  "start": 41.64,
+  "end": 42.21
+ },
+ {
+  "word": "What",
+  "start": 42.21,
+  "end": 42.78
+ },
+ {
+  "word": "is",
+  "start": 42.78,
+  "end": 43.13
+ },
+ {
+  "word": "justice",
+  "start": 43.13,
+  "end": 43.73
+ },
+ {
+  "word": "The",
+  "start": 43.89,
+  "end": 43.96
+ },
+ {
+  "word": "Daily",
+  "start": 43.96,
+  "end": 44.34
+ },
+ {
+  "word": "Toon",
+  "start": 44.34,
+  "end": 44.67
+ },
+ {
+  "word": "News",
+  "start": 44.67,
+  "end": 45.15
+ }
+]
