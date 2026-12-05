@@ -41,3 +41,5 @@ S8 rain at dusk — WINTER IS NOT COMING / IT IS ALREADY HERE · S9 dusk square
 words.json sentence starts.
 **SFX:** 15 sparse events; mix normalised −15 LUFS.
 **Release slot:** FB Page The Daily Toon News, FB 08:00 grid slot, 6 Dec 2026.
+
+**Render:** run 47558589574 SUCCESS (~46 min); MP4 verified 1080x1920, 30 fps, 45.46 s, 18.4 MB, -15.5 LUFS; hook/mid/closing/brand frames from the MP4 all PASS.
