@@ -1,0 +1,827 @@
+[
+ {
+  "word": "Eighty",
+  "start": 0.06,
+  "end": 0.28
+ },
+ {
+  "word": "percent",
+  "start": 0.28,
+  "end": 0.84
+ },
+ {
+  "word": "That",
+  "start": 0.84,
+  "end": 1.13
+ },
+ {
+  "word": "is",
+  "start": 1.13,
+  "end": 1.27
+ },
+ {
+  "word": "how",
+  "start": 1.27,
+  "end": 1.43
+ },
+ {
+  "word": "much",
+  "start": 1.43,
+  "end": 1.71
+ },
+ {
+  "word": "of",
+  "start": 1.71,
+  "end": 1.81
+ },
+ {
+  "word": "Tesla's",
+  "start": 1.81,
+  "end": 2.27
+ },
+ {
+  "word": "future",
+  "start": 2.27,
+  "end": 2.76
+ },
+ {
+  "word": "revenue",
+  "start": 2.76,
+  "end": 3.26
+ },
+ {
+  "word": "Elon",
+  "start": 3.4,
+  "end": 3.7
+ },
+ {
+  "word": "Musk",
+  "start": 3.7,
+  "end": 4.0
+ },
+ {
+  "word": "says",
+  "start": 4.0,
+  "end": 4.28
+ },
+ {
+  "word": "will",
+  "start": 4.28,
+  "end": 4.42
+ },
+ {
+  "word": "come",
+  "start": 4.42,
+  "end": 4.77
+ },
+ {
+  "word": "from",
+  "start": 4.77,
+  "end": 4.97
+ },
+ {
+  "word": "a",
+  "start": 4.97,
+  "end": 5.05
+ },
+ {
+  "word": "robot",
+  "start": 5.05,
+  "end": 5.62
+ },
+ {
+  "word": "that",
+  "start": 5.62,
+  "end": 5.84
+ },
+ {
+  "word": "does",
+  "start": 5.84,
+  "end": 6.07
+ },
+ {
+  "word": "not",
+  "start": 6.07,
+  "end": 6.39
+ },
+ {
+  "word": "earn",
+  "start": 6.39,
+  "end": 6.59
+ },
+ {
+  "word": "a",
+  "start": 6.59,
+  "end": 6.63
+ },
+ {
+  "word": "single",
+  "start": 6.63,
+  "end": 7.14
+ },
+ {
+  "word": "dollar",
+  "start": 7.14,
+  "end": 7.57
+ },
+ {
+  "word": "yet",
+  "start": 7.57,
+  "end": 7.86
+ },
+ {
+  "word": "At",
+  "start": 8.04,
+  "end": 8.25
+ },
+ {
+  "word": "Tesla's",
+  "start": 8.25,
+  "end": 8.62
+ },
+ {
+  "word": "shareholder",
+  "start": 8.62,
+  "end": 9.11
+ },
+ {
+  "word": "meeting",
+  "start": 9.11,
+  "end": 9.39
+ },
+ {
+  "word": "on",
+  "start": 9.39,
+  "end": 9.47
+ },
+ {
+  "word": "Thursday",
+  "start": 9.47,
+  "end": 10.01
+ },
+ {
+  "word": "Musk",
+  "start": 10.15,
+  "end": 10.41
+ },
+ {
+  "word": "said",
+  "start": 10.41,
+  "end": 10.74
+ },
+ {
+  "word": "Optimus",
+  "start": 10.83,
+  "end": 11.38
+ },
+ {
+  "word": "could",
+  "start": 11.38,
+  "end": 11.63
+ },
+ {
+  "word": "eventually",
+  "start": 11.63,
+  "end": 12.09
+ },
+ {
+  "word": "make",
+  "start": 12.09,
+  "end": 12.29
+ },
+ {
+  "word": "up",
+  "start": 12.29,
+  "end": 12.57
+ },
+ {
+  "word": "eighty",
+  "start": 12.57,
+  "end": 12.88
+ },
+ {
+  "word": "percent",
+  "start": 12.88,
+  "end": 13.41
+ },
+ {
+  "word": "of",
+  "start": 13.41,
+  "end": 13.51
+ },
+ {
+  "word": "the",
+  "start": 13.51,
+  "end": 13.57
+ },
+ {
+  "word": "company's",
+  "start": 13.57,
+  "end": 13.92
+ },
+ {
+  "word": "revenue",
+  "start": 13.92,
+  "end": 14.29
+ },
+ {
+  "word": "Robot",
+  "start": 14.47,
+  "end": 14.82
+ },
+ {
+  "word": "taxis",
+  "start": 14.82,
+  "end": 15.32
+ },
+ {
+  "word": "about",
+  "start": 15.32,
+  "end": 15.5
+ },
+ {
+  "word": "fifteen",
+  "start": 15.5,
+  "end": 15.93
+ },
+ {
+  "word": "percent",
+  "start": 15.93,
+  "end": 16.53
+ },
+ {
+  "word": "Everything",
+  "start": 16.53,
+  "end": 16.89
+ },
+ {
+  "word": "else",
+  "start": 16.89,
+  "end": 17.16
+ },
+ {
+  "word": "cars",
+  "start": 17.16,
+  "end": 17.77
+ },
+ {
+  "word": "batteries",
+  "start": 17.77,
+  "end": 18.35
+ },
+ {
+  "word": "chargers",
+  "start": 18.35,
+  "end": 18.91
+ },
+ {
+  "word": "just",
+  "start": 19.03,
+  "end": 19.21
+ },
+ {
+  "word": "five",
+  "start": 19.21,
+  "end": 19.65
+ },
+ {
+  "word": "percent",
+  "start": 19.65,
+  "end": 20.27
+ },
+ {
+  "word": "Musk",
+  "start": 20.27,
+  "end": 20.57
+ },
+ {
+  "word": "called",
+  "start": 20.57,
+  "end": 20.83
+ },
+ {
+  "word": "those",
+  "start": 20.83,
+  "end": 21.01
+ },
+ {
+  "word": "numbers",
+  "start": 21.01,
+  "end": 21.45
+ },
+ {
+  "word": "rough",
+  "start": 21.45,
+  "end": 21.88
+ },
+ {
+  "word": "guesses",
+  "start": 21.88,
+  "end": 22.4
+ },
+ {
+  "word": "but",
+  "start": 22.4,
+  "end": 22.79
+ },
+ {
+  "word": "the",
+  "start": 22.79,
+  "end": 22.92
+ },
+ {
+  "word": "bet",
+  "start": 22.92,
+  "end": 23.24
+ },
+ {
+  "word": "is",
+  "start": 23.24,
+  "end": 23.39
+ },
+ {
+  "word": "real",
+  "start": 23.39,
+  "end": 23.94
+ },
+ {
+  "word": "Tesla",
+  "start": 23.94,
+  "end": 24.25
+ },
+ {
+  "word": "has",
+  "start": 24.25,
+  "end": 24.41
+ },
+ {
+  "word": "already",
+  "start": 24.41,
+  "end": 24.85
+ },
+ {
+  "word": "started",
+  "start": 24.85,
+  "end": 25.18
+ },
+ {
+  "word": "building",
+  "start": 25.18,
+  "end": 25.46
+ },
+ {
+  "word": "Optimus",
+  "start": 25.46,
+  "end": 25.91
+ },
+ {
+  "word": "in",
+  "start": 25.91,
+  "end": 26.01
+ },
+ {
+  "word": "Fremont",
+  "start": 26.01,
+  "end": 26.67
+ },
+ {
+  "word": "on",
+  "start": 26.67,
+  "end": 26.8
+ },
+ {
+  "word": "a",
+  "start": 26.8,
+  "end": 26.83
+ },
+ {
+  "word": "line",
+  "start": 26.83,
+  "end": 27.2
+ },
+ {
+  "word": "designed",
+  "start": 27.2,
+  "end": 27.59
+ },
+ {
+  "word": "for",
+  "start": 27.59,
+  "end": 27.76
+ },
+ {
+  "word": "a",
+  "start": 27.76,
+  "end": 27.83
+ },
+ {
+  "word": "million",
+  "start": 27.83,
+  "end": 28.53
+ },
+ {
+  "word": "robots",
+  "start": 28.53,
+  "end": 29.03
+ },
+ {
+  "word": "a",
+  "start": 29.03,
+  "end": 29.07
+ },
+ {
+  "word": "year",
+  "start": 29.07,
+  "end": 29.51
+ },
+ {
+  "word": "Musk",
+  "start": 29.72,
+  "end": 29.98
+ },
+ {
+  "word": "expects",
+  "start": 29.98,
+  "end": 30.39
+ },
+ {
+  "word": "a",
+  "start": 30.39,
+  "end": 30.54
+ },
+ {
+  "word": "useful",
+  "start": 30.54,
+  "end": 31.05
+ },
+ {
+  "word": "robot",
+  "start": 31.05,
+  "end": 31.44
+ },
+ {
+  "word": "at",
+  "start": 31.44,
+  "end": 31.57
+ },
+ {
+  "word": "scale",
+  "start": 31.57,
+  "end": 32.1
+ },
+ {
+  "word": "by",
+  "start": 32.1,
+  "end": 32.23
+ },
+ {
+  "word": "the",
+  "start": 32.23,
+  "end": 32.41
+ },
+ {
+  "word": "end",
+  "start": 32.41,
+  "end": 32.68
+ },
+ {
+  "word": "of",
+  "start": 32.68,
+  "end": 32.77
+ },
+ {
+  "word": "twenty",
+  "start": 32.77,
+  "end": 33.05
+ },
+ {
+  "word": "twenty-seven",
+  "start": 33.05,
+  "end": 33.8
+ },
+ {
+  "word": "powered",
+  "start": 33.8,
+  "end": 34.08
+ },
+ {
+  "word": "by",
+  "start": 34.08,
+  "end": 34.18
+ },
+ {
+  "word": "a",
+  "start": 34.18,
+  "end": 34.26
+ },
+ {
+  "word": "new",
+  "start": 34.26,
+  "end": 34.64
+ },
+ {
+  "word": "AI5",
+  "start": 34.64,
+  "end": 35.35
+ },
+ {
+  "word": "chip",
+  "start": 35.35,
+  "end": 35.72
+ },
+ {
+  "word": "in",
+  "start": 35.72,
+  "end": 35.91
+ },
+ {
+  "word": "volume",
+  "start": 35.91,
+  "end": 36.39
+ },
+ {
+  "word": "production",
+  "start": 36.39,
+  "end": 36.86
+ },
+ {
+  "word": "in",
+  "start": 36.86,
+  "end": 36.96
+ },
+ {
+  "word": "the",
+  "start": 36.96,
+  "end": 37.03
+ },
+ {
+  "word": "second",
+  "start": 37.03,
+  "end": 37.45
+ },
+ {
+  "word": "quarter",
+  "start": 37.45,
+  "end": 38.0
+ },
+ {
+  "word": "He",
+  "start": 38.0,
+  "end": 38.07
+ },
+ {
+  "word": "tells",
+  "start": 38.07,
+  "end": 38.3
+ },
+ {
+  "word": "friends",
+  "start": 38.3,
+  "end": 38.55
+ },
+ {
+  "word": "they",
+  "start": 38.55,
+  "end": 38.64
+ },
+ {
+  "word": "can",
+  "start": 38.64,
+  "end": 38.78
+ },
+ {
+  "word": "buy",
+  "start": 38.78,
+  "end": 38.98
+ },
+ {
+  "word": "one",
+  "start": 38.98,
+  "end": 39.25
+ },
+ {
+  "word": "in",
+  "start": 39.25,
+  "end": 39.45
+ },
+ {
+  "word": "about",
+  "start": 39.45,
+  "end": 39.67
+ },
+ {
+  "word": "a",
+  "start": 39.67,
+  "end": 39.71
+ },
+ {
+  "word": "year",
+  "start": 39.71,
+  "end": 40.36
+ },
+ {
+  "word": "Making",
+  "start": 40.36,
+  "end": 40.62
+ },
+ {
+  "word": "the",
+  "start": 40.62,
+  "end": 40.68
+ },
+ {
+  "word": "robot",
+  "start": 40.68,
+  "end": 41.2
+ },
+ {
+  "word": "Musk",
+  "start": 41.2,
+  "end": 41.47
+ },
+ {
+  "word": "says",
+  "start": 41.47,
+  "end": 41.86
+ },
+ {
+  "word": "is",
+  "start": 41.86,
+  "end": 42.0
+ },
+ {
+  "word": "at",
+  "start": 42.0,
+  "end": 42.07
+ },
+ {
+  "word": "least",
+  "start": 42.07,
+  "end": 42.31
+ },
+ {
+  "word": "ten",
+  "start": 42.31,
+  "end": 42.83
+ },
+ {
+  "word": "times",
+  "start": 42.83,
+  "end": 43.22
+ },
+ {
+  "word": "harder",
+  "start": 43.22,
+  "end": 43.56
+ },
+ {
+  "word": "than",
+  "start": 43.56,
+  "end": 43.71
+ },
+ {
+  "word": "designing",
+  "start": 43.71,
+  "end": 44.17
+ },
+ {
+  "word": "it",
+  "start": 44.17,
+  "end": 44.5
+ },
+ {
+  "word": "Today",
+  "start": 44.5,
+  "end": 44.93
+ },
+ {
+  "word": "Tesla's",
+  "start": 44.93,
+  "end": 45.32
+ },
+ {
+  "word": "revenue",
+  "start": 45.32,
+  "end": 45.68
+ },
+ {
+  "word": "is",
+  "start": 45.68,
+  "end": 45.82
+ },
+ {
+  "word": "flat",
+  "start": 45.82,
+  "end": 46.34
+ },
+ {
+  "word": "at",
+  "start": 46.34,
+  "end": 46.49
+ },
+ {
+  "word": "twenty-eight",
+  "start": 46.49,
+  "end": 47.03
+ },
+ {
+  "word": "billion",
+  "start": 47.03,
+  "end": 47.49
+ },
+ {
+  "word": "dollars",
+  "start": 47.49,
+  "end": 47.94
+ },
+ {
+  "word": "while",
+  "start": 48.06,
+  "end": 48.26
+ },
+ {
+  "word": "research",
+  "start": 48.26,
+  "end": 48.72
+ },
+ {
+  "word": "spending",
+  "start": 48.72,
+  "end": 49.1
+ },
+ {
+  "word": "jumped",
+  "start": 49.1,
+  "end": 49.36
+ },
+ {
+  "word": "sixty-nine",
+  "start": 49.36,
+  "end": 50.23
+ },
+ {
+  "word": "percent",
+  "start": 50.23,
+  "end": 50.88
+ },
+ {
+  "word": "The",
+  "start": 50.88,
+  "end": 50.96
+ },
+ {
+  "word": "car",
+  "start": 50.96,
+  "end": 51.16
+ },
+ {
+  "word": "company",
+  "start": 51.16,
+  "end": 51.51
+ },
+ {
+  "word": "is",
+  "start": 51.51,
+  "end": 51.64
+ },
+ {
+  "word": "betting",
+  "start": 51.64,
+  "end": 52.05
+ },
+ {
+  "word": "everything",
+  "start": 52.05,
+  "end": 52.67
+ },
+ {
+  "word": "on",
+  "start": 52.67,
+  "end": 52.82
+ },
+ {
+  "word": "the",
+  "start": 52.82,
+  "end": 52.88
+ },
+ {
+  "word": "robot",
+  "start": 52.88,
+  "end": 53.51
+ },
+ {
+  "word": "Not",
+  "start": 53.51,
+  "end": 53.94
+ },
+ {
+  "word": "financial",
+  "start": 53.94,
+  "end": 54.43
+ },
+ {
+  "word": "advice",
+  "start": 54.43,
+  "end": 54.96
+ }
+]
