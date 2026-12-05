@@ -156,8 +156,8 @@ const S2 = ({ t, f }: Ctx) => {
     <Floor kind="tile" a="#0a1a30" b="#081424" unit={2.6} w={60} d={52} />
     <NightSky moonX={-6.5} />
     <Boat p={[0, 1.0 + drop, -3.2]} t={t} tilt={tilt} people />
-    <Person p={[-5.6, 0, -2.6]} h={3.85} look={guard} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.85, armR: [0.9, 0.4], lookX: 0.5 }} />
-    <Person p={[5.6, 0, -2.6]} h={3.8} look={guard2} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.5 }} />
+    <Person p={[-4.4, 0, -2.6]} h={3.85} look={guard} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.85, armR: [0.9, 0.4], lookX: 0.5 }} />
+    <Person p={[4.4, 0, -2.6]} h={3.8} look={guard2} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.5 }} />
     {bK > 0.02 && t < 15.2 ? <group position={[0, 13.6, -11]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#0d2f47" frame="#38b6d9" lines={[{ t: "SANK OFF TUNISIA", s: 68, c: "#8ae8ff" }]} /></group> : null}
     {cK > 0.02 ? <group position={[0, 13.6, -11]} scale={[cK, cK, 1]}><Calendar p={[0, 0, 0]} s={6.4} month="DEC" day="4" mark="2026" markK={1} /></group> : null}
   </>);
@@ -184,7 +184,7 @@ const S3 = ({ t, f }: Ctx) => {
       <Cyl p={[0, 0, 0]} rt={0.85} h={0.28} color="#e5233a" line={2} />
       <Cyl p={[0, 0, 0]} rt={0.45} h={0.32} color="#0a1428" line={0} />
     </group>
-    <Person p={[-5.6, 0, -2.6]} h={3.85} look={guard2} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.85, armR: [0.9, 0.4], lookX: 0.5 }} />
+    <Person p={[-4.4, 0, -2.6]} h={3.85} look={guard2} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.85, armR: [0.9, 0.4], lookX: 0.5 }} />
     {bK > 0.02 && t < 21.16 ? <group position={[0, 13.6, -11]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#101828" frame="#2fd46a" lines={[{ t: "14 RESCUED ALIVE", s: 68, c: "#8affc1" }]} /></group> : null}
     {sK > 0.02 ? <group position={[0, 9.6, -9.9]} scale={[sK, sK, 1]}><Stamp p={[0, 0, 0]} w={12.6} text="SEARCH GOES ON" color="#c9a227" /></group> : null}
   </>);
@@ -199,7 +199,7 @@ const S4 = ({ t, f }: Ctx) => {
   const bK = seg(t, 24.45, 25.0, Easing.out(Easing.back(1.7)));
   const iK = seg(t, 28.41, 28.96, Easing.out(Easing.back(1.7)));
   const sail = clamp(seg(t, 26.0, 31.0));
-  const bx = lerp(-3.4, 3.2, sail), by = lerp(3.2, 6.4, sail);
+  const bx = lerp(-3.4, 3.2, sail), by = lerp(1.8, 2.4, sail);
   return (<>
     <Cam t={t} keys={K4} impacts={[[24.45, 0.08]]} />
     <Lights warm="#bcd2ff" />
@@ -219,8 +219,8 @@ const S4 = ({ t, f }: Ctx) => {
       for (let i = 0; i <= 8; i++) { const u = i / 8; const x = (1 - u) * (1 - u) * 330 + 2 * (1 - u) * u * 640 + u * u * 560; const y = (1 - u) * (1 - u) * 500 + 2 * (1 - u) * u * 260 + u * u * 120; c.beginPath(); c.arc(x, y, 7, 0, 7); c.fill(); }
     }} />
     <Boat p={[bx, by, -6.2]} t={t} tilt={0.06} />
-    <Person p={[-5.6, 0, -2.6]} h={3.85} look={guard} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5 }} />
-    <Person p={[5.6, 0, -2.6]} h={3.8} look={traveller} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.5 }} />
+    <Person p={[-4.4, 0, -2.6]} h={3.85} look={guard} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5 }} />
+    <Person p={[4.4, 0, -2.6]} h={3.8} look={traveller} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.5 }} />
     {bK > 0.02 && t < 28.41 ? <group position={[0, 13.6, -11]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#0d2f47" frame="#38b6d9" lines={[{ t: "FROM MALOULCH", s: 68, c: "#8ae8ff" }]} /></group> : null}
     {iK > 0.02 ? <group position={[0, 13.6, -11]} scale={[iK, iK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#0d2f47" frame="#2fd46a" lines={[{ t: "HEADING FOR ITALY", s: 64, c: "#8affc1" }]} /></group> : null}
   </>);
@@ -239,8 +239,10 @@ const S5 = ({ t, f }: Ctx) => {
     <Lights warm="#ffd9a8" />
     <Floor kind="tile" a="#101c30" b="#0c1424" unit={2.6} w={60} d={52} />
     <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#16233a" line={0} />
-    <Person p={[-5.8, 0, -2.4]} h={3.85} look={guard} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.85, armR: [0.9, 0.4], lookX: 0.5 }} />
-    <Person p={[5.8, 0, -2.4]} h={3.8} look={traveller} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.5 }} />
+    <Boat p={[0, 1.0, -4.5]} t={t} tilt={0.04} />
+    <Glow p={[0, 2.6, -4.2]} r={2.4} color="#8ae8ff" o={0.22} />
+    <Person p={[-4.4, 0, -2.4]} h={3.85} look={guard} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.85, armR: [0.9, 0.4], lookX: 0.5 }} />
+    <Person p={[4.4, 0, -2.4]} h={3.8} look={traveller} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.5 }} />
     {bK > 0.02 && t < 39.83 ? <group position={[0, 13.6, -11]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#101828" frame="#e5233a" lines={[{ t: "2,000+ DEAD OR MISSING", s: 56, c: "#ff6a7a" }, { t: "THIS YEAR", s: 56, c: "#f5f7fa" }]} /></group> : null}
     {sK > 0.02 ? <group position={[0, 9.6, -9.9]} scale={[sK, sK, 1]}><Stamp p={[0, 0, 0]} w={12.6} text="1,133 ON THIS ROUTE" color="#c9a227" /></group> : null}
   </>);
@@ -268,15 +270,15 @@ const S6 = ({ t, f }: Ctx) => {
     }} />
     <CanvasPlane p={[3.8, 6.4, -8.6]} s={[2.9, 2.9]} px={[256, 256]} frame="#2fd46a" draw={(c, W, H) => {
       c.fillStyle = "#0d2f1a"; c.fillRect(0, 0, W, H);
-      c.fillStyle = "#8affc1"; c.textAlign = "center"; c.textBaseline = "middle"; c.font = "900 44px Inter, Arial";
+      c.fillStyle = "#8affc1"; c.textAlign = "center"; c.textBaseline = "middle"; c.font = "900 34px Inter, Arial";
       c.fillText("LAMPEDUSA", W / 2, H / 2 - 30); c.fillText("ITALY", W / 2, H / 2 + 30);
     }} />
     {arrow > 0.02 ? <group position={[0, 6.4, -8.4]} scale={[arrow, arrow, 1]}><CanvasPlane p={[0, 0, 0]} s={[2.2, 0.7]} px={[256, 80]} draw={(c, W, H) => {
       c.clearRect(0, 0, W, H); c.fillStyle = "#ffd36a"; c.fillRect(0, H / 2 - 8, W - 40, 16);
       c.beginPath(); c.moveTo(W - 40, H / 2 - 28); c.lineTo(W, H / 2); c.lineTo(W - 40, H / 2 + 28); c.closePath(); c.fill();
     }} /></group> : null}
-    <Person p={[-5.6, 0, -2.6]} h={3.85} look={guard} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5 }} />
-    <Person p={[5.6, 0, -2.6]} h={3.8} look={guard2} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.5 }} />
+    <Person p={[-4.4, 0, -2.6]} h={3.85} look={guard} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5 }} />
+    <Person p={[4.4, 0, -2.6]} h={3.8} look={guard2} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.5 }} />
     {bK > 0.02 && t < 48.5 ? <group position={[0, 13.6, -11]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#0d2f47" frame="#38b6d9" lines={[{ t: "145 KM FROM ITALY", s: 64, c: "#8ae8ff" }]} /></group> : null}
     {sK > 0.02 ? <group position={[0, 9.6, -9.9]} scale={[sK, sK, 1]}><Stamp p={[0, 0, 0]} w={12.6} text="DEPARTURES FALLING" color="#2fd46a" /></group> : null}
   </>);
