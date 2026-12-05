@@ -1,0 +1,702 @@
+[
+ {
+  "word": "One",
+  "start": 0.0,
+  "end": 0.32
+ },
+ {
+  "word": "jet",
+  "start": 0.32,
+  "end": 0.53
+ },
+ {
+  "word": "down",
+  "start": 0.53,
+  "end": 0.98
+ },
+ {
+  "word": "Two",
+  "start": 1.12,
+  "end": 1.31
+ },
+ {
+  "word": "stories",
+  "start": 1.31,
+  "end": 1.9
+ },
+ {
+  "word": "Nobody",
+  "start": 2.06,
+  "end": 2.52
+ },
+ {
+  "word": "agrees",
+  "start": 2.52,
+  "end": 2.91
+ },
+ {
+  "word": "An",
+  "start": 3.1,
+  "end": 3.2
+ },
+ {
+  "word": "American",
+  "start": 3.2,
+  "end": 3.56
+ },
+ {
+  "word": "F-16",
+  "start": 3.56,
+  "end": 4.23
+ },
+ {
+  "word": "went",
+  "start": 4.23,
+  "end": 4.43
+ },
+ {
+  "word": "down",
+  "start": 4.43,
+  "end": 4.71
+ },
+ {
+  "word": "near",
+  "start": 4.71,
+  "end": 4.88
+ },
+ {
+  "word": "the",
+  "start": 4.88,
+  "end": 5.13
+ },
+ {
+  "word": "Strait",
+  "start": 5.13,
+  "end": 5.41
+ },
+ {
+  "word": "of",
+  "start": 5.41,
+  "end": 5.49
+ },
+ {
+  "word": "Hormuz",
+  "start": 5.49,
+  "end": 6.0
+ },
+ {
+  "word": "on",
+  "start": 6.0,
+  "end": 6.11
+ },
+ {
+  "word": "Friday",
+  "start": 6.11,
+  "end": 6.54
+ },
+ {
+  "word": "The",
+  "start": 6.73,
+  "end": 6.81
+ },
+ {
+  "word": "pilot",
+  "start": 6.81,
+  "end": 7.18
+ },
+ {
+  "word": "ejected",
+  "start": 7.18,
+  "end": 7.59
+ },
+ {
+  "word": "over",
+  "start": 7.59,
+  "end": 7.73
+ },
+ {
+  "word": "the",
+  "start": 7.73,
+  "end": 7.79
+ },
+ {
+  "word": "water",
+  "start": 7.79,
+  "end": 8.37
+ },
+ {
+  "word": "near",
+  "start": 8.37,
+  "end": 8.61
+ },
+ {
+  "word": "Oman",
+  "start": 8.61,
+  "end": 9.25
+ },
+ {
+  "word": "A",
+  "start": 9.25,
+  "end": 9.46
+ },
+ {
+  "word": "twenty-four-foot",
+  "start": 9.46,
+  "end": 10.14
+ },
+ {
+  "word": "drone",
+  "start": 10.14,
+  "end": 10.56
+ },
+ {
+  "word": "boat",
+  "start": 10.56,
+  "end": 10.92
+ },
+ {
+  "word": "the",
+  "start": 10.92,
+  "end": 11.18
+ },
+ {
+  "word": "Saronic",
+  "start": 11.18,
+  "end": 11.79
+ },
+ {
+  "word": "Corsair",
+  "start": 11.79,
+  "end": 12.44
+ },
+ {
+  "word": "pulled",
+  "start": 12.44,
+  "end": 12.76
+ },
+ {
+  "word": "the",
+  "start": 12.76,
+  "end": 12.82
+ },
+ {
+  "word": "pilot",
+  "start": 12.82,
+  "end": 13.14
+ },
+ {
+  "word": "from",
+  "start": 13.14,
+  "end": 13.28
+ },
+ {
+  "word": "the",
+  "start": 13.28,
+  "end": 13.34
+ },
+ {
+  "word": "sea",
+  "start": 13.34,
+  "end": 13.7
+ },
+ {
+  "word": "and",
+  "start": 13.7,
+  "end": 14.09
+ },
+ {
+  "word": "a",
+  "start": 14.09,
+  "end": 14.2
+ },
+ {
+  "word": "rescue",
+  "start": 14.2,
+  "end": 14.58
+ },
+ {
+  "word": "team",
+  "start": 14.58,
+  "end": 14.84
+ },
+ {
+  "word": "brought",
+  "start": 14.84,
+  "end": 15.03
+ },
+ {
+  "word": "him",
+  "start": 15.03,
+  "end": 15.12
+ },
+ {
+  "word": "home",
+  "start": 15.12,
+  "end": 15.36
+ },
+ {
+  "word": "So",
+  "start": 15.57,
+  "end": 15.85
+ },
+ {
+  "word": "what",
+  "start": 15.85,
+  "end": 16.29
+ },
+ {
+  "word": "brought",
+  "start": 16.29,
+  "end": 16.57
+ },
+ {
+  "word": "the",
+  "start": 16.57,
+  "end": 16.65
+ },
+ {
+  "word": "jet",
+  "start": 16.65,
+  "end": 16.9
+ },
+ {
+  "word": "down",
+  "start": 16.9,
+  "end": 17.47
+ },
+ {
+  "word": "A",
+  "start": 17.47,
+  "end": 17.54
+ },
+ {
+  "word": "US",
+  "start": 17.54,
+  "end": 17.88
+ },
+ {
+  "word": "official",
+  "start": 17.88,
+  "end": 18.23
+ },
+ {
+  "word": "believes",
+  "start": 18.23,
+  "end": 18.59
+ },
+ {
+  "word": "a",
+  "start": 18.59,
+  "end": 18.72
+ },
+ {
+  "word": "surface-to-air",
+  "start": 18.72,
+  "end": 19.42
+ },
+ {
+  "word": "missile",
+  "start": 19.42,
+  "end": 19.92
+ },
+ {
+  "word": "hit",
+  "start": 19.92,
+  "end": 20.14
+ },
+ {
+  "word": "it",
+  "start": 20.14,
+  "end": 20.44
+ },
+ {
+  "word": "and",
+  "start": 20.44,
+  "end": 20.66
+ },
+ {
+  "word": "the",
+  "start": 20.66,
+  "end": 20.72
+ },
+ {
+  "word": "Pentagon",
+  "start": 20.72,
+  "end": 21.2
+ },
+ {
+  "word": "calls",
+  "start": 21.2,
+  "end": 21.46
+ },
+ {
+  "word": "it",
+  "start": 21.46,
+  "end": 21.54
+ },
+ {
+  "word": "a",
+  "start": 21.54,
+  "end": 21.66
+ },
+ {
+  "word": "likely",
+  "start": 21.66,
+  "end": 22.2
+ },
+ {
+  "word": "shoot-down",
+  "start": 22.2,
+  "end": 22.88
+ },
+ {
+  "word": "by",
+  "start": 22.88,
+  "end": 23.05
+ },
+ {
+  "word": "Iranian",
+  "start": 23.05,
+  "end": 23.51
+ },
+ {
+  "word": "forces",
+  "start": 23.51,
+  "end": 24.09
+ },
+ {
+  "word": "But",
+  "start": 24.09,
+  "end": 24.37
+ },
+ {
+  "word": "now",
+  "start": 24.37,
+  "end": 24.82
+ },
+ {
+  "word": "three",
+  "start": 24.82,
+  "end": 25.3
+ },
+ {
+  "word": "American",
+  "start": 25.3,
+  "end": 25.67
+ },
+ {
+  "word": "officials",
+  "start": 25.67,
+  "end": 26.07
+ },
+ {
+  "word": "tell",
+  "start": 26.07,
+  "end": 26.24
+ },
+ {
+  "word": "CNN",
+  "start": 26.24,
+  "end": 26.84
+ },
+ {
+  "word": "they",
+  "start": 26.84,
+  "end": 27.01
+ },
+ {
+  "word": "are",
+  "start": 27.01,
+  "end": 27.1
+ },
+ {
+  "word": "investigating",
+  "start": 27.1,
+  "end": 27.75
+ },
+ {
+  "word": "friendly",
+  "start": 27.75,
+  "end": 28.33
+ },
+ {
+  "word": "fire",
+  "start": 28.33,
+  "end": 28.83
+ },
+ {
+  "word": "too",
+  "start": 28.83,
+  "end": 29.15
+ },
+ {
+  "word": "Tehran",
+  "start": 29.33,
+  "end": 29.72
+ },
+ {
+  "word": "has",
+  "start": 29.72,
+  "end": 29.98
+ },
+ {
+  "word": "already",
+  "start": 29.98,
+  "end": 30.31
+ },
+ {
+  "word": "changed",
+  "start": 30.31,
+  "end": 30.67
+ },
+ {
+  "word": "its",
+  "start": 30.67,
+  "end": 30.81
+ },
+ {
+  "word": "story",
+  "start": 30.81,
+  "end": 31.11
+ },
+ {
+  "word": "once",
+  "start": 31.11,
+  "end": 31.52
+ },
+ {
+  "word": "Iran",
+  "start": 31.66,
+  "end": 31.98
+ },
+ {
+  "word": "claimed",
+  "start": 31.98,
+  "end": 32.28
+ },
+ {
+  "word": "its",
+  "start": 32.28,
+  "end": 32.51
+ },
+ {
+  "word": "air",
+  "start": 32.51,
+  "end": 32.7
+ },
+ {
+  "word": "defenses",
+  "start": 32.7,
+  "end": 33.18
+ },
+ {
+  "word": "shot",
+  "start": 33.18,
+  "end": 33.44
+ },
+ {
+  "word": "it",
+  "start": 33.44,
+  "end": 33.5
+ },
+ {
+  "word": "down",
+  "start": 33.5,
+  "end": 34.0
+ },
+ {
+  "word": "then",
+  "start": 34.0,
+  "end": 34.3
+ },
+ {
+  "word": "deleted",
+  "start": 34.3,
+  "end": 34.74
+ },
+ {
+  "word": "the",
+  "start": 34.74,
+  "end": 34.82
+ },
+ {
+  "word": "report",
+  "start": 34.82,
+  "end": 35.43
+ },
+ {
+  "word": "Now",
+  "start": 35.43,
+  "end": 35.87
+ },
+ {
+  "word": "its",
+  "start": 35.87,
+  "end": 36.04
+ },
+ {
+  "word": "military",
+  "start": 36.04,
+  "end": 36.45
+ },
+ {
+  "word": "command",
+  "start": 36.45,
+  "end": 36.82
+ },
+ {
+  "word": "blames",
+  "start": 36.82,
+  "end": 37.22
+ },
+ {
+  "word": "another",
+  "start": 37.22,
+  "end": 37.88
+ },
+ {
+  "word": "American",
+  "start": 37.88,
+  "end": 38.32
+ },
+ {
+  "word": "F-16",
+  "start": 38.32,
+  "end": 39.05
+ },
+ {
+  "word": "with",
+  "start": 39.17,
+  "end": 39.37
+ },
+ {
+  "word": "no",
+  "start": 39.37,
+  "end": 39.73
+ },
+ {
+  "word": "evidence",
+  "start": 39.73,
+  "end": 40.08
+ },
+ {
+  "word": "shown",
+  "start": 40.08,
+  "end": 40.57
+ },
+ {
+  "word": "The",
+  "start": 40.57,
+  "end": 40.66
+ },
+ {
+  "word": "cause",
+  "start": 40.66,
+  "end": 40.97
+ },
+ {
+  "word": "is",
+  "start": 40.97,
+  "end": 41.22
+ },
+ {
+  "word": "under",
+  "start": 41.22,
+  "end": 41.42
+ },
+ {
+  "word": "investigation",
+  "start": 41.42,
+  "end": 42.27
+ },
+ {
+  "word": "The",
+  "start": 42.27,
+  "end": 42.38
+ },
+ {
+  "word": "pilot",
+  "start": 42.38,
+  "end": 42.9
+ },
+ {
+  "word": "is",
+  "start": 42.9,
+  "end": 43.03
+ },
+ {
+  "word": "in",
+  "start": 43.03,
+  "end": 43.11
+ },
+ {
+  "word": "great",
+  "start": 43.11,
+  "end": 43.42
+ },
+ {
+  "word": "shape",
+  "start": 43.42,
+  "end": 43.95
+ },
+ {
+  "word": "One",
+  "start": 43.95,
+  "end": 44.21
+ },
+ {
+  "word": "jet",
+  "start": 44.21,
+  "end": 44.54
+ },
+ {
+  "word": "Two",
+  "start": 44.54,
+  "end": 44.78
+ },
+ {
+  "word": "stories",
+  "start": 44.78,
+  "end": 45.28
+ },
+ {
+  "word": "Which",
+  "start": 45.4,
+  "end": 45.59
+ },
+ {
+  "word": "do",
+  "start": 45.59,
+  "end": 45.66
+ },
+ {
+  "word": "you",
+  "start": 45.66,
+  "end": 45.81
+ },
+ {
+  "word": "believe",
+  "start": 45.81,
+  "end": 46.16
+ },
+ {
+  "word": "The",
+  "start": 46.33,
+  "end": 46.42
+ },
+ {
+  "word": "Daily",
+  "start": 46.42,
+  "end": 46.79
+ },
+ {
+  "word": "Toon",
+  "start": 46.79,
+  "end": 47.12
+ },
+ {
+  "word": "News",
+  "start": 47.12,
+  "end": 47.67
+ }
+]
