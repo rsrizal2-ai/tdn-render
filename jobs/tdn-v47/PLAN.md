@@ -54,5 +54,12 @@ Short; TikTok permanently suspended, not included).
 - Voice, alignment, SFX mix, SRTs (en_US + id_ID, 55 cues each), job.json,
   cuts.json, PLAN.md — DONE in jobs/tdn-v47 (+ public/ staged).
 - Composition TdnV47.tsx — WRITTEN in engine/src/videos + registered in Root.tsx.
-- Stills QA: (pending)
-- Final render: (pending)
+- Stills QA: round 1 run 47557219958 SUCCEEDED, 2 defects found + fixed
+  (tall podium hid the speaker; empty mid-wall void) — commit d582af5
+  (podium lowered to 1.5 high + moved to z=-2.9; gold parliament seal on wall).
+  Round 2 run 47558096082 SUCCEEDED, QA PASS (7/7 frames).
+- Final render run 47558663673 SUCCEEDED. MP4 verified + placed in kit:
+  tdn-47-ethiopia-abiy-president-until-2039.mp4 — 1080x1920, 30 fps,
+  2017 frames, 67.29 s, 21.9 MB, H.264 + AAC, −15.7 LUFS integrated
+  (loudnorm on the MP4), TP −4.7 dBTP. Frame grabs from the MP4: hook 0.5 s,
+  mid 33 s, closing 66.6 s — all PASS. Worktree deleted after verification.
