@@ -40,4 +40,15 @@ REVENUE" clean; S2 "ROUGH GUESSES / BUT THE BET IS REAL" clean; S3
 DESIGN" clean; final f1620 NOT FINANCIAL ADVICE board big, bull far left
 and small, board clear — mandatory check PASS (stills; re-verify from
 the final MP4). No defects found — straight to final render.
-Final render — run 47570634974:
+Final render — run 47570634974 (SUCCESS, ~34 min):
+https://github.com/rsrizal2-ai/tdn-render/actions/runs/47570634974
+MP4: 1080x1920, 30 fps, H.264 + AAC, 55.08 s, 14.8 MB, -15.65 LUFS
+integrated / -4.51 dBTP (mix target -15 LUFS).
+Frame grabs from the FINAL MP4 (authoritative, not stills): hook f15
+"80% / OF TESLA'S FUTURE" big and clean; mid f950 "USEFUL ROBOT /
+END OF 2027" clean; f1250 "10x HARDER / TO MAKE THAN DESIGN" clean;
+final frame f1650 NOT FINANCIAL ADVICE board big and centred, NOT
+covered by the bull (bull far left, small) — mandatory check PASS.
+Kit: ~/workspace/market-wire/thirty-seventh-reel/ (MP4 + script-en.txt +
+captions.en_US.srt + captions.id_ID.srt + upload-metadata.txt +
+story.md + voiceover-raw.mp3). Production only — the 13:00 session releases.
