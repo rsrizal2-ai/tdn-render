@@ -1,0 +1,16 @@
+[
+ {"t": 0.25, "sfx": "impact", "db": -5},
+ {"t": 5.6, "sfx": "impact", "db": -5},
+ {"t": 10.76, "sfx": "impact", "db": -5},
+ {"t": 14.7, "sfx": "ding", "db": -6},
+ {"t": 18.34, "sfx": "impact", "db": -5},
+ {"t": 21.26, "sfx": "ding", "db": -6},
+ {"t": 23.75, "sfx": "impact", "db": -5},
+ {"t": 29.19, "sfx": "ding", "db": -6},
+ {"t": 30.99, "sfx": "impact", "db": -5},
+ {"t": 33.68, "sfx": "impact", "db": -5},
+ {"t": 38.3, "sfx": "ding", "db": -6},
+ {"t": 40.03, "sfx": "impact", "db": -5},
+ {"t": 42.64, "sfx": "ding", "db": -6},
+ {"t": 44.18, "sfx": "ding", "db": -6}
+]

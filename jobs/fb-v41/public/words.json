@@ -1,0 +1,647 @@
+[
+ {
+  "word": "Three",
+  "start": 0.0,
+  "end": 0.25
+ },
+ {
+  "word": "hundred",
+  "start": 0.25,
+  "end": 0.53
+ },
+ {
+  "word": "sixty",
+  "start": 0.53,
+  "end": 0.89
+ },
+ {
+  "word": "five",
+  "start": 0.89,
+  "end": 1.27
+ },
+ {
+  "word": "billion",
+  "start": 1.27,
+  "end": 1.8
+ },
+ {
+  "word": "dollars",
+  "start": 1.8,
+  "end": 2.41
+ },
+ {
+  "word": "One",
+  "start": 2.41,
+  "end": 2.82
+ },
+ {
+  "word": "golden",
+  "start": 2.82,
+  "end": 3.32
+ },
+ {
+  "word": "shovel",
+  "start": 3.32,
+  "end": 3.74
+ },
+ {
+  "word": "That",
+  "start": 3.89,
+  "end": 4.18
+ },
+ {
+  "word": "is",
+  "start": 4.18,
+  "end": 4.32
+ },
+ {
+  "word": "what",
+  "start": 4.32,
+  "end": 4.48
+ },
+ {
+  "word": "Trump",
+  "start": 4.48,
+  "end": 4.75
+ },
+ {
+  "word": "promised",
+  "start": 4.75,
+  "end": 5.35
+ },
+ {
+  "word": "On",
+  "start": 5.35,
+  "end": 5.52
+ },
+ {
+  "word": "Friday",
+  "start": 5.52,
+  "end": 5.95
+ },
+ {
+  "word": "TSMC",
+  "start": 5.95,
+  "end": 6.6
+ },
+ {
+  "word": "broke",
+  "start": 6.6,
+  "end": 6.87
+ },
+ {
+  "word": "ground",
+  "start": 6.87,
+  "end": 7.21
+ },
+ {
+  "word": "on",
+  "start": 7.21,
+  "end": 7.33
+ },
+ {
+  "word": "its",
+  "start": 7.33,
+  "end": 7.47
+ },
+ {
+  "word": "fifth",
+  "start": 7.47,
+  "end": 7.91
+ },
+ {
+  "word": "Arizona",
+  "start": 7.91,
+  "end": 8.38
+ },
+ {
+  "word": "chip",
+  "start": 8.38,
+  "end": 8.62
+ },
+ {
+  "word": "factory",
+  "start": 8.62,
+  "end": 9.17
+ },
+ {
+  "word": "and",
+  "start": 9.17,
+  "end": 9.51
+ },
+ {
+  "word": "South",
+  "start": 9.51,
+  "end": 9.86
+ },
+ {
+  "word": "Campus",
+  "start": 9.86,
+  "end": 10.36
+ },
+ {
+  "word": "The",
+  "start": 10.51,
+  "end": 10.58
+ },
+ {
+  "word": "guests",
+  "start": 10.58,
+  "end": 11.02
+ },
+ {
+  "word": "were",
+  "start": 11.02,
+  "end": 11.26
+ },
+ {
+  "word": "tech",
+  "start": 11.26,
+  "end": 11.59
+ },
+ {
+  "word": "royalty",
+  "start": 11.59,
+  "end": 12.26
+ },
+ {
+  "word": "Apple's",
+  "start": 12.26,
+  "end": 12.61
+ },
+ {
+  "word": "Tim",
+  "start": 12.61,
+  "end": 12.81
+ },
+ {
+  "word": "Cook",
+  "start": 12.81,
+  "end": 13.35
+ },
+ {
+  "word": "AMD's",
+  "start": 13.35,
+  "end": 13.91
+ },
+ {
+  "word": "Lisa",
+  "start": 13.91,
+  "end": 14.19
+ },
+ {
+  "word": "Su",
+  "start": 14.19,
+  "end": 14.63
+ },
+ {
+  "word": "Broadcom",
+  "start": 14.63,
+  "end": 15.36
+ },
+ {
+  "word": "and",
+  "start": 15.36,
+  "end": 15.47
+ },
+ {
+  "word": "Qualcomm",
+  "start": 15.47,
+  "end": 16.04
+ },
+ {
+  "word": "But",
+  "start": 16.04,
+  "end": 16.47
+ },
+ {
+  "word": "TSMC",
+  "start": 16.47,
+  "end": 16.99
+ },
+ {
+  "word": "later",
+  "start": 16.99,
+  "end": 17.32
+ },
+ {
+  "word": "corrected",
+  "start": 17.32,
+  "end": 17.74
+ },
+ {
+  "word": "the",
+  "start": 17.74,
+  "end": 17.8
+ },
+ {
+  "word": "number",
+  "start": 17.8,
+  "end": 18.27
+ },
+ {
+  "word": "the",
+  "start": 18.27,
+  "end": 18.34
+ },
+ {
+  "word": "real",
+  "start": 18.34,
+  "end": 18.73
+ },
+ {
+  "word": "total",
+  "start": 18.73,
+  "end": 19.11
+ },
+ {
+  "word": "is",
+  "start": 19.11,
+  "end": 19.31
+ },
+ {
+  "word": "two",
+  "start": 19.31,
+  "end": 19.59
+ },
+ {
+  "word": "hundred",
+  "start": 19.59,
+  "end": 19.85
+ },
+ {
+  "word": "sixty",
+  "start": 19.85,
+  "end": 20.18
+ },
+ {
+  "word": "five",
+  "start": 20.18,
+  "end": 20.49
+ },
+ {
+  "word": "billion",
+  "start": 20.49,
+  "end": 21.02
+ },
+ {
+  "word": "The",
+  "start": 21.02,
+  "end": 21.26
+ },
+ {
+  "word": "extra",
+  "start": 21.26,
+  "end": 21.64
+ },
+ {
+  "word": "hundred",
+  "start": 21.64,
+  "end": 21.92
+ },
+ {
+  "word": "billion",
+  "start": 21.92,
+  "end": 22.29
+ },
+ {
+  "word": "was",
+  "start": 22.29,
+  "end": 22.43
+ },
+ {
+  "word": "announced",
+  "start": 22.43,
+  "end": 22.73
+ },
+ {
+  "word": "in",
+  "start": 22.73,
+  "end": 22.84
+ },
+ {
+  "word": "July",
+  "start": 22.84,
+  "end": 23.37
+ },
+ {
+  "word": "Still",
+  "start": 23.5,
+  "end": 23.83
+ },
+ {
+  "word": "the",
+  "start": 23.83,
+  "end": 24.02
+ },
+ {
+  "word": "scale",
+  "start": 24.02,
+  "end": 24.5
+ },
+ {
+  "word": "is",
+  "start": 24.5,
+  "end": 24.64
+ },
+ {
+  "word": "staggering",
+  "start": 24.64,
+  "end": 25.55
+ },
+ {
+  "word": "twelve",
+  "start": 25.55,
+  "end": 26.04
+ },
+ {
+  "word": "chip",
+  "start": 26.04,
+  "end": 26.28
+ },
+ {
+  "word": "plants",
+  "start": 26.28,
+  "end": 26.7
+ },
+ {
+  "word": "five",
+  "start": 26.7,
+  "end": 27.21
+ },
+ {
+  "word": "rising",
+  "start": 27.21,
+  "end": 27.58
+ },
+ {
+  "word": "at",
+  "start": 27.58,
+  "end": 27.65
+ },
+ {
+  "word": "once",
+  "start": 27.65,
+  "end": 28.16
+ },
+ {
+  "word": "making",
+  "start": 28.16,
+  "end": 28.47
+ },
+ {
+  "word": "wafers",
+  "start": 28.47,
+  "end": 28.93
+ },
+ {
+  "word": "for",
+  "start": 28.93,
+  "end": 29.19
+ },
+ {
+  "word": "Nvidia",
+  "start": 29.19,
+  "end": 29.63
+ },
+ {
+  "word": "Blackwell",
+  "start": 29.63,
+  "end": 30.18
+ },
+ {
+  "word": "chips",
+  "start": 30.18,
+  "end": 30.55
+ },
+ {
+  "word": "Eighty",
+  "start": 30.74,
+  "end": 31.07
+ },
+ {
+  "word": "thousand",
+  "start": 31.07,
+  "end": 31.62
+ },
+ {
+  "word": "jobs",
+  "start": 31.62,
+  "end": 32.02
+ },
+ {
+  "word": "to",
+  "start": 32.02,
+  "end": 32.15
+ },
+ {
+  "word": "build",
+  "start": 32.15,
+  "end": 32.47
+ },
+ {
+  "word": "it",
+  "start": 32.47,
+  "end": 32.61
+ },
+ {
+  "word": "and",
+  "start": 32.61,
+  "end": 32.88
+ },
+ {
+  "word": "run",
+  "start": 32.88,
+  "end": 33.15
+ },
+ {
+  "word": "it",
+  "start": 33.15,
+  "end": 33.43
+ },
+ {
+  "word": "From",
+  "start": 33.43,
+  "end": 33.67
+ },
+ {
+  "word": "twelve",
+  "start": 33.67,
+  "end": 34.14
+ },
+ {
+  "word": "billion",
+  "start": 34.14,
+  "end": 34.52
+ },
+ {
+  "word": "in",
+  "start": 34.52,
+  "end": 34.61
+ },
+ {
+  "word": "twenty",
+  "start": 34.61,
+  "end": 34.88
+ },
+ {
+  "word": "twenty",
+  "start": 34.88,
+  "end": 35.23
+ },
+ {
+  "word": "to",
+  "start": 35.23,
+  "end": 35.48
+ },
+ {
+  "word": "two",
+  "start": 35.48,
+  "end": 35.85
+ },
+ {
+  "word": "hundred",
+  "start": 35.85,
+  "end": 36.11
+ },
+ {
+  "word": "sixty",
+  "start": 36.11,
+  "end": 36.43
+ },
+ {
+  "word": "five",
+  "start": 36.43,
+  "end": 36.71
+ },
+ {
+  "word": "billion",
+  "start": 36.71,
+  "end": 37.06
+ },
+ {
+  "word": "today",
+  "start": 37.06,
+  "end": 37.44
+ },
+ {
+  "word": "the",
+  "start": 37.44,
+  "end": 37.65
+ },
+ {
+  "word": "desert",
+  "start": 37.65,
+  "end": 38.11
+ },
+ {
+  "word": "is",
+  "start": 38.11,
+  "end": 38.3
+ },
+ {
+  "word": "America's",
+  "start": 38.3,
+  "end": 38.88
+ },
+ {
+  "word": "chip",
+  "start": 38.88,
+  "end": 39.19
+ },
+ {
+  "word": "capital",
+  "start": 39.19,
+  "end": 39.78
+ },
+ {
+  "word": "A",
+  "start": 39.78,
+  "end": 39.87
+ },
+ {
+  "word": "golden",
+  "start": 39.87,
+  "end": 40.34
+ },
+ {
+  "word": "shovel",
+  "start": 40.34,
+  "end": 40.94
+ },
+ {
+  "word": "A",
+  "start": 40.94,
+  "end": 40.99
+ },
+ {
+  "word": "hundred",
+  "start": 40.99,
+  "end": 41.45
+ },
+ {
+  "word": "billion",
+  "start": 41.45,
+  "end": 41.8
+ },
+ {
+  "word": "dollar",
+  "start": 41.8,
+  "end": 42.08
+ },
+ {
+  "word": "joke",
+  "start": 42.08,
+  "end": 42.64
+ },
+ {
+  "word": "Was",
+  "start": 42.64,
+  "end": 42.76
+ },
+ {
+  "word": "the",
+  "start": 42.76,
+  "end": 42.83
+ },
+ {
+  "word": "number",
+  "start": 42.83,
+  "end": 43.22
+ },
+ {
+  "word": "ever",
+  "start": 43.22,
+  "end": 43.49
+ },
+ {
+  "word": "the",
+  "start": 43.49,
+  "end": 43.58
+ },
+ {
+  "word": "point",
+  "start": 43.58,
+  "end": 43.99
+ },
+ {
+  "word": "The",
+  "start": 44.18,
+  "end": 44.28
+ },
+ {
+  "word": "Daily",
+  "start": 44.28,
+  "end": 44.62
+ },
+ {
+  "word": "Toon",
+  "start": 44.62,
+  "end": 44.93
+ },
+ {
+  "word": "News",
+  "start": 44.93,
+  "end": 45.38
+ }
+]
