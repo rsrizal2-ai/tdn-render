@@ -112,8 +112,8 @@ const S1 = ({ t, f }: Ctx) => {
     <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#241430" line={0} />
     <Glow p={[0, 8.5, -9.5]} r={4.0} color="#e5233a" o={0.3} />
     <Phone p={[0, 4.6, -6.0]} t={t} />
-    <Person p={[-5.8, 0, -2.4]} h={3.85} look={macron} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5 }} />
-    <Person p={[5.8, 0, -2.4]} h={3.8} look={burnham} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.5, nerv: 0.3 }} />
+    <Person p={[-4.5, 0, -2.4]} h={3.85} look={macron} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5 }} />
+    <Person p={[4.5, 0, -2.4]} h={3.8} look={burnham} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.5, nerv: 0.3 }} />
     <Plant p={[-9.2, 0, -3.6]} />
     <Plant p={[9.2, 0, -3.6]} />
     <Sign p={[0, 17.4, -12]} s={[12.4, 0.95]} text="LONDON — PARIS" bg="#101828" fg="#ffd36a" size={72} frame="#c9a227" />
@@ -149,8 +149,8 @@ const S2 = ({ t, f }: Ctx) => {
       c.fillStyle = "#ffd36a"; c.textAlign = "center"; c.font = "900 44px Inter, Arial";
       c.fillText("ACCOUNT SUSPENDED", W / 2, 540);
     }} />
-    <Person p={[-5.6, 0, -2.6]} h={3.85} look={macron} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.85, armR: [0.9, 0.4], lookX: 0.5 }} />
-    <Person p={[5.6, 0, -2.6]} h={3.8} look={burnham} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.5 }} />
+    <Person p={[-4.5, 0, -2.6]} h={3.85} look={macron} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.85, armR: [0.9, 0.4], lookX: 0.5 }} />
+    <Person p={[4.5, 0, -2.6]} h={3.8} look={burnham} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.5 }} />
     {bK > 0.02 && t < 16.48 ? <group position={[0, 13.6, -11]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#0d2f47" frame="#38b6d9" lines={[{ t: "ONE POST.", s: 68, c: "#8ae8ff" }, { t: "DECEMBER 1.", s: 68, c: "#f5f7fa" }]} /></group> : null}
     {sK > 0.02 ? <group position={[0, 9.6, -9.9]} scale={[sK, sK, 1]}><Stamp p={[0, 0, 0]} w={12.2} text="WRITTEN IN JAPANESE" color="#e5233a" /></group> : null}
   </>);
@@ -186,8 +186,8 @@ const S3 = ({ t, f }: Ctx) => {
       c.fillText("BALTIC SEA", 620, 140);
       c.fillText("BLACK SEA", 300, 480);
     }} />
-    <Person p={[-5.6, 0, -2.6]} h={3.85} look={lavrov} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5 }} />
-    <Person p={[5.6, 0, -2.6]} h={3.8} look={peskov} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.5 }} />
+    <Person p={[-4.5, 0, -2.6]} h={3.85} look={lavrov} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5 }} />
+    <Person p={[4.5, 0, -2.6]} h={3.8} look={peskov} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.5 }} />
     {bK > 0.02 && t < 27.3 ? <group position={[0, 13.6, -11]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#101828" frame="#e5233a" lines={[{ t: "WAR UNTIL 2029", s: 76, c: "#ff6a7a" }]} /></group> : null}
     {sK > 0.02 ? <group position={[0, 9.6, -9.9]} scale={[sK, sK, 1]}><Stamp p={[0, 0, 0]} w={12.6} text="KALININGRAD + CRIMEA" color="#c9a227" /></group> : null}
   </>);
@@ -259,8 +259,8 @@ const S6 = ({ t, f }: Ctx) => {
     <Lights warm="#bcd2ff" />
     <Floor kind="tile" a="#131c2e" b="#0f1624" unit={2.6} w={60} d={52} />
     <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#16233a" line={0} />
-    <Person p={[-5.4, 0, -2.4]} h={3.85} look={sarkozy} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5 }} />
-    <Person p={[5.4, 0, -2.4]} h={3.8} look={brown} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.5 }} />
+    <Person p={[-4.3, 0, -2.4]} h={3.85} look={sarkozy} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5 }} />
+    <Person p={[4.3, 0, -2.4]} h={3.8} look={brown} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.5 }} />
     <Plant p={[-9.2, 0, -3.6]} />
     {bK > 0.02 && t < 57.55 ? <group position={[0, 13.6, -11]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#0d2f47" frame="#38b6d9" lines={[{ t: "DATED: OCT 16, 2008", s: 64, c: "#8ae8ff" }]} /></group> : null}
     {nK > 0.02 && t < 62.08 ? <group position={[0, 13.6, -11]} scale={[nK, nK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#0d2f47" frame="#38b6d9" lines={[{ t: "SARKOZY + BROWN", s: 60, c: "#8ae8ff" }, { t: "RAN BOTH COUNTRIES", s: 56, c: "#f5f7fa" }]} /></group> : null}
@@ -283,8 +283,8 @@ const S7 = ({ t, f }: Ctx) => {
     <Lights warm="#c9d9ff" />
     <Floor kind="tile" a="#16233a" b="#121c30" unit={2.6} w={60} d={52} />
     <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#1d2c49" line={0} />
-    <Person p={[-5.4, 0, -2.4]} h={3.85} look={burnham} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5 }} />
-    <Person p={[5.4, 0, -2.4]} h={3.8} look={macron} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.5 }} />
+    <Person p={[-4.3, 0, -2.4]} h={3.85} look={burnham} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5 }} />
+    <Person p={[4.3, 0, -2.4]} h={3.8} look={macron} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.5 }} />
     <Plant p={[-9.2, 0, -3.6]} />
     {bK > 0.02 && t < 68.33 ? <group position={[0, 13.6, -11]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#101828" frame="#e5233a" lines={[{ t: "A NEW LOW", s: 76, c: "#ff6a7a" }, { t: "FOR THE KREMLIN", s: 60, c: "#f5f7fa" }]} /></group> : null}
     {brandK > 0.02 ? <group position={[0, 10.0, -9.2]} scale={[brandK, brandK, 1]}><Sign p={[0, 0, 0]} s={[8.6, 0.95]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={100} frame="#7a4a8c" /></group> : null}
