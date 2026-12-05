@@ -101,7 +101,7 @@ const S1 = ({ t, f }: Ctx) => {
     <Glow p={[0, 8.2, -10.6]} r={4.6} color="#e5233a" o={0.45} />
     <Person p={[-4.6, 0, -4.2]} h={3.7} look={chef} f={f} pose={{ mood: "worry", arms: "hold", lookX: 0.5, sweat: 0.6 }} />
     <Person p={[4.6, 0, -4.2]} h={3.7} look={teen1} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: -0.5 }} />
-    {bK > 0.02 ? <group position={[0, 12.7, -10.2]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.6} bg="#2a0d05" frame="#e5233a" lines={[{ t: "12", s: 150, c: "#ff6a5a" }, { t: "YEARS OLD", s: 64, c: "#f5f7fa" }]} /></group> : null}
+    {bK > 0.02 ? <group position={[0, 12.7, -9.9]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.6} bg="#2a0d05" frame="#e5233a" lines={[{ t: "12", s: 150, c: "#ff6a5a" }, { t: "YEARS OLD", s: 64, c: "#f5f7fa" }]} /></group> : null}
     {sK > 0.02 ? <group position={[0, 9.6, -9.6]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[12.8, 0.95]} text="HE DIED ONE WEEK LATER" bg="#101828" fg="#8ae8ff" size={56} frame="#38b6d9" /></group> : null}
   </>);
 };
@@ -127,9 +127,9 @@ const S2 = ({ t, f }: Ctx) => {
     <Box p={[-7.0, 6.4, -9.4]} s={[3.4, 1.4, 0.3]} color="#8ae8ff" line={1} />
     <Box p={[7.0, 6.4, -9.4]} s={[3.4, 1.4, 0.3]} color="#8ae8ff" line={1} />
     <Person p={[0, 0, -5.4]} h={3.7} look={chef} f={f} pose={{ mood: "deadpan", arms: "hold", lookX: 0 }} />
-    <Person p={[-5.4, 0, -4.2]} h={3.7} look={reporter} f={f} pose={{ mood: "deadpan", arms: "hold", lookX: 0.5 }} />
-    <Person p={[5.4, 0, -4.2]} h={3.7} look={woman} f={f} pose={{ mood: "deadpan", arms: "hold", lookX: -0.5 }} />
-    {bK > 0.02 ? <group position={[0, 12.8, -10.2]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#101828" frame="#c9a227" lines={[{ t: "LIANG JIE CAI", s: 76, c: "#ffd36a" }, { t: "AGE 42 • CHEF", s: 72, c: "#f5f7fa" }]} /></group> : null}
+    <Person p={[-5.0, 0, -4.2]} h={3.7} look={reporter} f={f} pose={{ mood: "deadpan", arms: "hold", lookX: 0.5 }} />
+    <Person p={[5.0, 0, -4.2]} h={3.7} look={woman} f={f} pose={{ mood: "deadpan", arms: "hold", lookX: -0.5 }} />
+    {bK > 0.02 ? <group position={[0, 12.8, -9.9]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#101828" frame="#c9a227" lines={[{ t: "LIANG JIE CAI", s: 76, c: "#ffd36a" }, { t: "AGE 42 • CHEF", s: 72, c: "#f5f7fa" }]} /></group> : null}
     {sK > 0.02 ? <group position={[0, 9.9, -9.8]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[11.6, 0.95]} text="HEADING HOME FROM WORK" bg="#2a0d05" fg="#ffb37a" size={60} frame="#e5632a" /></group> : null}
   </>);
 };
@@ -152,10 +152,10 @@ const S3 = ({ t, f }: Ctx) => {
     <Box p={[-9.2, 3.4, -9.0]} s={[1.6, 6.8, 1.6]} color="#2a1e4a" line={2} />
     <Box p={[9.2, 3.4, -9.0]} s={[1.6, 6.8, 1.6]} color="#2a1e4a" line={2} />
     <Sign p={[0, 8.6, -9.6]} s={[10.4, 0.95]} text="FORT HAMILTON PARKWAY" bg="#101828" fg="#8ae8ff" size={56} frame="#38b6d9" />
-    <Person p={[-5.4, 0, -4.2]} h={3.7} look={chef} f={f} pose={{ mood: "worry", arms: "hold", lookX: 0.5, sweat: 0.6 }} />
+    <Person p={[-4.6, 0, -4.2]} h={3.7} look={chef} f={f} pose={{ mood: "worry", arms: "hold", lookX: 0.5, sweat: 0.6 }} />
     <Person p={[3.4, 0, -4.2]} h={3.5} look={teen1} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: -0.5 }} />
-    <Person p={[5.6, 0, -4.2]} h={3.5} look={teen2} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: -0.5 }} />
-    {bK > 0.02 ? <group position={[0, 12.9, -10.2]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#2a0d05" frame="#e5233a" lines={[{ t: "TAUNTED ON THE TRAIN", s: 64, c: "#ff9a8a" }, { t: "CHASED ONTO THE PLATFORM", s: 52, c: "#f5f7fa" }]} /></group> : null}
+    <Person p={[5.0, 0, -4.2]} h={3.5} look={teen2} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: -0.5 }} />
+    {bK > 0.02 ? <group position={[0, 12.9, -9.9]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#2a0d05" frame="#e5233a" lines={[{ t: "TAUNTED ON THE TRAIN", s: 64, c: "#ff9a8a" }, { t: "CHASED ONTO THE PLATFORM", s: 52, c: "#f5f7fa" }]} /></group> : null}
     {sK > 0.02 ? <group position={[0, 6.6, -9.4]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[11.6, 0.9]} text="BROOKLYN • NOVEMBER 25" bg="#2a0f14" fg="#ff9a8a" size={60} frame="#e5233a" /></group> : null}
   </>);
 };
@@ -182,8 +182,8 @@ const S4 = ({ t, f }: Ctx) => {
     <Glow p={[3.4, 3.6, -8.1]} r={1.4} color="#38b6d9" o={0.5} />
     <Box p={[3.4, 3.6, -8.1]} s={[2.4, 0.25, 0.2]} color="#8ae8ff" line={0} />
     <Person p={[1.6, 0, -4.6]} h={3.7} look={surgeon} f={f} pose={{ mood: "worry", arms: "head", lookX: -0.5, sweat: 0.5 }} />
-    <Person p={[-5.4, 0, -4.2]} h={3.7} look={woman} f={f} pose={{ mood: "worry", arms: "hold", lookX: 0.5 }} />
-    {bK > 0.02 ? <group position={[0, 12.9, -10.2]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#2a0d05" frame="#e5233a" lines={[{ t: "HE NEVER WOKE UP", s: 76, c: "#ff9a8a" }, { t: "DIED DECEMBER 4", s: 76, c: "#f5f7fa" }]} /></group> : null}
+    <Person p={[-5.0, 0, -4.2]} h={3.7} look={woman} f={f} pose={{ mood: "worry", arms: "hold", lookX: 0.5 }} />
+    {bK > 0.02 ? <group position={[0, 12.9, -9.9]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#2a0d05" frame="#e5233a" lines={[{ t: "HE NEVER WOKE UP", s: 76, c: "#ff9a8a" }, { t: "DIED DECEMBER 4", s: 76, c: "#f5f7fa" }]} /></group> : null}
     {sK > 0.02 ? <group position={[0, 9.9, -9.8]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[12.4, 0.95]} text="BRAIN SURGERY COULD NOT SAVE HIM" bg="#101828" fg="#8ae8ff" size={50} frame="#38b6d9" /></group> : null}
   </>);
 };
@@ -208,8 +208,8 @@ const S5 = ({ t, f }: Ctx) => {
     <Person p={[-4.4, 0, -4.2]} h={3.4} look={teen1} f={f} pose={{ mood: "worry", arms: "hold", lookX: 0 }} />
     <Person p={[0, 0, -4.2]} h={3.6} look={teen2} f={f} pose={{ mood: "worry", arms: "hold", lookX: 0 }} />
     <Person p={[4.4, 0, -4.2]} h={3.4} look={teen3} f={f} pose={{ mood: "worry", arms: "hold", lookX: 0 }} />
-    <Person p={[-5.6, 0, -3.2]} h={3.7} look={officer} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5 }} />
-    {bK > 0.02 ? <group position={[0, 12.9, -10.2]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#101828" frame="#c9a227" lines={[{ t: "3 TEENAGERS ARRESTED", s: 68, c: "#ffd36a" }, { t: "THE YOUNGEST: 12", s: 76, c: "#f5f7fa" }]} /></group> : null}
+    <Person p={[-5.0, 0, -4.2]} h={3.7} look={officer} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5 }} />
+    {bK > 0.02 ? <group position={[0, 12.9, -9.9]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#101828" frame="#c9a227" lines={[{ t: "3 TEENAGERS ARRESTED", s: 68, c: "#ffd36a" }, { t: "THE YOUNGEST: 12", s: 76, c: "#f5f7fa" }]} /></group> : null}
     {sK > 0.02 ? <group position={[0, 9.9, -9.8]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[12.8, 0.95]} text="FIRST CHARGED: ATTEMPTED MURDER" bg="#2a0d05" fg="#ffb37a" size={50} frame="#e5632a" /></group> : null}
   </>);
 };
@@ -235,9 +235,9 @@ const S6 = ({ t, f }: Ctx) => {
     <Box p={[7.6, 2.6, -9.2]} s={[0.35, 5.2, 0.35]} color="#c9a227" line={1} />
     <Box p={[7.6, 4.6, -9.2]} s={[2.6, 1.6, 0.2]} color="#8a1f2a" line={1} />
     <Person p={[0, 0, -6.4]} h={3.7} look={da} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.9, armR: [0.9, 0.4], lookX: 0 }} />
-    <Person p={[-5.4, 0, -4.2]} h={3.7} look={reporter} f={f} pose={{ mood: "deadpan", arms: "hold", lookX: 0.5 }} />
-    <Person p={[5.4, 0, -4.2]} h={3.7} look={officer} f={f} pose={{ mood: "deadpan", arms: "hold", lookX: -0.5 }} />
-    {bK > 0.02 ? <group position={[0, 12.9, -10.2]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#2a0d05" frame="#e5233a" lines={[{ t: "MURDER CHARGE SOUGHT", s: 68, c: "#ff9a8a" }, { t: "FOR THE 17 YEAR OLD", s: 68, c: "#f5f7fa" }]} /></group> : null}
+    <Person p={[-5.0, 0, -4.2]} h={3.7} look={reporter} f={f} pose={{ mood: "deadpan", arms: "hold", lookX: 0.5 }} />
+    <Person p={[5.0, 0, -4.2]} h={3.7} look={officer} f={f} pose={{ mood: "deadpan", arms: "hold", lookX: -0.5 }} />
+    {bK > 0.02 ? <group position={[0, 12.9, -9.9]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#2a0d05" frame="#e5233a" lines={[{ t: "MURDER CHARGE SOUGHT", s: 68, c: "#ff9a8a" }, { t: "FOR THE 17 YEAR OLD", s: 68, c: "#f5f7fa" }]} /></group> : null}
     {sK > 0.02 ? <group position={[0, 9.9, -9.8]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[12.4, 0.95]} text="BROOKLYN DISTRICT ATTORNEY" bg="#101828" fg="#8ae8ff" size={56} frame="#38b6d9" /></group> : null}
   </>);
 };
@@ -262,9 +262,9 @@ const S7 = ({ t, f }: Ctx) => {
     <Cyl p={[-3.6, 5.6, -8.6]} rt={1.1} rb={0.2} h={0.5} color="#c9a227" line={1} />
     <Cyl p={[3.6, 5.6, -8.6]} rt={1.1} rb={0.2} h={0.5} color="#c9a227" line={1} />
     <Box p={[0, 0.2, -8.6]} s={[3.4, 0.4, 2.0]} color="#5e4020" line={1} />
-    <Person p={[-5.4, 0, -4.2]} h={3.5} look={teen1} f={f} pose={{ mood: "worry", arms: "hold", lookX: 0.5 }} />
-    <Person p={[5.4, 0, -4.2]} h={3.7} look={officer} f={f} pose={{ mood: "deadpan", arms: "hold", lookX: -0.5 }} />
-    {bK > 0.02 ? <group position={[0, 12.9, -10.2]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#101828" frame="#c9a227" lines={[{ t: "FAMILY COURT", s: 88, c: "#ffd36a" }, { t: "MAX 18 MONTHS", s: 76, c: "#f5f7fa" }]} /></group> : null}
+    <Person p={[-5.0, 0, -4.2]} h={3.5} look={teen1} f={f} pose={{ mood: "worry", arms: "hold", lookX: 0.5 }} />
+    <Person p={[5.0, 0, -4.2]} h={3.7} look={officer} f={f} pose={{ mood: "deadpan", arms: "hold", lookX: -0.5 }} />
+    {bK > 0.02 ? <group position={[0, 12.9, -9.9]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#101828" frame="#c9a227" lines={[{ t: "FAMILY COURT", s: 88, c: "#ffd36a" }, { t: "MAX 18 MONTHS", s: 76, c: "#f5f7fa" }]} /></group> : null}
     {sK > 0.02 ? <group position={[0, 9.9, -9.8]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[12.8, 0.95]} text="UNDER 13 • A DIFFERENT COURT" bg="#2a0d05" fg="#ffb37a" size={54} frame="#e5632a" /></group> : null}
   </>);
 };
@@ -293,7 +293,7 @@ const S8 = ({ t, f }: Ctx) => {
     <Person p={[5.2, 0, -5.2]} h={3.85} look={woman} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.5 }} />
     <Plant p={[-9.2, 0, -3.6]} />
     <Plant p={[9.2, 0, -3.6]} />
-    {bK > 0.02 && t < 40.9 ? <group position={[0, 12.6, -10.0]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#2a0d05" frame="#ff7a2a" lines={[{ t: "A CHEF. A BOY OF 12.", s: 64, c: "#f5f7fa" }, { t: "WHAT IS JUSTICE?", s: 76, c: "#ffb37a" }]} /></group> : null}
+    {bK > 0.02 && t < 40.9 ? <group position={[0, 12.6, -9.9]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#2a0d05" frame="#ff7a2a" lines={[{ t: "A CHEF. A BOY OF 12.", s: 64, c: "#f5f7fa" }, { t: "WHAT IS JUSTICE?", s: 76, c: "#ffb37a" }]} /></group> : null}
     {sK > 0.02 && t < 43.5 ? <group position={[0, 9.6, -9.6]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[13.2, 0.95]} text="HE CAME TO FEED HIS FAMILY" bg="#101828" fg="#8ae8ff" size={54} frame="#38b6d9" /></group> : null}
     {brandK > 0.02 ? <group position={[0, 8.2, -6.5]} scale={[brandK, brandK, 1]}><Sign p={[0, 0, 0]} s={[8.6, 0.95]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={100} frame="#7a4a8c" /></group> : null}
   </>);
