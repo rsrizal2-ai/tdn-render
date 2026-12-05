@@ -1,0 +1,642 @@
+[
+ {
+  "word": "Twenty-six",
+  "start": 0.0,
+  "end": 0.71
+ },
+ {
+  "word": "people",
+  "start": 0.71,
+  "end": 1.0
+ },
+ {
+  "word": "dead",
+  "start": 1.0,
+  "end": 1.45
+ },
+ {
+  "word": "One",
+  "start": 1.45,
+  "end": 1.82
+ },
+ {
+  "word": "tyre",
+  "start": 1.82,
+  "end": 2.18
+ },
+ {
+  "word": "started",
+  "start": 2.18,
+  "end": 2.55
+ },
+ {
+  "word": "it",
+  "start": 2.55,
+  "end": 2.71
+ },
+ {
+  "word": "Just",
+  "start": 2.86,
+  "end": 3.04
+ },
+ {
+  "word": "before",
+  "start": 3.04,
+  "end": 3.25
+ },
+ {
+  "word": "midnight",
+  "start": 3.25,
+  "end": 3.64
+ },
+ {
+  "word": "on",
+  "start": 3.64,
+  "end": 3.72
+ },
+ {
+  "word": "Friday",
+  "start": 3.72,
+  "end": 4.26
+ },
+ {
+  "word": "a",
+  "start": 4.26,
+  "end": 4.43
+ },
+ {
+  "word": "truck",
+  "start": 4.43,
+  "end": 4.76
+ },
+ {
+  "word": "tyre",
+  "start": 4.76,
+  "end": 5.05
+ },
+ {
+  "word": "caught",
+  "start": 5.05,
+  "end": 5.31
+ },
+ {
+  "word": "fire",
+  "start": 5.31,
+  "end": 5.87
+ },
+ {
+  "word": "inside",
+  "start": 5.87,
+  "end": 6.18
+ },
+ {
+  "word": "a",
+  "start": 6.18,
+  "end": 6.21
+ },
+ {
+  "word": "highway",
+  "start": 6.21,
+  "end": 6.65
+ },
+ {
+  "word": "tunnel",
+  "start": 6.65,
+  "end": 7.03
+ },
+ {
+  "word": "in",
+  "start": 7.03,
+  "end": 7.3
+ },
+ {
+  "word": "Fujian",
+  "start": 7.3,
+  "end": 7.86
+ },
+ {
+  "word": "China",
+  "start": 7.86,
+  "end": 8.3
+ },
+ {
+  "word": "six",
+  "start": 8.44,
+  "end": 8.79
+ },
+ {
+  "word": "hundred",
+  "start": 8.79,
+  "end": 9.26
+ },
+ {
+  "word": "metres",
+  "start": 9.26,
+  "end": 9.65
+ },
+ {
+  "word": "from",
+  "start": 9.65,
+  "end": 9.78
+ },
+ {
+  "word": "the",
+  "start": 9.78,
+  "end": 9.88
+ },
+ {
+  "word": "exit",
+  "start": 9.88,
+  "end": 10.41
+ },
+ {
+  "word": "The",
+  "start": 10.41,
+  "end": 10.48
+ },
+ {
+  "word": "cargo",
+  "start": 10.48,
+  "end": 10.83
+ },
+ {
+  "word": "went",
+  "start": 10.83,
+  "end": 11.01
+ },
+ {
+  "word": "up",
+  "start": 11.01,
+  "end": 11.14
+ },
+ {
+  "word": "next",
+  "start": 11.14,
+  "end": 11.64
+ },
+ {
+  "word": "woven",
+  "start": 11.64,
+  "end": 12.03
+ },
+ {
+  "word": "bags",
+  "start": 12.03,
+  "end": 12.5
+ },
+ {
+  "word": "and",
+  "start": 12.5,
+  "end": 12.65
+ },
+ {
+  "word": "plastic",
+  "start": 12.65,
+  "end": 13.11
+ },
+ {
+  "word": "goods",
+  "start": 13.11,
+  "end": 13.6
+ },
+ {
+  "word": "Thick",
+  "start": 13.6,
+  "end": 13.93
+ },
+ {
+  "word": "smoke",
+  "start": 13.93,
+  "end": 14.3
+ },
+ {
+  "word": "filled",
+  "start": 14.3,
+  "end": 14.58
+ },
+ {
+  "word": "the",
+  "start": 14.58,
+  "end": 14.64
+ },
+ {
+  "word": "tunnel",
+  "start": 14.64,
+  "end": 15.01
+ },
+ {
+  "word": "and",
+  "start": 15.01,
+  "end": 15.13
+ },
+ {
+  "word": "trapped",
+  "start": 15.13,
+  "end": 15.53
+ },
+ {
+  "word": "everyone",
+  "start": 15.64,
+  "end": 16.16
+ },
+ {
+  "word": "behind",
+  "start": 16.16,
+  "end": 16.5
+ },
+ {
+  "word": "it",
+  "start": 16.5,
+  "end": 16.65
+ },
+ {
+  "word": "Most",
+  "start": 16.82,
+  "end": 17.1
+ },
+ {
+  "word": "of",
+  "start": 17.1,
+  "end": 17.18
+ },
+ {
+  "word": "the",
+  "start": 17.18,
+  "end": 17.24
+ },
+ {
+  "word": "dead",
+  "start": 17.24,
+  "end": 17.52
+ },
+ {
+  "word": "were",
+  "start": 17.52,
+  "end": 17.77
+ },
+ {
+  "word": "passengers",
+  "start": 17.77,
+  "end": 18.34
+ },
+ {
+  "word": "on",
+  "start": 18.34,
+  "end": 18.42
+ },
+ {
+  "word": "a",
+  "start": 18.42,
+  "end": 18.47
+ },
+ {
+  "word": "bus",
+  "start": 18.47,
+  "end": 18.96
+ },
+ {
+  "word": "stuck",
+  "start": 18.96,
+  "end": 19.2
+ },
+ {
+  "word": "right",
+  "start": 19.2,
+  "end": 19.55
+ },
+ {
+  "word": "behind",
+  "start": 19.55,
+  "end": 19.84
+ },
+ {
+  "word": "the",
+  "start": 19.84,
+  "end": 19.9
+ },
+ {
+  "word": "truck",
+  "start": 19.9,
+  "end": 20.31
+ },
+ {
+  "word": "Twenty-two",
+  "start": 20.31,
+  "end": 21.15
+ },
+ {
+  "word": "people",
+  "start": 21.15,
+  "end": 21.46
+ },
+ {
+  "word": "were",
+  "start": 21.46,
+  "end": 21.58
+ },
+ {
+  "word": "found",
+  "start": 21.58,
+  "end": 21.86
+ },
+ {
+  "word": "dead",
+  "start": 21.86,
+  "end": 22.09
+ },
+ {
+  "word": "inside",
+  "start": 22.09,
+  "end": 22.66
+ },
+ {
+  "word": "Four",
+  "start": 22.66,
+  "end": 22.92
+ },
+ {
+  "word": "more",
+  "start": 22.92,
+  "end": 23.16
+ },
+ {
+  "word": "died",
+  "start": 23.16,
+  "end": 23.39
+ },
+ {
+  "word": "in",
+  "start": 23.39,
+  "end": 23.48
+ },
+ {
+  "word": "hospital",
+  "start": 23.48,
+  "end": 24.02
+ },
+ {
+  "word": "Ten",
+  "start": 24.02,
+  "end": 24.4
+ },
+ {
+  "word": "others",
+  "start": 24.4,
+  "end": 24.71
+ },
+ {
+  "word": "were",
+  "start": 24.71,
+  "end": 24.83
+ },
+ {
+  "word": "injured",
+  "start": 24.83,
+  "end": 25.42
+ },
+ {
+  "word": "And",
+  "start": 25.42,
+  "end": 25.55
+ },
+ {
+  "word": "the",
+  "start": 25.55,
+  "end": 25.61
+ },
+ {
+  "word": "driver",
+  "start": 25.61,
+  "end": 26.23
+ },
+ {
+  "word": "He",
+  "start": 26.23,
+  "end": 26.47
+ },
+ {
+  "word": "unhooked",
+  "start": 26.47,
+  "end": 26.87
+ },
+ {
+  "word": "the",
+  "start": 26.87,
+  "end": 26.94
+ },
+ {
+  "word": "cab",
+  "start": 26.94,
+  "end": 27.32
+ },
+ {
+  "word": "and",
+  "start": 27.32,
+  "end": 27.53
+ },
+ {
+  "word": "drove",
+  "start": 27.53,
+  "end": 27.88
+ },
+ {
+  "word": "away",
+  "start": 27.88,
+  "end": 28.54
+ },
+ {
+  "word": "leaving",
+  "start": 28.54,
+  "end": 28.79
+ },
+ {
+  "word": "the",
+  "start": 28.79,
+  "end": 28.85
+ },
+ {
+  "word": "burning",
+  "start": 28.85,
+  "end": 29.29
+ },
+ {
+  "word": "trailer",
+  "start": 29.29,
+  "end": 29.66
+ },
+ {
+  "word": "behind",
+  "start": 29.66,
+  "end": 30.28
+ },
+ {
+  "word": "Police",
+  "start": 30.28,
+  "end": 30.56
+ },
+ {
+  "word": "have",
+  "start": 30.56,
+  "end": 30.66
+ },
+ {
+  "word": "now",
+  "start": 30.66,
+  "end": 30.82
+ },
+ {
+  "word": "detained",
+  "start": 30.82,
+  "end": 31.15
+ },
+ {
+  "word": "five",
+  "start": 31.15,
+  "end": 31.69
+ },
+ {
+  "word": "people",
+  "start": 31.69,
+  "end": 32.11
+ },
+ {
+  "word": "including",
+  "start": 32.11,
+  "end": 32.65
+ },
+ {
+  "word": "the",
+  "start": 32.65,
+  "end": 32.71
+ },
+ {
+  "word": "driver",
+  "start": 32.71,
+  "end": 33.12
+ },
+ {
+  "word": "and",
+  "start": 33.12,
+  "end": 33.52
+ },
+ {
+  "word": "China's",
+  "start": 33.52,
+  "end": 33.88
+ },
+ {
+  "word": "top",
+  "start": 33.88,
+  "end": 34.24
+ },
+ {
+  "word": "safety",
+  "start": 34.24,
+  "end": 34.62
+ },
+ {
+  "word": "committee",
+  "start": 34.62,
+  "end": 34.97
+ },
+ {
+  "word": "is",
+  "start": 34.97,
+  "end": 35.2
+ },
+ {
+  "word": "overseeing",
+  "start": 35.2,
+  "end": 35.69
+ },
+ {
+  "word": "the",
+  "start": 35.69,
+  "end": 35.78
+ },
+ {
+  "word": "investigation",
+  "start": 35.78,
+  "end": 36.49
+ },
+ {
+  "word": "One",
+  "start": 36.69,
+  "end": 37.06
+ },
+ {
+  "word": "tyre",
+  "start": 37.06,
+  "end": 37.62
+ },
+ {
+  "word": "Twenty-six",
+  "start": 37.62,
+  "end": 38.49
+ },
+ {
+  "word": "lives",
+  "start": 38.49,
+  "end": 38.98
+ },
+ {
+  "word": "How",
+  "start": 39.13,
+  "end": 39.22
+ },
+ {
+  "word": "does",
+  "start": 39.22,
+  "end": 39.36
+ },
+ {
+  "word": "a",
+  "start": 39.36,
+  "end": 39.4
+ },
+ {
+  "word": "truck",
+  "start": 39.4,
+  "end": 39.79
+ },
+ {
+  "word": "like",
+  "start": 39.79,
+  "end": 39.95
+ },
+ {
+  "word": "that",
+  "start": 39.95,
+  "end": 40.13
+ },
+ {
+  "word": "pass",
+  "start": 40.13,
+  "end": 40.39
+ },
+ {
+  "word": "inspection",
+  "start": 40.39,
+  "end": 41.17
+ },
+ {
+  "word": "The",
+  "start": 41.17,
+  "end": 41.24
+ },
+ {
+  "word": "Daily",
+  "start": 41.24,
+  "end": 41.56
+ },
+ {
+  "word": "Toon",
+  "start": 41.56,
+  "end": 41.92
+ },
+ {
+  "word": "News",
+  "start": 41.92,
+  "end": 42.37
+ }
+]
