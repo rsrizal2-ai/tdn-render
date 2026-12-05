@@ -49,7 +49,7 @@ const judge: Look = { skin: "#d9a06a", body: "#1a1a22", outfit: "suit", tie: "#f
 const wife: Look = { skin: "#d9a06a", body: "#7a2a4a", outfit: "shirt", shirt: "#ffd36a", hair: "bob", hairColor: "#1c1c22", shoe: "#0c0c12" };
 const daughter: Look = { skin: "#e8b98d", body: "#2a5e8f", outfit: "shirt", shirt: "#8ae8ff", hair: "bob", hairColor: "#4a3220", shoe: "#0c0c12" };
 const reporter: Look = { skin: "#d9a06a", body: "#2a5e8f", outfit: "shirt", shirt: "#f5f7fa", hair: "short", hairColor: "#2c2c38", shoe: "#0c0c12" };
-const hacker: Look = { skin: "#c98f5f", body: "#1c1c22", outfit: "shirt", shirt: "#1c1c22", hair: "short", hairColor: "#0c0c12", shoe: "#0c0c12" };
+const hacker: Look = { skin: "#c98f5f", body: "#6a2a2a", outfit: "shirt", shirt: "#8a3535", hair: "short", hairColor: "#0c0c12", shoe: "#0c0c12" };
 
 /* ---------- scene wrapper (same pattern as FbV39) ---------- */
 const Scene: React.FC<{ start: number; end: number; first?: boolean; trans?: Trans; bg: string; children: (c: Ctx) => React.ReactNode }> = ({ start, end, first, trans = "ghost", bg, children }) => {
@@ -184,10 +184,11 @@ const S4 = ({ t, f }: Ctx) => {
     <Floor kind="tile" a="#1a1214" b="#120d0f" unit={2.6} w={58} d={48} />
     <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#241619" line={0} />
     {/* the hack: a laptop glowing red, a hooded figure, diary pages turning red */}
-    <Glow p={[0, 3.4, -7.0]} r={2.4 + 3.0 * hack} color="#ff3b30" o={0.25 + 0.6 * hack} />
+    <Glow p={[0, 3.4, -7.0]} r={2.4 + 3.0 * hack} color="#ff3b30" o={0.45 + 0.5 * hack} />
+    <Glow p={[0, 2.2, -6.0]} r={2.0} color="#ff8a7a" o={0.3} />
     <Box p={[0, 1.5, -7.6]} s={[6.0, 0.5, 3.0]} color="#1c1c22" line={2} />
-    <Box p={[0, 2.6, -8.2]} s={[4.4, 2.6, 0.25]} color="#101828" line={2} />
-    <Box p={[0, 2.6, -8.0]} s={[3.8, 2.0, 0.1]} color={hack > 0.4 ? "#e5233a" : "#2a5e8f"} line={0} />
+    <Box p={[0, 2.9, -8.2]} s={[5.2, 3.2, 0.25]} color="#101828" line={2} />
+    <Box p={[0, 2.9, -8.0]} s={[4.6, 2.6, 0.1]} color={hack > 0.4 ? "#e5233a" : "#3a7ac9"} line={0} />
     <Box p={[-4.6, 2.0, -7.2]} s={[1.1, 1.5, 0.08]} color="#f5f7fa" line={1} />
     <Box p={[4.6, 2.0, -7.2]} s={[1.1, 1.5, 0.08]} color={hack > 0.4 ? "#e5233a" : "#f5f7fa"} line={1} />
     <Person p={[0, 0, -6.4]} h={3.7} look={hacker} f={f} pose={{ mood: "deadpan", arms: "hold", lookX: 0 }} />
@@ -297,9 +298,12 @@ const S8 = ({ t, f }: Ctx) => {
     <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#1d2c49" line={0} />
     <Glow p={[0, 6.8, -10.6]} r={4.4} color="#ff8a3c" o={0.4} />
     {/* dawn at the prison gate — brand sign sits high at y=8.2, clear of every roofline (fb26 lesson) */}
-    <Box p={[-5.6, 1.6, -8.6]} s={[0.3, 3.2, 0.3]} color="#2c2c38" line={1} />
-    <Box p={[5.6, 1.6, -8.6]} s={[0.3, 3.2, 0.3]} color="#2c2c38" line={1} />
-    <Box p={[0, 3.1, -8.6]} s={[11.5, 0.3, 0.3]} color="#2c2c38" line={1} />
+    <Box p={[-5.6, 1.6, -8.6]} s={[0.5, 3.2, 0.5]} color="#565664" line={1} />
+    <Box p={[5.6, 1.6, -8.6]} s={[0.5, 3.2, 0.5]} color="#565664" line={1} />
+    <Box p={[0, 3.1, -8.6]} s={[11.5, 0.4, 0.4]} color="#565664" line={1} />
+    <Box p={[0, 1.5, -8.6]} s={[11.5, 0.35, 0.35]} color="#565664" line={1} />
+    <Box p={[0, 2.3, -8.4]} s={[3.2, 1.1, 0.15]} color="#101828" line={1} />
+    <Box p={[0, 2.3, -8.3]} s={[2.8, 0.7, 0.1]} color="#c9a227" line={0} />
     <Building p={[-8.6, 0, -11.5]} s={[3.6, 7.5, 3]} color="#23233a" seed={3} />
     <Building p={[8.8, 0, -11.5]} s={[3.4, 9.0, 3]} color="#1d1d30" seed={7} />
     <Building p={[0, 0, -13]} s={[4.2, 5.0, 3]} color="#1a2440" seed={11} />
@@ -307,7 +311,7 @@ const S8 = ({ t, f }: Ctx) => {
     <Person p={[5.2, 0, -5.2]} h={3.85} look={wife} f={f} pose={{ mood: "smile", arms: "down", lookX: -0.5 }} />
     <Plant p={[-9.2, 0, -3.6]} />
     <Plant p={[9.2, 0, -3.6]} />
-    {bK > 0.02 && t < 43.53 ? <group position={[0, 12.6, -10.0]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#2a0d05" frame="#ff7a2a" lines={[{ t: "ONE DIARY.", s: 96, c: "#f5f7fa" }, { t: "SIX MONTHS.", s: 96, c: "#ffb37a" }]} /></group> : null}
+    {bK > 0.02 && t < 43.78 ? <group position={[0, 12.6, -10.0]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#2a0d05" frame="#ff7a2a" lines={[{ t: "ONE DIARY.", s: 96, c: "#f5f7fa" }, { t: "SIX MONTHS.", s: 96, c: "#ffb37a" }]} /></group> : null}
     {sK > 0.02 && t < 44.54 ? <group position={[0, 9.6, -9.6]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[13.2, 0.95]} text="WAS THE PRICE FAIR?" bg="#101828" fg="#8ae8ff" size={54} frame="#38b6d9" /></group> : null}
     {brandK > 0.02 ? <group position={[0, 8.2, -6.5]} scale={[brandK, brandK, 1]}><Sign p={[0, 0, 0]} s={[8.6, 0.95]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={100} frame="#7a4a8c" /></group> : null}
   </>);
