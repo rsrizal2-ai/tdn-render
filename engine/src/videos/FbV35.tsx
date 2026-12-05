@@ -116,12 +116,12 @@ const S2 = ({ t, f }: Ctx) => {
     <Box p={[-7.5, 2.2, -8.2]} s={[2.2, 4.4, 1.0]} color="#5e2d0e" line={2} />
     <Box p={[7.5, 2.2, -8.2]} s={[2.2, 4.4, 1.0]} color="#5e2d0e" line={2} />
     <Box p={[0, 4.0, -8.2]} s={[13.0, 0.7, 1.0]} color="#3a2410" line={2} />
-    <Box p={[3.6, 2.6, -7.8]} s={[5.6, 3.0, 2.2]} color="#c9531e" line={2} />
-    <Box p={[7.3, 2.0, -7.8]} s={[1.9, 1.9, 2.1]} color="#2a5e8f" line={2} />
-    <Box p={[4.8, 0.85, -7.8]} s={[8.4, 0.5, 2.0]} color="#22222c" line={1} />
-    <Box p={[1.7, 0.45, -7.8]} s={[0.95, 0.9, 2.25]} color="#101016" line={1} />
-    <Box p={[4.9, 0.45, -7.8]} s={[0.95, 0.9, 2.25]} color="#101016" line={1} />
-    <Box p={[7.5, 0.45, -7.8]} s={[0.95, 0.9, 2.25]} color="#101016" line={1} />
+    <Box p={[1.6, 2.6, -7.8]} s={[5.6, 3.0, 2.2]} color="#c9531e" line={2} />
+    <Box p={[5.3, 2.0, -7.8]} s={[1.9, 1.9, 2.1]} color="#2a5e8f" line={2} />
+    <Box p={[2.5, 0.85, -7.8]} s={[8.4, 0.5, 2.0]} color="#22222c" line={1} />
+    <Box p={[-0.3, 0.45, -7.8]} s={[0.95, 0.9, 2.25]} color="#101016" line={1} />
+    <Box p={[2.9, 0.45, -7.8]} s={[0.95, 0.9, 2.25]} color="#101016" line={1} />
+    <Box p={[5.5, 0.45, -7.8]} s={[0.95, 0.9, 2.25]} color="#101016" line={1} />
     <Glow p={[0, 3.4, -7.6]} r={2.2 + blast * 3.4} color="#ff9a3c" o={0.25 + blast * 0.65} />
     <Person p={[-5.2, 0, -4.2]} h={3.7} look={miner} f={f} pose={{ mood: "worry", arms: "hold", lookX: 0.5, sweat: 0.75 }} />
     <Person p={[1.4, 0, -4.0]} h={3.7} look={guard} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.6 }} />
@@ -187,13 +187,19 @@ const S5 = ({ t, f }: Ctx) => {
     <Lights warm="#ffe9c4" />
     <Floor kind="tile" a="#14202e" b="#0f1824" unit={2.6} w={58} d={48} />
     <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#182636" line={0} />
-    {/* the rescue convoy: three trucks + a line of workers walking out */}
-    <Box p={[-5.0, 2.6, -7.8]} s={[5.6, 3.0, 2.2]} color="#c9531e" line={2} />
-    <Box p={[-1.3, 2.0, -7.8]} s={[1.9, 1.9, 2.1]} color="#2a5e8f" line={2} />
-    <Box p={[-3.8, 0.85, -7.8]} s={[8.4, 0.5, 2.0]} color="#22222c" line={1} />
-    <Box p={[3.6, 2.6, -7.8]} s={[5.6, 3.0, 2.2]} color="#5a7a2a" line={2} />
-    <Box p={[7.3, 2.0, -7.8]} s={[1.9, 1.9, 2.1]} color="#2a5e8f" line={2} />
-    <Box p={[4.8, 0.85, -7.8]} s={[8.4, 0.5, 2.0]} color="#22222c" line={1} />
+    {/* the rescue convoy: two trucks, pulled inside the frame edges */}
+    <Box p={[-3.8, 2.6, -7.8]} s={[4.2, 3.0, 2.2]} color="#c9531e" line={2} />
+    <Box p={[-0.9, 2.0, -7.8]} s={[1.5, 1.9, 2.1]} color="#2a5e8f" line={2} />
+    <Box p={[-2.9, 0.85, -7.8]} s={[6.0, 0.5, 2.0]} color="#22222c" line={1} />
+    <Box p={[-5.2, 0.45, -7.8]} s={[0.95, 0.9, 2.25]} color="#101016" line={1} />
+    <Box p={[-2.9, 0.45, -7.8]} s={[0.95, 0.9, 2.25]} color="#101016" line={1} />
+    <Box p={[-0.6, 0.45, -7.8]} s={[0.95, 0.9, 2.25]} color="#101016" line={1} />
+    <Box p={[3.8, 2.6, -7.8]} s={[4.2, 3.0, 2.2]} color="#5a7a2a" line={2} />
+    <Box p={[6.4, 2.0, -7.8]} s={[1.5, 1.9, 2.1]} color="#2a5e8f" line={2} />
+    <Box p={[4.7, 0.85, -7.8]} s={[6.0, 0.5, 2.0]} color="#22222c" line={1} />
+    <Box p={[2.4, 0.45, -7.8]} s={[0.95, 0.9, 2.25]} color="#101016" line={1} />
+    <Box p={[4.7, 0.45, -7.8]} s={[0.95, 0.9, 2.25]} color="#101016" line={1} />
+    <Box p={[7.0, 0.45, -7.8]} s={[0.95, 0.9, 2.25]} color="#101016" line={1} />
     <Box p={[0, 0.07, -5.4]} s={[27, 0.14, 3.2]} color="#2c2c34" line={0} />
     <Person p={[-5.4, 0, -4.2]} h={3.7} look={reporter} f={f} pose={{ mood: "smile", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5 }} />
     <Person p={[5.4, 0, -4.2]} h={3.7} look={worker} f={f} pose={{ mood: "smile", arms: "down", lookX: -0.5 }} />
@@ -214,9 +220,14 @@ const S6 = ({ t, f }: Ctx) => {
     <Cam t={t} keys={K6} impacts={[[21.6, 0.09]]} />
     <Lights warm="#ffd9c4" />
     <Floor kind="tile" a="#1c1430" b="#150e24" unit={2.6} w={58} d={48} />
-    <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#241a3e" line={0} />
-    <Plant p={[-8.8, 0, -4.6]} />
-    <Plant p={[8.8, 0, -4.6]} />
+    <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#3a2a5e" line={0} />
+    {/* night watchtower skyline so the mid-frame is not an empty void */}
+    <Building p={[-8.6, 0, -11.5]} s={[3.4, 7.0, 3]} color="#2a2044" seed={4} />
+    <Building p={[8.6, 0, -11.5]} s={[3.4, 8.0, 3]} color="#241c3a" seed={7} />
+    <Building p={[0, 0, -12.5]} s={[4.0, 5.0, 3]} color="#2e2450" seed={2} />
+    <Glow p={[0, 8.2, -10.6]} r={3.2} color="#8ae8ff" o={0.3} />
+    <Plant p={[-6.8, 0, -4.6]} />
+    <Plant p={[6.8, 0, -4.6]} />
     <Person p={[-5.6, 0, -4.2]} h={3.7} look={guard} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5 }} />
     <Person p={[5.6, 0, -4.2]} h={3.7} look={reporter} f={f} pose={{ mood: "deadpan", arms: "hold", lookX: -0.5 }} />
     {bK > 0.02 ? <group position={[0, 12.9, -10.2]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#101828" frame="#e5632a" lines={[{ t: "3 ATTACKERS KILLED", s: 84, c: "#ffb37a" }, { t: "OPERATION ONGOING", s: 66, c: "#f5f7fa" }]} /></group> : null}
