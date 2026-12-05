@@ -46,4 +46,10 @@ Production only — the 17:00 session releases. NFA final-frame check mandatory.
   Fix: stills frame 210 -> 240 (commit 1af77a7).
 - Stills QA round 2 — run 47578912284: frame 240 "FIRST SITTING /
   PRESIDENT" clean and fully visible; all other frames unchanged. PASS.
-- Final render — run 47579171781: PENDING.
+- Final render — run 47579171781 (SUCCESS, ~45 min): 1080x1920, 30 fps,
+  54.40 s, 1632 frames, 14.5 MB, -15.66 LUFS / -4.43 dBTP. Frame grabs
+  from the FINAL MP4: hook f15 "$1.5 TRILLION" clean; mid f950 "TRUMP
+  CLAIMS / CHINA: $4 TRILLION" clean; f1250 "DEMOCRATS SAY / THEY WILL
+  BLOCK IT" clean; f1560 "SURVIVE OR / DIE IN CONGRESS?" clean; final
+  frame f1631 NOT FINANCIAL ADVICE board big and NOT covered by the bull
+  (bull far left, small) — mandatory check PASS. FINAL.
