@@ -1,0 +1,692 @@
+[
+ {
+  "word": "Thirty",
+  "start": 0.0,
+  "end": 0.34
+ },
+ {
+  "word": "hostages",
+  "start": 0.34,
+  "end": 0.93
+ },
+ {
+  "word": "One",
+  "start": 0.93,
+  "end": 1.14
+ },
+ {
+  "word": "of",
+  "start": 1.14,
+  "end": 1.2
+ },
+ {
+  "word": "the",
+  "start": 1.2,
+  "end": 1.27
+ },
+ {
+  "word": "world's",
+  "start": 1.27,
+  "end": 1.59
+ },
+ {
+  "word": "biggest",
+  "start": 1.59,
+  "end": 2.07
+ },
+ {
+  "word": "copper",
+  "start": 2.07,
+  "end": 2.38
+ },
+ {
+  "word": "mines",
+  "start": 2.38,
+  "end": 2.87
+ },
+ {
+  "word": "Gunmen",
+  "start": 2.87,
+  "end": 3.27
+ },
+ {
+  "word": "rammed",
+  "start": 3.27,
+  "end": 3.78
+ },
+ {
+  "word": "an",
+  "start": 3.78,
+  "end": 4.03
+ },
+ {
+  "word": "explosives-packed",
+  "start": 4.03,
+  "end": 4.86
+ },
+ {
+  "word": "vehicle",
+  "start": 4.86,
+  "end": 5.23
+ },
+ {
+  "word": "through",
+  "start": 5.23,
+  "end": 5.39
+ },
+ {
+  "word": "the",
+  "start": 5.39,
+  "end": 5.46
+ },
+ {
+  "word": "gate",
+  "start": 5.46,
+  "end": 5.9
+ },
+ {
+  "word": "of",
+  "start": 5.9,
+  "end": 6.07
+ },
+ {
+  "word": "the",
+  "start": 6.07,
+  "end": 6.28
+ },
+ {
+  "word": "Reko",
+  "start": 6.28,
+  "end": 6.68
+ },
+ {
+  "word": "Diq",
+  "start": 6.68,
+  "end": 7.04
+ },
+ {
+  "word": "copper",
+  "start": 7.04,
+  "end": 7.52
+ },
+ {
+  "word": "and",
+  "start": 7.52,
+  "end": 7.62
+ },
+ {
+  "word": "gold",
+  "start": 7.62,
+  "end": 7.89
+ },
+ {
+  "word": "mine",
+  "start": 7.89,
+  "end": 8.15
+ },
+ {
+  "word": "in",
+  "start": 8.15,
+  "end": 8.23
+ },
+ {
+  "word": "Pakistan",
+  "start": 8.23,
+  "end": 8.8
+ },
+ {
+  "word": "on",
+  "start": 8.8,
+  "end": 8.88
+ },
+ {
+  "word": "Friday",
+  "start": 8.88,
+  "end": 9.18
+ },
+ {
+  "word": "night",
+  "start": 9.18,
+  "end": 9.6
+ },
+ {
+  "word": "Five",
+  "start": 9.6,
+  "end": 9.87
+ },
+ {
+  "word": "people",
+  "start": 9.87,
+  "end": 10.11
+ },
+ {
+  "word": "were",
+  "start": 10.11,
+  "end": 10.23
+ },
+ {
+  "word": "killed",
+  "start": 10.23,
+  "end": 10.71
+ },
+ {
+  "word": "Fourteen",
+  "start": 10.71,
+  "end": 11.32
+ },
+ {
+  "word": "more",
+  "start": 11.32,
+  "end": 11.59
+ },
+ {
+  "word": "were",
+  "start": 11.59,
+  "end": 11.74
+ },
+ {
+  "word": "wounded",
+  "start": 11.74,
+  "end": 12.35
+ },
+ {
+  "word": "And",
+  "start": 12.35,
+  "end": 12.48
+ },
+ {
+  "word": "around",
+  "start": 12.48,
+  "end": 12.67
+ },
+ {
+  "word": "thirty",
+  "start": 12.67,
+  "end": 13.12
+ },
+ {
+  "word": "workers",
+  "start": 13.12,
+  "end": 13.62
+ },
+ {
+  "word": "were",
+  "start": 13.62,
+  "end": 13.72
+ },
+ {
+  "word": "taken",
+  "start": 13.72,
+  "end": 13.98
+ },
+ {
+  "word": "hostage",
+  "start": 13.98,
+  "end": 14.54
+ },
+ {
+  "word": "including",
+  "start": 14.54,
+  "end": 15.07
+ },
+ {
+  "word": "at",
+  "start": 15.07,
+  "end": 15.21
+ },
+ {
+  "word": "least",
+  "start": 15.21,
+  "end": 15.44
+ },
+ {
+  "word": "two",
+  "start": 15.44,
+  "end": 15.67
+ },
+ {
+  "word": "Australians",
+  "start": 15.67,
+  "end": 16.31
+ },
+ {
+  "word": "and",
+  "start": 16.31,
+  "end": 16.46
+ },
+ {
+  "word": "two",
+  "start": 16.46,
+  "end": 16.65
+ },
+ {
+  "word": "South",
+  "start": 16.65,
+  "end": 16.93
+ },
+ {
+  "word": "Africans",
+  "start": 16.93,
+  "end": 17.61
+ },
+ {
+  "word": "Security",
+  "start": 17.61,
+  "end": 18.01
+ },
+ {
+  "word": "forces",
+  "start": 18.01,
+  "end": 18.63
+ },
+ {
+  "word": "rescued",
+  "start": 18.63,
+  "end": 19.16
+ },
+ {
+  "word": "nine",
+  "start": 19.16,
+  "end": 19.58
+ },
+ {
+  "word": "hundred",
+  "start": 19.58,
+  "end": 19.88
+ },
+ {
+  "word": "fifty",
+  "start": 19.88,
+  "end": 20.2
+ },
+ {
+  "word": "people",
+  "start": 20.2,
+  "end": 20.51
+ },
+ {
+  "word": "from",
+  "start": 20.51,
+  "end": 20.66
+ },
+ {
+  "word": "the",
+  "start": 20.66,
+  "end": 20.73
+ },
+ {
+  "word": "site",
+  "start": 20.73,
+  "end": 21.13
+ },
+ {
+  "word": "Three",
+  "start": 21.13,
+  "end": 21.53
+ },
+ {
+  "word": "attackers",
+  "start": 21.53,
+  "end": 22.03
+ },
+ {
+  "word": "were",
+  "start": 22.03,
+  "end": 22.14
+ },
+ {
+  "word": "killed",
+  "start": 22.14,
+  "end": 22.61
+ },
+ {
+  "word": "and",
+  "start": 22.61,
+  "end": 22.9
+ },
+ {
+  "word": "an",
+  "start": 22.9,
+  "end": 22.98
+ },
+ {
+  "word": "operation",
+  "start": 22.98,
+  "end": 23.45
+ },
+ {
+  "word": "is",
+  "start": 23.45,
+  "end": 23.52
+ },
+ {
+  "word": "still",
+  "start": 23.52,
+  "end": 23.94
+ },
+ {
+  "word": "under",
+  "start": 23.94,
+  "end": 24.1
+ },
+ {
+  "word": "way",
+  "start": 24.1,
+  "end": 24.34
+ },
+ {
+  "word": "to",
+  "start": 24.34,
+  "end": 24.45
+ },
+ {
+  "word": "free",
+  "start": 24.45,
+  "end": 24.71
+ },
+ {
+  "word": "the",
+  "start": 24.71,
+  "end": 24.79
+ },
+ {
+  "word": "remaining",
+  "start": 24.79,
+  "end": 25.21
+ },
+ {
+  "word": "hostages",
+  "start": 25.21,
+  "end": 25.81
+ },
+ {
+  "word": "The",
+  "start": 25.95,
+  "end": 26.14
+ },
+ {
+  "word": "Balochistan",
+  "start": 26.14,
+  "end": 26.84
+ },
+ {
+  "word": "Liberation",
+  "start": 26.84,
+  "end": 27.38
+ },
+ {
+  "word": "Front",
+  "start": 27.38,
+  "end": 27.65
+ },
+ {
+  "word": "claimed",
+  "start": 27.65,
+  "end": 28.08
+ },
+ {
+  "word": "the",
+  "start": 28.08,
+  "end": 28.22
+ },
+ {
+  "word": "attack",
+  "start": 28.22,
+  "end": 28.71
+ },
+ {
+  "word": "It",
+  "start": 28.71,
+  "end": 28.83
+ },
+ {
+  "word": "is",
+  "start": 28.83,
+  "end": 28.93
+ },
+ {
+  "word": "demanding",
+  "start": 28.93,
+  "end": 29.4
+ },
+ {
+  "word": "a",
+  "start": 29.4,
+  "end": 29.54
+ },
+ {
+  "word": "prisoner",
+  "start": 29.54,
+  "end": 29.95
+ },
+ {
+  "word": "exchange",
+  "start": 29.95,
+  "end": 30.55
+ },
+ {
+  "word": "and",
+  "start": 30.55,
+  "end": 30.77
+ },
+ {
+  "word": "an",
+  "start": 30.77,
+  "end": 30.87
+ },
+ {
+  "word": "end",
+  "start": 30.87,
+  "end": 31.29
+ },
+ {
+  "word": "to",
+  "start": 31.29,
+  "end": 31.39
+ },
+ {
+  "word": "foreign",
+  "start": 31.39,
+  "end": 31.79
+ },
+ {
+  "word": "mining",
+  "start": 31.79,
+  "end": 32.17
+ },
+ {
+  "word": "in",
+  "start": 32.17,
+  "end": 32.23
+ },
+ {
+  "word": "the",
+  "start": 32.23,
+  "end": 32.31
+ },
+ {
+  "word": "region",
+  "start": 32.31,
+  "end": 32.71
+ },
+ {
+  "word": "Reko",
+  "start": 32.9,
+  "end": 33.16
+ },
+ {
+  "word": "Diq",
+  "start": 33.16,
+  "end": 33.48
+ },
+ {
+  "word": "is",
+  "start": 33.48,
+  "end": 33.82
+ },
+ {
+  "word": "one",
+  "start": 33.82,
+  "end": 33.99
+ },
+ {
+  "word": "of",
+  "start": 33.99,
+  "end": 34.06
+ },
+ {
+  "word": "the",
+  "start": 34.06,
+  "end": 34.13
+ },
+ {
+  "word": "largest",
+  "start": 34.13,
+  "end": 34.9
+ },
+ {
+  "word": "undeveloped",
+  "start": 34.9,
+  "end": 35.58
+ },
+ {
+  "word": "copper",
+  "start": 35.58,
+  "end": 35.95
+ },
+ {
+  "word": "and",
+  "start": 35.95,
+  "end": 36.04
+ },
+ {
+  "word": "gold",
+  "start": 36.04,
+  "end": 36.28
+ },
+ {
+  "word": "deposits",
+  "start": 36.28,
+  "end": 36.72
+ },
+ {
+  "word": "on",
+  "start": 36.72,
+  "end": 36.85
+ },
+ {
+  "word": "Earth",
+  "start": 36.97,
+  "end": 37.42
+ },
+ {
+  "word": "half",
+  "start": 37.42,
+  "end": 37.67
+ },
+ {
+  "word": "owned",
+  "start": 37.67,
+  "end": 37.97
+ },
+ {
+  "word": "by",
+  "start": 37.97,
+  "end": 38.18
+ },
+ {
+  "word": "Canada's",
+  "start": 38.18,
+  "end": 38.65
+ },
+ {
+  "word": "Barrick",
+  "start": 38.65,
+  "end": 39.24
+ },
+ {
+  "word": "First",
+  "start": 39.24,
+  "end": 39.46
+ },
+ {
+  "word": "production",
+  "start": 39.46,
+  "end": 39.93
+ },
+ {
+  "word": "was",
+  "start": 39.93,
+  "end": 40.2
+ },
+ {
+  "word": "targeted",
+  "start": 40.2,
+  "end": 40.62
+ },
+ {
+  "word": "for",
+  "start": 40.62,
+  "end": 40.86
+ },
+ {
+  "word": "twenty",
+  "start": 40.86,
+  "end": 41.16
+ },
+ {
+  "word": "twenty-eight",
+  "start": 41.16,
+  "end": 41.81
+ },
+ {
+  "word": "Now",
+  "start": 41.81,
+  "end": 42.16
+ },
+ {
+  "word": "that",
+  "start": 42.16,
+  "end": 42.5
+ },
+ {
+  "word": "date",
+  "start": 42.5,
+  "end": 42.7
+ },
+ {
+  "word": "is",
+  "start": 42.7,
+  "end": 42.83
+ },
+ {
+  "word": "in",
+  "start": 42.83,
+  "end": 42.96
+ },
+ {
+  "word": "doubt",
+  "start": 42.96,
+  "end": 43.48
+ },
+ {
+  "word": "The",
+  "start": 43.48,
+  "end": 43.65
+ },
+ {
+  "word": "Daily",
+  "start": 43.65,
+  "end": 44.02
+ },
+ {
+  "word": "Toon",
+  "start": 44.02,
+  "end": 44.37
+ },
+ {
+  "word": "News",
+  "start": 44.37,
+  "end": 44.92
+ }
+]
