@@ -38,3 +38,20 @@ Composition: MarketWireV36, 720x1280, render scale 1.5, gl swangle, concurrency 
 Title: "Bitcoin Just Fell Off a Cliff — Again"
 Kit: ~/workspace/market-wire/thirty-sixth-reel/
 Production only — the 09:00 session releases. NFA final-frame check mandatory.
+
+Stills QA round 1 — run 47557128568 (frames 15/380/900/1200/1560/1740):
+hook clean; S2 $59,642 board clean; S3 tiles clean, pills fully inside;
+S4 $6.2B and FEAR boards clean; S5 NFA board big, bull far left, not
+covered. PASS, no fixes needed.
+Final render — run 47557616542 (SUCCESS, ~51 min):
+https://github.com/rsrizal2-ai/tdn-render/actions/runs/47557616542
+1080x1920, 30 fps, 1757 frames, 58.62 s, 16.7 MB, -15.5 LUFS / -4.62
+dBTP. Frame grabs from the FINAL MP4: hook f15 "BITCOIN -30% / IN 45
+HOURS" clean; mid f900 "WIPED OUT IN ONE DAY" + tiles $3.79B / $2.18B
+fully inside the pills; f1560 "FEAR: 9 OF 100 / EXTREME FEAR" clean;
+final frame f1756 NOT FINANCIAL ADVICE board big and NOT covered by
+the bull — mandatory check PASS. FINAL.
+Kit: ~/workspace/market-wire/thirty-sixth-reel/ (MP4 + script-en.txt +
+captions.en_US.srt + captions.id_ID.srt + upload-metadata.txt +
+story.md). Production only — the 09:00 session releases.
+
