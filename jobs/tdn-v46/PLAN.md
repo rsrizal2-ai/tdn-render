@@ -51,4 +51,10 @@ Short; TikTok permanently suspended, not included).
 - Voice, alignment, SFX mix, SRTs (en_US + id_ID, 21 chunks each), job.json,
   cuts.json, PLAN.md — DONE in jobs/tdn-v46 (+ public/ staged).
 - Composition TdnV46.tsx — WRITTEN in engine/src/videos + registered in Root.tsx.
-- Stills QA / final render / MP4 download / frame verification — IN PROGRESS.
+- Stills QA: round 1 run 47548305238 (3 defects found + fixed), round 2 run
+  47549060353 PASS (6/6 frames).
+- Final render run 47549581182 SUCCEEDED. MP4 verified + placed in kit:
+  tdn-46-migrant-boat-tunisia-23-dead.mp4 — 1080x1920, 30 fps, 61.55 s,
+  20.7 MB, H.264 + AAC, −15.8 LUFS integrated (loudnorm on the MP4), TP −4.9 dBTP.
+  Frame grabs from the MP4: hook 0.5 s, mid 30 s, closing 60.8 s — all PASS.
+  Worktree deleted after verification.
