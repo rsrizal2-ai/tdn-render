@@ -27,6 +27,7 @@ import { TdnV23 } from "./videos/TdnV23";
 import { TdnV24 } from "./videos/TdnV24";
 import { TdnV22 } from "./videos/TdnV22";
 import { TdnV25 } from "./videos/TdnV25";
+import { TdnV47 } from "./videos/TdnV47";
 import { FbV01 } from "./videos/FbV01";
 import { FbV02 } from "./videos/FbV02";
 import { FbV03 } from "./videos/FbV03";
@@ -80,6 +81,7 @@ export const Root: React.FC = () => <>
   <Composition id="TdnV24" component={TdnV24} width={720} height={1280} fps={30} durationInFrames={1779} />
   <Composition id="TdnV22" component={TdnV22} width={720} height={1280} fps={30} durationInFrames={1888} />
   <Composition id="TdnV25" component={TdnV25} width={720} height={1280} fps={30} durationInFrames={1898} />
+  <Composition id="TdnV47" component={TdnV47} width={720} height={1280} fps={30} durationInFrames={2017} />
   <Composition id="FbV01" component={FbV01} width={720} height={1280} fps={30} durationInFrames={1296} />
   <Composition id="FbV02" component={FbV02} width={720} height={1280} fps={30} durationInFrames={1416} />
   <Composition id="FbV03" component={FbV03} width={720} height={1280} fps={30} durationInFrames={1223} />

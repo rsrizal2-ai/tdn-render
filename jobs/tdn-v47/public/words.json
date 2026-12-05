@@ -1,0 +1,982 @@
+[
+ {
+  "word": "Until",
+  "start": 0.0,
+  "end": 0.47
+ },
+ {
+  "word": "twenty",
+  "start": 0.47,
+  "end": 0.8
+ },
+ {
+  "word": "thirty-nine",
+  "start": 0.8,
+  "end": 1.37
+ },
+ {
+  "word": "One",
+  "start": 1.49,
+  "end": 1.73
+ },
+ {
+  "word": "man",
+  "start": 1.73,
+  "end": 2.05
+ },
+ {
+  "word": "just",
+  "start": 2.05,
+  "end": 2.26
+ },
+ {
+  "word": "rewrote",
+  "start": 2.26,
+  "end": 2.79
+ },
+ {
+  "word": "a",
+  "start": 2.79,
+  "end": 2.84
+ },
+ {
+  "word": "country's",
+  "start": 2.84,
+  "end": 3.18
+ },
+ {
+  "word": "constitution",
+  "start": 3.18,
+  "end": 3.85
+ },
+ {
+  "word": "and",
+  "start": 3.85,
+  "end": 4.19
+ },
+ {
+  "word": "he",
+  "start": 4.19,
+  "end": 4.34
+ },
+ {
+  "word": "could",
+  "start": 4.34,
+  "end": 4.46
+ },
+ {
+  "word": "stay",
+  "start": 4.46,
+  "end": 4.69
+ },
+ {
+  "word": "in",
+  "start": 4.69,
+  "end": 4.79
+ },
+ {
+  "word": "power",
+  "start": 4.79,
+  "end": 5.21
+ },
+ {
+  "word": "until",
+  "start": 5.21,
+  "end": 5.44
+ },
+ {
+  "word": "twenty",
+  "start": 5.44,
+  "end": 5.8
+ },
+ {
+  "word": "thirty-nine",
+  "start": 5.8,
+  "end": 6.41
+ },
+ {
+  "word": "Stay",
+  "start": 6.54,
+  "end": 6.73
+ },
+ {
+  "word": "with",
+  "start": 6.73,
+  "end": 6.89
+ },
+ {
+  "word": "me",
+  "start": 6.89,
+  "end": 7.02
+ },
+ {
+  "word": "because",
+  "start": 7.02,
+  "end": 7.43
+ },
+ {
+  "word": "the",
+  "start": 7.43,
+  "end": 7.56
+ },
+ {
+  "word": "twist",
+  "start": 7.56,
+  "end": 7.96
+ },
+ {
+  "word": "at",
+  "start": 7.96,
+  "end": 8.03
+ },
+ {
+  "word": "the",
+  "start": 8.03,
+  "end": 8.16
+ },
+ {
+  "word": "end",
+  "start": 8.16,
+  "end": 8.48
+ },
+ {
+  "word": "changes",
+  "start": 8.48,
+  "end": 8.97
+ },
+ {
+  "word": "everything",
+  "start": 9.12,
+  "end": 9.63
+ },
+ {
+  "word": "On",
+  "start": 9.83,
+  "end": 10.01
+ },
+ {
+  "word": "Thursday",
+  "start": 10.01,
+  "end": 10.61
+ },
+ {
+  "word": "Ethiopia's",
+  "start": 10.61,
+  "end": 11.19
+ },
+ {
+  "word": "parliament",
+  "start": 11.19,
+  "end": 11.62
+ },
+ {
+  "word": "approved",
+  "start": 11.62,
+  "end": 11.95
+ },
+ {
+  "word": "sweeping",
+  "start": 11.95,
+  "end": 12.64
+ },
+ {
+  "word": "changes",
+  "start": 12.64,
+  "end": 13.08
+ },
+ {
+  "word": "to",
+  "start": 13.08,
+  "end": 13.15
+ },
+ {
+  "word": "the",
+  "start": 13.15,
+  "end": 13.22
+ },
+ {
+  "word": "country's",
+  "start": 13.22,
+  "end": 13.55
+ },
+ {
+  "word": "constitution",
+  "start": 13.55,
+  "end": 14.32
+ },
+ {
+  "word": "Prime",
+  "start": 14.32,
+  "end": 14.57
+ },
+ {
+  "word": "Minister",
+  "start": 14.57,
+  "end": 14.96
+ },
+ {
+  "word": "Abiy",
+  "start": 14.96,
+  "end": 15.23
+ },
+ {
+  "word": "Ahmed",
+  "start": 15.23,
+  "end": 15.78
+ },
+ {
+  "word": "in",
+  "start": 15.78,
+  "end": 15.96
+ },
+ {
+  "word": "office",
+  "start": 15.96,
+  "end": 16.3
+ },
+ {
+  "word": "since",
+  "start": 16.3,
+  "end": 16.53
+ },
+ {
+  "word": "twenty",
+  "start": 16.53,
+  "end": 16.84
+ },
+ {
+  "word": "eighteen",
+  "start": 16.84,
+  "end": 17.28
+ },
+ {
+  "word": "becomes",
+  "start": 17.28,
+  "end": 17.73
+ },
+ {
+  "word": "president",
+  "start": 17.73,
+  "end": 18.28
+ },
+ {
+  "word": "on",
+  "start": 18.28,
+  "end": 18.48
+ },
+ {
+  "word": "April",
+  "start": 18.6,
+  "end": 18.94
+ },
+ {
+  "word": "ninth",
+  "start": 18.94,
+  "end": 19.25
+ },
+ {
+  "word": "twenty",
+  "start": 19.25,
+  "end": 19.56
+ },
+ {
+  "word": "twenty-seven",
+  "start": 19.56,
+  "end": 20.16
+ },
+ {
+  "word": "The",
+  "start": 20.34,
+  "end": 20.41
+ },
+ {
+  "word": "nineteen",
+  "start": 20.41,
+  "end": 20.73
+ },
+ {
+  "word": "ninety-five",
+  "start": 20.73,
+  "end": 21.25
+ },
+ {
+  "word": "constitution",
+  "start": 21.25,
+  "end": 21.91
+ },
+ {
+  "word": "split",
+  "start": 21.91,
+  "end": 22.25
+ },
+ {
+  "word": "the",
+  "start": 22.25,
+  "end": 22.33
+ },
+ {
+  "word": "top",
+  "start": 22.33,
+  "end": 22.56
+ },
+ {
+  "word": "jobs",
+  "start": 22.56,
+  "end": 22.85
+ },
+ {
+  "word": "in",
+  "start": 22.85,
+  "end": 22.95
+ },
+ {
+  "word": "two",
+  "start": 22.95,
+  "end": 23.28
+ },
+ {
+  "word": "A",
+  "start": 23.45,
+  "end": 23.61
+ },
+ {
+  "word": "ceremonial",
+  "start": 23.61,
+  "end": 24.28
+ },
+ {
+  "word": "president",
+  "start": 24.28,
+  "end": 24.83
+ },
+ {
+  "word": "as",
+  "start": 24.83,
+  "end": 24.98
+ },
+ {
+  "word": "head",
+  "start": 24.98,
+  "end": 25.1
+ },
+ {
+  "word": "of",
+  "start": 25.1,
+  "end": 25.18
+ },
+ {
+  "word": "state",
+  "start": 25.18,
+  "end": 25.67
+ },
+ {
+  "word": "and",
+  "start": 25.67,
+  "end": 25.92
+ },
+ {
+  "word": "a",
+  "start": 25.92,
+  "end": 25.98
+ },
+ {
+  "word": "prime",
+  "start": 25.98,
+  "end": 26.29
+ },
+ {
+  "word": "minister",
+  "start": 26.29,
+  "end": 26.71
+ },
+ {
+  "word": "running",
+  "start": 26.71,
+  "end": 26.96
+ },
+ {
+  "word": "the",
+  "start": 26.96,
+  "end": 27.02
+ },
+ {
+  "word": "government",
+  "start": 27.02,
+  "end": 27.59
+ },
+ {
+  "word": "The",
+  "start": 27.59,
+  "end": 27.68
+ },
+ {
+  "word": "new",
+  "start": 27.68,
+  "end": 27.96
+ },
+ {
+  "word": "rules",
+  "start": 27.96,
+  "end": 28.36
+ },
+ {
+  "word": "merge",
+  "start": 28.36,
+  "end": 28.8
+ },
+ {
+  "word": "both",
+  "start": 28.8,
+  "end": 29.17
+ },
+ {
+  "word": "jobs",
+  "start": 29.17,
+  "end": 29.5
+ },
+ {
+  "word": "into",
+  "start": 29.5,
+  "end": 29.66
+ },
+ {
+  "word": "one",
+  "start": 29.66,
+  "end": 30.09
+ },
+ {
+  "word": "office",
+  "start": 30.09,
+  "end": 30.64
+ },
+ {
+  "word": "held",
+  "start": 30.74,
+  "end": 30.95
+ },
+ {
+  "word": "by",
+  "start": 30.95,
+  "end": 31.06
+ },
+ {
+  "word": "one",
+  "start": 31.06,
+  "end": 31.47
+ },
+ {
+  "word": "man",
+  "start": 31.47,
+  "end": 31.8
+ },
+ {
+  "word": "The",
+  "start": 32.01,
+  "end": 32.09
+ },
+ {
+  "word": "president",
+  "start": 32.09,
+  "end": 32.51
+ },
+ {
+  "word": "gets",
+  "start": 32.51,
+  "end": 32.69
+ },
+ {
+  "word": "a",
+  "start": 32.69,
+  "end": 32.75
+ },
+ {
+  "word": "six-year",
+  "start": 32.75,
+  "end": 33.34
+ },
+ {
+  "word": "term",
+  "start": 33.34,
+  "end": 33.7
+ },
+ {
+  "word": "and",
+  "start": 33.7,
+  "end": 33.93
+ },
+ {
+  "word": "can",
+  "start": 33.93,
+  "end": 34.04
+ },
+ {
+  "word": "be",
+  "start": 34.04,
+  "end": 34.16
+ },
+ {
+  "word": "re-elected",
+  "start": 34.16,
+  "end": 34.77
+ },
+ {
+  "word": "once",
+  "start": 34.77,
+  "end": 35.35
+ },
+ {
+  "word": "That",
+  "start": 35.47,
+  "end": 35.82
+ },
+ {
+  "word": "is",
+  "start": 35.82,
+  "end": 35.95
+ },
+ {
+  "word": "how",
+  "start": 35.95,
+  "end": 36.04
+ },
+ {
+  "word": "you",
+  "start": 36.04,
+  "end": 36.19
+ },
+ {
+  "word": "reach",
+  "start": 36.19,
+  "end": 36.4
+ },
+ {
+  "word": "twenty",
+  "start": 36.4,
+  "end": 36.65
+ },
+ {
+  "word": "thirty-nine",
+  "start": 36.65,
+  "end": 37.2
+ },
+ {
+  "word": "Parliament",
+  "start": 37.36,
+  "end": 37.74
+ },
+ {
+  "word": "still",
+  "start": 37.74,
+  "end": 38.14
+ },
+ {
+  "word": "elects",
+  "start": 38.14,
+  "end": 38.6
+ },
+ {
+  "word": "the",
+  "start": 38.6,
+  "end": 38.68
+ },
+ {
+  "word": "president",
+  "start": 38.68,
+  "end": 39.25
+ },
+ {
+  "word": "and",
+  "start": 39.25,
+  "end": 39.53
+ },
+ {
+  "word": "can",
+  "start": 39.53,
+  "end": 39.71
+ },
+ {
+  "word": "still",
+  "start": 39.71,
+  "end": 39.97
+ },
+ {
+  "word": "remove",
+  "start": 39.97,
+  "end": 40.45
+ },
+ {
+  "word": "him",
+  "start": 40.45,
+  "end": 40.68
+ },
+ {
+  "word": "with",
+  "start": 40.68,
+  "end": 40.82
+ },
+ {
+  "word": "a",
+  "start": 40.82,
+  "end": 40.92
+ },
+ {
+  "word": "vote",
+  "start": 40.92,
+  "end": 41.19
+ },
+ {
+  "word": "of",
+  "start": 41.19,
+  "end": 41.28
+ },
+ {
+  "word": "no",
+  "start": 41.28,
+  "end": 41.48
+ },
+ {
+  "word": "confidence",
+  "start": 41.48,
+  "end": 42.11
+ },
+ {
+  "word": "But",
+  "start": 42.24,
+  "end": 42.47
+ },
+ {
+  "word": "the",
+  "start": 42.47,
+  "end": 42.57
+ },
+ {
+  "word": "package",
+  "start": 42.57,
+  "end": 42.94
+ },
+ {
+  "word": "goes",
+  "start": 42.94,
+  "end": 43.15
+ },
+ {
+  "word": "further",
+  "start": 43.15,
+  "end": 43.7
+ },
+ {
+  "word": "It",
+  "start": 43.7,
+  "end": 43.83
+ },
+ {
+  "word": "deletes",
+  "start": 43.83,
+  "end": 44.37
+ },
+ {
+  "word": "the",
+  "start": 44.37,
+  "end": 44.44
+ },
+ {
+  "word": "constitution's",
+  "start": 44.44,
+  "end": 45.16
+ },
+ {
+  "word": "explicit",
+  "start": 45.16,
+  "end": 45.86
+ },
+ {
+  "word": "right",
+  "start": 45.86,
+  "end": 46.17
+ },
+ {
+  "word": "for",
+  "start": 46.17,
+  "end": 46.3
+ },
+ {
+  "word": "regions",
+  "start": 46.3,
+  "end": 46.72
+ },
+ {
+  "word": "to",
+  "start": 46.72,
+  "end": 46.81
+ },
+ {
+  "word": "secede",
+  "start": 46.81,
+  "end": 47.54
+ },
+ {
+  "word": "It",
+  "start": 47.54,
+  "end": 47.65
+ },
+ {
+  "word": "loosens",
+  "start": 47.65,
+  "end": 48.22
+ },
+ {
+  "word": "land",
+  "start": 48.22,
+  "end": 48.6
+ },
+ {
+  "word": "ownership",
+  "start": 48.6,
+  "end": 48.98
+ },
+ {
+  "word": "rules",
+  "start": 48.98,
+  "end": 49.36
+ },
+ {
+  "word": "And",
+  "start": 49.36,
+  "end": 49.82
+ },
+ {
+  "word": "it",
+  "start": 49.82,
+  "end": 49.89
+ },
+ {
+  "word": "expands",
+  "start": 49.89,
+  "end": 50.48
+ },
+ {
+  "word": "the",
+  "start": 50.48,
+  "end": 50.56
+ },
+ {
+  "word": "federal",
+  "start": 50.56,
+  "end": 50.98
+ },
+ {
+  "word": "working",
+  "start": 50.98,
+  "end": 51.34
+ },
+ {
+  "word": "languages",
+  "start": 51.34,
+  "end": 51.82
+ },
+ {
+  "word": "from",
+  "start": 51.82,
+  "end": 52.04
+ },
+ {
+  "word": "one",
+  "start": 52.04,
+  "end": 52.43
+ },
+ {
+  "word": "to",
+  "start": 52.43,
+  "end": 52.57
+ },
+ {
+  "word": "five",
+  "start": 52.57,
+  "end": 53.17
+ },
+ {
+  "word": "Eleven",
+  "start": 53.38,
+  "end": 53.89
+ },
+ {
+  "word": "of",
+  "start": 53.89,
+  "end": 54.02
+ },
+ {
+  "word": "twelve",
+  "start": 54.02,
+  "end": 54.49
+ },
+ {
+  "word": "regional",
+  "start": 54.49,
+  "end": 54.84
+ },
+ {
+  "word": "councils",
+  "start": 54.84,
+  "end": 55.24
+ },
+ {
+  "word": "approved",
+  "start": 55.24,
+  "end": 55.61
+ },
+ {
+  "word": "it",
+  "start": 55.61,
+  "end": 55.86
+ },
+ {
+  "word": "Tigray",
+  "start": 55.86,
+  "end": 56.4
+ },
+ {
+  "word": "with",
+  "start": 56.4,
+  "end": 56.69
+ },
+ {
+  "word": "no",
+  "start": 56.69,
+  "end": 57.01
+ },
+ {
+  "word": "functioning",
+  "start": 57.01,
+  "end": 57.44
+ },
+ {
+  "word": "council",
+  "start": 57.44,
+  "end": 57.87
+ },
+ {
+  "word": "did",
+  "start": 57.87,
+  "end": 58.07
+ },
+ {
+  "word": "not",
+  "start": 58.07,
+  "end": 58.42
+ },
+ {
+  "word": "vote",
+  "start": 58.42,
+  "end": 58.72
+ },
+ {
+  "word": "Critics",
+  "start": 58.93,
+  "end": 59.27
+ },
+ {
+  "word": "say",
+  "start": 59.27,
+  "end": 59.49
+ },
+ {
+  "word": "the",
+  "start": 59.49,
+  "end": 59.58
+ },
+ {
+  "word": "changes",
+  "start": 59.58,
+  "end": 60.0
+ },
+ {
+  "word": "weaken",
+  "start": 60.0,
+  "end": 60.53
+ },
+ {
+  "word": "regional",
+  "start": 60.53,
+  "end": 60.93
+ },
+ {
+  "word": "self-rule",
+  "start": 60.93,
+  "end": 61.58
+ },
+ {
+  "word": "and",
+  "start": 61.58,
+  "end": 61.78
+ },
+ {
+  "word": "stretch",
+  "start": 61.78,
+  "end": 62.15
+ },
+ {
+  "word": "one",
+  "start": 62.15,
+  "end": 62.54
+ },
+ {
+  "word": "man's",
+  "start": 62.54,
+  "end": 62.93
+ },
+ {
+  "word": "time",
+  "start": 62.93,
+  "end": 63.17
+ },
+ {
+  "word": "in",
+  "start": 63.17,
+  "end": 63.28
+ },
+ {
+  "word": "power",
+  "start": 63.28,
+  "end": 63.69
+ },
+ {
+  "word": "Supporters",
+  "start": 63.83,
+  "end": 64.48
+ },
+ {
+  "word": "call",
+  "start": 64.48,
+  "end": 64.72
+ },
+ {
+  "word": "it",
+  "start": 64.72,
+  "end": 64.89
+ },
+ {
+  "word": "overdue",
+  "start": 64.89,
+  "end": 65.62
+ },
+ {
+  "word": "The",
+  "start": 65.62,
+  "end": 65.72
+ },
+ {
+  "word": "Daily",
+  "start": 65.72,
+  "end": 66.16
+ },
+ {
+  "word": "Toon",
+  "start": 66.16,
+  "end": 66.59
+ },
+ {
+  "word": "News",
+  "start": 66.59,
+  "end": 67.16
+ }
+]
