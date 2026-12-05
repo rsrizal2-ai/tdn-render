@@ -1,0 +1,26 @@
+{
+ "composition": "MarketWireV35",
+ "durationInFrames": 1604,
+ "fps": 30,
+ "height": 1280,
+ "job": "market-wire-v35",
+ "output": "market-wire-35-friday-wiped-the-week-out.mp4",
+ "render": {
+  "concurrency": 3,
+  "gl": "swangle",
+  "scale": 1.5
+ },
+ "stills": {
+  "frames": [
+   15,
+   450,
+   620,
+   900,
+   1350,
+   1590
+  ],
+  "scale": 0.4
+ },
+ "video": "The Market Wire #35 — Friday Wiped the Week Out (4 Dec 2026)",
+ "width": 720
+}
