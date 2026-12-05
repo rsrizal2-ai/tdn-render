@@ -35,3 +35,15 @@ Composition: MarketWireV38, 720x1280, render scale 1.5, gl swangle, concurrency 
 Title: "$1.5 Trillion. The Biggest Military Budget Ever."
 Kit: ~/workspace/market-wire/thirty-eighth-reel/
 Production only — the 17:00 session releases. NFA final-frame check mandatory.
+
+## QA record
+- Stills QA round 1 — run 47578493993 (frames 15/210/450/750/950/1100/
+  1250/1560/1620): hook $1.5 TRILLION clean; $1.15 TRILLION, GOLDEN DOME /
+  GOLDEN FLEET, TRUMP CLAIMS $4 TRILLION, OFFICIAL $277 BILLION,
+  DEMOCRATS BLOCK, SURVIVE OR / DIE IN CONGRESS?, NFA board big with bull
+  far left — all clean. One defect: frame 210 caught S2's first board at
+  scale 0 (it pops at 7.0s, exactly frame 210).
+  Fix: stills frame 210 -> 240 (commit 1af77a7).
+- Stills QA round 2 — run 47578912284: frame 240 "FIRST SITTING /
+  PRESIDENT" clean and fully visible; all other frames unchanged. PASS.
+- Final render — run 47579171781: PENDING.
