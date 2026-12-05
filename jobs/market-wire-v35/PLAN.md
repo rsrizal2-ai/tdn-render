@@ -35,3 +35,19 @@ Tile gains a local `flat` prop (amber frame, "— WEEK" pill) for the DOW FLAT t
 Title: "Friday Wiped the Week Out"
 Kit: ~/workspace/market-wire/thirty-fifth-reel/
 Production only — the 05:00 session releases. NFA final-frame check mandatory.
+
+Stills QA round 1 — run 47548110570 (frames 15/450/620/900/1350/1590):
+hook clean; S2 tiles clean, pills fully inside; S3 payrolls board clean;
+S4 week-flat sign + tiles clean (amber FLAT tile renders correctly);
+S5 NFA board big, bull far left, not covered. PASS, no fixes needed.
+Final render — run 47548451978 (SUCCESS, ~48 min):
+https://github.com/rsrizal2-ai/tdn-render/actions/runs/47548451978
+1080x1920, 30 fps, 1604 frames, 53.53 s, 15.5 MB, -15.59 LUFS / -4.45
+dBTP. Frame grabs from the FINAL MP4: hook f15 "NASDAQ -2.37% /
+ON FRIDAY" clean; mid f900 "PAYROLLS -6,000 / IN NOVEMBER" clean;
+f1350 "THE WEEK ENDED FLAT" + tiles NASDAQ +0.2% / DOW FLAT fully
+inside; final frame f1603 NOT FINANCIAL ADVICE board big and NOT
+covered by the bull — mandatory check PASS. FINAL.
+Kit: ~/workspace/market-wire/thirty-fifth-reel/ (MP4 + script-en.txt +
+captions.en_US.srt + captions.id_ID.srt + upload-metadata.txt +
+story.md). Production only — the 05:00 session releases.
