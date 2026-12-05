@@ -1,0 +1,19 @@
+{
+ "composition": "TdnV48",
+ "durationInFrames": 2099,
+ "fps": 30,
+ "height": 1280,
+ "job": "tdn-v48",
+ "output": "tdn-48-phone-call-that-never-happened.mp4",
+ "render": {
+  "concurrency": 3,
+  "gl": "swangle",
+  "scale": 1.5
+ },
+ "stills": {
+  "frames": [15, 430, 750, 1080, 1470, 1710, 2060],
+  "scale": 0.4
+ },
+ "video": "TDN #48 — The Phone Call That Never Happened (6 Dec 2026)",
+ "width": 720
+}

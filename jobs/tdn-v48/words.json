@@ -1,0 +1,997 @@
+[
+ {
+  "word": "The",
+  "start": 0.0,
+  "end": 0.14
+ },
+ {
+  "word": "phone",
+  "start": 0.14,
+  "end": 0.44
+ },
+ {
+  "word": "call",
+  "start": 0.44,
+  "end": 0.71
+ },
+ {
+  "word": "that",
+  "start": 0.71,
+  "end": 0.94
+ },
+ {
+  "word": "never",
+  "start": 0.94,
+  "end": 1.28
+ },
+ {
+  "word": "happened",
+  "start": 1.28,
+  "end": 1.85
+ },
+ {
+  "word": "A",
+  "start": 1.85,
+  "end": 1.9
+ },
+ {
+  "word": "leaked",
+  "start": 1.9,
+  "end": 2.24
+ },
+ {
+  "word": "transcript",
+  "start": 2.24,
+  "end": 2.75
+ },
+ {
+  "word": "says",
+  "start": 2.75,
+  "end": 3.1
+ },
+ {
+  "word": "Britain's",
+  "start": 3.1,
+  "end": 3.43
+ },
+ {
+  "word": "prime",
+  "start": 3.43,
+  "end": 3.66
+ },
+ {
+  "word": "minister",
+  "start": 3.66,
+  "end": 4.14
+ },
+ {
+  "word": "and",
+  "start": 4.14,
+  "end": 4.35
+ },
+ {
+  "word": "France's",
+  "start": 4.35,
+  "end": 4.75
+ },
+ {
+  "word": "president",
+  "start": 4.75,
+  "end": 5.26
+ },
+ {
+  "word": "plotted",
+  "start": 5.26,
+  "end": 5.58
+ },
+ {
+  "word": "to",
+  "start": 5.58,
+  "end": 5.67
+ },
+ {
+  "word": "drag",
+  "start": 5.67,
+  "end": 6.14
+ },
+ {
+  "word": "the",
+  "start": 6.14,
+  "end": 6.22
+ },
+ {
+  "word": "Ukraine",
+  "start": 6.22,
+  "end": 6.71
+ },
+ {
+  "word": "war",
+  "start": 6.71,
+  "end": 6.98
+ },
+ {
+  "word": "to",
+  "start": 6.98,
+  "end": 7.17
+ },
+ {
+  "word": "twenty",
+  "start": 7.17,
+  "end": 7.55
+ },
+ {
+  "word": "twenty-nine",
+  "start": 7.55,
+  "end": 8.16
+ },
+ {
+  "word": "and",
+  "start": 8.16,
+  "end": 8.37
+ },
+ {
+  "word": "seize",
+  "start": 8.37,
+  "end": 8.85
+ },
+ {
+  "word": "Russian",
+  "start": 8.85,
+  "end": 9.19
+ },
+ {
+  "word": "land",
+  "start": 9.19,
+  "end": 9.71
+ },
+ {
+  "word": "Stay",
+  "start": 9.71,
+  "end": 9.91
+ },
+ {
+  "word": "to",
+  "start": 9.91,
+  "end": 9.97
+ },
+ {
+  "word": "the",
+  "start": 9.97,
+  "end": 10.08
+ },
+ {
+  "word": "end",
+  "start": 10.08,
+  "end": 10.42
+ },
+ {
+  "word": "One",
+  "start": 10.42,
+  "end": 10.75
+ },
+ {
+  "word": "date",
+  "start": 10.75,
+  "end": 11.07
+ },
+ {
+  "word": "gives",
+  "start": 11.07,
+  "end": 11.35
+ },
+ {
+  "word": "it",
+  "start": 11.35,
+  "end": 11.41
+ },
+ {
+  "word": "away",
+  "start": 11.41,
+  "end": 11.76
+ },
+ {
+  "word": "It",
+  "start": 11.99,
+  "end": 12.09
+ },
+ {
+  "word": "surfaced",
+  "start": 12.09,
+  "end": 12.5
+ },
+ {
+  "word": "around",
+  "start": 12.5,
+  "end": 12.95
+ },
+ {
+  "word": "December",
+  "start": 12.95,
+  "end": 13.37
+ },
+ {
+  "word": "first",
+  "start": 13.37,
+  "end": 13.93
+ },
+ {
+  "word": "on",
+  "start": 13.93,
+  "end": 14.14
+ },
+ {
+  "word": "a",
+  "start": 14.14,
+  "end": 14.19
+ },
+ {
+  "word": "new",
+  "start": 14.19,
+  "end": 14.46
+ },
+ {
+  "word": "Medium",
+  "start": 14.46,
+  "end": 14.88
+ },
+ {
+  "word": "account",
+  "start": 14.88,
+  "end": 15.4
+ },
+ {
+  "word": "one",
+  "start": 15.4,
+  "end": 15.66
+ },
+ {
+  "word": "post",
+  "start": 15.66,
+  "end": 16.16
+ },
+ {
+  "word": "written",
+  "start": 16.16,
+  "end": 16.37
+ },
+ {
+  "word": "in",
+  "start": 16.37,
+  "end": 16.48
+ },
+ {
+  "word": "Japanese",
+  "start": 16.48,
+  "end": 17.11
+ },
+ {
+  "word": "Within",
+  "start": 17.31,
+  "end": 17.6
+ },
+ {
+  "word": "days",
+  "start": 17.6,
+  "end": 18.12
+ },
+ {
+  "word": "Russian",
+  "start": 18.12,
+  "end": 18.48
+ },
+ {
+  "word": "state",
+  "start": 18.48,
+  "end": 18.75
+ },
+ {
+  "word": "media",
+  "start": 18.75,
+  "end": 19.07
+ },
+ {
+  "word": "ran",
+  "start": 19.07,
+  "end": 19.35
+ },
+ {
+  "word": "it",
+  "start": 19.35,
+  "end": 19.44
+ },
+ {
+  "word": "as",
+  "start": 19.44,
+  "end": 19.6
+ },
+ {
+  "word": "fact",
+  "start": 19.6,
+  "end": 20.22
+ },
+ {
+  "word": "In",
+  "start": 20.22,
+  "end": 20.34
+ },
+ {
+  "word": "the",
+  "start": 20.34,
+  "end": 20.4
+ },
+ {
+  "word": "fake",
+  "start": 20.4,
+  "end": 20.72
+ },
+ {
+  "word": "text",
+  "start": 20.72,
+  "end": 21.17
+ },
+ {
+  "word": "the",
+  "start": 21.17,
+  "end": 21.42
+ },
+ {
+  "word": "two",
+  "start": 21.42,
+  "end": 21.64
+ },
+ {
+  "word": "leaders",
+  "start": 21.64,
+  "end": 21.97
+ },
+ {
+  "word": "supposedly",
+  "start": 21.97,
+  "end": 22.65
+ },
+ {
+  "word": "agree",
+  "start": 22.65,
+  "end": 22.95
+ },
+ {
+  "word": "to",
+  "start": 22.95,
+  "end": 23.12
+ },
+ {
+  "word": "keep",
+  "start": 23.12,
+  "end": 23.46
+ },
+ {
+  "word": "Ukraine",
+  "start": 23.46,
+  "end": 23.85
+ },
+ {
+  "word": "fighting",
+  "start": 23.85,
+  "end": 24.22
+ },
+ {
+  "word": "until",
+  "start": 24.22,
+  "end": 24.6
+ },
+ {
+  "word": "twenty",
+  "start": 24.6,
+  "end": 24.95
+ },
+ {
+  "word": "twenty-nine",
+  "start": 24.95,
+  "end": 25.58
+ },
+ {
+  "word": "and",
+  "start": 25.58,
+  "end": 26.0
+ },
+ {
+  "word": "to",
+  "start": 26.0,
+  "end": 26.18
+ },
+ {
+  "word": "cut",
+  "start": 26.18,
+  "end": 26.47
+ },
+ {
+  "word": "Russia",
+  "start": 26.47,
+  "end": 26.74
+ },
+ {
+  "word": "off",
+  "start": 26.74,
+  "end": 27.05
+ },
+ {
+  "word": "from",
+  "start": 27.05,
+  "end": 27.3
+ },
+ {
+  "word": "Kaliningrad",
+  "start": 27.3,
+  "end": 28.11
+ },
+ {
+  "word": "and",
+  "start": 28.11,
+  "end": 28.27
+ },
+ {
+  "word": "Crimea",
+  "start": 28.27,
+  "end": 28.83
+ },
+ {
+  "word": "seized",
+  "start": 28.98,
+  "end": 29.25
+ },
+ {
+  "word": "in",
+  "start": 29.25,
+  "end": 29.39
+ },
+ {
+  "word": "twenty",
+  "start": 29.39,
+  "end": 29.63
+ },
+ {
+  "word": "fourteen",
+  "start": 29.63,
+  "end": 30.2
+ },
+ {
+  "word": "Moscow",
+  "start": 30.41,
+  "end": 30.77
+ },
+ {
+  "word": "believed",
+  "start": 30.77,
+  "end": 31.17
+ },
+ {
+  "word": "it",
+  "start": 31.17,
+  "end": 31.35
+ },
+ {
+  "word": "Russia",
+  "start": 31.51,
+  "end": 31.77
+ },
+ {
+  "word": "summoned",
+  "start": 31.77,
+  "end": 32.14
+ },
+ {
+  "word": "both",
+  "start": 32.14,
+  "end": 32.51
+ },
+ {
+  "word": "ambassadors",
+  "start": 32.51,
+  "end": 33.31
+ },
+ {
+  "word": "each",
+  "start": 33.31,
+  "end": 33.52
+ },
+ {
+  "word": "about",
+  "start": 33.52,
+  "end": 33.83
+ },
+ {
+  "word": "thirty",
+  "start": 33.83,
+  "end": 34.22
+ },
+ {
+  "word": "minutes",
+  "start": 34.22,
+  "end": 34.63
+ },
+ {
+  "word": "Foreign",
+  "start": 34.8,
+  "end": 35.03
+ },
+ {
+  "word": "Minister",
+  "start": 35.03,
+  "end": 35.32
+ },
+ {
+  "word": "Lavrov",
+  "start": 35.32,
+  "end": 35.9
+ },
+ {
+  "word": "called",
+  "start": 35.9,
+  "end": 36.17
+ },
+ {
+  "word": "it",
+  "start": 36.17,
+  "end": 36.24
+ },
+ {
+  "word": "a",
+  "start": 36.24,
+  "end": 36.39
+ },
+ {
+  "word": "confession",
+  "start": 36.39,
+  "end": 36.98
+ },
+ {
+  "word": "of",
+  "start": 36.98,
+  "end": 37.08
+ },
+ {
+  "word": "guilt",
+  "start": 37.08,
+  "end": 37.64
+ },
+ {
+  "word": "Peskov",
+  "start": 37.64,
+  "end": 38.13
+ },
+ {
+  "word": "said",
+  "start": 38.13,
+  "end": 38.41
+ },
+ {
+  "word": "Moscow",
+  "start": 38.41,
+  "end": 38.8
+ },
+ {
+  "word": "has",
+  "start": 38.8,
+  "end": 39.0
+ },
+ {
+  "word": "no",
+  "start": 39.0,
+  "end": 39.46
+ },
+ {
+  "word": "doubt",
+  "start": 39.46,
+  "end": 39.81
+ },
+ {
+  "word": "it",
+  "start": 39.81,
+  "end": 39.92
+ },
+ {
+  "word": "is",
+  "start": 39.92,
+  "end": 40.07
+ },
+ {
+  "word": "authentic",
+  "start": 40.07,
+  "end": 40.66
+ },
+ {
+  "word": "London",
+  "start": 40.94,
+  "end": 41.37
+ },
+ {
+  "word": "and",
+  "start": 41.37,
+  "end": 41.57
+ },
+ {
+  "word": "Paris",
+  "start": 41.57,
+  "end": 41.94
+ },
+ {
+  "word": "say",
+  "start": 41.94,
+  "end": 42.22
+ },
+ {
+  "word": "the",
+  "start": 42.22,
+  "end": 42.29
+ },
+ {
+  "word": "call",
+  "start": 42.29,
+  "end": 42.54
+ },
+ {
+  "word": "never",
+  "start": 42.54,
+  "end": 42.92
+ },
+ {
+  "word": "happened",
+  "start": 42.92,
+  "end": 43.52
+ },
+ {
+  "word": "Downing",
+  "start": 43.52,
+  "end": 43.82
+ },
+ {
+  "word": "Street",
+  "start": 43.82,
+  "end": 44.08
+ },
+ {
+  "word": "says",
+  "start": 44.08,
+  "end": 44.34
+ },
+ {
+  "word": "all",
+  "start": 44.34,
+  "end": 44.7
+ },
+ {
+  "word": "leader",
+  "start": 44.7,
+  "end": 44.96
+ },
+ {
+  "word": "calls",
+  "start": 44.96,
+  "end": 45.31
+ },
+ {
+  "word": "are",
+  "start": 45.31,
+  "end": 45.43
+ },
+ {
+  "word": "published",
+  "start": 45.43,
+  "end": 45.87
+ },
+ {
+  "word": "online",
+  "start": 45.87,
+  "end": 46.34
+ },
+ {
+  "word": "and",
+  "start": 46.34,
+  "end": 46.6
+ },
+ {
+  "word": "no",
+  "start": 46.6,
+  "end": 46.93
+ },
+ {
+  "word": "such",
+  "start": 46.93,
+  "end": 47.19
+ },
+ {
+  "word": "call",
+  "start": 47.19,
+  "end": 47.41
+ },
+ {
+  "word": "exists",
+  "start": 47.41,
+  "end": 47.95
+ },
+ {
+  "word": "Foreign",
+  "start": 48.12,
+  "end": 48.37
+ },
+ {
+  "word": "Secretary",
+  "start": 48.37,
+  "end": 48.84
+ },
+ {
+  "word": "Miliband",
+  "start": 48.84,
+  "end": 49.4
+ },
+ {
+  "word": "called",
+  "start": 49.4,
+  "end": 49.66
+ },
+ {
+  "word": "it",
+  "start": 49.66,
+  "end": 49.83
+ },
+ {
+  "word": "transparent",
+  "start": 49.83,
+  "end": 50.72
+ },
+ {
+  "word": "and",
+  "start": 50.72,
+  "end": 51.03
+ },
+ {
+  "word": "ridiculous",
+  "start": 51.03,
+  "end": 51.78
+ },
+ {
+  "word": "nonsense",
+  "start": 51.78,
+  "end": 52.37
+ },
+ {
+  "word": "Here",
+  "start": 52.67,
+  "end": 52.87
+ },
+ {
+  "word": "is",
+  "start": 52.87,
+  "end": 52.98
+ },
+ {
+  "word": "the",
+  "start": 52.98,
+  "end": 53.05
+ },
+ {
+  "word": "giveaway",
+  "start": 53.05,
+  "end": 53.47
+ },
+ {
+  "word": "The",
+  "start": 53.61,
+  "end": 53.71
+ },
+ {
+  "word": "document",
+  "start": 53.71,
+  "end": 54.18
+ },
+ {
+  "word": "is",
+  "start": 54.18,
+  "end": 54.31
+ },
+ {
+  "word": "dated",
+  "start": 54.31,
+  "end": 54.67
+ },
+ {
+  "word": "October",
+  "start": 54.67,
+  "end": 55.29
+ },
+ {
+  "word": "sixteenth",
+  "start": 55.29,
+  "end": 55.93
+ },
+ {
+  "word": "two",
+  "start": 55.93,
+  "end": 56.24
+ },
+ {
+  "word": "thousand",
+  "start": 56.24,
+  "end": 56.78
+ },
+ {
+  "word": "eight",
+  "start": 56.78,
+  "end": 57.21
+ },
+ {
+  "word": "when",
+  "start": 57.21,
+  "end": 57.55
+ },
+ {
+  "word": "Sarkozy",
+  "start": 57.55,
+  "end": 58.13
+ },
+ {
+  "word": "ran",
+  "start": 58.13,
+  "end": 58.34
+ },
+ {
+  "word": "France",
+  "start": 58.34,
+  "end": 58.85
+ },
+ {
+  "word": "and",
+  "start": 58.85,
+  "end": 59.08
+ },
+ {
+  "word": "Brown",
+  "start": 59.08,
+  "end": 59.53
+ },
+ {
+  "word": "ran",
+  "start": 59.53,
+  "end": 59.76
+ },
+ {
+  "word": "Britain",
+  "start": 59.76,
+  "end": 60.17
+ },
+ {
+  "word": "France's",
+  "start": 60.36,
+  "end": 60.73
+ },
+ {
+  "word": "foreign",
+  "start": 60.73,
+  "end": 60.97
+ },
+ {
+  "word": "ministry",
+  "start": 60.97,
+  "end": 61.31
+ },
+ {
+  "word": "mocked",
+  "start": 61.31,
+  "end": 61.77
+ },
+ {
+  "word": "it",
+  "start": 61.77,
+  "end": 62.08
+ },
+ {
+  "word": "time",
+  "start": 62.08,
+  "end": 62.45
+ },
+ {
+  "word": "travel",
+  "start": 62.45,
+  "end": 62.84
+ },
+ {
+  "word": "exists",
+  "start": 62.84,
+  "end": 63.57
+ },
+ {
+  "word": "Both",
+  "start": 63.78,
+  "end": 64.1
+ },
+ {
+  "word": "governments",
+  "start": 64.1,
+  "end": 64.5
+ },
+ {
+  "word": "call",
+  "start": 64.5,
+  "end": 64.71
+ },
+ {
+  "word": "it",
+  "start": 64.71,
+  "end": 64.77
+ },
+ {
+  "word": "a",
+  "start": 64.77,
+  "end": 64.89
+ },
+ {
+  "word": "new",
+  "start": 64.89,
+  "end": 65.27
+ },
+ {
+  "word": "low",
+  "start": 65.27,
+  "end": 65.63
+ },
+ {
+  "word": "for",
+  "start": 65.63,
+  "end": 65.75
+ },
+ {
+  "word": "the",
+  "start": 65.75,
+  "end": 65.82
+ },
+ {
+  "word": "Kremlin",
+  "start": 65.82,
+  "end": 66.36
+ },
+ {
+  "word": "a",
+  "start": 66.36,
+  "end": 66.56
+ },
+ {
+  "word": "distraction",
+  "start": 66.56,
+  "end": 67.33
+ },
+ {
+  "word": "from",
+  "start": 67.33,
+  "end": 67.49
+ },
+ {
+  "word": "peace",
+  "start": 67.49,
+  "end": 67.76
+ },
+ {
+  "word": "talks",
+  "start": 67.76,
+  "end": 68.14
+ },
+ {
+  "word": "The",
+  "start": 68.33,
+  "end": 68.41
+ },
+ {
+  "word": "Daily",
+  "start": 68.41,
+  "end": 68.88
+ },
+ {
+  "word": "Toon",
+  "start": 68.88,
+  "end": 69.35
+ },
+ {
+  "word": "News",
+  "start": 69.35,
+  "end": 69.87
+ }
+]
