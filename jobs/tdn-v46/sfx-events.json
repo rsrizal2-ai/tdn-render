@@ -1,0 +1,23 @@
+[
+ {"t": 0.2, "sfx": "chime", "db": -6},
+ {"t": 0.4, "sfx": "impact", "db": -5},
+ {"t": 1.2, "sfx": "stamp", "db": -5},
+ {"t": 7.85, "sfx": "whoosh", "db": -6},
+ {"t": 8.1, "sfx": "stamp", "db": -5},
+ {"t": 15.2, "sfx": "stamp", "db": -5},
+ {"t": 17.15, "sfx": "whoosh", "db": -6},
+ {"t": 17.4, "sfx": "stamp", "db": -5},
+ {"t": 21.16, "sfx": "stamp", "db": -5},
+ {"t": 24.2, "sfx": "whoosh", "db": -6},
+ {"t": 24.45, "sfx": "stamp", "db": -5},
+ {"t": 28.41, "sfx": "stamp", "db": -5},
+ {"t": 34.14, "sfx": "whoosh", "db": -6},
+ {"t": 34.39, "sfx": "stamp", "db": -5},
+ {"t": 39.83, "sfx": "stamp", "db": -5},
+ {"t": 43.1, "sfx": "whoosh", "db": -6},
+ {"t": 43.35, "sfx": "stamp", "db": -5},
+ {"t": 48.5, "sfx": "stamp", "db": -5},
+ {"t": 55.64, "sfx": "whoosh", "db": -6},
+ {"t": 55.89, "sfx": "stamp", "db": -5},
+ {"t": 60.11, "sfx": "stamp", "db": -5}
+]
