@@ -20,7 +20,7 @@
 import React from "react";
 import { AbsoluteFill, Sequence, useCurrentFrame, Easing, Audio, staticFile } from "remotion";
 import { ThreeCanvas } from "@remotion/three";
-import { Box, CanvasPlane } from "../style/toon";
+import { Box, Ball, CanvasPlane } from "../style/toon";
 import { Look } from "../style/puppet";
 import { Person, Lights, Grade, Sign, Calendar, seg, lerp, clamp, V3 } from "../style/kit";
 import { Floor, Glow } from "../style/props";
@@ -86,13 +86,19 @@ const Hall: React.FC<{ banner?: boolean }> = ({ banner = true }) => (<>
     <Box p={[6.4, 9.4, -10.1]} s={[1.1, 3.4, 0.1]} color="#fcdd09" line={0} />
     <Box p={[5.2, 9.4, -10.1]} s={[1.1, 3.4, 0.1]} color="#da121a" line={0} />
   </>) : null}
+  {/* parliament seal on the wall — fills the mid-wall void (round-1 fix);
+      sits proud of the wall face (-10.2) and clear of stamps (y >= 7.3) */}
+  <Ball p={[0, 5.6, -10.1]} r={1.5} color="#c9a227" ink={0.02} />
+  <Ball p={[0, 5.6, -10.0]} r={0.9} color="#101828" ink={0.02} />
+  <Glow p={[0, 5.6, -9.9]} r={2.6} color="#ffd36a" o={0.2} />
 </>);
-/* a wooden podium in front of a speaker */
+/* a wooden podium in front of a speaker — kept LOW so the speaker's head
+   and raised arm stay visible above it (round-1 fix: tall podium hid him) */
 const Podium: React.FC<{ p: V3 }> = ({ p }) => (
   <group position={p}>
-    <Box p={[0, 1.1, 0]} s={[2.6, 2.2, 0.9]} color="#4a3220" line={2} />
-    <Box p={[0, 2.28, 0]} s={[2.9, 0.16, 1.1]} color="#6a4a2a" line={2} />
-    <Box p={[0, 1.5, 0.48]} s={[1.4, 0.7, 0.06]} color="#c9a227" line={1} />
+    <Box p={[0, 0.75, 0]} s={[2.6, 1.5, 0.9]} color="#4a3220" line={2} />
+    <Box p={[0, 1.58, 0]} s={[2.9, 0.16, 1.1]} color="#6a4a2a" line={2} />
+    <Box p={[0, 0.9, 0.48]} s={[1.4, 0.7, 0.06]} color="#c9a227" line={1} />
   </group>
 );
 
@@ -111,7 +117,7 @@ const S1 = ({ t, f }: Ctx) => {
     <Hall />
     <Glow p={[0, 6.5, -9.5]} r={4.0} color="#ffd36a" o={0.18} />
     <Person p={[0, 0, -3.4]} h={3.85} look={abiy} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.3 }} />
-    <Podium p={[0, 0, -2.3]} />
+    <Podium p={[0, 0, -2.9]} />
     <Person p={[-4.2, 0, -2.6]} h={3.8} look={mp1} f={f} pose={{ mood: "deadpan", arms: "down", lookX: 0.5 }} />
     <Person p={[4.2, 0, -2.6]} h={3.8} look={mp2} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.5 }} />
     <Sign p={[0, 17.4, -12]} s={[12.4, 0.95]} text="ETHIOPIA — DEC 3" bg="#101828" fg="#ffd36a" size={72} frame="#c9a227" />
@@ -135,7 +141,7 @@ const S2 = ({ t, f }: Ctx) => {
     <Floor kind="tile" a="#1a2233" b="#141a28" unit={2.6} w={60} d={52} />
     <Hall banner={false} />
     <Person p={[0, 0, -3.4]} h={3.85} look={abiy} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.85, armR: [0.9, 0.4], lookX: 0.5 }} />
-    <Podium p={[0, 0, -2.3]} />
+    <Podium p={[0, 0, -2.9]} />
     <Person p={[-4.2, 0, -2.6]} h={3.8} look={mp1} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5 }} />
     <Person p={[4.2, 0, -2.6]} h={3.8} look={mp2} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: -0.5 }} />
     {bK > 0.02 && t < 13.55 ? <group position={[0, 13.6, -11]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#101828" frame="#2fd46a" lines={[{ t: "PARLIAMENT VOTES YES", s: 64, c: "#8affc1" }]} /></group> : null}
@@ -192,7 +198,7 @@ const S4 = ({ t, f }: Ctx) => {
     <Floor kind="tile" a="#1a2233" b="#141a28" unit={2.6} w={60} d={52} />
     <Hall />
     <Person p={[0, 0, -3.4]} h={3.85} look={abiy} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5 }} />
-    <Podium p={[0, 0, -2.3]} />
+    <Podium p={[0, 0, -2.9]} />
     <Person p={[-4.2, 0, -2.6]} h={3.8} look={mp1} f={f} pose={{ mood: "deadpan", arms: "down", lookX: 0.5 }} />
     <Person p={[4.2, 0, -2.6]} h={3.8} look={mp2} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.5 }} />
     {bK > 0.02 && t < 36.19 ? <group position={[0, 13.6, -11]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#101828" frame="#c9a227" lines={[{ t: "SIX YEARS, TWO TERMS", s: 56, c: "#ffd36a" }]} /></group> : null}
@@ -218,7 +224,7 @@ const S5 = ({ t, f }: Ctx) => {
     <Person p={[-4.2, 0, -2.6]} h={3.85} look={mp1} f={f} pose={{ mood: "worry", arms: "down", lookX: 0.5 }} />
     <Person p={[4.2, 0, -2.6]} h={3.8} look={mp2} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.5 }} />
     <Person p={[0, 0, -3.4]} h={3.85} look={abiy} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: -0.3 }} />
-    <Podium p={[0, 0, -2.3]} />
+    <Podium p={[0, 0, -2.9]} />
     {bK > 0.02 && t < 46.81 ? <group position={[0, 13.6, -11]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#101828" frame="#e5233a" lines={[{ t: "THE PACKAGE GOES FURTHER", s: 52, c: "#ff6a7a" }]} /></group> : null}
     {sK > 0.02 && t < 49.89 ? <group position={[0, 9.6, -9.9]} scale={[sK, sK, 1]}><Stamp p={[0, 0, 0]} w={12.6} text="NO SECESSION" color="#e5233a" /></group> : null}
     {b2K > 0.02 ? <group position={[0, 13.6, -11]} scale={[b2K, b2K, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#0d2f47" frame="#2fd46a" lines={[{ t: "1 TO 5 LANGUAGES", s: 68, c: "#8affc1" }]} /></group> : null}
@@ -242,7 +248,7 @@ const S6 = ({ t, f }: Ctx) => {
     <Person p={[-4.2, 0, -2.6]} h={3.85} look={mp1} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5 }} />
     <Person p={[4.2, 0, -2.6]} h={3.8} look={mp2} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.5 }} />
     <Person p={[0, 0, -3.4]} h={3.85} look={abiy} f={f} pose={{ mood: "deadpan", arms: "down", lookX: 0.3 }} />
-    <Podium p={[0, 0, -2.3]} />
+    <Podium p={[0, 0, -2.9]} />
     {bK > 0.02 && t < 55.86 ? <group position={[0, 13.6, -11]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#101828" frame="#2fd46a" lines={[{ t: "11 OF 12 SAID YES", s: 64, c: "#8affc1" }]} /></group> : null}
     {sK > 0.02 && t < 58.93 ? <group position={[0, 9.6, -9.9]} scale={[sK, sK, 1]}><Stamp p={[0, 0, 0]} w={12.6} text="TIGRAY DID NOT VOTE" color="#e5233a" /></group> : null}
     {b2K > 0.02 ? <group position={[0, 13.6, -11]} scale={[b2K, b2K, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#101828" frame="#e5233a" lines={[{ t: "CRITICS: WEAKENS SELF-RULE", s: 48, c: "#ff6a7a" }]} /></group> : null}
@@ -263,7 +269,7 @@ const S7 = ({ t, f }: Ctx) => {
     <Floor kind="tile" a="#241a10" b="#1c140c" unit={2.6} w={60} d={52} />
     <Hall />
     <Person p={[0, 0, -3.4]} h={3.85} look={abiy} f={f} pose={{ mood: "deadpan", arms: "down", lookX: 0.3 }} />
-    <Podium p={[0, 0, -2.3]} />
+    <Podium p={[0, 0, -2.9]} />
     <Person p={[-4.2, 0, -2.6]} h={3.8} look={mp1} f={f} pose={{ mood: "deadpan", arms: "down", lookX: 0.5 }} />
     <Person p={[4.2, 0, -2.6]} h={3.8} look={mp2} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.5 }} />
     {bK > 0.02 && t < 66.3 ? <group position={[0, 13.6, -11]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#101828" frame="#2fd46a" lines={[{ t: "SUPPORTERS: OVERDUE", s: 64, c: "#8affc1" }]} /></group> : null}
