@@ -1,0 +1,26 @@
+{
+ "composition": "MarketWireV36",
+ "durationInFrames": 1757,
+ "fps": 30,
+ "height": 1280,
+ "job": "market-wire-v36",
+ "output": "market-wire-36-bitcoin-fell-off-a-cliff-again.mp4",
+ "render": {
+  "concurrency": 3,
+  "gl": "swangle",
+  "scale": 1.5
+ },
+ "stills": {
+  "frames": [
+   15,
+   380,
+   900,
+   1200,
+   1560,
+   1740
+  ],
+  "scale": 0.4
+ },
+ "video": "The Market Wire #36 — Bitcoin Just Fell Off a Cliff — Again (5 Dec 2026)",
+ "width": 720
+}
