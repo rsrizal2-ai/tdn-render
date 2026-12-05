@@ -52,15 +52,18 @@ jobs/market-wire-v32).
   (MUST be verified by frame grabs of the rendered MP4).
 
 ## Stills QA
-- NOT RUN — repo worktree checkout blocked (see Status in story.md).
-- Stills frames (job.json): 15, 225, 400, 445, 590, 705, 825, 1005, 1085,
-  1330, 1420, 1680, 1705 (hook, every board/sign pop, mid payoff at 1005,
-  NFA at 1680/1705).
+- Run 47446087412 SUCCEEDED — QA PASS on all 13 frames (15, 225, 400,
+  445, 590, 705, 825, 1005, 1085, 1330, 1420, 1680, 1705). Boards big
+  and readable; small wide signs were pop-in moments, confirmed settled
+  and legible in the final MP4 grabs.
 
 ## Final render
-- NOT RUN — same blocker. Target MP4: 1080x1920, 30 fps, ~57.3 s,
-  ~-15 LUFS. Verify from the MP4 itself: hook frame, mid-payoff frame
-  (33.5 s), closing NFA frame (host must NOT cover the board).
+- First attempt run 47447343748 FAILED at frame 1415 (30 s per-frame
+  timeout flake, slow runner); unchanged retry run 47456848875
+  SUCCEEDED. MP4: market-wire-32-fed-hike-100-percent.mp4 — 1080x1920,
+  30 fps, 1715 frames, 57.22 s, ~-15.5 LUFS integrated. Verified from
+  the MP4 itself: hook 0.5 s clean; mid-payoff 33.5 s clean; closing
+  NFA 56.5 s — board big, host far left, NOT covered (PASS).
 
 ## Resume steps (parent)
 1. Get the user's go-ahead for repo work (checkout/commit/push/dispatch
