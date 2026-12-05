@@ -97,11 +97,12 @@ const S1 = ({ t, f }: Ctx) => {
     <Stars p={[0, 10.5, -12]} s={[26, 10]} t={t} />
     <Floor kind="tile" a="#1c1410" b="#140e0a" unit={2.6} w={56} d={46} />
     <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#241a12" line={0} />
-    {/* tunnel mouth at night, fire glow spilling out */}
-    <Box p={[-9.5, 0, -11.5]} s={[4.0, 9.0, 3]} color="#1d1d30" seed={4} />
-    <Box p={[9.5, 0, -11.5]} s={[4.0, 9.0, 3]} color="#1d1d30" seed={9} />
-    <Glow p={[0, 5.2, -10.6]} r={5.4} color="#ff5a1e" o={0.6} />
-    <Glow p={[0, 5.2, -10.5]} r={2.6} color="#ffd36a" o={0.6} />
+    {/* tunnel mouth at night, fire glow spilling out (glow/buildings sit in
+        front of the back wall so they are not occluded) */}
+    <Box p={[-9.5, 0, -9.8]} s={[4.0, 9.0, 3]} color="#1d1d30" seed={4} />
+    <Box p={[9.5, 0, -9.8]} s={[4.0, 9.0, 3]} color="#1d1d30" seed={9} />
+    <Glow p={[0, 5.2, -10.2]} r={5.4} color="#ff5a1e" o={0.6} />
+    <Glow p={[0, 5.2, -10.1]} r={2.6} color="#ffd36a" o={0.6} />
     <Box p={[0, 0.07, -5.4]} s={[27, 0.14, 3.2]} color="#2c2c34" line={0} />
     <Person p={[-4.6, 0, -4.2]} h={3.7} look={reporter} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5 }} />
     <Person p={[4.6, 0, -4.2]} h={3.7} look={woman} f={f} pose={{ mood: "worry", arms: "hold", lookX: -0.5, sweat: 0.5 }} />
@@ -307,10 +308,11 @@ const S8 = ({ t, f }: Ctx) => {
     <Stars p={[0, 10.5, -12]} s={[26, 10]} t={t} />
     <Floor kind="tile" a="#1c1410" b="#140e0a" unit={2.6} w={58} d={48} />
     <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#241a12" line={0} />
-    <Glow p={[0, 5.2, -10.6]} r={4.4} color="#ff5a1e" o={0.4} />
-    {/* one burnt tyre, centre frame */}
-    <Cyl p={[0, 0.9, -6.5]} rt={1.3} rb={1.3} h={0.6} color="#101016" line={2} />
-    <Cyl p={[0, 0.9, -6.2]} rt={0.55} rb={0.55} h={0.65} color="#2c2c34" line={1} />
+    <Glow p={[0, 5.2, -10.2]} r={4.4} color="#ff5a1e" o={0.4} />
+    {/* one burnt tyre, centre frame — lit from behind so it reads on the dark floor */}
+    <Glow p={[0, 1.6, -6.8]} r={2.4} color="#ff5a1e" o={0.5} />
+    <Cyl p={[0, 0.9, -6.5]} rt={1.3} rb={1.3} h={0.6} color="#2c2c34" line={2} />
+    <Cyl p={[0, 0.9, -6.2]} rt={0.55} rb={0.55} h={0.65} color="#5a5a66" line={1} />
     <Person p={[-5.2, 0, -4.2]} h={3.7} look={reporter} f={f} pose={{ mood: "deadpan", arms: "hold", lookX: 0.5 }} />
     <Person p={[5.2, 0, -4.2]} h={3.7} look={woman} f={f} pose={{ mood: "worry", arms: "hold", lookX: -0.5, sweat: 0.5 }} />
     {bK > 0.02 ? <group position={[0, 12.9, -10.2]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#2a0d05" frame="#e5233a" lines={[{ t: "ONE TYRE.", s: 92, c: "#f5f7fa" }, { t: "26 LIVES.", s: 96, c: "#ff9a8a" }]} /></group> : null}
@@ -331,7 +333,7 @@ const S9 = ({ t, f }: Ctx) => {
     <Stars p={[0, 10.5, -12]} s={[26, 10]} t={t} />
     <Floor kind="tile" a="#16233a" b="#121c30" unit={2.6} w={60} d={52} />
     <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#1d2c49" line={0} />
-    <Glow p={[0, 6.8, -10.6]} r={4.4} color="#ff8a3c" o={0.4} />
+    <Glow p={[0, 6.8, -10.2]} r={4.4} color="#ff8a3c" o={0.4} />
     {/* dusk skyline — brand sign sits high at y=8.2, clear of every roofline (fb26 lesson) */}
     <Building p={[-8.6, 0, -11.5]} s={[3.6, 7.5, 3]} color="#23233a" seed={3} />
     <Building p={[8.8, 0, -11.5]} s={[3.4, 9.0, 3]} color="#1d1d30" seed={7} />
@@ -340,7 +342,7 @@ const S9 = ({ t, f }: Ctx) => {
     <Person p={[5.2, 0, -5.2]} h={3.85} look={woman} f={f} pose={{ mood: "smile", arms: "down", lookX: -0.5 }} />
     <Plant p={[-9.2, 0, -3.6]} />
     <Plant p={[9.2, 0, -3.6]} />
-    {sK > 0.02 && t < 41.4 ? <group position={[0, 9.6, -9.6]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[13.2, 0.95]} text="HOW DOES A TRUCK LIKE THAT PASS INSPECTION?" bg="#101828" fg="#8ae8ff" size={44} frame="#38b6d9" /></group> : null}
+    {sK > 0.02 && t < 41.4 ? <group position={[0, 12.6, -10.0]} scale={[sK, sK, 1]}><Board p={[0, 0, 0]} w={12.6} bg="#101828" frame="#38b6d9" lines={[{ t: "HOW DOES A TRUCK", s: 76, c: "#8ae8ff" }, { t: "LIKE THAT PASS INSPECTION?", s: 56, c: "#f5f7fa" }]} /></group> : null}
     {brandK > 0.02 ? <group position={[0, 8.2, -6.5]} scale={[brandK, brandK, 1]}><Sign p={[0, 0, 0]} s={[8.6, 0.95]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={100} frame="#7a4a8c" /></group> : null}
   </>);
 };
