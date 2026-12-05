@@ -60,3 +60,13 @@ TWO STORIES. → WHICH DO YOU BELIEVE? → brand sign high at y=8.2.
 words.json sentence starts (script lines grouped into 8 beats).
 **SFX:** 16 sparse events; mix normalised −15 LUFS (−15.5 / −1.5 dBTP).
 **Release slot:** FB 20:00, 6 Dec 2026 (FB Page The Daily Toon News only).
+
+**Stills:** run 47578592328 (round 1) — defect: S2 parachute canopy floated
+detached above the pilot; S1 jet near-invisible; S3 raft hidden. Fixed
+(canopy lowered + strings, jet lightened + bigger fire glow, raft raised
+and wider), commit 9d7e7d7; run 47579347928 (round 2) PASS, all 15 frames
+read.
+**Render:** run 47579836165 — SUCCESS (~36 min). MP4 verified locally:
+1080x1920, 30 fps, 47.83 s, 17.1 MB, −15.56 LUFS integrated, −4.5 dBTP.
+MP4 frame grabs (0.5s hook / 21.5s mid / 47.0s closing) all PASS — hook
+board big and clear, mid board readable, brand sign high and clear.
