@@ -109,8 +109,8 @@ const S1 = ({ t, f }: Ctx) => {
     <Glow p={[0, 8.6, -10.6]} r={4.6} color="#38b6d9" o={0.35} />
     <RainStreaks t={t} />
     {/* tents half-sunk in flood water */}
-    <Tent p={[-6.4, 0.7, -8.6]} color="#8a7a5a" s={0.9} />
-    <Tent p={[6.6, 0.7, -8.8]} color="#7a6a4a" s={0.85} />
+    <Tent p={[-5.6, 0.7, -8.6]} color="#8a7a5a" s={0.9} />
+    <Tent p={[5.8, 0.7, -8.8]} color="#7a6a4a" s={0.85} />
     <Water p={[0, 0.35, -5.4]} w={24} d={9} />
     <Person p={[-4.6, 0.7, -4.2]} h={3.7} look={reporter} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5 }} />
     <Person p={[4.6, 0.7, -4.2]} h={3.7} look={mother} f={f} pose={{ mood: "worry", arms: "hold", lookX: -0.5, sweat: 0.5 }} />
@@ -131,8 +131,8 @@ const S2 = ({ t, f }: Ctx) => {
     <Floor kind="tile" a="#0e1a28" b="#0a141f" unit={2.6} w={58} d={48} />
     <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#12233a" line={0} />
     <RainStreaks t={t} />
-    <Tent p={[-7.2, 0.7, -8.4]} color="#8a7a5a" s={1.0} />
-    <Tent p={[7.4, 0.7, -8.6]} color="#6a5a42" s={0.95} />
+    <Tent p={[-6.0, 0.7, -8.4]} color="#8a7a5a" s={1.0} />
+    <Tent p={[6.2, 0.7, -8.6]} color="#6a5a42" s={0.95} />
     <Tent p={[0, 0.7, -9.6]} color="#7a6a4a" s={0.8} />
     <Water p={[0, 0.35, -5.2]} w={25} d={10} />
     {/* a mattress floating in the water */}
@@ -182,8 +182,10 @@ const S4 = ({ t, f }: Ctx) => {
     <Cam t={t} keys={K4} impacts={[[17.85, 0.09]]} />
     <Lights warm="#ffe9c4" />
     <Floor kind="tile" a="#16233a" b="#121c30" unit={2.6} w={58} d={48} />
-    <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#1d2c49" line={0} />
-    {/* the clinic: pale building with a cross sign */}
+    {/* the clinic: pale building with a cross sign — NO back wall here, the
+        wall hid the building in stills round 1 (empty payoff scene) */}
+    <Building p={[-8.5, 0, -12.5]} s={[3.5, 7.0, 3]} color="#2a3550" seed={2} />
+    <Building p={[8.5, 0, -12.5]} s={[3.5, 7.5, 3]} color="#2a3550" seed={8} />
     <Building p={[0, 0, -12.2]} s={[8.5, 8.5, 3]} color="#e8e4d8" seed={5} />
     <Box p={[-1.2, 6.4, -10.6]} s={[1.6, 0.5, 0.3]} color="#e5233a" line={1} />
     <Box p={[-1.2, 6.4, -10.6]} s={[0.5, 1.6, 0.3]} color="#e5233a" line={1} />
@@ -208,10 +210,14 @@ const S5 = ({ t, f }: Ctx) => {
     <Cam t={t} keys={K5} impacts={[[26.05, 0.08]]} />
     <Lights warm="#ffe9c4" />
     <Floor kind="tile" a="#1c1430" b="#150e24" unit={2.6} w={58} d={48} />
-    <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#241a3e" line={0} />
+    <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#2e2246" line={0} />
+    <Glow p={[0, 5.5, -9.6]} r={3.5} color="#ffd36a" o={0.25} />
     <Glow p={[0, 8.6, -10.6]} r={4.0} color="#ffd36a" o={0.3} />
-    <Plant p={[-8.8, 0, -4.6]} />
-    <Plant p={[8.8, 0, -4.6]} />
+    {/* tents flank the family — round 1 was a near-empty dark void */}
+    <Tent p={[-6.6, 0, -8.4]} color="#8a7a5a" s={0.9} />
+    <Tent p={[6.6, 0, -8.4]} color="#7a6a4a" s={0.9} />
+    <Plant p={[-7.0, 0, -5.0]} />
+    <Plant p={[7.0, 0, -5.0]} />
     <Person p={[-4.8, 0, -4.2]} h={3.7} look={mother} f={f} pose={{ mood: "worry", arms: "hold", lookX: 0.5, sweat: 0.5 }} />
     <Person p={[-1.6, 0, -3.8]} h={1.9} look={child} f={f} pose={{ mood: "worry", arms: "hold", lookX: 0.5 }} />
     <Person p={[4.8, 0, -4.2]} h={3.7} look={medic} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.5 }} />
@@ -235,11 +241,11 @@ const S6 = ({ t, f }: Ctx) => {
     <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#12233a" line={0} />
     <RainStreaks t={t} n={16} />
     {/* the tent city stretches to the horizon */}
-    <Tent p={[-7.6, 0.7, -8.4]} color="#8a7a5a" s={0.95} />
+    <Tent p={[-6.6, 0.7, -8.4]} color="#8a7a5a" s={0.95} />
     <Tent p={[-3.4, 0.7, -9.4]} color="#6a5a42" s={0.85} />
     <Tent p={[0.6, 0.7, -8.6]} color="#a8906a" s={1.0} />
     <Tent p={[4.8, 0.7, -9.6]} color="#7a6a4a" s={0.8} />
-    <Tent p={[8.2, 0.7, -8.6]} color="#8a7a5a" s={0.9} />
+    <Tent p={[6.8, 0.7, -8.6]} color="#8a7a5a" s={0.9} />
     <Water p={[0, 0.35, -5.4]} w={25} d={9} />
     <Person p={[-5.4, 0.7, -4.2]} h={3.7} look={reporter} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5 }} />
     <Person p={[5.4, 0.7, -4.2]} h={3.7} look={mother} f={f} pose={{ mood: "worry", arms: "hold", lookX: -0.5 }} />
@@ -265,12 +271,15 @@ const S7 = ({ t, f }: Ctx) => {
     {[-10, -5.5, -1, 3.5, 8].map((x, i) => (
       <Box key={i} p={[x, 0.16, -5.4]} s={[2.0, 0.05, 0.35]} color="#ffd36a" line={0} />
     ))}
-    <Box p={[3.6, 2.6, -7.8]} s={[5.6, 3.0, 2.2]} color="#f5f7fa" line={2} />
-    <Box p={[7.3, 2.0, -7.8]} s={[1.9, 1.9, 2.1]} color="#2a5e8f" line={2} />
-    <Box p={[4.8, 0.85, -7.8]} s={[8.4, 0.5, 2.0]} color="#22222c" line={1} />
-    <Box p={[1.7, 0.45, -7.8]} s={[0.95, 0.9, 2.25]} color="#101016" line={1} />
-    <Box p={[4.9, 0.45, -7.8]} s={[0.95, 0.9, 2.25]} color="#101016" line={1} />
-    <Box p={[7.5, 0.45, -7.8]} s={[0.95, 0.9, 2.25]} color="#101016" line={1} />
+    <Box p={[2.1, 2.6, -7.8]} s={[5.0, 3.0, 2.2]} color="#f5f7fa" line={2} />
+    <Box p={[5.6, 2.0, -7.8]} s={[1.7, 1.9, 2.1]} color="#2a5e8f" line={2} />
+    <Box p={[3.3, 0.85, -7.8]} s={[7.6, 0.5, 2.0]} color="#22222c" line={1} />
+    <Box p={[0.2, 0.45, -7.8]} s={[0.95, 0.9, 2.25]} color="#101016" line={1} />
+    <Box p={[3.4, 0.45, -7.8]} s={[0.95, 0.9, 2.25]} color="#101016" line={1} />
+    <Box p={[6.0, 0.45, -7.8]} s={[0.95, 0.9, 2.25]} color="#101016" line={1} />
+    {/* red cross on the cargo — marks it as an aid truck */}
+    <Box p={[2.1, 2.6, -6.65]} s={[1.4, 0.45, 0.1]} color="#e5233a" line={1} />
+    <Box p={[2.1, 2.6, -6.65]} s={[0.45, 1.4, 0.1]} color="#e5233a" line={1} />
     <Box p={[-6.4, 0.6, -7.6]} s={[1.6, 1.2, 1.6]} color="#c9a227" line={2} />
     <Box p={[-6.4, 1.8, -7.6]} s={[1.3, 1.2, 1.3]} color="#8a6a1a" line={2} />
     <Box p={[-4.4, 0.6, -7.8]} s={[1.6, 1.2, 1.6]} color="#2f8c5a" line={2} />
@@ -297,8 +306,8 @@ const S8 = ({ t, f }: Ctx) => {
     <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#12233a" line={0} />
     <Glow p={[0, 6.8, -10.6]} r={4.4} color="#38b6d9" o={0.35} />
     <RainStreaks t={t} n={18} />
-    <Tent p={[-6.6, 0.7, -8.6]} color="#8a7a5a" s={0.95} />
-    <Tent p={[6.8, 0.7, -8.8]} color="#7a6a4a" s={0.9} />
+    <Tent p={[-5.8, 0.7, -8.6]} color="#8a7a5a" s={0.95} />
+    <Tent p={[5.9, 0.7, -8.8]} color="#7a6a4a" s={0.9} />
     <Water p={[0, 0.35, -5.4]} w={24} d={9} />
     <Person p={[-5.2, 0.7, -4.2]} h={3.7} look={mother} f={f} pose={{ mood: "worry", arms: "hold", lookX: 0.5, sweat: 0.5 }} />
     <Person p={[5.2, 0.7, -4.2]} h={3.7} look={reporter} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.5 }} />
