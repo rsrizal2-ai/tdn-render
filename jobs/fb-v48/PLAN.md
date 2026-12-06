@@ -45,3 +45,17 @@ signs → brand sign THE DAILY TOON NEWS high at y=8.2.
 words.json sentence starts.
 **SFX:** 12 sparse events; mix normalised −15 LUFS (−15.8 measured, −1.5 dBTP).
 **Release slot:** FB 08:00 (batch 7 Dec 2026, FB Page The Daily Toon News only).
+
+**Stills QA:** run 47686876876 (round 1) — all 16 frames read; defects: (1)
+S8 signs text too small (sizes 130/110/100 on a 2904px canvas); (2) frame
+480 caught the "19 FREED ALIVE" board mid-pop. Fixed: S8 sign sizes
+130/110/100 -> 170/160/130, stills frames 480 -> 510, 1140 -> 1160 (full
+pop). Run 47688658291 (round 2) PASS, all 16 frames read.
+**Render:** run 47690231765 — SUCCESS (~50 min). MP4 verified locally:
+1080x1920, 30 fps, 47.36 s, 26.7 MB, −15.7 LUFS integrated, −4.47 dBTP.
+MP4 frame grabs (0.5s hook / 23.5s mid / 46.5s closing) all PASS — hook
+board big and clear, mid board readable, brand sign high and clear.
+Minor cosmetic note (not re-rendered): the S5 mid scene is dark (night
+palette) with a large empty upper half.
+**Captions:** 24 cues each, built from words.json timings; ID track is the
+display track per the FB Page route.
