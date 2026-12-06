@@ -40,3 +40,11 @@ Composition: MarketWireV40, 720x1280, render scale 1.5, gl swangle, concurrency 
 Title: "21 Breaches in One Month"
 Kit: ~/workspace/market-wire/fortieth-reel/
 Production only — the 01:00 session releases (Facebook as Sai Fu ONLY).
+
+Stills QA round 1 — run 47596589765 (frames 15/320/620/950/1250/1620):
+SUCCESS. Hook f15 "21 BREACHES" big and clean; f320 URBTIX / 1.3
+MILLION USERS clean; f620 ONEDEGREE / 110,000 CUSTOMERS clean; f950
+AN ID NUMBER / LASTS A LIFETIME (payoff) clean; f1250 ACCOUNTANTS /
+110,000 MORE clean; f1620 18 NEW MEASURES / FROM THE GOVERNMENT +
+THE MARKET WIRE sign clean. No clipping, no z-fighting, no defects —
+no fix round needed; proceed to final render.
