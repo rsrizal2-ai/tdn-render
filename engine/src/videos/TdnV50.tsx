@@ -91,7 +91,7 @@ const Ship: React.FC<{ p: V3; t: number }> = ({ p, t }) => {
 const Plane: React.FC<{ p: V3; t: number }> = ({ p, t }) => {
   const drift = 0.35 * Math.sin(t * 0.7);
   return (
-    <group position={[p[0] + drift, p[1], p[2]]} rotation={[0, 0, -0.12]}>
+    <group position={[p[0] + drift, p[1], p[2]]} rotation={[0, 0.55, -0.12]}>
       <Cyl p={[0, 0, 0]} rt={0.7} h={6.4} color="#dfe6f2" line={2} rot={[0, 0, Math.PI / 2]} />
       <Box p={[0, -0.1, 1.9]} s={[2.6, 0.2, 2.8]} color="#f5f7fa" line={2} />
       <Box p={[0, -0.1, -1.9]} s={[2.6, 0.2, 2.8]} color="#f5f7fa" line={2} />
