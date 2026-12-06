@@ -69,4 +69,11 @@ tree to x=-6.2 and tiers shrunk ~15%. Run 47689593987 (round 3, frames
 1260/1380/1420) — PASS: tree fully visible with star, closing sign and
 brand sign both readable. Minor cosmetic (accepted): Ryan stands in front
 of the tree's lower tier; the tree reads as a flat green cone silhouette.
-**Render:** (to be filled)
+**Render:** run 47690308671 — SUCCESS (~57 min; created 03:15 WITA, done
+04:12 WITA). MP4 verified locally: 1080x1920, 30 fps, 47.74 s, 17.8 MB,
+−15.67 LUFS integrated, −4.53 dBTP. MP4 frame grabs (0.5s hook / 23.5s
+mid / 46.5s closing) all PASS — hook board "18 YEARS / IN A DUBAI
+PRISON" big and clear, mid board "+20 MORE YEARS / INSTEAD OF FREEDOM"
+readable, brand sign high and clear. Minor cosmetic (accepted): the
+Christmas tree reads as a flat green cone silhouette and Ryan stands in
+front of its lower tier.
