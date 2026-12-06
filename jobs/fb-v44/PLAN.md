@@ -56,3 +56,9 @@ by pixel check: "WMO: DECEMBER 3" cyan pixels present; "2015 PEAK: ONLY
 +2.6°C" legible when zoomed) — small at 0.4 stills scale, same as FbV42's
 pattern. Calendar red "2", twin thermometers, pressure cooker, brand sign
 high at y=8.2 all clear. No defects, no re-render of stills needed.
+
+**Render:** run 47588267163 — SUCCESS (~49 min). MP4 verified locally:
+1080x1920, 30 fps, 47.19 s, 17.3 MB, −15.58 LUFS integrated, −4.62 dBTP.
+MP4 frame grabs (0.5s hook / 24.0s mid / 46.5s closing) all PASS — hook
+board big and clear, mid payoff board readable with the red November
+calendar, brand sign high and clear.
