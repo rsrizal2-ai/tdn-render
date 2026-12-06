@@ -1,0 +1,697 @@
+[
+ {
+  "word": "Nine",
+  "start": 0.08,
+  "end": 0.38
+ },
+ {
+  "word": "hundred",
+  "start": 0.38,
+  "end": 0.72
+ },
+ {
+  "word": "eighty-eight",
+  "start": 0.72,
+  "end": 1.29
+ },
+ {
+  "word": "goals",
+  "start": 1.29,
+  "end": 1.71
+ },
+ {
+  "word": "Cristiano",
+  "start": 1.71,
+  "end": 2.23
+ },
+ {
+  "word": "Ronaldo",
+  "start": 2.23,
+  "end": 2.72
+ },
+ {
+  "word": "is",
+  "start": 2.72,
+  "end": 2.89
+ },
+ {
+  "word": "just",
+  "start": 2.89,
+  "end": 3.15
+ },
+ {
+  "word": "twelve",
+  "start": 3.15,
+  "end": 3.59
+ },
+ {
+  "word": "away",
+  "start": 3.59,
+  "end": 3.89
+ },
+ {
+  "word": "from",
+  "start": 3.89,
+  "end": 4.14
+ },
+ {
+  "word": "one",
+  "start": 4.14,
+  "end": 4.45
+ },
+ {
+  "word": "thousand",
+  "start": 4.45,
+  "end": 5.05
+ },
+ {
+  "word": "a",
+  "start": 5.05,
+  "end": 5.14
+ },
+ {
+  "word": "number",
+  "start": 5.14,
+  "end": 5.43
+ },
+ {
+  "word": "no",
+  "start": 5.43,
+  "end": 5.8
+ },
+ {
+  "word": "footballer",
+  "start": 5.8,
+  "end": 6.32
+ },
+ {
+  "word": "in",
+  "start": 6.32,
+  "end": 6.41
+ },
+ {
+  "word": "history",
+  "start": 6.41,
+  "end": 6.86
+ },
+ {
+  "word": "has",
+  "start": 6.86,
+  "end": 7.03
+ },
+ {
+  "word": "ever",
+  "start": 7.13,
+  "end": 7.37
+ },
+ {
+  "word": "reached",
+  "start": 7.37,
+  "end": 7.92
+ },
+ {
+  "word": "Friday",
+  "start": 7.92,
+  "end": 8.21
+ },
+ {
+  "word": "night",
+  "start": 8.21,
+  "end": 8.43
+ },
+ {
+  "word": "in",
+  "start": 8.43,
+  "end": 8.56
+ },
+ {
+  "word": "Riyadh",
+  "start": 8.56,
+  "end": 9.03
+ },
+ {
+  "word": "the",
+  "start": 9.03,
+  "end": 9.22
+ },
+ {
+  "word": "forty-one-year-old",
+  "start": 9.22,
+  "end": 9.99
+ },
+ {
+  "word": "rose",
+  "start": 9.99,
+  "end": 10.43
+ },
+ {
+  "word": "above",
+  "start": 10.43,
+  "end": 10.67
+ },
+ {
+  "word": "the",
+  "start": 10.67,
+  "end": 10.74
+ },
+ {
+  "word": "defence",
+  "start": 10.74,
+  "end": 11.18
+ },
+ {
+  "word": "and",
+  "start": 11.18,
+  "end": 11.31
+ },
+ {
+  "word": "powered",
+  "start": 11.31,
+  "end": 11.74
+ },
+ {
+  "word": "home",
+  "start": 11.74,
+  "end": 12.03
+ },
+ {
+  "word": "a",
+  "start": 12.03,
+  "end": 12.07
+ },
+ {
+  "word": "sixty-first",
+  "start": 12.07,
+  "end": 12.86
+ },
+ {
+  "word": "minute",
+  "start": 12.86,
+  "end": 13.09
+ },
+ {
+  "word": "header",
+  "start": 13.09,
+  "end": 13.37
+ },
+ {
+  "word": "from",
+  "start": 13.37,
+  "end": 13.63
+ },
+ {
+  "word": "Joao",
+  "start": 13.63,
+  "end": 13.92
+ },
+ {
+  "word": "Felix's",
+  "start": 13.92,
+  "end": 14.38
+ },
+ {
+  "word": "corner",
+  "start": 14.38,
+  "end": 14.76
+ },
+ {
+  "word": "Al",
+  "start": 14.94,
+  "end": 15.1
+ },
+ {
+  "word": "Nassr",
+  "start": 15.1,
+  "end": 15.45
+ },
+ {
+  "word": "beat",
+  "start": 15.45,
+  "end": 15.73
+ },
+ {
+  "word": "Al",
+  "start": 15.73,
+  "end": 15.88
+ },
+ {
+  "word": "Qadsiah",
+  "start": 15.88,
+  "end": 16.35
+ },
+ {
+  "word": "one",
+  "start": 16.35,
+  "end": 16.63
+ },
+ {
+  "word": "nil",
+  "start": 16.63,
+  "end": 16.99
+ },
+ {
+  "word": "ending",
+  "start": 17.13,
+  "end": 17.38
+ },
+ {
+  "word": "five",
+  "start": 17.38,
+  "end": 17.8
+ },
+ {
+  "word": "straight",
+  "start": 17.8,
+  "end": 18.07
+ },
+ {
+  "word": "defeats",
+  "start": 18.07,
+  "end": 18.43
+ },
+ {
+  "word": "to",
+  "start": 18.43,
+  "end": 18.52
+ },
+ {
+  "word": "them",
+  "start": 18.52,
+  "end": 18.76
+ },
+ {
+  "word": "His",
+  "start": 18.92,
+  "end": 19.05
+ },
+ {
+  "word": "career",
+  "start": 19.05,
+  "end": 19.31
+ },
+ {
+  "word": "now",
+  "start": 19.31,
+  "end": 19.43
+ },
+ {
+  "word": "reads",
+  "start": 19.43,
+  "end": 19.69
+ },
+ {
+  "word": "like",
+  "start": 19.69,
+  "end": 19.8
+ },
+ {
+  "word": "a",
+  "start": 19.8,
+  "end": 19.85
+ },
+ {
+  "word": "scoreboard",
+  "start": 19.85,
+  "end": 20.65
+ },
+ {
+  "word": "four",
+  "start": 20.65,
+  "end": 20.9
+ },
+ {
+  "word": "hundred",
+  "start": 20.9,
+  "end": 21.12
+ },
+ {
+  "word": "fifty",
+  "start": 21.12,
+  "end": 21.55
+ },
+ {
+  "word": "for",
+  "start": 21.55,
+  "end": 21.72
+ },
+ {
+  "word": "Real",
+  "start": 21.72,
+  "end": 21.96
+ },
+ {
+  "word": "Madrid",
+  "start": 21.96,
+  "end": 22.59
+ },
+ {
+  "word": "one",
+  "start": 22.59,
+  "end": 22.72
+ },
+ {
+  "word": "hundred",
+  "start": 22.72,
+  "end": 22.92
+ },
+ {
+  "word": "forty-five",
+  "start": 22.92,
+  "end": 23.62
+ },
+ {
+  "word": "for",
+  "start": 23.62,
+  "end": 23.72
+ },
+ {
+  "word": "Manchester",
+  "start": 23.72,
+  "end": 24.18
+ },
+ {
+  "word": "United",
+  "start": 24.18,
+  "end": 24.83
+ },
+ {
+  "word": "one",
+  "start": 24.83,
+  "end": 24.94
+ },
+ {
+  "word": "hundred",
+  "start": 24.94,
+  "end": 25.14
+ },
+ {
+  "word": "forty-one",
+  "start": 25.14,
+  "end": 25.77
+ },
+ {
+  "word": "for",
+  "start": 25.77,
+  "end": 25.89
+ },
+ {
+  "word": "Al",
+  "start": 25.89,
+  "end": 26.06
+ },
+ {
+  "word": "Nassr",
+  "start": 26.06,
+  "end": 26.73
+ },
+ {
+  "word": "one",
+  "start": 26.73,
+  "end": 26.86
+ },
+ {
+  "word": "hundred",
+  "start": 26.86,
+  "end": 27.07
+ },
+ {
+  "word": "one",
+  "start": 27.07,
+  "end": 27.45
+ },
+ {
+  "word": "for",
+  "start": 27.45,
+  "end": 27.57
+ },
+ {
+  "word": "Juventus",
+  "start": 27.57,
+  "end": 28.26
+ },
+ {
+  "word": "five",
+  "start": 28.26,
+  "end": 28.69
+ },
+ {
+  "word": "for",
+  "start": 28.69,
+  "end": 28.81
+ },
+ {
+  "word": "Sporting",
+  "start": 28.81,
+  "end": 29.34
+ },
+ {
+  "word": "and",
+  "start": 29.34,
+  "end": 29.65
+ },
+ {
+  "word": "one",
+  "start": 29.65,
+  "end": 29.87
+ },
+ {
+  "word": "hundred",
+  "start": 29.87,
+  "end": 30.09
+ },
+ {
+  "word": "forty-six",
+  "start": 30.09,
+  "end": 30.8
+ },
+ {
+  "word": "for",
+  "start": 30.8,
+  "end": 30.9
+ },
+ {
+  "word": "Portugal",
+  "start": 30.9,
+  "end": 31.41
+ },
+ {
+  "word": "Nine",
+  "start": 31.56,
+  "end": 31.83
+ },
+ {
+  "word": "hundred",
+  "start": 31.83,
+  "end": 32.08
+ },
+ {
+  "word": "eighty-eight",
+  "start": 32.08,
+  "end": 32.64
+ },
+ {
+  "word": "goals",
+  "start": 32.64,
+  "end": 33.0
+ },
+ {
+  "word": "in",
+  "start": 33.0,
+  "end": 33.14
+ },
+ {
+  "word": "one",
+  "start": 33.14,
+  "end": 33.47
+ },
+ {
+  "word": "thousand",
+  "start": 33.47,
+  "end": 33.87
+ },
+ {
+  "word": "three",
+  "start": 33.87,
+  "end": 34.17
+ },
+ {
+  "word": "hundred",
+  "start": 34.17,
+  "end": 34.41
+ },
+ {
+  "word": "forty-seven",
+  "start": 34.41,
+  "end": 35.04
+ },
+ {
+  "word": "games",
+  "start": 35.04,
+  "end": 35.45
+ },
+ {
+  "word": "His",
+  "start": 35.57,
+  "end": 35.7
+ },
+ {
+  "word": "closest",
+  "start": 35.7,
+  "end": 36.12
+ },
+ {
+  "word": "rival",
+  "start": 36.12,
+  "end": 36.52
+ },
+ {
+  "word": "Lionel",
+  "start": 36.52,
+  "end": 36.86
+ },
+ {
+  "word": "Messi",
+  "start": 36.86,
+  "end": 37.24
+ },
+ {
+  "word": "sits",
+  "start": 37.24,
+  "end": 37.5
+ },
+ {
+  "word": "fifty-one",
+  "start": 37.5,
+  "end": 38.25
+ },
+ {
+  "word": "behind",
+  "start": 38.25,
+  "end": 38.85
+ },
+ {
+  "word": "Ronaldo",
+  "start": 38.85,
+  "end": 39.14
+ },
+ {
+  "word": "said",
+  "start": 39.14,
+  "end": 39.32
+ },
+ {
+  "word": "it",
+  "start": 39.32,
+  "end": 39.38
+ },
+ {
+  "word": "himself",
+  "start": 39.38,
+  "end": 39.8
+ },
+ {
+  "word": "twelve",
+  "start": 39.8,
+  "end": 40.33
+ },
+ {
+  "word": "goals",
+  "start": 40.33,
+  "end": 40.66
+ },
+ {
+  "word": "to",
+  "start": 40.66,
+  "end": 40.75
+ },
+ {
+  "word": "reach",
+  "start": 40.75,
+  "end": 40.97
+ },
+ {
+  "word": "one",
+  "start": 40.97,
+  "end": 41.34
+ },
+ {
+  "word": "thousand",
+  "start": 41.34,
+  "end": 41.91
+ },
+ {
+  "word": "Step",
+  "start": 41.91,
+  "end": 42.3
+ },
+ {
+  "word": "by",
+  "start": 42.3,
+  "end": 42.48
+ },
+ {
+  "word": "step",
+  "start": 42.48,
+  "end": 43.04
+ },
+ {
+  "word": "His",
+  "start": 43.04,
+  "end": 43.16
+ },
+ {
+  "word": "next",
+  "start": 43.16,
+  "end": 43.34
+ },
+ {
+  "word": "chance",
+  "start": 43.34,
+  "end": 43.61
+ },
+ {
+  "word": "comes",
+  "start": 43.61,
+  "end": 43.9
+ },
+ {
+  "word": "Tuesday",
+  "start": 43.9,
+  "end": 44.41
+ },
+ {
+  "word": "against",
+  "start": 44.41,
+  "end": 44.74
+ },
+ {
+  "word": "Al",
+  "start": 44.74,
+  "end": 44.92
+ },
+ {
+  "word": "Gharafa",
+  "start": 44.92,
+  "end": 45.36
+ },
+ {
+  "word": "The",
+  "start": 45.58,
+  "end": 45.7
+ },
+ {
+  "word": "Daily",
+  "start": 45.7,
+  "end": 46.16
+ },
+ {
+  "word": "Toon",
+  "start": 46.16,
+  "end": 46.59
+ },
+ {
+  "word": "News",
+  "start": 46.59,
+  "end": 47.18
+ }
+]
