@@ -53,4 +53,12 @@ caught the DESH VIRAAT board mid-pop (pops at 20.6s, frame 620 = 20.67s).
 Fix: stills frame 620 -> 660 (job.json).
 Stills QA round 2 — run 47587902789: frame 660 "DESH VIRAAT / 18 MILES
 OUT" big and clean at full size — PASS. All other frames unchanged.
+Final render — run 47588391734 — SUCCESS, ~40 min
+https://github.com/rsrizal2-ai/tdn-render/actions/runs/47588391734
+1080x1920, 30 fps, 55.30 s (1657 frames), 15.0 MB, -15.69 LUFS /
+-4.44 dBTP. Frame grabs from the FINAL MP4: hook f15 "THREE TANKERS /
+IN 24 HOURS" clean; f660 "DESH VIRAAT / 18 MILES OUT" clean; f1080
+"MORE THAN 30 / VESSELS HIT" clean; f1400 "BRENT $91.63 / ON FRIDAY"
+clean; final frame f1656 NOT FINANCIAL ADVICE board big and centred,
+NOT covered by the bull — mandatory check PASS. FINAL.
 Production only — the 21:00 session releases. NFA final-frame check mandatory.
