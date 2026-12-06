@@ -1,0 +1,992 @@
+[
+ {
+  "word": "America",
+  "start": 0.0,
+  "end": 0.42
+ },
+ {
+  "word": "just",
+  "start": 0.42,
+  "end": 0.7
+ },
+ {
+  "word": "executed",
+  "start": 0.7,
+  "end": 1.24
+ },
+ {
+  "word": "a",
+  "start": 1.24,
+  "end": 1.28
+ },
+ {
+  "word": "soldier",
+  "start": 1.28,
+  "end": 1.66
+ },
+ {
+  "word": "by",
+  "start": 1.66,
+  "end": 1.79
+ },
+ {
+  "word": "firing",
+  "start": 1.79,
+  "end": 2.27
+ },
+ {
+  "word": "squad",
+  "start": 2.27,
+  "end": 2.76
+ },
+ {
+  "word": "the",
+  "start": 2.76,
+  "end": 2.86
+ },
+ {
+  "word": "first",
+  "start": 2.86,
+  "end": 3.1
+ },
+ {
+  "word": "time",
+  "start": 3.1,
+  "end": 3.25
+ },
+ {
+  "word": "since",
+  "start": 3.25,
+  "end": 3.45
+ },
+ {
+  "word": "nineteen",
+  "start": 3.45,
+  "end": 3.92
+ },
+ {
+  "word": "forty-five",
+  "start": 3.92,
+  "end": 4.57
+ },
+ {
+  "word": "And",
+  "start": 4.74,
+  "end": 4.85
+ },
+ {
+  "word": "the",
+  "start": 4.85,
+  "end": 4.91
+ },
+ {
+  "word": "man",
+  "start": 4.91,
+  "end": 5.15
+ },
+ {
+  "word": "in",
+  "start": 5.15,
+  "end": 5.22
+ },
+ {
+  "word": "the",
+  "start": 5.22,
+  "end": 5.29
+ },
+ {
+  "word": "chair",
+  "start": 5.29,
+  "end": 5.69
+ },
+ {
+  "word": "was",
+  "start": 5.69,
+  "end": 5.99
+ },
+ {
+  "word": "one",
+  "start": 5.99,
+  "end": 6.17
+ },
+ {
+  "word": "of",
+  "start": 6.17,
+  "end": 6.24
+ },
+ {
+  "word": "its",
+  "start": 6.24,
+  "end": 6.37
+ },
+ {
+  "word": "own",
+  "start": 6.37,
+  "end": 6.73
+ },
+ {
+  "word": "On",
+  "start": 6.9,
+  "end": 7.05
+ },
+ {
+  "word": "Saturday",
+  "start": 7.05,
+  "end": 7.6
+ },
+ {
+  "word": "at",
+  "start": 7.6,
+  "end": 7.75
+ },
+ {
+  "word": "Fort",
+  "start": 7.75,
+  "end": 8.03
+ },
+ {
+  "word": "Hood",
+  "start": 8.03,
+  "end": 8.29
+ },
+ {
+  "word": "Texas",
+  "start": 8.29,
+  "end": 8.89
+ },
+ {
+  "word": "former",
+  "start": 8.89,
+  "end": 9.29
+ },
+ {
+  "word": "Army",
+  "start": 9.29,
+  "end": 9.58
+ },
+ {
+  "word": "major",
+  "start": 9.58,
+  "end": 9.9
+ },
+ {
+  "word": "Nidal",
+  "start": 9.9,
+  "end": 10.43
+ },
+ {
+  "word": "Hasan",
+  "start": 10.43,
+  "end": 10.96
+ },
+ {
+  "word": "was",
+  "start": 10.96,
+  "end": 11.2
+ },
+ {
+  "word": "pronounced",
+  "start": 11.2,
+  "end": 11.58
+ },
+ {
+  "word": "dead",
+  "start": 11.58,
+  "end": 11.82
+ },
+ {
+  "word": "at",
+  "start": 11.82,
+  "end": 11.92
+ },
+ {
+  "word": "one",
+  "start": 11.92,
+  "end": 12.29
+ },
+ {
+  "word": "seventeen",
+  "start": 12.29,
+  "end": 12.83
+ },
+ {
+  "word": "p.m",
+  "start": 12.83,
+  "end": 13.37
+ },
+ {
+  "word": "aged",
+  "start": 13.37,
+  "end": 13.61
+ },
+ {
+  "word": "fifty-six",
+  "start": 13.61,
+  "end": 14.42
+ },
+ {
+  "word": "Seventeen",
+  "start": 14.61,
+  "end": 15.05
+ },
+ {
+  "word": "years",
+  "start": 15.05,
+  "end": 15.27
+ },
+ {
+  "word": "ago",
+  "start": 15.27,
+  "end": 15.63
+ },
+ {
+  "word": "at",
+  "start": 15.63,
+  "end": 15.72
+ },
+ {
+  "word": "this",
+  "start": 15.72,
+  "end": 15.87
+ },
+ {
+  "word": "same",
+  "start": 15.87,
+  "end": 16.22
+ },
+ {
+  "word": "base",
+  "start": 16.22,
+  "end": 16.72
+ },
+ {
+  "word": "Hasan",
+  "start": 16.72,
+  "end": 17.33
+ },
+ {
+  "word": "an",
+  "start": 17.33,
+  "end": 17.51
+ },
+ {
+  "word": "Army",
+  "start": 17.51,
+  "end": 17.77
+ },
+ {
+  "word": "psychiatrist",
+  "start": 17.77,
+  "end": 18.47
+ },
+ {
+  "word": "about",
+  "start": 18.47,
+  "end": 18.67
+ },
+ {
+  "word": "to",
+  "start": 18.67,
+  "end": 18.8
+ },
+ {
+  "word": "deploy",
+  "start": 18.8,
+  "end": 19.14
+ },
+ {
+  "word": "to",
+  "start": 19.14,
+  "end": 19.2
+ },
+ {
+  "word": "Afghanistan",
+  "start": 19.2,
+  "end": 19.91
+ },
+ {
+  "word": "opened",
+  "start": 20.05,
+  "end": 20.3
+ },
+ {
+  "word": "fire",
+  "start": 20.3,
+  "end": 20.73
+ },
+ {
+  "word": "on",
+  "start": 20.73,
+  "end": 20.82
+ },
+ {
+  "word": "fellow",
+  "start": 20.82,
+  "end": 21.11
+ },
+ {
+  "word": "soldiers",
+  "start": 21.11,
+  "end": 21.72
+ },
+ {
+  "word": "Thirteen",
+  "start": 21.72,
+  "end": 22.38
+ },
+ {
+  "word": "people",
+  "start": 22.38,
+  "end": 22.64
+ },
+ {
+  "word": "were",
+  "start": 22.64,
+  "end": 22.77
+ },
+ {
+  "word": "killed",
+  "start": 22.77,
+  "end": 23.2
+ },
+ {
+  "word": "Thirty-two",
+  "start": 23.2,
+  "end": 23.94
+ },
+ {
+  "word": "were",
+  "start": 23.94,
+  "end": 24.06
+ },
+ {
+  "word": "wounded",
+  "start": 24.06,
+  "end": 24.67
+ },
+ {
+  "word": "He",
+  "start": 24.67,
+  "end": 24.75
+ },
+ {
+  "word": "was",
+  "start": 24.75,
+  "end": 24.85
+ },
+ {
+  "word": "sentenced",
+  "start": 24.85,
+  "end": 25.2
+ },
+ {
+  "word": "to",
+  "start": 25.2,
+  "end": 25.26
+ },
+ {
+  "word": "death",
+  "start": 25.26,
+  "end": 25.63
+ },
+ {
+  "word": "in",
+  "start": 25.63,
+  "end": 25.76
+ },
+ {
+  "word": "twenty",
+  "start": 25.76,
+  "end": 26.03
+ },
+ {
+  "word": "thirteen",
+  "start": 26.03,
+  "end": 26.58
+ },
+ {
+  "word": "This",
+  "start": 26.78,
+  "end": 26.91
+ },
+ {
+  "word": "was",
+  "start": 26.91,
+  "end": 27.01
+ },
+ {
+  "word": "the",
+  "start": 27.01,
+  "end": 27.08
+ },
+ {
+  "word": "first",
+  "start": 27.08,
+  "end": 27.47
+ },
+ {
+  "word": "American",
+  "start": 27.47,
+  "end": 27.85
+ },
+ {
+  "word": "military",
+  "start": 27.85,
+  "end": 28.29
+ },
+ {
+  "word": "execution",
+  "start": 28.29,
+  "end": 28.84
+ },
+ {
+  "word": "since",
+  "start": 28.84,
+  "end": 29.04
+ },
+ {
+  "word": "nineteen",
+  "start": 29.04,
+  "end": 29.45
+ },
+ {
+  "word": "sixty-one",
+  "start": 29.45,
+  "end": 30.32
+ },
+ {
+  "word": "Fourteen",
+  "start": 30.32,
+  "end": 30.91
+ },
+ {
+  "word": "volunteer",
+  "start": 30.91,
+  "end": 31.37
+ },
+ {
+  "word": "soldiers",
+  "start": 31.37,
+  "end": 31.81
+ },
+ {
+  "word": "formed",
+  "start": 31.81,
+  "end": 32.04
+ },
+ {
+  "word": "the",
+  "start": 32.04,
+  "end": 32.1
+ },
+ {
+  "word": "squad",
+  "start": 32.1,
+  "end": 32.63
+ },
+ {
+  "word": "four",
+  "start": 32.63,
+  "end": 32.94
+ },
+ {
+  "word": "with",
+  "start": 32.94,
+  "end": 33.06
+ },
+ {
+  "word": "live",
+  "start": 33.06,
+  "end": 33.36
+ },
+ {
+  "word": "rounds",
+  "start": 33.36,
+  "end": 33.81
+ },
+ {
+  "word": "nine",
+  "start": 33.81,
+  "end": 34.15
+ },
+ {
+  "word": "with",
+  "start": 34.15,
+  "end": 34.3
+ },
+ {
+  "word": "blanks",
+  "start": 34.3,
+  "end": 34.76
+ },
+ {
+  "word": "one",
+  "start": 34.86,
+  "end": 35.13
+ },
+ {
+  "word": "officer",
+  "start": 35.13,
+  "end": 35.56
+ },
+ {
+  "word": "in",
+  "start": 35.56,
+  "end": 35.63
+ },
+ {
+  "word": "command",
+  "start": 35.63,
+  "end": 36.18
+ },
+ {
+  "word": "Fifty-five",
+  "start": 36.18,
+  "end": 36.88
+ },
+ {
+  "word": "victims",
+  "start": 36.88,
+  "end": 37.3
+ },
+ {
+  "word": "and",
+  "start": 37.3,
+  "end": 37.41
+ },
+ {
+  "word": "family",
+  "start": 37.41,
+  "end": 37.71
+ },
+ {
+  "word": "members",
+  "start": 37.71,
+  "end": 38.01
+ },
+ {
+  "word": "watched",
+  "start": 38.01,
+  "end": 38.5
+ },
+ {
+  "word": "alongside",
+  "start": 38.5,
+  "end": 38.95
+ },
+ {
+  "word": "journalists",
+  "start": 38.95,
+  "end": 39.48
+ },
+ {
+  "word": "from",
+  "start": 39.48,
+  "end": 39.7
+ },
+ {
+  "word": "Reuters",
+  "start": 39.7,
+  "end": 40.21
+ },
+ {
+  "word": "and",
+  "start": 40.21,
+  "end": 40.32
+ },
+ {
+  "word": "Fox",
+  "start": 40.32,
+  "end": 40.63
+ },
+ {
+  "word": "News",
+  "start": 40.63,
+  "end": 41.02
+ },
+ {
+  "word": "His",
+  "start": 41.2,
+  "end": 41.34
+ },
+ {
+  "word": "lawyers",
+  "start": 41.34,
+  "end": 41.75
+ },
+ {
+  "word": "fought",
+  "start": 41.75,
+  "end": 41.98
+ },
+ {
+  "word": "to",
+  "start": 41.98,
+  "end": 42.06
+ },
+ {
+  "word": "the",
+  "start": 42.06,
+  "end": 42.13
+ },
+ {
+  "word": "final",
+  "start": 42.13,
+  "end": 42.55
+ },
+ {
+  "word": "minutes",
+  "start": 42.55,
+  "end": 42.98
+ },
+ {
+  "word": "The",
+  "start": 43.1,
+  "end": 43.17
+ },
+ {
+  "word": "Supreme",
+  "start": 43.17,
+  "end": 43.49
+ },
+ {
+  "word": "Court",
+  "start": 43.49,
+  "end": 43.72
+ },
+ {
+  "word": "refused",
+  "start": 43.72,
+  "end": 44.27
+ },
+ {
+  "word": "to",
+  "start": 44.27,
+  "end": 44.36
+ },
+ {
+  "word": "pause",
+  "start": 44.36,
+  "end": 44.76
+ },
+ {
+  "word": "the",
+  "start": 44.76,
+  "end": 44.88
+ },
+ {
+  "word": "execution",
+  "start": 44.88,
+  "end": 45.38
+ },
+ {
+  "word": "on",
+  "start": 45.38,
+  "end": 45.5
+ },
+ {
+  "word": "Friday",
+  "start": 45.5,
+  "end": 45.95
+ },
+ {
+  "word": "then",
+  "start": 46.11,
+  "end": 46.38
+ },
+ {
+  "word": "rejected",
+  "start": 46.38,
+  "end": 46.84
+ },
+ {
+  "word": "a",
+  "start": 46.84,
+  "end": 46.88
+ },
+ {
+  "word": "second",
+  "start": 46.88,
+  "end": 47.35
+ },
+ {
+  "word": "emergency",
+  "start": 47.35,
+  "end": 47.85
+ },
+ {
+  "word": "appeal",
+  "start": 47.85,
+  "end": 48.13
+ },
+ {
+  "word": "minutes",
+  "start": 48.13,
+  "end": 48.57
+ },
+ {
+  "word": "before",
+  "start": 48.57,
+  "end": 48.87
+ },
+ {
+  "word": "it",
+  "start": 48.87,
+  "end": 48.93
+ },
+ {
+  "word": "began",
+  "start": 48.93,
+  "end": 49.33
+ },
+ {
+  "word": "President",
+  "start": 49.54,
+  "end": 49.9
+ },
+ {
+  "word": "Trump",
+  "start": 49.9,
+  "end": 50.25
+ },
+ {
+  "word": "who",
+  "start": 50.25,
+  "end": 50.57
+ },
+ {
+  "word": "approved",
+  "start": 50.57,
+  "end": 50.91
+ },
+ {
+  "word": "the",
+  "start": 50.91,
+  "end": 50.97
+ },
+ {
+  "word": "firing",
+  "start": 50.97,
+  "end": 51.32
+ },
+ {
+  "word": "squad",
+  "start": 51.32,
+  "end": 51.6
+ },
+ {
+  "word": "in",
+  "start": 51.6,
+  "end": 51.69
+ },
+ {
+  "word": "October",
+  "start": 51.69,
+  "end": 52.13
+ },
+ {
+  "word": "called",
+  "start": 52.13,
+  "end": 52.5
+ },
+ {
+  "word": "it",
+  "start": 52.5,
+  "end": 52.63
+ },
+ {
+  "word": "an",
+  "start": 52.63,
+  "end": 52.73
+ },
+ {
+  "word": "act",
+  "start": 52.73,
+  "end": 53.15
+ },
+ {
+  "word": "of",
+  "start": 53.15,
+  "end": 53.24
+ },
+ {
+  "word": "justice",
+  "start": 53.24,
+  "end": 53.87
+ },
+ {
+  "word": "Survivor",
+  "start": 54.05,
+  "end": 54.48
+ },
+ {
+  "word": "Kimberly",
+  "start": 54.48,
+  "end": 54.85
+ },
+ {
+  "word": "Munley",
+  "start": 54.85,
+  "end": 55.25
+ },
+ {
+  "word": "said",
+  "start": 55.25,
+  "end": 55.68
+ },
+ {
+  "word": "justice",
+  "start": 55.68,
+  "end": 56.11
+ },
+ {
+  "word": "finally",
+  "start": 56.11,
+  "end": 56.66
+ },
+ {
+  "word": "came",
+  "start": 56.66,
+  "end": 56.93
+ },
+ {
+  "word": "today",
+  "start": 56.93,
+  "end": 57.29
+ },
+ {
+  "word": "Seventeen",
+  "start": 57.47,
+  "end": 57.94
+ },
+ {
+  "word": "years",
+  "start": 57.94,
+  "end": 58.2
+ },
+ {
+  "word": "on",
+  "start": 58.2,
+  "end": 58.55
+ },
+ {
+  "word": "at",
+  "start": 58.55,
+  "end": 58.63
+ },
+ {
+  "word": "the",
+  "start": 58.63,
+  "end": 58.7
+ },
+ {
+  "word": "same",
+  "start": 58.7,
+  "end": 59.12
+ },
+ {
+  "word": "base",
+  "start": 59.12,
+  "end": 59.48
+ },
+ {
+  "word": "the",
+  "start": 59.48,
+  "end": 59.65
+ },
+ {
+  "word": "sentence",
+  "start": 59.65,
+  "end": 60.05
+ },
+ {
+  "word": "was",
+  "start": 60.05,
+  "end": 60.18
+ },
+ {
+  "word": "carried",
+  "start": 60.18,
+  "end": 60.59
+ },
+ {
+  "word": "out",
+  "start": 60.59,
+  "end": 61.03
+ },
+ {
+  "word": "For",
+  "start": 61.03,
+  "end": 61.1
+ },
+ {
+  "word": "the",
+  "start": 61.1,
+  "end": 61.17
+ },
+ {
+  "word": "families",
+  "start": 61.17,
+  "end": 61.54
+ },
+ {
+  "word": "of",
+  "start": 61.54,
+  "end": 61.61
+ },
+ {
+  "word": "the",
+  "start": 61.61,
+  "end": 61.67
+ },
+ {
+  "word": "thirteen",
+  "start": 61.67,
+  "end": 62.24
+ },
+ {
+  "word": "the",
+  "start": 62.24,
+  "end": 62.45
+ },
+ {
+  "word": "long",
+  "start": 62.45,
+  "end": 62.9
+ },
+ {
+  "word": "wait",
+  "start": 62.9,
+  "end": 63.17
+ },
+ {
+  "word": "is",
+  "start": 63.17,
+  "end": 63.35
+ },
+ {
+  "word": "over",
+  "start": 63.45,
+  "end": 63.98
+ },
+ {
+  "word": "The",
+  "start": 63.98,
+  "end": 64.06
+ },
+ {
+  "word": "Daily",
+  "start": 64.06,
+  "end": 64.43
+ },
+ {
+  "word": "Toon",
+  "start": 64.43,
+  "end": 64.78
+ },
+ {
+  "word": "News",
+  "start": 64.78,
+  "end": 65.33
+ }
+]
