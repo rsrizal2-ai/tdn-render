@@ -80,17 +80,11 @@ one; TikTok permanently suspended).
    verified. Do NOT edit the main marker file premade-2026-12-06.md
    (coordinator merges it).
 
-Stills QA: round 1 (run 47587660384, SUCCESS) — FAIL, framing defects:
-boards/stamps all readable, no z-fighting, no text clipping, but characters
-at |x| >= 5.4 are cut off or invisible (visible half-width at character
-depth is ~5.8 units, so a character at 5.8 is half out of frame): S1
-deputies +/-5.8 half-cut; S2 Caples 6.4 invisible; S3 deputies +/-5.8
-half-cut; S4 police car + both deputies at/beyond the edges; S5 sheriff
--6.8 invisible, Caples 5.8 half-cut; S6 mother -5.6 / kid3 5.6 half-cut,
-deputy2 7.6 invisible, AND the vest plate sat at head height (y 2.4)
-covering the central deputy's face; S7 sheriff/deputy +/-5.4 half-cut.
-Fixes (round 2): all characters pulled inside |x| <= 5.0 (S1/S3/S7 +/-4.6;
-S2 Caples 4.9; S4 car -3.0, deputies +/-4.6; S5 sheriff -5.0, deputies
--2.8/1.0, Caples 4.6; S6 mother -4.6, kids -2.8/2.6/4.0, deputy2 removed);
-vest plate lowered to chest height (y 1.7, s [1.2, 0.7, 0.1]).
+Stills QA: round 1 (run 47587660384, SUCCESS) — FAIL, framing defects (see
+above). Round 2 (run 47588369699, SUCCESS) — PASS 6/7 frames; S4 deputy1
+still ~15% cut at the left edge (z -1.2 puts him closest to camera).
+Round 3 fix: S4 deputy1 -4.6 -> -4.2, z -1.2 -> -1.6. Round 3 (run
+47588911270, SUCCESS) — PASS 7/7 frames: all boards/stamps readable, all
+characters fully in frame, vest plate at chest height, no z-fighting, no
+text clipping, overlays <3 s old at each frame.
 Final render: (pending — no run yet)
