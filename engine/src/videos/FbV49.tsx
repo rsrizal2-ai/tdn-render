@@ -19,7 +19,7 @@
 // S1 hook 18 years in a Dubai prison / S2 May 2008 arrest at Dubai
 // airport / S3 the $501m loan case / S4 10 years served, +20 more years /
 // S5 UN: arbitrary detention / S6 diplomacy won, landed at Heathrow /
-// S7 first Christmas at home in 18 years + brand.
+// S7 first Christmas at home + brand.
 import React from "react";
 import { AbsoluteFill, Sequence, useCurrentFrame, Easing, Audio, staticFile } from "remotion";
 import { ThreeCanvas } from "@remotion/three";
@@ -92,14 +92,14 @@ const Suitcase = ({ p }: { p: V3 }) => (<>
 </>);
 const Flag = ({ x }: { x: number }) => (<>
   <Cyl p={[x, 4.5, -9.6]} rt={0.07} rb={0.07} h={9} color="#8a8a96" line={1} />
-  <Box p={[x + 1.15, 8.2, -9.6]} s={[2.3, 1.4, 0.08]} color="#5b9bd5" line={1} />
+  <Box p={[x, 8.2, -9.6]} s={[2.3, 1.4, 0.08]} color="#5b9bd5" line={1} />
 </>);
-const XmasTree = () => (<>
-  <Box p={[0, 0.4, -8.5]} s={[0.5, 0.8, 0.5]} color="#6b4423" line={1} />
-  <Cyl p={[0, 1.9, -8.5]} rt={1.7} rb={2.5} h={2.4} color="#1e6b34" line={1} />
-  <Cyl p={[0, 3.7, -8.5]} rt={1.25} rb={1.9} h={2.2} color="#237a3c" line={1} />
-  <Cyl p={[0, 5.3, -8.5]} rt={0.7} rb={1.4} h={2.0} color="#2a8a44" line={1} />
-  <Glow p={[0, 6.6, -8.3]} r={1.1} color="#ffd36a" o={0.85} />
+const XmasTree = ({ x = 0 }: { x?: number }) => (<>
+  <Box p={[x, 0.4, -8.5]} s={[0.45, 0.8, 0.45]} color="#6b4423" line={1} />
+  <Cyl p={[x, 1.7, -8.5]} rt={1.45} rb={2.1} h={2.1} color="#1e6b34" line={1} />
+  <Cyl p={[x, 3.3, -8.5]} rt={1.05} rb={1.6} h={1.9} color="#237a3c" line={1} />
+  <Cyl p={[x, 4.7, -8.5]} rt={0.6} rb={1.15} h={1.7} color="#2a8a44" line={1} />
+  <Glow p={[x, 5.9, -8.3]} r={1.0} color="#ffd36a" o={0.85} />
 </>);
 
 /* =================== S1 0 – 6.64  hook: 18 years in a Dubai prison =================== */
@@ -113,10 +113,10 @@ const S1 = ({ t, f }: Ctx) => {
     <Cam t={t} keys={K1} impacts={[[0.55, 0.09]]} />
     <Lights warm="#ffe9c4" />
     <Stars p={[0, 10.5, -12]} s={[26, 10]} t={t} />
-    <Floor kind="tile" a="#1a1e28" b="#12161f" unit={2.6} w={56} d={46} />
-    <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#232838" line={0} />
-    <Person p={[-2.6, 0, -3.4]} h={3.7} look={ryan} f={f} pose={{ mood: "worry", arms: "down", nerv: 0.4, sweat: 0.6, lookX: 0.3 }} />
-    <Person p={[2.6, 0, -3.4]} h={3.7} look={charles} f={f} pose={{ mood: "worry", arms: "down", nerv: 0.4, sweat: 0.5, lookX: -0.3 }} />
+    <Floor kind="tile" a="#333a4a" b="#262b38" unit={2.6} w={56} d={46} />
+    <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#333a4a" line={0} />
+    <Person p={[-2.6, 0, -2.8]} h={3.7} look={ryan} f={f} pose={{ mood: "worry", arms: "down", nerv: 0.4, sweat: 0.6, lookX: 0.3 }} />
+    <Person p={[2.6, 0, -2.8]} h={3.7} look={charles} f={f} pose={{ mood: "worry", arms: "down", nerv: 0.4, sweat: 0.5, lookX: -0.3 }} />
     <CellBars />
     {bK > 0.02 ? <group position={[0, 12.7, -10.2]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.6} bg="#101828" frame="#c9a227" lines={[{ t: "18 YEARS", s: 110, c: "#ffd36a" }, { t: "IN A DUBAI PRISON", s: 66, c: "#f5f7fa" }]} /></group> : null}
   </>);
@@ -136,8 +136,8 @@ const S2 = ({ t, f }: Ctx) => {
     <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#232838" line={0} />
     <Glow p={[0, 8.6, -9.6]} r={3.0} color="#8ae8ff" o={0.3} />
     <Person p={[0, 0, -3.4]} h={3.7} look={ryan} f={f} pose={{ mood: "shock", arms: "down", nerv: 0.55, sweat: 0.8, lookX: 0 }} />
-    <Person p={[-5.4, 0, -2.8]} h={3.7} look={officer} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5 }} />
-    <Person p={[5.4, 0, -2.8]} h={3.7} look={officer} f={f} pose={{ mood: "deadpan", arms: "hold", lookX: -0.5 }} />
+    <Person p={[-4.9, 0, -2.8]} h={3.7} look={officer} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5 }} />
+    <Person p={[4.9, 0, -2.8]} h={3.7} look={officer} f={f} pose={{ mood: "deadpan", arms: "hold", lookX: -0.5 }} />
     <Suitcase p={[1.9, 0.55, -2.4]} />
     <Suitcase p={[-2.1, 0.55, -2.2]} />
     {bK > 0.02 ? <group position={[0, 12.8, -10.2]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#101828" frame="#38b6d9" lines={[{ t: "MAY 2008", s: 96, c: "#8ae8ff" }, { t: "ARRESTED AT DUBAI AIRPORT", s: 52, c: "#f5f7fa" }]} /></group> : null}
@@ -159,9 +159,9 @@ const S3 = ({ t, f }: Ctx) => {
     <Desk />
     <PaperStack p={[-3.4, 2.45, -4.2]} />
     <PaperStack p={[3.4, 2.45, -4.2]} />
-    <Person p={[-2.6, 0, -3.4]} h={3.7} look={ryan} f={f} pose={{ mood: "gulp", arms: "hold", nerv: 0.4, sweat: 0.6, lookX: 0.3 }} />
-    <Person p={[2.6, 0, -3.4]} h={3.7} look={charles} f={f} pose={{ mood: "gulp", arms: "hold", nerv: 0.4, sweat: 0.6, lookX: -0.3 }} />
-    <Person p={[0, 0, -5.6]} h={3.9} look={banker} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.85, armR: [0.9, 0.4], lookX: 0 }} />
+    <Person p={[-2.6, 0, -2.8]} h={3.7} look={ryan} f={f} pose={{ mood: "gulp", arms: "hold", nerv: 0.4, sweat: 0.6, lookX: 0.3 }} />
+    <Person p={[2.6, 0, -2.8]} h={3.7} look={charles} f={f} pose={{ mood: "gulp", arms: "hold", nerv: 0.4, sweat: 0.6, lookX: -0.3 }} />
+    <Person p={[5.8, 0, -2.8]} h={3.9} look={banker} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.85, armR: [0.9, 0.4], lookX: -0.5 }} />
     {bK > 0.02 ? <group position={[0, 12.8, -10.2]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#101828" frame="#c9a227" lines={[{ t: "$501M LOAN", s: 96, c: "#ffd36a" }, { t: "DUBAI ISLAMIC BANK", s: 64, c: "#f5f7fa" }]} /></group> : null}
   </>);
 };
@@ -177,10 +177,10 @@ const S4 = ({ t, f }: Ctx) => {
   return (<>
     <Cam t={t} keys={K4} impacts={[[19.3, 0.09], [23.1, 0.09]]} />
     <Lights warm="#ffd9c4" />
-    <Floor kind="tile" a="#241a3e" b="#1a142e" unit={2.6} w={58} d={48} />
-    <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#1e1a30" line={0} />
-    <Person p={[-2.6, 0, -3.4]} h={3.7} look={ryan} f={f} pose={{ mood: "worry", arms: "down", nerv: 0.5, sweat: 0.7, lookX: 0.3 }} />
-    <Person p={[2.6, 0, -3.4]} h={3.7} look={charles} f={f} pose={{ mood: "worry", arms: "down", nerv: 0.5, sweat: 0.7, lookX: -0.3 }} />
+    <Floor kind="tile" a="#332a4a" b="#262038" unit={2.6} w={58} d={48} />
+    <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#332a4a" line={0} />
+    <Person p={[-2.6, 0, -2.8]} h={3.7} look={ryan} f={f} pose={{ mood: "worry", arms: "down", nerv: 0.5, sweat: 0.7, lookX: 0.3 }} />
+    <Person p={[2.6, 0, -2.8]} h={3.7} look={charles} f={f} pose={{ mood: "worry", arms: "down", nerv: 0.5, sweat: 0.7, lookX: -0.3 }} />
     <CellBars />
     {bK > 0.02 && t < 23.1 ? <group position={[0, 12.8, -10.2]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#101828" frame="#c9a227" lines={[{ t: "10 YEARS SERVED", s: 72, c: "#ffd36a" }, { t: "SENTENCE DONE — 2018", s: 62, c: "#f5f7fa" }]} /></group> : null}
     {b2K > 0.02 ? <group position={[0, 12.8, -10.2]} scale={[b2K, b2K, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#101828" frame="#e5233a" lines={[{ t: "+20 MORE YEARS", s: 88, c: "#ff9a8a" }, { t: "INSTEAD OF FREEDOM", s: 62, c: "#f5f7fa" }]} /></group> : null}
@@ -199,8 +199,8 @@ const S5 = ({ t, f }: Ctx) => {
     <Lights warm="#cfe6ff" />
     <Floor kind="tile" a="#0e2a4a" b="#0a2038" unit={2.6} w={58} d={48} />
     <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#12365e" line={0} />
-    <Flag x={-8.4} />
-    <Flag x={8.4} />
+    <Flag x={-6.8} />
+    <Flag x={6.8} />
     <Person p={[0, 0, -3.4]} h={3.9} look={diplomat} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.9, armR: [0.9, 0.5], lookX: 0 }} />
     <Person p={[-5.4, 0, -2.8]} h={3.7} look={ryan} f={f} pose={{ mood: "gulp", arms: "hold", nerv: 0.4, sweat: 0.5, lookX: 0.5 }} />
     <Person p={[5.4, 0, -2.8]} h={3.7} look={charles} f={f} pose={{ mood: "gulp", arms: "hold", nerv: 0.4, sweat: 0.5, lookX: -0.5 }} />
@@ -247,13 +247,13 @@ const S7 = ({ t, f }: Ctx) => {
     <Floor kind="tile" a="#2a1e3a" b="#1e1628" unit={2.6} w={60} d={52} />
     <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#2a2138" line={0} />
     <Glow p={[0, 6.8, -10.6]} r={4.4} color="#ff8a3c" o={0.4} />
-    <XmasTree />
+    <XmasTree x={-7.6} />
     <Person p={[-5.2, 0, -5.2]} h={3.85} look={ryan} f={f} pose={{ mood: "smile", arms: "down", lookX: 0.5 }} />
     <Person p={[0, 0, -5.2]} h={3.85} look={heather} f={f} pose={{ mood: "smile", arms: "down", lookX: 0 }} />
     <Person p={[5.2, 0, -5.2]} h={3.85} look={charles} f={f} pose={{ mood: "smile", arms: "down", lookX: -0.5 }} />
     <Plant p={[-9.2, 0, -3.6]} />
     <Plant p={[9.2, 0, -3.6]} />
-    {sK > 0.02 && t < 46.1 ? <group position={[0, 9.6, -9.6]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[13.2, 0.95]} text="FIRST CHRISTMAS · HOME IN 18 YEARS" bg="#101828" fg="#ffd36a" size={130} frame="#c9a227" /></group> : null}
+    {sK > 0.02 && t < 46.1 ? <group position={[0, 9.6, -9.6]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[13.2, 0.95]} text="FIRST CHRISTMAS AT HOME" bg="#101828" fg="#ffd36a" size={130} frame="#c9a227" /></group> : null}
     {brandK > 0.02 ? <group position={[0, 8.2, -6.5]} scale={[brandK, brandK, 1]}><Sign p={[0, 0, 0]} s={[8.6, 0.95]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={100} frame="#7a4a8c" /></group> : null}
   </>);
 };
