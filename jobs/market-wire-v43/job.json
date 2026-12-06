@@ -1,0 +1,30 @@
+{
+ "composition": "MarketWireV43",
+ "durationInFrames": 1711,
+ "fps": 30,
+ "height": 1280,
+ "job": "market-wire-v43",
+ "output": "market-wire-43-openai-missed-target-20-percent.mp4",
+ "render": {
+  "concurrency": 3,
+  "gl": "swangle",
+  "scale": 1.5
+ },
+ "stills": {
+  "frames": [
+   15,
+   150,
+   360,
+   540,
+   810,
+   960,
+   1290,
+   1440,
+   1590,
+   1705
+  ],
+  "scale": 0.4
+ },
+ "video": "MARKET WIRE #43 \u2014 OpenAI Missed Its Own Target by 20% (WSJ, 7 Dec 2026)",
+ "width": 720
+}

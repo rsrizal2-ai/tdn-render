@@ -1,0 +1,812 @@
+[
+ {
+  "word": "Twenty",
+  "start": 0.0,
+  "end": 0.3
+ },
+ {
+  "word": "percent",
+  "start": 0.3,
+  "end": 0.71
+ },
+ {
+  "word": "below",
+  "start": 0.71,
+  "end": 1.02
+ },
+ {
+  "word": "its",
+  "start": 1.02,
+  "end": 1.13
+ },
+ {
+  "word": "own",
+  "start": 1.13,
+  "end": 1.31
+ },
+ {
+  "word": "target",
+  "start": 1.31,
+  "end": 1.66
+ },
+ {
+  "word": "That",
+  "start": 1.66,
+  "end": 2.1
+ },
+ {
+  "word": "is",
+  "start": 2.1,
+  "end": 2.41
+ },
+ {
+  "word": "OpenAI",
+  "start": 2.41,
+  "end": 3.38
+ },
+ {
+  "word": "and",
+  "start": 3.38,
+  "end": 3.73
+ },
+ {
+  "word": "on",
+  "start": 3.73,
+  "end": 3.92
+ },
+ {
+  "word": "Friday",
+  "start": 3.92,
+  "end": 4.33
+ },
+ {
+  "word": "that",
+  "start": 4.33,
+  "end": 4.5
+ },
+ {
+  "word": "one",
+  "start": 4.5,
+  "end": 4.83
+ },
+ {
+  "word": "number",
+  "start": 4.83,
+  "end": 5.19
+ },
+ {
+  "word": "helped",
+  "start": 5.19,
+  "end": 5.46
+ },
+ {
+  "word": "knock",
+  "start": 5.46,
+  "end": 5.71
+ },
+ {
+  "word": "billions",
+  "start": 5.71,
+  "end": 6.37
+ },
+ {
+  "word": "off",
+  "start": 6.37,
+  "end": 6.51
+ },
+ {
+  "word": "the",
+  "start": 6.51,
+  "end": 6.62
+ },
+ {
+  "word": "entire",
+  "start": 6.62,
+  "end": 7.16
+ },
+ {
+  "word": "AI",
+  "start": 7.16,
+  "end": 7.47
+ },
+ {
+  "word": "trade",
+  "start": 7.47,
+  "end": 7.82
+ },
+ {
+  "word": "The",
+  "start": 8.02,
+  "end": 8.09
+ },
+ {
+  "word": "Wall",
+  "start": 8.09,
+  "end": 8.27
+ },
+ {
+  "word": "Street",
+  "start": 8.27,
+  "end": 8.48
+ },
+ {
+  "word": "Journal",
+  "start": 8.48,
+  "end": 8.77
+ },
+ {
+  "word": "reports",
+  "start": 8.77,
+  "end": 9.19
+ },
+ {
+  "word": "OpenAI",
+  "start": 9.19,
+  "end": 9.74
+ },
+ {
+  "word": "ended",
+  "start": 9.74,
+  "end": 10.02
+ },
+ {
+  "word": "November",
+  "start": 10.02,
+  "end": 10.54
+ },
+ {
+  "word": "at",
+  "start": 10.54,
+  "end": 10.66
+ },
+ {
+  "word": "about",
+  "start": 10.66,
+  "end": 10.92
+ },
+ {
+  "word": "fifty",
+  "start": 10.92,
+  "end": 11.39
+ },
+ {
+  "word": "billion",
+  "start": 11.39,
+  "end": 11.85
+ },
+ {
+  "word": "dollars",
+  "start": 11.85,
+  "end": 12.27
+ },
+ {
+  "word": "in",
+  "start": 12.27,
+  "end": 12.36
+ },
+ {
+  "word": "annualized",
+  "start": 12.36,
+  "end": 12.96
+ },
+ {
+  "word": "revenue",
+  "start": 12.96,
+  "end": 13.36
+ },
+ {
+  "word": "roughly",
+  "start": 13.5,
+  "end": 13.75
+ },
+ {
+  "word": "flat",
+  "start": 13.75,
+  "end": 14.19
+ },
+ {
+  "word": "for",
+  "start": 14.19,
+  "end": 14.32
+ },
+ {
+  "word": "two",
+  "start": 14.32,
+  "end": 14.57
+ },
+ {
+  "word": "months",
+  "start": 14.57,
+  "end": 14.95
+ },
+ {
+  "word": "and",
+  "start": 14.95,
+  "end": 15.22
+ },
+ {
+  "word": "nearly",
+  "start": 15.22,
+  "end": 15.51
+ },
+ {
+  "word": "twenty",
+  "start": 15.51,
+  "end": 15.98
+ },
+ {
+  "word": "percent",
+  "start": 15.98,
+  "end": 16.56
+ },
+ {
+  "word": "under",
+  "start": 16.56,
+  "end": 16.8
+ },
+ {
+  "word": "its",
+  "start": 16.8,
+  "end": 16.95
+ },
+ {
+  "word": "internal",
+  "start": 16.95,
+  "end": 17.51
+ },
+ {
+  "word": "fourth-quarter",
+  "start": 17.51,
+  "end": 18.13
+ },
+ {
+  "word": "outlook",
+  "start": 18.13,
+  "end": 18.69
+ },
+ {
+  "word": "after",
+  "start": 18.69,
+  "end": 18.99
+ },
+ {
+  "word": "a",
+  "start": 18.99,
+  "end": 19.16
+ },
+ {
+  "word": "lackluster",
+  "start": 19.16,
+  "end": 19.81
+ },
+ {
+  "word": "debut",
+  "start": 19.81,
+  "end": 20.23
+ },
+ {
+  "word": "for",
+  "start": 20.23,
+  "end": 20.4
+ },
+ {
+  "word": "GPT",
+  "start": 20.4,
+  "end": 20.95
+ },
+ {
+  "word": "six",
+  "start": 20.95,
+  "end": 21.22
+ },
+ {
+  "word": "point",
+  "start": 21.22,
+  "end": 21.5
+ },
+ {
+  "word": "two",
+  "start": 21.5,
+  "end": 21.84
+ },
+ {
+  "word": "its",
+  "start": 21.84,
+  "end": 21.99
+ },
+ {
+  "word": "newest",
+  "start": 21.99,
+  "end": 22.27
+ },
+ {
+  "word": "model",
+  "start": 22.27,
+  "end": 22.66
+ },
+ {
+  "word": "Here",
+  "start": 22.83,
+  "end": 23.19
+ },
+ {
+  "word": "is",
+  "start": 23.19,
+  "end": 23.3
+ },
+ {
+  "word": "why",
+  "start": 23.3,
+  "end": 23.48
+ },
+ {
+  "word": "investors",
+  "start": 23.48,
+  "end": 23.89
+ },
+ {
+  "word": "panicked",
+  "start": 23.89,
+  "end": 24.33
+ },
+ {
+  "word": "OpenAI",
+  "start": 24.5,
+  "end": 25.03
+ },
+ {
+  "word": "has",
+  "start": 25.03,
+  "end": 25.39
+ },
+ {
+  "word": "signed",
+  "start": 25.39,
+  "end": 25.66
+ },
+ {
+  "word": "about",
+  "start": 25.66,
+  "end": 25.87
+ },
+ {
+  "word": "seven",
+  "start": 25.87,
+  "end": 26.3
+ },
+ {
+  "word": "hundred",
+  "start": 26.3,
+  "end": 26.61
+ },
+ {
+  "word": "fifty",
+  "start": 26.61,
+  "end": 26.93
+ },
+ {
+  "word": "billion",
+  "start": 26.93,
+  "end": 27.51
+ },
+ {
+  "word": "dollars",
+  "start": 27.51,
+  "end": 27.96
+ },
+ {
+  "word": "in",
+  "start": 27.96,
+  "end": 28.06
+ },
+ {
+  "word": "computing",
+  "start": 28.06,
+  "end": 28.53
+ },
+ {
+  "word": "commitments",
+  "start": 28.53,
+  "end": 28.99
+ },
+ {
+  "word": "by",
+  "start": 28.99,
+  "end": 29.13
+ },
+ {
+  "word": "the",
+  "start": 29.13,
+  "end": 29.25
+ },
+ {
+  "word": "end",
+  "start": 29.25,
+  "end": 29.37
+ },
+ {
+  "word": "of",
+  "start": 29.37,
+  "end": 29.43
+ },
+ {
+  "word": "the",
+  "start": 29.43,
+  "end": 29.49
+ },
+ {
+  "word": "decade",
+  "start": 29.49,
+  "end": 30.05
+ },
+ {
+  "word": "fifteen",
+  "start": 30.05,
+  "end": 30.74
+ },
+ {
+  "word": "times",
+  "start": 30.74,
+  "end": 31.25
+ },
+ {
+  "word": "that",
+  "start": 31.25,
+  "end": 31.41
+ },
+ {
+  "word": "revenue",
+  "start": 31.41,
+  "end": 31.77
+ },
+ {
+  "word": "pace",
+  "start": 31.77,
+  "end": 32.14
+ },
+ {
+  "word": "If",
+  "start": 32.31,
+  "end": 32.43
+ },
+ {
+  "word": "growth",
+  "start": 32.43,
+  "end": 32.69
+ },
+ {
+  "word": "stalls",
+  "start": 32.69,
+  "end": 33.47
+ },
+ {
+  "word": "who",
+  "start": 33.47,
+  "end": 33.69
+ },
+ {
+  "word": "pays",
+  "start": 33.69,
+  "end": 34.13
+ },
+ {
+  "word": "for",
+  "start": 34.13,
+  "end": 34.27
+ },
+ {
+  "word": "all",
+  "start": 34.27,
+  "end": 34.36
+ },
+ {
+  "word": "those",
+  "start": 34.36,
+  "end": 34.54
+ },
+ {
+  "word": "chips",
+  "start": 34.54,
+  "end": 34.98
+ },
+ {
+  "word": "servers",
+  "start": 34.98,
+  "end": 35.63
+ },
+ {
+  "word": "and",
+  "start": 35.63,
+  "end": 35.72
+ },
+ {
+  "word": "data",
+  "start": 35.72,
+  "end": 35.99
+ },
+ {
+  "word": "centers",
+  "start": 35.99,
+  "end": 36.48
+ },
+ {
+  "word": "On",
+  "start": 36.67,
+  "end": 36.8
+ },
+ {
+  "word": "Friday",
+  "start": 36.8,
+  "end": 37.2
+ },
+ {
+  "word": "the",
+  "start": 37.2,
+  "end": 37.41
+ },
+ {
+  "word": "Nasdaq",
+  "start": 37.41,
+  "end": 37.96
+ },
+ {
+  "word": "fell",
+  "start": 37.96,
+  "end": 38.21
+ },
+ {
+  "word": "two",
+  "start": 38.21,
+  "end": 38.5
+ },
+ {
+  "word": "point",
+  "start": 38.5,
+  "end": 38.78
+ },
+ {
+  "word": "three",
+  "start": 38.78,
+  "end": 39.02
+ },
+ {
+  "word": "seven",
+  "start": 39.02,
+  "end": 39.35
+ },
+ {
+  "word": "percent",
+  "start": 39.35,
+  "end": 39.84
+ },
+ {
+  "word": "chip",
+  "start": 39.84,
+  "end": 40.07
+ },
+ {
+  "word": "stocks",
+  "start": 40.07,
+  "end": 40.42
+ },
+ {
+  "word": "dropped",
+  "start": 40.42,
+  "end": 40.68
+ },
+ {
+  "word": "six",
+  "start": 40.68,
+  "end": 41.08
+ },
+ {
+  "word": "point",
+  "start": 41.08,
+  "end": 41.36
+ },
+ {
+  "word": "four",
+  "start": 41.36,
+  "end": 41.66
+ },
+ {
+  "word": "percent",
+  "start": 41.66,
+  "end": 42.22
+ },
+ {
+  "word": "Nvidia",
+  "start": 42.22,
+  "end": 42.65
+ },
+ {
+  "word": "slid",
+  "start": 42.65,
+  "end": 42.91
+ },
+ {
+  "word": "seven",
+  "start": 42.91,
+  "end": 43.37
+ },
+ {
+  "word": "point",
+  "start": 43.37,
+  "end": 43.69
+ },
+ {
+  "word": "eight",
+  "start": 43.69,
+  "end": 43.9
+ },
+ {
+  "word": "percent",
+  "start": 43.9,
+  "end": 44.36
+ },
+ {
+  "word": "and",
+  "start": 44.36,
+  "end": 44.6
+ },
+ {
+  "word": "Oracle",
+  "start": 44.6,
+  "end": 45.03
+ },
+ {
+  "word": "sank",
+  "start": 45.03,
+  "end": 45.3
+ },
+ {
+  "word": "nine",
+  "start": 45.3,
+  "end": 45.8
+ },
+ {
+  "word": "point",
+  "start": 45.8,
+  "end": 46.07
+ },
+ {
+  "word": "five",
+  "start": 46.07,
+  "end": 46.45
+ },
+ {
+  "word": "percent",
+  "start": 46.45,
+  "end": 47.02
+ },
+ {
+  "word": "Yet",
+  "start": 47.02,
+  "end": 47.33
+ },
+ {
+  "word": "Anthropic",
+  "start": 47.33,
+  "end": 48.1
+ },
+ {
+  "word": "rose",
+  "start": 48.1,
+  "end": 48.49
+ },
+ {
+  "word": "four",
+  "start": 48.49,
+  "end": 48.79
+ },
+ {
+  "word": "point",
+  "start": 48.79,
+  "end": 49.07
+ },
+ {
+  "word": "one",
+  "start": 49.07,
+  "end": 49.39
+ },
+ {
+  "word": "percent",
+  "start": 49.39,
+  "end": 49.94
+ },
+ {
+  "word": "So",
+  "start": 49.94,
+  "end": 50.34
+ },
+ {
+  "word": "is",
+  "start": 50.34,
+  "end": 50.47
+ },
+ {
+  "word": "this",
+  "start": 50.47,
+  "end": 50.62
+ },
+ {
+  "word": "an",
+  "start": 50.62,
+  "end": 50.72
+ },
+ {
+  "word": "AI",
+  "start": 50.72,
+  "end": 51.11
+ },
+ {
+  "word": "bubble",
+  "start": 51.11,
+  "end": 51.49
+ },
+ {
+  "word": "cracking",
+  "start": 51.49,
+  "end": 52.02
+ },
+ {
+  "word": "or",
+  "start": 52.02,
+  "end": 52.22
+ },
+ {
+  "word": "just",
+  "start": 52.22,
+  "end": 52.51
+ },
+ {
+  "word": "one",
+  "start": 52.51,
+  "end": 52.92
+ },
+ {
+  "word": "giant",
+  "start": 52.92,
+  "end": 53.42
+ },
+ {
+  "word": "falling",
+  "start": 53.42,
+  "end": 53.75
+ },
+ {
+  "word": "behind",
+  "start": 53.75,
+  "end": 54.05
+ },
+ {
+  "word": "its",
+  "start": 54.05,
+  "end": 54.21
+ },
+ {
+  "word": "fast-rising",
+  "start": 54.21,
+  "end": 54.93
+ },
+ {
+  "word": "rival",
+  "start": 54.93,
+  "end": 55.37
+ },
+ {
+  "word": "Not",
+  "start": 55.54,
+  "end": 55.92
+ },
+ {
+  "word": "financial",
+  "start": 55.92,
+  "end": 56.41
+ },
+ {
+  "word": "advice",
+  "start": 56.41,
+  "end": 56.95
+ }
+]
