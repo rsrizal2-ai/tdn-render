@@ -51,6 +51,13 @@ words.json sentence starts.
 **SFX:** 12 sparse events; mix normalised −15 LUFS (−15.7 measured, −1.6 dBTP).
 **Release slot:** FB 02:00 (batch 6 Dec 2026, FB Page The Daily Toon News only).
 
+**Render:** run 47597338586 — SUCCESS (~65 min). MP4 verified locally:
+1080x1920, 30 fps, 47.27 s, 15.7 MB, −15.74 LUFS integrated, −4.62 dBTP.
+MP4 frame grabs (0.5s hook / 23.5s mid / 46.5s closing) all PASS.
+Minor cosmetic note: in S4 the gold columns sit directly behind the two
+persons and read as pillars rising from behind their heads (accepted, no
+re-render). Worktree deleted after verification.
+
 **Stills QA:** run 47596066906 (round 1) — all 15 frames read; S8 Tuesday sign
 not visible in chosen frames (1300 just before pop, 1400 after hide).
 Run 47596540191 (round 2, +frame 1350) — defect: Tuesday sign text too
