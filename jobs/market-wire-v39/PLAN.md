@@ -44,4 +44,13 @@ Cuts: [0, 10.14, 31.12, 42.03, 50.10, 55.14] — 1657 frames @30fps.
 Composition: MarketWireV39, 720x1280, render scale 1.5, gl swangle, concurrency 3.
 Title: "Three Tankers Hit in 24 Hours"
 Kit: ~/workspace/market-wire/thirty-ninth-reel/
+Stills QA round 1 — run 47587446642 (frames 15/320/620/950/1130/1280/1400/
+1560/1630): hook clean; S2 first-hit board clean; S3 sign "NOT ONE / BAD
+DAY" small but legible (same geometry as MW34's accepted fix, two lines
+size 92); S3 Hormuz board clean; S4 boards clean; S5 question board
+clean; NFA board big, bull far left, not covered. One defect: frame 620
+caught the DESH VIRAAT board mid-pop (pops at 20.6s, frame 620 = 20.67s).
+Fix: stills frame 620 -> 660 (job.json).
+Stills QA round 2 — run 47587902789: frame 660 "DESH VIRAAT / 18 MILES
+OUT" big and clean at full size — PASS. All other frames unchanged.
 Production only — the 21:00 session releases. NFA final-frame check mandatory.
