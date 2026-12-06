@@ -106,8 +106,8 @@ const S1 = ({ t, f }: Ctx) => {
     <Floor kind="tile" a="#16233a" b="#121c30" unit={2.6} w={56} d={46} />
     <Bench />
     <WitnessTable />
-    <Person p={[-4.6, 0, -6.2]} h={3.7} look={senator} f={f} pose={{ mood: "deadpan", arms: "hold", lookX: 0.5 }} />
-    <Person p={[4.6, 0, -6.2]} h={3.7} look={reporter} f={f} pose={{ mood: "deadpan", arms: "hold", lookX: -0.5 }} />
+    <Person p={[-5.4, 0, -2.8]} h={3.7} look={senator} f={f} pose={{ mood: "deadpan", arms: "hold", lookX: 0.5 }} />
+    <Person p={[4.6, 0, -2.8]} h={3.7} look={reporter} f={f} pose={{ mood: "deadpan", arms: "hold", lookX: -0.5 }} />
     <Person p={[0, 0, -3.4]} h={3.7} look={huang} f={f} pose={{ mood: "worry", arms: "down", nerv: 0.4, sweat: 0.7, lookX: 0 }} />
     {bK > 0.02 ? <group position={[0, 12.7, -10.2]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.6} bg="#101828" frame="#c9a227" lines={[{ t: "260 TIMES", s: 104, c: "#ffd36a" }, { t: "I DON'T RECALL", s: 76, c: "#f5f7fa" }]} /></group> : null}
   </>);
@@ -128,8 +128,8 @@ const S2 = ({ t, f }: Ctx) => {
     <Bench />
     <WitnessTable />
     <Person p={[0, 0, -3.4]} h={3.7} look={huang} f={f} pose={{ mood: "worry", arms: "down", nerv: 0.5, sweat: 0.8, lookX: 0 }} />
-    <Person p={[-5.4, 0, -6.2]} h={3.7} look={senator} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5 }} />
-    <Person p={[5.4, 0, -6.2]} h={3.7} look={reporter} f={f} pose={{ mood: "deadpan", arms: "hold", lookX: -0.5 }} />
+    <Person p={[-5.4, 0, -2.8]} h={3.7} look={senator} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5 }} />
+    <Person p={[5.4, 0, -2.8]} h={3.7} look={reporter} f={f} pose={{ mood: "deadpan", arms: "hold", lookX: -0.5 }} />
     {bK > 0.02 && t < 9.5 ? <group position={[0, 12.8, -10.2]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#101828" frame="#e5233a" lines={[{ t: "138 × I DO NOT RECALL", s: 62, c: "#ff9a8a" }, { t: "THE COUNT", s: 72, c: "#f5f7fa" }]} /></group> : null}
     {b2K > 0.02 ? <group position={[0, 12.8, -10.2]} scale={[b2K, b2K, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#101828" frame="#e5233a" lines={[{ t: "122 × I DON'T KNOW", s: 62, c: "#ff9a8a" }, { t: "THE COUNT", s: 72, c: "#f5f7fa" }]} /></group> : null}
   </>);
@@ -151,7 +151,7 @@ const S3 = ({ t, f }: Ctx) => {
     <PaperStack p={[-3.4, 2.3, -4.2]} />
     <PaperStack p={[3.4, 2.3, -4.2]} />
     <Person p={[0, 0, -3.4]} h={3.7} look={huang} f={f} pose={{ mood: "gulp", arms: "hold", nerv: 0.4, sweat: 0.6, lookX: 0 }} />
-    <Person p={[-5.4, 0, -6.2]} h={3.7} look={reporter} f={f} pose={{ mood: "smile", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5 }} />
+    <Person p={[-5.4, 0, -2.8]} h={3.7} look={reporter} f={f} pose={{ mood: "smile", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5 }} />
     {bK > 0.02 ? <group position={[0, 12.8, -10.2]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#101828" frame="#c9a227" lines={[{ t: "253 PAGES", s: 96, c: "#ffd36a" }, { t: "RELEASED FRIDAY", s: 72, c: "#f5f7fa" }]} /></group> : null}
   </>);
 };
@@ -172,8 +172,8 @@ const S4 = ({ t, f }: Ctx) => {
     <WitnessTable />
     <Glow p={[0, 8.6, -9.6]} r={3.0} color="#ffd36a" o={0.3} />
     <Person p={[0, 0, -3.4]} h={3.7} look={huang} f={f} pose={{ mood: "shock", arms: "down", nerv: 0.55, sweat: 0.9, lookX: 0 }} />
-    <Person p={[-5.4, 0, -6.2]} h={3.7} look={senator} f={f} pose={{ mood: "angry", arms: "point", armK: 0.9, armR: [0.9, 0.5], lookX: 0.5 }} />
-    <Person p={[5.4, 0, -6.2]} h={3.7} look={reporter} f={f} pose={{ mood: "deadpan", arms: "hold", lookX: -0.5 }} />
+    <Person p={[-5.4, 0, -2.8]} h={3.7} look={senator} f={f} pose={{ mood: "angry", arms: "point", armK: 0.9, armR: [0.9, 0.5], lookX: 0.5 }} />
+    <Person p={[5.4, 0, -2.8]} h={3.7} look={reporter} f={f} pose={{ mood: "deadpan", arms: "hold", lookX: -0.5 }} />
     {bK > 0.02 && t < 22.1 ? <group position={[0, 12.8, -10.2]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#101828" frame="#38b6d9" lines={[{ t: "ALICE HUANG", s: 88, c: "#8ae8ff" }, { t: "THE AFFAIR", s: 72, c: "#f5f7fa" }]} /></group> : null}
     {b2K > 0.02 ? <group position={[0, 12.8, -10.2]} scale={[b2K, b2K, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#101828" frame="#e5233a" lines={[{ t: "CHIPS TO CHINA?", s: 88, c: "#ff9a8a" }, { t: "THE SMUGGLING", s: 72, c: "#f5f7fa" }]} /></group> : null}
   </>);
@@ -193,8 +193,8 @@ const S5 = ({ t, f }: Ctx) => {
     <Bench />
     <WitnessTable />
     <Person p={[0, 0, -3.4]} h={3.9} look={huang} f={f} pose={{ mood: "gulp", arms: "hold", nerv: 0.45, sweat: 0.7, lookX: 0 }} />
-    <Person p={[-5.6, 0, -6.2]} h={3.7} look={senator} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5 }} />
-    <Person p={[5.6, 0, -6.2]} h={3.7} look={reporter} f={f} pose={{ mood: "deadpan", arms: "hold", lookX: -0.5 }} />
+    <Person p={[-5.6, 0, -2.8]} h={3.7} look={senator} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5 }} />
+    <Person p={[5.6, 0, -2.8]} h={3.7} look={reporter} f={f} pose={{ mood: "deadpan", arms: "hold", lookX: -0.5 }} />
     {bK > 0.02 ? <group position={[0, 12.8, -10.2]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#101828" frame="#c9a227" lines={[{ t: "CHIPS WERE SMUGGLED", s: 62, c: "#ffd36a" }, { t: "HE ADMITTED IT", s: 80, c: "#f5f7fa" }]} /></group> : null}
   </>);
 };
@@ -212,7 +212,7 @@ const S6 = ({ t, f }: Ctx) => {
     <Floor kind="tile" a="#1c1430" b="#150e24" unit={2.6} w={58} d={48} />
     <Bench />
     <WitnessTable />
-    <Person p={[-3.4, 0, -6.2]} h={3.9} look={ricketts} f={f} pose={{ mood: "angry", arms: "point", armK: 0.95, armR: [0.95, 0.5], lookX: 0.5 }} />
+    <Person p={[-3.4, 0, -2.6]} h={3.9} look={ricketts} f={f} pose={{ mood: "angry", arms: "point", armK: 0.95, armR: [0.95, 0.5], lookX: 0.5 }} />
     <Person p={[2.6, 0, -3.4]} h={3.7} look={huang} f={f} pose={{ mood: "worry", arms: "down", nerv: 0.6, sweat: 0.9, lookX: -0.5 }} />
     {bK > 0.02 ? <group position={[0, 12.9, -10.2]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#101828" frame="#e5233a" lines={[{ t: "I DON'T BELIEVE", s: 72, c: "#ff9a8a" }, { t: "A SINGLE WORD", s: 80, c: "#f5f7fa" }]} /></group> : null}
   </>);
@@ -231,7 +231,7 @@ const S7 = ({ t, f }: Ctx) => {
     <Floor kind="tile" a="#16233a" b="#121c30" unit={2.6} w={60} d={52} />
     <Bench />
     <WitnessTable />
-    <Person p={[-3.4, 0, -6.2]} h={3.9} look={warren} f={f} pose={{ mood: "angry", arms: "point", armK: 0.9, armR: [0.9, 0.5], lookX: 0.5 }} />
+    <Person p={[-3.4, 0, -2.6]} h={3.9} look={warren} f={f} pose={{ mood: "angry", arms: "point", armK: 0.9, armR: [0.9, 0.5], lookX: 0.5 }} />
     <Person p={[2.6, 0, -3.4]} h={3.7} look={huang} f={f} pose={{ mood: "worry", arms: "down", nerv: 0.5, sweat: 0.8, lookX: -0.5 }} />
     {bK > 0.02 ? <group position={[0, 12.9, -10.2]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.6} bg="#101828" frame="#c9a227" lines={[{ t: "LIED TO CONGRESS", s: 72, c: "#ffd36a" }, { t: "DOJ REFERRAL", s: 84, c: "#f5f7fa" }]} /></group> : null}
   </>);
@@ -260,7 +260,7 @@ const S8 = ({ t, f }: Ctx) => {
     <Person p={[5.2, 0, -5.2]} h={3.85} look={reporter} f={f} pose={{ mood: "smile", arms: "down", lookX: -0.5 }} />
     <Plant p={[-9.2, 0, -3.6]} />
     <Plant p={[9.2, 0, -3.6]} />
-    {sK > 0.02 && t < 46.1 ? <group position={[0, 9.6, -9.6]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[13.2, 0.95]} text="260 ANSWERS · ZERO CREDIBILITY" bg="#101828" fg="#ffd36a" size={100} frame="#c9a227" /></group> : null}
+    {sK > 0.02 && t < 46.1 ? <group position={[0, 9.6, -9.6]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[13.2, 0.95]} text="260 ANSWERS · ZERO CREDIBILITY" bg="#101828" fg="#ffd36a" size={130} frame="#c9a227" /></group> : null}
     {brandK > 0.02 ? <group position={[0, 8.2, -6.5]} scale={[brandK, brandK, 1]}><Sign p={[0, 0, 0]} s={[8.6, 0.95]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={100} frame="#7a4a8c" /></group> : null}
   </>);
 };
