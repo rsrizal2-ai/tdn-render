@@ -1,0 +1,702 @@
+[
+ {
+  "word": "Two",
+  "start": 0.0,
+  "end": 0.28
+ },
+ {
+  "word": "hundred",
+  "start": 0.28,
+  "end": 0.51
+ },
+ {
+  "word": "sixty",
+  "start": 0.51,
+  "end": 0.85
+ },
+ {
+  "word": "times",
+  "start": 0.85,
+  "end": 1.39
+ },
+ {
+  "word": "Nvidia",
+  "start": 1.39,
+  "end": 1.76
+ },
+ {
+  "word": "boss",
+  "start": 1.76,
+  "end": 2.07
+ },
+ {
+  "word": "Jensen",
+  "start": 2.07,
+  "end": 2.51
+ },
+ {
+  "word": "Huang",
+  "start": 2.51,
+  "end": 2.88
+ },
+ {
+  "word": "said",
+  "start": 2.88,
+  "end": 3.34
+ },
+ {
+  "word": "I",
+  "start": 3.34,
+  "end": 3.46
+ },
+ {
+  "word": "do",
+  "start": 3.46,
+  "end": 3.68
+ },
+ {
+  "word": "not",
+  "start": 3.68,
+  "end": 3.88
+ },
+ {
+  "word": "recall",
+  "start": 3.88,
+  "end": 4.47
+ },
+ {
+  "word": "or",
+  "start": 4.47,
+  "end": 4.81
+ },
+ {
+  "word": "I",
+  "start": 4.93,
+  "end": 5.03
+ },
+ {
+  "word": "do",
+  "start": 5.03,
+  "end": 5.17
+ },
+ {
+  "word": "not",
+  "start": 5.17,
+  "end": 5.35
+ },
+ {
+  "word": "know",
+  "start": 5.35,
+  "end": 5.87
+ },
+ {
+  "word": "to",
+  "start": 5.87,
+  "end": 5.97
+ },
+ {
+  "word": "Congress",
+  "start": 5.97,
+  "end": 6.46
+ },
+ {
+  "word": "One",
+  "start": 6.62,
+  "end": 6.79
+ },
+ {
+  "word": "hundred",
+  "start": 6.79,
+  "end": 7.04
+ },
+ {
+  "word": "thirty-eight",
+  "start": 7.04,
+  "end": 7.64
+ },
+ {
+  "word": "times",
+  "start": 7.64,
+  "end": 8.24
+ },
+ {
+  "word": "I",
+  "start": 8.24,
+  "end": 8.34
+ },
+ {
+  "word": "do",
+  "start": 8.34,
+  "end": 8.53
+ },
+ {
+  "word": "not",
+  "start": 8.53,
+  "end": 8.7
+ },
+ {
+  "word": "recall",
+  "start": 8.7,
+  "end": 9.13
+ },
+ {
+  "word": "One",
+  "start": 9.29,
+  "end": 9.41
+ },
+ {
+  "word": "hundred",
+  "start": 9.41,
+  "end": 9.65
+ },
+ {
+  "word": "twenty-two",
+  "start": 9.65,
+  "end": 10.17
+ },
+ {
+  "word": "times",
+  "start": 10.17,
+  "end": 10.64
+ },
+ {
+  "word": "I",
+  "start": 10.64,
+  "end": 10.83
+ },
+ {
+  "word": "do",
+  "start": 10.83,
+  "end": 11.07
+ },
+ {
+  "word": "not",
+  "start": 11.07,
+  "end": 11.3
+ },
+ {
+  "word": "know",
+  "start": 11.3,
+  "end": 11.63
+ },
+ {
+  "word": "The",
+  "start": 11.75,
+  "end": 11.82
+ },
+ {
+  "word": "counts",
+  "start": 11.82,
+  "end": 12.13
+ },
+ {
+  "word": "are",
+  "start": 12.13,
+  "end": 12.22
+ },
+ {
+  "word": "from",
+  "start": 12.22,
+  "end": 12.43
+ },
+ {
+  "word": "a",
+  "start": 12.43,
+  "end": 12.56
+ },
+ {
+  "word": "closed-door",
+  "start": 12.56,
+  "end": 13.22
+ },
+ {
+  "word": "interview",
+  "start": 13.22,
+  "end": 13.62
+ },
+ {
+  "word": "on",
+  "start": 13.62,
+  "end": 13.74
+ },
+ {
+  "word": "Tuesday",
+  "start": 13.74,
+  "end": 14.29
+ },
+ {
+  "word": "The",
+  "start": 14.29,
+  "end": 14.58
+ },
+ {
+  "word": "two",
+  "start": 14.58,
+  "end": 14.84
+ },
+ {
+  "word": "hundred",
+  "start": 14.84,
+  "end": 15.09
+ },
+ {
+  "word": "fifty-three",
+  "start": 15.09,
+  "end": 15.73
+ },
+ {
+  "word": "page",
+  "start": 15.73,
+  "end": 16.01
+ },
+ {
+  "word": "transcript",
+  "start": 16.01,
+  "end": 16.56
+ },
+ {
+  "word": "was",
+  "start": 16.56,
+  "end": 16.77
+ },
+ {
+  "word": "released",
+  "start": 16.77,
+  "end": 17.11
+ },
+ {
+  "word": "Friday",
+  "start": 17.11,
+  "end": 17.55
+ },
+ {
+  "word": "Lawmakers",
+  "start": 17.74,
+  "end": 18.2
+ },
+ {
+  "word": "asked",
+  "start": 18.2,
+  "end": 18.41
+ },
+ {
+  "word": "about",
+  "start": 18.41,
+  "end": 18.76
+ },
+ {
+  "word": "an",
+  "start": 18.76,
+  "end": 18.87
+ },
+ {
+  "word": "affair",
+  "start": 18.87,
+  "end": 19.31
+ },
+ {
+  "word": "with",
+  "start": 19.31,
+  "end": 19.49
+ },
+ {
+  "word": "Alice",
+  "start": 19.49,
+  "end": 19.86
+ },
+ {
+  "word": "Huang",
+  "start": 19.86,
+  "end": 20.31
+ },
+ {
+  "word": "a",
+  "start": 20.31,
+  "end": 20.59
+ },
+ {
+  "word": "former",
+  "start": 20.71,
+  "end": 20.99
+ },
+ {
+  "word": "Singapore",
+  "start": 20.99,
+  "end": 21.5
+ },
+ {
+  "word": "cloud",
+  "start": 21.5,
+  "end": 21.84
+ },
+ {
+  "word": "executive",
+  "start": 21.84,
+  "end": 22.34
+ },
+ {
+  "word": "and",
+  "start": 22.34,
+  "end": 22.77
+ },
+ {
+  "word": "whether",
+  "start": 22.77,
+  "end": 23.09
+ },
+ {
+  "word": "Nvidia",
+  "start": 23.09,
+  "end": 23.51
+ },
+ {
+  "word": "chips",
+  "start": 23.51,
+  "end": 23.86
+ },
+ {
+  "word": "reached",
+  "start": 23.86,
+  "end": 24.2
+ },
+ {
+  "word": "China",
+  "start": 24.2,
+  "end": 24.6
+ },
+ {
+  "word": "through",
+  "start": 24.6,
+  "end": 24.8
+ },
+ {
+  "word": "smuggling",
+  "start": 24.8,
+  "end": 25.47
+ },
+ {
+  "word": "On",
+  "start": 25.47,
+  "end": 25.64
+ },
+ {
+  "word": "Thursday",
+  "start": 25.64,
+  "end": 26.31
+ },
+ {
+  "word": "in",
+  "start": 26.31,
+  "end": 26.42
+ },
+ {
+  "word": "a",
+  "start": 26.42,
+  "end": 26.52
+ },
+ {
+  "word": "three-hour",
+  "start": 26.52,
+  "end": 27.18
+ },
+ {
+  "word": "Senate",
+  "start": 27.18,
+  "end": 27.5
+ },
+ {
+  "word": "hearing",
+  "start": 27.5,
+  "end": 27.82
+ },
+ {
+  "word": "Huang",
+  "start": 27.93,
+  "end": 28.18
+ },
+ {
+  "word": "finally",
+  "start": 28.18,
+  "end": 28.76
+ },
+ {
+  "word": "admitted",
+  "start": 28.76,
+  "end": 29.09
+ },
+ {
+  "word": "it",
+  "start": 29.09,
+  "end": 29.18
+ },
+ {
+  "word": "regretfully",
+  "start": 29.37,
+  "end": 30.09
+ },
+ {
+  "word": "I",
+  "start": 30.09,
+  "end": 30.24
+ },
+ {
+  "word": "do",
+  "start": 30.24,
+  "end": 30.61
+ },
+ {
+  "word": "believe",
+  "start": 30.61,
+  "end": 30.98
+ },
+ {
+  "word": "computers",
+  "start": 30.98,
+  "end": 31.56
+ },
+ {
+  "word": "are",
+  "start": 31.56,
+  "end": 31.86
+ },
+ {
+  "word": "being",
+  "start": 31.86,
+  "end": 32.12
+ },
+ {
+  "word": "smuggled",
+  "start": 32.12,
+  "end": 32.55
+ },
+ {
+  "word": "with",
+  "start": 32.55,
+  "end": 32.7
+ },
+ {
+  "word": "our",
+  "start": 32.7,
+  "end": 32.8
+ },
+ {
+  "word": "chips",
+  "start": 32.8,
+  "end": 33.13
+ },
+ {
+  "word": "in",
+  "start": 33.13,
+  "end": 33.24
+ },
+ {
+  "word": "it",
+  "start": 33.24,
+  "end": 33.48
+ },
+ {
+  "word": "Senator",
+  "start": 33.48,
+  "end": 33.82
+ },
+ {
+  "word": "Pete",
+  "start": 33.82,
+  "end": 34.13
+ },
+ {
+  "word": "Ricketts",
+  "start": 34.13,
+  "end": 34.56
+ },
+ {
+  "word": "told",
+  "start": 34.56,
+  "end": 34.77
+ },
+ {
+  "word": "him",
+  "start": 34.77,
+  "end": 34.93
+ },
+ {
+  "word": "I",
+  "start": 35.07,
+  "end": 35.18
+ },
+ {
+  "word": "don't",
+  "start": 35.18,
+  "end": 35.4
+ },
+ {
+  "word": "believe",
+  "start": 35.4,
+  "end": 35.74
+ },
+ {
+  "word": "a",
+  "start": 35.74,
+  "end": 35.8
+ },
+ {
+  "word": "single",
+  "start": 35.8,
+  "end": 36.45
+ },
+ {
+  "word": "word",
+  "start": 36.45,
+  "end": 36.81
+ },
+ {
+  "word": "that",
+  "start": 36.81,
+  "end": 36.94
+ },
+ {
+  "word": "you",
+  "start": 36.94,
+  "end": 37.06
+ },
+ {
+  "word": "say",
+  "start": 37.06,
+  "end": 37.4
+ },
+ {
+  "word": "Senator",
+  "start": 37.57,
+  "end": 37.93
+ },
+ {
+  "word": "Elizabeth",
+  "start": 37.93,
+  "end": 38.34
+ },
+ {
+  "word": "Warren",
+  "start": 38.34,
+  "end": 38.79
+ },
+ {
+  "word": "says",
+  "start": 38.79,
+  "end": 39.05
+ },
+ {
+  "word": "he",
+  "start": 39.05,
+  "end": 39.21
+ },
+ {
+  "word": "lied",
+  "start": 39.21,
+  "end": 39.64
+ },
+ {
+  "word": "to",
+  "start": 39.64,
+  "end": 39.72
+ },
+ {
+  "word": "Congress",
+  "start": 39.72,
+  "end": 40.23
+ },
+ {
+  "word": "and",
+  "start": 40.23,
+  "end": 40.54
+ },
+ {
+  "word": "wants",
+  "start": 40.54,
+  "end": 40.8
+ },
+ {
+  "word": "a",
+  "start": 40.8,
+  "end": 40.85
+ },
+ {
+  "word": "criminal",
+  "start": 40.85,
+  "end": 41.34
+ },
+ {
+  "word": "referral",
+  "start": 41.34,
+  "end": 41.89
+ },
+ {
+  "word": "to",
+  "start": 41.89,
+  "end": 42.0
+ },
+ {
+  "word": "the",
+  "start": 42.0,
+  "end": 42.08
+ },
+ {
+  "word": "Justice",
+  "start": 42.08,
+  "end": 42.48
+ },
+ {
+  "word": "Department",
+  "start": 42.48,
+  "end": 43.08
+ },
+ {
+  "word": "Two",
+  "start": 43.08,
+  "end": 43.36
+ },
+ {
+  "word": "hundred",
+  "start": 43.36,
+  "end": 43.64
+ },
+ {
+  "word": "sixty",
+  "start": 43.64,
+  "end": 44.15
+ },
+ {
+  "word": "answers",
+  "start": 44.15,
+  "end": 44.65
+ },
+ {
+  "word": "Zero",
+  "start": 44.75,
+  "end": 45.31
+ },
+ {
+  "word": "credibility",
+  "start": 45.31,
+  "end": 45.95
+ },
+ {
+  "word": "The",
+  "start": 46.05,
+  "end": 46.12
+ },
+ {
+  "word": "Daily",
+  "start": 46.12,
+  "end": 46.56
+ },
+ {
+  "word": "Toon",
+  "start": 46.56,
+  "end": 46.92
+ },
+ {
+  "word": "News",
+  "start": 46.92,
+  "end": 47.49
+ }
+]
