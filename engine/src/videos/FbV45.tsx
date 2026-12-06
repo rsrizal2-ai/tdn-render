@@ -261,7 +261,7 @@ const S8 = ({ t, f }: Ctx) => {
     <Person p={[5.2, 0, -5.2]} h={3.85} look={reporter} f={f} pose={{ mood: "smile", arms: "down", lookX: -0.5 }} />
     <Plant p={[-9.2, 0, -3.6]} />
     <Plant p={[9.2, 0, -3.6]} />
-    {sK > 0.02 && t < 45.8 ? <group position={[0, 9.6, -9.6]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[13.2, 0.95]} text="NEXT: TUESDAY vs AL GHARAFA" bg="#101828" fg="#8ae8ff" size={56} frame="#38b6d9" /></group> : null}
+    {sK > 0.02 && t < 45.8 ? <group position={[0, 9.6, -9.6]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[13.2, 0.95]} text="NEXT: TUESDAY vs AL GHARAFA" bg="#101828" fg="#8ae8ff" size={130} frame="#38b6d9" /></group> : null}
     {brandK > 0.02 ? <group position={[0, 8.2, -6.5]} scale={[brandK, brandK, 1]}><Sign p={[0, 0, 0]} s={[8.6, 0.95]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={100} frame="#7a4a8c" /></group> : null}
   </>);
 };
