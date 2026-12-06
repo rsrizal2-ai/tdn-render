@@ -51,3 +51,12 @@ Composition: MarketWireV41, 720x1280, render scale 1.5, gl swangle, concurrency 
 Title: "Bitcoin Bounced $6,000 in 48 Hours"
 Kit: ~/workspace/market-wire/forty-first-reel/
 Production only — the 05:00 session releases (Facebook as Sai Fu ONLY).
+
+Stills QA round 1 — run 47677811690 (frames 15/320/640/950/1250/1660):
+SUCCESS. Hook f15 "$6,000" big and clean; f320 "$40,800 / SATURDAY'S
+LOW" clean; f640 "NO EXCHANGE FAILED / NO ONE WAS HACKED" (payoff)
+clean; f950 "DENIED THE SAME EVENING" sign small but legible (same
+pattern as MW40 signs); f1250 "$47,200 / SUNDAY PEAK" clean; f1660
+"NOT FINANCIAL ADVICE" big and centred, NOT covered by the bull
+(bull far left, small) — mandatory check PASS in stills. No clipping,
+no z-fighting, no defects — no fix round needed; proceed to final render.
