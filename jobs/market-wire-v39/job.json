@@ -1,0 +1,29 @@
+{
+ "composition": "MarketWireV39",
+ "durationInFrames": 1657,
+ "fps": 30,
+ "height": 1280,
+ "job": "market-wire-v39",
+ "output": "market-wire-39-three-tankers-hit-in-24-hours.mp4",
+ "render": {
+  "concurrency": 3,
+  "gl": "swangle",
+  "scale": 1.5
+ },
+ "stills": {
+  "frames": [
+   15,
+   320,
+   620,
+   950,
+   1130,
+   1280,
+   1400,
+   1560,
+   1630
+  ],
+  "scale": 0.4
+ },
+ "video": "The Market Wire #39 — Three Tankers Hit in 24 Hours (5 Dec 2026)",
+ "width": 720
+}
