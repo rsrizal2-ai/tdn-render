@@ -49,3 +49,8 @@ S7 GLOBAL EMERGENCY sign → brand sign THE DAILY TOON NEWS high at y=8.2.
 words.json sentence starts.
 **SFX:** 10 sparse events; mix normalised −15 LUFS (−15.7 measured, −1.6 dBTP).
 **Release slot:** FB 06:00 (batch 7 Dec 2026, FB Page The Daily Toon News only).
+
+**Render:** run 47678437778 — SUCCESS (~63 min; created 01:19 WITA,
+done 02:23 WITA). MP4 verified locally: 1080x1920, 30 fps, 47.66 s,
+14.9 MB, −15.72 LUFS integrated, −4.61 dBTP. MP4 frame grabs (0.5s hook
+/ 23.5s mid / 46.5s closing) all PASS. Worktree deleted after verification.
