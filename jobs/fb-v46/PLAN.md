@@ -56,3 +56,13 @@ Huang, chips to China, admission, Ricketts pointing, Warren pointing,
 closing sign and brand sign all readable. No clipping, no out-of-frame
 persons, no z-fighting observed. Minor cosmetic (accepted): the S4 Glow
 reads as a soft wall light.
+
+**Render:** run 47678901395 — SUCCESS (~60 min). MP4 verified locally:
+1080x1920, 30 fps, 47.62 s, 17.1 MB, −15.55 LUFS integrated, −4.48 dBTP.
+MP4 frame grabs (0.5s hook / 23.5s mid / 46.5s closing) all PASS — hook
+board "260 TIMES / I DON'T RECALL" big and clear, mid board "CHIPS TO
+CHINA? / THE SMUGGLING" readable, brand sign high and clear. Minor
+cosmetic note (not re-rendered): at the end of S4's push-in the two flank
+persons sit half out of frame at the left/right edges (they stand in front
+of the witness table, closer to the camera than planned).
+Worktree deleted after verification.
