@@ -69,6 +69,62 @@ const Tile: React.FC<{ p: V3; w?: number; label: string; value: string; pct: str
   }} />
 );
 
+/* ---------- the host: cartoon bull in a suit, from the channel avatar ---------- */
+type BullPose = "point" | "down" | "shrug" | "thumb";
+const Bull: React.FC<{ p: V3; t: number; pose?: BullPose; flip?: boolean; headTilt?: number; s?: number }> = ({ p, t, pose = "point", flip, headTilt = 0, s = 0.82 }) => {
+  const bob = Math.sin(t * 2.1) * 0.045;
+  const armRz: Record<BullPose, [number, number]> = {
+    point: [-1.5, 0.14], down: [0.14, 0.14], shrug: [-2.25, 2.25], thumb: [-0.55, 0.14],
+  };
+  const [rzR, rzL] = armRz[pose];
+  return (
+    <group position={[p[0], p[1] + bob, p[2]]} scale={[s * (flip ? -1 : 1), s, s]}>
+      {/* shoes + trousers */}
+      <Box p={[-0.42, 0.12, 0.08]} s={[0.52, 0.24, 0.98]} color="#14141f" line={2} />
+      <Box p={[0.42, 0.12, 0.08]} s={[0.52, 0.24, 0.98]} color="#14141f" line={2} />
+      <Box p={[-0.42, 0.82, 0]} s={[0.54, 1.25, 0.62]} color="#23232e" line={2} />
+      <Box p={[0.42, 0.82, 0]} s={[0.54, 1.25, 0.62]} color="#23232e" line={2} />
+      {/* suit torso, shirt, gold tie */}
+      <Box p={[0, 2.15, 0]} s={[1.95, 1.75, 1.02]} color="#1d2a44" line={3} />
+      <Box p={[0, 2.18, 0.53]} s={[0.82, 1.5, 0.06]} color="#f5f7fa" line={1} />
+      <Box p={[0, 2.2, 0.6]} s={[0.27, 1.15, 0.05]} color="#c9a227" line={1} />
+      {/* gold SF chest emblem */}
+      <CanvasPlane p={[0.63, 2.52, 0.56]} s={[0.54, 0.54]} px={[128, 128]} draw={(c, W, H) => {
+        c.clearRect(0, 0, W, H); c.fillStyle = "#c9a227"; c.beginPath(); c.arc(W / 2, H / 2, 58, 0, 7); c.fill();
+        c.fillStyle = "#14141f"; c.font = "900 52px Inter, Arial"; c.textAlign = "center"; c.textBaseline = "middle"; c.fillText("SF", W / 2, H / 2 + 3);
+      }} />
+      {/* arms */}
+      <group position={[1.08, 2.78, 0]} rotation={[0, 0, rzR]}>
+        <Box p={[0, -0.58, 0]} s={[0.44, 1.3, 0.52]} color="#1d2a44" line={2} />
+        <Ball p={[0, -1.32, 0]} r={0.22} color="#8a5a32" ink={0.03} />
+        {pose === "thumb" ? <Box p={[0.05, -1.62, 0.05]} s={[0.16, 0.42, 0.16]} color="#8a5a32" line={1} /> : null}
+      </group>
+      <group position={[-1.08, 2.78, 0]} rotation={[0, 0, rzL]}>
+        <Box p={[0, -0.58, 0]} s={[0.44, 1.3, 0.52]} color="#1d2a44" line={2} />
+        <Ball p={[0, -1.32, 0]} r={0.22} color="#8a5a32" ink={0.03} />
+      </group>
+      {/* neck + head */}
+      <Cyl p={[0, 3.12, 0]} rt={0.3} h={0.34} color="#7a4e2a" line={1} />
+      <group position={[0, 3.92, 0]} rotation={[0, 0, headTilt]}>
+        <Ball p={[0, 0, 0]} r={0.92} color="#8a5a32" s={[1.12, 0.98, 0.95]} ink={0.05} />
+        {/* horns + ears */}
+        <Cyl p={[-1.02, 0.44, -0.05]} rt={0.09} rb={0.17} h={0.95} color="#e9e4d8" line={2} rot={[0, 0, 0.85]} />
+        <Cyl p={[1.02, 0.44, -0.05]} rt={0.09} rb={0.17} h={0.95} color="#e9e4d8" line={2} rot={[0, 0, -0.85]} />
+        <Ball p={[-1.08, -0.02, 0]} r={0.3} color="#7a4e2a" s={[1, 0.55, 0.8]} ink={0.03} />
+        <Ball p={[1.08, -0.02, 0]} r={0.3} color="#7a4e2a" s={[1, 0.55, 0.8]} ink={0.03} />
+        {/* snout + nostrils */}
+        <Ball p={[0, -0.34, 0.6]} r={0.5} color="#d9b98c" s={[1.25, 0.72, 0.8]} ink={0.04} />
+        <Ball p={[-0.22, -0.3, 1.0]} r={0.07} color="#3a2415" ink={0.01} />
+        <Ball p={[0.22, -0.3, 1.0]} r={0.07} color="#3a2415" ink={0.01} />
+        {/* sunglasses */}
+        <Box p={[-0.42, 0.14, 0.8]} s={[0.74, 0.42, 0.1]} color="#0b0d1a" line={2} />
+        <Box p={[0.42, 0.14, 0.8]} s={[0.74, 0.42, 0.1]} color="#0b0d1a" line={2} />
+        <Box p={[0, 0.14, 0.8]} s={[0.22, 0.09, 0.1]} color="#0b0d1a" line={1} />
+      </group>
+    </group>
+  );
+};
+
 /* S1 0-8.02 hook: -20% big from frame one */
 const K1: Key[] = [{t:0,pos:[0,4.4,17.6],look:[0,4.2,-6],fov:60},{t:8.02,pos:[0,4.2,16.2],look:[0,4.2,-6],fov:58}];
 const S1=({t}:Ctx)=>{const sK=seg(t,2.41,2.96,Easing.out(Easing.back(1.7)));const s2K=seg(t,5.46,6.01,Easing.out(Easing.back(1.7)));return(<>
