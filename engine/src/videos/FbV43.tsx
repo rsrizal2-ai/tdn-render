@@ -27,7 +27,7 @@ import { AbsoluteFill, Sequence, useCurrentFrame, Easing, Audio, staticFile } fr
 import { ThreeCanvas } from "@remotion/three";
 import { Box, Cyl, CanvasPlane, BrickWall } from "../style/toon";
 import { Look } from "../style/puppet";
-import { Person, Lights, Grade, Sign, seg, lerp, clamp, V3 } from "../style/kit";
+import { Person, Lights, Grade, seg, lerp, clamp, V3 } from "../style/kit";
 import { Floor, Glow, Plant } from "../style/props";
 import { Cam, Key, Stars, Building } from "../style/extra";
 import { Captions } from "../Main";
@@ -170,13 +170,13 @@ const S3 = ({ t, f }: Ctx) => {
     <Box p={[7.0, 3.6, -8.3]} s={[1.6, 1.4, 0.3]} color="#ffd36a" line={1} />
     <Cyl p={[-8.6, 3.4, -4.6]} rt={0.12} rb={0.12} h={6.8} color="#1d1d30" line={1} />
     <Glow p={[-8.6, 6.9, -4.6]} r={1.2} color="#ffd36a" o={0.6} />
-    {/* police tape across the road */}
-    <Box p={[0, 1.9, -3.4]} s={[15.0, 0.5, 0.2]} color="#e8c832" line={1} />
-    <Box p={[-5.0, 1.9, -3.4]} s={[0.5, 0.5, 0.24]} color="#1a1a22" line={0} />
-    <Box p={[-2.5, 1.9, -3.4]} s={[0.5, 0.5, 0.24]} color="#1a1a22" line={0} />
-    <Box p={[0, 1.9, -3.4]} s={[0.5, 0.5, 0.24]} color="#1a1a22" line={0} />
-    <Box p={[2.5, 1.9, -3.4]} s={[0.5, 0.5, 0.24]} color="#1a1a22" line={0} />
-    <Box p={[5.0, 1.9, -3.4]} s={[0.5, 0.5, 0.24]} color="#1a1a22" line={0} />
+    {/* police tape across the road, behind the presenters so it never slices their bodies */}
+    <Box p={[0, 1.9, -5.2]} s={[15.0, 0.5, 0.2]} color="#e8c832" line={1} />
+    <Box p={[-5.0, 1.9, -5.2]} s={[0.5, 0.5, 0.24]} color="#1a1a22" line={0} />
+    <Box p={[-2.5, 1.9, -5.2]} s={[0.5, 0.5, 0.24]} color="#1a1a22" line={0} />
+    <Box p={[0, 1.9, -5.2]} s={[0.5, 0.5, 0.24]} color="#1a1a22" line={0} />
+    <Box p={[2.5, 1.9, -5.2]} s={[0.5, 0.5, 0.24]} color="#1a1a22" line={0} />
+    <Box p={[5.0, 1.9, -5.2]} s={[0.5, 0.5, 0.24]} color="#1a1a22" line={0} />
     <Person p={[-5.0, 0, -4.2]} h={3.7} look={reporter} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5 }} />
     <Person p={[5.0, 0, -4.2]} h={3.7} look={officer} f={f} pose={{ mood: "deadpan", arms: "hold", lookX: -0.5 }} />
     {bK > 0.02 && t < 10.7 ? <group position={[0, 12.8, -10.2]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#101828" frame="#c9a227" lines={[{ t: "WEDNESDAY", s: 92, c: "#ffd36a" }, { t: "25 NOVEMBER", s: 84, c: "#f5f7fa" }]} /></group> : null}
@@ -206,7 +206,7 @@ const S4 = ({ t, f }: Ctx) => {
     <Person p={[0, 0, -5.2]} h={3.9} look={officer} f={f} pose={{ mood: "deadpan", arms: "hold", lookX: 0 }} />
     <Person p={[-5.2, 0, -4.2]} h={3.7} look={reporter} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5 }} />
     <Person p={[5.2, 0, -4.2]} h={3.7} look={lawyer} f={f} pose={{ mood: "deadpan", arms: "hold", lookX: -0.5 }} />
-    {sK > 0.02 && t < 14.9 ? <group position={[0, 9.7, -9.8]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[11.0, 0.95]} text="DECEMBER 2" bg="#2a0d05" fg="#ffb37a" size={76} frame="#e5632a" /></group> : null}
+    {sK > 0.02 && t < 14.9 ? <group position={[0, 12.8, -10.2]} scale={[sK, sK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#2a0d05" frame="#e5632a" lines={[{ t: "DECEMBER 2", s: 100, c: "#ffb37a" }]} /></group> : null}
     {bK > 0.02 ? <group position={[0, 12.8, -10.2]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#2a0d05" frame="#e5233a" lines={[{ t: "CHARGED WITH", s: 80, c: "#ff9a8a" }, { t: "PREMEDITATED MURDER", s: 58, c: "#f5f7fa" }]} /></group> : null}
   </>);
 };
@@ -263,7 +263,7 @@ const S6 = ({ t, f }: Ctx) => {
     <Person p={[-5.2, 0, -4.2]} h={3.7} look={reporter} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5 }} />
     <Person p={[5.2, 0, -4.2]} h={3.7} look={lawyer} f={f} pose={{ mood: "deadpan", arms: "hold", lookX: -0.5 }} />
     {bK > 0.02 && t < 29.6 ? <group position={[0, 12.8, -10.2]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#101828" frame="#c9a227" lines={[{ t: "50 SCENES", s: 100, c: "#ffd36a" }, { t: "CLOSED RE-ENACTMENT", s: 56, c: "#f5f7fa" }]} /></group> : null}
-    {sK > 0.02 ? <group position={[0, 9.7, -9.8]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[12.4, 0.95]} text="PROSECUTORS WATCHING" bg="#101828" fg="#8ae8ff" size={64} frame="#38b6d9" /></group> : null}
+    {sK > 0.02 ? <group position={[0, 12.8, -10.2]} scale={[sK, sK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#101828" frame="#38b6d9" lines={[{ t: "PROSECUTORS WATCHING", s: 68, c: "#8ae8ff" }]} /></group> : null}
   </>);
 };
 
@@ -337,10 +337,10 @@ const S8 = ({ t, f }: Ctx) => {
     <Plant p={[-9.2, 0, -3.6]} />
     <Plant p={[9.2, 0, -3.6]} />
     {bK > 0.02 && t < 38.4 ? <group position={[0, 12.6, -10.0]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#101828" frame="#c9a227" lines={[{ t: "PROTESTS SHOOK", s: 84, c: "#ffd36a" }, { t: "THE CITY", s: 88, c: "#f5f7fa" }]} /></group> : null}
-    {sK > 0.02 && t < 41.5 ? <group position={[0, 9.6, -9.6]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[13.2, 0.95]} text="POLICE CHIEF SANCTIONED" bg="#101828" fg="#8ae8ff" size={62} frame="#38b6d9" /></group> : null}
+    {sK > 0.02 && t < 41.5 ? <group position={[0, 12.6, -10.0]} scale={[sK, sK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#101828" frame="#38b6d9" lines={[{ t: "POLICE CHIEF SANCTIONED", s: 64, c: "#8ae8ff" }]} /></group> : null}
     {b2K > 0.02 && t < 43.7 ? <group position={[0, 12.6, -10.0]} scale={[b2K, b2K, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#2a0d05" frame="#e5233a" lines={[{ t: "EIGHT SUSPECTS.", s: 88, c: "#ff9a8a" }, { t: "ONE DEAD SCHOOLGIRL.", s: 62, c: "#f5f7fa" }]} /></group> : null}
-    {s2K > 0.02 && t < 45.1 ? <group position={[0, 9.6, -9.6]} scale={[s2K, s2K, 1]}><Sign p={[0, 0, 0]} s={[13.2, 0.95]} text="WILL THE COURTS DELIVER JUSTICE?" bg="#101828" fg="#ffd36a" size={52} frame="#c9a227" /></group> : null}
-    {brandK > 0.02 ? <group position={[0, 8.2, -6.5]} scale={[brandK, brandK, 1]}><Sign p={[0, 0, 0]} s={[8.6, 0.95]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={100} frame="#7a4a8c" /></group> : null}
+    {s2K > 0.02 && t < 45.1 ? <group position={[0, 12.6, -10.0]} scale={[s2K, s2K, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#101828" frame="#c9a227" lines={[{ t: "WILL THE COURTS", s: 84, c: "#ffd36a" }, { t: "DELIVER JUSTICE?", s: 80, c: "#f5f7fa" }]} /></group> : null}
+    {brandK > 0.02 ? <group position={[0, 8.2, -6.5]} scale={[brandK, brandK, 1]}><Board p={[0, 0, 0]} w={10.0} bg="#12081f" frame="#7a4a8c" lines={[{ t: "THE DAILY TOON NEWS", s: 76, c: "#ffd36a" }]} /></group> : null}
   </>);
 };
 
