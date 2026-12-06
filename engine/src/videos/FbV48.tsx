@@ -266,9 +266,9 @@ const S8 = ({ t, f }: Ctx) => {
     <Person p={[5.2, 0, -5.2]} h={3.85} look={miner3} f={f} pose={{ mood: "worry", arms: "chest", nerv: 0.4, sweat: 0.6, lookX: -0.5 }} />
     <Plant p={[-9.2, 0, -3.6]} />
     <Plant p={[9.2, 0, -3.6]} />
-    {sK > 0.02 && t < 42.69 ? <group position={[0, 9.6, -9.6]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[13.2, 0.95]} text="BLF CLAIMED THE ATTACK" bg="#101828" fg="#ff9a8a" size={130} frame="#e5233a" /></group> : null}
-    {s2K > 0.02 && t < 45.71 ? <group position={[0, 9.6, -9.6]} scale={[s2K, s2K, 1]}><Sign p={[0, 0, 0]} s={[13.2, 0.95]} text="3 FAMILIES WAITING FOR ANSWERS" bg="#101828" fg="#ffd36a" size={110} frame="#c9a227" /></group> : null}
-    {brandK > 0.02 ? <group position={[0, 8.2, -6.5]} scale={[brandK, brandK, 1]}><Sign p={[0, 0, 0]} s={[8.6, 0.95]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={100} frame="#7a4a8c" /></group> : null}
+    {sK > 0.02 && t < 42.69 ? <group position={[0, 9.6, -9.6]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[13.2, 0.95]} text="BLF CLAIMED THE ATTACK" bg="#101828" fg="#ff9a8a" size={170} frame="#e5233a" /></group> : null}
+    {s2K > 0.02 && t < 45.71 ? <group position={[0, 9.6, -9.6]} scale={[s2K, s2K, 1]}><Sign p={[0, 0, 0]} s={[13.2, 0.95]} text="3 FAMILIES WAITING FOR ANSWERS" bg="#101828" fg="#ffd36a" size={160} frame="#c9a227" /></group> : null}
+    {brandK > 0.02 ? <group position={[0, 8.2, -6.5]} scale={[brandK, brandK, 1]}><Sign p={[0, 0, 0]} s={[8.6, 0.95]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={130} frame="#7a4a8c" /></group> : null}
   </>);
 };
 
