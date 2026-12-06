@@ -54,3 +54,11 @@ f320 "EXPECTED +90,000" clean; f640 "INFLATION WILL NOT COOL" (payoff)
 clean; f950 "HIKE EXPECTED WEDNESDAY" clean; f1250 "FRIDAY'S FEAR"
 clean; f1690 "NOT FINANCIAL ADVICE" big and centred, bull far left
 small — mandatory NFA check PASS in stills. No clipping, no overlap.
+
+## Final render — run 47687253408: SUCCESS (49m01s)
+MP4 verified locally: 1080x1920, 30 fps, H.264 + AAC, 56.85 s, 15.8 MB,
+-15.63 LUFS integrated / -4.20 dBTP (loudnorm on the MP4 itself).
+Frame grabs from the FINAL MP4: hook 0.5 s "MINUS 6,000 JOBS" big and
+clean; mid 21.5 s "INFLATION WILL NOT COOL" (payoff) clean; final
+56.70 s NOT FINANCIAL ADVICE board big and centred, NOT covered by the
+bull (bull far left, small) — mandatory check PASS.
