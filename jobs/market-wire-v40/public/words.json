@@ -1,0 +1,822 @@
+[
+ {
+  "word": "Twenty-one",
+  "start": 0.0,
+  "end": 0.82
+ },
+ {
+  "word": "data",
+  "start": 0.82,
+  "end": 1.04
+ },
+ {
+  "word": "breaches",
+  "start": 1.04,
+  "end": 1.62
+ },
+ {
+  "word": "In",
+  "start": 1.62,
+  "end": 1.94
+ },
+ {
+  "word": "one",
+  "start": 1.94,
+  "end": 2.12
+ },
+ {
+  "word": "month",
+  "start": 2.12,
+  "end": 2.55
+ },
+ {
+  "word": "In",
+  "start": 2.67,
+  "end": 2.85
+ },
+ {
+  "word": "one",
+  "start": 2.85,
+  "end": 3.18
+ },
+ {
+  "word": "city",
+  "start": 3.18,
+  "end": 3.57
+ },
+ {
+  "word": "Hong",
+  "start": 3.76,
+  "end": 4.01
+ },
+ {
+  "word": "Kong",
+  "start": 4.01,
+  "end": 4.4
+ },
+ {
+  "word": "just",
+  "start": 4.4,
+  "end": 4.61
+ },
+ {
+  "word": "lived",
+  "start": 4.61,
+  "end": 4.83
+ },
+ {
+  "word": "through",
+  "start": 4.83,
+  "end": 4.98
+ },
+ {
+  "word": "the",
+  "start": 4.98,
+  "end": 5.06
+ },
+ {
+  "word": "worst",
+  "start": 5.06,
+  "end": 5.59
+ },
+ {
+  "word": "leak",
+  "start": 5.59,
+  "end": 5.87
+ },
+ {
+  "word": "wave",
+  "start": 5.87,
+  "end": 6.12
+ },
+ {
+  "word": "in",
+  "start": 6.12,
+  "end": 6.23
+ },
+ {
+  "word": "its",
+  "start": 6.23,
+  "end": 6.35
+ },
+ {
+  "word": "history",
+  "start": 6.35,
+  "end": 6.93
+ },
+ {
+  "word": "and",
+  "start": 7.05,
+  "end": 7.14
+ },
+ {
+  "word": "the",
+  "start": 7.14,
+  "end": 7.2
+ },
+ {
+  "word": "story",
+  "start": 7.2,
+  "end": 7.51
+ },
+ {
+  "word": "is",
+  "start": 7.51,
+  "end": 7.63
+ },
+ {
+  "word": "not",
+  "start": 7.63,
+  "end": 8.01
+ },
+ {
+  "word": "over",
+  "start": 8.01,
+  "end": 8.28
+ },
+ {
+  "word": "yet",
+  "start": 8.28,
+  "end": 8.76
+ },
+ {
+  "word": "The",
+  "start": 8.76,
+  "end": 8.88
+ },
+ {
+  "word": "biggest",
+  "start": 8.88,
+  "end": 9.15
+ },
+ {
+  "word": "hit",
+  "start": 9.15,
+  "end": 9.41
+ },
+ {
+  "word": "the",
+  "start": 9.41,
+  "end": 9.56
+ },
+ {
+  "word": "city's",
+  "start": 9.56,
+  "end": 9.88
+ },
+ {
+  "word": "ticketing",
+  "start": 9.88,
+  "end": 10.31
+ },
+ {
+  "word": "system",
+  "start": 10.31,
+  "end": 10.7
+ },
+ {
+  "word": "One",
+  "start": 10.85,
+  "end": 11.15
+ },
+ {
+  "word": "point",
+  "start": 11.15,
+  "end": 11.4
+ },
+ {
+  "word": "three",
+  "start": 11.4,
+  "end": 11.66
+ },
+ {
+  "word": "million",
+  "start": 11.66,
+  "end": 12.24
+ },
+ {
+  "word": "users",
+  "start": 12.24,
+  "end": 12.82
+ },
+ {
+  "word": "Names",
+  "start": 12.82,
+  "end": 13.44
+ },
+ {
+  "word": "phone",
+  "start": 13.44,
+  "end": 13.69
+ },
+ {
+  "word": "numbers",
+  "start": 13.69,
+  "end": 14.14
+ },
+ {
+  "word": "and",
+  "start": 14.14,
+  "end": 14.23
+ },
+ {
+  "word": "emails",
+  "start": 14.23,
+  "end": 14.68
+ },
+ {
+  "word": "gone",
+  "start": 14.68,
+  "end": 15.29
+ },
+ {
+  "word": "in",
+  "start": 15.29,
+  "end": 15.44
+ },
+ {
+  "word": "a",
+  "start": 15.44,
+  "end": 15.5
+ },
+ {
+  "word": "single",
+  "start": 15.5,
+  "end": 15.97
+ },
+ {
+  "word": "break-in",
+  "start": 15.97,
+  "end": 16.45
+ },
+ {
+  "word": "Then",
+  "start": 16.58,
+  "end": 16.97
+ },
+ {
+  "word": "OneDegree",
+  "start": 16.97,
+  "end": 17.73
+ },
+ {
+  "word": "an",
+  "start": 17.73,
+  "end": 17.88
+ },
+ {
+  "word": "insurer",
+  "start": 17.88,
+  "end": 18.41
+ },
+ {
+  "word": "one",
+  "start": 18.56,
+  "end": 18.74
+ },
+ {
+  "word": "hundred",
+  "start": 18.74,
+  "end": 19.11
+ },
+ {
+  "word": "ten",
+  "start": 19.11,
+  "end": 19.38
+ },
+ {
+  "word": "thousand",
+  "start": 19.38,
+  "end": 19.96
+ },
+ {
+  "word": "customers",
+  "start": 19.96,
+  "end": 20.57
+ },
+ {
+  "word": "including",
+  "start": 20.57,
+  "end": 20.92
+ },
+ {
+  "word": "copies",
+  "start": 20.92,
+  "end": 21.37
+ },
+ {
+  "word": "of",
+  "start": 21.37,
+  "end": 21.46
+ },
+ {
+  "word": "their",
+  "start": 21.46,
+  "end": 21.68
+ },
+ {
+  "word": "identity",
+  "start": 21.68,
+  "end": 22.11
+ },
+ {
+  "word": "cards",
+  "start": 22.11,
+  "end": 22.53
+ },
+ {
+  "word": "and",
+  "start": 22.53,
+  "end": 22.63
+ },
+ {
+  "word": "photos",
+  "start": 22.63,
+  "end": 23.26
+ },
+ {
+  "word": "Four",
+  "start": 23.26,
+  "end": 23.58
+ },
+ {
+  "word": "hundred",
+  "start": 23.58,
+  "end": 23.85
+ },
+ {
+  "word": "twenty-nine",
+  "start": 23.85,
+  "end": 24.42
+ },
+ {
+  "word": "complaints",
+  "start": 24.42,
+  "end": 24.9
+ },
+ {
+  "word": "already",
+  "start": 24.9,
+  "end": 25.58
+ },
+ {
+  "word": "Here",
+  "start": 25.75,
+  "end": 25.98
+ },
+ {
+  "word": "is",
+  "start": 25.98,
+  "end": 26.07
+ },
+ {
+  "word": "the",
+  "start": 26.07,
+  "end": 26.14
+ },
+ {
+  "word": "part",
+  "start": 26.14,
+  "end": 26.38
+ },
+ {
+  "word": "that",
+  "start": 26.38,
+  "end": 26.6
+ },
+ {
+  "word": "should",
+  "start": 26.6,
+  "end": 26.85
+ },
+ {
+  "word": "worry",
+  "start": 26.85,
+  "end": 27.16
+ },
+ {
+  "word": "you",
+  "start": 27.16,
+  "end": 27.29
+ },
+ {
+  "word": "a",
+  "start": 27.45,
+  "end": 27.51
+ },
+ {
+  "word": "password",
+  "start": 27.51,
+  "end": 28.1
+ },
+ {
+  "word": "can",
+  "start": 28.1,
+  "end": 28.28
+ },
+ {
+  "word": "be",
+  "start": 28.28,
+  "end": 28.4
+ },
+ {
+  "word": "reset",
+  "start": 28.4,
+  "end": 28.9
+ },
+ {
+  "word": "in",
+  "start": 28.9,
+  "end": 29.15
+ },
+ {
+  "word": "minutes",
+  "start": 29.15,
+  "end": 29.7
+ },
+ {
+  "word": "An",
+  "start": 29.86,
+  "end": 29.98
+ },
+ {
+  "word": "ID",
+  "start": 29.98,
+  "end": 30.36
+ },
+ {
+  "word": "number",
+  "start": 30.36,
+  "end": 30.81
+ },
+ {
+  "word": "lasts",
+  "start": 30.81,
+  "end": 31.13
+ },
+ {
+  "word": "a",
+  "start": 31.13,
+  "end": 31.19
+ },
+ {
+  "word": "lifetime",
+  "start": 31.19,
+  "end": 31.96
+ },
+ {
+  "word": "Once",
+  "start": 32.07,
+  "end": 32.25
+ },
+ {
+  "word": "it",
+  "start": 32.25,
+  "end": 32.32
+ },
+ {
+  "word": "is",
+  "start": 32.32,
+  "end": 32.44
+ },
+ {
+  "word": "out",
+  "start": 32.44,
+  "end": 32.83
+ },
+ {
+  "word": "it",
+  "start": 32.83,
+  "end": 32.95
+ },
+ {
+  "word": "stays",
+  "start": 32.95,
+  "end": 33.23
+ },
+ {
+  "word": "useful",
+  "start": 33.23,
+  "end": 33.6
+ },
+ {
+  "word": "to",
+  "start": 33.6,
+  "end": 33.68
+ },
+ {
+  "word": "criminals",
+  "start": 33.68,
+  "end": 34.13
+ },
+ {
+  "word": "forever",
+  "start": 34.13,
+  "end": 34.82
+ },
+ {
+  "word": "Construction",
+  "start": 34.98,
+  "end": 35.46
+ },
+ {
+  "word": "workers",
+  "start": 35.46,
+  "end": 35.88
+ },
+ {
+  "word": "half",
+  "start": 35.88,
+  "end": 36.31
+ },
+ {
+  "word": "a",
+  "start": 36.31,
+  "end": 36.36
+ },
+ {
+  "word": "million",
+  "start": 36.36,
+  "end": 37.06
+ },
+ {
+  "word": "exposed",
+  "start": 37.06,
+  "end": 37.57
+ },
+ {
+  "word": "through",
+  "start": 37.57,
+  "end": 37.74
+ },
+ {
+  "word": "their",
+  "start": 37.74,
+  "end": 38.04
+ },
+ {
+  "word": "industry",
+  "start": 38.04,
+  "end": 38.49
+ },
+ {
+  "word": "app",
+  "start": 38.49,
+  "end": 38.89
+ },
+ {
+  "word": "And",
+  "start": 38.89,
+  "end": 39.16
+ },
+ {
+  "word": "Friday",
+  "start": 39.16,
+  "end": 39.69
+ },
+ {
+  "word": "the",
+  "start": 39.69,
+  "end": 39.92
+ },
+ {
+  "word": "accountants",
+  "start": 39.92,
+  "end": 40.44
+ },
+ {
+  "word": "joined",
+  "start": 40.44,
+  "end": 40.66
+ },
+ {
+  "word": "the",
+  "start": 40.66,
+  "end": 40.72
+ },
+ {
+  "word": "list",
+  "start": 40.72,
+  "end": 41.12
+ },
+ {
+  "word": "Another",
+  "start": 41.12,
+  "end": 41.4
+ },
+ {
+  "word": "one",
+  "start": 41.4,
+  "end": 41.73
+ },
+ {
+  "word": "hundred",
+  "start": 41.73,
+  "end": 42.05
+ },
+ {
+  "word": "ten",
+  "start": 42.05,
+  "end": 42.29
+ },
+ {
+  "word": "thousand",
+  "start": 42.29,
+  "end": 43.06
+ },
+ {
+  "word": "Police",
+  "start": 43.06,
+  "end": 43.36
+ },
+ {
+  "word": "say",
+  "start": 43.36,
+  "end": 43.53
+ },
+ {
+  "word": "thirty",
+  "start": 43.53,
+  "end": 44.05
+ },
+ {
+  "word": "of",
+  "start": 44.05,
+  "end": 44.13
+ },
+ {
+  "word": "these",
+  "start": 44.13,
+  "end": 44.3
+ },
+ {
+  "word": "attacks",
+  "start": 44.3,
+  "end": 44.65
+ },
+ {
+  "word": "since",
+  "start": 44.65,
+  "end": 44.85
+ },
+ {
+  "word": "October",
+  "start": 44.85,
+  "end": 45.33
+ },
+ {
+  "word": "were",
+  "start": 45.44,
+  "end": 45.65
+ },
+ {
+  "word": "AI-assisted",
+  "start": 45.65,
+  "end": 46.52
+ },
+ {
+  "word": "Fourteen",
+  "start": 46.65,
+  "end": 47.18
+ },
+ {
+  "word": "ransomware",
+  "start": 47.18,
+  "end": 47.97
+ },
+ {
+  "word": "eleven",
+  "start": 47.97,
+  "end": 48.5
+ },
+ {
+  "word": "through",
+  "start": 48.5,
+  "end": 48.69
+ },
+ {
+  "word": "broken",
+  "start": 48.69,
+  "end": 49.0
+ },
+ {
+  "word": "APIs",
+  "start": 49.0,
+  "end": 49.7
+ },
+ {
+  "word": "five",
+  "start": 49.7,
+  "end": 50.18
+ },
+ {
+  "word": "phishing",
+  "start": 50.18,
+  "end": 50.67
+ },
+ {
+  "word": "The",
+  "start": 50.86,
+  "end": 50.93
+ },
+ {
+  "word": "government",
+  "start": 50.93,
+  "end": 51.3
+ },
+ {
+  "word": "has",
+  "start": 51.3,
+  "end": 51.43
+ },
+ {
+  "word": "announced",
+  "start": 51.43,
+  "end": 51.77
+ },
+ {
+  "word": "eighteen",
+  "start": 51.9,
+  "end": 52.43
+ },
+ {
+  "word": "new",
+  "start": 52.43,
+  "end": 52.78
+ },
+ {
+  "word": "measures",
+  "start": 52.78,
+  "end": 53.25
+ },
+ {
+  "word": "But",
+  "start": 53.25,
+  "end": 53.49
+ },
+ {
+  "word": "the",
+  "start": 53.49,
+  "end": 53.61
+ },
+ {
+  "word": "leaks",
+  "start": 53.61,
+  "end": 53.94
+ },
+ {
+  "word": "keep",
+  "start": 53.94,
+  "end": 54.18
+ },
+ {
+  "word": "coming",
+  "start": 54.18,
+  "end": 54.55
+ },
+ {
+  "word": "So",
+  "start": 54.69,
+  "end": 54.95
+ },
+ {
+  "word": "ask",
+  "start": 54.95,
+  "end": 55.24
+ },
+ {
+  "word": "yourself",
+  "start": 55.24,
+  "end": 55.61
+ },
+ {
+  "word": "is",
+  "start": 55.73,
+  "end": 55.86
+ },
+ {
+  "word": "your",
+  "start": 55.86,
+  "end": 55.98
+ },
+ {
+  "word": "data",
+  "start": 55.98,
+  "end": 56.43
+ },
+ {
+  "word": "already",
+  "start": 56.43,
+  "end": 56.96
+ },
+ {
+  "word": "out",
+  "start": 56.96,
+  "end": 57.11
+ },
+ {
+  "word": "there",
+  "start": 57.11,
+  "end": 57.45
+ }
+]
