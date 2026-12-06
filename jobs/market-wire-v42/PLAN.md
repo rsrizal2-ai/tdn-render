@@ -47,3 +47,10 @@ Stills first (frames 15/320/640/950/1250/1690), fix framing defects, then
 final render mode=render. Verify MP4: 1080x1920 30fps, ~56.7 s, loudness
 ~-15 LUFS on the MP4 itself, frame grabs hook/mid/final — final frame
 NOT FINANCIAL ADVICE board big and NOT covered by the host.
+
+## Stills QA round 1 — run 47686968058: PASS, no fix round needed
+Frames 15/320/640/950/1250/1690: f15 "MINUS 6,000 JOBS" big and clean;
+f320 "EXPECTED +90,000" clean; f640 "INFLATION WILL NOT COOL" (payoff)
+clean; f950 "HIKE EXPECTED WEDNESDAY" clean; f1250 "FRIDAY'S FEAR"
+clean; f1690 "NOT FINANCIAL ADVICE" big and centred, bull far left
+small — mandatory NFA check PASS in stills. No clipping, no overlap.
