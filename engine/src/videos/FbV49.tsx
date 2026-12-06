@@ -96,9 +96,9 @@ const Flag = ({ x }: { x: number }) => (<>
 </>);
 const XmasTree = ({ x = 0 }: { x?: number }) => (<>
   <Box p={[x, 0.4, -8.5]} s={[0.45, 0.8, 0.45]} color="#6b4423" line={1} />
-  <Cyl p={[x, 1.7, -8.5]} rt={1.45} rb={2.1} h={2.1} color="#1e6b34" line={1} />
-  <Cyl p={[x, 3.3, -8.5]} rt={1.05} rb={1.6} h={1.9} color="#237a3c" line={1} />
-  <Cyl p={[x, 4.7, -8.5]} rt={0.6} rb={1.15} h={1.7} color="#2a8a44" line={1} />
+  <Cyl p={[x, 1.7, -8.5]} rt={1.25} rb={1.8} h={2.1} color="#1e6b34" line={1} />
+  <Cyl p={[x, 3.3, -8.5]} rt={0.9} rb={1.35} h={1.9} color="#237a3c" line={1} />
+  <Cyl p={[x, 4.7, -8.5]} rt={0.5} rb={1.0} h={1.7} color="#2a8a44" line={1} />
   <Glow p={[x, 5.9, -8.3]} r={1.0} color="#ffd36a" o={0.85} />
 </>);
 
@@ -247,7 +247,7 @@ const S7 = ({ t, f }: Ctx) => {
     <Floor kind="tile" a="#2a1e3a" b="#1e1628" unit={2.6} w={60} d={52} />
     <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#2a2138" line={0} />
     <Glow p={[0, 6.8, -10.6]} r={4.4} color="#ff8a3c" o={0.4} />
-    <XmasTree x={-7.6} />
+    <XmasTree x={-6.2} />
     <Person p={[-5.2, 0, -5.2]} h={3.85} look={ryan} f={f} pose={{ mood: "smile", arms: "down", lookX: 0.5 }} />
     <Person p={[0, 0, -5.2]} h={3.85} look={heather} f={f} pose={{ mood: "smile", arms: "down", lookX: 0 }} />
     <Person p={[5.2, 0, -5.2]} h={3.85} look={charles} f={f} pose={{ mood: "smile", arms: "down", lookX: -0.5 }} />
