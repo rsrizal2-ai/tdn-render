@@ -87,3 +87,14 @@ permanently suspended).
 4. Delete the worktree ~/workspace/tdn-render-wt-tdn51 after the MP4 is
    verified. Do NOT edit the main marker file premade-2026-12-07.md
    (coordinator merges it).
+
+## Stills QA log
+- Round 1 (run 47686983048, SUCCESS) — PASS 7/7 frames: hook $157 BILLION
+  board + header clean; S2 DIED TUESDAY / AGE 96 board + 4 family figures +
+  headstone; S3 NO STATE FUNERAL board + NO CROWDS stamp + 3 empty chairs;
+  S4 BERKSHIRE HATHAWAY board + mill/tower + Buffett pointing; S5 62% GIVEN
+  AWAY board + 4 foundation tiles (SUSAN/SHERWOOD/HOWARD/NOVO) + coin stack;
+  S6 DEADLINE: 2034 board + 2034/DEC 31 tile + 3 children; S7 SAME HOUSE
+  SINCE 1958 board + house + smiling family. No framing defects, no
+  clipping, no z-fighting, captions synced at every frame.
+- Final render: run PENDING
