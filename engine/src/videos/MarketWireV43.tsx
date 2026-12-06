@@ -132,9 +132,9 @@ const S1=({t}:Ctx)=>{const sK=seg(t,2.41,2.96,Easing.out(Easing.back(1.7)));cons
 <Floor kind="tile" a="#241114" b="#1b0d0f" unit={2.4} w={60} d={56}/>
 <Box p={[0,6.2,-12.5]} s={[30,12.4,0.4]} color="#2c1218" line={0}/>
 <Sign p={[0,17.2,-12]} s={[11.8,0.95]} text="THE MARKET WIRE — DECEMBER" bg="#101828" fg="#ffd36a" size={88} frame="#c9a227"/>
-<Board p={[0,12.6,-10.6]} w={12.4} bg="#2a0f14" frame="#e5233a" lines={[{t:"20% BELOW",s:128,c:"#ff9a8a"},{t:"ITS OWN TARGET",s:96,c:"#f5f7fa"}]}/>
-{sK>0.02&&t<5.46?<group position={[0,8.2,-10.5]} scale={[sK,sK,1]}><Sign p={[0,0,0]} s={[9.0,1.05]} text="THAT IS OPENAI" bg="#101828" fg="#ffd36a" size={96} frame="#c9a227"/></group>:null}
-{s2K>0.02?<group position={[0,8.2,-10.5]} scale={[s2K,s2K,1]}><Sign p={[0,0,0]} s={[12.2,0.95]} text="BILLIONS OFF THE AI TRADE" bg="#101828" fg="#8ae8ff" size={72} frame="#38b6d9"/></group>:null}
+<Board p={[0,11.2,-10.6]} w={16.0} bg="#2a0f14" frame="#e5233a" lines={[{t:"20% BELOW",s:128,c:"#ff9a8a"},{t:"ITS OWN TARGET",s:96,c:"#f5f7fa"}]}/>
+{sK>0.02&&t<5.46?<group position={[0,7.4,-10.5]} scale={[sK,sK,1]}><Sign p={[0,0,0]} s={[11.5,1.35]} text="THAT IS OPENAI" bg="#101828" fg="#ffd36a" size={96} frame="#c9a227"/></group>:null}
+{s2K>0.02?<group position={[0,7.4,-10.5]} scale={[s2K,s2K,1]}><Sign p={[0,0,0]} s={[15.5,1.25]} text="BILLIONS OFF THE AI TRADE" bg="#101828" fg="#8ae8ff" size={72} frame="#38b6d9"/></group>:null}
 <Glow p={[0,11,-11]} r={7} color="#e5233a" o={0.12}/>
 <Bull p={[-4.55,0,-3.6]} t={t} pose="point"/><Plant p={[6.6,0,-4.5]}/></>);};
 
@@ -144,11 +144,11 @@ const S2=({t}:Ctx)=>{const sK=seg(t,8.1,8.65,Easing.out(Easing.back(1.7)));const
 <Cam t={t} keys={K2} impacts={[[11.0,0.09],[15.6,0.08]]}/><Lights warm="#cfd8ff"/>
 <Floor kind="tile" a="#131c2e" b="#0f1624" unit={2.4} w={60} d={52}/>
 <Box p={[0,6.4,-12.5]} s={[30,12.8,0.4]} color="#16233a" line={0}/>
-{sK>0.02&&t<10.92?<group position={[0,13.6,-10.7]} scale={[sK,sK,1]}><Sign p={[0,0,0]} s={[12.2,0.95]} text="THE WALL STREET JOURNAL REPORTS" bg="#101828" fg="#ffd36a" size={62} frame="#c9a227"/></group>:null}
-{bK>0.02&&t<15.51?<group position={[0,12.8,-10.6]} scale={[bK,bK,1]}><Board p={[0,0,0]} w={12.2} bg="#101828" frame="#38b6d9" lines={[{t:"ANNUALIZED REVENUE",s:62,c:"#8ae8ff"},{t:"$50 BILLION",s:112,c:"#f5f7fa"}]}/></group>:null}
-{fK>0.02&&t<15.51?<group position={[0,8.4,-10.4]} scale={[fK,fK,1]}><Sign p={[0,0,0]} s={[11.0,0.95]} text="FLAT FOR TWO MONTHS" bg="#2a0f14" fg="#ff9a8a" size={80} frame="#e5233a"/></group>:null}
-{qK>0.02&&t<19.16?<group position={[0,11.8,-10.6]} scale={[qK,qK,1]}><Board p={[0,0,0]} w={12.2} bg="#2a0f14" frame="#e5233a" lines={[{t:"NEARLY 20% UNDER",s:84,c:"#ff9a8a"},{t:"ITS Q4 OUTLOOK",s:84,c:"#f5f7fa"}]}/></group>:null}
-{gK>0.02?<group position={[0,11.8,-10.6]} scale={[gK,gK,1]}><Board p={[0,0,0]} w={12.2} bg="#101828" frame="#c9a227" lines={[{t:"GPT-6.2 DEBUT",s:96,c:"#ffd36a"},{t:"LACKLUSTER",s:96,c:"#f5f7fa"}]}/></group>:null}
+{sK>0.02&&t<10.92?<group position={[0,12.2,-10.7]} scale={[sK,sK,1]}><Sign p={[0,0,0]} s={[15.5,1.25]} text="THE WALL STREET JOURNAL REPORTS" bg="#101828" fg="#ffd36a" size={62} frame="#c9a227"/></group>:null}
+{bK>0.02&&t<15.51?<group position={[0,11.4,-10.6]} scale={[bK,bK,1]}><Board p={[0,0,0]} w={15.5} bg="#101828" frame="#38b6d9" lines={[{t:"ANNUALIZED REVENUE",s:62,c:"#8ae8ff"},{t:"$50 BILLION",s:112,c:"#f5f7fa"}]}/></group>:null}
+{fK>0.02&&t<15.51?<group position={[0,7.6,-10.4]} scale={[fK,fK,1]}><Sign p={[0,0,0]} s={[14.0,1.25]} text="FLAT FOR TWO MONTHS" bg="#2a0f14" fg="#ff9a8a" size={80} frame="#e5233a"/></group>:null}
+{qK>0.02&&t<19.16?<group position={[0,10.8,-10.6]} scale={[qK,qK,1]}><Board p={[0,0,0]} w={15.5} bg="#2a0f14" frame="#e5233a" lines={[{t:"NEARLY 20% UNDER",s:84,c:"#ff9a8a"},{t:"ITS Q4 OUTLOOK",s:84,c:"#f5f7fa"}]}/></group>:null}
+{gK>0.02?<group position={[0,10.8,-10.6]} scale={[gK,gK,1]}><Board p={[0,0,0]} w={15.5} bg="#101828" frame="#c9a227" lines={[{t:"GPT-6.2 DEBUT",s:96,c:"#ffd36a"},{t:"LACKLUSTER",s:96,c:"#f5f7fa"}]}/></group>:null}
 <Bull p={[4.5,0,-3.4]} t={t} pose="down" s={0.8}/><Plant p={[-6.6,0,-4.5]}/></>);};
 
 /* S3 22.83-36.67 payoff: $750B commitments = 15x */
@@ -157,10 +157,10 @@ const S3=({t}:Ctx)=>{const sK=seg(t,22.9,23.45,Easing.out(Easing.back(1.7)));con
 <Cam t={t} keys={K3} impacts={[[26.0,0.1],[30.1,0.09]]}/><Lights warm="#ffe9c4"/>
 <Floor kind="tile" a="#241a12" b="#1b140c" unit={2.4} w={60} d={52}/>
 <Box p={[0,6.4,-12.5]} s={[30,12.8,0.4]} color="#2e2114" line={0}/>
-{sK>0.02&&t<25.87?<group position={[0,13.6,-10.7]} scale={[sK,sK,1]}><Sign p={[0,0,0]} s={[11.0,0.95]} text="WHY INVESTORS PANICKED" bg="#101828" fg="#ffd36a" size={72} frame="#c9a227"/></group>:null}
-{bK>0.02&&t<33.47?<group position={[0,12.6,-10.6]} scale={[bK,bK,1]}><Board p={[0,0,0]} w={12.4} bg="#2a0f14" frame="#e5233a" lines={[{t:"COMPUTING COMMITMENTS",s:58,c:"#ff9a8a"},{t:"$750 BILLION",s:118,c:"#f5f7fa"}]}/></group>:null}
-{xK>0.02&&t<33.47?<group position={[0,8.2,-10.4]} scale={[xK,xK,1]}><Sign p={[0,0,0]} s={[12.2,0.95]} text="15× THE REVENUE PACE" bg="#101828" fg="#ffd36a" size={84} frame="#c9a227"/></group>:null}
-{wK>0.02?<group position={[0,11.8,-10.6]} scale={[wK,wK,1]}><Board p={[0,0,0]} w={12.2} bg="#101828" frame="#38b6d9" lines={[{t:"WHO PAYS FOR THE",s:72,c:"#8ae8ff"},{t:"CHIPS + DATA CENTERS?",s:72,c:"#f5f7fa"}]}/></group>:null}
+{sK>0.02&&t<25.87?<group position={[0,12.2,-10.7]} scale={[sK,sK,1]}><Sign p={[0,0,0]} s={[14.0,1.25]} text="WHY INVESTORS PANICKED" bg="#101828" fg="#ffd36a" size={72} frame="#c9a227"/></group>:null}
+{bK>0.02&&t<33.47?<group position={[0,11.2,-10.6]} scale={[bK,bK,1]}><Board p={[0,0,0]} w={16.0} bg="#2a0f14" frame="#e5233a" lines={[{t:"COMPUTING COMMITMENTS",s:58,c:"#ff9a8a"},{t:"$750 BILLION",s:118,c:"#f5f7fa"}]}/></group>:null}
+{xK>0.02&&t<33.47?<group position={[0,7.4,-10.4]} scale={[xK,xK,1]}><Sign p={[0,0,0]} s={[15.5,1.25]} text="15× THE REVENUE PACE" bg="#101828" fg="#ffd36a" size={84} frame="#c9a227"/></group>:null}
+{wK>0.02?<group position={[0,10.8,-10.6]} scale={[wK,wK,1]}><Board p={[0,0,0]} w={15.5} bg="#101828" frame="#38b6d9" lines={[{t:"WHO PAYS FOR THE",s:72,c:"#8ae8ff"},{t:"CHIPS + DATA CENTERS?",s:72,c:"#f5f7fa"}]}/></group>:null}
 <Glow p={[0,11,-11]} r={7} color="#e5233a" o={0.1}/>
 <Bull p={[-4.5,0,-3.4]} t={t} pose="shrug" s={0.8}/><Plant p={[6.6,0,-4.5]}/></>);};
 
@@ -170,11 +170,11 @@ const S4=({t}:Ctx)=>{const aK=seg(t,37.41,37.96,Easing.out(Easing.back(1.7)));co
 <Cam t={t} keys={K4} impacts={[[42.3,0.08],[44.7,0.08]]}/><Lights warm="#bcd2ff"/>
 <Floor kind="tile" a="#1d2a44" b="#182338" unit={2.4} w={60} d={52}/>
 <Box p={[0,6.4,-12.5]} s={[30,12.8,0.4]} color="#26334d" line={0}/>
-<Sign p={[0,16.6,-11]} s={[10.5,0.9]} text="FRIDAY'S SELLOFF" bg="#2a0f14" fg="#ff9a8a" size={84} frame="#e5233a"/>
-{aK>0.02?<group position={[-4.55,12.9,-10.6]} scale={[aK,aK,1]}><Tile p={[0,0,0]} w={4.0} label="NASDAQ" value="-2.37%" pct="FRIDAY" up={false}/></group>:null}
-{cK>0.02?<group position={[4.55,12.9,-10.6]} scale={[cK,cK,1]}><Tile p={[0,0,0]} w={4.0} label="CHIP STOCKS" value="-6.40%" pct="PHLX SEMIS" up={false}/></group>:null}
-{nK>0.02?<group position={[-4.55,8.9,-10.6]} scale={[nK,nK,1]}><Tile p={[0,0,0]} w={4.0} label="NVIDIA" value="-7.8%" pct="FRIDAY" up={false}/></group>:null}
-{oK>0.02?<group position={[4.55,8.9,-10.6]} scale={[oK,oK,1]}><Tile p={[0,0,0]} w={4.0} label="ORACLE" value="-9.5%" pct="FRIDAY" up={false}/></group>:null}
+<Sign p={[0,15.8,-11]} s={[13.5,1.2]} text="FRIDAY'S SELLOFF" bg="#2a0f14" fg="#ff9a8a" size={84} frame="#e5233a"/>
+{aK>0.02?<group position={[-4.3,12.4,-10.6]} scale={[aK,aK,1]}><Tile p={[0,0,0]} w={5.4} label="NASDAQ" value="-2.37%" pct="FRIDAY" up={false}/></group>:null}
+{cK>0.02?<group position={[4.3,12.4,-10.6]} scale={[cK,cK,1]}><Tile p={[0,0,0]} w={5.4} label="CHIP STOCKS" value="-6.40%" pct="PHLX SEMIS" up={false}/></group>:null}
+{nK>0.02?<group position={[-4.3,8.2,-10.6]} scale={[nK,nK,1]}><Tile p={[0,0,0]} w={5.4} label="NVIDIA" value="-7.8%" pct="FRIDAY" up={false}/></group>:null}
+{oK>0.02?<group position={[4.3,8.2,-10.6]} scale={[oK,oK,1]}><Tile p={[0,0,0]} w={5.4} label="ORACLE" value="-9.5%" pct="FRIDAY" up={false}/></group>:null}
 <Bull p={[0,0,-3.4]} t={t} pose="down" s={0.75}/></>);};
 
 /* S5 47.02-56.95 Anthropic rises, the question, NFA closer */
@@ -183,11 +183,11 @@ const S5=({t}:Ctx)=>{const aK=seg(t,47.33,47.88,Easing.out(Easing.back(1.7)));co
 <Cam t={t} keys={K5} impacts={[[47.4,0.08],[55.6,0.09]]}/><Lights warm="#ffe9c4"/>
 <Floor kind="tile" a="#131c2e" b="#0f1624" unit={2.4} w={60} d={52}/>
 <Box p={[0,6.4,-12.5]} s={[30,12.8,0.4]} color="#16233a" line={0}/>
-{aK>0.02&&t<50.72?<group position={[1.2,12.4,-10.6]} scale={[aK,aK,1]}><Board p={[0,0,0]} w={11.0} bg="#0d2f1a" frame="#2fd46a" lines={[{t:"YET ANTHROPIC",s:84,c:"#8affc1"},{t:"+4.1%",s:118,c:"#f5f7fa"}]}/></group>:null}
-{bK>0.02&&t<55.54?<group position={[1.2,12.8,-10.6]} scale={[bK,bK,1]}><Board p={[0,0,0]} w={11.0} bg="#2a0f14" frame="#e5233a" lines={[{t:"AI BUBBLE",s:96,c:"#ff9a8a"},{t:"CRACKING?",s:96,c:"#f5f7fa"}]}/></group>:null}
-{gK>0.02&&t<55.54?<group position={[1.2,8.4,-10.4]} scale={[gK,gK,1]}><Sign p={[0,0,0]} s={[11.0,0.95]} text="OR ONE GIANT FALLING BEHIND?" bg="#101828" fg="#ffd36a" size={60} frame="#c9a227"/></group>:null}
-{t<55.54?<Sign p={[1.2,16.4,-11]} s={[8.5,0.9]} text="THE MARKET WIRE" bg="#12081f" fg="#ffd36a" size={92} frame="#c9a227"/>:null}
-{nK>0.02?<group position={[1.2,7.6,-9.6]} scale={[nK,nK,1]}><Board p={[0,0,0]} w={11.4} bg="#2a0f14" frame="#e5233a" lines={[{t:"NOT FINANCIAL",s:104,c:"#ff9a8a"},{t:"ADVICE",s:104,c:"#ff9a8a"}]}/></group>:null}
+{aK>0.02&&t<50.72?<group position={[0.8,11.2,-10.6]} scale={[aK,aK,1]}><Board p={[0,0,0]} w={14.5} bg="#0d2f1a" frame="#2fd46a" lines={[{t:"YET ANTHROPIC",s:84,c:"#8affc1"},{t:"+4.1%",s:118,c:"#f5f7fa"}]}/></group>:null}
+{bK>0.02&&t<55.54?<group position={[0.8,11.6,-10.6]} scale={[bK,bK,1]}><Board p={[0,0,0]} w={14.5} bg="#2a0f14" frame="#e5233a" lines={[{t:"AI BUBBLE",s:96,c:"#ff9a8a"},{t:"CRACKING?",s:96,c:"#f5f7fa"}]}/></group>:null}
+{gK>0.02&&t<55.54?<group position={[0.8,7.8,-10.4]} scale={[gK,gK,1]}><Sign p={[0,0,0]} s={[14.5,1.25]} text="OR ONE GIANT FALLING BEHIND?" bg="#101828" fg="#ffd36a" size={60} frame="#c9a227"/></group>:null}
+{t<55.54?<Sign p={[0.8,15.6,-11]} s={[11.0,1.2]} text="THE MARKET WIRE" bg="#12081f" fg="#ffd36a" size={92} frame="#c9a227"/>:null}
+{nK>0.02?<group position={[0.8,8.8,-9.6]} scale={[nK,nK,1]}><Board p={[0,0,0]} w={15.0} bg="#2a0f14" frame="#e5233a" lines={[{t:"NOT FINANCIAL",s:104,c:"#ff9a8a"},{t:"ADVICE",s:104,c:"#ff9a8a"}]}/></group>:null}
 <Bull p={[-5.1,0,-3.5]} t={t} pose="shrug" s={0.7}/></>);};
 
 const CUTS=[0,8.02,22.83,36.67,47.02,56.95];
