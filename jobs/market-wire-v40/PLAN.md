@@ -48,3 +48,11 @@ AN ID NUMBER / LASTS A LIFETIME (payoff) clean; f1250 ACCOUNTANTS /
 110,000 MORE clean; f1620 18 NEW MEASURES / FROM THE GOVERNMENT +
 THE MARKET WIRE sign clean. No clipping, no z-fighting, no defects —
 no fix round needed; proceed to final render.
+
+Final render — run 47597231861 (SUCCESS, ~50 min):
+1080x1920, 30 fps, 57.58 s, 15.4 MB, -15.68 LUFS / -4.43 dBTP.
+Frame grabs from the FINAL MP4: hook f15 "21 BREACHES" big and clean;
+mid f950 "AN ID NUMBER / LASTS A LIFETIME" clean; final frame f1725
+NOT FINANCIAL ADVICE board big and centred, NOT covered by the bull
+(bull far left, small) — mandatory check PASS. FINAL.
+https://github.com/rsrizal2-ai/tdn-render/actions/runs/47597231861
