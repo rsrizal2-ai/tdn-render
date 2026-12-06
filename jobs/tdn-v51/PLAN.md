@@ -97,4 +97,15 @@ permanently suspended).
   S6 DEADLINE: 2034 board + 2034/DEC 31 tile + 3 children; S7 SAME HOUSE
   SINCE 1958 board + house + smiling family. No framing defects, no
   clipping, no z-fighting, captions synced at every frame.
-- Final render: run PENDING
+- Final render: run 47688355617 — first attempt FAILED at frame 1245
+  ("Timeout (30000ms) exceeded rendering the component", S6->S7 scene mount,
+  slow runner); re-ran failed job, SUCCEEDED in 1h25m7s
+  (https://github.com/rsrizal2-ai/tdn-render/actions/runs/47688355617).
+  MP4 downloaded + verified: 1080x1920, 30 fps, 1827 frames, 60.95 s,
+  20.0 MB, H.264 + AAC, -15.83 LUFS integrated / -5.13 dBTP (loudnorm on the
+  MP4 itself). Frame grabs from the MP4: hook 0.5 s ("$157 BILLION" +
+  "WARREN BUFFETT — OMAHA, NEBRASKA" clean), mid 30 s ("$5.5 BILLION — LAST
+  GIFT" stamp + 4 foundation tiles, caption synced), closing 60.2 s (THE
+  DAILY TOON NEWS brand sign fully visible) — all PASS. MP4 + kit files
+  placed in ~/workspace/the-daily-toon-news/fifty-first-video/. Worktree
+  ~/workspace/tdn-render-wt-tdn51 DELETED after verification.
