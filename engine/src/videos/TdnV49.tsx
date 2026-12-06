@@ -204,7 +204,7 @@ const S4 = ({ t, f }: Ctx) => {
     <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#16233a" line={0} />
     <House p={[0, 0, -6.6]} s={1.15} lit={false} />
     <PoliceCar p={[-3.0, 0, -3.2]} t={t} />
-    <Person p={[-4.6, 0, -1.2]} h={3.85} look={deputy1} f={f} pose={{ mood: "deadpan", arms: "down", lookX: 0.5 }} />
+    <Person p={[-4.2, 0, -1.6]} h={3.85} look={deputy1} f={f} pose={{ mood: "deadpan", arms: "down", lookX: 0.5 }} />
     <Person p={[4.6, 0, -2.4]} h={3.8} look={deputy2} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: -0.5 }} />
     {flash > 0.02 ? <Glow p={[0, 4.5, -6.0]} r={3.5} color="#ff5a3a" o={flash * 0.8} /> : null}
     {bK > 0.02 && t < 28.74 ? <group position={[0, 13.6, -11]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#0d2f47" frame="#38b6d9" lines={[{ t: "TWO HOURS OUTSIDE", s: 68, c: "#8ae8ff" }]} /></group> : null}
