@@ -44,3 +44,15 @@ TOON NEWS high at y=8.2.
 words.json sentence starts.
 **SFX:** 12 sparse events; mix normalised −15 LUFS (−15.5 measured, −1.5 dBTP).
 **Release slot:** FB 04:00 (batch 7 Dec 2026, FB Page The Daily Toon News only).
+
+**Stills QA:** run 47677553914 (round 1) — all 16 frames read; defects: (1)
+flank persons in S1–S5 and the speakers in S6/S7 were heads-only behind
+the witness table (floating-head look); (2) S8 closing sign text too small
+(size 100 on a 2904px canvas). Fixed: all flank/speaker persons moved in
+front of the witness table (z=-2.8/-2.6), closing sign size 100 -> 130,
+stills frame 210 -> 240 (board 1 at full pop). Run 47678331943 (round 2) —
+PASS, all 16 frames read: hook board, both count boards, 253 pages, Alice
+Huang, chips to China, admission, Ricketts pointing, Warren pointing,
+closing sign and brand sign all readable. No clipping, no out-of-frame
+persons, no z-fighting observed. Minor cosmetic (accepted): the S4 Glow
+reads as a soft wall light.
