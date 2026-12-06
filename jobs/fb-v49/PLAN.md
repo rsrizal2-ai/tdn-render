@@ -52,5 +52,21 @@ words.json sentence starts.
 **SFX:** 12 sparse events; mix normalised −15 LUFS.
 **Release slot:** FB 10:00 (batch 7 Dec 2026, FB Page The Daily Toon News only).
 
-**Stills QA:** (to be filled)
+**Stills QA:** run 47686756927 (round 1, 16 frames) — all read; defects: (1)
+S1/S4 cell persons heads-only (dark bodies lost on near-black floor); (2)
+S3 banker heads-only behind the desk (only his head showed); (3) S5 UN
+flags clipped at the frame edges (poles at x=±8.4); (4) S7 Christmas tree
+overlapped Heather (tree centred behind her) and the closing sign text
+"FIRST CHRISTMAS · HOME IN 18 YEARS" (36 chars) rendered small. Fixed:
+cell floors lightened (S1 #333a4a/#262b38, S4 #332a4a/#262038), cell
+persons moved to z=-2.8; banker moved out from behind the desk to
+[5.8, 0, -2.8] pointing, Ryan/Charles to z=-2.8; flags to x=±6.8 with the
+flag box centred on the pole; S2 officers pulled in to ±4.9; tree moved to
+the side and closing sign shortened to "FIRST CHRISTMAS AT HOME". Run
+47688367445 (round 2, 8 frames) — S1/S3/S4/S5 all PASS, but the tree at
+x=-7.6 was clipped out of frame (only a sliver at the left edge). Fixed:
+tree to x=-6.2 and tiers shrunk ~15%. Run 47689593987 (round 3, frames
+1260/1380/1420) — PASS: tree fully visible with star, closing sign and
+brand sign both readable. Minor cosmetic (accepted): Ryan stands in front
+of the tree's lower tier; the tree reads as a flat green cone silhouette.
 **Render:** (to be filled)
