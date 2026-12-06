@@ -219,8 +219,8 @@ const S8 = ({ t, f }: Ctx) => {
     <Person p={[-4.6, 0, -2.8]} h={3.7} look={official} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.9, armR: [0.9, 0.4], lookX: 0.5 }} />
     <Person p={[0, 0, -3.6]} h={3.7} look={officer} f={f} pose={{ mood: "deadpan", arms: "down", lookX: 0 }} />
     <Person p={[4.6, 0, -2.8]} h={3.7} look={survivor} f={f} pose={{ mood: "deadpan", arms: "chest", lookX: -0.5 }} />
-    {b0K > 0.02 && t < 55.68 ? <group position={[0, 12.8, -10.2]} scale={[b0K, b0K, 1]}><Board p={[0, 0, 0]} w={12.6} bg="#101828" frame="#c9a227" lines={[{ t: ""AN ACT OF JUSTICE"", s: 68, c: "#ffd36a" }, { t: "PRESIDENT TRUMP", s: 64, c: "#f5f7fa" }]} /></group> : null}
-    {b1K > 0.02 ? <group position={[0, 12.8, -10.2]} scale={[b1K, b1K, 1]}><Board p={[0, 0, 0]} w={12.6} bg="#101828" frame="#2fd46a" lines={[{ t: ""JUSTICE FINALLY", s: 72, c: "#8ae8a8" }, { t: "CAME TODAY"", s: 72, c: "#f5f7fa" }]} /></group> : null}
+    {b0K > 0.02 && t < 55.68 ? <group position={[0, 12.8, -10.2]} scale={[b0K, b0K, 1]}><Board p={[0, 0, 0]} w={12.6} bg="#101828" frame="#c9a227" lines={[{ t: "AN ACT OF JUSTICE", s: 68, c: "#ffd36a" }, { t: "PRESIDENT TRUMP", s: 64, c: "#f5f7fa" }]} /></group> : null}
+    {b1K > 0.02 ? <group position={[0, 12.8, -10.2]} scale={[b1K, b1K, 1]}><Board p={[0, 0, 0]} w={12.6} bg="#101828" frame="#2fd46a" lines={[{ t: "JUSTICE FINALLY", s: 72, c: "#8ae8a8" }, { t: "CAME TODAY", s: 72, c: "#f5f7fa" }]} /></group> : null}
   </>);
 };
 const K9: Key[] = [{ t: 57.47, pos: [0, 4.5, 18.2], look: [0, 4.6, -6], fov: 60 }, { t: 65.33, pos: [0, 4.3, 16.2], look: [0, 4.6, -6], fov: 58 }];
