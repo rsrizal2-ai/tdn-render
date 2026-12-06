@@ -71,9 +71,9 @@ const Base = () => (<>
   <Box p={[-8.2, 1.6, -11]} s={[5.4, 3.2, 2.4]} color="#33415e" line={1} />
   <Box p={[8.2, 1.6, -11]} s={[5.4, 3.2, 2.4]} color="#2c3850" line={1} />
   <Box p={[0, 1.1, -12.5]} s={[7, 2.2, 2.4]} color="#28324a" line={1} />
-  <Cyl p={[0, 4.6, -9.8]} rt={0.07} rb={0.07} h={9.2} color="#c9ccd4" line={0} />
-  <Box p={[0.85, 8.55, -9.8]} s={[1.7, 0.95, 0.08]} color="#2a3a6e" line={1} />
-  <Box p={[0.85, 8.85, -9.74]} s={[1.7, 0.32, 0.08]} color="#b03a3a" line={0} />
+  <Cyl p={[6.8, 4.6, -9.8]} rt={0.07} rb={0.07} h={9.2} color="#c9ccd4" line={0} />
+  <Box p={[7.65, 8.55, -9.8]} s={[1.7, 0.95, 0.08]} color="#2a3a6e" line={1} />
+  <Box p={[7.65, 8.85, -9.74]} s={[1.7, 0.32, 0.08]} color="#b03a3a" line={0} />
 </>);
 /* memorial candles for the thirteen */
 const Candles = ({ t }: { t: number }) => (<>
@@ -92,8 +92,7 @@ const S1 = ({ t, f }: Ctx) => {
   return (<>
     <Cam t={t} keys={K1} impacts={[[0.35, 0.09], [4.8999999999999995, 0.09]]} />
     <Lights warm="#ffe2b8" />
-    <Stars p={[0, 10.5, -12]} s={[26, 10]} t={t} />
-    <Floor kind="tile" a="#2a3448" b="#1e2638" unit={2.6} w={58} d={48} />
+    <Floor kind="tile" a="#46587e" b="#36466a" unit={2.6} w={58} d={48} />
     <Base />
     <Glow p={[0, 8.8, -9.6]} r={3.4} color="#ffb84a" o={0.22} />
     <Person p={[-4.6, 0, -2.8]} h={3.7} look={soldier} f={f} pose={{ mood: "deadpan", arms: "down", lookX: 0.5 }} />
@@ -110,7 +109,7 @@ const S2 = ({ t, f }: Ctx) => {
   return (<>
     <Cam t={t} keys={K2} impacts={[[7.3, 0.09], [10.6, 0.09]]} />
     <Lights warm="#ffe2b8" />
-    <Floor kind="tile" a="#2e3a52" b="#222c40" unit={2.6} w={58} d={48} />
+    <Floor kind="tile" a="#50648e" b="#3e5078" unit={2.6} w={58} d={48} />
     <Base />
     <Glow p={[0, 8.8, -9.6]} r={3.4} color="#ffb84a" o={0.22} />
     <Person p={[-4.6, 0, -2.8]} h={3.7} look={officer} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.9, armR: [0.9, 0.4], lookX: 0.5 }} />
@@ -127,7 +126,7 @@ const S3 = ({ t, f }: Ctx) => {
   return (<>
     <Cam t={t} keys={K3} impacts={[[15.0, 0.09], [20.200000000000003, 0.09]]} />
     <Lights warm="#ffe2b8" />
-    <Floor kind="tile" a="#3a2c48" b="#2c2138" unit={2.6} w={58} d={48} />
+    <Floor kind="tile" a="#624a78" b="#4e3a62" unit={2.6} w={58} d={48} />
     <Base />
     <Glow p={[0, 8.8, -9.6]} r={3.4} color="#ffb84a" o={0.22} />
     <Person p={[-4.6, 0, -2.8]} h={3.7} look={soldier} f={f} pose={{ mood: "worry", arms: "down", nerv: 0.4, sweat: 0.6, lookX: 0.5 }} />
@@ -144,8 +143,7 @@ const S4 = ({ t, f }: Ctx) => {
   return (<>
     <Cam t={t} keys={K4} impacts={[[22.1, 0.09], [25.400000000000002, 0.09]]} />
     <Lights warm="#ffe2b8" />
-    <Stars p={[0, 10.5, -12]} s={[26, 10]} t={t} />
-    <Floor kind="tile" a="#2a3448" b="#1e2638" unit={2.6} w={58} d={48} />
+    <Floor kind="tile" a="#46587e" b="#36466a" unit={2.6} w={58} d={48} />
     <Base />
     <Candles t={t} />
     <Glow p={[0, 8.8, -9.6]} r={3.4} color="#ffb84a" o={0.22} />
@@ -163,7 +161,7 @@ const S5 = ({ t, f }: Ctx) => {
   return (<>
     <Cam t={t} keys={K5} impacts={[[27.200000000000003, 0.09], [32.800000000000004, 0.09]]} />
     <Lights warm="#ffe2b8" />
-    <Floor kind="tile" a="#2e3a52" b="#222c40" unit={2.6} w={58} d={48} />
+    <Floor kind="tile" a="#50648e" b="#3e5078" unit={2.6} w={58} d={48} />
     <Base />
     <Glow p={[0, 8.8, -9.6]} r={3.4} color="#ffb84a" o={0.22} />
     <Person p={[-4.8, 0, -2.8]} h={3.7} look={soldier} f={f} pose={{ mood: "deadpan", arms: "down", lookX: 0.5 }} />
@@ -180,7 +178,7 @@ const S6 = ({ t, f }: Ctx) => {
   return (<>
     <Cam t={t} keys={K6} impacts={[[36.6, 0.09]]} />
     <Lights warm="#ffe2b8" />
-    <Floor kind="tile" a="#3a2c48" b="#2c2138" unit={2.6} w={58} d={48} />
+    <Floor kind="tile" a="#624a78" b="#4e3a62" unit={2.6} w={58} d={48} />
     <Base />
     <Glow p={[0, 8.8, -9.6]} r={3.4} color="#ffb84a" o={0.22} />
     <Person p={[-4.6, 0, -2.8]} h={3.7} look={family1} f={f} pose={{ mood: "worry", arms: "chest", nerv: 0.4, sweat: 0.6, lookX: 0.5 }} />
@@ -196,7 +194,7 @@ const S7 = ({ t, f }: Ctx) => {
   return (<>
     <Cam t={t} keys={K7} impacts={[[43.6, 0.09], [46.6, 0.09]]} />
     <Lights warm="#ffe2b8" />
-    <Floor kind="tile" a="#2a3448" b="#1e2638" unit={2.6} w={58} d={48} />
+    <Floor kind="tile" a="#46587e" b="#36466a" unit={2.6} w={58} d={48} />
     <Base />
     <Glow p={[0, 8.8, -9.6]} r={3.4} color="#ffb84a" o={0.22} />
     <Person p={[-4.6, 0, -2.8]} h={3.7} look={lawyer} f={f} pose={{ mood: "worry", arms: "point", armK: 0.9, armR: [0.9, 0.4], nerv: 0.4, sweat: 0.6, lookX: 0.5 }} />
@@ -213,7 +211,7 @@ const S8 = ({ t, f }: Ctx) => {
   return (<>
     <Cam t={t} keys={K8} impacts={[[53.4, 0.09], [55.9, 0.09]]} />
     <Lights warm="#ffe2b8" />
-    <Floor kind="tile" a="#2e3a52" b="#222c40" unit={2.6} w={58} d={48} />
+    <Floor kind="tile" a="#50648e" b="#3e5078" unit={2.6} w={58} d={48} />
     <Base />
     <Glow p={[0, 8.8, -9.6]} r={3.4} color="#ffb84a" o={0.22} />
     <Person p={[-4.6, 0, -2.8]} h={3.7} look={official} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.9, armR: [0.9, 0.4], lookX: 0.5 }} />
@@ -230,9 +228,8 @@ const S9 = ({ t, f }: Ctx) => {
   return (<>
     <Cam t={t} keys={K9} />
     <Lights warm="#ffe9c4" />
-    <Stars p={[0, 10.5, -12]} s={[26, 10]} t={t} />
-    <Floor kind="tile" a="#2a3448" b="#1e2638" unit={2.6} w={60} d={52} />
-    <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#141c2e" line={0} />
+    <Floor kind="tile" a="#46587e" b="#36466a" unit={2.6} w={60} d={52} />
+    <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#26355a" line={0} />
     <Glow p={[0, 6.8, -10.6]} r={4.4} color="#ffb84a" o={0.35} />
     <Building p={[-8.6, 0, -11.5]} s={[3.6, 7.5, 3]} color="#23233a" seed={3} />
     <Building p={[8.8, 0, -11.5]} s={[3.4, 9.0, 3]} color="#1d1d30" seed={7} />
@@ -252,15 +249,15 @@ export const TdnV52: React.FC = () => {
   return (
     <AbsoluteFill style={{ background: "#000" }}>
       <Audio src={staticFile("mix.wav")} />
-      <Scene first start={CUTS[0]} end={CUTS[1]} bg="#141c2e">{(c) => <S1 {...c} />}</Scene>
-      <Scene start={CUTS[1]} end={CUTS[2]} bg="#1a2438">{(c) => <S2 {...c} />}</Scene>
-      <Scene start={CUTS[2]} end={CUTS[3]} bg="#241a2e">{(c) => <S3 {...c} />}</Scene>
-      <Scene start={CUTS[3]} end={CUTS[4]} bg="#141c2e" trans="zoom">{(c) => <S4 {...c} />}</Scene>
-      <Scene start={CUTS[4]} end={CUTS[5]} bg="#1a2438">{(c) => <S5 {...c} />}</Scene>
-      <Scene start={CUTS[5]} end={CUTS[6]} bg="#241a2e">{(c) => <S6 {...c} />}</Scene>
-      <Scene start={CUTS[6]} end={CUTS[7]} bg="#141c2e" trans="zoom">{(c) => <S7 {...c} />}</Scene>
-      <Scene start={CUTS[7]} end={CUTS[8]} bg="#1a2438">{(c) => <S8 {...c} />}</Scene>
-      <Scene start={CUTS[8]} end={CUTS[9]} bg="#0c1626" trans="zoom">{(c) => <S9 {...c} />}</Scene>
+      <Scene first start={CUTS[0]} end={CUTS[1]} bg="#26355a">{(c) => <S1 {...c} />}</Scene>
+      <Scene start={CUTS[1]} end={CUTS[2]} bg="#2e4066">{(c) => <S2 {...c} />}</Scene>
+      <Scene start={CUTS[2]} end={CUTS[3]} bg="#453058">{(c) => <S3 {...c} />}</Scene>
+      <Scene start={CUTS[3]} end={CUTS[4]} bg="#26355a" trans="zoom">{(c) => <S4 {...c} />}</Scene>
+      <Scene start={CUTS[4]} end={CUTS[5]} bg="#2e4066">{(c) => <S5 {...c} />}</Scene>
+      <Scene start={CUTS[5]} end={CUTS[6]} bg="#453058">{(c) => <S6 {...c} />}</Scene>
+      <Scene start={CUTS[6]} end={CUTS[7]} bg="#26355a" trans="zoom">{(c) => <S7 {...c} />}</Scene>
+      <Scene start={CUTS[7]} end={CUTS[8]} bg="#2e4066">{(c) => <S8 {...c} />}</Scene>
+      <Scene start={CUTS[8]} end={CUTS[9]} bg="#1c2a4a" trans="zoom">{(c) => <S9 {...c} />}</Scene>
       <Grade t={t} shaft={false} tint="rgba(255,190,110,.05)" />
       <Captions />
     </AbsoluteFill>
