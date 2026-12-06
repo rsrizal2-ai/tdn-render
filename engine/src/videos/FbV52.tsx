@@ -78,7 +78,7 @@ const Stands = () => (<>
 </>);
 
 const K1: Key[] = [
-  { t: 0, pos: [0, 4.4, 15.4], look: [0, 4.4, -6], fov: 60 },
+  { t: 0, pos: [0, 4.0, 11.8], look: [0, 3.9, -5], fov: 60 },
   { t: 6.54, pos: [0.0, 4.2, 13.4], look: [0, 4.4, -6], fov: 58 },
 ];
 const S1 = ({ t, f }: Ctx) => {
@@ -91,16 +91,16 @@ const S1 = ({ t, f }: Ctx) => {
     <Stands />
     <Glow p={[0, 8.6, -9.6]} r={3.4} color="#2a7ae8" o={0.35} />
     <Ball p={[0, 0.3, -1.2]} />
-    <Person p={[-4.6, 0, -3]} h={3.7} look={blue1} f={f} pose={{ mood: "grin", arms: "head" }} />
-    <Person p={[0, 0, -3]} h={3.7} look={blue2} f={f} pose={{ mood: "laugh", arms: "head" }} />
-    <Person p={[4.6, 0, -3]} h={3.7} look={red1} f={f} pose={{ mood: "shock", arms: "head", nerv: 0.6, sweat: 0.9 }} />
-    { b0K > 0.02 && t < 3.55 ? <group position={[0, 12.8, -10.2]} scale={[b0K, b0K, 1]}><Board p={[0,0,0]} w={12.6} bg="#0a1428" frame="#ffd36a" lines={[{ t: "CHELSEA 3 - 0", s: 118, c: "#8ab8ff" }, { t: "LIVERPOOL", s: 104, c: "#ff8a8a" }]} /></group> : null }
-    { b1K > 0.02 ? <group position={[0, 12.8, -10.2]} scale={[b1K, b1K, 1]}><Board p={[0,0,0]} w={12.6} bg="#0a1428" frame="#ffd36a" lines={[{ t: "BIGGEST BEATING", s: 92, c: "#f5f7fa" }, { t: "IN 21 YEARS", s: 104, c: "#ffd36a" }]} /></group> : null }
+    <Person p={[-4.6, 0, -3]} h={4.3} look={blue1} f={f} pose={{ mood: "grin", arms: "head" }} />
+    <Person p={[0, 0, -3]} h={4.3} look={blue2} f={f} pose={{ mood: "laugh", arms: "head" }} />
+    <Person p={[4.6, 0, -3]} h={4.3} look={red1} f={f} pose={{ mood: "shock", arms: "head", nerv: 0.6, sweat: 0.9 }} />
+    { b0K > 0.02 && t < 3.55 ? <group position={[0, 10.0, -9.2]} scale={[b0K, b0K, 1]}><Board p={[0,0,0]} w={12.6} bg="#0a1428" frame="#ffd36a" lines={[{ t: "CHELSEA 3 - 0", s: 118, c: "#8ab8ff" }, { t: "LIVERPOOL", s: 104, c: "#ff8a8a" }]} /></group> : null }
+    { b1K > 0.02 ? <group position={[0, 10.0, -9.2]} scale={[b1K, b1K, 1]}><Board p={[0,0,0]} w={12.6} bg="#0a1428" frame="#ffd36a" lines={[{ t: "BIGGEST BEATING", s: 92, c: "#f5f7fa" }, { t: "IN 21 YEARS", s: 104, c: "#ffd36a" }]} /></group> : null }
   </>);
 };
 
 const K2: Key[] = [
-  { t: 6.54, pos: [0, 4.4, 15.4], look: [0, 4.4, -6], fov: 60 },
+  { t: 6.54, pos: [0, 4.0, 11.8], look: [0, 3.9, -5], fov: 60 },
   { t: 10.47, pos: [0.0, 4.2, 13.4], look: [0, 4.4, -6], fov: 58 },
 ];
 const S2 = ({ t, f }: Ctx) => {
@@ -112,15 +112,15 @@ const S2 = ({ t, f }: Ctx) => {
     <Stands />
     <Goal p={[0, 0, -7.5]} />
     <Ball p={[0.8, 3.4, -4.5]} />
-    <Person p={[-4.6, 0, -3]} h={3.7} look={red2} f={f} pose={{ mood: "worry", arms: "down", nerv: 0.5, sweat: 0.7 }} />
-    <Person p={[0, 0, -3]} h={3.7} look={blue1} f={f} pose={{ mood: "grin", arms: "head" }} />
-    <Person p={[4.6, 0, -3]} h={3.7} look={blue2} f={f} pose={{ mood: "grin", arms: "point", armK: 0.9, armR: [0.9, 0.5] }} />
-    { b0K > 0.02 ? <group position={[0, 12.8, -10.2]} scale={[b0K, b0K, 1]}><Board p={[0,0,0]} w={12.6} bg="#0a1428" frame="#2a7ae8" lines={[{ t: "CAICEDO HEADER", s: 92, c: "#8ab8ff" }, { t: "17 MINUTES - 1-0", s: 88, c: "#f5f7fa" }]} /></group> : null }
+    <Person p={[-4.6, 0, -3]} h={4.3} look={red2} f={f} pose={{ mood: "worry", arms: "down", nerv: 0.5, sweat: 0.7 }} />
+    <Person p={[0, 0, -3]} h={4.3} look={blue1} f={f} pose={{ mood: "grin", arms: "head" }} />
+    <Person p={[4.6, 0, -3]} h={4.3} look={blue2} f={f} pose={{ mood: "grin", arms: "point", armK: 0.9, armR: [0.9, 0.5] }} />
+    { b0K > 0.02 ? <group position={[0, 10.0, -9.2]} scale={[b0K, b0K, 1]}><Board p={[0,0,0]} w={12.6} bg="#0a1428" frame="#2a7ae8" lines={[{ t: "CAICEDO HEADER", s: 92, c: "#8ab8ff" }, { t: "17 MINUTES - 1-0", s: 88, c: "#f5f7fa" }]} /></group> : null }
   </>);
 };
 
 const K3: Key[] = [
-  { t: 10.47, pos: [0, 4.4, 15.4], look: [0, 4.4, -6], fov: 60 },
+  { t: 10.47, pos: [0, 4.0, 11.8], look: [0, 3.9, -5], fov: 60 },
   { t: 18.62, pos: [0.0, 4.2, 13.4], look: [0, 4.4, -6], fov: 58 },
 ];
 const S3 = ({ t, f }: Ctx) => {
@@ -133,16 +133,16 @@ const S3 = ({ t, f }: Ctx) => {
     <Stands />
     <Box p={[4.2, 3.6, -2.2]} s={[0.55, 0.8, 0.06]} color="#e5233a" line={1} />
     <Ball p={[-2, 0.3, -1]} />
-    <Person p={[-5, 0, -3]} h={3.7} look={blue2} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.9, armR: [0.9, 0.4] }} />
-    <Person p={[0, 0, -3]} h={3.7} look={red1} f={f} pose={{ mood: "angry", arms: "down", nerv: 0.6, sweat: 0.9 }} />
-    <Person p={[5, 0, -3]} h={3.7} look={ref} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.95, armR: [-0.9, 0.6] }} />
-    { b0K > 0.02 && t < 14.1 ? <group position={[0, 12.8, -10.2]} scale={[b0K, b0K, 1]}><Board p={[0,0,0]} w={12.6} bg="#0a1428" frame="#c8102e" lines={[{ t: "LIVERPOOL CHASING", s: 84, c: "#ff8a8a" }, { t: "SHADOWS", s: 104, c: "#f5f7fa" }]} /></group> : null }
-    { b1K > 0.02 ? <group position={[0, 12.8, -10.2]} scale={[b1K, b1K, 1]}><Board p={[0,0,0]} w={12.6} bg="#0a1428" frame="#e5233a" lines={[{ t: "BARCOLA SENT OFF", s: 88, c: "#ff8a8a" }, { t: "60 MINUTES - RED CARD", s: 72, c: "#f5f7fa" }]} /></group> : null }
+    <Person p={[-5, 0, -3]} h={4.3} look={blue2} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.9, armR: [0.9, 0.4] }} />
+    <Person p={[0, 0, -3]} h={4.3} look={red1} f={f} pose={{ mood: "angry", arms: "down", nerv: 0.6, sweat: 0.9 }} />
+    <Person p={[5, 0, -3]} h={4.3} look={ref} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.95, armR: [-0.9, 0.6] }} />
+    { b0K > 0.02 && t < 14.1 ? <group position={[0, 10.0, -9.2]} scale={[b0K, b0K, 1]}><Board p={[0,0,0]} w={12.6} bg="#0a1428" frame="#c8102e" lines={[{ t: "LIVERPOOL CHASING", s: 84, c: "#ff8a8a" }, { t: "SHADOWS", s: 104, c: "#f5f7fa" }]} /></group> : null }
+    { b1K > 0.02 ? <group position={[0, 10.0, -9.2]} scale={[b1K, b1K, 1]}><Board p={[0,0,0]} w={12.6} bg="#0a1428" frame="#e5233a" lines={[{ t: "BARCOLA SENT OFF", s: 88, c: "#ff8a8a" }, { t: "60 MINUTES - RED CARD", s: 72, c: "#f5f7fa" }]} /></group> : null }
   </>);
 };
 
 const K4: Key[] = [
-  { t: 18.62, pos: [0, 4.4, 15.4], look: [0, 4.4, -6], fov: 60 },
+  { t: 18.62, pos: [0, 4.0, 11.8], look: [0, 3.9, -5], fov: 60 },
   { t: 24.43, pos: [0.0, 4.2, 13.4], look: [0, 4.4, -6], fov: 58 },
 ];
 const S4 = ({ t, f }: Ctx) => {
@@ -155,16 +155,16 @@ const S4 = ({ t, f }: Ctx) => {
     <Stands />
     <Goal p={[0, 0, -7.5]} />
     <Ball p={[1.6, 0.3, -5.5]} />
-    <Person p={[-4.6, 0, -3]} h={3.7} look={red2} f={f} pose={{ mood: "gulp", arms: "chest", nerv: 0.6, sweat: 0.9 }} />
-    <Person p={[0, 0, -3]} h={3.7} look={blue2} f={f} pose={{ mood: "grin", arms: "head" }} />
-    <Person p={[4.6, 0, -3]} h={3.7} look={blue1} f={f} pose={{ mood: "laugh", arms: "head" }} />
-    { b0K > 0.02 && t < 21.0 ? <group position={[0, 12.8, -10.2]} scale={[b0K, b0K, 1]}><Board p={[0,0,0]} w={12.6} bg="#0a1428" frame="#e5233a" lines={[{ t: "TEN MEN", s: 118, c: "#ff8a8a" }, { t: "THEY COLLAPSED", s: 88, c: "#f5f7fa" }]} /></group> : null }
-    { b1K > 0.02 ? <group position={[0, 12.8, -10.2]} scale={[b1K, b1K, 1]}><Board p={[0,0,0]} w={12.6} bg="#0a1428" frame="#2a7ae8" lines={[{ t: "EMEGHA 82'", s: 118, c: "#8ab8ff" }, { t: "2-0 - GAME OVER", s: 84, c: "#f5f7fa" }]} /></group> : null }
+    <Person p={[-4.6, 0, -3]} h={4.3} look={red2} f={f} pose={{ mood: "gulp", arms: "chest", nerv: 0.6, sweat: 0.9 }} />
+    <Person p={[0, 0, -3]} h={4.3} look={blue2} f={f} pose={{ mood: "grin", arms: "head" }} />
+    <Person p={[4.6, 0, -3]} h={4.3} look={blue1} f={f} pose={{ mood: "laugh", arms: "head" }} />
+    { b0K > 0.02 && t < 21.0 ? <group position={[0, 10.0, -9.2]} scale={[b0K, b0K, 1]}><Board p={[0,0,0]} w={12.6} bg="#0a1428" frame="#e5233a" lines={[{ t: "TEN MEN", s: 118, c: "#ff8a8a" }, { t: "THEY COLLAPSED", s: 88, c: "#f5f7fa" }]} /></group> : null }
+    { b1K > 0.02 ? <group position={[0, 10.0, -9.2]} scale={[b1K, b1K, 1]}><Board p={[0,0,0]} w={12.6} bg="#0a1428" frame="#2a7ae8" lines={[{ t: "EMEGHA 82'", s: 118, c: "#8ab8ff" }, { t: "2-0 - GAME OVER", s: 84, c: "#f5f7fa" }]} /></group> : null }
   </>);
 };
 
 const K5: Key[] = [
-  { t: 24.43, pos: [0, 4.4, 15.4], look: [0, 4.4, -6], fov: 60 },
+  { t: 24.43, pos: [0, 4.0, 11.8], look: [0, 3.9, -5], fov: 60 },
   { t: 31.94, pos: [0.0, 4.2, 13.4], look: [0, 4.4, -6], fov: 58 },
 ];
 const S5 = ({ t, f }: Ctx) => {
@@ -177,16 +177,16 @@ const S5 = ({ t, f }: Ctx) => {
     <Stands />
     <Goal p={[0, 0, -7.5]} />
     <Ball p={[-1.2, 1.6, -5]} />
-    <Person p={[-4.6, 0, -3]} h={3.7} look={blue1} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.9, armR: [0.9, 0.4] }} />
-    <Person p={[0, 0, -3]} h={3.7} look={blue2} f={f} pose={{ mood: "grin", arms: "head" }} />
-    <Person p={[4.6, 0, -3]} h={3.7} look={red1} f={f} pose={{ mood: "shock", arms: "head", nerv: 0.6, sweat: 0.9 }} />
-    { b0K > 0.02 && t < 28.3 ? <group position={[0, 12.8, -10.2]} scale={[b0K, b0K, 1]}><Board p={[0,0,0]} w={12.6} bg="#0a1428" frame="#2a7ae8" lines={[{ t: "ESTEVAO 87'", s: 118, c: "#8ab8ff" }, { t: "3-0 - BURIED IT", s: 84, c: "#f5f7fa" }]} /></group> : null }
-    { b1K > 0.02 ? <group position={[0, 12.8, -10.2]} scale={[b1K, b1K, 1]}><Board p={[0,0,0]} w={12.6} bg="#0a1428" frame="#ffd36a" lines={[{ t: "CAICEDO TACKLE", s: 92, c: "#ffd36a" }, { t: "STARTED THE MOVE", s: 80, c: "#f5f7fa" }]} /></group> : null }
+    <Person p={[-4.6, 0, -3]} h={4.3} look={blue1} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.9, armR: [0.9, 0.4] }} />
+    <Person p={[0, 0, -3]} h={4.3} look={blue2} f={f} pose={{ mood: "grin", arms: "head" }} />
+    <Person p={[4.6, 0, -3]} h={4.3} look={red1} f={f} pose={{ mood: "shock", arms: "head", nerv: 0.6, sweat: 0.9 }} />
+    { b0K > 0.02 && t < 28.3 ? <group position={[0, 10.0, -9.2]} scale={[b0K, b0K, 1]}><Board p={[0,0,0]} w={12.6} bg="#0a1428" frame="#2a7ae8" lines={[{ t: "ESTEVAO 87'", s: 118, c: "#8ab8ff" }, { t: "3-0 - BURIED IT", s: 84, c: "#f5f7fa" }]} /></group> : null }
+    { b1K > 0.02 ? <group position={[0, 10.0, -9.2]} scale={[b1K, b1K, 1]}><Board p={[0,0,0]} w={12.6} bg="#0a1428" frame="#ffd36a" lines={[{ t: "CAICEDO TACKLE", s: 92, c: "#ffd36a" }, { t: "STARTED THE MOVE", s: 80, c: "#f5f7fa" }]} /></group> : null }
   </>);
 };
 
 const K6: Key[] = [
-  { t: 31.94, pos: [0, 4.4, 15.4], look: [0, 4.4, -6], fov: 60 },
+  { t: 31.94, pos: [0, 4.0, 11.8], look: [0, 3.9, -5], fov: 60 },
   { t: 34.71, pos: [0.0, 4.2, 13.4], look: [0, 4.4, -6], fov: 58 },
 ];
 const S6 = ({ t, f }: Ctx) => {
@@ -196,15 +196,15 @@ const S6 = ({ t, f }: Ctx) => {
     <Lights warm="#fff2d8" />
     <Floor kind="tile" a="#145c2c" b="#0f4a22" unit={2.6} w={58} d={48} />
     <Stands />
-    <Person p={[-4.6, 0, -3]} h={3.7} look={blue1} f={f} pose={{ mood: "laugh", arms: "head" }} />
-    <Person p={[0, 0, -3]} h={3.7} look={red1} f={f} pose={{ mood: "gulp", arms: "chest", nerv: 0.6, sweat: 0.9 }} />
-    <Person p={[4.6, 0, -3]} h={3.7} look={blue2} f={f} pose={{ mood: "grin", arms: "head" }} />
-    { b0K > 0.02 ? <group position={[0, 12.8, -10.2]} scale={[b0K, b0K, 1]}><Board p={[0,0,0]} w={12.6} bg="#0a1428" frame="#ffd36a" lines={[{ t: "3-0. TEN MEN.", s: 118, c: "#ffd36a" }, { t: "TOTAL HUMILIATION", s: 80, c: "#f5f7fa" }]} /></group> : null }
+    <Person p={[-4.6, 0, -3]} h={4.3} look={blue1} f={f} pose={{ mood: "laugh", arms: "head" }} />
+    <Person p={[0, 0, -3]} h={4.3} look={red1} f={f} pose={{ mood: "gulp", arms: "chest", nerv: 0.6, sweat: 0.9 }} />
+    <Person p={[4.6, 0, -3]} h={4.3} look={blue2} f={f} pose={{ mood: "grin", arms: "head" }} />
+    { b0K > 0.02 ? <group position={[0, 10.0, -9.2]} scale={[b0K, b0K, 1]}><Board p={[0,0,0]} w={12.6} bg="#0a1428" frame="#ffd36a" lines={[{ t: "3-0. TEN MEN.", s: 118, c: "#ffd36a" }, { t: "TOTAL HUMILIATION", s: 80, c: "#f5f7fa" }]} /></group> : null }
   </>);
 };
 
 const K7: Key[] = [
-  { t: 34.71, pos: [0, 4.4, 15.4], look: [0, 4.4, -6], fov: 60 },
+  { t: 34.71, pos: [0, 4.0, 11.8], look: [0, 3.9, -5], fov: 60 },
   { t: 39.53, pos: [0.0, 4.2, 13.4], look: [0, 4.4, -6], fov: 58 },
 ];
 const S7 = ({ t, f }: Ctx) => {
@@ -215,10 +215,10 @@ const S7 = ({ t, f }: Ctx) => {
     <Floor kind="tile" a="#1e7a3a" b="#176030" unit={2.6} w={58} d={48} />
     <Stands />
     <Ball p={[0, 0.3, -1.2]} />
-    <Person p={[-4.6, 0, -3]} h={3.7} look={amber} f={f} pose={{ mood: "grin", arms: "head" }} />
-    <Person p={[0, 0, -3]} h={3.7} look={amber} f={f} pose={{ mood: "laugh", arms: "head" }} />
-    <Person p={[4.6, 0, -3]} h={3.7} look={red2} f={f} pose={{ mood: "shock", arms: "head", nerv: 0.5, sweat: 0.8 }} />
-    { b0K > 0.02 ? <group position={[0, 12.8, -10.2]} scale={[b0K, b0K, 1]}><Board p={[0,0,0]} w={12.6} bg="#0a1428" frame="#e8a020" lines={[{ t: "HULL 2-0 AWAY", s: 104, c: "#ffd36a" }, { t: "12 UNBEATEN - ENDED", s: 76, c: "#f5f7fa" }]} /></group> : null }
+    <Person p={[-4.6, 0, -3]} h={4.3} look={amber} f={f} pose={{ mood: "grin", arms: "head" }} />
+    <Person p={[0, 0, -3]} h={4.3} look={amber} f={f} pose={{ mood: "laugh", arms: "head" }} />
+    <Person p={[4.6, 0, -3]} h={4.3} look={red2} f={f} pose={{ mood: "shock", arms: "head", nerv: 0.5, sweat: 0.8 }} />
+    { b0K > 0.02 ? <group position={[0, 10.0, -9.2]} scale={[b0K, b0K, 1]}><Board p={[0,0,0]} w={12.6} bg="#0a1428" frame="#e8a020" lines={[{ t: "HULL 2-0 AWAY", s: 104, c: "#ffd36a" }, { t: "12 UNBEATEN - ENDED", s: 76, c: "#f5f7fa" }]} /></group> : null }
   </>);
 };
 
@@ -238,12 +238,12 @@ const S8 = ({ t, f }: Ctx) => {
     <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#0a1a3a" line={0} />
     <Glow p={[0, 6.8, -10.6]} r={4.4} color="#2a7ae8" o={0.4} />
     <Stands />
-    <Person p={[-5.2, 0, -5.2]} h={3.6} look={blue1} f={f} pose={{ mood: "grin", arms: "head" }} />
-    <Person p={[5.2, 0, -5.2]} h={3.6} look={red1} f={f} pose={{ mood: "worry", arms: "chest", nerv: 0.5, sweat: 0.8 }} />
+    <Person p={[-5.2, 0, -5.2]} h={4.2} look={blue1} f={f} pose={{ mood: "grin", arms: "head" }} />
+    <Person p={[5.2, 0, -5.2]} h={4.2} look={red1} f={f} pose={{ mood: "worry", arms: "chest", nerv: 0.5, sweat: 0.8 }} />
     <Plant p={[-9.2, 0, -3.6]} />
     <Plant p={[9.2, 0, -3.6]} />
-    {b0K > 0.02 && t < 41.2 ? <group position={[0, 11.4, -9.6]} scale={[b0K, b0K, 1]}><Board p={[0,0,0]} w={12.6} bg="#0a1428" frame="#2a7ae8" lines={[{ t: "CHELSEA ARE BACK", s: 92, c: "#8ab8ff" }, { t: "3-0 WINNERS", s: 92, c: "#f5f7fa" }]} /></group> : null}
-    {b1K > 0.02 && t < 43.1 ? <group position={[0, 11.4, -9.6]} scale={[b1K, b1K, 1]}><Board p={[0,0,0]} w={12.6} bg="#0a1428" frame="#c8102e" lines={[{ t: "TITLE RACE?", s: 104, c: "#ff8a8a" }, { t: "MUCH HARDER NOW", s: 84, c: "#f5f7fa" }]} /></group> : null}
+    {b0K > 0.02 && t < 41.2 ? <group position={[0, 9.8, -8.6]} scale={[b0K, b0K, 1]}><Board p={[0,0,0]} w={12.6} bg="#0a1428" frame="#2a7ae8" lines={[{ t: "CHELSEA ARE BACK", s: 92, c: "#8ab8ff" }, { t: "3-0 WINNERS", s: 92, c: "#f5f7fa" }]} /></group> : null}
+    {b1K > 0.02 && t < 43.1 ? <group position={[0, 9.8, -8.6]} scale={[b1K, b1K, 1]}><Board p={[0,0,0]} w={12.6} bg="#0a1428" frame="#c8102e" lines={[{ t: "TITLE RACE?", s: 104, c: "#ff8a8a" }, { t: "MUCH HARDER NOW", s: 84, c: "#f5f7fa" }]} /></group> : null}
     {brandK > 0.02 ? <group position={[0, 9.4, -6.5]} scale={[brandK, brandK, 1]}><Sign p={[0, 0, 0]} s={[10.6, 1.15]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={170} frame="#7a4a8c" /></group> : null}
   </>);
 };
