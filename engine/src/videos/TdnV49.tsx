@@ -119,8 +119,8 @@ const S1 = ({ t, f }: Ctx) => {
     <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#241430" line={0} />
     <Glow p={[0, 8.5, -9.5]} r={4.0} color="#c9a227" o={0.3} />
     <House p={[0, 0, -6.6]} s={1.15} />
-    <Person p={[-5.8, 0, -2.4]} h={3.85} look={deputy1} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5 }} />
-    <Person p={[5.8, 0, -2.4]} h={3.8} look={deputy2} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.5, nerv: 0.3 }} />
+    <Person p={[-4.6, 0, -2.4]} h={3.85} look={deputy1} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5 }} />
+    <Person p={[4.6, 0, -2.4]} h={3.8} look={deputy2} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.5, nerv: 0.3 }} />
     <Plant p={[-9.2, 0, -3.6]} />
     <Plant p={[9.2, 0, -3.6]} />
     <Sign p={[0, 17.4, -12]} s={[12.4, 0.95]} text="CONROE, TEXAS — FRIDAY DEC 4" bg="#101828" fg="#ffd36a" size={72} frame="#c9a227" />
@@ -148,7 +148,7 @@ const S2 = ({ t, f }: Ctx) => {
     <Person p={[-0.6, 0, -2.4]} h={2.3} look={kid1} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.5, nerv: 0.3 }} />
     <Person p={[1.6, 0, -2.4]} h={2.1} look={kid2} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.5, nerv: 0.3 }} />
     <Person p={[3.6, 0, -2.4]} h={2.5} look={kid3} f={f} pose={{ mood: "worry", arms: "chest", lookX: -0.5, nerv: 0.3 }} />
-    <Person p={[6.4, 0, -3.4]} h={3.9} look={caples} f={f} pose={{ mood: "angry", arms: "point", armK: 0.9, armR: [0.9, 0.4], lookX: -0.5 }} />
+    <Person p={[4.9, 0, -3.4]} h={3.9} look={caples} f={f} pose={{ mood: "angry", arms: "point", armK: 0.9, armR: [0.9, 0.4], lookX: -0.5 }} />
     <Plant p={[-9.2, 0, -3.6]} />
     {bK > 0.02 && t < 15.81 ? <group position={[0, 13.6, -11]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#101828" frame="#c9a227" lines={[{ t: "AGES 9, 11 AND 18", s: 68, c: "#ffd36a" }]} /></group> : null}
     {sK > 0.02 ? <group position={[0, 9.6, -9.9]} scale={[sK, sK, 1]}><Stamp p={[0, 0, 0]} w={12.6} text="HELD AT GUNPOINT" color="#e5233a" /></group> : null}
@@ -180,8 +180,8 @@ const S3 = ({ t, f }: Ctx) => {
       c.fillText("2025", W / 2, H / 2 - 40); c.font = "900 34px Inter, Arial"; c.fillText("PAROLED", W / 2, H / 2 + 40);
     }} />
     <Person p={[0, 0, -2.6]} h={3.95} look={caples} f={f} pose={{ mood: "angry", arms: "down", lookX: 0 }} />
-    <Person p={[-5.8, 0, -2.4]} h={3.85} look={deputy1} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5 }} />
-    <Person p={[5.8, 0, -2.4]} h={3.8} look={deputy2} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.5 }} />
+    <Person p={[-4.6, 0, -2.4]} h={3.85} look={deputy1} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5 }} />
+    <Person p={[4.6, 0, -2.4]} h={3.8} look={deputy2} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.5 }} />
     <Plant p={[-9.2, 0, -3.6]} />
     {bK > 0.02 && t < 20.15 ? <group position={[0, 13.6, -11]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#101828" frame="#e5233a" lines={[{ t: "BUCK CAPLES, 45", s: 68, c: "#ff6a7a" }]} /></group> : null}
     {sK > 0.02 ? <group position={[0, 9.6, -9.9]} scale={[sK, sK, 1]}><Stamp p={[0, 0, 0]} w={12.6} text="PAROLED AFTER 10 YEARS" color="#c9a227" /></group> : null}
@@ -203,9 +203,9 @@ const S4 = ({ t, f }: Ctx) => {
     <Floor kind="tile" a="#101c2e" b="#0c1524" unit={2.6} w={60} d={52} />
     <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#16233a" line={0} />
     <House p={[0, 0, -6.6]} s={1.15} lit={false} />
-    <PoliceCar p={[-5.2, 0, -3.2]} t={t} />
-    <Person p={[-5.8, 0, -1.2]} h={3.85} look={deputy1} f={f} pose={{ mood: "deadpan", arms: "down", lookX: 0.5 }} />
-    <Person p={[5.6, 0, -2.4]} h={3.8} look={deputy2} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: -0.5 }} />
+    <PoliceCar p={[-3.0, 0, -3.2]} t={t} />
+    <Person p={[-4.6, 0, -1.2]} h={3.85} look={deputy1} f={f} pose={{ mood: "deadpan", arms: "down", lookX: 0.5 }} />
+    <Person p={[4.6, 0, -2.4]} h={3.8} look={deputy2} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: -0.5 }} />
     {flash > 0.02 ? <Glow p={[0, 4.5, -6.0]} r={3.5} color="#ff5a3a" o={flash * 0.8} /> : null}
     {bK > 0.02 && t < 28.74 ? <group position={[0, 13.6, -11]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#0d2f47" frame="#38b6d9" lines={[{ t: "TWO HOURS OUTSIDE", s: 68, c: "#8ae8ff" }]} /></group> : null}
     {sK > 0.02 ? <group position={[0, 9.6, -9.9]} scale={[sK, sK, 1]}><Stamp p={[0, 0, 0]} w={12.6} text="THEN — A GUNSHOT" color="#e5233a" /></group> : null}
@@ -227,10 +227,10 @@ const S5 = ({ t, f }: Ctx) => {
     <Floor kind="tile" a="#241214" b="#1b0e0e" unit={2.6} w={60} d={52} />
     <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#2e1414" line={0} />
     <Glow p={[3.2, 4.5, -4.0]} r={2.6} color="#ff5a3a" o={muzzle} />
-    <Person p={[5.8, 0, -3.0]} h={3.9} look={caples} f={f} pose={{ mood: "angry", arms: "point", armK: 0.9, armR: [0.9, 0.4], lookX: -0.5 }} />
-    <Person p={[-4.2, 0, -2.4]} h={3.85} look={deputy1} f={f} pose={{ mood: "worry", arms: "chest", hunch: 0.4, lookX: 0.5, nerv: 0.4 }} />
-    <Person p={[0.4, 0, -2.4]} h={3.8} look={deputy2} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.5, nerv: 0.4 }} />
-    <Person p={[-6.8, 0, -2.4]} h={3.85} look={sheriff} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5 }} />
+    <Person p={[4.6, 0, -3.0]} h={3.9} look={caples} f={f} pose={{ mood: "angry", arms: "point", armK: 0.9, armR: [0.9, 0.4], lookX: -0.5 }} />
+    <Person p={[-2.8, 0, -2.4]} h={3.85} look={deputy1} f={f} pose={{ mood: "worry", arms: "chest", hunch: 0.4, lookX: 0.5, nerv: 0.4 }} />
+    <Person p={[1.0, 0, -2.4]} h={3.8} look={deputy2} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.5, nerv: 0.4 }} />
+    <Person p={[-5.0, 0, -2.4]} h={3.85} look={sheriff} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5 }} />
     <Plant p={[8.6, 0, -4.4]} />
     {bK > 0.02 && t < 38.92 ? <group position={[0, 13.6, -11]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#101828" frame="#e5233a" lines={[{ t: "FOUR DEPUTIES HIT", s: 68, c: "#ff6a7a" }]} /></group> : null}
     {sK > 0.02 ? <group position={[0, 9.6, -9.9]} scale={[sK, sK, 1]}><Stamp p={[0, 0, 0]} w={12.6} text="TWO NEEDED SURGERY" color="#e5233a" /></group> : null}
@@ -253,12 +253,11 @@ const S6 = ({ t, f }: Ctx) => {
     <Glow p={[0, 8.5, -9.5]} r={4.0} color="#2fd46a" o={0.25} />
     {/* deputy centre with a vest plate on his chest */}
     <Person p={[0, 0, -2.6]} h={3.9} look={deputy1} f={f} pose={{ mood: "smile", arms: "chest", lookX: 0 }} />
-    <Box p={[0, 2.4, -2.5]} s={[1.3, 0.9, 0.1]} color="#c9a227" line={2} />
-    <Person p={[-5.6, 0, -2.4]} h={3.7} look={mother} f={f} pose={{ mood: "smile", arms: "down", lookX: 0.5 }} />
-    <Person p={[-3.2, 0, -2.4]} h={2.3} look={kid1} f={f} pose={{ mood: "smile", arms: "up", lookX: 0.5 }} />
-    <Person p={[3.4, 0, -2.4]} h={2.1} look={kid2} f={f} pose={{ mood: "smile", arms: "up", lookX: -0.5 }} />
-    <Person p={[5.6, 0, -2.4]} h={2.5} look={kid3} f={f} pose={{ mood: "smile", arms: "down", lookX: -0.5 }} />
-    <Person p={[7.6, 0, -2.8]} h={3.8} look={deputy2} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: -0.5 }} />
+    <Box p={[0, 1.7, -2.5]} s={[1.2, 0.7, 0.1]} color="#c9a227" line={2} />
+    <Person p={[-4.6, 0, -2.4]} h={3.7} look={mother} f={f} pose={{ mood: "smile", arms: "down", lookX: 0.5 }} />
+    <Person p={[-2.8, 0, -2.4]} h={2.3} look={kid1} f={f} pose={{ mood: "smile", arms: "up", lookX: 0.5 }} />
+    <Person p={[2.6, 0, -2.4]} h={2.1} look={kid2} f={f} pose={{ mood: "smile", arms: "up", lookX: -0.5 }} />
+    <Person p={[4.0, 0, -2.4]} h={2.5} look={kid3} f={f} pose={{ mood: "smile", arms: "down", lookX: -0.5 }} />
     <Plant p={[-9.2, 0, -3.6]} />
     {bK > 0.02 && t < 48.83 ? <group position={[0, 13.6, -11]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#0d2f1a" frame="#2fd46a" lines={[{ t: "THE VEST HELD", s: 68, c: "#8affc1" }]} /></group> : null}
     {sK > 0.02 ? <group position={[0, 9.6, -9.9]} scale={[sK, sK, 1]}><Stamp p={[0, 0, 0]} w={12.6} text="ALL FOUR OUT ALIVE" color="#2fd46a" /></group> : null}
@@ -280,8 +279,8 @@ const S7 = ({ t, f }: Ctx) => {
     <Floor kind="tile" a="#16233a" b="#121c30" unit={2.6} w={60} d={52} />
     <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#1d2c49" line={0} />
     <House p={[0, 0, -6.6]} s={1.15} lit={false} />
-    <Person p={[-5.4, 0, -2.4]} h={3.85} look={sheriff} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5 }} />
-    <Person p={[5.4, 0, -2.4]} h={3.8} look={deputy2} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.5 }} />
+    <Person p={[-4.6, 0, -2.4]} h={3.85} look={sheriff} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5 }} />
+    <Person p={[4.6, 0, -2.4]} h={3.8} look={deputy2} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.5 }} />
     <Plant p={[-9.2, 0, -3.6]} />
     {bK > 0.02 && t < 56.2 ? <group position={[0, 13.6, -11]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#101828" frame="#e5233a" lines={[{ t: "GUNMAN KILLED", s: 68, c: "#ff6a7a" }]} /></group> : null}
     {sK > 0.02 && t < 61.27 ? <group position={[0, 9.6, -9.9]} scale={[sK, sK, 1]}><Stamp p={[0, 0, 0]} w={12.6} text="PUBLIC IS SAFE NOW" color="#2fd46a" /></group> : null}
