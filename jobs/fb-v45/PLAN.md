@@ -50,3 +50,12 @@ AL GHARAFA sign → brand sign THE DAILY TOON NEWS high at y=8.2.
 words.json sentence starts.
 **SFX:** 12 sparse events; mix normalised −15 LUFS (−15.7 measured, −1.6 dBTP).
 **Release slot:** FB 02:00 (batch 6 Dec 2026, FB Page The Daily Toon News only).
+
+**Stills QA:** run 47596066906 (round 1) — all 15 frames read; S8 Tuesday sign
+not visible in chosen frames (1300 just before pop, 1400 after hide).
+Run 47596540191 (round 2, +frame 1350) — defect: Tuesday sign text too
+small (size 56 on a 2904px canvas ≈30% fill). Fixed: size 130.
+Run 47596945412 (round 3) — PASS, all 16 frames read: hook board, header,
+1-0, both scoreboards, 988/1,347, Messi 51 behind, quote, Tuesday sign,
+brand sign high and clear. No clipping, no out-of-frame persons, no
+z-fighting observed.
