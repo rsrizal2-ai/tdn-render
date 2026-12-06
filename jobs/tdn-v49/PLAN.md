@@ -87,4 +87,12 @@ Round 3 fix: S4 deputy1 -4.6 -> -4.2, z -1.2 -> -1.6. Round 3 (run
 47588911270, SUCCESS) — PASS 7/7 frames: all boards/stamps readable, all
 characters fully in frame, vest plate at chest height, no z-fighting, no
 text clipping, overlays <3 s old at each frame.
-Final render: (pending — no run yet)
+Final render: run 47589397047 SUCCEEDED
+(https://github.com/rsrizal2-ai/tdn-render/actions/runs/47589397047, ~65 min).
+MP4 downloaded + verified: 1080x1920, 30 fps, 62.98 s, 20.3 MB, H.264 + AAC,
+-15.9 LUFS integrated / -5.07 dBTP. Frame grabs from the MP4: hook 0.5 s
+("FOUR DEPUTIES SHOT" + "CONROE, TEXAS — FRIDAY DEC 4" clean), mid 32 s
+(S5 shootout, all four characters visible), closing 62.2 s (THE DAILY TOON
+NEWS brand sign fully visible) — all PASS. MP4 + kit files placed in
+~/workspace/the-daily-toon-news/forty-ninth-video/. Worktree
+~/workspace/tdn-render-wt-tdn49 DELETED after verification.
