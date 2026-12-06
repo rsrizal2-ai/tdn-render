@@ -1,0 +1,632 @@
+[
+ {
+  "word": "Three-nil",
+  "start": 0.0,
+  "end": 0.89
+ },
+ {
+  "word": "Chelsea",
+  "start": 0.89,
+  "end": 1.27
+ },
+ {
+  "word": "just",
+  "start": 1.27,
+  "end": 1.46
+ },
+ {
+  "word": "handed",
+  "start": 1.46,
+  "end": 1.67
+ },
+ {
+  "word": "Liverpool",
+  "start": 1.67,
+  "end": 2.09
+ },
+ {
+  "word": "their",
+  "start": 2.09,
+  "end": 2.22
+ },
+ {
+  "word": "biggest",
+  "start": 2.22,
+  "end": 2.76
+ },
+ {
+  "word": "league",
+  "start": 2.76,
+  "end": 3.08
+ },
+ {
+  "word": "beating",
+  "start": 3.08,
+  "end": 3.44
+ },
+ {
+  "word": "in",
+  "start": 3.44,
+  "end": 3.59
+ },
+ {
+  "word": "twenty-one",
+  "start": 3.59,
+  "end": 4.27
+ },
+ {
+  "word": "years",
+  "start": 4.27,
+  "end": 4.78
+ },
+ {
+  "word": "and",
+  "start": 4.78,
+  "end": 4.87
+ },
+ {
+  "word": "it",
+  "start": 4.87,
+  "end": 4.93
+ },
+ {
+  "word": "was",
+  "start": 4.93,
+  "end": 5.05
+ },
+ {
+  "word": "over",
+  "start": 5.05,
+  "end": 5.24
+ },
+ {
+  "word": "long",
+  "start": 5.24,
+  "end": 5.73
+ },
+ {
+  "word": "before",
+  "start": 5.73,
+  "end": 5.98
+ },
+ {
+  "word": "the",
+  "start": 5.98,
+  "end": 6.08
+ },
+ {
+  "word": "end",
+  "start": 6.08,
+  "end": 6.36
+ },
+ {
+  "word": "Moises",
+  "start": 6.54,
+  "end": 6.87
+ },
+ {
+  "word": "Caicedo",
+  "start": 6.87,
+  "end": 7.39
+ },
+ {
+  "word": "powered",
+  "start": 7.39,
+  "end": 7.86
+ },
+ {
+  "word": "in",
+  "start": 7.86,
+  "end": 7.96
+ },
+ {
+  "word": "a",
+  "start": 7.96,
+  "end": 7.99
+ },
+ {
+  "word": "header",
+  "start": 7.99,
+  "end": 8.37
+ },
+ {
+  "word": "after",
+  "start": 8.37,
+  "end": 8.6
+ },
+ {
+  "word": "seventeen",
+  "start": 8.6,
+  "end": 9.21
+ },
+ {
+  "word": "minutes",
+  "start": 9.21,
+  "end": 9.5
+ },
+ {
+  "word": "at",
+  "start": 9.5,
+  "end": 9.58
+ },
+ {
+  "word": "Stamford",
+  "start": 9.58,
+  "end": 9.98
+ },
+ {
+  "word": "Bridge",
+  "start": 9.98,
+  "end": 10.32
+ },
+ {
+  "word": "Liverpool",
+  "start": 10.47,
+  "end": 10.81
+ },
+ {
+  "word": "were",
+  "start": 10.81,
+  "end": 10.94
+ },
+ {
+  "word": "chasing",
+  "start": 10.94,
+  "end": 11.43
+ },
+ {
+  "word": "shadows",
+  "start": 11.43,
+  "end": 12.1
+ },
+ {
+  "word": "then",
+  "start": 12.1,
+  "end": 12.29
+ },
+ {
+  "word": "Bradley",
+  "start": 12.29,
+  "end": 12.78
+ },
+ {
+  "word": "Barcola",
+  "start": 12.78,
+  "end": 13.36
+ },
+ {
+  "word": "got",
+  "start": 13.36,
+  "end": 13.51
+ },
+ {
+  "word": "himself",
+  "start": 13.51,
+  "end": 13.81
+ },
+ {
+  "word": "sent",
+  "start": 13.81,
+  "end": 14.2
+ },
+ {
+  "word": "off",
+  "start": 14.2,
+  "end": 14.45
+ },
+ {
+  "word": "on",
+  "start": 14.45,
+  "end": 14.54
+ },
+ {
+  "word": "the",
+  "start": 14.54,
+  "end": 14.67
+ },
+ {
+  "word": "hour",
+  "start": 14.67,
+  "end": 15.02
+ },
+ {
+  "word": "a",
+  "start": 15.14,
+  "end": 15.18
+ },
+ {
+  "word": "second",
+  "start": 15.18,
+  "end": 15.64
+ },
+ {
+  "word": "yellow",
+  "start": 15.64,
+  "end": 16.02
+ },
+ {
+  "word": "minutes",
+  "start": 16.02,
+  "end": 16.61
+ },
+ {
+  "word": "after",
+  "start": 16.61,
+  "end": 16.83
+ },
+ {
+  "word": "kicking",
+  "start": 16.83,
+  "end": 17.2
+ },
+ {
+  "word": "the",
+  "start": 17.2,
+  "end": 17.26
+ },
+ {
+  "word": "ball",
+  "start": 17.26,
+  "end": 17.51
+ },
+ {
+  "word": "away",
+  "start": 17.51,
+  "end": 17.72
+ },
+ {
+  "word": "in",
+  "start": 17.72,
+  "end": 17.81
+ },
+ {
+  "word": "frustration",
+  "start": 17.81,
+  "end": 18.45
+ },
+ {
+  "word": "Down",
+  "start": 18.62,
+  "end": 18.81
+ },
+ {
+  "word": "to",
+  "start": 18.81,
+  "end": 18.87
+ },
+ {
+  "word": "ten",
+  "start": 18.87,
+  "end": 19.09
+ },
+ {
+  "word": "men",
+  "start": 19.09,
+  "end": 19.42
+ },
+ {
+  "word": "they",
+  "start": 19.42,
+  "end": 19.57
+ },
+ {
+  "word": "collapsed",
+  "start": 19.57,
+  "end": 20.51
+ },
+ {
+  "word": "Substitute",
+  "start": 20.51,
+  "end": 21.09
+ },
+ {
+  "word": "Emmanuel",
+  "start": 21.09,
+  "end": 21.55
+ },
+ {
+  "word": "Emegha",
+  "start": 21.55,
+  "end": 22.0
+ },
+ {
+  "word": "tapped",
+  "start": 22.0,
+  "end": 22.49
+ },
+ {
+  "word": "in",
+  "start": 22.49,
+  "end": 22.64
+ },
+ {
+  "word": "the",
+  "start": 22.64,
+  "end": 22.71
+ },
+ {
+  "word": "rebound",
+  "start": 22.71,
+  "end": 23.24
+ },
+ {
+  "word": "on",
+  "start": 23.24,
+  "end": 23.42
+ },
+ {
+  "word": "eighty-two",
+  "start": 23.42,
+  "end": 23.89
+ },
+ {
+  "word": "minutes",
+  "start": 23.89,
+  "end": 24.43
+ },
+ {
+  "word": "Five",
+  "start": 24.43,
+  "end": 24.72
+ },
+ {
+  "word": "minutes",
+  "start": 24.72,
+  "end": 24.97
+ },
+ {
+  "word": "later",
+  "start": 24.97,
+  "end": 25.36
+ },
+ {
+  "word": "Estevao",
+  "start": 25.36,
+  "end": 25.86
+ },
+ {
+  "word": "raced",
+  "start": 25.86,
+  "end": 26.33
+ },
+ {
+  "word": "clear",
+  "start": 26.33,
+  "end": 26.68
+ },
+ {
+  "word": "and",
+  "start": 26.68,
+  "end": 26.81
+ },
+ {
+  "word": "buried",
+  "start": 26.81,
+  "end": 27.21
+ },
+ {
+  "word": "the",
+  "start": 27.21,
+  "end": 27.29
+ },
+ {
+  "word": "third",
+  "start": 27.29,
+  "end": 27.85
+ },
+ {
+  "word": "Caicedo",
+  "start": 27.85,
+  "end": 28.41
+ },
+ {
+  "word": "back",
+  "start": 28.41,
+  "end": 28.73
+ },
+ {
+  "word": "in",
+  "start": 28.73,
+  "end": 28.81
+ },
+ {
+  "word": "midfield",
+  "start": 28.81,
+  "end": 29.31
+ },
+ {
+  "word": "started",
+  "start": 29.31,
+  "end": 29.77
+ },
+ {
+  "word": "that",
+  "start": 29.77,
+  "end": 29.93
+ },
+ {
+  "word": "move",
+  "start": 29.93,
+  "end": 30.17
+ },
+ {
+  "word": "with",
+  "start": 30.17,
+  "end": 30.27
+ },
+ {
+  "word": "a",
+  "start": 30.27,
+  "end": 30.31
+ },
+ {
+  "word": "crunching",
+  "start": 30.31,
+  "end": 31.13
+ },
+ {
+  "word": "tackle",
+  "start": 31.13,
+  "end": 31.54
+ },
+ {
+  "word": "too",
+  "start": 31.54,
+  "end": 31.8
+ },
+ {
+  "word": "Three-nil",
+  "start": 31.94,
+  "end": 32.58
+ },
+ {
+  "word": "ten",
+  "start": 32.58,
+  "end": 32.92
+ },
+ {
+  "word": "men",
+  "start": 32.92,
+  "end": 33.25
+ },
+ {
+  "word": "total",
+  "start": 33.25,
+  "end": 33.84
+ },
+ {
+  "word": "humiliation",
+  "start": 33.84,
+  "end": 34.57
+ },
+ {
+  "word": "And",
+  "start": 34.71,
+  "end": 34.86
+ },
+ {
+  "word": "elsewhere",
+  "start": 34.86,
+  "end": 35.4
+ },
+ {
+  "word": "Hull",
+  "start": 35.4,
+  "end": 35.73
+ },
+ {
+  "word": "ended",
+  "start": 35.73,
+  "end": 35.99
+ },
+ {
+  "word": "Bournemouth's",
+  "start": 35.99,
+  "end": 36.45
+ },
+ {
+  "word": "twelve-game",
+  "start": 36.45,
+  "end": 37.38
+ },
+ {
+  "word": "unbeaten",
+  "start": 37.38,
+  "end": 37.8
+ },
+ {
+  "word": "run",
+  "start": 37.8,
+  "end": 38.22
+ },
+ {
+  "word": "winning",
+  "start": 38.22,
+  "end": 38.46
+ },
+ {
+  "word": "two-nil",
+  "start": 38.46,
+  "end": 39.02
+ },
+ {
+  "word": "away",
+  "start": 39.02,
+  "end": 39.37
+ },
+ {
+  "word": "Chelsea",
+  "start": 39.53,
+  "end": 39.88
+ },
+ {
+  "word": "are",
+  "start": 39.88,
+  "end": 39.94
+ },
+ {
+  "word": "back",
+  "start": 39.94,
+  "end": 40.62
+ },
+ {
+  "word": "Liverpool",
+  "start": 40.62,
+  "end": 41.07
+ },
+ {
+  "word": "The",
+  "start": 41.25,
+  "end": 41.32
+ },
+ {
+  "word": "title",
+  "start": 41.32,
+  "end": 41.58
+ },
+ {
+  "word": "race",
+  "start": 41.58,
+  "end": 41.83
+ },
+ {
+  "word": "just",
+  "start": 41.83,
+  "end": 41.99
+ },
+ {
+  "word": "got",
+  "start": 41.99,
+  "end": 42.14
+ },
+ {
+  "word": "much",
+  "start": 42.14,
+  "end": 42.68
+ },
+ {
+  "word": "harder",
+  "start": 42.68,
+  "end": 43.0
+ },
+ {
+  "word": "The",
+  "start": 43.16,
+  "end": 43.23
+ },
+ {
+  "word": "Daily",
+  "start": 43.23,
+  "end": 43.72
+ },
+ {
+  "word": "Toon",
+  "start": 43.72,
+  "end": 44.12
+ },
+ {
+  "word": "News",
+  "start": 44.12,
+  "end": 44.62
+ }
+]
