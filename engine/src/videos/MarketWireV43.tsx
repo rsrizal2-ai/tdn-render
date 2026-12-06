@@ -188,7 +188,7 @@ const S5=({t}:Ctx)=>{const aK=seg(t,47.33,47.88,Easing.out(Easing.back(1.7)));co
 {gK>0.02&&t<55.54?<group position={[0.8,7.8,-10.4]} scale={[gK,gK,1]}><Sign p={[0,0,0]} s={[14.5,1.25]} text="OR ONE GIANT FALLING BEHIND?" bg="#101828" fg="#ffd36a" size={92} frame="#c9a227"/></group>:null}
 {t<55.54?<Sign p={[0.8,15.6,-11]} s={[11.0,1.2]} text="THE MARKET WIRE" bg="#12081f" fg="#ffd36a" size={92} frame="#c9a227"/>:null}
 {nK>0.02?<group position={[0.8,8.8,-9.6]} scale={[nK,nK,1]}><Board p={[0,0,0]} w={15.0} bg="#2a0f14" frame="#e5233a" lines={[{t:"NOT FINANCIAL",s:104,c:"#ff9a8a"},{t:"ADVICE",s:104,c:"#ff9a8a"}]}/></group>:null}
-<Bull p={[-5.1,0,-3.5]} t={t} pose="shrug" s={0.7}/></>);};
+<Bull p={[-4.55,0,-3.5]} t={t} pose="shrug" s={0.7}/></>);};
 
 const CUTS=[0,8.02,22.83,36.67,47.02,56.95];
 export const MarketWireV43: React.FC=()=>{const f=useCurrentFrame(),t=f/FPS;return(
