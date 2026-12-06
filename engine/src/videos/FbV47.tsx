@@ -183,8 +183,8 @@ const S5 = ({ t, f }: Ctx) => {
     <Glow p={[0, 4.4, -5.6]} r={2.2} color="#8ae8ff" o={0.25} />
     <Person p={[-4.8, 0, -4.2]} h={3.7} look={researcher} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5 }} />
     <Person p={[4.8, 0, -4.2]} h={3.7} look={doctor} f={f} pose={{ mood: "worry", arms: "hold", lookX: -0.5 }} />
-    {bK > 0.02 && t < 34.47 ? <group position={[0, 12.8, -10.2]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#101828" frame="#c0392b" lines={[{ t: "BUNDIBUGYO", s: 88, c: "#ff9a8a" }, { t: "NO APPROVED VACCINE", s: 56, c: "#f5f7fa" }]} /></group> : null}
-    {b2K > 0.02 ? <group position={[0, 12.8, -10.2]} scale={[b2K, b2K, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#101828" frame="#c0392b" lines={[{ t: "NO APPROVED", s: 80, c: "#ff9a8a" }, { t: "TREATMENT", s: 88, c: "#f5f7fa" }]} /></group> : null}
+    {bK > 0.02 && t < 34.47 ? <group position={[0, 12.3, -10.2]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#101828" frame="#c0392b" lines={[{ t: "BUNDIBUGYO", s: 88, c: "#ff9a8a" }, { t: "NO APPROVED VACCINE", s: 56, c: "#f5f7fa" }]} /></group> : null}
+    {b2K > 0.02 ? <group position={[0, 12.3, -10.2]} scale={[b2K, b2K, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#101828" frame="#c0392b" lines={[{ t: "NO APPROVED", s: 80, c: "#ff9a8a" }, { t: "TREATMENT", s: 88, c: "#f5f7fa" }]} /></group> : null}
   </>);
 };
 
