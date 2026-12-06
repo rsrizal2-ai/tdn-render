@@ -1,0 +1,932 @@
+[
+ {
+  "word": "Two",
+  "start": 0.0,
+  "end": 0.2
+ },
+ {
+  "word": "hundred",
+  "start": 0.2,
+  "end": 0.48
+ },
+ {
+  "word": "thirty-nine",
+  "start": 0.48,
+  "end": 0.9
+ },
+ {
+  "word": "souls",
+  "start": 0.9,
+  "end": 1.37
+ },
+ {
+  "word": "Twelve",
+  "start": 1.37,
+  "end": 1.85
+ },
+ {
+  "word": "years",
+  "start": 1.85,
+  "end": 2.23
+ },
+ {
+  "word": "of",
+  "start": 2.23,
+  "end": 2.31
+ },
+ {
+  "word": "silence",
+  "start": 2.31,
+  "end": 2.86
+ },
+ {
+  "word": "And",
+  "start": 2.97,
+  "end": 3.1
+ },
+ {
+  "word": "now",
+  "start": 3.1,
+  "end": 3.55
+ },
+ {
+  "word": "the",
+  "start": 3.55,
+  "end": 3.63
+ },
+ {
+  "word": "search",
+  "start": 3.63,
+  "end": 4.01
+ },
+ {
+  "word": "is",
+  "start": 4.01,
+  "end": 4.17
+ },
+ {
+  "word": "back",
+  "start": 4.17,
+  "end": 4.77
+ },
+ {
+  "word": "On",
+  "start": 4.77,
+  "end": 4.91
+ },
+ {
+  "word": "March",
+  "start": 4.91,
+  "end": 5.19
+ },
+ {
+  "word": "eighth",
+  "start": 5.19,
+  "end": 5.44
+ },
+ {
+  "word": "twenty",
+  "start": 5.44,
+  "end": 5.74
+ },
+ {
+  "word": "fourteen",
+  "start": 5.74,
+  "end": 6.26
+ },
+ {
+  "word": "Malaysia",
+  "start": 6.39,
+  "end": 6.77
+ },
+ {
+  "word": "Airlines",
+  "start": 6.77,
+  "end": 7.21
+ },
+ {
+  "word": "Flight",
+  "start": 7.21,
+  "end": 7.47
+ },
+ {
+  "word": "MH370",
+  "start": 7.47,
+  "end": 8.52
+ },
+ {
+  "word": "vanished",
+  "start": 8.52,
+  "end": 9.25
+ },
+ {
+  "word": "on",
+  "start": 9.25,
+  "end": 9.38
+ },
+ {
+  "word": "its",
+  "start": 9.38,
+  "end": 9.49
+ },
+ {
+  "word": "way",
+  "start": 9.49,
+  "end": 9.69
+ },
+ {
+  "word": "from",
+  "start": 9.69,
+  "end": 9.98
+ },
+ {
+  "word": "Kuala",
+  "start": 9.98,
+  "end": 10.29
+ },
+ {
+  "word": "Lumpur",
+  "start": 10.29,
+  "end": 10.78
+ },
+ {
+  "word": "to",
+  "start": 10.78,
+  "end": 10.9
+ },
+ {
+  "word": "Beijing",
+  "start": 10.9,
+  "end": 11.44
+ },
+ {
+  "word": "two",
+  "start": 11.6,
+  "end": 11.85
+ },
+ {
+  "word": "hundred",
+  "start": 11.85,
+  "end": 12.14
+ },
+ {
+  "word": "twenty-seven",
+  "start": 12.14,
+  "end": 12.65
+ },
+ {
+  "word": "passengers",
+  "start": 12.65,
+  "end": 13.19
+ },
+ {
+  "word": "and",
+  "start": 13.19,
+  "end": 13.38
+ },
+ {
+  "word": "twelve",
+  "start": 13.38,
+  "end": 13.77
+ },
+ {
+  "word": "crew",
+  "start": 13.77,
+  "end": 14.12
+ },
+ {
+  "word": "gone",
+  "start": 14.12,
+  "end": 14.63
+ },
+ {
+  "word": "without",
+  "start": 14.63,
+  "end": 14.91
+ },
+ {
+  "word": "a",
+  "start": 14.91,
+  "end": 14.95
+ },
+ {
+  "word": "trace",
+  "start": 14.95,
+  "end": 15.42
+ },
+ {
+  "word": "It",
+  "start": 15.65,
+  "end": 15.72
+ },
+ {
+  "word": "became",
+  "start": 15.72,
+  "end": 15.98
+ },
+ {
+  "word": "the",
+  "start": 15.98,
+  "end": 16.04
+ },
+ {
+  "word": "greatest",
+  "start": 16.04,
+  "end": 16.66
+ },
+ {
+  "word": "mystery",
+  "start": 16.66,
+  "end": 17.07
+ },
+ {
+  "word": "in",
+  "start": 17.07,
+  "end": 17.27
+ },
+ {
+  "word": "aviation",
+  "start": 17.27,
+  "end": 17.78
+ },
+ {
+  "word": "history",
+  "start": 17.78,
+  "end": 18.2
+ },
+ {
+  "word": "and",
+  "start": 18.2,
+  "end": 18.69
+ },
+ {
+  "word": "the",
+  "start": 18.69,
+  "end": 18.78
+ },
+ {
+  "word": "most",
+  "start": 18.78,
+  "end": 19.01
+ },
+ {
+  "word": "expensive",
+  "start": 19.01,
+  "end": 19.59
+ },
+ {
+  "word": "search",
+  "start": 19.59,
+  "end": 19.9
+ },
+ {
+  "word": "ever",
+  "start": 19.9,
+  "end": 20.25
+ },
+ {
+  "word": "Still",
+  "start": 20.41,
+  "end": 20.77
+ },
+ {
+  "word": "nothing",
+  "start": 20.93,
+  "end": 21.31
+ },
+ {
+  "word": "found",
+  "start": 21.31,
+  "end": 21.7
+ },
+ {
+  "word": "Now",
+  "start": 21.89,
+  "end": 22.17
+ },
+ {
+  "word": "families",
+  "start": 22.17,
+  "end": 22.57
+ },
+ {
+  "word": "say",
+  "start": 22.57,
+  "end": 22.72
+ },
+ {
+  "word": "the",
+  "start": 22.72,
+  "end": 22.79
+ },
+ {
+  "word": "hunt",
+  "start": 22.79,
+  "end": 23.1
+ },
+ {
+  "word": "is",
+  "start": 23.1,
+  "end": 23.22
+ },
+ {
+  "word": "on",
+  "start": 23.22,
+  "end": 23.37
+ },
+ {
+  "word": "again",
+  "start": 23.37,
+  "end": 23.98
+ },
+ {
+  "word": "Ocean",
+  "start": 23.98,
+  "end": 24.27
+ },
+ {
+  "word": "Infinity's",
+  "start": 24.27,
+  "end": 24.69
+ },
+ {
+  "word": "robotic",
+  "start": 24.69,
+  "end": 25.16
+ },
+ {
+  "word": "ship",
+  "start": 25.16,
+  "end": 25.51
+ },
+ {
+  "word": "the",
+  "start": 25.51,
+  "end": 25.78
+ },
+ {
+  "word": "Armada",
+  "start": 25.78,
+  "end": 26.22
+ },
+ {
+  "word": "eighty-six",
+  "start": 26.22,
+  "end": 26.78
+ },
+ {
+  "word": "oh",
+  "start": 26.78,
+  "end": 26.87
+ },
+ {
+  "word": "five",
+  "start": 26.87,
+  "end": 27.25
+ },
+ {
+  "word": "left",
+  "start": 27.38,
+  "end": 27.56
+ },
+ {
+  "word": "Singapore",
+  "start": 27.56,
+  "end": 28.09
+ },
+ {
+  "word": "on",
+  "start": 28.09,
+  "end": 28.23
+ },
+ {
+  "word": "November",
+  "start": 28.23,
+  "end": 28.58
+ },
+ {
+  "word": "twenty-second",
+  "start": 28.58,
+  "end": 29.44
+ },
+ {
+  "word": "The",
+  "start": 29.44,
+  "end": 29.51
+ },
+ {
+  "word": "seabed",
+  "start": 29.51,
+  "end": 29.9
+ },
+ {
+  "word": "hunt",
+  "start": 29.9,
+  "end": 30.17
+ },
+ {
+  "word": "restarted",
+  "start": 30.17,
+  "end": 30.76
+ },
+ {
+  "word": "on",
+  "start": 30.76,
+  "end": 30.88
+ },
+ {
+  "word": "December",
+  "start": 30.88,
+  "end": 31.27
+ },
+ {
+  "word": "sixth",
+  "start": 31.27,
+  "end": 31.77
+ },
+ {
+  "word": "in",
+  "start": 31.77,
+  "end": 31.91
+ },
+ {
+  "word": "the",
+  "start": 31.91,
+  "end": 32.07
+ },
+ {
+  "word": "southern",
+  "start": 32.07,
+  "end": 32.43
+ },
+ {
+  "word": "Indian",
+  "start": 32.43,
+  "end": 32.75
+ },
+ {
+  "word": "Ocean",
+  "start": 32.75,
+  "end": 33.09
+ },
+ {
+  "word": "This",
+  "start": 33.26,
+  "end": 33.38
+ },
+ {
+  "word": "is",
+  "start": 33.38,
+  "end": 33.53
+ },
+ {
+  "word": "phase",
+  "start": 33.53,
+  "end": 33.86
+ },
+ {
+  "word": "four",
+  "start": 33.86,
+  "end": 34.34
+ },
+ {
+  "word": "the",
+  "start": 34.34,
+  "end": 34.44
+ },
+ {
+  "word": "next",
+  "start": 34.44,
+  "end": 34.83
+ },
+ {
+  "word": "sweep",
+  "start": 34.83,
+  "end": 35.19
+ },
+ {
+  "word": "of",
+  "start": 35.19,
+  "end": 35.29
+ },
+ {
+  "word": "a",
+  "start": 35.29,
+  "end": 35.32
+ },
+ {
+  "word": "zone",
+  "start": 35.32,
+  "end": 35.63
+ },
+ {
+  "word": "fifteen",
+  "start": 35.63,
+  "end": 36.25
+ },
+ {
+  "word": "thousand",
+  "start": 36.25,
+  "end": 36.8
+ },
+ {
+  "word": "square",
+  "start": 36.8,
+  "end": 37.07
+ },
+ {
+  "word": "kilometres",
+  "start": 37.07,
+  "end": 37.54
+ },
+ {
+  "word": "wide",
+  "start": 37.54,
+  "end": 38.02
+ },
+ {
+  "word": "More",
+  "start": 38.02,
+  "end": 38.13
+ },
+ {
+  "word": "than",
+  "start": 38.13,
+  "end": 38.24
+ },
+ {
+  "word": "seven",
+  "start": 38.24,
+  "end": 38.72
+ },
+ {
+  "word": "thousand",
+  "start": 38.72,
+  "end": 39.21
+ },
+ {
+  "word": "square",
+  "start": 39.21,
+  "end": 39.45
+ },
+ {
+  "word": "kilometres",
+  "start": 39.45,
+  "end": 39.94
+ },
+ {
+  "word": "of",
+  "start": 39.94,
+  "end": 40.04
+ },
+ {
+  "word": "it",
+  "start": 40.04,
+  "end": 40.15
+ },
+ {
+  "word": "have",
+  "start": 40.15,
+  "end": 40.28
+ },
+ {
+  "word": "never",
+  "start": 40.28,
+  "end": 40.76
+ },
+ {
+  "word": "been",
+  "start": 40.76,
+  "end": 40.91
+ },
+ {
+  "word": "searched",
+  "start": 40.91,
+  "end": 41.27
+ },
+ {
+  "word": "at",
+  "start": 41.27,
+  "end": 41.35
+ },
+ {
+  "word": "all",
+  "start": 41.35,
+  "end": 41.66
+ },
+ {
+  "word": "And",
+  "start": 41.81,
+  "end": 41.93
+ },
+ {
+  "word": "here",
+  "start": 41.93,
+  "end": 42.13
+ },
+ {
+  "word": "is",
+  "start": 42.13,
+  "end": 42.24
+ },
+ {
+  "word": "the",
+  "start": 42.24,
+  "end": 42.31
+ },
+ {
+  "word": "deal",
+  "start": 42.31,
+  "end": 42.58
+ },
+ {
+  "word": "Malaysia",
+  "start": 42.76,
+  "end": 43.13
+ },
+ {
+  "word": "pays",
+  "start": 43.13,
+  "end": 43.36
+ },
+ {
+  "word": "seventy",
+  "start": 43.36,
+  "end": 43.92
+ },
+ {
+  "word": "million",
+  "start": 43.92,
+  "end": 44.45
+ },
+ {
+  "word": "dollars",
+  "start": 44.45,
+  "end": 45.0
+ },
+ {
+  "word": "but",
+  "start": 45.0,
+  "end": 45.29
+ },
+ {
+  "word": "only",
+  "start": 45.29,
+  "end": 45.67
+ },
+ {
+  "word": "if",
+  "start": 45.67,
+  "end": 45.78
+ },
+ {
+  "word": "the",
+  "start": 45.78,
+  "end": 45.84
+ },
+ {
+  "word": "wreck",
+  "start": 45.84,
+  "end": 46.09
+ },
+ {
+  "word": "is",
+  "start": 46.09,
+  "end": 46.23
+ },
+ {
+  "word": "found",
+  "start": 46.23,
+  "end": 46.73
+ },
+ {
+  "word": "No",
+  "start": 46.73,
+  "end": 46.87
+ },
+ {
+  "word": "find",
+  "start": 46.87,
+  "end": 47.49
+ },
+ {
+  "word": "no",
+  "start": 47.49,
+  "end": 47.64
+ },
+ {
+  "word": "fee",
+  "start": 47.64,
+  "end": 48.12
+ },
+ {
+  "word": "The",
+  "start": 48.12,
+  "end": 48.19
+ },
+ {
+  "word": "families",
+  "start": 48.19,
+  "end": 48.57
+ },
+ {
+  "word": "learned",
+  "start": 48.57,
+  "end": 48.84
+ },
+ {
+  "word": "the",
+  "start": 48.84,
+  "end": 48.9
+ },
+ {
+  "word": "news",
+  "start": 48.9,
+  "end": 49.21
+ },
+ {
+  "word": "in",
+  "start": 49.21,
+  "end": 49.3
+ },
+ {
+  "word": "a",
+  "start": 49.3,
+  "end": 49.4
+ },
+ {
+  "word": "simple",
+  "start": 49.4,
+  "end": 49.89
+ },
+ {
+  "word": "email",
+  "start": 49.89,
+  "end": 50.27
+ },
+ {
+  "word": "from",
+  "start": 50.27,
+  "end": 50.45
+ },
+ {
+  "word": "Malaysia",
+  "start": 50.45,
+  "end": 50.8
+ },
+ {
+  "word": "Airlines",
+  "start": 50.8,
+  "end": 51.3
+ },
+ {
+  "word": "on",
+  "start": 51.3,
+  "end": 51.42
+ },
+ {
+  "word": "December",
+  "start": 51.42,
+  "end": 51.77
+ },
+ {
+  "word": "fourth",
+  "start": 51.77,
+  "end": 52.21
+ },
+ {
+  "word": "They",
+  "start": 52.37,
+  "end": 52.47
+ },
+ {
+  "word": "have",
+  "start": 52.47,
+  "end": 52.62
+ },
+ {
+  "word": "waited",
+  "start": 52.62,
+  "end": 52.91
+ },
+ {
+  "word": "twelve",
+  "start": 52.91,
+  "end": 53.46
+ },
+ {
+  "word": "years",
+  "start": 53.46,
+  "end": 53.94
+ },
+ {
+  "word": "for",
+  "start": 53.94,
+  "end": 54.08
+ },
+ {
+  "word": "answers",
+  "start": 54.08,
+  "end": 54.58
+ },
+ {
+  "word": "Now",
+  "start": 54.81,
+  "end": 55.08
+ },
+ {
+  "word": "the",
+  "start": 55.08,
+  "end": 55.17
+ },
+ {
+  "word": "robots",
+  "start": 55.17,
+  "end": 55.56
+ },
+ {
+  "word": "are",
+  "start": 55.56,
+  "end": 55.64
+ },
+ {
+  "word": "diving",
+  "start": 55.64,
+  "end": 56.09
+ },
+ {
+  "word": "again",
+  "start": 56.09,
+  "end": 56.59
+ },
+ {
+  "word": "and",
+  "start": 56.59,
+  "end": 56.74
+ },
+ {
+  "word": "this",
+  "start": 56.74,
+  "end": 56.92
+ },
+ {
+  "word": "time",
+  "start": 56.92,
+  "end": 57.2
+ },
+ {
+  "word": "the",
+  "start": 57.38,
+  "end": 57.5
+ },
+ {
+  "word": "ocean",
+  "start": 57.5,
+  "end": 57.78
+ },
+ {
+  "word": "may",
+  "start": 57.78,
+  "end": 57.91
+ },
+ {
+  "word": "finally",
+  "start": 57.91,
+  "end": 58.52
+ },
+ {
+  "word": "give",
+  "start": 58.52,
+  "end": 58.74
+ },
+ {
+  "word": "them",
+  "start": 58.74,
+  "end": 58.9
+ },
+ {
+  "word": "up",
+  "start": 58.9,
+  "end": 59.29
+ },
+ {
+  "word": "The",
+  "start": 59.29,
+  "end": 59.38
+ },
+ {
+  "word": "Daily",
+  "start": 59.38,
+  "end": 59.82
+ },
+ {
+  "word": "Toon",
+  "start": 59.82,
+  "end": 60.24
+ },
+ {
+  "word": "News",
+  "start": 60.24,
+  "end": 60.73
+ }
+]
