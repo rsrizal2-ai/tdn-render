@@ -46,3 +46,13 @@ WORLD GET? → brand sign high at y=8.2.
 words.json line starts (7 script lines = 7 scenes).
 **SFX:** 16 sparse events; mix normalised −15 LUFS (−15.6 / −1.6 dBTP).
 **Release slot:** FB 00:00, 6 Dec 2026 (FB Page The Daily Toon News only).
+
+**Stills:** run 47587157426 (round 1) — PASS, all 15 frames read. Boards all
+readable (3.6°C ABOVE NORMAL, STRONGEST EL NINO EVER RECORDED, STRONGEST
+SINCE 1950, PACIFIC: +3.6°C, NOVEMBER: FIRST MONTH EVER OVER +2°C, FLOODS
+HERE / DROUGHT THERE, 49 MILLION PEOPLE / AT RISK OF HUNGER, A PLANETARY /
+PRESSURE COOKER, SO HOW HOT / WILL YOUR WORLD GET?). Signs render (verified
+by pixel check: "WMO: DECEMBER 3" cyan pixels present; "2015 PEAK: ONLY
++2.6°C" legible when zoomed) — small at 0.4 stills scale, same as FbV42's
+pattern. Calendar red "2", twin thermometers, pressure cooker, brand sign
+high at y=8.2 all clear. No defects, no re-render of stills needed.
