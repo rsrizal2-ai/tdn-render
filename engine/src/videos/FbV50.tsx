@@ -81,8 +81,8 @@ const Skyline = () => (<>
 
 /* =================== S1 0 – 2.98  hook: 1.5 million gone =================== */
 const K1: Key[] = [
-  { t: 0, pos: [0, 4.4, 18.5], look: [0, 4.6, -6], fov: 60 },
-  { t: 2.98, pos: [0, 4.2, 16.8], look: [0, 4.6, -6], fov: 58 },
+  { t: 0, pos: [0, 4.4, 16.3], look: [0, 4.6, -6], fov: 60 },
+  { t: 2.98, pos: [0, 4.2, 14.6], look: [0, 4.6, -6], fov: 58 },
 ];
 const S1 = ({ t, f }: Ctx) => {
   const bK = seg(t, 0.15, 0.7, Easing.out(Easing.back(1.7)));
@@ -104,8 +104,8 @@ const S1 = ({ t, f }: Ctx) => {
 
 /* =================== S2 2.98 – 9.37  world-first ban, 1,536,000 wiped =================== */
 const K2: Key[] = [
-  { t: 2.98, pos: [-1.2, 4.4, 17.6], look: [0, 4.4, -6], fov: 60 },
-  { t: 9.37, pos: [-0.6, 4.2, 15.4], look: [0, 4.4, -6], fov: 58 },
+  { t: 2.98, pos: [-1.2, 4.4, 15.4], look: [0, 4.4, -6], fov: 60 },
+  { t: 9.37, pos: [-0.6, 4.2, 13.2], look: [0, 4.4, -6], fov: 58 },
 ];
 const S2 = ({ t, f }: Ctx) => {
   const bK = seg(t, 3.9, 4.45, Easing.out(Easing.back(1.7)));
@@ -127,8 +127,8 @@ const S2 = ({ t, f }: Ctx) => {
 
 /* =================== S3 9.37 – 12.69  Facebook + Instagram, under 16 =================== */
 const K3: Key[] = [
-  { t: 9.37, pos: [0, 4.4, 17.4], look: [0, 4.4, -6], fov: 60 },
-  { t: 12.69, pos: [0, 4.2, 15.8], look: [0, 4.4, -6], fov: 58 },
+  { t: 9.37, pos: [0, 4.4, 15.2], look: [0, 4.4, -6], fov: 60 },
+  { t: 12.69, pos: [0, 4.2, 13.6], look: [0, 4.4, -6], fov: 58 },
 ];
 const S3 = ({ t, f }: Ctx) => {
   const bK = seg(t, 9.5, 10.05, Easing.out(Easing.back(1.7)));
@@ -143,14 +143,14 @@ const S3 = ({ t, f }: Ctx) => {
     <Phone p={[-4.0, 2.2, -2.2]} screen="#2a7ae8" />
     <Person p={[4.6, 0, -2.8]} h={3.5} look={teen1} f={f} pose={{ mood: "worry", arms: "hold", nerv: 0.4, sweat: 0.6, lookX: -0.5 }} />
     <Phone p={[5.2, 2.2, -2.2]} screen="#e83a7a" />
-    {bK > 0.02 ? <group position={[0, 12.8, -10.2]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.6} bg="#101828" frame="#7a3ae8" lines={[{ t: "FACEBOOK + INSTAGRAM", s: 64, c: "#8ae8ff" }, { t: "KIDS UNDER 16", s: 92, c: "#f5f7fa" }]} /></group> : null}
+    {bK > 0.02 ? <group position={[0, 12.8, -10.2]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.6} bg="#101828" frame="#7a3ae8" lines={[{ t: "FACEBOOK + INSTAGRAM", s: 72, c: "#8ae8ff" }, { t: "KIDS UNDER 16", s: 92, c: "#f5f7fa" }]} /></group> : null}
   </>);
 };
 
 /* =================== S4 12.69 – 17.10  payoff: the split =================== */
 const K4: Key[] = [
-  { t: 12.69, pos: [0, 4.4, 17.4], look: [0, 4.4, -6], fov: 60 },
-  { t: 17.10, pos: [0, 4.2, 15.6], look: [0, 4.4, -6], fov: 58 },
+  { t: 12.69, pos: [0, 4.4, 15.2], look: [0, 4.4, -6], fov: 60 },
+  { t: 17.10, pos: [0, 4.2, 13.4], look: [0, 4.4, -6], fov: 58 },
 ];
 const S4 = ({ t, f }: Ctx) => {
   const bK = seg(t, 12.8, 13.35, Easing.out(Easing.back(1.7)));
@@ -170,8 +170,8 @@ const S4 = ({ t, f }: Ctx) => {
 
 /* =================== S5 17.10 – 23.77  first country, last December =================== */
 const K5: Key[] = [
-  { t: 17.10, pos: [0, 4.4, 17.6], look: [0, 4.4, -6], fov: 60 },
-  { t: 23.77, pos: [0, 4.2, 15.4], look: [0, 4.4, -6], fov: 58 },
+  { t: 17.10, pos: [0, 4.4, 15.4], look: [0, 4.4, -6], fov: 60 },
+  { t: 23.77, pos: [0, 4.2, 13.2], look: [0, 4.4, -6], fov: 58 },
 ];
 const S5 = ({ t, f }: Ctx) => {
   const bK = seg(t, 17.8, 18.35, Easing.out(Easing.back(1.7)));
@@ -194,8 +194,8 @@ const S5 = ({ t, f }: Ctx) => {
 
 /* =================== S6 23.77 – 30.93  doubled, AI hunts, parents report =================== */
 const K6: Key[] = [
-  { t: 23.77, pos: [0, 4.5, 17.8], look: [0, 4.5, -6], fov: 60 },
-  { t: 30.93, pos: [0, 4.3, 15.6], look: [0, 4.5, -6], fov: 58 },
+  { t: 23.77, pos: [0, 4.5, 15.6], look: [0, 4.5, -6], fov: 60 },
+  { t: 30.93, pos: [0, 4.3, 13.4], look: [0, 4.5, -6], fov: 58 },
 ];
 const S6 = ({ t, f }: Ctx) => {
   const bK = seg(t, 24.5, 25.05, Easing.out(Easing.back(1.7)));
@@ -209,15 +209,15 @@ const S6 = ({ t, f }: Ctx) => {
     <Person p={[-5.2, 0, -2.8]} h={3.5} look={teen2} f={f} pose={{ mood: "gulp", arms: "down", nerv: 0.6, sweat: 0.9, lookX: 0.5 }} />
     <Person p={[0, 0, -3.4]} h={3.9} look={official} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.95, armR: [0.95, 0.5], lookX: 0 }} />
     <Person p={[5.2, 0, -2.8]} h={3.7} look={parent} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.85, armR: [-0.9, 0.4], lookX: -0.5 }} />
-    {bK > 0.02 && t < 28.3 ? <group position={[0, 12.9, -10.2]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.6} bg="#101828" frame="#e5233a" lines={[{ t: "DOUBLED SINCE JUNE", s: 72, c: "#ff9a8a" }, { t: "750,000 TO 1,536,000", s: 64, c: "#f5f7fa" }]} /></group> : null}
-    {b2K > 0.02 ? <group position={[0, 12.9, -10.2]} scale={[b2K, b2K, 1]}><Board p={[0, 0, 0]} w={12.6} bg="#101828" frame="#8ae8ff" lines={[{ t: "META'S AI HUNTS", s: 80, c: "#8ae8ff" }, { t: "PARENTS REPORT THEM", s: 64, c: "#f5f7fa" }]} /></group> : null}
+    {bK > 0.02 && t < 28.3 ? <group position={[0, 12.9, -10.2]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.6} bg="#101828" frame="#e5233a" lines={[{ t: "DOUBLED SINCE JUNE", s: 80, c: "#ff9a8a" }, { t: "750,000 TO 1,536,000", s: 72, c: "#f5f7fa" }]} /></group> : null}
+    {b2K > 0.02 ? <group position={[0, 12.9, -10.2]} scale={[b2K, b2K, 1]}><Board p={[0, 0, 0]} w={12.6} bg="#101828" frame="#8ae8ff" lines={[{ t: "META'S AI HUNTS", s: 80, c: "#8ae8ff" }, { t: "PARENTS REPORT THEM", s: 72, c: "#f5f7fa" }]} /></group> : null}
   </>);
 };
 
 /* =================== S7 30.93 – 37.94  twist: 81% still using =================== */
 const K7: Key[] = [
-  { t: 30.93, pos: [0, 4.4, 17.4], look: [0, 4.4, -6], fov: 60 },
-  { t: 37.94, pos: [0, 4.2, 15.4], look: [0, 4.4, -6], fov: 58 },
+  { t: 30.93, pos: [0, 4.4, 15.2], look: [0, 4.4, -6], fov: 60 },
+  { t: 37.94, pos: [0, 4.2, 13.2], look: [0, 4.4, -6], fov: 58 },
 ];
 const S7 = ({ t, f }: Ctx) => {
   const bK = seg(t, 31.7, 32.25, Easing.out(Easing.back(1.7)));
@@ -241,8 +241,8 @@ const S7 = ({ t, f }: Ctx) => {
 
 /* =================== S8 37.94 – 44.04  gone vs still scrolling + brand =================== */
 const K8: Key[] = [
-  { t: 37.94, pos: [0, 4.5, 17.8], look: [0, 4.5, -6], fov: 60 },
-  { t: 44.04, pos: [0, 4.3, 15.8], look: [0, 4.5, -6], fov: 58 },
+  { t: 37.94, pos: [0, 4.5, 15.6], look: [0, 4.5, -6], fov: 60 },
+  { t: 44.04, pos: [0, 4.3, 13.6], look: [0, 4.5, -6], fov: 58 },
 ];
 const S8 = ({ t, f }: Ctx) => {
   const sK = seg(t, 38.1, 38.65, Easing.out(Easing.back(1.7)));
@@ -264,9 +264,9 @@ const S8 = ({ t, f }: Ctx) => {
     <Phone p={[5.8, 2.3, -4.6]} screen="#ff9ac4" />
     <Plant p={[-9.2, 0, -3.6]} />
     <Plant p={[9.2, 0, -3.6]} />
-    {sK > 0.02 && t < 40.55 ? <group position={[0, 9.6, -9.6]} scale={[sK, sK, 1]}><Sign p={[0, 0, 0]} s={[13.2, 0.95]} text="1.5 MILLION ACCOUNTS GONE" bg="#101828" fg="#ff9a8a" size={150} frame="#e5233a" /></group> : null}
-    {s2K > 0.02 && t < 42.4 ? <group position={[0, 9.6, -9.6]} scale={[s2K, s2K, 1]}><Sign p={[0, 0, 0]} s={[13.2, 0.95]} text="MOST TEENS STILL SCROLLING" bg="#101828" fg="#8ae8a8" size={150} frame="#2fd46a" /></group> : null}
-    {brandK > 0.02 ? <group position={[0, 8.2, -6.5]} scale={[brandK, brandK, 1]}><Sign p={[0, 0, 0]} s={[8.6, 0.95]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={130} frame="#7a4a8c" /></group> : null}
+    {sK > 0.02 && t < 40.55 ? <group position={[0, 11.4, -9.6]} scale={[sK, sK, 1]}><Board p={[0, 0, 0]} w={12.6} bg="#101828" frame="#e5233a" lines={[{ t: "1.5 MILLION", s: 104, c: "#ff9a8a" }, { t: "ACCOUNTS GONE", s: 88, c: "#f5f7fa" }]} /></group> : null}
+    {s2K > 0.02 && t < 42.4 ? <group position={[0, 11.4, -9.6]} scale={[s2K, s2K, 1]}><Board p={[0, 0, 0]} w={12.6} bg="#101828" frame="#2fd46a" lines={[{ t: "MOST TEENS", s: 104, c: "#8ae8a8" }, { t: "STILL SCROLLING", s: 88, c: "#f5f7fa" }]} /></group> : null}
+    {brandK > 0.02 ? <group position={[0, 9.4, -6.5]} scale={[brandK, brandK, 1]}><Sign p={[0, 0, 0]} s={[10.6, 1.15]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={170} frame="#7a4a8c" /></group> : null}
   </>);
 };
 
