@@ -77,6 +77,7 @@ const Ship: React.FC<{ p: V3; t: number }> = ({ p, t }) => {
   return (
     <group position={[p[0], p[1] + bob, p[2]]}>
       <Box p={[0, 0.8, 0]} s={[6.4, 1.6, 2.4]} color="#c25e1e" line={2} />
+      <Box p={[0, 1.5, 0]} s={[6.45, 0.3, 2.45]} color="#f5f7fa" line={0} />
       <Box p={[0, 1.9, 0]} s={[3.4, 1.6, 2.0]} color="#f5f7fa" line={2} />
       <Box p={[0, 3.1, 0]} s={[2.0, 1.0, 1.6]} color="#1d2f4d" line={2} />
       <Cyl p={[1.6, 3.6, 0]} rt={0.12} h={2.2} color="#8a8f9c" line={1} />
@@ -91,11 +92,11 @@ const Plane: React.FC<{ p: V3; t: number }> = ({ p, t }) => {
   const drift = 0.35 * Math.sin(t * 0.7);
   return (
     <group position={[p[0] + drift, p[1], p[2]]} rotation={[0, 0, -0.12]}>
-      <Cyl p={[0, 0, 0]} rt={0.55} h={5.6} color="#dfe6f2" line={2} rot={[0, 0, Math.PI / 2]} />
-      <Box p={[0, -0.1, 1.6]} s={[2.2, 0.18, 2.6]} color="#1d2f4d" line={2} />
-      <Box p={[0, -0.1, -1.6]} s={[2.2, 0.18, 2.6]} color="#1d2f4d" line={2} />
-      <Box p={[-2.9, 0.5, 0]} s={[0.9, 1.4, 0.2]} color="#1d2f4d" line={2} />
-      <Box p={[2.9, 0, 0]} s={[0.5, 0.9, 0.2]} color="#c9a227" line={1} />
+      <Cyl p={[0, 0, 0]} rt={0.7} h={6.4} color="#dfe6f2" line={2} rot={[0, 0, Math.PI / 2]} />
+      <Box p={[0, -0.1, 1.9]} s={[2.6, 0.2, 2.8]} color="#f5f7fa" line={2} />
+      <Box p={[0, -0.1, -1.9]} s={[2.6, 0.2, 2.8]} color="#f5f7fa" line={2} />
+      <Box p={[-3.3, 0.6, 0]} s={[1.0, 1.6, 0.2]} color="#c9a227" line={2} />
+      <Box p={[3.3, 0, 0]} s={[0.5, 1.0, 0.2]} color="#c9a227" line={1} />
     </group>
   );
 };
@@ -158,7 +159,7 @@ const S2 = ({ t, f }: Ctx) => {
     <Floor kind="tile" a="#0d2036" b="#0a1828" unit={2.6} w={60} d={52} />
     <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#16283e" line={0} />
     <Glow p={[0, 9.0, -9.5]} r={3.5} color="#ff9a5a" o={0.3} />
-    <Plane p={[0, 8.6, -6.0]} t={t} />
+    <Plane p={[0, 7.8, -6.0]} t={t} />
     <Person p={[-3.4, 0, -2.6]} h={3.7} look={mother} f={f} pose={{ mood: "worry", arms: "up", lookX: 0.5, nerv: 0.4 }} />
     <Person p={[0.2, 0, -2.4]} h={3.85} look={father} f={f} pose={{ mood: "worry", arms: "chest", lookX: 0.5, nerv: 0.3 }} />
     <Person p={[3.6, 0, -2.4]} h={2.3} look={kid} f={f} pose={{ mood: "worry", arms: "up", lookX: -0.5, nerv: 0.3 }} />
