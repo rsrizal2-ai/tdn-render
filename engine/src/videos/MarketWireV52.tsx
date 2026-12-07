@@ -138,8 +138,8 @@ const S1=({t}:Ctx)=>{const hK=seg(t,2.26,2.81,Easing.out(Easing.back(1.7)));cons
 {t<9.43?<Board p={[0,11.2,-10.6]} w={16.0} bg="#2a0f14" frame="#e5233a" lines={[{t:"-42%",s:170,c:"#ff9a8a"},{t:"TARGET CUT",s:120,c:"#f5f7fa"}]}/>:null}
 {hK>0.02&&t<4.79?<group position={[0,7.4,-10.5]} scale={[hK,hK,1]}><Sign p={[0,0,0]} s={[15.5,1.25]} text="THE MEMORY PEAK, CALLED" bg="#101828" fg="#8ae8ff" size={215} frame="#38b6d9"/></group>:null}
 {dK>0.02&&t<9.43?<group position={[0,7.4,-10.5]} scale={[dK,dK,1]}><Sign p={[0,0,0]} s={[15.5,1.25]} text="BERNSTEIN DOWNGRADES MICRON" bg="#101828" fg="#ffd36a" size={200} frame="#c9a227"/></group>:null}
-{pK>0.02&&t<12.44?<group position={[0,11.2,-10.6]} scale={[pK,pK,1]}><Board p={[0,0,0]} w={16.0} bg="#2a0f14" frame="#e5233a" lines={[{t:"$1,300 → $760",s:128,c:"#ff9a8a"},{t:"OUTPERFORM → MARKET-PERFORM",s:62,c:"#f5f7fa"}]}/></group>:null}
-{sK>0.02?<group position={[0,11.2,-10.6]} scale={[sK,sK,1]}><Board p={[0,0,0]} w={16.0} bg="#101828" frame="#38b6d9" lines={[{t:"SAMSUNG • SK HYNIX • KIOXIA",s:66,c:"#8ae8ff"},{t:"TARGETS ~HALVED",s:104,c:"#f5f7fa"}]}/></group>:null}
+{pK>0.02&&t<12.44?<group position={[0,11.2,-10.6]} scale={[pK,pK,1]}><Board p={[0,0,0]} w={16.0} bg="#2a0f14" frame="#e5233a" lines={[{t:"$1,300 → $760",s:128,c:"#ff9a8a"},{t:"OUTPERFORM → MARKET-PERFORM",s:50,c:"#f5f7fa"}]}/></group>:null}
+{sK>0.02?<group position={[0,11.2,-10.6]} scale={[sK,sK,1]}><Board p={[0,0,0]} w={16.0} bg="#101828" frame="#38b6d9" lines={[{t:"SAMSUNG • SK HYNIX • KIOXIA",s:58,c:"#8ae8ff"},{t:"TARGETS ~HALVED",s:104,c:"#f5f7fa"}]}/></group>:null}
 <Glow p={[0,11,-11]} r={7} color="#e5233a" o={0.12}/>
 <Bull p={[-4.55,0,-3.6]} t={t} pose="point"/><Plant p={[6.6,0,-4.5]}/></>);};
 
@@ -150,11 +150,11 @@ const S2=({t}:Ctx)=>{const nK=seg(t,17.31,17.86,Easing.out(Easing.back(1.7)));co
 <Floor kind="tile" a="#131c2e" b="#0f1624" unit={2.4} w={60} d={52}/>
 <Box p={[0,6.4,-12.5]} s={[30,12.8,0.4]} color="#16233a" line={0}/>
 <Sign p={[0,15.8,-11]} s={[13.5,1.2]} text="THE PEAK CALL" bg="#2a0f14" fg="#ff9a8a" size={240} frame="#e5233a"/>
-{nK>0.02&&t<23.26?<group position={[0,11.2,-10.6]} scale={[nK,nK,1]}><Board p={[0,0,0]} w={16.0} bg="#2a0f14" frame="#e5233a" lines={[{t:"NAND PEAK: 6 MONTHS",s:88,c:"#ff9a8a"},{t:"DRAM PEAK: 12 MONTHS",s:88,c:"#f5f7fa"}]}/></group>:null}
+{nK>0.02&&t<23.26?<group position={[0,11.2,-10.6]} scale={[nK,nK,1]}><Board p={[0,0,0]} w={16.0} bg="#2a0f14" frame="#e5233a" lines={[{t:"NAND PEAK: 6 MONTHS",s:72,c:"#ff9a8a"},{t:"DRAM PEAK: 12 MONTHS",s:72,c:"#f5f7fa"}]}/></group>:null}
 {yK>0.02&&t<23.26?<group position={[0,7.4,-10.5]} scale={[yK,yK,1]}><Sign p={[0,0,0]} s={[15.5,1.25]} text="THEN SLIDE INTO 2028" bg="#101828" fg="#ffd36a" size={240} frame="#c9a227"/></group>:null}
-{cK>0.02&&t<27.37?<group position={[0,11.2,-10.6]} scale={[cK,cK,1]}><Board p={[0,0,0]} w={16.0} bg="#101828" frame="#c9a227" lines={[{t:"CHINA CLOUD DEMAND",s:88,c:"#ffd36a"},{t:"REPORTEDLY CUTTING",s:88,c:"#f5f7fa"}]}/></group>:null}
+{cK>0.02&&t<27.37?<group position={[0,11.2,-10.6]} scale={[cK,cK,1]}><Board p={[0,0,0]} w={16.0} bg="#101828" frame="#c9a227" lines={[{t:"CHINA CLOUD DEMAND",s:76,c:"#ffd36a"},{t:"REPORTEDLY CUTTING",s:76,c:"#f5f7fa"}]}/></group>:null}
 {sK>0.02&&t<31.59?<group position={[0,11.2,-10.6]} scale={[sK,sK,1]}><Board p={[0,0,0]} w={16.0} bg="#101828" frame="#38b6d9" lines={[{t:"SPOT PRICES",s:104,c:"#8ae8ff"},{t:"SOFT FOR MONTHS",s:96,c:"#f5f7fa"}]}/></group>:null}
-{fK>0.02?<group position={[0,11.2,-10.6]} scale={[fK,fK,1]}><Board p={[0,0,0]} w={16.0} bg="#2a0f14" frame="#e5233a" lines={[{t:"DRAM EXPOSURE FLIPS:",s:80,c:"#ff9a8a"},{t:"ADVANTAGE → LIABILITY",s:84,c:"#f5f7fa"}]}/></group>:null}
+{fK>0.02?<group position={[0,11.2,-10.6]} scale={[fK,fK,1]}><Board p={[0,0,0]} w={16.0} bg="#2a0f14" frame="#e5233a" lines={[{t:"DRAM EXPOSURE FLIPS:",s:72,c:"#ff9a8a"},{t:"ADVANTAGE → LIABILITY",s:72,c:"#f5f7fa"}]}/></group>:null}
 <Bull p={[4.5,0,-3.4]} t={t} pose="down" s={0.8}/><Plant p={[-6.6,0,-4.5]}/></>);};
 
 /* S3 35.24-48.55 payoff: Monday midday prices, Goldman Buy */
@@ -164,10 +164,10 @@ const S3=({t}:Ctx)=>{const wK=seg(t,35.24,35.79,Easing.out(Easing.back(1.7)));co
 <Floor kind="tile" a="#241a12" b="#1b140c" unit={2.4} w={60} d={52}/>
 <Box p={[0,6.4,-12.5]} s={[30,12.8,0.4]} color="#2e2114" line={0}/>
 {wK>0.02&&t<37.24?<group position={[0,11.6,-10.6]} scale={[wK,wK,1]}><Sign p={[0,0,0]} s={[14.0,1.4]} text="HERE IS THE PAYOFF" bg="#101828" fg="#ffd36a" size={265} frame="#c9a227"/></group>:null}
-{aK>0.02&&t<46.55?<group position={[-2.55,10.9,-10.6]} scale={[aK,aK,1]}><Tile p={[0,0,0]} label="SANDISK" value="$90" pct="-11.8%" up={false}/></group>:null}
-{mK>0.02&&t<46.55?<group position={[2.55,10.9,-10.6]} scale={[mK,mK,1]}><Tile p={[0,0,0]} label="MICRON" value="$674" pct="-7.3%" up={false}/></group>:null}
+{aK>0.02&&t<46.55?<group position={[-3.6,10.9,-10.6]} scale={[aK,aK,1]}><Tile p={[0,0,0]} w={7.0} label="SANDISK" value="$90" pct="-11.8%" up={false}/></group>:null}
+{mK>0.02&&t<46.55?<group position={[3.6,10.9,-10.6]} scale={[mK,mK,1]}><Tile p={[0,0,0]} w={7.0} label="MICRON" value="$674" pct="-7.3%" up={false}/></group>:null}
 {aK>0.02&&t<46.55?<Sign p={[0,7.3,-10.5]} s={[13.5,1.1]} text="MONDAY MIDDAY" bg="#2a0f14" fg="#ff9a8a" size={250} frame="#e5233a"/>:null}
-{gK>0.02?<group position={[0,11.2,-10.6]} scale={[gK,gK,1]}><Board p={[0,0,0]} w={16.0} bg="#0d2f1a" frame="#2fd46a" lines={[{t:"DAYS EARLIER, GOLDMAN:",s:72,c:"#8affc1"},{t:"MICRON → BUY",s:118,c:"#f5f7fa"}]}/></group>:null}
+{gK>0.02?<group position={[0,11.2,-10.6]} scale={[gK,gK,1]}><Board p={[0,0,0]} w={16.0} bg="#0d2f1a" frame="#2fd46a" lines={[{t:"DAYS EARLIER, GOLDMAN:",s:64,c:"#8affc1"},{t:"MICRON → BUY",s:118,c:"#f5f7fa"}]}/></group>:null}
 <Glow p={[0,11,-11]} r={7} color="#c9a227" o={0.1}/>
 <Bull p={[-4.5,0,-3.4]} t={t} pose="shrug" s={0.8}/><Plant p={[6.6,0,-4.5]}/></>);};
 
@@ -178,8 +178,8 @@ const S4=({t}:Ctx)=>{const hK=seg(t,48.95,49.5,Easing.out(Easing.back(1.7)));con
 <Floor kind="tile" a="#1d2a44" b="#182338" unit={2.4} w={60} d={52}/>
 <Box p={[0,6.4,-12.5]} s={[30,12.8,0.4]} color="#26334d" line={0}/>
 <Sign p={[0,15.8,-11]} s={[13.5,1.2]} text="THE OTHER SIDE" bg="#0d2f1a" fg="#8affc1" size={240} frame="#2fd46a"/>
-{hK>0.02&&t<53.24?<group position={[0,11.2,-10.6]} scale={[hK,hK,1]}><Board p={[0,0,0]} w={16.0} bg="#0d2f1a" frame="#2fd46a" lines={[{t:"HUANG: NO MEMORY GLUT",s:80,c:"#8affc1"},{t:"EVEN BY 2029",s:112,c:"#f5f7fa"}]}/></group>:null}
-{cK>0.02?<group position={[0,11.2,-10.6]} scale={[cK,cK,1]}><Board p={[0,0,0]} w={16.0} bg="#101828" frame="#38b6d9" lines={[{t:"CHINA'S CHAMPIONS AIM:",s:72,c:"#8ae8ff"},{t:"1.1M WAFERS / MONTH",s:96,c:"#ffd36a"}]}/></group>:null}
+{hK>0.02&&t<53.24?<group position={[0,11.2,-10.6]} scale={[hK,hK,1]}><Board p={[0,0,0]} w={16.0} bg="#0d2f1a" frame="#2fd46a" lines={[{t:"HUANG: NO MEMORY GLUT",s:72,c:"#8affc1"},{t:"EVEN BY 2029",s:112,c:"#f5f7fa"}]}/></group>:null}
+{cK>0.02?<group position={[0,11.2,-10.6]} scale={[cK,cK,1]}><Board p={[0,0,0]} w={16.0} bg="#101828" frame="#38b6d9" lines={[{t:"CHINA'S CHAMPIONS AIM:",s:62,c:"#8ae8ff"},{t:"1.1M WAFERS / MONTH",s:78,c:"#ffd36a"}]}/></group>:null}
 <Bull p={[4.5,0,-3.4]} t={t} pose="thumb" s={0.8}/><Plant p={[-6.6,0,-4.5]}/></>);};
 
 /* S5 58.10-60.82 peak or panic? NFA closer */
