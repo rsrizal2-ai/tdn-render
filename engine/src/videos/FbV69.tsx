@@ -94,8 +94,8 @@ const K=(a:number,b:number):Key[]=>[{t:a,pos:[0,4.4,11.6],look:[0,4.5,-6],fov:60
 const S1=({t,f}:Ctx)=>(<>
  <Cam t={t} keys={K(0,4.24)} impacts={[[0.3,0.1]]}/><Lights warm="#cfe0ee"/>
  <Floor kind="tile" a="#33413a" b="#28342e" unit={2.6} w={58} d={48}/><Hills/><House tilt={-0.04}/><Mud/><Rain t={t}/>
- <Person p={[-3.4,0,-1.7]} h={4.3} look={rescuer} f={f} pose={{mood:"worry",arms:"chest",lookX:0.5}}/>
- <Person p={[3.4,0,-1.7]} h={4.2} look={neighbour} f={f} pose={{mood:"worry",arms:"chest",lookX:-0.5}}/>
+ <Person p={[-2.7,0,-0.9]} h={4.3} look={rescuer} f={f} pose={{mood:"worry",arms:"chest",lookX:0.5}}/>
+ <Person p={[2.7,0,-0.9]} h={4.2} look={neighbour} f={f} pose={{mood:"worry",arms:"chest",lookX:-0.5}}/>
  {t<2.2?<B k={pop(t,0.1)} frame="#e8b84a" lines={[{t:"5 CHILDREN",s:132,c:"#ffd36a"},{t:"ONE FAMILY",s:112,c:"#f5f7fa"}]}/>:null}
  {t>=2.2?<B k={pop(t,2.3)} frame="#c96a4a" lines={[{t:"ONE LANDSLIDE",s:104,c:"#ffb08a"},{t:"ECUADOR",s:112,c:"#f5f7fa"}]}/>:null}
 </>);
@@ -103,16 +103,16 @@ const S2=({t,f}:Ctx)=>(<>
  <Cam t={t} keys={K(4.24,10.13)} impacts={[[4.4,0.08],[7.0,0.08]]}/><Lights warm="#cfe0ee"/>
  <Floor kind="tile" a="#2c3a44" b="#222e36" unit={2.6} w={58} d={48}/><Hills/><House x={-2}/><Rain t={t} n={34}/>
  <StreetLamp p={[7.8,0,-3.6]}/><Plant p={[6.4,0,-2.4]}/>
- <Person p={[3.4,0,-1.7]} h={4.2} look={neighbour} f={f} pose={{mood:"worry",arms:"point",armK:0.9,armR:[0.9,0.5],lookX:-0.5}}/>
- <Person p={[-3.4,0,-1.7]} h={4.3} look={elder} f={f} pose={{mood:"worry",arms:"chest",lookX:0.5}}/>
+ <Person p={[2.7,0,-0.9]} h={4.2} look={neighbour} f={f} pose={{mood:"worry",arms:"point",armK:0.9,armR:[0.9,0.5],lookX:-0.5}}/>
+ <Person p={[-2.7,0,-0.9]} h={4.3} look={elder} f={f} pose={{mood:"worry",arms:"chest",lookX:0.5}}/>
  {t<6.9?<B k={pop(t,4.4)} frame="#8ac8e8" lines={[{t:"HEAVY RAIN",s:112,c:"#a8d8f0"},{t:"EL NIÑO LINKED",s:92,c:"#f5f7fa"}]}/>:null}
  {t>=6.9?<B k={pop(t,7.0)} frame="#e8b84a" lines={[{t:"NUEVO ISRAEL",s:104,c:"#ffd36a"},{t:"SATURDAY NIGHT",s:88,c:"#f5f7fa"}]}/>:null}
 </>);
 const S3=({t,f}:Ctx)=>(<>
  <Cam t={t} keys={K(10.13,17.22)} impacts={[[10.3,0.08],[11.4,0.12],[15.0,0.09]]}/><Lights warm="#e8dcc8"/>
  <Floor kind="tile" a="#3e3428" b="#30281e" unit={2.6} w={58} d={48}/><Hills/><House tilt={-0.06}/><Mud/><Rain t={t} n={18}/>
- <Person p={[-3.4,0,-1.6]} h={4.3} look={rescuer} f={f} pose={{mood:"worry",arms:"point",armK:0.9,armR:[0.9,0.4],lookX:0.5}}/>
- <Person p={[3.4,0,-1.6]} h={4.3} look={rescuer} f={f} pose={{mood:"worry",arms:"chest",lookX:-0.5}}/>
+ <Person p={[-2.7,0,-0.9]} h={4.3} look={rescuer} f={f} pose={{mood:"worry",arms:"point",armK:0.9,armR:[0.9,0.4],lookX:0.5}}/>
+ <Person p={[2.7,0,-0.9]} h={4.3} look={rescuer} f={f} pose={{mood:"worry",arms:"chest",lookX:-0.5}}/>
  <Box p={[-1.9,1.0,-2.2]} s={[0.16,2.0,0.16]} color="#8c6a44" line={1}/>
  {t<11.9?<B k={pop(t,10.3)} frame="#ffd36a" lines={[{t:"A SOUND LIKE",s:96,c:"#ffd36a"},{t:"THUNDER",s:124,c:"#f5f7fa"}]}/>:null}
  {t>=11.9&&t<14.9?<B k={pop(t,12.0)} frame="#8ac8e8" lines={[{t:"RESCUE CREWS",s:100,c:"#a8d8f0"},{t:"DUG THROUGH MUD",s:88,c:"#f5f7fa"}]}/>:null}
@@ -122,8 +122,8 @@ const S4=({t,f}:Ctx)=>(<>
  <Cam t={t} keys={K(17.22,23.72)} impacts={[[17.4,0.08],[20.0,0.08],[22.6,0.09]]}/><Lights warm="#ffe9c4"/>
  <Floor kind="tile" a="#2c2c3e" b="#222232" unit={2.6} w={58} d={48}/><Hills/><Candles/>
  <Stars p={[0,10.5,-12]} s={[26,10]} t={t}/>
- <Person p={[-4.6,0,-1.7]} h={4.2} look={neighbour} f={f} pose={{mood:"worry",arms:"chest",lookX:0.4}}/>
- <Person p={[4.6,0,-1.7]} h={4.3} look={elder} f={f} pose={{mood:"worry",arms:"chest",lookX:-0.4}}/>
+ <Person p={[-2.7,0,-0.9]} h={4.2} look={neighbour} f={f} pose={{mood:"worry",arms:"chest",lookX:0.4}}/>
+ <Person p={[2.7,0,-0.9]} h={4.3} look={elder} f={f} pose={{mood:"worry",arms:"chest",lookX:-0.4}}/>
  {t<19.9?<B k={pop(t,17.4)} frame="#e8b84a" lines={[{t:"REPORTED AGES",s:96,c:"#ffd36a"},{t:"2 TO 14",s:128,c:"#f5f7fa"}]}/>:null}
  {t>=19.9&&t<22.5?<B k={pop(t,20.0)} frame="#8ac8e8" lines={[{t:"NOT YET",s:104,c:"#a8d8f0"},{t:"CONFIRMED",s:112,c:"#f5f7fa"}]}/>:null}
  {t>=22.5?<B k={pop(t,22.6)} frame="#f5efe0" lines={[{t:"3 DAYS OF",s:104,c:"#ffd36a"},{t:"MOURNING",s:120,c:"#f5f7fa"}]}/>:null}
@@ -132,8 +132,8 @@ const S5=({t,f}:Ctx)=>(<>
  <Cam t={t} keys={K(23.72,30.06)} impacts={[[23.9,0.09],[26.8,0.09],[29.4,0.1]]}/><Lights warm="#cfe8f4"/>
  <Floor kind="tile" a="#27404e" b="#1e323e" unit={2.6} w={58} d={48}/><Hills/><Stream t={t}/><Rain t={t} n={30}/>
  <House x={-5.5} z={-9.4}/><House x={5.5} z={-9.4}/>
- <Person p={[-3.4,0,-1.6]} h={4.3} look={rescuer} f={f} pose={{mood:"worry",arms:"point",armK:0.9,armR:[0.9,0.4],lookX:0.5}}/>
- <Person p={[3.4,0,-1.6]} h={4.2} look={neighbour} f={f} pose={{mood:"shock",arms:"chest",lookX:-0.5}}/>
+ <Person p={[-2.7,0,-0.9]} h={4.3} look={rescuer} f={f} pose={{mood:"worry",arms:"point",armK:0.9,armR:[0.9,0.4],lookX:0.5}}/>
+ <Person p={[2.7,0,-0.9]} h={4.2} look={neighbour} f={f} pose={{mood:"shock",arms:"chest",lookX:-0.5}}/>
  {t<25.5?<B k={pop(t,23.9)} frame="#8ac8e8" lines={[{t:"RAIN STRUCK",s:104,c:"#a8d8f0"},{t:"ELSEWHERE TOO",s:96,c:"#f5f7fa"}]}/>:null}
  {t>=25.5&&t<28.7?<B k={pop(t,25.6)} frame="#e8b84a" lines={[{t:"MANABÍ COAST",s:104,c:"#ffd36a"},{t:"SAN VICENTE",s:100,c:"#f5f7fa"}]}/>:null}
  {t>=28.7?<B k={pop(t,28.8)} frame="#c96a4a" lines={[{t:"STREAM OVERFLOWED",s:84,c:"#ffb08a"},{t:"PEOPLE SWEPT AWAY",s:84,c:"#f5f7fa"}]}/>:null}
@@ -142,8 +142,8 @@ const S6=({t,f}:Ctx)=>(<>
  <Cam t={t} keys={K(30.06,33.17)} impacts={[[30.2,0.09],[32.3,0.09]]}/><Lights warm="#e8dcc8"/>
  <Floor kind="tile" a="#2c3644" b="#222a36" unit={2.6} w={58} d={48}/><Hills/><Stream t={t}/><Rain t={t} n={16}/>
  <Person p={[0,0,-2.0]} h={4.4} look={rescuer} f={f} pose={{mood:"worry",arms:"chest",lookX:0}}/>
- <Person p={[-3.6,0,-1.6]} h={4.2} look={neighbour} f={f} pose={{mood:"worry",arms:"chest",lookX:0.5}}/>
- <Person p={[3.6,0,-1.6]} h={4.3} look={elder} f={f} pose={{mood:"worry",arms:"chest",lookX:-0.5}}/>
+ <Person p={[-2.7,0,-0.9]} h={4.2} look={neighbour} f={f} pose={{mood:"worry",arms:"chest",lookX:0.5}}/>
+ <Person p={[2.7,0,-0.9]} h={4.3} look={elder} f={f} pose={{mood:"worry",arms:"chest",lookX:-0.5}}/>
  {t<31.7?<B k={pop(t,30.2)} frame="#c96a4a" lines={[{t:"AT LEAST 3",s:112,c:"#ffb08a"},{t:"BODIES RECOVERED",s:80,c:"#f5f7fa"}]}/>:null}
  {t>=31.7?<B k={pop(t,31.8)} frame="#8ac8e8" lines={[{t:"OTHERS STILL",s:104,c:"#a8d8f0"},{t:"MISSING",s:124,c:"#f5f7fa"}]}/>:null}
 </>);
@@ -151,8 +151,8 @@ const S7=({t,f}:Ctx)=>(<>
  <Cam t={t} keys={K(33.17,40.08)} impacts={[[33.4,0.08],[35.3,0.11],[38.8,0.08]]}/><Lights warm="#d8e8f4"/>
  <Floor kind="tile" a="#24384a" b="#1c2c3a" unit={2.6} w={58} d={48}/><Hills/><Rain t={t} n={24}/><Stream t={t}/>
  <Person p={[0,0,-2.0]} h={4.4} look={official} f={f} pose={{mood:"deadpan",arms:"point",armK:0.9,armR:[0.9,0.5],lookX:0}}/>
- <Person p={[-3.6,0,-1.6]} h={4.3} look={rescuer} f={f} pose={{mood:"worry",arms:"down",lookX:0.5}}/>
- <Person p={[3.6,0,-1.6]} h={4.2} look={neighbour} f={f} pose={{mood:"worry",arms:"chest",lookX:-0.5}}/>
+ <Person p={[-2.7,0,-0.9]} h={4.3} look={rescuer} f={f} pose={{mood:"worry",arms:"down",lookX:0.5}}/>
+ <Person p={[2.7,0,-0.9]} h={4.2} look={neighbour} f={f} pose={{mood:"worry",arms:"chest",lookX:-0.5}}/>
  {t<35.2?<B k={pop(t,33.4)} frame="#8ac8e8" lines={[{t:"EL NIÑO LINKED",s:96,c:"#a8d8f0"},{t:"TO THE DELUGE",s:96,c:"#f5f7fa"}]}/>:null}
  {t>=35.2&&t<38.6?<B k={pop(t,35.3)} frame="#e8b84a" lines={[{t:"2,500+ EVENTS",s:108,c:"#ffd36a"},{t:"FLOODS + LANDSLIDES",s:76,c:"#f5f7fa"}]}/>:null}
  {t>=38.6?<B k={pop(t,38.7)} frame="#c96a4a" lines={[{t:"SINCE LATE",s:104,c:"#ffb08a"},{t:"AUGUST",s:120,c:"#f5f7fa"}]}/>:null}
@@ -161,8 +161,8 @@ const S8=({t,f}:Ctx)=>(<>
  <Cam t={t} keys={K(40.08,43.59)} impacts={[[40.3,0.09],[42.6,0.08]]}/><Lights warm="#ffe9c4"/>
  <Floor kind="tile" a="#2c2c3e" b="#222232" unit={2.6} w={60} d={52}/><Hills/><Candles/><Stars p={[0,10.5,-12]} s={[26,10]} t={t}/>
  <StreetLamp p={[-8.4,0,-3.6]}/><StreetLamp p={[8.4,0,-3.6]}/>
- <Person p={[-4.6,0,-1.7]} h={4.2} look={neighbour} f={f} pose={{mood:"worry",arms:"chest",lookX:0.4}}/>
- <Person p={[4.6,0,-1.7]} h={4.3} look={rescuer} f={f} pose={{mood:"worry",arms:"chest",lookX:-0.4}}/>
+ <Person p={[-2.7,0,-0.9]} h={4.2} look={neighbour} f={f} pose={{mood:"worry",arms:"chest",lookX:0.4}}/>
+ <Person p={[2.7,0,-0.9]} h={4.3} look={rescuer} f={f} pose={{mood:"worry",arms:"chest",lookX:-0.4}}/>
  {t<42.4?<B k={pop(t,40.3)} frame="#e8b84a" lines={[{t:"EXTREME",s:120,c:"#ffd36a"},{t:"CAUTION URGED",s:96,c:"#f5f7fa"}]}/>:null}
  {t>=42.4?<group position={[0,8.2,-5.2]} scale={[pop(t,42.55),pop(t,42.55),1]}><Sign p={[0,0,0]} s={[12.6,2.4]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={170} frame="#7a4a8c"/></group>:null}
 </>);
