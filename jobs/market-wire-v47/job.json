@@ -1,0 +1,33 @@
+{
+ "composition": "MarketWireV47",
+ "durationInFrames": 1522,
+ "fps": 30,
+ "height": 1280,
+ "job": "market-wire-v47",
+ "output": "market-wire-47-3-4-trillion-merger-dead.mp4",
+ "render": {
+  "concurrency": 3,
+  "gl": "swangle",
+  "scale": 1.5
+ },
+ "stills": {
+  "frames": [
+   15,
+   60,
+   180,
+   300,
+   450,
+   600,
+   750,
+   900,
+   1050,
+   1200,
+   1350,
+   1440,
+   1515
+  ],
+  "scale": 0.4
+ },
+ "video": "MARKET WIRE #47 \u2014 $3.4 Trillion Merger. Dead. (Tesla/SpaceX, 8 Dec 2026)",
+ "width": 720
+}
