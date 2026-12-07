@@ -1,0 +1,677 @@
+[
+ {
+  "word": "AI",
+  "start": 0.06,
+  "end": 0.36
+ },
+ {
+  "word": "hacked",
+  "start": 0.36,
+  "end": 0.75
+ },
+ {
+  "word": "DoorDash",
+  "start": 0.75,
+  "end": 1.32
+ },
+ {
+  "word": "and",
+  "start": 1.32,
+  "end": 1.45
+ },
+ {
+  "word": "the",
+  "start": 1.45,
+  "end": 1.56
+ },
+ {
+  "word": "thieves",
+  "start": 1.56,
+  "end": 1.91
+ },
+ {
+  "word": "took",
+  "start": 1.91,
+  "end": 2.09
+ },
+ {
+  "word": "your",
+  "start": 2.09,
+  "end": 2.19
+ },
+ {
+  "word": "home",
+  "start": 2.19,
+  "end": 2.43
+ },
+ {
+  "word": "address",
+  "start": 2.43,
+  "end": 2.82
+ },
+ {
+  "word": "DoorDash",
+  "start": 3.01,
+  "end": 3.42
+ },
+ {
+  "word": "says",
+  "start": 3.42,
+  "end": 3.87
+ },
+ {
+  "word": "automated",
+  "start": 3.87,
+  "end": 4.31
+ },
+ {
+  "word": "AI",
+  "start": 4.31,
+  "end": 4.62
+ },
+ {
+  "word": "tools",
+  "start": 4.62,
+  "end": 4.94
+ },
+ {
+  "word": "broke",
+  "start": 4.94,
+  "end": 5.24
+ },
+ {
+  "word": "into",
+  "start": 5.24,
+  "end": 5.42
+ },
+ {
+  "word": "its",
+  "start": 5.42,
+  "end": 5.55
+ },
+ {
+  "word": "systems",
+  "start": 5.55,
+  "end": 6.01
+ },
+ {
+  "word": "probing",
+  "start": 6.01,
+  "end": 6.47
+ },
+ {
+  "word": "for",
+  "start": 6.47,
+  "end": 6.59
+ },
+ {
+  "word": "weaknesses",
+  "start": 6.59,
+  "end": 7.22
+ },
+ {
+  "word": "from",
+  "start": 7.22,
+  "end": 7.57
+ },
+ {
+  "word": "October",
+  "start": 7.57,
+  "end": 7.95
+ },
+ {
+  "word": "twenty-second",
+  "start": 7.95,
+  "end": 8.57
+ },
+ {
+  "word": "to",
+  "start": 8.57,
+  "end": 8.74
+ },
+ {
+  "word": "November",
+  "start": 8.74,
+  "end": 9.05
+ },
+ {
+  "word": "twenty-fifth",
+  "start": 9.05,
+  "end": 9.68
+ },
+ {
+  "word": "The",
+  "start": 9.68,
+  "end": 9.77
+ },
+ {
+  "word": "stolen",
+  "start": 9.77,
+  "end": 10.06
+ },
+ {
+  "word": "data",
+  "start": 10.06,
+  "end": 10.31
+ },
+ {
+  "word": "included",
+  "start": 10.31,
+  "end": 10.71
+ },
+ {
+  "word": "names",
+  "start": 10.71,
+  "end": 11.31
+ },
+ {
+  "word": "email",
+  "start": 11.31,
+  "end": 11.62
+ },
+ {
+  "word": "addresses",
+  "start": 11.62,
+  "end": 12.21
+ },
+ {
+  "word": "phone",
+  "start": 12.21,
+  "end": 12.49
+ },
+ {
+  "word": "numbers",
+  "start": 12.49,
+  "end": 12.94
+ },
+ {
+  "word": "and",
+  "start": 12.94,
+  "end": 13.19
+ },
+ {
+  "word": "delivery",
+  "start": 13.19,
+  "end": 13.58
+ },
+ {
+  "word": "addresses",
+  "start": 13.58,
+  "end": 14.19
+ },
+ {
+  "word": "across",
+  "start": 14.19,
+  "end": 14.43
+ },
+ {
+  "word": "America",
+  "start": 14.43,
+  "end": 15.07
+ },
+ {
+  "word": "Canada",
+  "start": 15.07,
+  "end": 15.74
+ },
+ {
+  "word": "Australia",
+  "start": 15.74,
+  "end": 16.34
+ },
+ {
+  "word": "and",
+  "start": 16.34,
+  "end": 16.51
+ },
+ {
+  "word": "New",
+  "start": 16.51,
+  "end": 16.61
+ },
+ {
+  "word": "Zealand",
+  "start": 16.61,
+  "end": 16.97
+ },
+ {
+  "word": "Here",
+  "start": 17.15,
+  "end": 17.38
+ },
+ {
+  "word": "is",
+  "start": 17.38,
+  "end": 17.48
+ },
+ {
+  "word": "the",
+  "start": 17.48,
+  "end": 17.56
+ },
+ {
+  "word": "chilling",
+  "start": 17.56,
+  "end": 17.97
+ },
+ {
+  "word": "part",
+  "start": 17.97,
+  "end": 18.34
+ },
+ {
+  "word": "DoorDash",
+  "start": 18.34,
+  "end": 18.79
+ },
+ {
+  "word": "still",
+  "start": 18.79,
+  "end": 19.26
+ },
+ {
+  "word": "will",
+  "start": 19.26,
+  "end": 19.46
+ },
+ {
+  "word": "not",
+  "start": 19.46,
+  "end": 19.82
+ },
+ {
+  "word": "say",
+  "start": 19.82,
+  "end": 20.09
+ },
+ {
+  "word": "how",
+  "start": 20.09,
+  "end": 20.21
+ },
+ {
+  "word": "many",
+  "start": 20.21,
+  "end": 20.38
+ },
+ {
+  "word": "people",
+  "start": 20.38,
+  "end": 20.61
+ },
+ {
+  "word": "were",
+  "start": 20.61,
+  "end": 20.74
+ },
+ {
+  "word": "hit",
+  "start": 20.74,
+  "end": 21.13
+ },
+ {
+  "word": "No",
+  "start": 21.13,
+  "end": 21.27
+ },
+ {
+  "word": "passwords",
+  "start": 21.27,
+  "end": 22.03
+ },
+ {
+  "word": "payment",
+  "start": 22.03,
+  "end": 22.4
+ },
+ {
+  "word": "cards",
+  "start": 22.4,
+  "end": 22.75
+ },
+ {
+  "word": "or",
+  "start": 22.75,
+  "end": 22.85
+ },
+ {
+  "word": "bank",
+  "start": 22.85,
+  "end": 23.16
+ },
+ {
+  "word": "accounts",
+  "start": 23.16,
+  "end": 23.46
+ },
+ {
+  "word": "were",
+  "start": 23.46,
+  "end": 23.55
+ },
+ {
+  "word": "taken",
+  "start": 23.55,
+  "end": 23.91
+ },
+ {
+  "word": "and",
+  "start": 23.91,
+  "end": 24.37
+ },
+ {
+  "word": "the",
+  "start": 24.37,
+  "end": 24.43
+ },
+ {
+  "word": "company",
+  "start": 24.43,
+  "end": 24.72
+ },
+ {
+  "word": "says",
+  "start": 24.72,
+  "end": 24.94
+ },
+ {
+  "word": "there",
+  "start": 24.94,
+  "end": 25.08
+ },
+ {
+  "word": "is",
+  "start": 25.08,
+  "end": 25.19
+ },
+ {
+  "word": "no",
+  "start": 25.19,
+  "end": 25.7
+ },
+ {
+  "word": "evidence",
+  "start": 25.7,
+  "end": 26.09
+ },
+ {
+  "word": "anyone",
+  "start": 26.23,
+  "end": 26.66
+ },
+ {
+  "word": "has",
+  "start": 26.66,
+  "end": 26.78
+ },
+ {
+  "word": "been",
+  "start": 26.78,
+  "end": 26.88
+ },
+ {
+  "word": "harmed",
+  "start": 26.88,
+  "end": 27.21
+ },
+ {
+  "word": "yet",
+  "start": 27.21,
+  "end": 27.7
+ },
+ {
+  "word": "But",
+  "start": 27.7,
+  "end": 28.09
+ },
+ {
+  "word": "scammers",
+  "start": 28.09,
+  "end": 28.59
+ },
+ {
+  "word": "can",
+  "start": 28.59,
+  "end": 28.72
+ },
+ {
+  "word": "now",
+  "start": 28.72,
+  "end": 28.89
+ },
+ {
+  "word": "use",
+  "start": 28.89,
+  "end": 29.14
+ },
+ {
+  "word": "your",
+  "start": 29.14,
+  "end": 29.31
+ },
+ {
+  "word": "real",
+  "start": 29.31,
+  "end": 29.73
+ },
+ {
+  "word": "address",
+  "start": 29.73,
+  "end": 30.15
+ },
+ {
+  "word": "to",
+  "start": 30.15,
+  "end": 30.26
+ },
+ {
+  "word": "make",
+  "start": 30.26,
+  "end": 30.45
+ },
+ {
+  "word": "phishing",
+  "start": 30.45,
+  "end": 30.83
+ },
+ {
+  "word": "messages",
+  "start": 30.83,
+  "end": 31.25
+ },
+ {
+  "word": "look",
+  "start": 31.25,
+  "end": 31.41
+ },
+ {
+  "word": "genuine",
+  "start": 31.41,
+  "end": 31.97
+ },
+ {
+  "word": "DoorDash",
+  "start": 32.13,
+  "end": 32.63
+ },
+ {
+  "word": "patched",
+  "start": 32.63,
+  "end": 32.97
+ },
+ {
+  "word": "the",
+  "start": 32.97,
+  "end": 33.03
+ },
+ {
+  "word": "hole",
+  "start": 33.03,
+  "end": 33.43
+ },
+ {
+  "word": "called",
+  "start": 33.43,
+  "end": 33.75
+ },
+ {
+  "word": "in",
+  "start": 33.75,
+  "end": 33.85
+ },
+ {
+  "word": "police",
+  "start": 33.85,
+  "end": 34.32
+ },
+ {
+  "word": "and",
+  "start": 34.32,
+  "end": 34.64
+ },
+ {
+  "word": "now",
+  "start": 34.64,
+  "end": 34.84
+ },
+ {
+  "word": "uses",
+  "start": 34.84,
+  "end": 35.18
+ },
+ {
+  "word": "AI",
+  "start": 35.18,
+  "end": 35.57
+ },
+ {
+  "word": "to",
+  "start": 35.57,
+  "end": 35.74
+ },
+ {
+  "word": "hunt",
+  "start": 35.74,
+  "end": 35.98
+ },
+ {
+  "word": "flaws",
+  "start": 35.98,
+  "end": 36.38
+ },
+ {
+  "word": "first",
+  "start": 36.38,
+  "end": 36.75
+ },
+ {
+  "word": "In",
+  "start": 36.92,
+  "end": 37.15
+ },
+ {
+  "word": "twenty",
+  "start": 37.15,
+  "end": 37.4
+ },
+ {
+  "word": "nineteen",
+  "start": 37.4,
+  "end": 38.1
+ },
+ {
+  "word": "another",
+  "start": 38.1,
+  "end": 38.43
+ },
+ {
+  "word": "breach",
+  "start": 38.43,
+  "end": 38.75
+ },
+ {
+  "word": "hit",
+  "start": 38.75,
+  "end": 38.9
+ },
+ {
+  "word": "four",
+  "start": 38.9,
+  "end": 39.29
+ },
+ {
+  "word": "point",
+  "start": 39.29,
+  "end": 39.57
+ },
+ {
+  "word": "nine",
+  "start": 39.57,
+  "end": 39.82
+ },
+ {
+  "word": "million",
+  "start": 39.82,
+  "end": 40.41
+ },
+ {
+  "word": "people",
+  "start": 40.41,
+  "end": 40.77
+ },
+ {
+  "word": "Your",
+  "start": 40.89,
+  "end": 41.01
+ },
+ {
+  "word": "dinner",
+  "start": 41.01,
+  "end": 41.39
+ },
+ {
+  "word": "app",
+  "start": 41.39,
+  "end": 41.61
+ },
+ {
+  "word": "knows",
+  "start": 41.61,
+  "end": 42.04
+ },
+ {
+  "word": "where",
+  "start": 42.04,
+  "end": 42.15
+ },
+ {
+  "word": "you",
+  "start": 42.15,
+  "end": 42.28
+ },
+ {
+  "word": "live",
+  "start": 42.28,
+  "end": 42.67
+ },
+ {
+  "word": "The",
+  "start": 42.79,
+  "end": 42.87
+ },
+ {
+  "word": "Daily",
+  "start": 42.87,
+  "end": 43.26
+ },
+ {
+  "word": "Toon",
+  "start": 43.26,
+  "end": 43.6
+ },
+ {
+  "word": "News",
+  "start": 43.6,
+  "end": 44.03
+ }
+]
