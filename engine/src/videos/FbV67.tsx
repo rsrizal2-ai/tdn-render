@@ -56,20 +56,20 @@ const Board: React.FC<{ p: V3; w: number; lines: { t: string; s?: number; c?: st
   }} />
 );
 const B = ({ k, frame, lines, y = 11.15 }: { k: number; frame: string; lines: { t: string; s?: number; c?: string }[]; y?: number }) =>
-  k > 0.02 ? <group position={[0, y, -10.2]} scale={[k, k, 1]}><Board p={[0, 0, 0]} w={12.6} bg="#101828" frame={frame} lines={lines} /></group> : null;
+  k > 0.02 ? <group position={[0, y, -10.2]} scale={[k, k, 1]}><Board p={[0, 0, 0]} w={11.4} bg="#101828" frame={frame} lines={lines} /></group> : null;
 const pop = (t: number, a: number) => seg(t, a, a + 0.55, Easing.out(Easing.back(1.7)));
 
 
-const Drone = ({ p, s = 1, c = "#3a4256" }: { p: V3; s?: number; c?: string }) => (<group position={p} scale={[s, s, s]}>
+const Drone = ({ p, s = 1, c = "#5a6a8c" }: { p: V3; s?: number; c?: string }) => (<group position={p} scale={[s, s, s]}>
   <Box p={[0, 0, 0]} s={[2.6, 0.55, 0.8]} color={c} line={1} />
   <Box p={[-0.2, 0.1, 0]} s={[0.7, 0.18, 3.4]} color={c} line={1} />
   <Box p={[-1.35, 0.35, 0]} s={[0.5, 0.9, 0.18]} color="#e5233a" line={0} />
   <Glow p={[1.45, 0, 0]} r={0.55} color="#ffb84a" o={0.8} />
 </group>);
 const Drones = ({ t }: { t: number }) => (<>
-  <Drone p={[-5.5 + (t % 3) * 1.2, 8.6, -9]} s={1.15} />
-  <Drone p={[3.5 - (t % 4) * 0.8, 9.6, -10]} s={0.95} c="#2c3448" />
-  <Drone p={[-1.5 + (t % 5) * 0.7, 7.6, -8.2]} s={0.8} c="#46506a" />
+  <Drone p={[-4.5 + (t % 3) * 1.2, 7.4, -7.6]} s={1.25} />
+  <Drone p={[3.5 - (t % 4) * 0.8, 8.3, -8.4]} s={1.05} c="#46587a" />
+  <Drone p={[-1.0 + (t % 5) * 0.7, 6.6, -7.2]} s={0.9} c="#6a7ea6" />
   <Stars p={[0, 9, -13]} s={[32, 11]} t={t} />
 </>);
 const House = ({ x = 0, z = -8.8 }: { x?: number; z?: number }) => (<group position={[x, 0, z]}>
@@ -176,7 +176,7 @@ const S7 = ({ t, f }: Ctx) => (<>
   <Person p={[-3.3, 0, -1.9]} h={4.2} look={resident} f={f} pose={{ mood: "worry", arms: "chest", nerv: 0.4, lookX: 0.5 }} />
   <Person p={[3.3, 0, -1.9]} h={4.2} look={neighbour} f={f} pose={{ mood: "worry", arms: "chest", nerv: 0.4, lookX: -0.5 }} />
   {t < 40.9 ? <B k={pop(t, 37.8)} frame="#e5233a" lines={[{ t: "FASTER DRONES", s: 96, c: "#ff9a8a" }, { t: "SHORTER WARNING", s: 84, c: "#f5f7fa" }]} /> : null}
-  {t >= 40.9 ? <group position={[0, 7.7, -5.2]} scale={[pop(t, 41.0), pop(t, 41.0), 1]}><Sign p={[0, 0, 0]} s={[12.6, 2.4]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={170} frame="#7a4a8c" /></group> : null}
+  {t >= 40.9 ? <group position={[0, 7.3, -5.6]} scale={[pop(t, 41.0) * 0.8, pop(t, 41.0) * 0.8, 1]}><Sign p={[0, 0, 0]} s={[12.6, 2.4]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={170} frame="#7a4a8c" /></group> : null}
 </>);
 
 const CUTS = [0, 4.17, 11.33, 17.81, 25.55, 32.5, 37.63, 42.27];
