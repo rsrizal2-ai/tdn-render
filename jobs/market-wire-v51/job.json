@@ -1,0 +1,19 @@
+{
+ "composition": "MarketWireV51",
+ "durationInFrames": 1792,
+ "fps": 30,
+ "height": 1280,
+ "job": "market-wire-v51",
+ "output": "market-wire-51-92-one-notch-above-junk.mp4",
+ "render": {
+  "concurrency": 3,
+  "gl": "swangle",
+  "scale": 1.5
+ },
+ "stills": {
+  "frames": [15, 60, 300, 600, 800, 950, 1100, 1300, 1500, 1650, 1786],
+  "scale": 0.4
+ },
+ "video": "MARKET WIRE #51 — $92: One Notch Above Junk (Oracle, 8 Dec 2026)",
+ "width": 720
+}
