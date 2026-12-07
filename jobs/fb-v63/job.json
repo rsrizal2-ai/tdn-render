@@ -1,0 +1,33 @@
+{
+ "composition": "FbV63",
+ "durationInFrames": 1398,
+ "fps": 30,
+ "height": 1280,
+ "job": "fb-v63",
+ "output": "fb-63-13-3-billion-fbi-asking-questions.mp4",
+ "render": {
+  "concurrency": 3,
+  "gl": "swangle",
+  "scale": 1.5
+ },
+ "stills": {
+  "frames": [
+   15,
+   90,
+   200,
+   330,
+   450,
+   570,
+   700,
+   820,
+   950,
+   1080,
+   1200,
+   1320,
+   1375
+  ],
+  "scale": 0.4
+ },
+ "video": "FB REEL #63 \u2014 $13.3 Billion. The FBI Is Asking Questions. (FB 14:00 slot, premake 8 Dec 2026)",
+ "width": 720
+}
