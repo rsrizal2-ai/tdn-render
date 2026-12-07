@@ -1,0 +1,632 @@
+[
+ {
+  "word": "America",
+  "start": 0.0,
+  "end": 0.39
+ },
+ {
+  "word": "shot",
+  "start": 0.39,
+  "end": 0.66
+ },
+ {
+  "word": "down",
+  "start": 0.66,
+  "end": 0.83
+ },
+ {
+  "word": "its",
+  "start": 0.83,
+  "end": 0.97
+ },
+ {
+  "word": "own",
+  "start": 0.97,
+  "end": 1.28
+ },
+ {
+  "word": "F-16",
+  "start": 1.28,
+  "end": 1.95
+ },
+ {
+  "word": "and",
+  "start": 1.95,
+  "end": 2.25
+ },
+ {
+  "word": "the",
+  "start": 2.25,
+  "end": 2.31
+ },
+ {
+  "word": "rescue",
+  "start": 2.31,
+  "end": 2.65
+ },
+ {
+  "word": "boat",
+  "start": 2.65,
+  "end": 2.86
+ },
+ {
+  "word": "had",
+  "start": 2.86,
+  "end": 3.04
+ },
+ {
+  "word": "no",
+  "start": 3.04,
+  "end": 3.36
+ },
+ {
+  "word": "crew",
+  "start": 3.36,
+  "end": 3.6
+ },
+ {
+  "word": "On",
+  "start": 3.78,
+  "end": 4.05
+ },
+ {
+  "word": "December",
+  "start": 4.05,
+  "end": 4.36
+ },
+ {
+  "word": "fourth",
+  "start": 4.36,
+  "end": 4.85
+ },
+ {
+  "word": "near",
+  "start": 4.85,
+  "end": 5.07
+ },
+ {
+  "word": "the",
+  "start": 5.07,
+  "end": 5.26
+ },
+ {
+  "word": "Strait",
+  "start": 5.26,
+  "end": 5.54
+ },
+ {
+  "word": "of",
+  "start": 5.54,
+  "end": 5.62
+ },
+ {
+  "word": "Hormuz",
+  "start": 5.62,
+  "end": 6.14
+ },
+ {
+  "word": "an",
+  "start": 6.26,
+  "end": 6.35
+ },
+ {
+  "word": "American",
+  "start": 6.35,
+  "end": 6.73
+ },
+ {
+  "word": "fighter",
+  "start": 6.73,
+  "end": 7.13
+ },
+ {
+  "word": "incorrectly",
+  "start": 7.13,
+  "end": 7.86
+ },
+ {
+  "word": "targeted",
+  "start": 7.86,
+  "end": 8.34
+ },
+ {
+  "word": "another",
+  "start": 8.34,
+  "end": 8.77
+ },
+ {
+  "word": "American",
+  "start": 8.77,
+  "end": 9.12
+ },
+ {
+  "word": "jet",
+  "start": 9.12,
+  "end": 9.59
+ },
+ {
+  "word": "CENTCOM",
+  "start": 9.59,
+  "end": 10.05
+ },
+ {
+  "word": "says",
+  "start": 10.05,
+  "end": 10.31
+ },
+ {
+  "word": "it",
+  "start": 10.31,
+  "end": 10.43
+ },
+ {
+  "word": "happened",
+  "start": 10.43,
+  "end": 10.8
+ },
+ {
+  "word": "after",
+  "start": 10.8,
+  "end": 11.18
+ },
+ {
+  "word": "Iranian",
+  "start": 11.18,
+  "end": 11.66
+ },
+ {
+  "word": "drones",
+  "start": 11.66,
+  "end": 12.13
+ },
+ {
+  "word": "and",
+  "start": 12.13,
+  "end": 12.22
+ },
+ {
+  "word": "missiles",
+  "start": 12.22,
+  "end": 12.68
+ },
+ {
+  "word": "threatened",
+  "start": 12.68,
+  "end": 13.04
+ },
+ {
+  "word": "shipping",
+  "start": 13.04,
+  "end": 13.59
+ },
+ {
+  "word": "and",
+  "start": 13.59,
+  "end": 13.85
+ },
+ {
+  "word": "United",
+  "start": 13.85,
+  "end": 14.19
+ },
+ {
+  "word": "States",
+  "start": 14.19,
+  "end": 14.45
+ },
+ {
+  "word": "forces",
+  "start": 14.45,
+  "end": 14.91
+ },
+ {
+  "word": "The",
+  "start": 15.03,
+  "end": 15.12
+ },
+ {
+  "word": "pilot",
+  "start": 15.12,
+  "end": 15.47
+ },
+ {
+  "word": "ejected",
+  "start": 15.47,
+  "end": 15.92
+ },
+ {
+  "word": "into",
+  "start": 15.92,
+  "end": 16.07
+ },
+ {
+  "word": "the",
+  "start": 16.07,
+  "end": 16.15
+ },
+ {
+  "word": "sea",
+  "start": 16.15,
+  "end": 16.53
+ },
+ {
+  "word": "Then",
+  "start": 16.65,
+  "end": 17.0
+ },
+ {
+  "word": "came",
+  "start": 17.0,
+  "end": 17.18
+ },
+ {
+  "word": "the",
+  "start": 17.18,
+  "end": 17.24
+ },
+ {
+  "word": "twist",
+  "start": 17.24,
+  "end": 17.78
+ },
+ {
+  "word": "an",
+  "start": 17.78,
+  "end": 17.89
+ },
+ {
+  "word": "unmanned",
+  "start": 18.04,
+  "end": 18.68
+ },
+ {
+  "word": "Saronic",
+  "start": 18.68,
+  "end": 19.3
+ },
+ {
+  "word": "Corsair",
+  "start": 19.3,
+  "end": 19.84
+ },
+ {
+  "word": "drone",
+  "start": 19.84,
+  "end": 20.22
+ },
+ {
+  "word": "boat",
+  "start": 20.22,
+  "end": 20.45
+ },
+ {
+  "word": "reached",
+  "start": 20.45,
+  "end": 20.73
+ },
+ {
+  "word": "him",
+  "start": 20.73,
+  "end": 20.84
+ },
+ {
+  "word": "first",
+  "start": 20.84,
+  "end": 21.38
+ },
+ {
+  "word": "before",
+  "start": 21.38,
+  "end": 21.8
+ },
+ {
+  "word": "rescue",
+  "start": 21.8,
+  "end": 22.11
+ },
+ {
+  "word": "helicopters",
+  "start": 22.11,
+  "end": 22.61
+ },
+ {
+  "word": "picked",
+  "start": 22.61,
+  "end": 22.8
+ },
+ {
+  "word": "him",
+  "start": 22.8,
+  "end": 22.91
+ },
+ {
+  "word": "up",
+  "start": 22.91,
+  "end": 23.24
+ },
+ {
+  "word": "He",
+  "start": 23.24,
+  "end": 23.31
+ },
+ {
+  "word": "survived",
+  "start": 23.31,
+  "end": 23.73
+ },
+ {
+  "word": "in",
+  "start": 23.73,
+  "end": 23.87
+ },
+ {
+  "word": "good",
+  "start": 23.87,
+  "end": 24.09
+ },
+ {
+  "word": "condition",
+  "start": 24.09,
+  "end": 24.58
+ },
+ {
+  "word": "Iran",
+  "start": 24.76,
+  "end": 25.07
+ },
+ {
+  "word": "gave",
+  "start": 25.07,
+  "end": 25.32
+ },
+ {
+  "word": "conflicting",
+  "start": 25.32,
+  "end": 25.89
+ },
+ {
+  "word": "stories",
+  "start": 25.89,
+  "end": 26.37
+ },
+ {
+  "word": "first",
+  "start": 26.37,
+  "end": 26.67
+ },
+ {
+  "word": "blaming",
+  "start": 26.67,
+  "end": 27.07
+ },
+ {
+  "word": "another",
+  "start": 27.07,
+  "end": 27.51
+ },
+ {
+  "word": "American",
+  "start": 27.51,
+  "end": 27.88
+ },
+ {
+  "word": "F-16",
+  "start": 27.88,
+  "end": 28.62
+ },
+ {
+  "word": "then",
+  "start": 28.62,
+  "end": 28.94
+ },
+ {
+  "word": "claiming",
+  "start": 28.94,
+  "end": 29.31
+ },
+ {
+  "word": "its",
+  "start": 29.31,
+  "end": 29.44
+ },
+ {
+  "word": "own",
+  "start": 29.54,
+  "end": 29.95
+ },
+ {
+  "word": "air",
+  "start": 29.95,
+  "end": 30.17
+ },
+ {
+  "word": "defenses",
+  "start": 30.17,
+  "end": 30.61
+ },
+ {
+  "word": "did",
+  "start": 30.61,
+  "end": 30.77
+ },
+ {
+  "word": "it",
+  "start": 30.77,
+  "end": 31.04
+ },
+ {
+  "word": "Washington",
+  "start": 31.04,
+  "end": 31.53
+ },
+ {
+  "word": "now",
+  "start": 31.53,
+  "end": 31.76
+ },
+ {
+  "word": "says",
+  "start": 31.76,
+  "end": 32.13
+ },
+ {
+  "word": "it",
+  "start": 32.13,
+  "end": 32.23
+ },
+ {
+  "word": "will",
+  "start": 32.23,
+  "end": 32.36
+ },
+ {
+  "word": "retire",
+  "start": 32.36,
+  "end": 32.83
+ },
+ {
+  "word": "the",
+  "start": 32.83,
+  "end": 32.91
+ },
+ {
+  "word": "words",
+  "start": 32.91,
+  "end": 33.25
+ },
+ {
+  "word": "friendly",
+  "start": 33.25,
+  "end": 33.79
+ },
+ {
+  "word": "fire",
+  "start": 33.79,
+  "end": 34.37
+ },
+ {
+  "word": "and",
+  "start": 34.37,
+  "end": 34.49
+ },
+ {
+  "word": "call",
+  "start": 34.49,
+  "end": 34.66
+ },
+ {
+  "word": "this",
+  "start": 34.66,
+  "end": 34.85
+ },
+ {
+  "word": "incorrect",
+  "start": 35.0,
+  "end": 35.58
+ },
+ {
+  "word": "targeting",
+  "start": 35.58,
+  "end": 36.03
+ },
+ {
+  "word": "Earlier",
+  "start": 36.19,
+  "end": 36.56
+ },
+ {
+  "word": "in",
+  "start": 36.56,
+  "end": 36.65
+ },
+ {
+  "word": "this",
+  "start": 36.65,
+  "end": 36.8
+ },
+ {
+  "word": "war",
+  "start": 36.8,
+  "end": 37.14
+ },
+ {
+  "word": "Kuwaiti",
+  "start": 37.14,
+  "end": 37.68
+ },
+ {
+  "word": "defenses",
+  "start": 37.68,
+  "end": 38.18
+ },
+ {
+  "word": "mistakenly",
+  "start": 38.18,
+  "end": 38.84
+ },
+ {
+  "word": "downed",
+  "start": 38.84,
+  "end": 39.14
+ },
+ {
+  "word": "three",
+  "start": 39.14,
+  "end": 39.67
+ },
+ {
+  "word": "American",
+  "start": 39.67,
+  "end": 40.08
+ },
+ {
+  "word": "F-15s",
+  "start": 40.08,
+  "end": 40.87
+ },
+ {
+  "word": "Four",
+  "start": 40.87,
+  "end": 41.25
+ },
+ {
+  "word": "jets",
+  "start": 41.25,
+  "end": 41.67
+ },
+ {
+  "word": "All",
+  "start": 41.77,
+  "end": 42.04
+ },
+ {
+  "word": "by",
+  "start": 42.04,
+  "end": 42.2
+ },
+ {
+  "word": "friends",
+  "start": 42.2,
+  "end": 42.65
+ },
+ {
+  "word": "The",
+  "start": 42.84,
+  "end": 42.94
+ },
+ {
+  "word": "Daily",
+  "start": 42.94,
+  "end": 43.36
+ },
+ {
+  "word": "Toon",
+  "start": 43.36,
+  "end": 43.79
+ },
+ {
+  "word": "News",
+  "start": 43.79,
+  "end": 44.31
+ }
+]
