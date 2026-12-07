@@ -27,8 +27,8 @@ const FPS = 30, LEAD = 6, TAIL = 8;
 type Ctx = { t: number; f: number };
 type Trans = "ghost" | "zoom" | "flash" | "whip";
 
-const senatorA: Look = { skin: "#e8b98d", body: "#24365e", outfit: "blazer", shirt: "#3a5e9e", hair: "short", hairColor: "#2c2c38", shoe: "#0c0c12" };
-const senatorB: Look = { skin: "#c98f5f", body: "#4a2436", outfit: "blazer", shirt: "#8e3a5e", hair: "bob", hairColor: "#1c1c22", shoe: "#0c0c12" };
+const senatorA: Look = { skin: "#e8b98d", body: "#2a4a8e", outfit: "blazer", shirt: "#3a5e9e", hair: "short", hairColor: "#2c2c38", shoe: "#0c0c12" };
+const senatorB: Look = { skin: "#c98f5f", body: "#7a2a4a", outfit: "blazer", shirt: "#8e3a5e", hair: "bob", hairColor: "#1c1c22", shoe: "#0c0c12" };
 const schumer: Look = { skin: "#e8b98d", body: "#2a2a3a", outfit: "suit", shirt: "#f5f7fa", hair: "grey", hairColor: "#a9aab4", shoe: "#0c0c12" };
 
 /* ---------- scene wrapper (same pattern as FbV50/FbV48) ---------- */
@@ -66,7 +66,8 @@ const Capitol = () => (<>
   <Box p={[0, 2.6, -12.8]} s={[11.5, 5.2, 2.6]} color="#d8deea" line={1} />
   {[-4.8,-3.2,-1.6,0,1.6,3.2,4.8].map((x)=><Box key={x} p={[x,2.6,-11.3]} s={[0.55,5.2,0.55]} color="#f2f5fa" line={0} />)}
   <Box p={[0, 5.55, -12.4]} s={[12.4, 0.7, 3.2]} color="#b9c4da" line={1} />
-  <Ball p={[0, 7.6, -12.6]} r={2.35} color="#e8eef8" s={[1, 1.05, 0.72]} />
+  <Cyl p={[0, 6.45, -12.6]} rt={1.85} rb={2.15} h={1.1} color="#c9d4e8" line={1} />
+  <Ball p={[0, 7.85, -12.6]} r={1.95} color="#e8eef8" s={[1, 0.92, 0.72]} />
   <Cyl p={[0, 10.35, -12.6]} rt={0.16} h={1.5} color="#c9a227" line={0} />
   <Glow p={[0, 11.25, -12.4]} r={0.65} color="#ffd36a" o={0.55} />
   <Box p={[-6.9, 7.6, -10.8]} s={[0.14, 4.6, 0.14]} color="#8a94a8" line={0} />
@@ -78,23 +79,24 @@ const Capitol = () => (<>
 </>);
 const Torch = ({ p }: { p: V3 }) => (
   <group position={p}>
-    <Cyl p={[0, 0, 0]} rt={0.13} rb={0.2} h={1.7} color="#8a5a32" line={1} />
-    <Ball p={[0, 1.15, 0]} r={0.42} color="#ffb84a" s={[0.8, 1.35, 0.8]} />
+    <Cyl p={[0, -0.25, 0]} rt={0.11} rb={0.17} h={2.1} color="#6e4520" line={1} />
+    <Cyl p={[0, 0.85, 0]} rt={0.3} rb={0.16} h={0.35} color="#c9a227" line={1} />
+    <Ball p={[0, 1.35, 0]} r={0.34} color="#ffb84a" s={[0.72, 1.45, 0.72]} />
     <Glow p={[0, 1.3, 0.25]} r={1.25} color="#ff9a3a" o={0.6} />
   </group>
 );
 const Trio = ({ f, moodA = "shock", moodB = "shock" }: { f: number; moodA?: string; moodB?: string }) => (<>
-  <Person p={[0, 0, -3.4]} h={4.15} look={schumer} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.9, armR: [0.9, 0.45], lookX: 0 }} />
+  <Person p={[0, 0, -3.4]} h={4.7} look={schumer} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.9, armR: [0.9, 0.45], lookX: 0 }} />
   <Lectern p={[0, 0, -2.35]} h={1.7} color="#1c2a4a" label="SENATE" />
-  <Person p={[-4.15, 0, -2.8]} h={3.9} look={senatorA} f={f} pose={{ mood: moodA as never, arms: "chest", nerv: 0.45, lookX: 0.5 }} />
-  <Person p={[4.15, 0, -2.8]} h={3.9} look={senatorB} f={f} pose={{ mood: moodB as never, arms: "chest", nerv: 0.45, lookX: -0.5 }} />
+  <Person p={[-3.35, 0, -2.8]} h={4.45} look={senatorA} f={f} pose={{ mood: moodA as never, arms: "chest", nerv: 0.45, lookX: 0.5 }} />
+  <Person p={[3.35, 0, -2.8]} h={4.45} look={senatorB} f={f} pose={{ mood: moodB as never, arms: "chest", nerv: 0.45, lookX: -0.5 }} />
 </>);
 const B = ({ k, lines, frame = "#c9a227" }: { k: number; lines: { t: string; s?: number; c?: string }[]; frame?: string }) =>
   k > 0.02 ? <group position={[0, 11.9, -10.2]} scale={[k, k, 1]}><Board p={[0, 0, 0]} w={12.6} bg="#101828" frame={frame} lines={lines} /></group> : null;
 const pop = (t: number, a: number) => seg(t, a, a + 0.55, Easing.out(Easing.back(1.7)));
 const camK = (a: number, b: number): Key[] => [
-  { t: a, pos: [0, 4.45, 13.4], look: [0, 4.55, -6], fov: 60 },
-  { t: b, pos: [0, 4.25, 12.0], look: [0, 4.55, -6], fov: 58 },
+  { t: a, pos: [0, 4.35, 11.9], look: [0, 4.55, -6], fov: 60 },
+  { t: b, pos: [0, 4.2, 10.9], look: [0, 4.55, -6], fov: 58 },
 ];
 
 /* S1 0-4.72 hook */
@@ -183,7 +185,7 @@ const S8 = ({ t, f }: Ctx) => (<>
   <Torch p={[2.55, 2.35, -2.5]} />
   {t < 35.3 ? <B k={pop(t, 33.1)} frame="#8ae8ff" lines={[{ t: "LEAVES", s: 104, c: "#8ae8ff" }, { t: "JANUARY 2029", s: 100, c: "#f5f7fa" }]} />
     : t < 37.0 ? <B k={pop(t, 35.3)} lines={[{ t: "30 YEARS", s: 140, c: "#ffd36a" }, { t: "AS A SENATOR", s: 92, c: "#f5f7fa" }]} />
-    : <group position={[0, 9.6, -6.2]} scale={[pop(t, 37.0), pop(t, 37.0), 1]}><Sign p={[0, 0, 0]} s={[12.4, 1.7]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={170} frame="#7a4a8c" /></group>}
+    : <group position={[0, 8.7, -5.4]} scale={[pop(t, 37.0), pop(t, 37.0), 1]}><Sign p={[0, 0, 0]} s={[12.8, 1.9]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={170} frame="#7a4a8c" /></group>}
 </>);
 
 const CUTS = [0, 4.72, 10.22, 12.98, 18.5, 22.83, 27.29, 32.98, 38.69];
