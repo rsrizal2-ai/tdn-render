@@ -55,7 +55,7 @@ const B = ({ k, frame, lines, y = 11.15 }: { k: number; frame: string; lines: { 
   k > 0.02 ? <group position={[0, y, -10.2]} scale={[k, k, 1]}><Board p={[0, 0, 0]} w={12.6} bg="#101828" frame={frame} lines={lines} /></group> : null;
 const pop = (t: number, a: number) => seg(t, a, a + 0.55, Easing.out(Easing.back(1.7)));
 
-const Tower = ({ x = 0, z = -9.5, hit = 0 }: { x?: number; z?: number; hit?: number }) => (<group position={[x, 0, z]}>
+const Tower = ({ x = 0, z = -9.5, hit = 0 }: { x?: number; z?: number; hit?: number }) => (<group position={[x, 0, z]} scale={[1.15, 0.72, 1]}>
   <Box p={[0, 1.1, 0]} s={[5.6, 2.2, 2.6]} color="#8a6a4a" line={1} />
   <Box p={[0, 3.4, 0]} s={[4.4, 2.6, 2.2]} color="#3a5a7a" line={1} />
   <Box p={[0, 5.9, 0]} s={[3.5, 2.6, 1.9]} color="#46688c" line={1} />
@@ -71,7 +71,7 @@ const Drone = ({ p }: { p: V3 }) => (<group position={p}>
   {[[-0.75, -0.55], [0.75, -0.55], [-0.75, 0.55], [0.75, 0.55]].map(([dx, dz]) => <Cyl key={`${dx}${dz}`} p={[dx, 0.28, dz]} rt={0.42} h={0.07} color="#8a93a8" line={1} />)}
 </group>);
 const Smoke = ({ t, x = 1.9 }: { t: number; x?: number }) => (<>
-  {[0, 1, 2, 3].map((i) => { const k = ((t * 0.35 + i * 0.25) % 1); return <Ball key={i} p={[x + k * 1.6, 7.0 + k * 3.2, -8.2]} r={0.55 + k * 0.85} color="#5a5e6e" />; })}
+  {[0, 1, 2, 3].map((i) => { const k = ((t * 0.35 + i * 0.25) % 1); return <Ball key={i} p={[x + 0.8 + k * 1.4, 5.2 + k * 2.4, -8.2]} r={0.34 + k * 0.5} color="#7a7e8e" />; })}
 </>);
 const City = () => (<>
   <Building p={[-9.4, 0, -12]} s={[4.2, 7.5, 3]} color="#22304e" seed={3} />
@@ -92,9 +92,9 @@ const S1 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K1} impacts={[[0.2, 0.12]]} /><Lights warm="#ffe9c4" />
   <Floor kind="tile" a="#3a2e3e" b="#2c2230" unit={2.6} w={56} d={46} />
   <City /><Tower />
-  <Drone p={[lerp(7.5, 4.6, seg(t, 0, 2.96)), 7.6, -6.5]} />
-  <Person p={[-3.3, 0, -1.7]} h={4.4} look={resident} f={f} pose={{ mood: "shock", arms: "point", armK: 0.95, armR: [0.95, 0.6], lookX: 0.5 }} />
-  <Person p={[3.3, 0, -1.7]} h={4.2} look={reporter} f={f} pose={{ mood: "shock", arms: "head", nerv: 0.6, sweat: 0.8, lookX: -0.5 }} />
+  <Drone p={[lerp(7.5, 4.6, seg(t, 0, 2.96)), 6.6, -6.5]} />
+  <Person p={[-2.85, 0, -1.7]} h={4.4} look={resident} f={f} pose={{ mood: "shock", arms: "point", armK: 0.95, armR: [0.95, 0.6], lookX: 0.5 }} />
+  <Person p={[2.85, 0, -1.7]} h={4.2} look={reporter} f={f} pose={{ mood: "shock", arms: "head", nerv: 0.6, sweat: 0.8, lookX: -0.5 }} />
   <B k={pop(t, 0.05)} frame="#e5233a" lines={[{ t: "267 METRES TALL", s: 104, c: "#ffd36a" }, { t: "WARNED YESTERDAY", s: 92, c: "#f5f7fa" }]} />
 </>);
 
@@ -105,8 +105,8 @@ const S2 = ({ t, f }: Ctx) => (<>
   <Floor kind="tile" a="#38283a" b="#2a1e2c" unit={2.6} w={58} d={48} />
   <City /><Tower hit={seg(t, 6.25, 6.7)} />
   {t < 6.3 ? <Drone p={[lerp(6.8, 2.1, seg(t, 2.96, 6.3)), lerp(7.4, 6.4, seg(t, 2.96, 6.3)), -7.2]} /> : <Smoke t={t} />}
-  <Person p={[-3.3, 0, -1.7]} h={4.4} look={resident} f={f} pose={{ mood: "shock", arms: "head", nerv: 0.7, sweat: 0.9, lookX: 0.5 }} />
-  <Person p={[3.3, 0, -1.7]} h={4.2} look={reporter} f={f} pose={{ mood: "shock", arms: "point", armK: 0.9, armR: [0.9, 0.6], lookX: -0.5 }} />
+  <Person p={[-2.85, 0, -1.7]} h={4.4} look={resident} f={f} pose={{ mood: "shock", arms: "head", nerv: 0.7, sweat: 0.9, lookX: 0.5 }} />
+  <Person p={[2.85, 0, -1.7]} h={4.2} look={reporter} f={f} pose={{ mood: "shock", arms: "point", armK: 0.9, armR: [0.9, 0.6], lookX: -0.5 }} />
   {t < 5.6 ? <B k={pop(t, 3.1)} frame="#ffb84a" lines={[{ t: "SUNDAY EVENING", s: 96, c: "#ffb84a" }, { t: "DRONE OVER RIYADH", s: 80, c: "#f5f7fa" }]} /> : null}
   {t >= 5.6 ? <B k={pop(t, 5.7)} frame="#e5233a" lines={[{ t: "EXPLODED ON ITS", s: 88, c: "#ff9a8a" }, { t: "EAST FACE", s: 118, c: "#f5f7fa" }]} /> : null}
 </>);
@@ -118,8 +118,8 @@ const S3 = ({ t, f }: Ctx) => (<>
   <Floor kind="tile" a="#34283e" b="#281e30" unit={2.6} w={58} d={48} />
   <City /><Tower hit={0.55} /><Smoke t={t} />
   <Person p={[0, 0, -2.3]} h={4.4} look={reporter} f={f} pose={{ mood: "shock", arms: "point", armK: 0.95, armR: [0.95, 0.65], lookX: 0.3 }} />
-  <Person p={[-3.3, 0, -1.7]} h={4.2} look={resident} f={f} pose={{ mood: "shock", arms: "chest", nerv: 0.6, sweat: 0.8, lookX: 0.5 }} />
-  <Person p={[3.3, 0, -1.7]} h={4.2} look={official} f={f} pose={{ mood: "worry", arms: "down", nerv: 0.5, sweat: 0.7, lookX: -0.5 }} />
+  <Person p={[-2.85, 0, -1.7]} h={4.2} look={resident} f={f} pose={{ mood: "shock", arms: "chest", nerv: 0.6, sweat: 0.8, lookX: 0.5 }} />
+  <Person p={[2.85, 0, -1.7]} h={4.2} look={official} f={f} pose={{ mood: "worry", arms: "down", nerv: 0.5, sweat: 0.7, lookX: -0.5 }} />
   {t < 10.7 ? <B k={pop(t, 8.0)} frame="#8ae8ff" lines={[{ t: "REUTERS SAW IT", s: 100, c: "#8ae8ff" }, { t: "FLY LOW", s: 112, c: "#f5f7fa" }]} /> : null}
   {t >= 10.7 && t < 13.1 ? <B k={pop(t, 10.8)} frame="#e5233a" lines={[{ t: "SLAMMED INTO", s: 100, c: "#ff9a8a" }, { t: "THE LANDMARK", s: 104, c: "#f5f7fa" }]} /> : null}
   {t >= 13.1 ? <B k={pop(t, 13.2)} frame="#ffb84a" lines={[{ t: "FIREBALL + SMOKE", s: 96, c: "#ffb84a" }, { t: "OVER THE DISTRICT", s: 80, c: "#f5f7fa" }]} /> : null}
@@ -133,8 +133,8 @@ const S4 = ({ t, f }: Ctx) => (<>
   <City /><Tower />
   <Drone p={[-6.2, 8.2, -7.0]} />
   <Person p={[0, 0, -2.3]} h={4.4} look={official} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.9, armR: [0.9, 0.55], lookX: 0 }} />
-  <Person p={[-3.3, 0, -1.7]} h={4.2} look={resident} f={f} pose={{ mood: "worry", arms: "chest", nerv: 0.6, sweat: 0.8, lookX: 0.5 }} />
-  <Person p={[3.3, 0, -1.7]} h={4.2} look={reporter} f={f} pose={{ mood: "gulp", arms: "chest", nerv: 0.6, sweat: 0.8, lookX: -0.5 }} />
+  <Person p={[-2.85, 0, -1.7]} h={4.2} look={resident} f={f} pose={{ mood: "worry", arms: "chest", nerv: 0.6, sweat: 0.8, lookX: 0.5 }} />
+  <Person p={[2.85, 0, -1.7]} h={4.2} look={reporter} f={f} pose={{ mood: "gulp", arms: "chest", nerv: 0.6, sweat: 0.8, lookX: -0.5 }} />
   {t < 18.3 ? <B k={pop(t, 15.8)} frame="#ffd36a" lines={[{ t: "ONE DAY EARLIER", s: 96, c: "#ffd36a" }, { t: "THEY NAMED IT", s: 104, c: "#f5f7fa" }]} /> : null}
   {t >= 18.3 && t < 20.3 ? <B k={pop(t, 18.4)} frame="#e5233a" lines={[{ t: "THIS TOWER +", s: 104, c: "#ff9a8a" }, { t: "ARAMCO HQ", s: 112, c: "#f5f7fa" }]} /> : null}
   {t >= 20.3 ? <B k={pop(t, 20.4)} frame="#ffb84a" lines={[{ t: "IF STRIKES HIT", s: 96, c: "#ffb84a" }, { t: "SANAA", s: 122, c: "#f5f7fa" }]} /> : null}
@@ -147,8 +147,8 @@ const S5 = ({ t, f }: Ctx) => (<>
   <Floor kind="tile" a="#1e4a38" b="#16382a" unit={2.6} w={58} d={48} />
   <City /><Tower hit={0.35} /><Glow p={[0, 6.5, -9]} r={4.0} color="#2fd46a" o={0.3} />
   <Person p={[0, 0, -2.3]} h={4.4} look={official} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.9, armR: [0.9, 0.5], lookX: 0 }} />
-  <Person p={[-3.3, 0, -1.7]} h={4.2} look={resident} f={f} pose={{ mood: "worry", arms: "chest", nerv: 0.4, lookX: 0.5 }} />
-  <Person p={[3.3, 0, -1.7]} h={4.2} look={reporter} f={f} pose={{ mood: "worry", arms: "down", nerv: 0.4, lookX: -0.5 }} />
+  <Person p={[-2.85, 0, -1.7]} h={4.2} look={resident} f={f} pose={{ mood: "worry", arms: "chest", nerv: 0.4, lookX: 0.5 }} />
+  <Person p={[2.85, 0, -1.7]} h={4.2} look={reporter} f={f} pose={{ mood: "worry", arms: "down", nerv: 0.4, lookX: -0.5 }} />
   {t < 24.4 ? <B k={pop(t, 21.9)} frame="#ffd36a" lines={[{ t: "HERE'S THE SHOCK", s: 92, c: "#ffd36a" }, { t: "LIMITED DAMAGE", s: 104, c: "#f5f7fa" }]} /> : null}
   {t >= 24.4 ? <B k={pop(t, 24.5)} frame="#2fd46a" lines={[{ t: "NOBODY", s: 122, c: "#8ae8a8" }, { t: "WAS INJURED", s: 104, c: "#f5f7fa" }]} /> : null}
 </>);
@@ -160,8 +160,8 @@ const S6 = ({ t, f }: Ctx) => (<>
   <Floor kind="tile" a="#2a3a4e" b="#1e2c3c" unit={2.6} w={58} d={48} />
   <Plant2 />
   {t >= 29.4 ? <><Glow p={[0.4, 7.6, -8.2]} r={1.6} color="#ff7a2a" o={0.85} /><Smoke t={t} x={0.4} /></> : <Drone p={[lerp(7.0, 1.2, seg(t, 26.48, 29.4)), 8.0, -7.0]} />}
-  <Person p={[-3.3, 0, -1.7]} h={4.4} look={resident} f={f} pose={{ mood: "shock", arms: "head", nerv: 0.6, sweat: 0.9, lookX: 0.5 }} />
-  <Person p={[3.3, 0, -1.7]} h={4.2} look={official} f={f} pose={{ mood: "worry", arms: "chest", nerv: 0.5, sweat: 0.7, lookX: -0.5 }} />
+  <Person p={[-2.85, 0, -1.7]} h={4.4} look={resident} f={f} pose={{ mood: "shock", arms: "head", nerv: 0.6, sweat: 0.9, lookX: 0.5 }} />
+  <Person p={[2.85, 0, -1.7]} h={4.2} look={official} f={f} pose={{ mood: "worry", arms: "chest", nerv: 0.5, sweat: 0.7, lookX: -0.5 }} />
   {t < 29.3 ? <B k={pop(t, 26.7)} frame="#8ae8ff" lines={[{ t: "THAT NIGHT:", s: 104, c: "#8ae8ff" }, { t: "FARASAN ISLAND", s: 96, c: "#f5f7fa" }]} /> : null}
   {t >= 29.3 ? <B k={pop(t, 29.4)} frame="#e5233a" lines={[{ t: "POWER PLANT HIT", s: 92, c: "#ff9a8a" }, { t: "NO INJURIES AGAIN", s: 80, c: "#f5f7fa" }]} /> : null}
 </>);
@@ -173,8 +173,8 @@ const S7 = ({ t, f }: Ctx) => (<>
   <Floor kind="tile" a="#3e2c28" b="#2e201c" unit={2.6} w={58} d={48} />
   {[-8.8, -4.4, 0, 4.4, 8.8].map((x, i) => <Building key={x} p={[x, 0, -11.5]} s={[3.6, 6.5 + (i % 3) * 1.6, 3]} color={i === 2 ? "#52769c" : "#2c3a56"} seed={i + 2} />)}
   <Person p={[0, 0, -2.3]} h={4.4} look={reporter} f={f} pose={{ mood: "worry", arms: "point", armK: 0.95, armR: [0.95, 0.55], lookX: 0 }} />
-  <Person p={[-3.3, 0, -1.7]} h={4.2} look={resident} f={f} pose={{ mood: "shock", arms: "chest", nerv: 0.6, sweat: 0.8, lookX: 0.5 }} />
-  <Person p={[3.3, 0, -1.7]} h={4.2} look={official} f={f} pose={{ mood: "gulp", arms: "chest", nerv: 0.6, sweat: 0.8, lookX: -0.5 }} />
+  <Person p={[-2.85, 0, -1.7]} h={4.2} look={resident} f={f} pose={{ mood: "shock", arms: "chest", nerv: 0.6, sweat: 0.8, lookX: 0.5 }} />
+  <Person p={[2.85, 0, -1.7]} h={4.2} look={official} f={f} pose={{ mood: "gulp", arms: "chest", nerv: 0.6, sweat: 0.8, lookX: -0.5 }} />
   {t < 34.1 ? <B k={pop(t, 32.2)} frame="#ffb84a" lines={[{ t: "HOUTHIS CALL IT", s: 92, c: "#ffb84a" }, { t: "RETALIATION", s: 112, c: "#f5f7fa" }]} /> : null}
   {t >= 34.1 ? <B k={pop(t, 34.2)} frame="#e5233a" lines={[{ t: "5TH HIGH-RISE HIT", s: 92, c: "#ff9a8a" }, { t: "IN ONE MONTH", s: 104, c: "#f5f7fa" }]} /> : null}
 </>);
@@ -188,8 +188,8 @@ const S8 = ({ t, f }: Ctx) => (<>
   <City /><Tower hit={0.3} />
   <StreetLamp p={[-8.6, 0, -3.6]} /><StreetLamp p={[8.6, 0, -3.6]} />
   <Plant p={[-6.8, 0, -2.6]} /><Plant p={[6.8, 0, -2.6]} />
-  <Person p={[-3.3, 0, -1.9]} h={4.2} look={resident} f={f} pose={{ mood: "worry", arms: "chest", nerv: 0.4, lookX: 0.5 }} />
-  <Person p={[3.3, 0, -1.9]} h={4.2} look={reporter} f={f} pose={{ mood: "worry", arms: "chest", nerv: 0.4, lookX: -0.5 }} />
+  <Person p={[-2.85, 0, -1.9]} h={4.2} look={resident} f={f} pose={{ mood: "worry", arms: "chest", nerv: 0.4, lookX: 0.5 }} />
+  <Person p={[2.85, 0, -1.9]} h={4.2} look={reporter} f={f} pose={{ mood: "worry", arms: "chest", nerv: 0.4, lookX: -0.5 }} />
   {t < 38.5 ? <B k={pop(t, 36.9)} frame="#ffd36a" lines={[{ t: "THE WARNING", s: 112, c: "#ffd36a" }, { t: "CAME FIRST", s: 104, c: "#f5f7fa" }]} /> : null}
   {t >= 38.5 && t < 39.4 ? <B k={pop(t, 38.6)} frame="#e5233a" lines={[{ t: "THE DRONE", s: 112, c: "#ff9a8a" }, { t: "CAME NEXT", s: 104, c: "#f5f7fa" }]} /> : null}
   {t >= 39.4 ? <group position={[0, 7.7, -5.2]} scale={[pop(t, 39.5), pop(t, 39.5), 1]}><Sign p={[0, 0, 0]} s={[12.6, 2.4]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={170} frame="#7a4a8c" /></group> : null}
