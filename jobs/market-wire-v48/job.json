@@ -1,0 +1,31 @@
+{
+ "composition": "MarketWireV48",
+ "durationInFrames": 1686,
+ "fps": 30,
+ "height": 1280,
+ "job": "market-wire-v48",
+ "output": "market-wire-48-nvidia-138-and-falling.mp4",
+ "render": {
+  "concurrency": 3,
+  "gl": "swangle",
+  "scale": 1.5
+ },
+ "stills": {
+  "frames": [
+   15,
+   120,
+   330,
+   600,
+   800,
+   1050,
+   1200,
+   1320,
+   1500,
+   1600,
+   1680
+  ],
+  "scale": 0.4
+ },
+ "video": "MARKET WIRE #48 \u2014 NVIDIA: $138 and Falling (8 Dec 2026)",
+ "width": 720
+}

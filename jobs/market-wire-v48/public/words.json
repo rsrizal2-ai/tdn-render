@@ -1,0 +1,812 @@
+[
+ {
+  "word": "Nvidia",
+  "start": 0.0,
+  "end": 0.5
+ },
+ {
+  "word": "one",
+  "start": 0.68,
+  "end": 0.84
+ },
+ {
+  "word": "hundred",
+  "start": 0.84,
+  "end": 1.12
+ },
+ {
+  "word": "thirty-eight",
+  "start": 1.12,
+  "end": 1.52
+ },
+ {
+  "word": "dollars",
+  "start": 1.52,
+  "end": 1.93
+ },
+ {
+  "word": "and",
+  "start": 1.93,
+  "end": 2.11
+ },
+ {
+  "word": "falling",
+  "start": 2.11,
+  "end": 2.64
+ },
+ {
+  "word": "Shares",
+  "start": 2.64,
+  "end": 2.94
+ },
+ {
+  "word": "crashed",
+  "start": 2.94,
+  "end": 3.35
+ },
+ {
+  "word": "seven",
+  "start": 3.35,
+  "end": 3.77
+ },
+ {
+  "word": "point",
+  "start": 3.77,
+  "end": 4.05
+ },
+ {
+  "word": "eight",
+  "start": 4.05,
+  "end": 4.24
+ },
+ {
+  "word": "percent",
+  "start": 4.24,
+  "end": 4.58
+ },
+ {
+  "word": "Friday",
+  "start": 4.58,
+  "end": 4.97
+ },
+ {
+  "word": "to",
+  "start": 4.97,
+  "end": 5.21
+ },
+ {
+  "word": "one",
+  "start": 5.21,
+  "end": 5.41
+ },
+ {
+  "word": "hundred",
+  "start": 5.41,
+  "end": 5.63
+ },
+ {
+  "word": "thirty-eight",
+  "start": 5.63,
+  "end": 6.11
+ },
+ {
+  "word": "eighty-one",
+  "start": 6.11,
+  "end": 6.61
+ },
+ {
+  "word": "then",
+  "start": 6.61,
+  "end": 6.87
+ },
+ {
+  "word": "slid",
+  "start": 6.87,
+  "end": 7.23
+ },
+ {
+  "word": "about",
+  "start": 7.23,
+  "end": 7.49
+ },
+ {
+  "word": "five",
+  "start": 7.49,
+  "end": 7.79
+ },
+ {
+  "word": "percent",
+  "start": 7.79,
+  "end": 8.1
+ },
+ {
+  "word": "more",
+  "start": 8.1,
+  "end": 8.32
+ },
+ {
+  "word": "Monday",
+  "start": 8.32,
+  "end": 8.71
+ },
+ {
+  "word": "after",
+  "start": 8.71,
+  "end": 9.09
+ },
+ {
+  "word": "Nvidia",
+  "start": 9.09,
+  "end": 9.41
+ },
+ {
+  "word": "missed",
+  "start": 9.41,
+  "end": 9.75
+ },
+ {
+  "word": "its",
+  "start": 9.75,
+  "end": 9.93
+ },
+ {
+  "word": "quarterly",
+  "start": 9.93,
+  "end": 10.36
+ },
+ {
+  "word": "ten-Q",
+  "start": 10.36,
+  "end": 10.95
+ },
+ {
+  "word": "deadline",
+  "start": 10.95,
+  "end": 11.51
+ },
+ {
+  "word": "The",
+  "start": 11.51,
+  "end": 11.57
+ },
+ {
+  "word": "company",
+  "start": 11.57,
+  "end": 11.86
+ },
+ {
+  "word": "blamed",
+  "start": 11.86,
+  "end": 12.23
+ },
+ {
+  "word": "material",
+  "start": 12.23,
+  "end": 12.83
+ },
+ {
+  "word": "weaknesses",
+  "start": 12.83,
+  "end": 13.45
+ },
+ {
+  "word": "in",
+  "start": 13.45,
+  "end": 13.54
+ },
+ {
+  "word": "its",
+  "start": 13.54,
+  "end": 13.7
+ },
+ {
+  "word": "internal",
+  "start": 13.7,
+  "end": 14.12
+ },
+ {
+  "word": "controls",
+  "start": 14.12,
+  "end": 14.74
+ },
+ {
+  "word": "exposed",
+  "start": 14.74,
+  "end": 15.15
+ },
+ {
+  "word": "by",
+  "start": 15.15,
+  "end": 15.38
+ },
+ {
+  "word": "chief",
+  "start": 15.38,
+  "end": 15.63
+ },
+ {
+  "word": "executive",
+  "start": 15.63,
+  "end": 16.1
+ },
+ {
+  "word": "Jensen",
+  "start": 16.1,
+  "end": 16.53
+ },
+ {
+  "word": "Huang's",
+  "start": 16.53,
+  "end": 16.85
+ },
+ {
+  "word": "conduct",
+  "start": 16.85,
+  "end": 17.45
+ },
+ {
+  "word": "and",
+  "start": 17.45,
+  "end": 17.61
+ },
+ {
+  "word": "a",
+  "start": 17.61,
+  "end": 17.73
+ },
+ {
+  "word": "board",
+  "start": 17.73,
+  "end": 18.04
+ },
+ {
+  "word": "investigation",
+  "start": 18.04,
+  "end": 18.71
+ },
+ {
+  "word": "Nvidia",
+  "start": 18.88,
+  "end": 19.25
+ },
+ {
+  "word": "admitted",
+  "start": 19.25,
+  "end": 19.66
+ },
+ {
+  "word": "senior",
+  "start": 19.66,
+  "end": 20.03
+ },
+ {
+  "word": "management",
+  "start": 20.03,
+  "end": 20.49
+ },
+ {
+  "word": "failed",
+  "start": 20.49,
+  "end": 20.94
+ },
+ {
+  "word": "to",
+  "start": 20.94,
+  "end": 21.03
+ },
+ {
+  "word": "set",
+  "start": 21.03,
+  "end": 21.31
+ },
+ {
+  "word": "an",
+  "start": 21.31,
+  "end": 21.39
+ },
+ {
+  "word": "appropriate",
+  "start": 21.39,
+  "end": 22.0
+ },
+ {
+  "word": "tone",
+  "start": 22.0,
+  "end": 22.33
+ },
+ {
+  "word": "at",
+  "start": 22.33,
+  "end": 22.4
+ },
+ {
+  "word": "the",
+  "start": 22.4,
+  "end": 22.47
+ },
+ {
+  "word": "top",
+  "start": 22.47,
+  "end": 22.88
+ },
+ {
+  "word": "and",
+  "start": 22.88,
+  "end": 23.08
+ },
+ {
+  "word": "failed",
+  "start": 23.08,
+  "end": 23.34
+ },
+ {
+  "word": "to",
+  "start": 23.34,
+  "end": 23.41
+ },
+ {
+  "word": "report",
+  "start": 23.41,
+  "end": 23.82
+ },
+ {
+  "word": "relationships",
+  "start": 23.82,
+  "end": 24.44
+ },
+ {
+  "word": "its",
+  "start": 24.44,
+  "end": 24.59
+ },
+ {
+  "word": "own",
+  "start": 24.59,
+  "end": 24.88
+ },
+ {
+  "word": "code",
+  "start": 24.88,
+  "end": 25.22
+ },
+ {
+  "word": "required",
+  "start": 25.22,
+  "end": 25.87
+ },
+ {
+  "word": "Here",
+  "start": 25.87,
+  "end": 26.08
+ },
+ {
+  "word": "is",
+  "start": 26.08,
+  "end": 26.16
+ },
+ {
+  "word": "the",
+  "start": 26.16,
+  "end": 26.23
+ },
+ {
+  "word": "twist",
+  "start": 26.23,
+  "end": 26.76
+ },
+ {
+  "word": "Nvidia",
+  "start": 26.76,
+  "end": 27.23
+ },
+ {
+  "word": "withdrew",
+  "start": 27.23,
+  "end": 27.81
+ },
+ {
+  "word": "reliance",
+  "start": 27.81,
+  "end": 28.3
+ },
+ {
+  "word": "on",
+  "start": 28.3,
+  "end": 28.4
+ },
+ {
+  "word": "its",
+  "start": 28.4,
+  "end": 28.5
+ },
+ {
+  "word": "own",
+  "start": 28.5,
+  "end": 28.86
+ },
+ {
+  "word": "past",
+  "start": 28.86,
+  "end": 29.2
+ },
+ {
+  "word": "controls",
+  "start": 29.2,
+  "end": 29.64
+ },
+ {
+  "word": "verdict",
+  "start": 29.64,
+  "end": 30.12
+ },
+ {
+  "word": "and",
+  "start": 30.12,
+  "end": 30.33
+ },
+ {
+  "word": "auditor",
+  "start": 30.33,
+  "end": 30.69
+ },
+ {
+  "word": "PwC's",
+  "start": 30.69,
+  "end": 31.39
+ },
+ {
+  "word": "report",
+  "start": 31.39,
+  "end": 31.82
+ },
+ {
+  "word": "yet",
+  "start": 31.82,
+  "end": 32.09
+ },
+ {
+  "word": "says",
+  "start": 32.09,
+  "end": 32.36
+ },
+ {
+  "word": "no",
+  "start": 32.36,
+  "end": 32.67
+ },
+ {
+  "word": "prior",
+  "start": 32.67,
+  "end": 33.03
+ },
+ {
+  "word": "results",
+  "start": 33.03,
+  "end": 33.4
+ },
+ {
+  "word": "need",
+  "start": 33.4,
+  "end": 33.75
+ },
+ {
+  "word": "restating",
+  "start": 33.75,
+  "end": 34.44
+ },
+ {
+  "word": "So",
+  "start": 34.44,
+  "end": 34.64
+ },
+ {
+  "word": "the",
+  "start": 34.64,
+  "end": 34.78
+ },
+ {
+  "word": "numbers",
+  "start": 34.78,
+  "end": 35.13
+ },
+ {
+  "word": "stand",
+  "start": 35.13,
+  "end": 35.53
+ },
+ {
+  "word": "but",
+  "start": 35.53,
+  "end": 35.76
+ },
+ {
+  "word": "the",
+  "start": 35.76,
+  "end": 35.85
+ },
+ {
+  "word": "guardrails",
+  "start": 35.85,
+  "end": 36.43
+ },
+ {
+  "word": "that",
+  "start": 36.43,
+  "end": 36.55
+ },
+ {
+  "word": "produced",
+  "start": 36.55,
+  "end": 36.9
+ },
+ {
+  "word": "them",
+  "start": 36.9,
+  "end": 37.03
+ },
+ {
+  "word": "failed",
+  "start": 37.03,
+  "end": 37.56
+ },
+ {
+  "word": "It",
+  "start": 37.56,
+  "end": 37.63
+ },
+ {
+  "word": "is",
+  "start": 37.63,
+  "end": 37.78
+ },
+ {
+  "word": "also",
+  "start": 37.78,
+  "end": 37.96
+ },
+ {
+  "word": "rechecking",
+  "start": 37.96,
+  "end": 38.6
+ },
+ {
+  "word": "certain",
+  "start": 38.6,
+  "end": 38.95
+ },
+ {
+  "word": "Taiwan",
+  "start": 38.95,
+  "end": 39.45
+ },
+ {
+  "word": "shipments",
+  "start": 39.45,
+  "end": 39.88
+ },
+ {
+  "word": "for",
+  "start": 39.88,
+  "end": 40.04
+ },
+ {
+  "word": "compliance",
+  "start": 40.04,
+  "end": 40.52
+ },
+ {
+  "word": "with",
+  "start": 40.52,
+  "end": 40.61
+ },
+ {
+  "word": "American",
+  "start": 40.61,
+  "end": 40.97
+ },
+ {
+  "word": "rules",
+  "start": 40.97,
+  "end": 41.33
+ },
+ {
+  "word": "That",
+  "start": 41.46,
+  "end": 41.63
+ },
+ {
+  "word": "leaves",
+  "start": 41.63,
+  "end": 41.88
+ },
+ {
+  "word": "the",
+  "start": 41.88,
+  "end": 41.96
+ },
+ {
+  "word": "stock",
+  "start": 41.96,
+  "end": 42.33
+ },
+ {
+  "word": "roughly",
+  "start": 42.33,
+  "end": 42.67
+ },
+ {
+  "word": "forty-three",
+  "start": 42.67,
+  "end": 43.44
+ },
+ {
+  "word": "percent",
+  "start": 43.44,
+  "end": 43.85
+ },
+ {
+  "word": "below",
+  "start": 43.85,
+  "end": 44.34
+ },
+ {
+  "word": "its",
+  "start": 44.34,
+  "end": 44.52
+ },
+ {
+  "word": "October",
+  "start": 44.52,
+  "end": 45.0
+ },
+ {
+  "word": "record",
+  "start": 45.0,
+  "end": 45.41
+ },
+ {
+  "word": "near",
+  "start": 45.41,
+  "end": 45.63
+ },
+ {
+  "word": "two",
+  "start": 45.63,
+  "end": 45.93
+ },
+ {
+  "word": "hundred",
+  "start": 45.93,
+  "end": 46.17
+ },
+ {
+  "word": "forty-three",
+  "start": 46.17,
+  "end": 46.6
+ },
+ {
+  "word": "dollars",
+  "start": 46.6,
+  "end": 47.0
+ },
+ {
+  "word": "Now",
+  "start": 47.17,
+  "end": 47.36
+ },
+ {
+  "word": "the",
+  "start": 47.49,
+  "end": 47.59
+ },
+ {
+  "word": "five-day",
+  "start": 47.59,
+  "end": 48.11
+ },
+ {
+  "word": "extension",
+  "start": 48.11,
+  "end": 48.64
+ },
+ {
+  "word": "expires",
+  "start": 48.64,
+  "end": 49.08
+ },
+ {
+  "word": "Wednesday",
+  "start": 49.08,
+  "end": 49.64
+ },
+ {
+  "word": "December",
+  "start": 49.64,
+  "end": 50.02
+ },
+ {
+  "word": "ninth",
+  "start": 50.02,
+  "end": 50.49
+ },
+ {
+  "word": "the",
+  "start": 50.49,
+  "end": 50.61
+ },
+ {
+  "word": "same",
+  "start": 50.61,
+  "end": 50.99
+ },
+ {
+  "word": "day",
+  "start": 50.99,
+  "end": 51.26
+ },
+ {
+  "word": "as",
+  "start": 51.26,
+  "end": 51.39
+ },
+ {
+  "word": "the",
+  "start": 51.39,
+  "end": 51.46
+ },
+ {
+  "word": "Federal",
+  "start": 51.46,
+  "end": 51.8
+ },
+ {
+  "word": "Reserve",
+  "start": 51.8,
+  "end": 52.13
+ },
+ {
+  "word": "decision",
+  "start": 52.13,
+  "end": 52.53
+ },
+ {
+  "word": "Paperwork",
+  "start": 52.71,
+  "end": 53.13
+ },
+ {
+  "word": "problem",
+  "start": 53.13,
+  "end": 53.65
+ },
+ {
+  "word": "or",
+  "start": 53.65,
+  "end": 53.97
+ },
+ {
+  "word": "trust",
+  "start": 53.97,
+  "end": 54.36
+ },
+ {
+  "word": "problem",
+  "start": 54.36,
+  "end": 54.71
+ },
+ {
+  "word": "Not",
+  "start": 54.88,
+  "end": 55.27
+ },
+ {
+  "word": "financial",
+  "start": 55.27,
+  "end": 55.74
+ },
+ {
+  "word": "advice",
+  "start": 55.74,
+  "end": 56.18
+ }
+]
