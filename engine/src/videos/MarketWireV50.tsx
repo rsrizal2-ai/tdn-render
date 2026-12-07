@@ -177,7 +177,7 @@ const S4=({t}:Ctx)=>{const sK=seg(t,35.25,35.8,Easing.out(Easing.back(1.7)));con
 {sK>0.02&&t<37.56?<group position={[0,11.2,-10.6]} scale={[sK,sK,1]}><Board p={[0,0,0]} w={16.0} bg="#101828" frame="#38b6d9" lines={[{t:"OUTFLOWS NOW",s:96,c:"#8ae8ff"},{t:"TOTAL...",s:110,c:"#f5f7fa"}]}/></group>:null}
 {tK>0.02&&t<39.8?<group position={[0,11.2,-10.6]} scale={[tK,tK,1]}><Board p={[0,0,0]} w={16.0} bg="#2a0f14" frame="#e5233a" lines={[{t:"$7.8 BILLION",s:132,c:"#ff9a8a"},{t:"IN SIX WEEKS",s:104,c:"#f5f7fa"}]}/></group>:null}
 {lK>0.02&&t<42.93?<group position={[0,11.2,-10.6]} scale={[lK,lK,1]}><Board p={[0,0,0]} w={16.0} bg="#2a0f14" frame="#e5233a" lines={[{t:"$4 BILLION+",s:132,c:"#ff9a8a"},{t:"LEVERAGED LIQUIDATED",s:82,c:"#f5f7fa"}]}/></group>:null}
-{cK>0.02?<group position={[0,11.2,-10.6]} scale={[cK,cK,1]}><Board p={[0,0,0]} w={16.0} bg="#2a0f14" frame="#e5233a" lines={[{t:"BITCOIN CRASHED",s:96,c:"#ffd36a"},{t:"NEAR $40,900 SAT",s:104,c:"#ff9a8a"}]}/></group>:null}
+{cK>0.02?<group position={[0,11.2,-10.6]} scale={[cK,cK,1]}><Board p={[0,0,0]} w={16.0} bg="#2a0f14" frame="#e5233a" lines={[{t:"BITCOIN CRASHED",s:80,c:"#ffd36a"},{t:"NEAR $40,900 SAT",s:84,c:"#ff9a8a"}]}/></group>:null}
 <Bull p={[4.5,0,-3.4]} t={t} pose="down" s={0.8}/><Plant p={[-6.6,0,-4.5]}/></>);};
 
 /* S5 45.9-57.64 no immediate threat, bounce, money not back, NFA */
