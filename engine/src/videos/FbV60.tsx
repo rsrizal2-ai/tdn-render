@@ -208,11 +208,10 @@ const K8: Key[] = [{ t: 42.61, pos: [0, 4.5, 11.3], look: [0, 4.5, -6], fov: 60 
 const S8 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K8} impacts={[[42.8, 0.1]]} /><Lights warm="#ffe9c4" />
   <Ground a="#1a2340" b="#121a30" /><Sky t={t} />
-  <Satellite p={[3.2, 10.4, -6.4]} s={0.5} />
   <Plant p={[-6.8, 0, -2.6]} /><Plant p={[6.8, 0, -2.6]} />
   <Person p={[-2.85, 0, -1.9]} h={4.2} look={watcher} f={f} pose={{ mood: "worry", arms: "chest", nerv: 0.4, lookX: 0.5 }} />
   <Person p={[2.85, 0, -1.9]} h={4.2} look={admiral} f={f} pose={{ mood: "deadpan", arms: "chest", lookX: -0.5 }} />
-  <group position={[0, 8.3, -5.2]} scale={[pop(t, 42.7), pop(t, 42.7), 1]}><Sign p={[0, 0, 0]} s={[10.4, 2.5]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={195} frame="#7a4a8c" /></group>
+  <group position={[0, 8.3, -5.2]} scale={[pop(t, 42.7), pop(t, 42.7), 1]}><Sign p={[0, 0, 0]} s={[9.2, 2.3]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={168} frame="#7a4a8c" /></group>
 </>);
 
 const CUTS = [0, 5.38, 14.88, 21.2, 28.94, 32.51, 37.15, 42.61, 43.63];
