@@ -1,0 +1,647 @@
+[
+ {
+  "word": "Nineteen",
+  "start": 0.05,
+  "end": 0.64
+ },
+ {
+  "word": "years",
+  "start": 0.64,
+  "end": 0.94
+ },
+ {
+  "word": "in",
+  "start": 0.94,
+  "end": 1.05
+ },
+ {
+  "word": "power",
+  "start": 1.05,
+  "end": 1.48
+ },
+ {
+  "word": "and",
+  "start": 1.48,
+  "end": 1.77
+ },
+ {
+  "word": "Netanyahu",
+  "start": 1.77,
+  "end": 2.37
+ },
+ {
+  "word": "could",
+  "start": 2.37,
+  "end": 2.55
+ },
+ {
+  "word": "lose",
+  "start": 2.55,
+  "end": 2.88
+ },
+ {
+  "word": "it",
+  "start": 2.88,
+  "end": 2.96
+ },
+ {
+  "word": "all",
+  "start": 2.96,
+  "end": 3.25
+ },
+ {
+  "word": "in",
+  "start": 3.25,
+  "end": 3.35
+ },
+ {
+  "word": "seven",
+  "start": 3.35,
+  "end": 3.78
+ },
+ {
+  "word": "days",
+  "start": 3.78,
+  "end": 4.36
+ },
+ {
+  "word": "Former",
+  "start": 4.36,
+  "end": 4.63
+ },
+ {
+  "word": "military",
+  "start": 4.63,
+  "end": 5.03
+ },
+ {
+  "word": "chief",
+  "start": 5.03,
+  "end": 5.28
+ },
+ {
+  "word": "Gadi",
+  "start": 5.28,
+  "end": 5.66
+ },
+ {
+  "word": "Eisenkot",
+  "start": 5.66,
+  "end": 6.24
+ },
+ {
+  "word": "told",
+  "start": 6.24,
+  "end": 6.49
+ },
+ {
+  "word": "Israel's",
+  "start": 6.49,
+  "end": 6.87
+ },
+ {
+  "word": "president",
+  "start": 6.87,
+  "end": 7.35
+ },
+ {
+  "word": "on",
+  "start": 7.35,
+  "end": 7.48
+ },
+ {
+  "word": "December",
+  "start": 7.48,
+  "end": 7.85
+ },
+ {
+  "word": "sixth",
+  "start": 7.85,
+  "end": 8.27
+ },
+ {
+  "word": "that",
+  "start": 8.27,
+  "end": 8.46
+ },
+ {
+  "word": "he",
+  "start": 8.46,
+  "end": 8.57
+ },
+ {
+  "word": "has",
+  "start": 8.57,
+  "end": 8.71
+ },
+ {
+  "word": "formed",
+  "start": 8.71,
+  "end": 8.98
+ },
+ {
+  "word": "a",
+  "start": 8.98,
+  "end": 9.06
+ },
+ {
+  "word": "new",
+  "start": 9.06,
+  "end": 9.37
+ },
+ {
+  "word": "government",
+  "start": 9.37,
+  "end": 9.82
+ },
+ {
+  "word": "to",
+  "start": 9.82,
+  "end": 9.89
+ },
+ {
+  "word": "replace",
+  "start": 9.89,
+  "end": 10.3
+ },
+ {
+  "word": "him",
+  "start": 10.3,
+  "end": 10.46
+ },
+ {
+  "word": "Until",
+  "start": 10.61,
+  "end": 10.95
+ },
+ {
+  "word": "a",
+  "start": 10.95,
+  "end": 11.03
+ },
+ {
+  "word": "confidence",
+  "start": 11.03,
+  "end": 11.51
+ },
+ {
+  "word": "vote",
+  "start": 11.51,
+  "end": 11.85
+ },
+ {
+  "word": "Netanyahu",
+  "start": 11.85,
+  "end": 12.33
+ },
+ {
+  "word": "remains",
+  "start": 12.33,
+  "end": 12.73
+ },
+ {
+  "word": "caretaker",
+  "start": 12.73,
+  "end": 13.34
+ },
+ {
+  "word": "prime",
+  "start": 13.34,
+  "end": 13.59
+ },
+ {
+  "word": "minister",
+  "start": 13.59,
+  "end": 14.14
+ },
+ {
+  "word": "the",
+  "start": 14.14,
+  "end": 14.33
+ },
+ {
+  "word": "post",
+  "start": 14.33,
+  "end": 14.62
+ },
+ {
+  "word": "he",
+  "start": 14.62,
+  "end": 14.7
+ },
+ {
+  "word": "has",
+  "start": 14.7,
+  "end": 14.82
+ },
+ {
+  "word": "held",
+  "start": 14.82,
+  "end": 15.03
+ },
+ {
+  "word": "again",
+  "start": 15.03,
+  "end": 15.44
+ },
+ {
+  "word": "since",
+  "start": 15.44,
+  "end": 15.75
+ },
+ {
+  "word": "December",
+  "start": 15.75,
+  "end": 16.3
+ },
+ {
+  "word": "twenty",
+  "start": 16.3,
+  "end": 16.55
+ },
+ {
+  "word": "twenty-two",
+  "start": 16.55,
+  "end": 17.07
+ },
+ {
+  "word": "Here",
+  "start": 17.19,
+  "end": 17.49
+ },
+ {
+  "word": "is",
+  "start": 17.49,
+  "end": 17.59
+ },
+ {
+  "word": "the",
+  "start": 17.59,
+  "end": 17.66
+ },
+ {
+  "word": "twist",
+  "start": 17.66,
+  "end": 18.3
+ },
+ {
+  "word": "Eisenkot's",
+  "start": 18.3,
+  "end": 18.83
+ },
+ {
+  "word": "bloc",
+  "start": 18.83,
+  "end": 19.18
+ },
+ {
+  "word": "holds",
+  "start": 19.18,
+  "end": 19.54
+ },
+ {
+  "word": "only",
+  "start": 19.54,
+  "end": 19.83
+ },
+ {
+  "word": "about",
+  "start": 19.83,
+  "end": 20.06
+ },
+ {
+  "word": "forty-seven",
+  "start": 20.06,
+  "end": 21.06
+ },
+ {
+  "word": "of",
+  "start": 21.06,
+  "end": 21.27
+ },
+ {
+  "word": "one",
+  "start": 21.27,
+  "end": 21.56
+ },
+ {
+  "word": "hundred",
+  "start": 21.56,
+  "end": 21.89
+ },
+ {
+  "word": "twenty",
+  "start": 21.89,
+  "end": 22.28
+ },
+ {
+  "word": "Knesset",
+  "start": 22.28,
+  "end": 22.68
+ },
+ {
+  "word": "seats",
+  "start": 22.68,
+  "end": 23.03
+ },
+ {
+  "word": "while",
+  "start": 23.03,
+  "end": 23.41
+ },
+ {
+  "word": "Netanyahu's",
+  "start": 23.41,
+  "end": 24.01
+ },
+ {
+  "word": "bloc",
+  "start": 24.01,
+  "end": 24.31
+ },
+ {
+  "word": "holds",
+  "start": 24.31,
+  "end": 24.56
+ },
+ {
+  "word": "about",
+  "start": 24.56,
+  "end": 24.78
+ },
+ {
+  "word": "fifty-three",
+  "start": 24.78,
+  "end": 25.52
+ },
+ {
+  "word": "Arab",
+  "start": 25.71,
+  "end": 26.0
+ },
+ {
+  "word": "parties",
+  "start": 26.0,
+  "end": 26.37
+ },
+ {
+  "word": "hold",
+  "start": 26.37,
+  "end": 26.58
+ },
+ {
+  "word": "nineteen",
+  "start": 26.58,
+  "end": 27.11
+ },
+ {
+  "word": "seats",
+  "start": 27.11,
+  "end": 27.45
+ },
+ {
+  "word": "and",
+  "start": 27.45,
+  "end": 27.83
+ },
+ {
+  "word": "their",
+  "start": 27.83,
+  "end": 28.0
+ },
+ {
+  "word": "support",
+  "start": 28.0,
+  "end": 28.43
+ },
+ {
+  "word": "or",
+  "start": 28.43,
+  "end": 28.64
+ },
+ {
+  "word": "even",
+  "start": 28.64,
+  "end": 28.94
+ },
+ {
+  "word": "abstaining",
+  "start": 28.94,
+  "end": 29.55
+ },
+ {
+  "word": "could",
+  "start": 29.55,
+  "end": 29.9
+ },
+ {
+  "word": "tip",
+  "start": 29.9,
+  "end": 30.14
+ },
+ {
+  "word": "the",
+  "start": 30.14,
+  "end": 30.22
+ },
+ {
+  "word": "vote",
+  "start": 30.22,
+  "end": 30.47
+ },
+ {
+  "word": "against",
+  "start": 30.47,
+  "end": 30.97
+ },
+ {
+  "word": "Netanyahu",
+  "start": 30.97,
+  "end": 31.51
+ },
+ {
+  "word": "The",
+  "start": 31.69,
+  "end": 31.78
+ },
+ {
+  "word": "confidence",
+  "start": 31.78,
+  "end": 32.21
+ },
+ {
+  "word": "vote",
+  "start": 32.21,
+  "end": 32.43
+ },
+ {
+  "word": "must",
+  "start": 32.43,
+  "end": 32.81
+ },
+ {
+  "word": "happen",
+  "start": 32.81,
+  "end": 33.08
+ },
+ {
+  "word": "within",
+  "start": 33.08,
+  "end": 33.31
+ },
+ {
+  "word": "seven",
+  "start": 33.31,
+  "end": 33.76
+ },
+ {
+  "word": "days",
+  "start": 33.76,
+  "end": 34.12
+ },
+ {
+  "word": "by",
+  "start": 34.12,
+  "end": 34.38
+ },
+ {
+  "word": "about",
+  "start": 34.38,
+  "end": 34.71
+ },
+ {
+  "word": "December",
+  "start": 34.71,
+  "end": 35.15
+ },
+ {
+  "word": "fourteenth",
+  "start": 35.15,
+  "end": 35.72
+ },
+ {
+  "word": "Nineteen",
+  "start": 35.87,
+  "end": 36.48
+ },
+ {
+  "word": "years",
+  "start": 36.48,
+  "end": 36.75
+ },
+ {
+  "word": "at",
+  "start": 36.75,
+  "end": 36.81
+ },
+ {
+  "word": "the",
+  "start": 36.81,
+  "end": 36.87
+ },
+ {
+  "word": "top",
+  "start": 36.87,
+  "end": 37.3
+ },
+ {
+  "word": "stretching",
+  "start": 37.3,
+  "end": 37.64
+ },
+ {
+  "word": "back",
+  "start": 37.64,
+  "end": 37.85
+ },
+ {
+  "word": "to",
+  "start": 37.85,
+  "end": 38.02
+ },
+ {
+  "word": "nineteen",
+  "start": 38.02,
+  "end": 38.48
+ },
+ {
+  "word": "ninety-six",
+  "start": 38.48,
+  "end": 39.24
+ },
+ {
+  "word": "now",
+  "start": 39.39,
+  "end": 39.64
+ },
+ {
+  "word": "hang",
+  "start": 39.64,
+  "end": 39.97
+ },
+ {
+  "word": "on",
+  "start": 39.97,
+  "end": 40.12
+ },
+ {
+  "word": "a",
+  "start": 40.12,
+  "end": 40.17
+ },
+ {
+  "word": "single",
+  "start": 40.17,
+  "end": 40.78
+ },
+ {
+  "word": "vote",
+  "start": 40.78,
+  "end": 41.23
+ },
+ {
+  "word": "He",
+  "start": 41.23,
+  "end": 41.44
+ },
+ {
+  "word": "is",
+  "start": 41.44,
+  "end": 41.57
+ },
+ {
+  "word": "not",
+  "start": 41.57,
+  "end": 42.14
+ },
+ {
+  "word": "out",
+  "start": 42.14,
+  "end": 42.35
+ },
+ {
+  "word": "yet",
+  "start": 42.35,
+  "end": 42.82
+ },
+ {
+  "word": "The",
+  "start": 42.82,
+  "end": 42.95
+ },
+ {
+  "word": "Daily",
+  "start": 42.95,
+  "end": 43.38
+ },
+ {
+  "word": "Toon",
+  "start": 43.38,
+  "end": 43.76
+ },
+ {
+  "word": "News",
+  "start": 43.76,
+  "end": 44.23
+ }
+]
