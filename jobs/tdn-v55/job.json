@@ -1,0 +1,32 @@
+{
+ "composition": "TdnV55",
+ "durationInFrames": 1957,
+ "fps": 30,
+ "height": 1280,
+ "job": "tdn-v55",
+ "output": "tdn-55-2-laps-left-verstappen-stole-it.mp4",
+ "render": {
+  "concurrency": 3,
+  "gl": "swangle",
+  "scale": 1.5
+ },
+ "stills": {
+  "frames": [
+   15,
+   180,
+   330,
+   540,
+   720,
+   900,
+   1080,
+   1260,
+   1440,
+   1620,
+   1800,
+   1940
+  ],
+  "scale": 0.4
+ },
+ "video": "TDN #55 \u2014 2 Laps Left. Verstappen Stole It. (8 Dec 2026)",
+ "width": 720
+}
