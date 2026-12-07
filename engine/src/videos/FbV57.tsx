@@ -194,7 +194,7 @@ const S8 = ({ t, f }: Ctx) => (<>
   <Bag p={[1.85, 0, -1.6]} />
   {t < 40.8 ? <B k={pop(t, 37.1)} frame="#ffb84a" lines={[{ t: "2019: 4.9 MILLION", s: 88, c: "#ffb84a" }, { t: "HIT BEFORE", s: 104, c: "#f5f7fa" }]} /> : null}
   {t >= 40.8 && t < 42.7 ? <B k={pop(t, 40.9)} frame="#e5233a" lines={[{ t: "YOUR DINNER APP", s: 88, c: "#ff9a8a" }, { t: "KNOWS WHERE YOU LIVE", s: 68, c: "#f5f7fa" }]} /> : null}
-  {t >= 42.7 ? <group position={[0, 9.3, -5.2]} scale={[pop(t, 42.85), pop(t, 42.85), 1]}><Sign p={[0, 0, 0]} s={[12.6, 2.4]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={170} frame="#7a4a8c" /></group> : null}
+  {t >= 42.7 ? <group position={[0, 7.7, -5.2]} scale={[pop(t, 42.85), pop(t, 42.85), 1]}><Sign p={[0, 0, 0]} s={[12.6, 2.4]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={170} frame="#7a4a8c" /></group> : null}
 </>);
 
 const CUTS = [0, 3.01, 9.68, 17.15, 21.13, 27.7, 32.13, 36.92, 44.03];
