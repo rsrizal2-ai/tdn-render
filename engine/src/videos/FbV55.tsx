@@ -85,7 +85,7 @@ const Mountain = ({ p, s = 1 }: { p: V3; s?: number }) => (
   </group>
 );
 const Plane = ({ p }: { p: V3 }) => (
-  <group position={p}>
+  <group position={p} scale={[1.7,1.7,1.7]}>
     <Box p={[0, 0, 0]} s={[3.6, 0.55, 0.55]} color="#e8eef8" line={1} />
     <Box p={[1.95, 0.05, 0]} s={[0.5, 0.4, 0.45]} color="#c9d4e8" line={1} />
     <Box p={[-0.1, 0, 0]} s={[0.9, 0.12, 2.6]} color="#8ab4e0" line={1} />
@@ -107,9 +107,9 @@ const S1 = ({ t, f }: Ctx) => {
     <Mountain p={[0, 0, -13]} s={1.15} />
     <Pines z={-6.8} />
     <Glow p={[0, 9.6, -11]} r={3.4} color="#ffd36a" o={0.35} />
-    <Person p={[0, 0, -3.2]} h={4.1} look={cowboy} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.9, armR: [0.9, 0.5], lookX: 0 }} />
-    <Person p={[-4.2, 0, -2.8]} h={3.9} look={family1} f={f} pose={{ mood: "shock", arms: "head", lookX: 0.5 }} />
-    <Person p={[4.2, 0, -2.8]} h={3.9} look={family2} f={f} pose={{ mood: "shock", arms: "chest", lookX: -0.5 }} />
+    <Person p={[0, 0, -3.2]} h={4.45} look={cowboy} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.9, armR: [0.9, 0.5], lookX: 0 }} />
+    <Person p={[-3.4, 0, -2.8]} h={4.25} look={family1} f={f} pose={{ mood: "shock", arms: "head", lookX: 0.5 }} />
+    <Person p={[3.4, 0, -2.8]} h={4.25} look={family2} f={f} pose={{ mood: "shock", arms: "chest", lookX: -0.5 }} />
     {bK > 0.02 ? <group position={[0, 11.9, -10.2]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.6} bg="#0e2416" frame="#2fd46a" lines={[{ t: "JOHN WAYNE", s: 128, c: "#ffd36a" }, { t: "A FOREST + A MOUNTAIN", s: 68, c: "#f5f7fa" }]} /></group> : null}
   </>);
 };
@@ -130,9 +130,9 @@ const S2 = ({ t, f }: Ctx) => {
     <Plane p={[0, 7.6, -9.5]} />
     <StreetLamp p={[-8.2, 0, -4]} />
     <StreetLamp p={[8.2, 0, -4]} />
-    <Person p={[0, 0, -3.4]} h={4.1} look={official} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.9, armR: [0.9, 0.4], lookX: 0 }} />
-    <Person p={[-4.2, 0, -2.8]} h={3.9} look={cowboy} f={f} pose={{ mood: "worry", arms: "chest", nerv: 0.5, sweat: 0.7, lookX: 0.5 }} />
-    <Person p={[4.2, 0, -2.8]} h={3.9} look={family2} f={f} pose={{ mood: "shock", arms: "head", lookX: -0.5 }} />
+    <Person p={[0, 0, -3.4]} h={4.45} look={official} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.9, armR: [0.9, 0.4], lookX: 0 }} />
+    <Person p={[-3.4, 0, -2.8]} h={4.25} look={cowboy} f={f} pose={{ mood: "worry", arms: "chest", nerv: 0.5, sweat: 0.7, lookX: 0.5 }} />
+    <Person p={[3.4, 0, -2.8]} h={4.25} look={family2} f={f} pose={{ mood: "shock", arms: "head", lookX: -0.5 }} />
     {bK > 0.02 && t < 6.4 ? <group position={[0, 11.9, -10.2]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#101828" frame="#ff9a3a" lines={[{ t: "ORANGE COUNTY", s: 92, c: "#ffb84a" }, { t: "VOTED 3 - 2", s: 104, c: "#f5f7fa" }]} /></group> : null}
     {b2K > 0.02 ? <group position={[0, 11.9, -10.2]} scale={[b2K, b2K, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#101828" frame="#e5233a" lines={[{ t: "NAME STRIPPED", s: 96, c: "#ff9a8a" }, { t: "FROM ITS AIRPORT", s: 80, c: "#f5f7fa" }]} /></group> : null}
   </>);
@@ -154,9 +154,9 @@ const S3 = ({ t, f }: Ctx) => {
     <Mountain p={[6.5, 0, -13]} s={0.95} />
     <Pines z={-7.2} />
     <Lectern p={[0, 0, -4.6]} h={1.7} color="#1c2a5a" label="EO" />
-    <Person p={[0, 0, -5.6]} h={4.2} look={trump} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.95, armR: [0.95, 0.5], lookX: 0 }} />
-    <Person p={[-4.2, 0, -2.8]} h={3.9} look={official} f={f} pose={{ mood: "deadpan", arms: "hold", lookX: 0.5 }} />
-    <Person p={[4.2, 0, -2.8]} h={3.9} look={cowboy} f={f} pose={{ mood: "shock", arms: "chest", lookX: -0.5 }} />
+    <Person p={[0, 0, -5.6]} h={4.5} look={trump} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.95, armR: [0.95, 0.5], lookX: 0 }} />
+    <Person p={[-3.4, 0, -2.8]} h={4.25} look={official} f={f} pose={{ mood: "deadpan", arms: "hold", lookX: 0.5 }} />
+    <Person p={[3.4, 0, -2.8]} h={4.25} look={cowboy} f={f} pose={{ mood: "shock", arms: "chest", lookX: -0.5 }} />
     {bK > 0.02 && t < 10.6 ? <group position={[0, 11.9, -10.2]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.6} bg="#101828" frame="#8ae8ff" lines={[{ t: "TRUMP SIGNED", s: 104, c: "#8ae8ff" }, { t: "EXECUTIVE ORDER FRIDAY", s: 64, c: "#f5f7fa" }]} /></group> : null}
     {b2K > 0.02 ? <group position={[0, 11.9, -10.2]} scale={[b2K, b2K, 1]}><Board p={[0, 0, 0]} w={12.6} bg="#101828" frame="#2fd46a" lines={[{ t: "SAN BERNARDINO", s: 96, c: "#8ae8a8" }, { t: "NATIONAL FOREST", s: 84, c: "#f5f7fa" }]} /></group> : null}
   </>);
@@ -178,9 +178,9 @@ const S4 = ({ t, f }: Ctx) => {
     <Mountain p={[0, 0, -13.5]} s={1.2} />
     <Pines z={-6.8} />
     <Glow p={[0, 8.6, -10]} r={3.6} color="#ffd36a" o={0.4} />
-    <Person p={[0, 0, -3.4]} h={4.2} look={trump} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.95, armR: [0.95, 0.6], lookX: 0 }} />
-    <Person p={[-4.2, 0, -2.8]} h={3.9} look={cowboy} f={f} pose={{ mood: "shock", arms: "head", lookX: 0.5 }} />
-    <Person p={[4.2, 0, -2.8]} h={3.9} look={family1} f={f} pose={{ mood: "shock", arms: "chest", lookX: -0.5 }} />
+    <Person p={[0, 0, -3.4]} h={4.5} look={trump} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.95, armR: [0.95, 0.6], lookX: 0 }} />
+    <Person p={[-3.4, 0, -2.8]} h={4.25} look={cowboy} f={f} pose={{ mood: "shock", arms: "head", lookX: 0.5 }} />
+    <Person p={[3.4, 0, -2.8]} h={4.25} look={family1} f={f} pose={{ mood: "shock", arms: "chest", lookX: -0.5 }} />
     {bK > 0.02 && t < 16.2 ? <group position={[0, 11.9, -10.2]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.6} bg="#0e2416" frame="#ffd36a" lines={[{ t: "JOHN WAYNE", s: 116, c: "#ffd36a" }, { t: "NATIONAL FOREST", s: 88, c: "#f5f7fa" }]} /></group> : null}
     {b2K > 0.02 && t < 18.7 ? <group position={[0, 11.9, -10.2]} scale={[b2K, b2K, 1]}><Board p={[0, 0, 0]} w={12.6} bg="#101828" frame="#8ae8ff" lines={[{ t: "SANTIAGO PEAK", s: 96, c: "#8ae8ff" }, { t: "ORANGE COUNTY'S HIGHEST", s: 62, c: "#f5f7fa" }]} /></group> : null}
     {b3K > 0.02 ? <group position={[0, 11.9, -10.2]} scale={[b3K, b3K, 1]}><Board p={[0, 0, 0]} w={12.6} bg="#0e2416" frame="#ffd36a" lines={[{ t: "RENAMED", s: 92, c: "#8ae8a8" }, { t: "JOHN WAYNE PEAK", s: 92, c: "#ffd36a" }]} /></group> : null}
@@ -201,9 +201,9 @@ const S5 = ({ t, f }: Ctx) => {
     <Floor kind="tile" a="#4a2a3a" b="#38202c" unit={2.6} w={58} d={48} />
     <Building p={[0, 0, -13]} s={[8.5, 6.5, 3.5]} color="#3a2a42" seed={6} />
     <Plane p={[0, 7.6, -9.5]} />
-    <Person p={[0, 0, -3.4]} h={4.1} look={cowboy} f={f} pose={{ mood: "worry", arms: "chest", nerv: 0.5, sweat: 0.7, lookX: 0 }} />
-    <Person p={[-4.2, 0, -2.8]} h={3.9} look={official} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.9, armR: [0.9, 0.4], lookX: 0.5 }} />
-    <Person p={[4.2, 0, -2.8]} h={3.9} look={family2} f={f} pose={{ mood: "worry", arms: "down", nerv: 0.4, lookX: -0.5 }} />
+    <Person p={[0, 0, -3.4]} h={4.45} look={cowboy} f={f} pose={{ mood: "worry", arms: "chest", nerv: 0.5, sweat: 0.7, lookX: 0 }} />
+    <Person p={[-3.4, 0, -2.8]} h={4.25} look={official} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.9, armR: [0.9, 0.4], lookX: 0.5 }} />
+    <Person p={[3.4, 0, -2.8]} h={4.25} look={family2} f={f} pose={{ mood: "worry", arms: "down", nerv: 0.4, lookX: -0.5 }} />
     {bK > 0.02 && t < 23.0 ? <group position={[0, 11.9, -10.2]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.6} bg="#101828" frame="#ff9a3a" lines={[{ t: "RENEWED SCRUTINY", s: 84, c: "#ffb84a" }, { t: "OF WAYNE'S COMMENTS", s: 76, c: "#f5f7fa" }]} /></group> : null}
     {b2K > 0.02 ? <group position={[0, 11.9, -10.2]} scale={[b2K, b2K, 1]}><Board p={[0, 0, 0]} w={12.6} bg="#101828" frame="#e5233a" lines={[{ t: "DEROGATORY", s: 104, c: "#ff9a8a" }, { t: "COMMENTS", s: 96, c: "#f5f7fa" }]} /></group> : null}
   </>);
@@ -225,10 +225,10 @@ const S6 = ({ t, f }: Ctx) => {
     <Glow p={[0, 7.5, -10]} r={3.8} color="#ffd36a" o={0.35} />
     <Plant p={[-8.6, 0, -3.6]} />
     <Plant p={[8.6, 0, -3.6]} />
-    <Person p={[-2.6, 0.9, -6.2]} h={4.0} look={trump} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.9, armR: [0.9, 0.5], lookX: 0.4 }} />
-    <Person p={[0.6, 0.9, -6.2]} h={3.9} look={family1} f={f} pose={{ mood: "shock", arms: "chest", lookX: -0.3 }} />
-    <Person p={[3.4, 0.9, -6.2]} h={3.9} look={family2} f={f} pose={{ mood: "shock", arms: "down", lookX: -0.5 }} />
-    <Person p={[-4.2, 0, -2.8]} h={3.9} look={cowboy} f={f} pose={{ mood: "deadpan", arms: "chest", lookX: 0.5 }} />
+    <Person p={[-2.4, 0.9, -5.2]} h={4.3} look={trump} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.9, armR: [0.9, 0.5], lookX: 0.4 }} />
+    <Person p={[0.4, 0.9, -5.2]} h={4.25} look={family1} f={f} pose={{ mood: "shock", arms: "chest", lookX: -0.3 }} />
+    <Person p={[3.0, 0.9, -5.2]} h={4.25} look={family2} f={f} pose={{ mood: "shock", arms: "down", lookX: -0.5 }} />
+    <Person p={[-3.4, 0, -2.8]} h={4.25} look={cowboy} f={f} pose={{ mood: "deadpan", arms: "chest", lookX: 0.5 }} />
     {bK > 0.02 && t < 28.7 ? <group position={[0, 11.9, -10.2]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.6} bg="#101828" frame="#c9a227" lines={[{ t: "WAYNE'S FAMILY", s: 92, c: "#ffd36a" }, { t: "BROUGHT ON STAGE", s: 80, c: "#f5f7fa" }]} /></group> : null}
     {b2K > 0.02 ? <group position={[0, 11.9, -10.2]} scale={[b2K, b2K, 1]}><Board p={[0, 0, 0]} w={12.6} bg="#101828" frame="#ffd36a" lines={[{ t: "CALLED HIM AN", s: 84, c: "#f5f7fa" }, { t: "AMERICAN ICON", s: 96, c: "#ffd36a" }]} /></group> : null}
   </>);
@@ -252,9 +252,9 @@ const S7 = ({ t, f }: Ctx) => {
     <Ball p={[0, 5.6, -8]} r={0.32} color="#ffd36a" />
     <Ball p={[5.6, 6.2, -8]} r={0.32} color="#8ae8a8" />
     <Glow p={[0, 6.4, -9]} r={3.2} color="#8ae8ff" o={0.3} />
-    <Person p={[0, 0, -3.4]} h={4.1} look={official} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.95, armR: [0.95, 0.6], lookX: 0 }} />
-    <Person p={[-4.2, 0, -2.8]} h={3.9} look={cowboy} f={f} pose={{ mood: "shock", arms: "head", lookX: 0.5 }} />
-    <Person p={[4.2, 0, -2.8]} h={3.9} look={family1} f={f} pose={{ mood: "shock", arms: "chest", lookX: -0.5 }} />
+    <Person p={[0, 0, -3.4]} h={4.45} look={official} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.95, armR: [0.95, 0.6], lookX: 0 }} />
+    <Person p={[-3.4, 0, -2.8]} h={4.25} look={cowboy} f={f} pose={{ mood: "shock", arms: "head", lookX: 0.5 }} />
+    <Person p={[3.4, 0, -2.8]} h={4.25} look={family1} f={f} pose={{ mood: "shock", arms: "chest", lookX: -0.5 }} />
     {bK > 0.02 && t < 34.5 ? <group position={[0, 11.9, -10.2]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.6} bg="#101828" frame="#8ae8ff" lines={[{ t: "EVEN THE SKY", s: 104, c: "#8ae8ff" }, { t: "KEPT HIS NAME", s: 96, c: "#f5f7fa" }]} /></group> : null}
     {b2K > 0.02 ? <group position={[0, 11.9, -10.2]} scale={[b2K, b2K, 1]}><Board p={[0, 0, 0]} w={12.6} bg="#101828" frame="#ffd36a" lines={[{ t: "WAYPOINTS", s: 92, c: "#ffd36a" }, { t: "JOHNW · WAYNN · TDUKE", s: 66, c: "#f5f7fa" }]} /></group> : null}
   </>);
@@ -273,17 +273,16 @@ const S8 = ({ t, f }: Ctx) => {
     <Cam t={t} keys={K8} />
     <Lights warm="#ffdf9e" />
     <Floor kind="tile" a="#1e5e3a" b="#17482c" unit={2.6} w={60} d={52} />
-    <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#12261a" line={0} />
-    <Mountain p={[0, 0, -12.5]} s={1.05} />
+    <Mountain p={[0, 0, -11.5]} s={1.05} />
     <Pines z={-6.6} />
     <Glow p={[0, 7.2, -10]} r={3.8} color="#ffd36a" o={0.35} />
-    <Person p={[-4.2, 0, -3.4]} h={3.9} look={cowboy} f={f} pose={{ mood: "deadpan", arms: "chest", lookX: 0.5 }} />
-    <Person p={[4.2, 0, -3.4]} h={3.9} look={trump} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.9, armR: [0.9, 0.5], lookX: -0.5 }} />
+    <Person p={[-3.4, 0, -3.4]} h={4.25} look={cowboy} f={f} pose={{ mood: "deadpan", arms: "chest", lookX: 0.5 }} />
+    <Person p={[3.4, 0, -3.4]} h={4.25} look={trump} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.9, armR: [0.9, 0.5], lookX: -0.5 }} />
     <Plant p={[-8.6, 0, -3.6]} />
     <Plant p={[8.6, 0, -3.6]} />
     {sK > 0.02 && t < 39.85 ? <group position={[0, 10.9, -9.6]} scale={[sK, sK, 1]}><Board p={[0, 0, 0]} w={12.6} bg="#101828" frame="#e5233a" lines={[{ t: "THE DUKE LOST", s: 96, c: "#ff9a8a" }, { t: "AN AIRPORT", s: 104, c: "#f5f7fa" }]} /></group> : null}
     {s2K > 0.02 && t < 41.0 ? <group position={[0, 10.9, -9.6]} scale={[s2K, s2K, 1]}><Board p={[0, 0, 0]} w={12.6} bg="#0e2416" frame="#2fd46a" lines={[{ t: "AND GAINED", s: 96, c: "#8ae8a8" }, { t: "A FOREST", s: 112, c: "#ffd36a" }]} /></group> : null}
-    {brandK > 0.02 ? <group position={[0, 8.4, -5.2]} scale={[brandK, brandK, 1]}><Sign p={[0, 0, 0]} s={[12.2, 1.6]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={170} frame="#7a4a8c" /></group> : null}
+    {brandK > 0.02 ? <group position={[0, 8.0, -5.6]} scale={[brandK, brandK, 1]}><Sign p={[0, 0, 0]} s={[9.6, 1.35]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={170} frame="#7a4a8c" /></group> : null}
   </>);
 };
 
