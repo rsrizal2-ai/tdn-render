@@ -19,7 +19,7 @@ import { Box, Cyl, Ball, CanvasPlane } from "../style/toon";
 import { Look } from "../style/puppet";
 import { Person, Lights, Grade, Sign, seg, lerp, clamp, V3 } from "../style/kit";
 import { Floor, Glow, Plant } from "../style/props";
-import { Cam, Key, Stars, Building, Curtain, SpotCone } from "../style/extra";
+import { Cam, Key, Stars, Curtain, SpotCone } from "../style/extra";
 import { Captions } from "../Main";
 
 const FPS = 30, LEAD = 6, TAIL = 8;
@@ -60,7 +60,7 @@ const Board: React.FC<{ p: V3; w: number; lines: { t: string; s?: number; c?: st
   }} />
 );
 const B = ({ k, frame, lines }: { k: number; frame: string; lines: { t: string; s?: number; c?: string }[] }) =>
-  k > 0.02 ? <group position={[0, 10.0, -9.2]} scale={[k, k, 1]}><Board p={[0,0,0]} w={12.6} bg="#140a24" frame={frame} lines={lines} /></group> : null;
+  k > 0.02 ? <group position={[0, 9.2, -9.2]} scale={[k, k, 1]}><Board p={[0,0,0]} w={12.6} bg="#140a24" frame={frame} lines={lines} /></group> : null;
 
 const Mic = ({ p }: { p: V3 }) => (
   <group position={p}>
@@ -89,8 +89,8 @@ const Bars = () => (<>
   <Box p={[0, 6.6, -1.2]} s={[5.6, 0.22, 0.2]} color="#9aa0b8" line={1} />
 </>);
 const K = (a: number, b: number): Key[] => [
-  { t: a, pos: [0, 4.0, 11.8], look: [0, 3.9, -5], fov: 60 },
-  { t: b, pos: [0.0, 4.2, 13.4], look: [0, 4.4, -6], fov: 58 },
+  { t: a, pos: [0, 3.8, 10.2], look: [0, 3.7, -5], fov: 60 },
+  { t: b, pos: [0.0, 4.0, 11.4], look: [0, 4.0, -6], fov: 58 },
 ];
 const pop = (t: number, a: number) => seg(t, a, a + 0.55, Easing.out(Easing.back(1.7)));
 
@@ -99,9 +99,9 @@ const S1 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(0, 5.23)} impacts={[[0.20, 0.09], [2.95, 0.09]]} />
   <Lights warm="#fff2d8" /><Stage />
   <Mic p={[0.9, 0, -2.2]} /><Piano p={[-4.6, 0, -5.5]} />
-  <Person p={[-3.9, 0, -3]} h={4.3} look={official} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.9, armR: [0.9, 0.4] }} />
-  <Person p={[0, 0, -3]} h={4.3} look={billie} f={f} pose={{ mood: "grin", arms: "head" }} />
-  <Person p={[3.9, 0, -3]} h={4.3} look={trump} f={f} pose={{ mood: "grin", arms: "point", armK: 0.95, armR: [-0.9, 0.5] }} />
+  <Person p={[-3.6, 0, -3]} h={4.6} look={official} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.9, armR: [0.9, 0.4] }} />
+  <Person p={[0, 0, -3]} h={4.6} look={billie} f={f} pose={{ mood: "grin", arms: "head" }} />
+  <Person p={[3.6, 0, -3]} h={4.6} look={trump} f={f} pose={{ mood: "grin", arms: "point", armK: 0.95, armR: [-0.9, 0.5] }} />
   {t < 2.75 ? <B k={pop(t, 0.05)} frame="#ffd36a" lines={[{ t: "67 YEARS AFTER", s: 104, c: "#ffd36a" }, { t: "HER DEATH", s: 118, c: "#f5f7fa" }]} /> : null}
   {t >= 2.75 ? <B k={pop(t, 2.85)} frame="#e8a020" lines={[{ t: "BILLIE HOLIDAY", s: 96, c: "#ffb8d0" }, { t: "PARDONED", s: 118, c: "#ffd36a" }]} /> : null}
 </>);
@@ -110,9 +110,9 @@ const S2 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(5.23, 10.82)} impacts={[[5.45, 0.09], [7.90, 0.09]]} />
   <Lights warm="#ffe8c8" /><Stage curtain="#3a1a5e" />
   <Mic p={[0.9, 0, -2.2]} /><Piano p={[4.6, 0, -5.5]} />
-  <Person p={[-3.9, 0, -3]} h={4.3} look={fan1} f={f} pose={{ mood: "grin", arms: "head" }} />
-  <Person p={[0, 0, -3]} h={4.3} look={billie} f={f} pose={{ mood: "smile", arms: "chest" }} />
-  <Person p={[3.9, 0, -3]} h={4.3} look={fan2} f={f} pose={{ mood: "worry", arms: "chest", nerv: 0.5, sweat: 0.7 }} />
+  <Person p={[-3.6, 0, -3]} h={4.6} look={fan1} f={f} pose={{ mood: "grin", arms: "head" }} />
+  <Person p={[0, 0, -3]} h={4.6} look={billie} f={f} pose={{ mood: "smile", arms: "chest" }} />
+  <Person p={[3.6, 0, -3]} h={4.6} look={fan2} f={f} pose={{ mood: "worry", arms: "chest", nerv: 0.5, sweat: 0.7 }} />
   {t < 7.7 ? <B k={pop(t, 5.35)} frame="#b88aff" lines={[{ t: "BORN ELEANORA", s: 92, c: "#d8c8ff" }, { t: "FAGAN", s: 118, c: "#f5f7fa" }]} /> : null}
   {t >= 7.7 ? <B k={pop(t, 7.8)} frame="#8a96b8" lines={[{ t: "DIED 1959", s: 118, c: "#f5f7fa" }, { t: "ONLY 44", s: 104, c: "#ffb8d0" }]} /> : null}
 </>);
@@ -121,10 +121,10 @@ const S3 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(10.82, 16.33)} impacts={[[11.05, 0.09], [13.80, 0.09]]} />
   <Lights warm="#fff2d8" /><Stage curtain="#103a2a" />
   <Mic p={[-0.9, 0, -2.2]} />
-  <Box p={[0, 2.2, -6.2]} s={[2.6, 3.6, 0.12]} color="#fbf4e2" line={1} />
-  <Person p={[-3.9, 0, -3]} h={4.3} look={trump} f={f} pose={{ mood: "grin", arms: "point", armK: 0.95, armR: [0.9, 0.5] }} />
-  <Person p={[0, 0, -3]} h={4.3} look={billie} f={f} pose={{ mood: "laugh", arms: "head" }} />
-  <Person p={[3.9, 0, -3]} h={4.3} look={official} f={f} pose={{ mood: "shock", arms: "head", nerv: 0.5, sweat: 0.8 }} />
+  <Box p={[-5.6, 2.4, -6.2]} s={[1.9, 2.7, 0.12]} color="#fbf4e2" line={1} />
+  <Person p={[-3.6, 0, -3]} h={4.6} look={trump} f={f} pose={{ mood: "grin", arms: "point", armK: 0.95, armR: [0.9, 0.5] }} />
+  <Person p={[0, 0, -3]} h={4.6} look={billie} f={f} pose={{ mood: "laugh", arms: "head" }} />
+  <Person p={[3.6, 0, -3]} h={4.6} look={official} f={f} pose={{ mood: "shock", arms: "head", nerv: 0.5, sweat: 0.8 }} />
   {t < 13.6 ? <B k={pop(t, 10.95)} frame="#2fd46a" lines={[{ t: "CONVICTION", s: 110, c: "#f5f7fa" }, { t: "WIPED AWAY", s: 110, c: "#7dffb0" }]} /> : null}
   {t >= 13.6 ? <B k={pop(t, 13.7)} frame="#2a7ae8" lines={[{ t: "1947 NARCOTICS", s: 92, c: "#8ab8ff" }, { t: "PENNSYLVANIA", s: 96, c: "#f5f7fa" }]} /> : null}
 </>);
@@ -132,13 +132,10 @@ const S3 = ({ t, f }: Ctx) => (<>
 const S4 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(16.33, 19.66)} impacts={[[16.55, 0.09], [18.35, 0.09]]} />
   <Lights warm="#fff2d8" />
-  <Floor kind="marble" a="#2a3550" b="#1e283e" unit={2.6} w={58} d={48} />
-  <Building p={[-9.0, 0, -12]} s={[3.8, 8.0, 3]} color="#1a2a5e" seed={3} />
-  <Building p={[9.2, 0, -12]} s={[3.6, 9.5, 3]} color="#2a1a3e" seed={7} />
-  <Glow p={[0, 8.6, -9.6]} r={3.4} color="#2a7ae8" o={0.35} />
-  <Person p={[-3.9, 0, -3]} h={4.3} look={official} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.9, armR: [0.9, 0.4] }} />
-  <Person p={[0, 0, -3]} h={4.3} look={trump} f={f} pose={{ mood: "grin", arms: "head" }} />
-  <Person p={[3.9, 0, -3]} h={4.3} look={fan1} f={f} pose={{ mood: "shock", arms: "head", nerv: 0.5, sweat: 0.7 }} />
+  <Stage curtain="#1a2a5e" floorA="#2a3550" floorB="#1e283e" />
+  <Person p={[-3.6, 0, -3]} h={4.6} look={official} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.9, armR: [0.9, 0.4] }} />
+  <Person p={[0, 0, -3]} h={4.6} look={trump} f={f} pose={{ mood: "grin", arms: "head" }} />
+  <Person p={[3.6, 0, -3]} h={4.6} look={fan1} f={f} pose={{ mood: "shock", arms: "head", nerv: 0.5, sweat: 0.7 }} />
   {t < 18.2 ? <B k={pop(t, 16.45)} frame="#ffd36a" lines={[{ t: "GRANTED", s: 118, c: "#f5f7fa" }, { t: "WEDNESDAY", s: 104, c: "#ffd36a" }]} /> : null}
   {t >= 18.2 ? <B k={pop(t, 18.25)} frame="#2a7ae8" lines={[{ t: "MADE PUBLIC", s: 104, c: "#8ab8ff" }, { t: "FRIDAY", s: 118, c: "#f5f7fa" }]} /> : null}
 </>);
@@ -147,9 +144,9 @@ const S5 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(19.66, 24.22)} impacts={[[19.90, 0.09], [22.70, 0.09]]} />
   <Lights warm="#d8e4ff" /><Stage curtain="#232838" floorA="#2e3444" floorB="#232838" />
   <Bars />
-  <Person p={[-3.9, 0, -3]} h={4.3} look={official} f={f} pose={{ mood: "angry", arms: "point", armK: 0.95, armR: [0.9, 0.4] }} />
-  <Person p={[0, 0, -3.4]} h={4.3} look={billie} f={f} pose={{ mood: "worry", arms: "chest", nerv: 0.6, sweat: 0.9 }} />
-  <Person p={[3.9, 0, -3]} h={4.3} look={fan2} f={f} pose={{ mood: "gulp", arms: "chest", nerv: 0.5, sweat: 0.8 }} />
+  <Person p={[-3.6, 0, -3]} h={4.6} look={official} f={f} pose={{ mood: "angry", arms: "point", armK: 0.95, armR: [0.9, 0.4] }} />
+  <Person p={[0, 0, -3.4]} h={4.6} look={billie} f={f} pose={{ mood: "worry", arms: "chest", nerv: 0.6, sweat: 0.9 }} />
+  <Person p={[3.6, 0, -3]} h={4.6} look={fan2} f={f} pose={{ mood: "gulp", arms: "chest", nerv: 0.5, sweat: 0.8 }} />
   {t < 22.5 ? <B k={pop(t, 19.8)} frame="#e5233a" lines={[{ t: "A YEAR AND A DAY", s: 88, c: "#ff8a8a" }, { t: "IN PRISON", s: 110, c: "#f5f7fa" }]} /> : null}
   {t >= 22.5 ? <B k={pop(t, 22.6)} frame="#e8a020" lines={[{ t: "HOTEL ROOM", s: 104, c: "#ffd36a" }, { t: "RAIDED", s: 118, c: "#f5f7fa" }]} /> : null}
 </>);
@@ -159,9 +156,9 @@ const S6 = ({ t, f }: Ctx) => (<>
   <Lights warm="#ffe8c8" /><Stage curtain="#5e1030" />
   <Mic p={[0.9, 0, -2.2]} /><Piano p={[-4.6, 0, -5.5]} />
   <Box p={[3.9, 2.6, -6.0]} s={[1.8, 5.2, 0.18]} color="#3a2012" line={1} />
-  <Person p={[-3.9, 0, -3]} h={4.3} look={fan1} f={f} pose={{ mood: "worry", arms: "chest", nerv: 0.5, sweat: 0.7 }} />
-  <Person p={[0, 0, -3]} h={4.3} look={billie} f={f} pose={{ mood: "gulp", arms: "chest", nerv: 0.6, sweat: 0.9 }} />
-  <Person p={[3.9, 0, -3]} h={4.3} look={official} f={f} pose={{ mood: "deadpan", arms: "down" }} />
+  <Person p={[-3.6, 0, -3]} h={4.6} look={fan1} f={f} pose={{ mood: "worry", arms: "chest", nerv: 0.5, sweat: 0.7 }} />
+  <Person p={[0, 0, -3]} h={4.6} look={billie} f={f} pose={{ mood: "gulp", arms: "chest", nerv: 0.6, sweat: 0.9 }} />
+  <Person p={[3.6, 0, -3]} h={4.6} look={official} f={f} pose={{ mood: "deadpan", arms: "down" }} />
   {t < 27.3 ? <B k={pop(t, 24.35)} frame="#e5233a" lines={[{ t: "BANNED FROM", s: 104, c: "#ff8a8a" }, { t: "NY NIGHTCLUBS", s: 96, c: "#f5f7fa" }]} /> : null}
   {t >= 27.3 ? <B k={pop(t, 27.4)} frame="#ffd36a" lines={[{ t: "THE ROOMS THAT", s: 88, c: "#ffd36a" }, { t: "MADE HER FAMOUS", s: 84, c: "#f5f7fa" }]} /> : null}
 </>);
@@ -170,9 +167,9 @@ const S7 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(29.19, 35.99)} impacts={[[29.40, 0.09], [32.50, 0.09], [33.90, 0.09]]} />
   <Lights warm="#fff2d8" /><Stage curtain="#3a1a5e" />
   <Mic p={[0.9, 0, -2.2]} /><Piano p={[4.6, 0, -5.5]} />
-  <Person p={[-3.9, 0, -3]} h={4.3} look={fan2} f={f} pose={{ mood: "grin", arms: "head" }} />
-  <Person p={[0, 0, -3]} h={4.3} look={billie} f={f} pose={{ mood: "laugh", arms: "head" }} />
-  <Person p={[3.9, 0, -3]} h={4.3} look={fan1} f={f} pose={{ mood: "grin", arms: "head" }} />
+  <Person p={[-3.6, 0, -3]} h={4.6} look={fan2} f={f} pose={{ mood: "grin", arms: "head" }} />
+  <Person p={[0, 0, -3]} h={4.6} look={billie} f={f} pose={{ mood: "laugh", arms: "head" }} />
+  <Person p={[3.6, 0, -3]} h={4.6} look={fan1} f={f} pose={{ mood: "grin", arms: "head" }} />
   {t < 32.3 ? <B k={pop(t, 29.3)} frame="#ffb8d0" lines={[{ t: "STRANGE FRUIT", s: 104, c: "#ffb8d0" }, { t: "1939", s: 118, c: "#f5f7fa" }]} /> : null}
   {t >= 32.3 && t < 33.7 ? <B k={pop(t, 32.4)} frame="#b88aff" lines={[{ t: "A PROTEST", s: 110, c: "#d8c8ff" }, { t: "ANTHEM", s: 118, c: "#f5f7fa" }]} /> : null}
   {t >= 33.7 ? <B k={pop(t, 33.8)} frame="#ffd36a" lines={[{ t: "HER VOICE CHANGED", s: 84, c: "#ffd36a" }, { t: "JAZZ FOREVER", s: 104, c: "#f5f7fa" }]} /> : null}
@@ -181,7 +178,7 @@ const S7 = ({ t, f }: Ctx) => (<>
 const S8 = ({ t, f }: Ctx) => {
   const brandK = pop(t, 42.15);
   return (<>
-  <Cam t={t} keys={[{ t: 35.99, pos: [0, 4.5, 15.6], look: [0, 4.5, -6], fov: 60 }, { t: 43.67, pos: [0, 4.3, 13.6], look: [0, 4.5, -6], fov: 58 }]} impacts={[[36.20, 0.09], [39.00, 0.09], [40.90, 0.09]]} />
+  <Cam t={t} keys={[{ t: 35.99, pos: [0, 4.2, 13.0], look: [0, 4.2, -6], fov: 60 }, { t: 43.67, pos: [0, 4.0, 11.6], look: [0, 4.2, -6], fov: 58 }]} impacts={[[36.20, 0.09], [39.00, 0.09], [40.90, 0.09]]} />
   <Lights warm="#fff2d8" />
   <Stars p={[0, 10.5, -12]} s={[26, 10]} t={t} />
   <Floor kind="plank" a="#4a2a18" b="#3a2012" unit={2.6} w={60} d={52} />
@@ -189,14 +186,14 @@ const S8 = ({ t, f }: Ctx) => {
   <Glow p={[0, 6.8, -10.6]} r={4.4} color="#e8a020" o={0.4} />
   <Curtain p={[-10.5, 6.2, -9.8]} s={[7, 12.4]} color="#5e1030" folds={5} />
   <Curtain p={[10.5, 6.2, -9.8]} s={[7, 12.4]} color="#5e1030" folds={5} />
-  <Mic p={[0.9, 0, -4.2]} />
-  <Person p={[-3.9, 0, -5.2]} h={4.2} look={billie} f={f} pose={{ mood: "smile", arms: "chest" }} />
-  <Person p={[3.9, 0, -5.2]} h={4.2} look={boxer} f={f} pose={{ mood: "grin", arms: "head" }} />
+  <Mic p={[0.9, 0, -3.0]} />
+  <Person p={[-3.4, 0, -3.8]} h={4.4} look={billie} f={f} pose={{ mood: "smile", arms: "chest" }} />
+  <Person p={[3.4, 0, -3.8]} h={4.4} look={boxer} f={f} pose={{ mood: "grin", arms: "head" }} />
   <Plant p={[-9.2, 0, -3.6]} /><Plant p={[9.2, 0, -3.6]} />
   {t < 38.8 ? <B k={pop(t, 36.1)} frame="#ffd36a" lines={[{ t: "60+ PARDONS", s: 110, c: "#ffd36a" }, { t: "THIS WEEK", s: 104, c: "#f5f7fa" }]} /> : null}
   {t >= 38.8 && t < 40.7 ? <B k={pop(t, 38.9)} frame="#e8a020" lines={[{ t: "ALONGSIDE", s: 104, c: "#f5f7fa" }, { t: "JOE LOUIS", s: 118, c: "#ffd36a" }]} /> : null}
   {t >= 40.7 && t < 42.05 ? <B k={pop(t, 40.8)} frame="#ffb8d0" lines={[{ t: "SHE NEVER LIVED", s: 92, c: "#ffb8d0" }, { t: "TO HEAR IT", s: 110, c: "#f5f7fa" }]} /> : null}
-  {brandK > 0.02 && t >= 42.05 ? <group position={[0, 9.4, -6.5]} scale={[brandK, brandK, 1]}><Sign p={[0, 0, 0]} s={[10.6, 1.15]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={170} frame="#7a4a8c" /></group> : null}
+  {brandK > 0.02 && t >= 42.05 ? <group position={[0, 8.8, -6.0]} scale={[brandK, brandK, 1]}><Sign p={[0, 0, 0]} s={[11.4, 1.5]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={185} frame="#7a4a8c" /></group> : null}
   </>);
 };
 
