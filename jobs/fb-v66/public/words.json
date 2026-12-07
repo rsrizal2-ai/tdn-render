@@ -1,0 +1,622 @@
+[
+ {
+  "word": "Twenty-three",
+  "start": 0.0,
+  "end": 0.55
+ },
+ {
+  "word": "civilians",
+  "start": 0.55,
+  "end": 1.17
+ },
+ {
+  "word": "one",
+  "start": 1.17,
+  "end": 1.52
+ },
+ {
+  "word": "drone",
+  "start": 1.52,
+  "end": 1.91
+ },
+ {
+  "word": "and",
+  "start": 1.91,
+  "end": 2.37
+ },
+ {
+  "word": "nobody",
+  "start": 2.37,
+  "end": 3.02
+ },
+ {
+  "word": "has",
+  "start": 3.02,
+  "end": 3.26
+ },
+ {
+  "word": "verified",
+  "start": 3.26,
+  "end": 3.68
+ },
+ {
+  "word": "who",
+  "start": 3.68,
+  "end": 3.8
+ },
+ {
+  "word": "fired",
+  "start": 3.8,
+  "end": 4.11
+ },
+ {
+  "word": "it",
+  "start": 4.11,
+  "end": 4.36
+ },
+ {
+  "word": "A",
+  "start": 4.36,
+  "end": 4.45
+ },
+ {
+  "word": "Sudanese",
+  "start": 4.45,
+  "end": 4.85
+ },
+ {
+  "word": "rights",
+  "start": 4.85,
+  "end": 5.11
+ },
+ {
+  "word": "group",
+  "start": 5.11,
+  "end": 5.37
+ },
+ {
+  "word": "the",
+  "start": 5.37,
+  "end": 5.69
+ },
+ {
+  "word": "Emergency",
+  "start": 5.69,
+  "end": 6.2
+ },
+ {
+  "word": "Lawyers",
+  "start": 6.2,
+  "end": 6.76
+ },
+ {
+  "word": "says",
+  "start": 6.76,
+  "end": 6.95
+ },
+ {
+  "word": "a",
+  "start": 6.95,
+  "end": 7.0
+ },
+ {
+  "word": "drone",
+  "start": 7.0,
+  "end": 7.4
+ },
+ {
+  "word": "struck",
+  "start": 7.4,
+  "end": 7.7
+ },
+ {
+  "word": "a",
+  "start": 7.7,
+  "end": 7.75
+ },
+ {
+  "word": "vehicle",
+  "start": 7.75,
+  "end": 8.22
+ },
+ {
+  "word": "in",
+  "start": 8.22,
+  "end": 8.41
+ },
+ {
+  "word": "West",
+  "start": 8.41,
+  "end": 8.71
+ },
+ {
+  "word": "Kordofan",
+  "start": 8.71,
+  "end": 9.29
+ },
+ {
+  "word": "on",
+  "start": 9.29,
+  "end": 9.44
+ },
+ {
+  "word": "the",
+  "start": 9.44,
+  "end": 9.5
+ },
+ {
+  "word": "evening",
+  "start": 9.5,
+  "end": 9.81
+ },
+ {
+  "word": "of",
+  "start": 9.81,
+  "end": 9.89
+ },
+ {
+  "word": "December",
+  "start": 9.89,
+  "end": 10.24
+ },
+ {
+  "word": "fourth",
+  "start": 10.24,
+  "end": 10.76
+ },
+ {
+  "word": "The",
+  "start": 10.76,
+  "end": 10.82
+ },
+ {
+  "word": "passengers",
+  "start": 10.82,
+  "end": 11.28
+ },
+ {
+  "word": "were",
+  "start": 11.28,
+  "end": 11.49
+ },
+ {
+  "word": "reportedly",
+  "start": 11.49,
+  "end": 12.01
+ },
+ {
+  "word": "heading",
+  "start": 12.01,
+  "end": 12.23
+ },
+ {
+  "word": "home",
+  "start": 12.23,
+  "end": 12.45
+ },
+ {
+  "word": "from",
+  "start": 12.45,
+  "end": 12.6
+ },
+ {
+  "word": "a",
+  "start": 12.6,
+  "end": 12.71
+ },
+ {
+  "word": "social",
+  "start": 12.71,
+  "end": 13.09
+ },
+ {
+  "word": "gathering",
+  "start": 13.09,
+  "end": 13.49
+ },
+ {
+  "word": "The",
+  "start": 13.67,
+  "end": 13.73
+ },
+ {
+  "word": "group",
+  "start": 13.73,
+  "end": 13.9
+ },
+ {
+  "word": "says",
+  "start": 13.9,
+  "end": 14.15
+ },
+ {
+  "word": "twenty-three",
+  "start": 14.15,
+  "end": 14.8
+ },
+ {
+  "word": "people",
+  "start": 14.8,
+  "end": 15.05
+ },
+ {
+  "word": "died",
+  "start": 15.05,
+  "end": 15.37
+ },
+ {
+  "word": "including",
+  "start": 15.37,
+  "end": 15.79
+ },
+ {
+  "word": "five",
+  "start": 15.79,
+  "end": 16.15
+ },
+ {
+  "word": "children",
+  "start": 16.15,
+  "end": 16.64
+ },
+ {
+  "word": "and",
+  "start": 16.64,
+  "end": 16.77
+ },
+ {
+  "word": "five",
+  "start": 16.77,
+  "end": 17.06
+ },
+ {
+  "word": "women",
+  "start": 17.06,
+  "end": 17.36
+ },
+ {
+  "word": "Here",
+  "start": 17.53,
+  "end": 17.82
+ },
+ {
+  "word": "is",
+  "start": 17.82,
+  "end": 17.91
+ },
+ {
+  "word": "what",
+  "start": 17.91,
+  "end": 18.05
+ },
+ {
+  "word": "remains",
+  "start": 18.05,
+  "end": 18.46
+ },
+ {
+  "word": "unknown",
+  "start": 18.46,
+  "end": 19.16
+ },
+ {
+  "word": "the",
+  "start": 19.16,
+  "end": 19.22
+ },
+ {
+  "word": "toll",
+  "start": 19.22,
+  "end": 19.78
+ },
+ {
+  "word": "and",
+  "start": 19.78,
+  "end": 20.15
+ },
+ {
+  "word": "who",
+  "start": 20.15,
+  "end": 20.44
+ },
+ {
+  "word": "launched",
+  "start": 20.44,
+  "end": 20.82
+ },
+ {
+  "word": "the",
+  "start": 20.82,
+  "end": 20.9
+ },
+ {
+  "word": "strike",
+  "start": 20.9,
+  "end": 21.3
+ },
+ {
+  "word": "The",
+  "start": 21.3,
+  "end": 21.58
+ },
+ {
+  "word": "RSF-aligned",
+  "start": 21.58,
+  "end": 22.43
+ },
+ {
+  "word": "Tasis",
+  "start": 22.43,
+  "end": 22.94
+ },
+ {
+  "word": "administration",
+  "start": 22.94,
+  "end": 23.65
+ },
+ {
+  "word": "accused",
+  "start": 23.65,
+  "end": 24.06
+ },
+ {
+  "word": "Sudan's",
+  "start": 24.06,
+  "end": 24.51
+ },
+ {
+  "word": "army",
+  "start": 24.51,
+  "end": 24.93
+ },
+ {
+  "word": "and",
+  "start": 24.93,
+  "end": 25.1
+ },
+ {
+  "word": "claimed",
+  "start": 25.1,
+  "end": 25.44
+ },
+ {
+  "word": "thirty",
+  "start": 25.44,
+  "end": 25.87
+ },
+ {
+  "word": "people",
+  "start": 25.87,
+  "end": 26.14
+ },
+ {
+  "word": "were",
+  "start": 26.14,
+  "end": 26.24
+ },
+ {
+  "word": "killed",
+  "start": 26.24,
+  "end": 26.72
+ },
+ {
+  "word": "The",
+  "start": 26.72,
+  "end": 26.85
+ },
+ {
+  "word": "army",
+  "start": 26.85,
+  "end": 27.12
+ },
+ {
+  "word": "has",
+  "start": 27.12,
+  "end": 27.28
+ },
+ {
+  "word": "not",
+  "start": 27.28,
+  "end": 27.65
+ },
+ {
+  "word": "commented",
+  "start": 27.65,
+  "end": 28.24
+ },
+ {
+  "word": "and",
+  "start": 28.24,
+  "end": 28.66
+ },
+ {
+  "word": "AFP",
+  "start": 28.66,
+  "end": 29.16
+ },
+ {
+  "word": "says",
+  "start": 29.16,
+  "end": 29.41
+ },
+ {
+  "word": "it",
+  "start": 29.41,
+  "end": 29.52
+ },
+ {
+  "word": "could",
+  "start": 29.52,
+  "end": 29.69
+ },
+ {
+  "word": "not",
+  "start": 29.69,
+  "end": 30.09
+ },
+ {
+  "word": "independently",
+  "start": 30.09,
+  "end": 30.7
+ },
+ {
+  "word": "verify",
+  "start": 30.7,
+  "end": 31.1
+ },
+ {
+  "word": "the",
+  "start": 31.1,
+  "end": 31.17
+ },
+ {
+  "word": "numbers",
+  "start": 31.17,
+  "end": 31.59
+ },
+ {
+  "word": "Sudan's",
+  "start": 31.78,
+  "end": 32.15
+ },
+ {
+  "word": "war",
+  "start": 32.15,
+  "end": 32.55
+ },
+ {
+  "word": "raging",
+  "start": 32.55,
+  "end": 32.93
+ },
+ {
+  "word": "since",
+  "start": 32.93,
+  "end": 33.29
+ },
+ {
+  "word": "April",
+  "start": 33.29,
+  "end": 33.6
+ },
+ {
+  "word": "twenty",
+  "start": 33.6,
+  "end": 33.85
+ },
+ {
+  "word": "twenty-three",
+  "start": 33.85,
+  "end": 34.54
+ },
+ {
+  "word": "has",
+  "start": 34.54,
+  "end": 34.65
+ },
+ {
+  "word": "killed",
+  "start": 34.65,
+  "end": 34.88
+ },
+ {
+  "word": "tens",
+  "start": 34.88,
+  "end": 35.38
+ },
+ {
+  "word": "of",
+  "start": 35.38,
+  "end": 35.45
+ },
+ {
+  "word": "thousands",
+  "start": 35.45,
+  "end": 35.96
+ },
+ {
+  "word": "and",
+  "start": 35.96,
+  "end": 36.13
+ },
+ {
+  "word": "displaced",
+  "start": 36.13,
+  "end": 36.55
+ },
+ {
+  "word": "millions",
+  "start": 36.55,
+  "end": 37.42
+ },
+ {
+  "word": "Families",
+  "start": 37.42,
+  "end": 37.78
+ },
+ {
+  "word": "deserve",
+  "start": 37.78,
+  "end": 38.07
+ },
+ {
+  "word": "answers",
+  "start": 38.07,
+  "end": 38.66
+ },
+ {
+  "word": "not",
+  "start": 38.66,
+  "end": 38.82
+ },
+ {
+  "word": "silence",
+  "start": 38.82,
+  "end": 39.46
+ },
+ {
+  "word": "They",
+  "start": 39.59,
+  "end": 39.66
+ },
+ {
+  "word": "were",
+  "start": 39.66,
+  "end": 39.76
+ },
+ {
+  "word": "simply",
+  "start": 39.76,
+  "end": 40.15
+ },
+ {
+  "word": "going",
+  "start": 40.15,
+  "end": 40.39
+ },
+ {
+  "word": "home",
+  "start": 40.39,
+  "end": 40.77
+ },
+ {
+  "word": "The",
+  "start": 40.95,
+  "end": 41.01
+ },
+ {
+  "word": "Daily",
+  "start": 41.01,
+  "end": 41.33
+ },
+ {
+  "word": "Toon",
+  "start": 41.33,
+  "end": 41.68
+ },
+ {
+  "word": "News",
+  "start": 41.68,
+  "end": 42.1
+ }
+]
