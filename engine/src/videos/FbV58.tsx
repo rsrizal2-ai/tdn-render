@@ -55,8 +55,8 @@ const Board: React.FC<{ p: V3; w: number; lines: { t: string; s?: number; c?: st
     for (const l of lines) { const s = l.s ?? 92; c.fillStyle = l.c ?? "#f5f7fa"; c.font = `900 ${s}px Inter, Arial`; c.fillText(l.t, W / 2, y + s / 2); y += s; }
   }} />
 );
-const B = ({ k, frame, lines, y = 11.15 }: { k: number; frame: string; lines: { t: string; s?: number; c?: string }[]; y?: number }) =>
-  k > 0.02 ? <group position={[0, y, -10.2]} scale={[k, k, 1]}><Board p={[0, 0, 0]} w={12.6} bg="#101828" frame={frame} lines={lines} /></group> : null;
+const B = ({ k, frame, lines, y = 10.55 }: { k: number; frame: string; lines: { t: string; s?: number; c?: string }[]; y?: number }) =>
+  k > 0.02 ? <group position={[0, y, -10.2]} scale={[k, k, 1]}><Board p={[0, 0, 0]} w={13.2} bg="#101828" frame={frame} lines={lines} /></group> : null;
 const pop = (t: number, a: number) => seg(t, a, a + 0.55, Easing.out(Easing.back(1.7)));
 
 const Servers = () => (<>
@@ -105,8 +105,8 @@ const S1 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K1} impacts={[[0.2, 0.1], [1.4, 0.1]]} /><Lights warm="#cfe8ff" />
   <Floor kind="tile" a="#2c4a5e" b="#223a4a" unit={2.6} w={56} d={46} />
   <Hills /><House /><Water />
-  <Person p={[-3.3, 0.9, -1.7]} h={4.2} look={rescuer} f={f} pose={{ mood: "worry", arms: "point", armK: 0.9, armR: [0.9, 0.5], lookX: 0.5 }} />
-  <Person p={[3.3, 0.9, -1.7]} h={4.2} look={villager} f={f} pose={{ mood: "shock", arms: "chest", nerv: 0.5, lookX: -0.5 }} />
+  <Person p={[-2.65, 0.9, -1.7]} h={4.55} look={rescuer} f={f} pose={{ mood: "worry", arms: "point", armK: 0.9, armR: [0.9, 0.5], lookX: 0.5 }} />
+  <Person p={[2.65, 0.9, -1.7]} h={4.55} look={villager} f={f} pose={{ mood: "shock", arms: "chest", nerv: 0.5, lookX: -0.5 }} />
   {t < 1.35 ? <B k={pop(t, 0.05)} frame="#e5233a" lines={[{ t: "883 DEAD", s: 150, c: "#ff9a8a" }, { t: "IN SUMATRA", s: 96, c: "#f5f7fa" }]} /> : null}
   {t >= 1.35 && t < 3.1 ? <B k={pop(t, 1.4)} frame="#ffb84a" lines={[{ t: "520 STILL", s: 128, c: "#ffb84a" }, { t: "MISSING", s: 128, c: "#f5f7fa" }]} /> : null}
   {t >= 3.1 ? <B k={pop(t, 3.15)} frame="#e5233a" lines={[{ t: "STILL", s: 128, c: "#ff9a8a" }, { t: "GROWING", s: 128, c: "#f5f7fa" }]} /> : null}
@@ -118,8 +118,8 @@ const S2 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K2} impacts={[[5.4, 0.09], [9.4, 0.09], [12.6, 0.1]]} /><Lights warm="#ffe9c4" />
   <Floor kind="tile" a="#3a3428" b="#2c281e" unit={2.6} w={58} d={48} />
   <Hills /><House x={-4.5} /><House x={4.5} /><Water y={0.35} />
-  <Person p={[-3.3, 0.7, -1.7]} h={4.2} look={official} f={f} pose={{ mood: "worry", arms: "point", armK: 0.9, armR: [0.9, 0.5], lookX: 0.5 }} />
-  <Person p={[3.3, 0.7, -1.7]} h={4.2} look={mother} f={f} pose={{ mood: "worry", arms: "chest", nerv: 0.4, lookX: -0.5 }} />
+  <Person p={[-2.65, 0.7, -1.7]} h={4.55} look={official} f={f} pose={{ mood: "worry", arms: "point", armK: 0.9, armR: [0.9, 0.5], lookX: 0.5 }} />
+  <Person p={[2.65, 0.7, -1.7]} h={4.55} look={mother} f={f} pose={{ mood: "worry", arms: "chest", nerv: 0.4, lookX: -0.5 }} />
   {t < 9.3 ? <B k={pop(t, 5.4)} frame="#8ae8ff" lines={[{ t: "BY DECEMBER 6", s: 96, c: "#8ae8ff" }, { t: "TOLL CONFIRMED", s: 92, c: "#f5f7fa" }]} /> : null}
   {t >= 9.3 && t < 12.5 ? <B k={pop(t, 9.4)} frame="#ffb84a" lines={[{ t: "ACEH + NORTH", s: 96, c: "#ffb84a" }, { t: "+ WEST SUMATRA", s: 84, c: "#f5f7fa" }]} /> : null}
   {t >= 12.5 ? <B k={pop(t, 12.6)} frame="#e5233a" lines={[{ t: "770 TO 883", s: 128, c: "#ff9a8a" }, { t: "IN 3 DAYS", s: 104, c: "#f5f7fa" }]} /> : null}
@@ -132,8 +132,8 @@ const S3 = ({ t, f }: Ctx) => (<>
   <Floor kind="tile" a="#4a3428" b="#38281e" unit={2.6} w={58} d={48} />
   <Hills /><House /><Bridge />
   <Person p={[0, 0, -2.3]} h={4.4} look={official} f={f} pose={{ mood: "worry", arms: "point", armK: 0.95, armR: [0.95, 0.5], lookX: 0 }} />
-  <Person p={[-3.3, 0, -1.7]} h={4.2} look={elder} f={f} pose={{ mood: "worry", arms: "chest", nerv: 0.4, lookX: 0.5 }} />
-  <Person p={[3.3, 0, -1.7]} h={4.2} look={mother} f={f} pose={{ mood: "worry", arms: "chest", nerv: 0.4, lookX: -0.5 }} />
+  <Person p={[-2.65, 0, -1.7]} h={4.55} look={elder} f={f} pose={{ mood: "worry", arms: "chest", nerv: 0.4, lookX: 0.5 }} />
+  <Person p={[2.65, 0, -1.7]} h={4.55} look={mother} f={f} pose={{ mood: "worry", arms: "chest", nerv: 0.4, lookX: -0.5 }} />
   {t < 16.9 ? <B k={pop(t, 14.85)} frame="#ffd36a" lines={[{ t: "THE DANGER", s: 112, c: "#ffd36a" }, { t: "NOW", s: 128, c: "#f5f7fa" }]} /> : null}
   {t >= 16.9 && t < 18.9 ? <B k={pop(t, 17.0)} frame="#ffb84a" lines={[{ t: "VILLAGES CUT OFF", s: 88, c: "#ffb84a" }, { t: "UNREACHABLE", s: 104, c: "#f5f7fa" }]} /> : null}
   {t >= 18.9 ? <B k={pop(t, 19.0)} frame="#e5233a" lines={[{ t: "NOT FLOODWATER", s: 84, c: "#ff9a8a" }, { t: "HUNGER", s: 140, c: "#f5f7fa" }]} /> : null}
@@ -146,8 +146,8 @@ const S4 = ({ t, f }: Ctx) => (<>
   <Floor kind="tile" a="#243a5e" b="#1a2c48" unit={2.6} w={58} d={48} />
   <Hills /><House x={-4.5} /><House x={4.5} /><Water y={0.7} />
   <Glow p={[0, 8.2, -10]} r={3.6} color="#8ae8ff" o={0.4} />
-  <Person p={[-3.3, 1.05, -1.7]} h={4.2} look={rescuer} f={f} pose={{ mood: "worry", arms: "point", armK: 0.9, armR: [0.9, 0.5], lookX: 0.5 }} />
-  <Person p={[3.3, 1.05, -1.7]} h={4.2} look={villager} f={f} pose={{ mood: "shock", arms: "chest", nerv: 0.5, lookX: -0.5 }} />
+  <Person p={[-2.65, 1.05, -1.7]} h={4.55} look={rescuer} f={f} pose={{ mood: "worry", arms: "point", armK: 0.9, armR: [0.9, 0.5], lookX: 0.5 }} />
+  <Person p={[2.65, 1.05, -1.7]} h={4.55} look={villager} f={f} pose={{ mood: "shock", arms: "chest", nerv: 0.5, lookX: -0.5 }} />
   {t < 24.5 ? <B k={pop(t, 20.75)} frame="#8ae8ff" lines={[{ t: "CYCLONE SENYAR", s: 96, c: "#8ae8ff" }, { t: "FLOODS + LANDSLIDES", s: 72, c: "#f5f7fa" }]} /> : null}
   {t >= 24.5 && t < 26.7 ? <B k={pop(t, 24.6)} frame="#ffb84a" lines={[{ t: "3.3 MILLION", s: 112, c: "#ffb84a" }, { t: "PEOPLE AFFECTED", s: 84, c: "#f5f7fa" }]} /> : null}
   {t >= 26.7 ? <B k={pop(t, 26.8)} frame="#e5233a" lines={[{ t: "1.1 MILLION", s: 112, c: "#ff9a8a" }, { t: "DISPLACED", s: 112, c: "#f5f7fa" }]} /> : null}
@@ -159,8 +159,8 @@ const S5 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K5} impacts={[[28.3, 0.09], [31.0, 0.1], [33.7, 0.1], [35.7, 0.09]]} /><Lights warm="#d8e8ff" />
   <Floor kind="tile" a="#2c3a4a" b="#202c38" unit={2.6} w={58} d={48} />
   <Hills /><House /><Bridge /><Water y={0.3} />
-  <Person p={[-3.3, 0.65, -1.7]} h={4.2} look={rescuer} f={f} pose={{ mood: "worry", arms: "point", armK: 0.9, armR: [0.9, 0.5], lookX: 0.5 }} />
-  <Person p={[3.3, 0.65, -1.7]} h={4.2} look={mother} f={f} pose={{ mood: "shock", arms: "chest", nerv: 0.5, lookX: -0.5 }} />
+  <Person p={[-2.65, 0.65, -1.7]} h={4.55} look={rescuer} f={f} pose={{ mood: "worry", arms: "point", armK: 0.9, armR: [0.9, 0.5], lookX: 0.5 }} />
+  <Person p={[2.65, 0.65, -1.7]} h={4.55} look={mother} f={f} pose={{ mood: "shock", arms: "chest", nerv: 0.5, lookX: -0.5 }} />
   {t < 30.9 ? <B k={pop(t, 28.3)} frame="#8ae8ff" lines={[{ t: "BEFORE DAWN", s: 104, c: "#8ae8ff" }, { t: "DECEMBER 6", s: 104, c: "#f5f7fa" }]} /> : null}
   {t >= 30.9 && t < 33.6 ? <B k={pop(t, 31.0)} frame="#ffb84a" lines={[{ t: "FRESH FLOODS HIT", s: 84, c: "#ffb84a" }, { t: "BENER MERIAH", s: 104, c: "#f5f7fa" }]} /> : null}
   {t >= 33.6 && t < 35.6 ? <B k={pop(t, 33.7)} frame="#e5233a" lines={[{ t: "7 BRIDGES", s: 128, c: "#ff9a8a" }, { t: "CUT OFF", s: 112, c: "#f5f7fa" }]} /> : null}
@@ -176,8 +176,8 @@ const S6 = ({ t, f }: Ctx) => (<>
   <Hills /><House /><Bridge />
   <StreetLamp p={[-8.6, 0, -3.6]} /><StreetLamp p={[8.6, 0, -3.6]} />
   <Plant p={[-6.8, 0, -2.6]} /><Plant p={[6.8, 0, -2.6]} />
-  <Person p={[-3.3, 0, -1.9]} h={4.2} look={rescuer} f={f} pose={{ mood: "worry", arms: "point", armK: 0.95, armR: [0.95, 0.5], lookX: 0.5 }} />
-  <Person p={[3.3, 0, -1.9]} h={4.2} look={villager} f={f} pose={{ mood: "worry", arms: "chest", nerv: 0.4, lookX: -0.5 }} />
+  <Person p={[-2.65, 0, -1.9]} h={4.55} look={rescuer} f={f} pose={{ mood: "worry", arms: "point", armK: 0.95, armR: [0.95, 0.5], lookX: 0.5 }} />
+  <Person p={[2.65, 0, -1.9]} h={4.55} look={villager} f={f} pose={{ mood: "worry", arms: "chest", nerv: 0.4, lookX: -0.5 }} />
   {t < 39.3 ? <B k={pop(t, 37.2)} frame="#ffb84a" lines={[{ t: "14-DAY EMERGENCY", s: 84, c: "#ffb84a" }, { t: "TO DECEMBER 19", s: 92, c: "#f5f7fa" }]} /> : null}
   {t >= 39.3 && t < 41.5 ? <B k={pop(t, 39.4)} frame="#2fd46a" lines={[{ t: "RESCUERS RACING", s: 88, c: "#8ae8a8" }, { t: "CUT ROADS", s: 112, c: "#f5f7fa" }]} /> : null}
   {t >= 41.5 ? <group position={[0, 7.7, -5.2]} scale={[pop(t, 41.65), pop(t, 41.65), 1]}><Sign p={[0, 0, 0]} s={[12.6, 2.4]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={170} frame="#7a4a8c" /></group> : null}
