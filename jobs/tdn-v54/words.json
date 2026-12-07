@@ -1,0 +1,952 @@
+[
+ {
+  "word": "Vincent",
+  "start": 0.1,
+  "end": 0.46
+ },
+ {
+  "word": "Bolloré",
+  "start": 0.46,
+  "end": 0.92
+ },
+ {
+  "word": "offered",
+  "start": 0.92,
+  "end": 1.23
+ },
+ {
+  "word": "a",
+  "start": 1.23,
+  "end": 1.26
+ },
+ {
+  "word": "handshake",
+  "start": 1.26,
+  "end": 2.01
+ },
+ {
+  "word": "He",
+  "start": 2.01,
+  "end": 2.1
+ },
+ {
+  "word": "got",
+  "start": 2.1,
+  "end": 2.21
+ },
+ {
+  "word": "a",
+  "start": 2.21,
+  "end": 2.24
+ },
+ {
+  "word": "slap",
+  "start": 2.24,
+  "end": 2.68
+ },
+ {
+  "word": "in",
+  "start": 2.68,
+  "end": 2.74
+ },
+ {
+  "word": "the",
+  "start": 2.74,
+  "end": 2.8
+ },
+ {
+  "word": "face",
+  "start": 2.8,
+  "end": 3.23
+ },
+ {
+  "word": "and",
+  "start": 3.23,
+  "end": 3.46
+ },
+ {
+  "word": "the",
+  "start": 3.46,
+  "end": 3.52
+ },
+ {
+  "word": "real",
+  "start": 3.52,
+  "end": 3.88
+ },
+ {
+  "word": "trial",
+  "start": 3.88,
+  "end": 4.28
+ },
+ {
+  "word": "had",
+  "start": 4.28,
+  "end": 4.44
+ },
+ {
+  "word": "not",
+  "start": 4.44,
+  "end": 4.77
+ },
+ {
+  "word": "even",
+  "start": 4.77,
+  "end": 4.96
+ },
+ {
+  "word": "started",
+  "start": 4.96,
+  "end": 5.59
+ },
+ {
+  "word": "Outside",
+  "start": 5.81,
+  "end": 6.11
+ },
+ {
+  "word": "a",
+  "start": 6.11,
+  "end": 6.25
+ },
+ {
+  "word": "Paris",
+  "start": 6.25,
+  "end": 6.59
+ },
+ {
+  "word": "courtroom",
+  "start": 6.59,
+  "end": 7.11
+ },
+ {
+  "word": "on",
+  "start": 7.11,
+  "end": 7.33
+ },
+ {
+  "word": "Monday",
+  "start": 7.33,
+  "end": 7.73
+ },
+ {
+  "word": "December",
+  "start": 7.73,
+  "end": 8.09
+ },
+ {
+  "word": "seventh",
+  "start": 8.09,
+  "end": 8.45
+ },
+ {
+  "word": "an",
+  "start": 8.45,
+  "end": 8.7
+ },
+ {
+  "word": "unidentified",
+  "start": 8.83,
+  "end": 9.44
+ },
+ {
+  "word": "white-haired",
+  "start": 9.44,
+  "end": 10.05
+ },
+ {
+  "word": "man",
+  "start": 10.05,
+  "end": 10.32
+ },
+ {
+  "word": "in",
+  "start": 10.32,
+  "end": 10.41
+ },
+ {
+  "word": "a",
+  "start": 10.41,
+  "end": 10.45
+ },
+ {
+  "word": "suit",
+  "start": 10.45,
+  "end": 11.03
+ },
+ {
+  "word": "approached",
+  "start": 11.03,
+  "end": 11.5
+ },
+ {
+  "word": "the",
+  "start": 11.5,
+  "end": 11.59
+ },
+ {
+  "word": "French",
+  "start": 11.59,
+  "end": 11.89
+ },
+ {
+  "word": "billionaire",
+  "start": 11.89,
+  "end": 12.34
+ },
+ {
+  "word": "Bolloré",
+  "start": 12.53,
+  "end": 12.95
+ },
+ {
+  "word": "held",
+  "start": 12.95,
+  "end": 13.23
+ },
+ {
+  "word": "out",
+  "start": 13.23,
+  "end": 13.33
+ },
+ {
+  "word": "his",
+  "start": 13.33,
+  "end": 13.45
+ },
+ {
+  "word": "hand",
+  "start": 13.45,
+  "end": 13.7
+ },
+ {
+  "word": "to",
+  "start": 13.7,
+  "end": 13.77
+ },
+ {
+  "word": "shake",
+  "start": 13.77,
+  "end": 14.33
+ },
+ {
+  "word": "Instead",
+  "start": 14.33,
+  "end": 14.78
+ },
+ {
+  "word": "the",
+  "start": 14.78,
+  "end": 14.84
+ },
+ {
+  "word": "man",
+  "start": 14.84,
+  "end": 15.07
+ },
+ {
+  "word": "slapped",
+  "start": 15.07,
+  "end": 15.6
+ },
+ {
+  "word": "him",
+  "start": 15.6,
+  "end": 15.85
+ },
+ {
+  "word": "pointed",
+  "start": 15.85,
+  "end": 16.26
+ },
+ {
+  "word": "his",
+  "start": 16.26,
+  "end": 16.41
+ },
+ {
+  "word": "finger",
+  "start": 16.41,
+  "end": 16.77
+ },
+ {
+  "word": "and",
+  "start": 16.77,
+  "end": 16.87
+ },
+ {
+  "word": "shouted",
+  "start": 16.87,
+  "end": 17.28
+ },
+ {
+  "word": "You",
+  "start": 17.52,
+  "end": 17.95
+ },
+ {
+  "word": "are",
+  "start": 17.95,
+  "end": 18.14
+ },
+ {
+  "word": "a",
+  "start": 18.14,
+  "end": 18.18
+ },
+ {
+  "word": "thief",
+  "start": 18.18,
+  "end": 18.73
+ },
+ {
+  "word": "He",
+  "start": 18.94,
+  "end": 19.03
+ },
+ {
+  "word": "also",
+  "start": 19.03,
+  "end": 19.22
+ },
+ {
+  "word": "shouted",
+  "start": 19.22,
+  "end": 19.57
+ },
+ {
+  "word": "that",
+  "start": 19.57,
+  "end": 19.74
+ },
+ {
+  "word": "Bolloré",
+  "start": 19.74,
+  "end": 20.22
+ },
+ {
+  "word": "had",
+  "start": 20.22,
+  "end": 20.36
+ },
+ {
+  "word": "stolen",
+  "start": 20.36,
+  "end": 20.99
+ },
+ {
+  "word": "from",
+  "start": 20.99,
+  "end": 21.27
+ },
+ {
+  "word": "Michel",
+  "start": 21.27,
+  "end": 21.66
+ },
+ {
+  "word": "Rocard",
+  "start": 21.66,
+  "end": 22.05
+ },
+ {
+  "word": "the",
+  "start": 22.05,
+  "end": 22.28
+ },
+ {
+  "word": "former",
+  "start": 22.28,
+  "end": 22.63
+ },
+ {
+  "word": "French",
+  "start": 22.63,
+  "end": 22.93
+ },
+ {
+  "word": "prime",
+  "start": 22.93,
+  "end": 23.18
+ },
+ {
+  "word": "minister",
+  "start": 23.18,
+  "end": 23.59
+ },
+ {
+  "word": "who",
+  "start": 23.59,
+  "end": 23.73
+ },
+ {
+  "word": "died",
+  "start": 23.73,
+  "end": 24.14
+ },
+ {
+  "word": "in",
+  "start": 24.14,
+  "end": 24.28
+ },
+ {
+  "word": "twenty",
+  "start": 24.28,
+  "end": 24.55
+ },
+ {
+  "word": "sixteen",
+  "start": 24.55,
+  "end": 25.21
+ },
+ {
+  "word": "Police",
+  "start": 25.21,
+  "end": 25.54
+ },
+ {
+  "word": "restrained",
+  "start": 25.54,
+  "end": 26.03
+ },
+ {
+  "word": "the",
+  "start": 26.03,
+  "end": 26.09
+ },
+ {
+  "word": "man",
+  "start": 26.09,
+  "end": 26.4
+ },
+ {
+  "word": "and",
+  "start": 26.4,
+  "end": 26.59
+ },
+ {
+  "word": "took",
+  "start": 26.59,
+  "end": 26.76
+ },
+ {
+  "word": "him",
+  "start": 26.76,
+  "end": 26.83
+ },
+ {
+  "word": "into",
+  "start": 26.83,
+  "end": 26.96
+ },
+ {
+  "word": "custody",
+  "start": 26.96,
+  "end": 27.44
+ },
+ {
+  "word": "Paris",
+  "start": 27.56,
+  "end": 27.86
+ },
+ {
+  "word": "prosecutors",
+  "start": 27.86,
+  "end": 28.52
+ },
+ {
+  "word": "opened",
+  "start": 28.52,
+  "end": 28.77
+ },
+ {
+  "word": "a",
+  "start": 28.77,
+  "end": 28.87
+ },
+ {
+  "word": "preliminary",
+  "start": 28.87,
+  "end": 29.49
+ },
+ {
+  "word": "investigation",
+  "start": 29.49,
+  "end": 30.1
+ },
+ {
+  "word": "into",
+  "start": 30.1,
+  "end": 30.33
+ },
+ {
+  "word": "premeditated",
+  "start": 30.33,
+  "end": 31.19
+ },
+ {
+  "word": "assault",
+  "start": 31.19,
+  "end": 31.79
+ },
+ {
+  "word": "A",
+  "start": 31.79,
+  "end": 31.86
+ },
+ {
+  "word": "shaken",
+  "start": 31.86,
+  "end": 32.39
+ },
+ {
+  "word": "Bolloré",
+  "start": 32.39,
+  "end": 32.88
+ },
+ {
+  "word": "then",
+  "start": 32.88,
+  "end": 33.12
+ },
+ {
+  "word": "walked",
+  "start": 33.12,
+  "end": 33.48
+ },
+ {
+  "word": "into",
+  "start": 33.48,
+  "end": 33.63
+ },
+ {
+  "word": "court",
+  "start": 33.63,
+  "end": 34.04
+ },
+ {
+  "word": "Inside",
+  "start": 34.23,
+  "end": 34.85
+ },
+ {
+  "word": "the",
+  "start": 34.85,
+  "end": 35.09
+ },
+ {
+  "word": "seventy-four-year-old",
+  "start": 35.09,
+  "end": 36.08
+ },
+ {
+  "word": "media",
+  "start": 36.08,
+  "end": 36.45
+ },
+ {
+  "word": "tycoon",
+  "start": 36.45,
+  "end": 36.94
+ },
+ {
+  "word": "faces",
+  "start": 37.07,
+  "end": 37.38
+ },
+ {
+  "word": "corruption",
+  "start": 37.38,
+  "end": 38.1
+ },
+ {
+  "word": "and",
+  "start": 38.1,
+  "end": 38.26
+ },
+ {
+  "word": "breach-of-trust",
+  "start": 38.26,
+  "end": 38.99
+ },
+ {
+  "word": "charges",
+  "start": 38.99,
+  "end": 39.54
+ },
+ {
+  "word": "alongside",
+  "start": 39.54,
+  "end": 40.01
+ },
+ {
+  "word": "two",
+  "start": 40.01,
+  "end": 40.29
+ },
+ {
+  "word": "former",
+  "start": 40.29,
+  "end": 40.7
+ },
+ {
+  "word": "executives",
+  "start": 40.7,
+  "end": 41.28
+ },
+ {
+  "word": "His",
+  "start": 41.42,
+  "end": 41.58
+ },
+ {
+  "word": "empire",
+  "start": 41.58,
+  "end": 41.98
+ },
+ {
+  "word": "spans",
+  "start": 41.98,
+  "end": 42.42
+ },
+ {
+  "word": "media",
+  "start": 42.42,
+  "end": 43.05
+ },
+ {
+  "word": "including",
+  "start": 43.05,
+  "end": 43.57
+ },
+ {
+  "word": "France's",
+  "start": 43.57,
+  "end": 44.0
+ },
+ {
+  "word": "CNews",
+  "start": 44.0,
+  "end": 44.69
+ },
+ {
+  "word": "channel",
+  "start": 44.69,
+  "end": 45.07
+ },
+ {
+  "word": "plus",
+  "start": 45.07,
+  "end": 45.48
+ },
+ {
+  "word": "plantations",
+  "start": 45.48,
+  "end": 46.39
+ },
+ {
+  "word": "and",
+  "start": 46.39,
+  "end": 46.53
+ },
+ {
+  "word": "logistics",
+  "start": 46.53,
+  "end": 47.05
+ },
+ {
+  "word": "interests",
+  "start": 47.05,
+  "end": 47.5
+ },
+ {
+  "word": "Prosecutors",
+  "start": 47.66,
+  "end": 48.23
+ },
+ {
+  "word": "allege",
+  "start": 48.23,
+  "end": 48.57
+ },
+ {
+  "word": "they",
+  "start": 48.57,
+  "end": 48.77
+ },
+ {
+  "word": "supported",
+  "start": 48.77,
+  "end": 49.34
+ },
+ {
+  "word": "candidates",
+  "start": 49.34,
+  "end": 49.8
+ },
+ {
+  "word": "in",
+  "start": 49.8,
+  "end": 49.95
+ },
+ {
+  "word": "Togo",
+  "start": 49.95,
+  "end": 50.51
+ },
+ {
+  "word": "and",
+  "start": 50.51,
+  "end": 50.69
+ },
+ {
+  "word": "Guinea",
+  "start": 50.69,
+  "end": 51.01
+ },
+ {
+  "word": "who",
+  "start": 51.13,
+  "end": 51.24
+ },
+ {
+  "word": "later",
+  "start": 51.24,
+  "end": 51.64
+ },
+ {
+  "word": "granted",
+  "start": 51.64,
+  "end": 52.04
+ },
+ {
+  "word": "lucrative",
+  "start": 52.04,
+  "end": 52.63
+ },
+ {
+  "word": "port",
+  "start": 52.63,
+  "end": 52.91
+ },
+ {
+  "word": "concessions",
+  "start": 52.91,
+  "end": 53.5
+ },
+ {
+  "word": "to",
+  "start": 53.5,
+  "end": 53.65
+ },
+ {
+  "word": "Bolloré's",
+  "start": 53.65,
+  "end": 54.12
+ },
+ {
+  "word": "group",
+  "start": 54.12,
+  "end": 54.51
+ },
+ {
+  "word": "Bolloré",
+  "start": 54.51,
+  "end": 55.0
+ },
+ {
+  "word": "denies",
+  "start": 55.0,
+  "end": 55.56
+ },
+ {
+  "word": "wrongdoing",
+  "start": 55.56,
+  "end": 56.09
+ },
+ {
+  "word": "The",
+  "start": 56.31,
+  "end": 56.38
+ },
+ {
+  "word": "trial",
+  "start": 56.38,
+  "end": 56.74
+ },
+ {
+  "word": "is",
+  "start": 56.74,
+  "end": 56.84
+ },
+ {
+  "word": "scheduled",
+  "start": 56.84,
+  "end": 57.22
+ },
+ {
+  "word": "to",
+  "start": 57.22,
+  "end": 57.28
+ },
+ {
+  "word": "run",
+  "start": 57.28,
+  "end": 57.53
+ },
+ {
+  "word": "until",
+  "start": 57.53,
+  "end": 57.88
+ },
+ {
+  "word": "December",
+  "start": 57.88,
+  "end": 58.28
+ },
+ {
+  "word": "seventeenth",
+  "start": 58.28,
+  "end": 58.94
+ },
+ {
+  "word": "and",
+  "start": 58.94,
+  "end": 59.18
+ },
+ {
+  "word": "he",
+  "start": 59.18,
+  "end": 59.26
+ },
+ {
+  "word": "faces",
+  "start": 59.26,
+  "end": 59.58
+ },
+ {
+  "word": "up",
+  "start": 59.58,
+  "end": 59.66
+ },
+ {
+  "word": "to",
+  "start": 59.66,
+  "end": 59.75
+ },
+ {
+  "word": "ten",
+  "start": 59.75,
+  "end": 60.25
+ },
+ {
+  "word": "years",
+  "start": 60.25,
+  "end": 60.64
+ },
+ {
+  "word": "in",
+  "start": 60.64,
+  "end": 60.74
+ },
+ {
+  "word": "prison",
+  "start": 60.74,
+  "end": 61.1
+ },
+ {
+  "word": "if",
+  "start": 61.1,
+  "end": 61.19
+ },
+ {
+  "word": "convicted",
+  "start": 61.19,
+  "end": 61.7
+ },
+ {
+  "word": "One",
+  "start": 61.87,
+  "end": 62.17
+ },
+ {
+  "word": "slap",
+  "start": 62.17,
+  "end": 62.54
+ },
+ {
+  "word": "before",
+  "start": 62.54,
+  "end": 62.83
+ },
+ {
+  "word": "the",
+  "start": 62.83,
+  "end": 62.91
+ },
+ {
+  "word": "hearing",
+  "start": 62.91,
+  "end": 63.27
+ },
+ {
+  "word": "Now",
+  "start": 63.45,
+  "end": 63.7
+ },
+ {
+  "word": "the",
+  "start": 63.7,
+  "end": 63.77
+ },
+ {
+  "word": "court",
+  "start": 63.77,
+  "end": 64.02
+ },
+ {
+  "word": "decides",
+  "start": 64.02,
+  "end": 64.4
+ },
+ {
+  "word": "the",
+  "start": 64.4,
+  "end": 64.49
+ },
+ {
+  "word": "far",
+  "start": 64.49,
+  "end": 64.93
+ },
+ {
+  "word": "bigger",
+  "start": 64.93,
+  "end": 65.42
+ },
+ {
+  "word": "accusation",
+  "start": 65.42,
+  "end": 66.24
+ },
+ {
+  "word": "The",
+  "start": 66.24,
+  "end": 66.31
+ },
+ {
+  "word": "Daily",
+  "start": 66.31,
+  "end": 66.75
+ },
+ {
+  "word": "Toon",
+  "start": 66.75,
+  "end": 67.14
+ },
+ {
+  "word": "News",
+  "start": 67.14,
+  "end": 67.81
+ }
+]
