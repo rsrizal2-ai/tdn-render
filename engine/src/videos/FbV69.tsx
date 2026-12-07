@@ -121,7 +121,7 @@ const S3=({t,f}:Ctx)=>(<>
 const S4=({t,f}:Ctx)=>(<>
  <Cam t={t} keys={K(17.22,23.72)} impacts={[[17.4,0.08],[20.0,0.08],[22.6,0.09]]}/><Lights warm="#ffe9c4"/>
  <Floor kind="tile" a="#2c2c3e" b="#222232" unit={2.6} w={58} d={48}/><Hills/><Candles/>
- <Stars/>
+ <Stars p={[0,10.5,-12]} s={[26,10]} t={t}/>
  <Person p={[-4.6,0,-1.7]} h={4.2} look={neighbour} f={f} pose={{mood:"worry",arms:"chest",lookX:0.4}}/>
  <Person p={[4.6,0,-1.7]} h={4.3} look={elder} f={f} pose={{mood:"worry",arms:"chest",lookX:-0.4}}/>
  {t<19.9?<B k={pop(t,17.4)} frame="#e8b84a" lines={[{t:"REPORTED AGES",s:96,c:"#ffd36a"},{t:"2 TO 14",s:128,c:"#f5f7fa"}]}/>:null}
@@ -159,7 +159,7 @@ const S7=({t,f}:Ctx)=>(<>
 </>);
 const S8=({t,f}:Ctx)=>(<>
  <Cam t={t} keys={K(40.08,43.59)} impacts={[[40.3,0.09],[42.6,0.08]]}/><Lights warm="#ffe9c4"/>
- <Floor kind="tile" a="#2c2c3e" b="#222232" unit={2.6} w={60} d={52}/><Hills/><Candles/><Stars/>
+ <Floor kind="tile" a="#2c2c3e" b="#222232" unit={2.6} w={60} d={52}/><Hills/><Candles/><Stars p={[0,10.5,-12]} s={[26,10]} t={t}/>
  <StreetLamp p={[-8.4,0,-3.6]}/><StreetLamp p={[8.4,0,-3.6]}/>
  <Person p={[-4.6,0,-1.7]} h={4.2} look={neighbour} f={f} pose={{mood:"worry",arms:"chest",lookX:0.4}}/>
  <Person p={[4.6,0,-1.7]} h={4.3} look={rescuer} f={f} pose={{mood:"worry",arms:"chest",lookX:-0.4}}/>
