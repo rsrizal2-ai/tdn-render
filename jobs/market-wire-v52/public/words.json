@@ -1,0 +1,807 @@
+[
+ {
+  "word": "Minus",
+  "start": 0.0,
+  "end": 0.46
+ },
+ {
+  "word": "forty-two",
+  "start": 0.46,
+  "end": 1.0
+ },
+ {
+  "word": "percent",
+  "start": 1.0,
+  "end": 1.59
+ },
+ {
+  "word": "One",
+  "start": 1.59,
+  "end": 1.75
+ },
+ {
+  "word": "analyst",
+  "start": 1.75,
+  "end": 2.08
+ },
+ {
+  "word": "just",
+  "start": 2.08,
+  "end": 2.26
+ },
+ {
+  "word": "called",
+  "start": 2.26,
+  "end": 2.56
+ },
+ {
+  "word": "the",
+  "start": 2.56,
+  "end": 2.68
+ },
+ {
+  "word": "memory",
+  "start": 2.68,
+  "end": 3.12
+ },
+ {
+  "word": "peak",
+  "start": 3.12,
+  "end": 3.56
+ },
+ {
+  "word": "Bernstein's",
+  "start": 3.56,
+  "end": 4.08
+ },
+ {
+  "word": "Mark",
+  "start": 4.08,
+  "end": 4.33
+ },
+ {
+  "word": "Li",
+  "start": 4.33,
+  "end": 4.67
+ },
+ {
+  "word": "downgraded",
+  "start": 4.79,
+  "end": 5.29
+ },
+ {
+  "word": "Micron",
+  "start": 5.29,
+  "end": 5.76
+ },
+ {
+  "word": "from",
+  "start": 5.76,
+  "end": 5.92
+ },
+ {
+  "word": "Outperform",
+  "start": 6.01,
+  "end": 6.68
+ },
+ {
+  "word": "to",
+  "start": 6.68,
+  "end": 6.94
+ },
+ {
+  "word": "Market-Perform",
+  "start": 6.94,
+  "end": 7.75
+ },
+ {
+  "word": "overnight",
+  "start": 7.75,
+  "end": 8.32
+ },
+ {
+  "word": "slashing",
+  "start": 8.32,
+  "end": 8.8
+ },
+ {
+  "word": "his",
+  "start": 8.8,
+  "end": 8.92
+ },
+ {
+  "word": "price",
+  "start": 8.92,
+  "end": 9.17
+ },
+ {
+  "word": "target",
+  "start": 9.17,
+  "end": 9.43
+ },
+ {
+  "word": "from",
+  "start": 9.43,
+  "end": 9.61
+ },
+ {
+  "word": "thirteen",
+  "start": 9.61,
+  "end": 10.07
+ },
+ {
+  "word": "hundred",
+  "start": 10.07,
+  "end": 10.28
+ },
+ {
+  "word": "dollars",
+  "start": 10.28,
+  "end": 10.67
+ },
+ {
+  "word": "to",
+  "start": 10.67,
+  "end": 10.98
+ },
+ {
+  "word": "seven",
+  "start": 10.98,
+  "end": 11.35
+ },
+ {
+  "word": "hundred",
+  "start": 11.35,
+  "end": 11.58
+ },
+ {
+  "word": "sixty",
+  "start": 11.58,
+  "end": 11.99
+ },
+ {
+  "word": "He",
+  "start": 12.12,
+  "end": 12.21
+ },
+ {
+  "word": "also",
+  "start": 12.21,
+  "end": 12.44
+ },
+ {
+  "word": "cut",
+  "start": 12.44,
+  "end": 12.77
+ },
+ {
+  "word": "Samsung",
+  "start": 12.77,
+  "end": 13.54
+ },
+ {
+  "word": "SK",
+  "start": 13.54,
+  "end": 13.87
+ },
+ {
+  "word": "hynix",
+  "start": 13.87,
+  "end": 14.38
+ },
+ {
+  "word": "and",
+  "start": 14.38,
+  "end": 14.68
+ },
+ {
+  "word": "Kioxia",
+  "start": 14.68,
+  "end": 15.3
+ },
+ {
+  "word": "targets",
+  "start": 15.3,
+  "end": 15.78
+ },
+ {
+  "word": "roughly",
+  "start": 15.78,
+  "end": 16.14
+ },
+ {
+  "word": "in",
+  "start": 16.14,
+  "end": 16.21
+ },
+ {
+  "word": "half",
+  "start": 16.21,
+  "end": 16.64
+ },
+ {
+  "word": "His",
+  "start": 16.76,
+  "end": 16.91
+ },
+ {
+  "word": "call",
+  "start": 16.91,
+  "end": 17.31
+ },
+ {
+  "word": "NAND",
+  "start": 17.31,
+  "end": 17.7
+ },
+ {
+  "word": "prices",
+  "start": 17.7,
+  "end": 18.21
+ },
+ {
+  "word": "peak",
+  "start": 18.21,
+  "end": 18.54
+ },
+ {
+  "word": "within",
+  "start": 18.54,
+  "end": 18.86
+ },
+ {
+  "word": "six",
+  "start": 18.86,
+  "end": 19.21
+ },
+ {
+  "word": "months",
+  "start": 19.21,
+  "end": 19.58
+ },
+ {
+  "word": "DRAM",
+  "start": 19.76,
+  "end": 20.23
+ },
+ {
+  "word": "within",
+  "start": 20.23,
+  "end": 20.48
+ },
+ {
+  "word": "twelve",
+  "start": 20.48,
+  "end": 21.07
+ },
+ {
+  "word": "then",
+  "start": 21.07,
+  "end": 21.44
+ },
+ {
+  "word": "slide",
+  "start": 21.44,
+  "end": 22.05
+ },
+ {
+  "word": "into",
+  "start": 22.05,
+  "end": 22.34
+ },
+ {
+  "word": "twenty",
+  "start": 22.34,
+  "end": 22.62
+ },
+ {
+  "word": "twenty-eight",
+  "start": 22.62,
+  "end": 23.26
+ },
+ {
+  "word": "Chinese",
+  "start": 23.26,
+  "end": 23.59
+ },
+ {
+  "word": "cloud",
+  "start": 23.59,
+  "end": 23.89
+ },
+ {
+  "word": "providers",
+  "start": 23.89,
+  "end": 24.35
+ },
+ {
+  "word": "are",
+  "start": 24.35,
+  "end": 24.45
+ },
+ {
+  "word": "reportedly",
+  "start": 24.45,
+  "end": 24.92
+ },
+ {
+  "word": "cutting",
+  "start": 24.92,
+  "end": 25.3
+ },
+ {
+  "word": "demand",
+  "start": 25.3,
+  "end": 25.76
+ },
+ {
+  "word": "after",
+  "start": 25.76,
+  "end": 26.05
+ },
+ {
+  "word": "tighter",
+  "start": 26.05,
+  "end": 26.42
+ },
+ {
+  "word": "export",
+  "start": 26.42,
+  "end": 26.79
+ },
+ {
+  "word": "controls",
+  "start": 26.79,
+  "end": 27.37
+ },
+ {
+  "word": "spot",
+  "start": 27.37,
+  "end": 27.64
+ },
+ {
+  "word": "prices",
+  "start": 27.64,
+  "end": 27.97
+ },
+ {
+  "word": "have",
+  "start": 27.97,
+  "end": 28.06
+ },
+ {
+  "word": "softened",
+  "start": 28.06,
+  "end": 28.45
+ },
+ {
+  "word": "for",
+  "start": 28.45,
+  "end": 28.56
+ },
+ {
+  "word": "months",
+  "start": 28.56,
+  "end": 29.05
+ },
+ {
+  "word": "and",
+  "start": 29.05,
+  "end": 29.42
+ },
+ {
+  "word": "Micron's",
+  "start": 29.42,
+  "end": 29.87
+ },
+ {
+  "word": "conventional",
+  "start": 29.87,
+  "end": 30.48
+ },
+ {
+  "word": "DRAM",
+  "start": 30.48,
+  "end": 30.87
+ },
+ {
+  "word": "exposure",
+  "start": 30.87,
+  "end": 31.32
+ },
+ {
+  "word": "could",
+  "start": 31.32,
+  "end": 31.59
+ },
+ {
+  "word": "flip",
+  "start": 31.59,
+  "end": 31.9
+ },
+ {
+  "word": "from",
+  "start": 31.9,
+  "end": 32.22
+ },
+ {
+  "word": "advantage",
+  "start": 32.22,
+  "end": 32.84
+ },
+ {
+  "word": "to",
+  "start": 32.84,
+  "end": 33.09
+ },
+ {
+  "word": "liability",
+  "start": 33.09,
+  "end": 33.83
+ },
+ {
+  "word": "against",
+  "start": 33.83,
+  "end": 34.13
+ },
+ {
+  "word": "high-bandwidth",
+  "start": 34.13,
+  "end": 34.73
+ },
+ {
+  "word": "memory",
+  "start": 34.73,
+  "end": 35.09
+ },
+ {
+  "word": "Here",
+  "start": 35.24,
+  "end": 35.41
+ },
+ {
+  "word": "is",
+  "start": 35.41,
+  "end": 35.52
+ },
+ {
+  "word": "the",
+  "start": 35.52,
+  "end": 35.58
+ },
+ {
+  "word": "payoff",
+  "start": 35.58,
+  "end": 35.95
+ },
+ {
+  "word": "by",
+  "start": 35.95,
+  "end": 36.17
+ },
+ {
+  "word": "Monday",
+  "start": 36.17,
+  "end": 36.61
+ },
+ {
+  "word": "midday",
+  "start": 36.61,
+  "end": 37.13
+ },
+ {
+  "word": "SanDisk",
+  "start": 37.24,
+  "end": 37.71
+ },
+ {
+  "word": "had",
+  "start": 37.71,
+  "end": 37.83
+ },
+ {
+  "word": "plunged",
+  "start": 37.83,
+  "end": 38.23
+ },
+ {
+  "word": "eleven",
+  "start": 38.23,
+  "end": 38.75
+ },
+ {
+  "word": "point",
+  "start": 38.75,
+  "end": 39.08
+ },
+ {
+  "word": "eight",
+  "start": 39.08,
+  "end": 39.28
+ },
+ {
+  "word": "percent",
+  "start": 39.28,
+  "end": 39.73
+ },
+ {
+  "word": "to",
+  "start": 39.73,
+  "end": 39.91
+ },
+ {
+  "word": "ninety",
+  "start": 39.91,
+  "end": 40.38
+ },
+ {
+  "word": "dollars",
+  "start": 40.38,
+  "end": 40.94
+ },
+ {
+  "word": "and",
+  "start": 40.94,
+  "end": 41.06
+ },
+ {
+  "word": "Micron",
+  "start": 41.06,
+  "end": 41.45
+ },
+ {
+  "word": "was",
+  "start": 41.45,
+  "end": 41.56
+ },
+ {
+  "word": "down",
+  "start": 41.56,
+  "end": 41.79
+ },
+ {
+  "word": "seven",
+  "start": 41.79,
+  "end": 42.22
+ },
+ {
+  "word": "point",
+  "start": 42.22,
+  "end": 42.45
+ },
+ {
+  "word": "three",
+  "start": 42.45,
+  "end": 42.71
+ },
+ {
+  "word": "percent",
+  "start": 42.71,
+  "end": 43.13
+ },
+ {
+  "word": "near",
+  "start": 43.13,
+  "end": 43.5
+ },
+ {
+  "word": "six",
+  "start": 43.5,
+  "end": 43.77
+ },
+ {
+  "word": "hundred",
+  "start": 43.77,
+  "end": 43.99
+ },
+ {
+  "word": "seventy-four",
+  "start": 43.99,
+  "end": 44.56
+ },
+ {
+  "word": "dollars",
+  "start": 44.56,
+  "end": 44.94
+ },
+ {
+  "word": "Yet",
+  "start": 45.08,
+  "end": 45.37
+ },
+ {
+  "word": "only",
+  "start": 45.37,
+  "end": 45.61
+ },
+ {
+  "word": "days",
+  "start": 45.61,
+  "end": 46.01
+ },
+ {
+  "word": "earlier",
+  "start": 46.01,
+  "end": 46.42
+ },
+ {
+  "word": "Goldman",
+  "start": 46.55,
+  "end": 46.96
+ },
+ {
+  "word": "upgraded",
+  "start": 46.96,
+  "end": 47.5
+ },
+ {
+  "word": "Micron",
+  "start": 47.5,
+  "end": 47.89
+ },
+ {
+  "word": "to",
+  "start": 47.89,
+  "end": 47.96
+ },
+ {
+  "word": "Buy",
+  "start": 47.96,
+  "end": 48.43
+ },
+ {
+  "word": "Nvidia's",
+  "start": 48.55,
+  "end": 48.95
+ },
+ {
+  "word": "Jensen",
+  "start": 48.95,
+  "end": 49.39
+ },
+ {
+  "word": "Huang",
+  "start": 49.39,
+  "end": 49.79
+ },
+ {
+  "word": "sees",
+  "start": 49.79,
+  "end": 50.08
+ },
+ {
+  "word": "no",
+  "start": 50.08,
+  "end": 50.55
+ },
+ {
+  "word": "memory",
+  "start": 50.55,
+  "end": 50.91
+ },
+ {
+  "word": "glut",
+  "start": 50.91,
+  "end": 51.29
+ },
+ {
+  "word": "even",
+  "start": 51.29,
+  "end": 51.6
+ },
+ {
+  "word": "by",
+  "start": 51.6,
+  "end": 51.79
+ },
+ {
+  "word": "twenty",
+  "start": 51.79,
+  "end": 52.15
+ },
+ {
+  "word": "twenty-nine",
+  "start": 52.15,
+  "end": 52.78
+ },
+ {
+  "word": "while",
+  "start": 52.95,
+  "end": 53.24
+ },
+ {
+  "word": "China's",
+  "start": 53.24,
+  "end": 53.7
+ },
+ {
+  "word": "two",
+  "start": 53.7,
+  "end": 53.99
+ },
+ {
+  "word": "memory",
+  "start": 53.99,
+  "end": 54.31
+ },
+ {
+  "word": "champions",
+  "start": 54.31,
+  "end": 54.8
+ },
+ {
+  "word": "reportedly",
+  "start": 54.8,
+  "end": 55.3
+ },
+ {
+  "word": "aim",
+  "start": 55.3,
+  "end": 55.48
+ },
+ {
+  "word": "for",
+  "start": 55.48,
+  "end": 55.67
+ },
+ {
+  "word": "one",
+  "start": 55.79,
+  "end": 56.08
+ },
+ {
+  "word": "point",
+  "start": 56.08,
+  "end": 56.37
+ },
+ {
+  "word": "one",
+  "start": 56.37,
+  "end": 56.56
+ },
+ {
+  "word": "million",
+  "start": 56.56,
+  "end": 57.19
+ },
+ {
+  "word": "wafers",
+  "start": 57.19,
+  "end": 57.59
+ },
+ {
+  "word": "monthly",
+  "start": 57.59,
+  "end": 58.1
+ },
+ {
+  "word": "Peak",
+  "start": 58.1,
+  "end": 58.63
+ },
+ {
+  "word": "or",
+  "start": 58.63,
+  "end": 58.95
+ },
+ {
+  "word": "panic",
+  "start": 58.95,
+  "end": 59.65
+ },
+ {
+  "word": "Not",
+  "start": 59.65,
+  "end": 59.92
+ },
+ {
+  "word": "financial",
+  "start": 59.92,
+  "end": 60.36
+ },
+ {
+  "word": "advice",
+  "start": 60.36,
+  "end": 60.82
+ }
+]

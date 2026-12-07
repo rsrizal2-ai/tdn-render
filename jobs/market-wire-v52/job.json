@@ -1,0 +1,31 @@
+{
+ "composition": "MarketWireV52",
+ "durationInFrames": 1825,
+ "fps": 30,
+ "height": 1280,
+ "job": "market-wire-v52",
+ "output": "market-wire-52-minus-42-the-memory-peak-call.mp4",
+ "render": {
+  "concurrency": 3,
+  "gl": "swangle",
+  "scale": 1.5
+ },
+ "stills": {
+  "frames": [
+   15,
+   90,
+   300,
+   560,
+   800,
+   1080,
+   1300,
+   1450,
+   1650,
+   1760,
+   1818
+  ],
+  "scale": 0.4
+ },
+ "video": "MARKET WIRE #52 \u2014 -42%: The Memory Peak Call (Micron/Bernstein, 8 Dec 2026)",
+ "width": 720
+}
