@@ -167,7 +167,7 @@ const S4=({t}:Ctx)=>{const aK=seg(t,42.05,42.6,Easing.out(Easing.back(1.7)));con
 <Floor kind="tile" a="#1d2a44" b="#182338" unit={2.4} w={60} d={52}/>
 <Box p={[0,6.4,-12.5]} s={[30,12.8,0.4]} color="#26334d" line={0}/>
 {aK>0.02&&t<45.8?<group position={[0,12.0,-10.6]} scale={[aK,aK,1]}><Sign p={[0,0,0]} s={[14.0,1.25]} text="SHIPPING THAT CRUDE" bg="#101828" fg="#8ae8ff" size={115} frame="#38b6d9"/></group>:null}
-{xK>0.02&&t<45.8?<group position={[0,8.6,-10.4]} scale={[xK,xK,1]}><Board p={[0,0,0]} w={16.0} bg="#2a0f14" frame="#e5233a" lines={[{t:"20x THE SHIPPING COST",s:84,c:"#ff9a8a"},{t:"VS JANUARY",s:76,c:"#f5f7fa"}]}/></group>:null}
+{xK>0.02&&t<45.8?<group position={[0,8.6,-10.4]} scale={[xK,xK,1]}><Board p={[0,0,0]} w={16.0} bg="#2a0f14" frame="#e5233a" lines={[{t:"20x THE SHIPPING COST",s:70,c:"#ff9a8a"},{t:"VS JANUARY",s:76,c:"#f5f7fa"}]}/></group>:null}
 {bK>0.02&&t<48.39?<group position={[0,11.2,-10.6]} scale={[bK,bK,1]}><Board p={[0,0,0]} w={15.5} bg="#101828" frame="#38b6d9" lines={[{t:"US INVENTORIES",s:84,c:"#8ae8ff"},{t:"ROSE AGAIN",s:92,c:"#f5f7fa"}]}/></group>:null}
 {gK>0.02?<group position={[0,11.2,-10.6]} scale={[gK,gK,1]}><Board p={[0,0,0]} w={15.5} bg="#2e2114" frame="#c9a227" lines={[{t:"GOLD +~3%",s:104,c:"#ffd36a"},{t:"~$3,765",s:104,c:"#f5f7fa"}]}/></group>:null}
 <Bull p={[0,0,-3.4]} t={t} pose="down" s={0.75}/></>);};
