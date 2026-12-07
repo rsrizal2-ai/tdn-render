@@ -1,0 +1,30 @@
+{
+ "composition": "MarketWireV45",
+ "durationInFrames": 1757,
+ "fps": 30,
+ "height": 1280,
+ "job": "market-wire-v45",
+ "output": "market-wire-45-golds-3765-comeback.mp4",
+ "render": {
+  "concurrency": 3,
+  "gl": "swangle",
+  "scale": 1.5
+ },
+ "stills": {
+  "frames": [
+   15,
+   150,
+   360,
+   540,
+   750,
+   960,
+   1110,
+   1440,
+   1620,
+   1750
+  ],
+  "scale": 0.4
+ },
+ "video": "MARKET WIRE #45 \u2014 Gold's $3,765 Comeback (7 Dec 2026)",
+ "width": 720
+}

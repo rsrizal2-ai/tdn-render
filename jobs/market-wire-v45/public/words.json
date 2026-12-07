@@ -1,0 +1,817 @@
+[
+ {
+  "word": "Three",
+  "start": 0.0,
+  "end": 0.27
+ },
+ {
+  "word": "thousand",
+  "start": 0.27,
+  "end": 0.7
+ },
+ {
+  "word": "seven",
+  "start": 0.7,
+  "end": 1.04
+ },
+ {
+  "word": "hundred",
+  "start": 1.04,
+  "end": 1.32
+ },
+ {
+  "word": "sixty-five",
+  "start": 1.32,
+  "end": 2.1
+ },
+ {
+  "word": "dollars",
+  "start": 2.1,
+  "end": 2.52
+ },
+ {
+  "word": "an",
+  "start": 2.52,
+  "end": 2.62
+ },
+ {
+  "word": "ounce",
+  "start": 2.62,
+  "end": 3.0
+ },
+ {
+  "word": "Gold",
+  "start": 3.16,
+  "end": 3.44
+ },
+ {
+  "word": "just",
+  "start": 3.44,
+  "end": 3.68
+ },
+ {
+  "word": "ripped",
+  "start": 3.68,
+  "end": 4.14
+ },
+ {
+  "word": "almost",
+  "start": 4.14,
+  "end": 4.47
+ },
+ {
+  "word": "three",
+  "start": 4.47,
+  "end": 4.79
+ },
+ {
+  "word": "percent",
+  "start": 4.79,
+  "end": 5.2
+ },
+ {
+  "word": "in",
+  "start": 5.2,
+  "end": 5.36
+ },
+ {
+  "word": "one",
+  "start": 5.36,
+  "end": 5.6
+ },
+ {
+  "word": "day",
+  "start": 5.6,
+  "end": 5.9
+ },
+ {
+  "word": "and",
+  "start": 5.9,
+  "end": 6.16
+ },
+ {
+  "word": "a",
+  "start": 6.16,
+  "end": 6.29
+ },
+ {
+  "word": "twenty-five",
+  "start": 6.29,
+  "end": 6.89
+ },
+ {
+  "word": "billion",
+  "start": 6.89,
+  "end": 7.33
+ },
+ {
+  "word": "dollar",
+  "start": 7.33,
+  "end": 7.61
+ },
+ {
+  "word": "takeover",
+  "start": 7.61,
+  "end": 8.07
+ },
+ {
+  "word": "fight",
+  "start": 8.07,
+  "end": 8.51
+ },
+ {
+  "word": "shows",
+  "start": 8.51,
+  "end": 8.75
+ },
+ {
+  "word": "why",
+  "start": 8.75,
+  "end": 8.86
+ },
+ {
+  "word": "miners",
+  "start": 8.86,
+  "end": 9.35
+ },
+ {
+  "word": "are",
+  "start": 9.35,
+  "end": 9.46
+ },
+ {
+  "word": "suddenly",
+  "start": 9.46,
+  "end": 9.91
+ },
+ {
+  "word": "back",
+  "start": 9.91,
+  "end": 10.24
+ },
+ {
+  "word": "in",
+  "start": 10.24,
+  "end": 10.38
+ },
+ {
+  "word": "play",
+  "start": 10.38,
+  "end": 10.76
+ },
+ {
+  "word": "On",
+  "start": 10.93,
+  "end": 11.07
+ },
+ {
+  "word": "Thursday",
+  "start": 11.07,
+  "end": 11.67
+ },
+ {
+  "word": "spot",
+  "start": 11.67,
+  "end": 12.06
+ },
+ {
+  "word": "gold",
+  "start": 12.06,
+  "end": 12.34
+ },
+ {
+  "word": "jumped",
+  "start": 12.34,
+  "end": 12.69
+ },
+ {
+  "word": "to",
+  "start": 12.69,
+  "end": 12.88
+ },
+ {
+  "word": "three",
+  "start": 12.88,
+  "end": 13.22
+ },
+ {
+  "word": "thousand",
+  "start": 13.22,
+  "end": 13.62
+ },
+ {
+  "word": "seven",
+  "start": 13.62,
+  "end": 13.95
+ },
+ {
+  "word": "hundred",
+  "start": 13.95,
+  "end": 14.21
+ },
+ {
+  "word": "sixty-six",
+  "start": 14.21,
+  "end": 14.85
+ },
+ {
+  "word": "dollars",
+  "start": 14.85,
+  "end": 15.39
+ },
+ {
+  "word": "up",
+  "start": 15.39,
+  "end": 15.6
+ },
+ {
+  "word": "two",
+  "start": 15.6,
+  "end": 15.82
+ },
+ {
+  "word": "point",
+  "start": 15.82,
+  "end": 16.09
+ },
+ {
+  "word": "nine",
+  "start": 16.09,
+  "end": 16.35
+ },
+ {
+  "word": "one",
+  "start": 16.35,
+  "end": 16.57
+ },
+ {
+  "word": "percent",
+  "start": 16.57,
+  "end": 17.14
+ },
+ {
+  "word": "touching",
+  "start": 17.14,
+  "end": 17.44
+ },
+ {
+  "word": "a",
+  "start": 17.44,
+  "end": 17.54
+ },
+ {
+  "word": "two-week",
+  "start": 17.54,
+  "end": 18.01
+ },
+ {
+  "word": "high",
+  "start": 18.01,
+  "end": 18.25
+ },
+ {
+  "word": "of",
+  "start": 18.25,
+  "end": 18.43
+ },
+ {
+  "word": "three",
+  "start": 18.43,
+  "end": 18.7
+ },
+ {
+  "word": "thousand",
+  "start": 18.7,
+  "end": 19.06
+ },
+ {
+  "word": "seven",
+  "start": 19.06,
+  "end": 19.34
+ },
+ {
+  "word": "hundred",
+  "start": 19.34,
+  "end": 19.57
+ },
+ {
+  "word": "seventy-eight",
+  "start": 19.57,
+  "end": 20.4
+ },
+ {
+  "word": "The",
+  "start": 20.4,
+  "end": 20.5
+ },
+ {
+  "word": "trigger",
+  "start": 20.5,
+  "end": 20.85
+ },
+ {
+  "word": "was",
+  "start": 20.85,
+  "end": 21.22
+ },
+ {
+  "word": "softer",
+  "start": 21.22,
+  "end": 21.72
+ },
+ {
+  "word": "American",
+  "start": 21.72,
+  "end": 22.13
+ },
+ {
+  "word": "hiring",
+  "start": 22.13,
+  "end": 22.62
+ },
+ {
+  "word": "private",
+  "start": 22.75,
+  "end": 23.07
+ },
+ {
+  "word": "payrolls",
+  "start": 23.07,
+  "end": 23.56
+ },
+ {
+  "word": "added",
+  "start": 23.56,
+  "end": 23.76
+ },
+ {
+  "word": "just",
+  "start": 23.76,
+  "end": 24.07
+ },
+ {
+  "word": "seventy-six",
+  "start": 24.07,
+  "end": 24.79
+ },
+ {
+  "word": "thousand",
+  "start": 24.79,
+  "end": 25.14
+ },
+ {
+  "word": "jobs",
+  "start": 25.14,
+  "end": 25.49
+ },
+ {
+  "word": "in",
+  "start": 25.49,
+  "end": 25.57
+ },
+ {
+  "word": "November",
+  "start": 25.57,
+  "end": 26.1
+ },
+ {
+  "word": "and",
+  "start": 26.1,
+  "end": 26.47
+ },
+ {
+  "word": "services",
+  "start": 26.47,
+  "end": 26.93
+ },
+ {
+  "word": "employment",
+  "start": 26.93,
+  "end": 27.37
+ },
+ {
+  "word": "slipped",
+  "start": 27.37,
+  "end": 27.82
+ },
+ {
+  "word": "into",
+  "start": 27.82,
+  "end": 27.98
+ },
+ {
+  "word": "contraction",
+  "start": 27.98,
+  "end": 28.69
+ },
+ {
+  "word": "Here",
+  "start": 28.83,
+  "end": 28.98
+ },
+ {
+  "word": "is",
+  "start": 28.98,
+  "end": 29.08
+ },
+ {
+  "word": "the",
+  "start": 29.08,
+  "end": 29.14
+ },
+ {
+  "word": "twist",
+  "start": 29.14,
+  "end": 29.7
+ },
+ {
+  "word": "gold",
+  "start": 29.7,
+  "end": 30.07
+ },
+ {
+  "word": "did",
+  "start": 30.07,
+  "end": 30.23
+ },
+ {
+  "word": "it",
+  "start": 30.23,
+  "end": 30.37
+ },
+ {
+  "word": "while",
+  "start": 30.37,
+  "end": 30.67
+ },
+ {
+  "word": "the",
+  "start": 30.67,
+  "end": 30.74
+ },
+ {
+  "word": "dollar",
+  "start": 30.74,
+  "end": 31.23
+ },
+ {
+  "word": "sat",
+  "start": 31.23,
+  "end": 31.52
+ },
+ {
+  "word": "near",
+  "start": 31.52,
+  "end": 31.76
+ },
+ {
+  "word": "a",
+  "start": 31.76,
+  "end": 31.81
+ },
+ {
+  "word": "twenty-one-month",
+  "start": 31.81,
+  "end": 32.72
+ },
+ {
+  "word": "high",
+  "start": 32.72,
+  "end": 33.12
+ },
+ {
+  "word": "and",
+  "start": 33.26,
+  "end": 33.41
+ },
+ {
+  "word": "Treasury",
+  "start": 33.41,
+  "end": 33.85
+ },
+ {
+  "word": "yields",
+  "start": 33.85,
+  "end": 34.19
+ },
+ {
+  "word": "topped",
+  "start": 34.19,
+  "end": 34.47
+ },
+ {
+  "word": "five",
+  "start": 34.47,
+  "end": 34.85
+ },
+ {
+  "word": "percent",
+  "start": 34.85,
+  "end": 35.49
+ },
+ {
+  "word": "the",
+  "start": 35.49,
+  "end": 35.6
+ },
+ {
+  "word": "exact",
+  "start": 35.6,
+  "end": 36.13
+ },
+ {
+  "word": "backdrop",
+  "start": 36.13,
+  "end": 36.63
+ },
+ {
+  "word": "that",
+  "start": 36.63,
+  "end": 36.81
+ },
+ {
+  "word": "usually",
+  "start": 36.81,
+  "end": 37.14
+ },
+ {
+  "word": "crushes",
+  "start": 37.14,
+  "end": 37.76
+ },
+ {
+  "word": "bullion",
+  "start": 37.76,
+  "end": 38.31
+ },
+ {
+  "word": "Then",
+  "start": 38.31,
+  "end": 38.56
+ },
+ {
+  "word": "came",
+  "start": 38.56,
+  "end": 38.72
+ },
+ {
+  "word": "the",
+  "start": 38.72,
+  "end": 38.81
+ },
+ {
+  "word": "deal",
+  "start": 38.81,
+  "end": 39.19
+ },
+ {
+  "word": "South",
+  "start": 39.47,
+  "end": 39.73
+ },
+ {
+  "word": "Africa's",
+  "start": 39.73,
+  "end": 40.11
+ },
+ {
+  "word": "Gold",
+  "start": 40.11,
+  "end": 40.45
+ },
+ {
+  "word": "Fields",
+  "start": 40.45,
+  "end": 40.86
+ },
+ {
+  "word": "raised",
+  "start": 40.86,
+  "end": 41.33
+ },
+ {
+  "word": "the",
+  "start": 41.33,
+  "end": 41.4
+ },
+ {
+  "word": "cash",
+  "start": 41.4,
+  "end": 41.86
+ },
+ {
+  "word": "in",
+  "start": 41.86,
+  "end": 41.95
+ },
+ {
+  "word": "its",
+  "start": 41.95,
+  "end": 42.08
+ },
+ {
+  "word": "bid",
+  "start": 42.08,
+  "end": 42.36
+ },
+ {
+  "word": "for",
+  "start": 42.36,
+  "end": 42.66
+ },
+ {
+  "word": "Australia's",
+  "start": 42.66,
+  "end": 43.23
+ },
+ {
+  "word": "Northern",
+  "start": 43.23,
+  "end": 43.68
+ },
+ {
+  "word": "Star",
+  "start": 43.68,
+  "end": 44.14
+ },
+ {
+  "word": "to",
+  "start": 44.26,
+  "end": 44.35
+ },
+ {
+  "word": "nine",
+  "start": 44.35,
+  "end": 44.85
+ },
+ {
+  "word": "Australian",
+  "start": 44.85,
+  "end": 45.38
+ },
+ {
+  "word": "dollars",
+  "start": 45.38,
+  "end": 45.73
+ },
+ {
+  "word": "seventy-five",
+  "start": 45.73,
+  "end": 46.34
+ },
+ {
+  "word": "a",
+  "start": 46.34,
+  "end": 46.38
+ },
+ {
+  "word": "share",
+  "start": 46.38,
+  "end": 46.8
+ },
+ {
+  "word": "valuing",
+  "start": 46.96,
+  "end": 47.41
+ },
+ {
+  "word": "the",
+  "start": 47.41,
+  "end": 47.48
+ },
+ {
+  "word": "miner",
+  "start": 47.48,
+  "end": 47.85
+ },
+ {
+  "word": "at",
+  "start": 47.85,
+  "end": 48.02
+ },
+ {
+  "word": "twenty-five",
+  "start": 48.02,
+  "end": 48.73
+ },
+ {
+  "word": "point",
+  "start": 48.73,
+  "end": 49.0
+ },
+ {
+  "word": "six",
+  "start": 49.0,
+  "end": 49.29
+ },
+ {
+  "word": "billion",
+  "start": 49.29,
+  "end": 49.87
+ },
+ {
+  "word": "dollars",
+  "start": 49.87,
+  "end": 50.4
+ },
+ {
+  "word": "Northern",
+  "start": 50.56,
+  "end": 50.9
+ },
+ {
+  "word": "Star's",
+  "start": 50.9,
+  "end": 51.21
+ },
+ {
+  "word": "board",
+  "start": 51.21,
+  "end": 51.57
+ },
+ {
+  "word": "has",
+  "start": 51.57,
+  "end": 51.76
+ },
+ {
+  "word": "not",
+  "start": 51.76,
+  "end": 52.1
+ },
+ {
+  "word": "decided",
+  "start": 52.1,
+  "end": 52.78
+ },
+ {
+  "word": "after",
+  "start": 52.78,
+  "end": 53.02
+ },
+ {
+  "word": "rejecting",
+  "start": 53.02,
+  "end": 53.51
+ },
+ {
+  "word": "the",
+  "start": 53.51,
+  "end": 53.57
+ },
+ {
+  "word": "first",
+  "start": 53.57,
+  "end": 53.87
+ },
+ {
+  "word": "approach",
+  "start": 53.87,
+  "end": 54.23
+ },
+ {
+  "word": "in",
+  "start": 54.23,
+  "end": 54.32
+ },
+ {
+  "word": "September",
+  "start": 54.32,
+  "end": 55.05
+ },
+ {
+  "word": "Comeback",
+  "start": 55.05,
+  "end": 55.64
+ },
+ {
+  "word": "or",
+  "start": 55.64,
+  "end": 55.92
+ },
+ {
+  "word": "dead-cat",
+  "start": 55.92,
+  "end": 56.56
+ },
+ {
+  "word": "bounce",
+  "start": 56.56,
+  "end": 57.06
+ },
+ {
+  "word": "Not",
+  "start": 57.23,
+  "end": 57.51
+ },
+ {
+  "word": "financial",
+  "start": 57.51,
+  "end": 58.0
+ },
+ {
+  "word": "advice",
+  "start": 58.0,
+  "end": 58.56
+ }
+]
