@@ -196,7 +196,7 @@ const S5=({t}:Ctx)=>{const qK=seg(t,50.14,50.69,Easing.out(Easing.back(1.7)));co
 {wK>0.02&&t<53.44?<group position={[0.8,7.6,-10.4]} scale={[wK,wK,1]}><Sign p={[0,0,0]} s={[14.5,1.25]} text="KROGER WON'T SAY" bg="#2a0f14" fg="#ff9a8a" size={250} frame="#e5233a"/></group>:null}
 {gK>0.02&&t<55.26?<group position={[0.8,11.2,-10.6]} scale={[gK,gK,1]}><Board p={[0,0,0]} w={14.5} bg="#2a0f14" frame="#e5233a" lines={[{t:"GREED, OR",s:104,c:"#ff9a8a"},{t:"WASHINGTON MATH?",s:88,c:"#ffd36a"}]}/></group>:null}
 {t<55.26?<Sign p={[0.8,15.6,-11]} s={[11.0,1.2]} text="THE MARKET WIRE" bg="#12081f" fg="#ffd36a" size={235} frame="#c9a227"/>:null}
-{nK>0.02?<group position={[0.4,8.8,-9.6]} scale={[nK,nK,1]}><Board p={[0,0,0]} w={15.0} bg="#2a0f14" frame="#e5233a" lines={[{t:"NOT FINANCIAL",s:104,c:"#ff9a8a"},{t:"ADVICE",s:104,c:"#ff9a8a"}]}/></group>:null}
+{nK>0.02?<group position={[0.3,8.8,-9.6]} scale={[nK,nK,1]}><Board p={[0,0,0]} w={14.4} bg="#2a0f14" frame="#e5233a" lines={[{t:"NOT FINANCIAL",s:104,c:"#ff9a8a"},{t:"ADVICE",s:104,c:"#ff9a8a"}]}/></group>:null}
 <Bull p={[-4.55,0,-3.5]} t={t} pose="shrug" s={0.7}/></>);};
 
 const CUTS=[0,17.23,24.16,36.62,50.14,56.46];
