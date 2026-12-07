@@ -1,0 +1,667 @@
+[
+ {
+  "word": "John",
+  "start": 0.08,
+  "end": 0.35
+ },
+ {
+  "word": "Wayne",
+  "start": 0.35,
+  "end": 0.6
+ },
+ {
+  "word": "just",
+  "start": 0.6,
+  "end": 0.78
+ },
+ {
+  "word": "got",
+  "start": 0.78,
+  "end": 1.02
+ },
+ {
+  "word": "a",
+  "start": 1.02,
+  "end": 1.07
+ },
+ {
+  "word": "forest",
+  "start": 1.07,
+  "end": 1.73
+ },
+ {
+  "word": "a",
+  "start": 1.73,
+  "end": 1.78
+ },
+ {
+  "word": "mountain",
+  "start": 1.78,
+  "end": 2.35
+ },
+ {
+  "word": "and",
+  "start": 2.35,
+  "end": 2.72
+ },
+ {
+  "word": "his",
+  "start": 2.72,
+  "end": 2.93
+ },
+ {
+  "word": "name",
+  "start": 2.93,
+  "end": 3.18
+ },
+ {
+  "word": "back",
+  "start": 3.18,
+  "end": 3.39
+ },
+ {
+  "word": "in",
+  "start": 3.39,
+  "end": 3.47
+ },
+ {
+  "word": "the",
+  "start": 3.47,
+  "end": 3.54
+ },
+ {
+  "word": "sky",
+  "start": 3.54,
+  "end": 3.92
+ },
+ {
+  "word": "Days",
+  "start": 4.15,
+  "end": 4.46
+ },
+ {
+  "word": "after",
+  "start": 4.46,
+  "end": 4.78
+ },
+ {
+  "word": "Orange",
+  "start": 4.78,
+  "end": 5.0
+ },
+ {
+  "word": "County",
+  "start": 5.0,
+  "end": 5.29
+ },
+ {
+  "word": "voted",
+  "start": 5.29,
+  "end": 5.59
+ },
+ {
+  "word": "three",
+  "start": 5.59,
+  "end": 5.93
+ },
+ {
+  "word": "to",
+  "start": 5.93,
+  "end": 6.01
+ },
+ {
+  "word": "two",
+  "start": 6.01,
+  "end": 6.39
+ },
+ {
+  "word": "to",
+  "start": 6.39,
+  "end": 6.53
+ },
+ {
+  "word": "strip",
+  "start": 6.53,
+  "end": 6.88
+ },
+ {
+  "word": "the",
+  "start": 6.88,
+  "end": 7.02
+ },
+ {
+  "word": "actor's",
+  "start": 7.02,
+  "end": 7.32
+ },
+ {
+  "word": "name",
+  "start": 7.32,
+  "end": 7.55
+ },
+ {
+  "word": "from",
+  "start": 7.55,
+  "end": 7.69
+ },
+ {
+  "word": "its",
+  "start": 7.69,
+  "end": 7.81
+ },
+ {
+  "word": "airport",
+  "start": 7.81,
+  "end": 8.27
+ },
+ {
+  "word": "President",
+  "start": 8.27,
+  "end": 8.67
+ },
+ {
+  "word": "Trump",
+  "start": 8.67,
+  "end": 8.89
+ },
+ {
+  "word": "signed",
+  "start": 8.89,
+  "end": 9.21
+ },
+ {
+  "word": "an",
+  "start": 9.21,
+  "end": 9.28
+ },
+ {
+  "word": "executive",
+  "start": 9.28,
+  "end": 9.79
+ },
+ {
+  "word": "order",
+  "start": 9.79,
+  "end": 10.02
+ },
+ {
+  "word": "Friday",
+  "start": 10.02,
+  "end": 10.49
+ },
+ {
+  "word": "renaming",
+  "start": 10.65,
+  "end": 11.08
+ },
+ {
+  "word": "San",
+  "start": 11.08,
+  "end": 11.4
+ },
+ {
+  "word": "Bernardino",
+  "start": 11.4,
+  "end": 11.8
+ },
+ {
+  "word": "National",
+  "start": 11.8,
+  "end": 12.17
+ },
+ {
+  "word": "Forest",
+  "start": 12.17,
+  "end": 12.79
+ },
+ {
+  "word": "east",
+  "start": 12.79,
+  "end": 13.01
+ },
+ {
+  "word": "of",
+  "start": 13.01,
+  "end": 13.1
+ },
+ {
+  "word": "Los",
+  "start": 13.1,
+  "end": 13.3
+ },
+ {
+  "word": "Angeles",
+  "start": 13.3,
+  "end": 13.66
+ },
+ {
+  "word": "the",
+  "start": 13.66,
+  "end": 13.91
+ },
+ {
+  "word": "John",
+  "start": 13.91,
+  "end": 14.41
+ },
+ {
+  "word": "Wayne",
+  "start": 14.41,
+  "end": 14.73
+ },
+ {
+  "word": "National",
+  "start": 14.73,
+  "end": 15.13
+ },
+ {
+  "word": "Forest",
+  "start": 15.13,
+  "end": 15.69
+ },
+ {
+  "word": "He",
+  "start": 15.69,
+  "end": 15.82
+ },
+ {
+  "word": "also",
+  "start": 15.82,
+  "end": 16.04
+ },
+ {
+  "word": "ordered",
+  "start": 16.04,
+  "end": 16.31
+ },
+ {
+  "word": "Santiago",
+  "start": 16.31,
+  "end": 16.91
+ },
+ {
+  "word": "Peak",
+  "start": 16.91,
+  "end": 17.45
+ },
+ {
+  "word": "Orange",
+  "start": 17.45,
+  "end": 17.72
+ },
+ {
+  "word": "County's",
+  "start": 17.72,
+  "end": 18.01
+ },
+ {
+  "word": "highest",
+  "start": 18.01,
+  "end": 18.4
+ },
+ {
+  "word": "point",
+  "start": 18.4,
+  "end": 18.77
+ },
+ {
+  "word": "renamed",
+  "start": 18.77,
+  "end": 19.19
+ },
+ {
+  "word": "John",
+  "start": 19.19,
+  "end": 19.58
+ },
+ {
+  "word": "Wayne",
+  "start": 19.58,
+  "end": 19.97
+ },
+ {
+  "word": "Peak",
+  "start": 19.97,
+  "end": 20.46
+ },
+ {
+  "word": "The",
+  "start": 20.46,
+  "end": 20.58
+ },
+ {
+  "word": "airport",
+  "start": 20.58,
+  "end": 20.89
+ },
+ {
+  "word": "vote",
+  "start": 20.89,
+  "end": 21.16
+ },
+ {
+  "word": "followed",
+  "start": 21.16,
+  "end": 21.54
+ },
+ {
+  "word": "renewed",
+  "start": 21.54,
+  "end": 21.96
+ },
+ {
+  "word": "scrutiny",
+  "start": 21.96,
+  "end": 22.41
+ },
+ {
+  "word": "of",
+  "start": 22.41,
+  "end": 22.58
+ },
+ {
+  "word": "Wayne's",
+  "start": 22.58,
+  "end": 23.0
+ },
+ {
+  "word": "derogatory",
+  "start": 23.0,
+  "end": 23.71
+ },
+ {
+  "word": "comments",
+  "start": 23.71,
+  "end": 24.13
+ },
+ {
+  "word": "about",
+  "start": 24.13,
+  "end": 24.39
+ },
+ {
+  "word": "Black",
+  "start": 24.39,
+  "end": 24.9
+ },
+ {
+  "word": "Native",
+  "start": 24.9,
+  "end": 25.16
+ },
+ {
+  "word": "American",
+  "start": 25.16,
+  "end": 25.65
+ },
+ {
+  "word": "and",
+  "start": 25.65,
+  "end": 25.78
+ },
+ {
+  "word": "gay",
+  "start": 25.78,
+  "end": 26.0
+ },
+ {
+  "word": "people",
+  "start": 26.0,
+  "end": 26.4
+ },
+ {
+  "word": "But",
+  "start": 26.52,
+  "end": 26.79
+ },
+ {
+  "word": "Trump",
+  "start": 26.79,
+  "end": 27.07
+ },
+ {
+  "word": "brought",
+  "start": 27.07,
+  "end": 27.37
+ },
+ {
+  "word": "Wayne's",
+  "start": 27.37,
+  "end": 27.68
+ },
+ {
+  "word": "family",
+  "start": 27.68,
+  "end": 28.04
+ },
+ {
+  "word": "on",
+  "start": 28.04,
+  "end": 28.17
+ },
+ {
+  "word": "stage",
+  "start": 28.17,
+  "end": 28.55
+ },
+ {
+  "word": "and",
+  "start": 28.55,
+  "end": 28.73
+ },
+ {
+  "word": "called",
+  "start": 28.73,
+  "end": 28.99
+ },
+ {
+  "word": "him",
+  "start": 28.99,
+  "end": 29.19
+ },
+ {
+  "word": "an",
+  "start": 29.19,
+  "end": 29.28
+ },
+ {
+  "word": "American",
+  "start": 29.28,
+  "end": 29.81
+ },
+ {
+  "word": "icon",
+  "start": 29.81,
+  "end": 30.31
+ },
+ {
+  "word": "Even",
+  "start": 30.46,
+  "end": 30.63
+ },
+ {
+  "word": "the",
+  "start": 30.63,
+  "end": 30.7
+ },
+ {
+  "word": "sky",
+  "start": 30.7,
+  "end": 31.1
+ },
+ {
+  "word": "kept",
+  "start": 31.1,
+  "end": 31.39
+ },
+ {
+  "word": "him",
+  "start": 31.39,
+  "end": 31.51
+ },
+ {
+  "word": "federal",
+  "start": 31.63,
+  "end": 31.98
+ },
+ {
+  "word": "aviation",
+  "start": 31.98,
+  "end": 32.38
+ },
+ {
+  "word": "officials",
+  "start": 32.38,
+  "end": 32.78
+ },
+ {
+  "word": "will",
+  "start": 32.78,
+  "end": 32.9
+ },
+ {
+  "word": "keep",
+  "start": 32.9,
+  "end": 33.19
+ },
+ {
+  "word": "his",
+  "start": 33.19,
+  "end": 33.37
+ },
+ {
+  "word": "name",
+  "start": 33.37,
+  "end": 33.6
+ },
+ {
+  "word": "in",
+  "start": 33.6,
+  "end": 33.68
+ },
+ {
+  "word": "the",
+  "start": 33.68,
+  "end": 33.82
+ },
+ {
+  "word": "airspace",
+  "start": 33.82,
+  "end": 34.39
+ },
+ {
+  "word": "with",
+  "start": 34.39,
+  "end": 34.63
+ },
+ {
+  "word": "navigation",
+  "start": 34.63,
+  "end": 35.19
+ },
+ {
+  "word": "waypoints",
+  "start": 35.19,
+  "end": 35.67
+ },
+ {
+  "word": "John",
+  "start": 35.67,
+  "end": 36.05
+ },
+ {
+  "word": "W",
+  "start": 36.05,
+  "end": 36.5
+ },
+ {
+  "word": "Wayne",
+  "start": 36.5,
+  "end": 36.99
+ },
+ {
+  "word": "N",
+  "start": 36.99,
+  "end": 37.39
+ },
+ {
+  "word": "and",
+  "start": 37.39,
+  "end": 37.84
+ },
+ {
+  "word": "The",
+  "start": 37.84,
+  "end": 37.94
+ },
+ {
+  "word": "Duke",
+  "start": 37.94,
+  "end": 38.6
+ },
+ {
+  "word": "The",
+  "start": 38.6,
+  "end": 38.67
+ },
+ {
+  "word": "Duke",
+  "start": 38.67,
+  "end": 38.9
+ },
+ {
+  "word": "lost",
+  "start": 38.9,
+  "end": 39.24
+ },
+ {
+  "word": "an",
+  "start": 39.24,
+  "end": 39.32
+ },
+ {
+  "word": "airport",
+  "start": 39.32,
+  "end": 39.77
+ },
+ {
+  "word": "and",
+  "start": 39.77,
+  "end": 39.99
+ },
+ {
+  "word": "gained",
+  "start": 39.99,
+  "end": 40.32
+ },
+ {
+  "word": "a",
+  "start": 40.32,
+  "end": 40.36
+ },
+ {
+  "word": "forest",
+  "start": 40.36,
+  "end": 41.06
+ },
+ {
+  "word": "The",
+  "start": 41.06,
+  "end": 41.15
+ },
+ {
+  "word": "Daily",
+  "start": 41.15,
+  "end": 41.58
+ },
+ {
+  "word": "Toon",
+  "start": 41.58,
+  "end": 41.88
+ },
+ {
+  "word": "News",
+  "start": 41.88,
+  "end": 42.42
+ }
+]
