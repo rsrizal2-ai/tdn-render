@@ -1,0 +1,30 @@
+{
+ "composition": "MarketWireV44",
+ "durationInFrames": 1773,
+ "fps": 30,
+ "height": 1280,
+ "job": "market-wire-v44",
+ "output": "market-wire-44-oil-falls-while-the-gulf-burns.mp4",
+ "render": {
+  "concurrency": 3,
+  "gl": "swangle",
+  "scale": 1.5
+ },
+ "stills": {
+  "frames": [
+   15,
+   180,
+   330,
+   540,
+   810,
+   1020,
+   1290,
+   1440,
+   1620,
+   1765
+  ],
+  "scale": 0.4
+ },
+ "video": "MARKET WIRE #44 \u2014 Oil Falls While the Gulf Burns (7 Dec 2026)",
+ "width": 720
+}
