@@ -19,7 +19,7 @@ import { Box, Cyl, Ball, CanvasPlane } from "../style/toon";
 import { Look } from "../style/puppet";
 import { Person, Lights, Grade, Sign, seg, lerp, clamp, V3 } from "../style/kit";
 import { Floor, Glow, Plant } from "../style/props";
-import { Cam, Key, Stars, Curtain, SpotCone } from "../style/extra";
+import { Cam, Key, Stars, SpotCone } from "../style/extra";
 import { Captions } from "../Main";
 
 const FPS = 30, LEAD = 6, TAIL = 8;
@@ -80,7 +80,7 @@ const Piano = ({ p }: { p: V3 }) => (
 );
 const Stage = ({ curtain = "#5e1030", floorA = "#4a2a18", floorB = "#3a2012" }: { curtain?: string; floorA?: string; floorB?: string }) => (<>
   <Floor kind="plank" a={floorA} b={floorB} unit={2.6} w={58} d={48} />
-  <Curtain p={[0, 6.2, -12.5]} s={[30, 12.4]} color={curtain} folds={9} />
+  <Box p={[0, 6.2, -12.5]} s={[30, 12.4, 0.4]} color={curtain} line={0} />
   <Glow p={[0, 8.6, -9.6]} r={3.6} color="#e8a020" o={0.35} />
   <SpotCone p={[0, 11.5, -3]} h={11} r={3.4} o={0.13} />
 </>);
@@ -184,8 +184,8 @@ const S8 = ({ t, f }: Ctx) => {
   <Floor kind="plank" a="#4a2a18" b="#3a2012" unit={2.6} w={60} d={52} />
   <Box p={[0, 5.8, -10.4]} s={[27, 11.6, 0.4]} color="#1a0a2e" line={0} />
   <Glow p={[0, 6.8, -10.6]} r={4.4} color="#e8a020" o={0.4} />
-  <Curtain p={[-10.5, 6.2, -9.8]} s={[7, 12.4]} color="#5e1030" folds={5} />
-  <Curtain p={[10.5, 6.2, -9.8]} s={[7, 12.4]} color="#5e1030" folds={5} />
+  <Box p={[-10.5, 6.2, -9.8]} s={[7, 12.4, 0.4]} color="#5e1030" line={0} />
+  <Box p={[10.5, 6.2, -9.8]} s={[7, 12.4, 0.4]} color="#5e1030" line={0} />
   <Mic p={[0.9, 0, -3.0]} />
   <Person p={[-3.4, 0, -3.8]} h={4.4} look={billie} f={f} pose={{ mood: "smile", arms: "chest" }} />
   <Person p={[3.4, 0, -3.8]} h={4.4} look={boxer} f={f} pose={{ mood: "grin", arms: "head" }} />
