@@ -56,7 +56,7 @@ const Board: React.FC<{ p: V3; w: number; lines: { t: string; s?: number; c?: st
     for (const l of lines) { const s = l.s ?? 92; c.fillStyle = l.c ?? "#f5f7fa"; c.font = `900 ${s}px Inter, Arial`; c.fillText(l.t, W / 2, y + s / 2); y += s; }
   }} />
 );
-const B = ({ k, lines, frame = "#c9a227", y = 11.9 }: { k: number; lines: { t: string; s?: number; c?: string }[]; frame?: string; y?: number }) =>
+const B = ({ k, lines, frame = "#c9a227", y = 10.4 }: { k: number; lines: { t: string; s?: number; c?: string }[]; frame?: string; y?: number }) =>
   k > 0.02 ? <group position={[0, y, -10.2]} scale={[k, k, 1]}><Board p={[0, 0, 0]} w={12.6} bg="#101828" frame={frame} lines={lines} /></group> : null;
 const pop = (t: number, a: number) => seg(t, a, a + 0.55, Easing.out(Easing.back(1.7)));
 
@@ -96,7 +96,7 @@ const Menorah = ({ p = [0, 0, -6.2] as V3, lit = 9 }: { p?: V3; lit?: number }) 
   </group>
 );
 const PhoneLights = ({ y = 3.4 }: { y?: number }) => (<>
-  {[-5.6, -4.2, -2.8, -1.4, 1.4, 2.8, 4.2, 5.6].map((x, i) => (
+  {[-4.9, -3.5, -2.1, -0.7, 0.7, 2.1, 3.5, 4.9].map((x, i) => (
     <group key={x} position={[x, y + (i % 2) * 0.5, -4.8]}>
       <Box p={[0, 0, 0]} s={[0.34, 0.6, 0.1]} color="#1c1c28" line={1} />
       <Glow p={[0, 0.45, 0.2]} r={0.75} color="#fff2c0" o={0.65} />
@@ -104,14 +104,14 @@ const PhoneLights = ({ y = 3.4 }: { y?: number }) => (<>
   ))}
 </>);
 const Crowd = ({ f, mood = "worry" }: { f: number; mood?: string }) => (<>
-  <Person p={[-4.3, 0, -3.0]} h={3.9} look={p1} f={f} pose={{ mood: mood as never, arms: "chest", lookX: 0.5 }} />
-  <Person p={[-1.5, 0, -3.6]} h={4.0} look={p2} f={f} pose={{ mood: mood as never, arms: "chest", lookX: 0.2 }} />
-  <Person p={[1.5, 0, -3.6]} h={4.0} look={p3} f={f} pose={{ mood: mood as never, arms: "down", lookX: -0.2 }} />
-  <Person p={[4.3, 0, -3.0]} h={3.9} look={elder} f={f} pose={{ mood: mood as never, arms: "chest", lookX: -0.5 }} />
+  <Person p={[-3.7, 0, -3.0]} h={3.9} look={p1} f={f} pose={{ mood: mood as never, arms: "chest", lookX: 0.5 }} />
+  <Person p={[-1.25, 0, -3.6]} h={4.0} look={p2} f={f} pose={{ mood: mood as never, arms: "chest", lookX: 0.2 }} />
+  <Person p={[1.25, 0, -3.6]} h={4.0} look={p3} f={f} pose={{ mood: mood as never, arms: "down", lookX: -0.2 }} />
+  <Person p={[3.7, 0, -3.0]} h={3.9} look={elder} f={f} pose={{ mood: mood as never, arms: "chest", lookX: -0.5 }} />
 </>);
 const cam = (a: number, b: number): Key[] => [
-  { t: a, pos: [0, 4.4, 13.6], look: [0, 4.6, -6], fov: 60 },
-  { t: b, pos: [0, 4.2, 12.2], look: [0, 4.6, -6], fov: 58 },
+  { t: a, pos: [0, 3.7, 11.0], look: [0, 4.1, -6], fov: 60 },
+  { t: b, pos: [0, 3.6, 10.0], look: [0, 4.1, -6], fov: 58 },
 ];
 
 /* S1 0-3.18 hook — board visible frame 1 */
@@ -149,8 +149,8 @@ const S5 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={cam(14.39, 18.2)} impacts={[[14.6, 0.08], [17.1, 0.08]]} />
   <Lights warm="#ffdf9e" /><Stars p={[0, 10.5, -13]} s={[28, 10]} t={t} />
   <Beach sea="#122e48" /><Menorah lit={9} />
-  <Person p={[-4.3, 0, -3.0]} h={3.9} look={p1} f={f} pose={{ mood: "worry", arms: "chest", lookX: 0.5 }} />
-  <Person p={[4.3, 0, -3.0]} h={3.9} look={p2} f={f} pose={{ mood: "worry", arms: "chest", lookX: -0.5 }} />
+  <Person p={[-3.7, 0, -3.0]} h={3.9} look={p1} f={f} pose={{ mood: "worry", arms: "chest", lookX: 0.5 }} />
+  <Person p={[3.7, 0, -3.0]} h={3.9} look={p2} f={f} pose={{ mood: "worry", arms: "chest", lookX: -0.5 }} />
   {t < 17.0 ? <B k={pop(t, 14.55)} frame="#c9d4e8" lines={[{ t: "DECEMBER 14", s: 104, c: "#c9d4e8" }, { t: "LAST YEAR", s: 96, c: "#f5f7fa" }]} />
     : <B k={pop(t, 17.05)} frame="#ffd36a" lines={[{ t: "A HANUKKAH", s: 96, c: "#ffd36a" }, { t: "CELEBRATION HERE", s: 80, c: "#f5f7fa" }]} />}
 </>);
@@ -170,8 +170,8 @@ const S7 = ({ t, f }: Ctx) => (<>
   <Lights warm="#ffdf9e" /><Stars p={[0, 10.5, -13]} s={[28, 10]} t={t} />
   <Beach sea="#163a58" />
   <Person p={[0, 0, -3.4]} h={4.0} look={elder} f={f} pose={{ mood: "worry", arms: "chest", lookX: 0 }} />
-  <Person p={[-4.3, 0, -3.0]} h={3.9} look={p1} f={f} pose={{ mood: "worry", arms: "chest", lookX: 0.5 }} />
-  <Person p={[4.3, 0, -3.0]} h={3.9} look={p2} f={f} pose={{ mood: "worry", arms: "chest", lookX: -0.5 }} />
+  <Person p={[-3.7, 0, -3.0]} h={3.9} look={p1} f={f} pose={{ mood: "worry", arms: "chest", lookX: 0.5 }} />
+  <Person p={[3.7, 0, -3.0]} h={3.9} look={p2} f={f} pose={{ mood: "worry", arms: "chest", lookX: -0.5 }} />
   <CandleRow n={5} z={-1.6} />
   {t < 25.7 ? <B k={pop(t, 23.65)} frame="#ff9a8a" lines={[{ t: "LAST MONTH, THE TOLL", s: 72, c: "#ff9a8a" }, { t: "ROSE TO SIXTEEN", s: 92, c: "#f5f7fa" }]} />
     : <B k={pop(t, 26.15)} frame="#ffd36a" lines={[{ t: "EVA GELLER, 90", s: 96, c: "#ffd36a" }, { t: "HOLOCAUST SURVIVOR", s: 72, c: "#f5f7fa" }]} />}
@@ -182,8 +182,8 @@ const S8 = ({ t, f }: Ctx) => (<>
   <Lights warm="#ffe9c4" /><Stars p={[0, 10.5, -13]} s={[28, 10]} t={t} />
   <Beach />
   <Person p={[0, 0, -3.4]} h={4.1} look={official} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.9, armR: [0.9, 0.5], lookX: 0 }} />
-  <Person p={[-4.3, 0, -3.0]} h={3.9} look={p1} f={f} pose={{ mood: "deadpan", arms: "down", lookX: 0.5 }} />
-  <Person p={[4.3, 0, -3.0]} h={3.9} look={p3} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.5 }} />
+  <Person p={[-3.7, 0, -3.0]} h={3.9} look={p1} f={f} pose={{ mood: "deadpan", arms: "down", lookX: 0.5 }} />
+  <Person p={[3.7, 0, -3.0]} h={3.9} look={p3} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.5 }} />
   <PhoneLights />
   {t < 30.2 ? <B k={pop(t, 28.85)} frame="#8ae8ff" lines={[{ t: "PM ALBANESE", s: 100, c: "#8ae8ff" }, { t: "TOLD THE CROWD", s: 84, c: "#f5f7fa" }]} />
     : t < 32.1 ? <B k={pop(t, 30.2)} frame="#ffd36a" lines={[{ t: "AN ATTACK ON", s: 88, c: "#ffd36a" }, { t: "JEWISH AUSTRALIANS", s: 76, c: "#f5f7fa" }]} />
@@ -207,7 +207,7 @@ const S10 = ({ t, f }: Ctx) => {
     <Beach /><Crowd f={f} mood="deadpan" /><Menorah lit={9} p={[0, 0, -7.0]} /><PhoneLights y={3.9} />
     <Glow p={[0, 6.5, -9]} r={4.6} color="#ffcf7a" o={0.35} />
     {t < 40.45 ? <B k={pop(t, 38.55)} frame="#ffd36a" lines={[{ t: "ONE YEAR ON", s: 100, c: "#ffd36a" }, { t: "BONDI CHOSE LIGHT", s: 80, c: "#f5f7fa" }]} /> : null}
-    {brandK > 0.02 ? <group position={[0, 8.6, -5.2]} scale={[brandK, brandK, 1]}><Sign p={[0, 0, 0]} s={[12.2, 1.6]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={170} frame="#7a4a8c" /></group> : null}
+    {brandK > 0.02 ? <group position={[0, 9.2, -5.2]} scale={[brandK, brandK, 1]}><Sign p={[0, 0, 0]} s={[10.6, 1.5]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={170} frame="#7a4a8c" /></group> : null}
   </>);
 };
 
