@@ -27,7 +27,7 @@ type Ctx = { t: number; f: number };
 type Trans = "ghost" | "zoom" | "flash" | "whip";
 
 const spy: Look = { skin: "#e8b98d", body: "#14141e", outfit: "suit", shirt: "#f5f7fa", hair: "short", hairColor: "#0c0c12", shoe: "#0c0c12" };
-const researcher: Look = { skin: "#d9a06a", body: "#2e6a8c", outfit: "shirt", shirt: "#4aa8d8", hair: "bob", hairColor: "#1c1c22", shoe: "#0c0c12" };
+const researcher: Look = { skin: "#d9a06a", body: "#2e6a8c", outfit: "shirt", shirt: "#4aa8d8", hair: "short", hairColor: "#4a2c1a", shoe: "#0c0c12" };
 const researcher2: Look = { skin: "#c98f5f", body: "#2e8c5a", outfit: "hoodie", shirt: "#3aa86a", hair: "short", hairColor: "#2c2c38", shoe: "#0c0c12" };
 const official: Look = { skin: "#e8b98d", body: "#2a2a3a", outfit: "suit", shirt: "#f5f7fa", hair: "grey", hairColor: "#a9aab4", shoe: "#0c0c12" };
 const trader: Look = { skin: "#e8b98d", body: "#8c5a2e", outfit: "shirt", shirt: "#ffb84a", hair: "short", hairColor: "#2c2c38", shoe: "#0c0c12" };
@@ -76,13 +76,13 @@ const City = () => (<>
   <Building p={[0, 0, -14]} s={[6.5, 9.5, 3.5]} color="#26365a" seed={5} />
 </>);
 const Lock = ({ p }: { p: V3 }) => (<group position={p}>
-  <Box p={[0, 1.5, 0]} s={[2.6, 3.0, 1.2]} color="#c9a227" line={1} />
-  <Box p={[0, 3.55, 0]} s={[1.7, 1.1, 0.7]} color="#8a8a96" line={1} />
-  <Box p={[0, 1.7, 0.66]} s={[0.55, 1.1, 0.12]} color="#14141e" line={0} />
+  <Box p={[0, 1.05, 0]} s={[1.9, 2.1, 1.0]} color="#c9a227" line={1} />
+  <Box p={[0, 2.45, 0]} s={[1.25, 0.8, 0.6]} color="#8a8a96" line={1} />
+  <Box p={[0, 1.2, 0.56]} s={[0.45, 0.9, 0.12]} color="#14141e" line={0} />
 </group>);
 const Coin = ({ p }: { p: V3 }) => (<group position={p}>
-  <Box p={[0, 1.6, 0]} s={[3.0, 3.2, 0.6]} color="#f7931a" line={1} />
-  <Box p={[0, 1.6, 0.36]} s={[1.4, 2.0, 0.12]} color="#ffe9a8" line={0} />
+  <Box p={[0, 1.2, 0]} s={[2.3, 2.4, 0.6]} color="#f7931a" line={1} />
+  <Box p={[0, 1.2, 0.36]} s={[1.1, 1.6, 0.12]} color="#ffe9a8" line={0} />
 </group>);
 
 /* S1 0-5.14 hook */
@@ -91,8 +91,8 @@ const S1 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K1} impacts={[[0.3, 0.12], [3.2, 0.1]]} /><Lights warm="#ffe9c4" />
   <Floor kind="tile" a="#2a2a3e" b="#1e1e2e" unit={2.6} w={56} d={46} />
   <Servers />
-  <Person p={[-3.3, 0, -1.7]} h={4.4} look={spy} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.95, armR: [0.95, 0.5], lookX: 0.5 }} />
-  <Person p={[3.3, 0, -1.7]} h={4.2} look={researcher} f={f} pose={{ mood: "shock", arms: "head", nerv: 0.6, sweat: 0.8, lookX: -0.5 }} />
+  <Person p={[-2.7, 0, -1.7]} h={4.4} look={spy} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.95, armR: [0.95, 0.5], lookX: 0.5 }} />
+  <Person p={[2.7, 0, -1.7]} h={4.2} look={researcher} f={f} pose={{ mood: "shock", arms: "head", nerv: 0.6, sweat: 0.8, lookX: -0.5 }} />
   <Lock p={[0, 0, -3.4]} />
   {t < 3.05 ? <B k={pop(t, 0.1)} frame="#e5233a" lines={[{ t: "THE NSA TOLD AI", s: 104, c: "#ff9a8a" }, { t: "TO STOP", s: 140, c: "#f5f7fa" }]} /> : null}
   {t >= 3.05 ? <B k={pop(t, 3.15)} frame="#e5233a" lines={[{ t: "STOP HUNTING", s: 104, c: "#ff9a8a" }, { t: "ENCRYPTION FLAWS", s: 88, c: "#f5f7fa" }]} /> : null}
@@ -104,9 +104,9 @@ const S2 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K2} impacts={[[5.3, 0.09], [7.5, 0.1]]} /><Lights warm="#cfe8ff" />
   <Floor kind="tile" a="#1e2c42" b="#162234" unit={2.6} w={58} d={48} />
   <Servers />
-  <Person p={[-3.3, 0, -1.7]} h={4.2} look={researcher} f={f} pose={{ mood: "worry", arms: "chest", nerv: 0.5, sweat: 0.7, lookX: 0.5 }} />
+  <Person p={[-2.7, 0, -1.7]} h={4.2} look={researcher} f={f} pose={{ mood: "worry", arms: "chest", nerv: 0.5, sweat: 0.7, lookX: 0.5 }} />
   <Person p={[0, 0, -2.3]} h={4.4} look={spy} f={f} pose={{ mood: "deadpan", arms: "chest", lookX: 0 }} />
-  <Person p={[3.3, 0, -1.7]} h={4.2} look={researcher2} f={f} pose={{ mood: "gulp", arms: "down", nerv: 0.5, sweat: 0.7, lookX: -0.5 }} />
+  <Person p={[2.7, 0, -1.7]} h={4.2} look={researcher2} f={f} pose={{ mood: "gulp", arms: "down", nerv: 0.5, sweat: 0.7, lookX: -0.5 }} />
   {t < 7.4 ? <B k={pop(t, 5.3)} frame="#8ae8ff" lines={[{ t: "ALL THREE", s: 112, c: "#8ae8ff" }, { t: "OBEYED", s: 128, c: "#f5f7fa" }]} /> : null}
   {t >= 7.4 ? <B k={pop(t, 7.5)} frame="#ffb84a" lines={[{ t: "NEARLY TWO MONTHS", s: 84, c: "#ffb84a" }, { t: "LOST", s: 128, c: "#f5f7fa" }]} /> : null}
 </>);
@@ -117,8 +117,8 @@ const S3 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K3} impacts={[[9.0, 0.09], [10.9, 0.09], [13.5, 0.09], [15.4, 0.1]]} /><Lights warm="#ffe9c4" />
   <Floor kind="tile" a="#243a5e" b="#1a2c48" unit={2.6} w={58} d={48} />
   <City /><Glow p={[0, 7.0, -9]} r={3.6} color="#8ae8ff" o={0.3} />
-  <Person p={[-3.3, 0, -1.7]} h={4.2} look={researcher} f={f} pose={{ mood: "worry", arms: "chest", nerv: 0.5, lookX: 0.5 }} />
-  <Person p={[3.3, 0, -1.7]} h={4.4} look={spy} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.9, armR: [0.9, 0.5], lookX: -0.5 }} />
+  <Person p={[-2.7, 0, -1.7]} h={4.2} look={researcher} f={f} pose={{ mood: "worry", arms: "chest", nerv: 0.5, lookX: 0.5 }} />
+  <Person p={[2.7, 0, -1.7]} h={4.4} look={spy} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.9, armR: [0.9, 0.5], lookX: -0.5 }} />
   <Lock p={[0, 0, -3.4]} />
   {t < 10.8 ? <B k={pop(t, 9.0)} frame="#ffd36a" lines={[{ t: "REUTERS REPORTS", s: 88, c: "#ffd36a" }, { t: "THE FREEZE", s: 112, c: "#f5f7fa" }]} /> : null}
   {t >= 10.8 && t < 13.4 ? <B k={pop(t, 10.9)} frame="#8ae8ff" lines={[{ t: "ANTHROPIC: OCTOBER", s: 80, c: "#8ae8ff" }, { t: "GOOGLE: NOVEMBER", s: 84, c: "#f5f7fa" }]} /> : null}
@@ -133,8 +133,8 @@ const S4 = ({ t, f }: Ctx) => (<>
   <Floor kind="tile" a="#2a3a6e" b="#202c54" unit={2.6} w={58} d={48} />
   <Servers />
   <Person p={[0, 0, -2.3]} h={4.4} look={spy} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.95, armR: [0.95, 0.5], lookX: 0 }} />
-  <Person p={[-3.3, 0, -1.7]} h={4.2} look={researcher} f={f} pose={{ mood: "shock", arms: "head", nerv: 0.6, sweat: 0.8, lookX: 0.5 }} />
-  <Person p={[3.3, 0, -1.7]} h={4.2} look={researcher2} f={f} pose={{ mood: "gulp", arms: "chest", nerv: 0.6, sweat: 0.8, lookX: -0.5 }} />
+  <Person p={[-2.7, 0, -1.7]} h={4.2} look={researcher} f={f} pose={{ mood: "shock", arms: "head", nerv: 0.6, sweat: 0.8, lookX: 0.5 }} />
+  <Person p={[2.7, 0, -1.7]} h={4.2} look={researcher2} f={f} pose={{ mood: "gulp", arms: "chest", nerv: 0.6, sweat: 0.8, lookX: -0.5 }} />
   {t < 20.1 ? <B k={pop(t, 18.0)} frame="#ffd36a" lines={[{ t: "THE PAYOFF:", s: 96, c: "#ffd36a" }, { t: "SWEEPING CURBS", s: 96, c: "#f5f7fa" }]} /> : null}
   {t >= 20.1 && t < 22.5 ? <B k={pop(t, 20.2)} frame="#e5233a" lines={[{ t: "SECURITY CLEARANCES", s: 76, c: "#ff9a8a" }, { t: "FOR AI RESEARCHERS", s: 80, c: "#f5f7fa" }]} /> : null}
   {t >= 22.5 && t < 24.9 ? <B k={pop(t, 22.6)} frame="#ffb84a" lines={[{ t: "LIMIT COMMERCIAL", s: 84, c: "#ffb84a" }, { t: "CODE-BREAKING", s: 96, c: "#f5f7fa" }]} /> : null}
@@ -148,11 +148,11 @@ const S5 = ({ t, f }: Ctx) => (<>
   <Floor kind="tile" a="#46284a" b="#341e38" unit={2.6} w={58} d={48} />
   <City /><Glow p={[0, 6.5, -9]} r={4.0} color="#ff5a9a" o={0.3} />
   <Person p={[0, 0, -2.3]} h={4.4} look={official} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.9, armR: [0.9, 0.5], lookX: 0 }} />
-  <Person p={[-3.3, 0, -1.7]} h={4.2} look={researcher} f={f} pose={{ mood: "worry", arms: "chest", nerv: 0.5, sweat: 0.7, lookX: 0.5 }} />
-  <Person p={[3.3, 0, -1.7]} h={4.2} look={researcher2} f={f} pose={{ mood: "worry", arms: "down", nerv: 0.5, sweat: 0.7, lookX: -0.5 }} />
+  <Person p={[-2.7, 0, -1.7]} h={4.2} look={researcher} f={f} pose={{ mood: "worry", arms: "chest", nerv: 0.5, sweat: 0.7, lookX: 0.5 }} />
+  <Person p={[2.7, 0, -1.7]} h={4.2} look={researcher2} f={f} pose={{ mood: "worry", arms: "down", nerv: 0.5, sweat: 0.7, lookX: -0.5 }} />
   {t < 30.6 ? <B k={pop(t, 27.3)} frame="#ff5a9a" lines={[{ t: "DECEMBER 2", s: 112, c: "#ff9ac4" }, { t: "WARNING", s: 120, c: "#f5f7fa" }]} /> : null}
   {t >= 30.6 && t < 33.6 ? <B k={pop(t, 30.7)} frame="#ffb84a" lines={[{ t: "SOME CRYPTOGRAPHY", s: 80, c: "#ffb84a" }, { t: "CURRENTLY IN USE", s: 84, c: "#f5f7fa" }]} /> : null}
-  {t >= 33.6 ? <B k={pop(t, 33.7)} frame="#2fd46a" lines={[{ t: "GO POST-QUANTUM", s: 92, c: "#8ae8a8" }, { t: "NOW", s: 128, c: "#f5f7fa" }]} /> : null}
+  {t >= 33.6 ? <B k={pop(t, 33.7)} frame="#2fd46a" lines={[{ t: "GO POST-QUANTUM", s: 80, c: "#8ae8a8" }, { t: "NOW", s: 128, c: "#f5f7fa" }]} /> : null}
 </>);
 
 /* S6 34.96-38.0 Bitcoin below $45,000 */
@@ -162,8 +162,8 @@ const S6 = ({ t, f }: Ctx) => (<>
   <Floor kind="tile" a="#4a3428" b="#38281e" unit={2.6} w={58} d={48} />
   <City />
   <Coin p={[0, 0, -3.6]} />
-  <Person p={[-3.3, 0, -1.7]} h={4.2} look={trader} f={f} pose={{ mood: "shock", arms: "head", nerv: 0.7, sweat: 0.9, lookX: 0.5 }} />
-  <Person p={[3.3, 0, -1.7]} h={4.2} look={researcher2} f={f} pose={{ mood: "gulp", arms: "chest", nerv: 0.6, sweat: 0.8, lookX: -0.5 }} />
+  <Person p={[-2.7, 0, -1.7]} h={4.2} look={trader} f={f} pose={{ mood: "shock", arms: "head", nerv: 0.7, sweat: 0.9, lookX: 0.5 }} />
+  <Person p={[2.7, 0, -1.7]} h={4.2} look={researcher2} f={f} pose={{ mood: "gulp", arms: "chest", nerv: 0.6, sweat: 0.8, lookX: -0.5 }} />
   <B k={pop(t, 35.1)} frame="#f7931a" lines={[{ t: "BITCOIN CRASHED", s: 96, c: "#ffb84a" }, { t: "BELOW $45,000", s: 104, c: "#f5f7fa" }]} />
 </>);
 
@@ -174,8 +174,8 @@ const S7 = ({ t, f }: Ctx) => (<>
   <Floor kind="tile" a="#1e4a38" b="#16382a" unit={2.6} w={58} d={48} />
   <Servers /><Glow p={[0, 7.5, -8]} r={3.4} color="#2fd46a" o={0.32} />
   <Person p={[0, 0, -2.3]} h={4.4} look={official} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.9, armR: [0.9, 0.5], lookX: 0 }} />
-  <Person p={[-3.3, 0, -1.7]} h={4.2} look={researcher} f={f} pose={{ mood: "worry", arms: "chest", nerv: 0.4, lookX: 0.5 }} />
-  <Person p={[3.3, 0, -1.7]} h={4.2} look={trader} f={f} pose={{ mood: "worry", arms: "down", nerv: 0.4, lookX: -0.5 }} />
+  <Person p={[-2.7, 0, -1.7]} h={4.2} look={researcher} f={f} pose={{ mood: "worry", arms: "chest", nerv: 0.4, lookX: 0.5 }} />
+  <Person p={[2.7, 0, -1.7]} h={4.2} look={trader} f={f} pose={{ mood: "worry", arms: "down", nerv: 0.4, lookX: -0.5 }} />
   {t < 42.2 ? <B k={pop(t, 38.2)} frame="#2fd46a" lines={[{ t: "NO ALGORITHM", s: 96, c: "#8ae8a8" }, { t: "CONFIRMED BROKEN", s: 88, c: "#f5f7fa" }]} /> : null}
   {t >= 42.2 ? <B k={pop(t, 42.3)} frame="#2fd46a" lines={[{ t: "NO IMMEDIATE", s: 104, c: "#8ae8a8" }, { t: "WIDESPREAD THREAT", s: 84, c: "#f5f7fa" }]} /> : null}
 </>);
@@ -189,11 +189,11 @@ const S8 = ({ t, f }: Ctx) => (<>
   <City />
   <StreetLamp p={[-8.6, 0, -3.6]} /><StreetLamp p={[8.6, 0, -3.6]} />
   <Plant p={[-6.8, 0, -2.6]} /><Plant p={[6.8, 0, -2.6]} />
-  <Person p={[-3.3, 0, -1.9]} h={4.4} look={spy} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.95, armR: [0.95, 0.5], lookX: 0.5 }} />
-  <Person p={[3.3, 0, -1.9]} h={4.2} look={researcher} f={f} pose={{ mood: "worry", arms: "chest", nerv: 0.4, lookX: -0.5 }} />
+  <Person p={[-2.7, 0, -1.9]} h={4.4} look={spy} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.95, armR: [0.95, 0.5], lookX: 0.5 }} />
+  <Person p={[2.7, 0, -1.9]} h={4.2} look={researcher} f={f} pose={{ mood: "worry", arms: "chest", nerv: 0.4, lookX: -0.5 }} />
   <Lock p={[0, 0, -3.6]} />
   {t < 46.25 ? <B k={pop(t, 44.3)} frame="#e5233a" lines={[{ t: "THE SPIES TOLD AI", s: 92, c: "#ff9a8a" }, { t: "STOP", s: 140, c: "#f5f7fa" }]} /> : null}
-  {t >= 46.25 ? <group position={[0, 7.7, -5.2]} scale={[pop(t, 46.4), pop(t, 46.4), 1]}><Sign p={[0, 0, 0]} s={[12.6, 2.4]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={170} frame="#7a4a8c" /></group> : null}
+  {t >= 46.25 ? <group position={[0, 7.7, -5.2]} scale={[pop(t, 46.4), pop(t, 46.4), 1]}><Sign p={[0, 0, 0]} s={[10.8, 2.1]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={170} frame="#7a4a8c" /></group> : null}
 </>);
 
 const CUTS = [0, 5.14, 8.89, 17.81, 27.09, 34.96, 38.0, 44.15, 47.65];
