@@ -162,7 +162,7 @@ const S3=({t}:Ctx)=>{const aK=seg(t,24.4,24.95,Easing.out(Easing.back(1.7)));con
 
 /* S4 41.98-53.84 payoff 20x, inventories, gold */
 const K4: Key[] = [{t:41.98,pos:[0,4.4,17.6],look:[0,4.3,-6],fov:60},{t:53.84,pos:[0,4.2,15.8],look:[0,4.3,-6],fov:58}];
-const S4=({t}:Ctx)=>{const aK=seg(t,42.05,42.6,Easing.out(Easing.back(1.7)));const xK=seg(t,43.25,43.8,Easing.out(Easing.back(1.7)));const bK=seg(t,45.8,46.35,Easing.out(Easing.back(1.7)));const gK=seg(t,48.39,48.94,Easing.out(Easing.back(1.7)));return(<>
+const S4=({t}:Ctx)=>{const aK=seg(t,42.05,42.6,Easing.out(Easing.back(1.7)));const xK=seg(t,42.9,43.4,Easing.out(Easing.back(1.7)));const bK=seg(t,45.8,46.35,Easing.out(Easing.back(1.7)));const gK=seg(t,48.39,48.94,Easing.out(Easing.back(1.7)));return(<>
 <Cam t={t} keys={K4} impacts={[[43.4,0.1],[49.2,0.08]]}/><Lights warm="#bcd2ff"/>
 <Floor kind="tile" a="#1d2a44" b="#182338" unit={2.4} w={60} d={52}/>
 <Box p={[0,6.4,-12.5]} s={[30,12.8,0.4]} color="#26334d" line={0}/>
@@ -181,7 +181,7 @@ const S5=({t}:Ctx)=>{const aK=seg(t,53.9,54.45,Easing.out(Easing.back(1.7)));con
 {aK>0.02&&t<57.74?<group position={[0.8,11.6,-10.6]} scale={[aK,aK,1]}><Board p={[0,0,0]} w={14.5} bg="#2a0f14" frame="#e5233a" lines={[{t:"WHO REALLY PAYS",s:84,c:"#ff9a8a"},{t:"FOR THIS WAR?",s:88,c:"#f5f7fa"}]}/></group>:null}
 {gK>0.02&&t<57.74?<group position={[0.8,7.8,-10.4]} scale={[gK,gK,1]}><Sign p={[0,0,0]} s={[14.5,1.25]} text="DRIVERS, OR THE SHIPS?" bg="#101828" fg="#ffd36a" size={105} frame="#c9a227"/></group>:null}
 {t<57.74?<Sign p={[0.8,15.6,-11]} s={[11.0,1.2]} text="THE MARKET WIRE" bg="#12081f" fg="#ffd36a" size={92} frame="#c9a227"/>:null}
-{nK>0.02?<group position={[0.8,8.8,-9.6]} scale={[nK,nK,1]}><Board p={[0,0,0]} w={15.0} bg="#2a0f14" frame="#e5233a" lines={[{t:"NOT FINANCIAL",s:104,c:"#ff9a8a"},{t:"ADVICE",s:104,c:"#ff9a8a"}]}/></group>:null}
+{nK>0.02?<group position={[0,8.8,-9.6]} scale={[nK,nK,1]}><Board p={[0,0,0]} w={15.0} bg="#2a0f14" frame="#e5233a" lines={[{t:"NOT FINANCIAL",s:104,c:"#ff9a8a"},{t:"ADVICE",s:104,c:"#ff9a8a"}]}/></group>:null}
 <Bull p={[-4.55,0,-3.5]} t={t} pose="shrug" s={0.7}/></>);};
 
 const CUTS=[0,7.69,24.27,41.98,53.84,59.07];
