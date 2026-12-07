@@ -106,7 +106,7 @@ const S3 = ({ t, f }: Ctx) => {
     <Court />
     <Person p={[-3.2,0,-3.2]} h={3.8} look={slapper} f={f} pose={{mood:"grin",arms:"point",lookX:0.6}} /><Person p={[2.8,0,-3.4]} h={3.8} look={bollore} f={f} pose={{mood:"shock",arms:"head",sweat:0.8,lookX:-0.4}} />
     {b0K > 0.02 && t < 17.45 ? <group position={[0, 12.8, -10.2]} scale={[b0K, b0K, 1]}><Board p={[0, 0, 0]} w={12.6} bg="#101828" frame="#e5233a" lines={[{ t: "INSTEAD:", s: 80, c: "#f5f7fa" }, { t: "A SLAP", s: 104, c: "#ff9a8a" }]} /></group> : null}
-    {b1K > 0.02 ? <group position={[0, 12.8, -10.2]} scale={[b1K, b1K, 1]}><Board p={[0, 0, 0]} w={12.6} bg="#101828" frame="#e5233a" lines={[{ t: ""YOU ARE", s: 84, c: "#ffd36a" }, { t: "A THIEF"", s: 84, c: "#ffd36a" }]} /></group> : null}
+    {b1K > 0.02 ? <group position={[0, 12.8, -10.2]} scale={[b1K, b1K, 1]}><Board p={[0, 0, 0]} w={12.6} bg="#101828" frame="#e5233a" lines={[{ t: "YOU ARE", s: 84, c: "#ffd36a" }, { t: "A THIEF", s: 84, c: "#ffd36a" }]} /></group> : null}
   </>);
 };
 const K4: Key[] = [{ t: 20.99, pos: [0, 4.4, 18.2], look: [0, 4.6, -6], fov: 60 }, { t: 27.56, pos: [0, 4.2, 16.4], look: [0, 4.6, -6], fov: 58 }];
