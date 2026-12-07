@@ -1,0 +1,652 @@
+[
+ {
+  "word": "Sixty-seven",
+  "start": 0.06,
+  "end": 0.74
+ },
+ {
+  "word": "years",
+  "start": 0.74,
+  "end": 1.04
+ },
+ {
+  "word": "after",
+  "start": 1.04,
+  "end": 1.26
+ },
+ {
+  "word": "her",
+  "start": 1.26,
+  "end": 1.35
+ },
+ {
+  "word": "death",
+  "start": 1.35,
+  "end": 1.77
+ },
+ {
+  "word": "Billie",
+  "start": 1.77,
+  "end": 2.11
+ },
+ {
+  "word": "Holiday",
+  "start": 2.11,
+  "end": 2.46
+ },
+ {
+  "word": "just",
+  "start": 2.46,
+  "end": 2.89
+ },
+ {
+  "word": "received",
+  "start": 2.89,
+  "end": 3.23
+ },
+ {
+  "word": "a",
+  "start": 3.23,
+  "end": 3.28
+ },
+ {
+  "word": "pardon",
+  "start": 3.28,
+  "end": 3.75
+ },
+ {
+  "word": "from",
+  "start": 3.75,
+  "end": 4.02
+ },
+ {
+  "word": "President",
+  "start": 4.02,
+  "end": 4.43
+ },
+ {
+  "word": "Donald",
+  "start": 4.43,
+  "end": 4.75
+ },
+ {
+  "word": "Trump",
+  "start": 4.75,
+  "end": 5.23
+ },
+ {
+  "word": "The",
+  "start": 5.23,
+  "end": 5.3
+ },
+ {
+  "word": "jazz",
+  "start": 5.3,
+  "end": 5.64
+ },
+ {
+  "word": "legend",
+  "start": 5.64,
+  "end": 6.19
+ },
+ {
+  "word": "born",
+  "start": 6.19,
+  "end": 6.7
+ },
+ {
+  "word": "Eleanora",
+  "start": 6.7,
+  "end": 7.16
+ },
+ {
+  "word": "Fagan",
+  "start": 7.16,
+  "end": 7.81
+ },
+ {
+  "word": "died",
+  "start": 7.81,
+  "end": 8.09
+ },
+ {
+  "word": "in",
+  "start": 8.09,
+  "end": 8.21
+ },
+ {
+  "word": "nineteen",
+  "start": 8.21,
+  "end": 8.73
+ },
+ {
+  "word": "fifty-nine",
+  "start": 8.73,
+  "end": 9.41
+ },
+ {
+  "word": "at",
+  "start": 9.41,
+  "end": 9.57
+ },
+ {
+  "word": "only",
+  "start": 9.57,
+  "end": 9.8
+ },
+ {
+  "word": "forty-four",
+  "start": 9.8,
+  "end": 10.64
+ },
+ {
+  "word": "This",
+  "start": 10.82,
+  "end": 10.98
+ },
+ {
+  "word": "week",
+  "start": 10.98,
+  "end": 11.36
+ },
+ {
+  "word": "Trump",
+  "start": 11.36,
+  "end": 11.69
+ },
+ {
+  "word": "wiped",
+  "start": 11.69,
+  "end": 12.08
+ },
+ {
+  "word": "away",
+  "start": 12.08,
+  "end": 12.34
+ },
+ {
+  "word": "her",
+  "start": 12.34,
+  "end": 12.54
+ },
+ {
+  "word": "nineteen",
+  "start": 12.54,
+  "end": 13.09
+ },
+ {
+  "word": "forty-seven",
+  "start": 13.09,
+  "end": 13.73
+ },
+ {
+  "word": "federal",
+  "start": 13.73,
+  "end": 14.18
+ },
+ {
+  "word": "narcotics",
+  "start": 14.18,
+  "end": 14.77
+ },
+ {
+  "word": "conviction",
+  "start": 14.77,
+  "end": 15.3
+ },
+ {
+  "word": "in",
+  "start": 15.3,
+  "end": 15.49
+ },
+ {
+  "word": "Pennsylvania",
+  "start": 15.49,
+  "end": 16.17
+ },
+ {
+  "word": "The",
+  "start": 16.33,
+  "end": 16.4
+ },
+ {
+  "word": "pardon",
+  "start": 16.4,
+  "end": 16.74
+ },
+ {
+  "word": "was",
+  "start": 16.74,
+  "end": 16.99
+ },
+ {
+  "word": "granted",
+  "start": 16.99,
+  "end": 17.32
+ },
+ {
+  "word": "on",
+  "start": 17.32,
+  "end": 17.43
+ },
+ {
+  "word": "Wednesday",
+  "start": 17.43,
+  "end": 18.02
+ },
+ {
+  "word": "and",
+  "start": 18.02,
+  "end": 18.28
+ },
+ {
+  "word": "made",
+  "start": 18.28,
+  "end": 18.49
+ },
+ {
+  "word": "public",
+  "start": 18.49,
+  "end": 18.82
+ },
+ {
+  "word": "on",
+  "start": 18.82,
+  "end": 18.94
+ },
+ {
+  "word": "Friday",
+  "start": 18.94,
+  "end": 19.43
+ },
+ {
+  "word": "She",
+  "start": 19.66,
+  "end": 19.78
+ },
+ {
+  "word": "had",
+  "start": 19.78,
+  "end": 19.87
+ },
+ {
+  "word": "been",
+  "start": 19.87,
+  "end": 19.98
+ },
+ {
+  "word": "sentenced",
+  "start": 19.98,
+  "end": 20.41
+ },
+ {
+  "word": "to",
+  "start": 20.41,
+  "end": 20.55
+ },
+ {
+  "word": "a",
+  "start": 20.55,
+  "end": 20.59
+ },
+ {
+  "word": "year",
+  "start": 20.59,
+  "end": 21.1
+ },
+ {
+  "word": "and",
+  "start": 21.1,
+  "end": 21.21
+ },
+ {
+  "word": "a",
+  "start": 21.21,
+  "end": 21.25
+ },
+ {
+  "word": "day",
+  "start": 21.25,
+  "end": 21.6
+ },
+ {
+  "word": "in",
+  "start": 21.6,
+  "end": 21.74
+ },
+ {
+  "word": "prison",
+  "start": 21.74,
+  "end": 22.3
+ },
+ {
+  "word": "after",
+  "start": 22.3,
+  "end": 22.64
+ },
+ {
+  "word": "a",
+  "start": 22.64,
+  "end": 22.67
+ },
+ {
+  "word": "raid",
+  "start": 22.67,
+  "end": 23.11
+ },
+ {
+  "word": "on",
+  "start": 23.11,
+  "end": 23.23
+ },
+ {
+  "word": "her",
+  "start": 23.23,
+  "end": 23.4
+ },
+ {
+  "word": "hotel",
+  "start": 23.4,
+  "end": 23.78
+ },
+ {
+  "word": "room",
+  "start": 23.78,
+  "end": 24.04
+ },
+ {
+  "word": "That",
+  "start": 24.22,
+  "end": 24.4
+ },
+ {
+  "word": "conviction",
+  "start": 24.4,
+  "end": 24.95
+ },
+ {
+  "word": "cost",
+  "start": 24.95,
+  "end": 25.33
+ },
+ {
+  "word": "her",
+  "start": 25.33,
+  "end": 25.42
+ },
+ {
+  "word": "the",
+  "start": 25.42,
+  "end": 25.49
+ },
+ {
+  "word": "right",
+  "start": 25.49,
+  "end": 25.75
+ },
+ {
+  "word": "to",
+  "start": 25.75,
+  "end": 25.86
+ },
+ {
+  "word": "sing",
+  "start": 25.86,
+  "end": 26.19
+ },
+ {
+  "word": "in",
+  "start": 26.19,
+  "end": 26.28
+ },
+ {
+  "word": "New",
+  "start": 26.28,
+  "end": 26.44
+ },
+ {
+  "word": "York",
+  "start": 26.44,
+  "end": 26.64
+ },
+ {
+  "word": "nightclubs",
+  "start": 26.64,
+  "end": 27.4
+ },
+ {
+  "word": "the",
+  "start": 27.4,
+  "end": 27.6
+ },
+ {
+  "word": "rooms",
+  "start": 27.8,
+  "end": 28.08
+ },
+ {
+  "word": "that",
+  "start": 28.08,
+  "end": 28.2
+ },
+ {
+  "word": "made",
+  "start": 28.2,
+  "end": 28.35
+ },
+ {
+  "word": "her",
+  "start": 28.35,
+  "end": 28.43
+ },
+ {
+  "word": "famous",
+  "start": 28.43,
+  "end": 28.96
+ },
+ {
+  "word": "Holiday's",
+  "start": 29.19,
+  "end": 29.6
+ },
+ {
+  "word": "nineteen",
+  "start": 29.6,
+  "end": 30.09
+ },
+ {
+  "word": "thirty-nine",
+  "start": 30.09,
+  "end": 30.65
+ },
+ {
+  "word": "song",
+  "start": 30.65,
+  "end": 31.01
+ },
+ {
+  "word": "Strange",
+  "start": 31.01,
+  "end": 31.56
+ },
+ {
+  "word": "Fruit",
+  "start": 31.56,
+  "end": 31.9
+ },
+ {
+  "word": "became",
+  "start": 31.9,
+  "end": 32.39
+ },
+ {
+  "word": "a",
+  "start": 32.39,
+  "end": 32.45
+ },
+ {
+  "word": "protest",
+  "start": 32.45,
+  "end": 33.09
+ },
+ {
+  "word": "anthem",
+  "start": 33.09,
+  "end": 33.45
+ },
+ {
+  "word": "and",
+  "start": 33.45,
+  "end": 33.68
+ },
+ {
+  "word": "her",
+  "start": 33.68,
+  "end": 33.78
+ },
+ {
+  "word": "voice",
+  "start": 33.78,
+  "end": 34.11
+ },
+ {
+  "word": "changed",
+  "start": 34.11,
+  "end": 34.7
+ },
+ {
+  "word": "jazz",
+  "start": 34.7,
+  "end": 35.15
+ },
+ {
+  "word": "forever",
+  "start": 35.15,
+  "end": 35.99
+ },
+ {
+  "word": "Her",
+  "start": 35.99,
+  "end": 36.08
+ },
+ {
+  "word": "pardon",
+  "start": 36.08,
+  "end": 36.45
+ },
+ {
+  "word": "was",
+  "start": 36.45,
+  "end": 36.71
+ },
+ {
+  "word": "one",
+  "start": 36.71,
+  "end": 36.9
+ },
+ {
+  "word": "of",
+  "start": 36.9,
+  "end": 36.98
+ },
+ {
+  "word": "more",
+  "start": 36.98,
+  "end": 37.14
+ },
+ {
+  "word": "than",
+  "start": 37.14,
+  "end": 37.27
+ },
+ {
+  "word": "sixty",
+  "start": 37.27,
+  "end": 37.92
+ },
+ {
+  "word": "granted",
+  "start": 37.92,
+  "end": 38.31
+ },
+ {
+  "word": "this",
+  "start": 38.31,
+  "end": 38.48
+ },
+ {
+  "word": "week",
+  "start": 38.48,
+  "end": 38.9
+ },
+ {
+  "word": "alongside",
+  "start": 38.9,
+  "end": 39.42
+ },
+ {
+  "word": "boxer",
+  "start": 39.42,
+  "end": 39.86
+ },
+ {
+  "word": "Joe",
+  "start": 39.86,
+  "end": 40.13
+ },
+ {
+  "word": "Louis",
+  "start": 40.13,
+  "end": 40.6
+ },
+ {
+  "word": "She",
+  "start": 40.82,
+  "end": 40.93
+ },
+ {
+  "word": "never",
+  "start": 40.93,
+  "end": 41.38
+ },
+ {
+  "word": "lived",
+  "start": 41.38,
+  "end": 41.62
+ },
+ {
+  "word": "to",
+  "start": 41.62,
+  "end": 41.7
+ },
+ {
+  "word": "hear",
+  "start": 41.7,
+  "end": 41.96
+ },
+ {
+  "word": "it",
+  "start": 41.96,
+  "end": 42.11
+ },
+ {
+  "word": "The",
+  "start": 42.11,
+  "end": 42.38
+ },
+ {
+  "word": "Daily",
+  "start": 42.38,
+  "end": 42.82
+ },
+ {
+  "word": "Toon",
+  "start": 42.82,
+  "end": 43.17
+ },
+ {
+  "word": "News",
+  "start": 43.17,
+  "end": 43.67
+ }
+]
