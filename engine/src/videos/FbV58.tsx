@@ -113,7 +113,7 @@ const S1 = ({ t, f }: Ctx) => (<>
 </>);
 
 /* S2 5.25-14.7 toll by Dec 6, provinces, up from 770 */
-const K2: Key[] = [{ t: 5.25, pos: [-1.2, 4.4, 11.3], look: [0, 4.4, -6], fov: 60 }, { t: 14.7, pos: [-0.4, 4.2, 9.9], look: [0, 4.4, -6], fov: 58 }];
+const K2: Key[] = [{ t: 5.25, pos: [0, 4.4, 11.3], look: [0, 4.4, -6], fov: 60 }, { t: 14.7, pos: [0, 4.2, 9.9], look: [0, 4.4, -6], fov: 58 }];
 const S2 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K2} impacts={[[5.4, 0.09], [9.4, 0.09], [12.6, 0.1]]} /><Lights warm="#ffe9c4" />
   <Floor kind="tile" a="#3a3428" b="#2c281e" unit={2.6} w={58} d={48} />
