@@ -1,0 +1,957 @@
+[
+ {
+  "word": "More",
+  "start": 0.0,
+  "end": 0.21
+ },
+ {
+  "word": "than",
+  "start": 0.21,
+  "end": 0.35
+ },
+ {
+  "word": "two",
+  "start": 0.35,
+  "end": 0.66
+ },
+ {
+  "word": "hundred",
+  "start": 0.66,
+  "end": 1.02
+ },
+ {
+  "word": "buildings",
+  "start": 1.02,
+  "end": 1.4
+ },
+ {
+  "word": "damaged",
+  "start": 1.4,
+  "end": 1.89
+ },
+ {
+  "word": "or",
+  "start": 1.89,
+  "end": 2.04
+ },
+ {
+  "word": "destroyed",
+  "start": 2.04,
+  "end": 2.65
+ },
+ {
+  "word": "and",
+  "start": 2.65,
+  "end": 2.82
+ },
+ {
+  "word": "not",
+  "start": 2.82,
+  "end": 3.03
+ },
+ {
+  "word": "one",
+  "start": 3.03,
+  "end": 3.49
+ },
+ {
+  "word": "death",
+  "start": 3.49,
+  "end": 3.99
+ },
+ {
+  "word": "That",
+  "start": 3.99,
+  "end": 4.13
+ },
+ {
+  "word": "is",
+  "start": 4.13,
+  "end": 4.24
+ },
+ {
+  "word": "the",
+  "start": 4.24,
+  "end": 4.31
+ },
+ {
+  "word": "miracle",
+  "start": 4.31,
+  "end": 4.95
+ },
+ {
+  "word": "Siloam",
+  "start": 4.95,
+  "end": 5.44
+ },
+ {
+  "word": "Springs",
+  "start": 5.44,
+  "end": 5.82
+ },
+ {
+  "word": "is",
+  "start": 5.82,
+  "end": 5.91
+ },
+ {
+  "word": "counting",
+  "start": 5.91,
+  "end": 6.34
+ },
+ {
+  "word": "after",
+  "start": 6.34,
+  "end": 6.64
+ },
+ {
+  "word": "a",
+  "start": 6.64,
+  "end": 6.73
+ },
+ {
+  "word": "midnight",
+  "start": 6.73,
+  "end": 7.23
+ },
+ {
+  "word": "tornado",
+  "start": 7.23,
+  "end": 7.78
+ },
+ {
+  "word": "Just",
+  "start": 7.97,
+  "end": 8.19
+ },
+ {
+  "word": "after",
+  "start": 8.19,
+  "end": 8.38
+ },
+ {
+  "word": "midnight",
+  "start": 8.38,
+  "end": 8.77
+ },
+ {
+  "word": "on",
+  "start": 8.77,
+  "end": 8.97
+ },
+ {
+  "word": "Sunday",
+  "start": 8.97,
+  "end": 9.32
+ },
+ {
+  "word": "December",
+  "start": 9.32,
+  "end": 9.64
+ },
+ {
+  "word": "sixth",
+  "start": 9.64,
+  "end": 10.1
+ },
+ {
+  "word": "an",
+  "start": 10.1,
+  "end": 10.27
+ },
+ {
+  "word": "EF",
+  "start": 10.37,
+  "end": 10.72
+ },
+ {
+  "word": "three",
+  "start": 10.72,
+  "end": 11.06
+ },
+ {
+  "word": "tornado",
+  "start": 11.06,
+  "end": 11.51
+ },
+ {
+  "word": "tore",
+  "start": 11.51,
+  "end": 11.95
+ },
+ {
+  "word": "through",
+  "start": 11.95,
+  "end": 12.13
+ },
+ {
+  "word": "Siloam",
+  "start": 12.13,
+  "end": 12.54
+ },
+ {
+  "word": "Springs",
+  "start": 12.54,
+  "end": 12.85
+ },
+ {
+  "word": "Arkansas",
+  "start": 12.85,
+  "end": 13.32
+ },
+ {
+  "word": "in",
+  "start": 13.32,
+  "end": 13.67
+ },
+ {
+  "word": "about",
+  "start": 13.67,
+  "end": 13.9
+ },
+ {
+  "word": "seven",
+  "start": 13.9,
+  "end": 14.3
+ },
+ {
+  "word": "minutes",
+  "start": 14.3,
+  "end": 14.69
+ },
+ {
+  "word": "The",
+  "start": 14.85,
+  "end": 14.92
+ },
+ {
+  "word": "National",
+  "start": 14.92,
+  "end": 15.22
+ },
+ {
+  "word": "Weather",
+  "start": 15.22,
+  "end": 15.44
+ },
+ {
+  "word": "Service",
+  "start": 15.44,
+  "end": 15.88
+ },
+ {
+  "word": "estimates",
+  "start": 15.88,
+  "end": 16.33
+ },
+ {
+  "word": "winds",
+  "start": 16.33,
+  "end": 16.68
+ },
+ {
+  "word": "of",
+  "start": 16.68,
+  "end": 16.91
+ },
+ {
+  "word": "one",
+  "start": 16.91,
+  "end": 17.13
+ },
+ {
+  "word": "hundred",
+  "start": 17.13,
+  "end": 17.38
+ },
+ {
+  "word": "thirty-five",
+  "start": 17.38,
+  "end": 18.07
+ },
+ {
+  "word": "to",
+  "start": 18.07,
+  "end": 18.26
+ },
+ {
+  "word": "one",
+  "start": 18.26,
+  "end": 18.44
+ },
+ {
+  "word": "hundred",
+  "start": 18.44,
+  "end": 18.65
+ },
+ {
+  "word": "forty-five",
+  "start": 18.65,
+  "end": 19.33
+ },
+ {
+  "word": "miles",
+  "start": 19.33,
+  "end": 19.61
+ },
+ {
+  "word": "per",
+  "start": 19.61,
+  "end": 19.77
+ },
+ {
+  "word": "hour",
+  "start": 19.77,
+  "end": 20.06
+ },
+ {
+  "word": "along",
+  "start": 20.2,
+  "end": 20.4
+ },
+ {
+  "word": "a",
+  "start": 20.4,
+  "end": 20.44
+ },
+ {
+  "word": "five",
+  "start": 20.44,
+  "end": 20.86
+ },
+ {
+  "word": "point",
+  "start": 20.86,
+  "end": 21.1
+ },
+ {
+  "word": "four",
+  "start": 21.1,
+  "end": 21.34
+ },
+ {
+  "word": "mile",
+  "start": 21.34,
+  "end": 21.59
+ },
+ {
+  "word": "path",
+  "start": 21.59,
+  "end": 22.04
+ },
+ {
+  "word": "up",
+  "start": 22.04,
+  "end": 22.13
+ },
+ {
+  "word": "to",
+  "start": 22.13,
+  "end": 22.22
+ },
+ {
+  "word": "nine",
+  "start": 22.22,
+  "end": 22.65
+ },
+ {
+  "word": "hundred",
+  "start": 22.65,
+  "end": 23.07
+ },
+ {
+  "word": "yards",
+  "start": 23.07,
+  "end": 23.38
+ },
+ {
+  "word": "wide",
+  "start": 23.38,
+  "end": 23.94
+ },
+ {
+  "word": "Officials",
+  "start": 23.94,
+  "end": 24.31
+ },
+ {
+  "word": "say",
+  "start": 24.31,
+  "end": 24.51
+ },
+ {
+  "word": "ten",
+  "start": 24.51,
+  "end": 24.8
+ },
+ {
+  "word": "homes",
+  "start": 24.8,
+  "end": 25.37
+ },
+ {
+  "word": "seven",
+  "start": 25.37,
+  "end": 25.67
+ },
+ {
+  "word": "businesses",
+  "start": 25.67,
+  "end": 26.24
+ },
+ {
+  "word": "and",
+  "start": 26.24,
+  "end": 26.41
+ },
+ {
+  "word": "thirty-five",
+  "start": 26.41,
+  "end": 27.05
+ },
+ {
+  "word": "multifamily",
+  "start": 27.05,
+  "end": 27.68
+ },
+ {
+  "word": "residences",
+  "start": 27.68,
+  "end": 28.22
+ },
+ {
+  "word": "were",
+  "start": 28.22,
+  "end": 28.38
+ },
+ {
+  "word": "destroyed",
+  "start": 28.38,
+  "end": 29.21
+ },
+ {
+  "word": "Around",
+  "start": 29.21,
+  "end": 29.42
+ },
+ {
+  "word": "fifty",
+  "start": 29.42,
+  "end": 29.85
+ },
+ {
+  "word": "mobile",
+  "start": 29.85,
+  "end": 30.16
+ },
+ {
+  "word": "homes",
+  "start": 30.16,
+  "end": 30.42
+ },
+ {
+  "word": "were",
+  "start": 30.42,
+  "end": 30.52
+ },
+ {
+  "word": "hit",
+  "start": 30.52,
+  "end": 30.89
+ },
+ {
+  "word": "a",
+  "start": 30.89,
+  "end": 30.96
+ },
+ {
+  "word": "middle",
+  "start": 30.96,
+  "end": 31.23
+ },
+ {
+  "word": "school",
+  "start": 31.23,
+  "end": 31.48
+ },
+ {
+  "word": "was",
+  "start": 31.48,
+  "end": 31.62
+ },
+ {
+  "word": "heavily",
+  "start": 31.62,
+  "end": 32.11
+ },
+ {
+  "word": "damaged",
+  "start": 32.11,
+  "end": 32.57
+ },
+ {
+  "word": "and",
+  "start": 32.57,
+  "end": 32.83
+ },
+ {
+  "word": "vehicles",
+  "start": 32.83,
+  "end": 33.29
+ },
+ {
+  "word": "were",
+  "start": 33.29,
+  "end": 33.37
+ },
+ {
+  "word": "flipped",
+  "start": 33.37,
+  "end": 34.07
+ },
+ {
+  "word": "At",
+  "start": 34.07,
+  "end": 34.17
+ },
+ {
+  "word": "least",
+  "start": 34.17,
+  "end": 34.36
+ },
+ {
+  "word": "thirty-six",
+  "start": 34.36,
+  "end": 35.02
+ },
+ {
+  "word": "people",
+  "start": 35.02,
+  "end": 35.27
+ },
+ {
+  "word": "were",
+  "start": 35.27,
+  "end": 35.42
+ },
+ {
+  "word": "injured",
+  "start": 35.42,
+  "end": 35.89
+ },
+ {
+  "word": "with",
+  "start": 35.89,
+  "end": 36.17
+ },
+ {
+  "word": "twenty-five",
+  "start": 36.17,
+  "end": 36.77
+ },
+ {
+  "word": "to",
+  "start": 36.77,
+  "end": 36.86
+ },
+ {
+  "word": "thirty",
+  "start": 36.86,
+  "end": 37.26
+ },
+ {
+  "word": "taken",
+  "start": 37.26,
+  "end": 37.5
+ },
+ {
+  "word": "to",
+  "start": 37.5,
+  "end": 37.56
+ },
+ {
+  "word": "hospital",
+  "start": 37.56,
+  "end": 38.06
+ },
+ {
+  "word": "Governor",
+  "start": 38.28,
+  "end": 38.63
+ },
+ {
+  "word": "Sarah",
+  "start": 38.63,
+  "end": 38.94
+ },
+ {
+  "word": "Huckabee",
+  "start": 38.94,
+  "end": 39.26
+ },
+ {
+  "word": "Sanders",
+  "start": 39.26,
+  "end": 39.73
+ },
+ {
+  "word": "declared",
+  "start": 39.73,
+  "end": 40.04
+ },
+ {
+  "word": "a",
+  "start": 40.04,
+  "end": 40.14
+ },
+ {
+  "word": "state",
+  "start": 40.14,
+  "end": 40.41
+ },
+ {
+  "word": "of",
+  "start": 40.41,
+  "end": 40.47
+ },
+ {
+  "word": "emergency",
+  "start": 40.47,
+  "end": 41.1
+ },
+ {
+  "word": "More",
+  "start": 41.25,
+  "end": 41.36
+ },
+ {
+  "word": "than",
+  "start": 41.36,
+  "end": 41.48
+ },
+ {
+  "word": "nine",
+  "start": 41.48,
+  "end": 41.92
+ },
+ {
+  "word": "thousand",
+  "start": 41.92,
+  "end": 42.46
+ },
+ {
+  "word": "customers",
+  "start": 42.46,
+  "end": 42.88
+ },
+ {
+  "word": "lost",
+  "start": 42.88,
+  "end": 43.13
+ },
+ {
+  "word": "power",
+  "start": 43.13,
+  "end": 43.57
+ },
+ {
+  "word": "and",
+  "start": 43.57,
+  "end": 43.9
+ },
+ {
+  "word": "schools",
+  "start": 43.9,
+  "end": 44.26
+ },
+ {
+  "word": "closed",
+  "start": 44.26,
+  "end": 44.63
+ },
+ {
+  "word": "through",
+  "start": 44.63,
+  "end": 44.81
+ },
+ {
+  "word": "December",
+  "start": 44.81,
+  "end": 45.15
+ },
+ {
+  "word": "ninth",
+  "start": 45.15,
+  "end": 45.58
+ },
+ {
+  "word": "The",
+  "start": 45.74,
+  "end": 45.84
+ },
+ {
+  "word": "tornado",
+  "start": 45.84,
+  "end": 46.21
+ },
+ {
+  "word": "was",
+  "start": 46.21,
+  "end": 46.42
+ },
+ {
+  "word": "part",
+  "start": 46.42,
+  "end": 46.59
+ },
+ {
+  "word": "of",
+  "start": 46.59,
+  "end": 46.65
+ },
+ {
+  "word": "an",
+  "start": 46.65,
+  "end": 46.75
+ },
+ {
+  "word": "outbreak",
+  "start": 46.75,
+  "end": 47.27
+ },
+ {
+  "word": "that",
+  "start": 47.27,
+  "end": 47.41
+ },
+ {
+  "word": "prompted",
+  "start": 47.41,
+  "end": 47.77
+ },
+ {
+  "word": "more",
+  "start": 47.77,
+  "end": 47.9
+ },
+ {
+  "word": "than",
+  "start": 47.9,
+  "end": 48.03
+ },
+ {
+  "word": "one",
+  "start": 48.03,
+  "end": 48.4
+ },
+ {
+  "word": "hundred",
+  "start": 48.4,
+  "end": 48.88
+ },
+ {
+  "word": "warnings",
+  "start": 48.88,
+  "end": 49.3
+ },
+ {
+  "word": "across",
+  "start": 49.3,
+  "end": 49.57
+ },
+ {
+  "word": "the",
+  "start": 49.57,
+  "end": 49.65
+ },
+ {
+  "word": "South",
+  "start": 49.65,
+  "end": 50.26
+ },
+ {
+  "word": "So",
+  "start": 50.26,
+  "end": 50.45
+ },
+ {
+  "word": "how",
+  "start": 50.62,
+  "end": 50.77
+ },
+ {
+  "word": "did",
+  "start": 50.77,
+  "end": 50.88
+ },
+ {
+  "word": "a",
+  "start": 50.88,
+  "end": 50.92
+ },
+ {
+  "word": "storm",
+  "start": 50.92,
+  "end": 51.34
+ },
+ {
+  "word": "this",
+  "start": 51.34,
+  "end": 51.63
+ },
+ {
+  "word": "violent",
+  "start": 51.63,
+  "end": 52.09
+ },
+ {
+  "word": "kill",
+  "start": 52.09,
+  "end": 52.38
+ },
+ {
+  "word": "no",
+  "start": 52.38,
+  "end": 52.69
+ },
+ {
+  "word": "one",
+  "start": 52.69,
+  "end": 53.03
+ },
+ {
+  "word": "Officials",
+  "start": 53.27,
+  "end": 53.62
+ },
+ {
+  "word": "call",
+  "start": 53.62,
+  "end": 53.8
+ },
+ {
+  "word": "the",
+  "start": 53.8,
+  "end": 53.86
+ },
+ {
+  "word": "town",
+  "start": 53.86,
+  "end": 54.17
+ },
+ {
+  "word": "fortunate",
+  "start": 54.17,
+  "end": 54.87
+ },
+ {
+  "word": "and",
+  "start": 54.87,
+  "end": 55.22
+ },
+ {
+  "word": "the",
+  "start": 55.22,
+  "end": 55.28
+ },
+ {
+  "word": "mayor",
+  "start": 55.28,
+  "end": 55.57
+ },
+ {
+  "word": "said",
+  "start": 55.57,
+  "end": 55.75
+ },
+ {
+  "word": "it",
+  "start": 55.75,
+  "end": 55.83
+ },
+ {
+  "word": "plainly",
+  "start": 55.83,
+  "end": 56.3
+ },
+ {
+  "word": "devastation",
+  "start": 56.51,
+  "end": 57.16
+ },
+ {
+  "word": "everywhere",
+  "start": 57.16,
+  "end": 57.93
+ },
+ {
+  "word": "but",
+  "start": 57.93,
+  "end": 58.09
+ },
+ {
+  "word": "no",
+  "start": 58.09,
+  "end": 58.41
+ },
+ {
+  "word": "loss",
+  "start": 58.41,
+  "end": 58.7
+ },
+ {
+  "word": "of",
+  "start": 58.7,
+  "end": 58.77
+ },
+ {
+  "word": "life",
+  "start": 58.77,
+  "end": 59.11
+ },
+ {
+  "word": "Two",
+  "start": 59.26,
+  "end": 59.48
+ },
+ {
+  "word": "hundred",
+  "start": 59.48,
+  "end": 59.73
+ },
+ {
+  "word": "buildings",
+  "start": 59.73,
+  "end": 60.19
+ },
+ {
+  "word": "Zero",
+  "start": 60.31,
+  "end": 60.85
+ },
+ {
+  "word": "deaths",
+  "start": 60.85,
+  "end": 61.24
+ },
+ {
+  "word": "The",
+  "start": 61.4,
+  "end": 61.49
+ },
+ {
+  "word": "Daily",
+  "start": 61.49,
+  "end": 61.94
+ },
+ {
+  "word": "Toon",
+  "start": 61.94,
+  "end": 62.33
+ },
+ {
+  "word": "News",
+  "start": 62.33,
+  "end": 62.9
+ }
+]
