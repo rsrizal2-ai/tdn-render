@@ -1,0 +1,637 @@
+[
+ {
+  "word": "Fifteen",
+  "start": 0.0,
+  "end": 0.52
+ },
+ {
+  "word": "thousand",
+  "start": 0.52,
+  "end": 1.02
+ },
+ {
+  "word": "people",
+  "start": 1.02,
+  "end": 1.34
+ },
+ {
+  "word": "came",
+  "start": 1.34,
+  "end": 1.54
+ },
+ {
+  "word": "back",
+  "start": 1.54,
+  "end": 1.74
+ },
+ {
+  "word": "to",
+  "start": 1.74,
+  "end": 1.91
+ },
+ {
+  "word": "Bondi",
+  "start": 1.91,
+  "end": 2.29
+ },
+ {
+  "word": "Beach",
+  "start": 2.29,
+  "end": 2.57
+ },
+ {
+  "word": "on",
+  "start": 2.57,
+  "end": 2.68
+ },
+ {
+  "word": "Sunday",
+  "start": 2.68,
+  "end": 3.07
+ },
+ {
+  "word": "almost",
+  "start": 3.18,
+  "end": 3.41
+ },
+ {
+  "word": "one",
+  "start": 3.41,
+  "end": 3.73
+ },
+ {
+  "word": "year",
+  "start": 3.73,
+  "end": 4.16
+ },
+ {
+  "word": "after",
+  "start": 4.16,
+  "end": 4.51
+ },
+ {
+  "word": "Australia's",
+  "start": 4.51,
+  "end": 4.97
+ },
+ {
+  "word": "worst",
+  "start": 4.97,
+  "end": 5.34
+ },
+ {
+  "word": "mass",
+  "start": 5.34,
+  "end": 5.62
+ },
+ {
+  "word": "shooting",
+  "start": 5.62,
+  "end": 5.98
+ },
+ {
+  "word": "in",
+  "start": 5.98,
+  "end": 6.08
+ },
+ {
+  "word": "three",
+  "start": 6.08,
+  "end": 6.4
+ },
+ {
+  "word": "decades",
+  "start": 6.4,
+  "end": 6.91
+ },
+ {
+  "word": "They",
+  "start": 7.06,
+  "end": 7.16
+ },
+ {
+  "word": "gathered",
+  "start": 7.16,
+  "end": 7.45
+ },
+ {
+  "word": "for",
+  "start": 7.45,
+  "end": 7.79
+ },
+ {
+  "word": "We",
+  "start": 7.79,
+  "end": 8.09
+ },
+ {
+  "word": "Are",
+  "start": 8.09,
+  "end": 8.23
+ },
+ {
+  "word": "One",
+  "start": 8.23,
+  "end": 8.63
+ },
+ {
+  "word": "from",
+  "start": 8.63,
+  "end": 8.88
+ },
+ {
+  "word": "darkness",
+  "start": 8.88,
+  "end": 9.3
+ },
+ {
+  "word": "to",
+  "start": 9.3,
+  "end": 9.4
+ },
+ {
+  "word": "light",
+  "start": 9.4,
+  "end": 9.85
+ },
+ {
+  "word": "organized",
+  "start": 9.85,
+  "end": 10.26
+ },
+ {
+  "word": "by",
+  "start": 10.26,
+  "end": 10.51
+ },
+ {
+  "word": "Chabad",
+  "start": 10.58,
+  "end": 10.9
+ },
+ {
+  "word": "of",
+  "start": 10.9,
+  "end": 11.0
+ },
+ {
+  "word": "Bondi",
+  "start": 11.0,
+  "end": 11.52
+ },
+ {
+  "word": "and",
+  "start": 11.52,
+  "end": 11.75
+ },
+ {
+  "word": "called",
+  "start": 11.75,
+  "end": 11.91
+ },
+ {
+  "word": "the",
+  "start": 11.91,
+  "end": 11.97
+ },
+ {
+  "word": "largest",
+  "start": 11.97,
+  "end": 12.51
+ },
+ {
+  "word": "Jewish",
+  "start": 12.51,
+  "end": 12.85
+ },
+ {
+  "word": "gathering",
+  "start": 12.85,
+  "end": 13.31
+ },
+ {
+  "word": "in",
+  "start": 13.31,
+  "end": 13.4
+ },
+ {
+  "word": "Australian",
+  "start": 13.4,
+  "end": 13.83
+ },
+ {
+  "word": "history",
+  "start": 13.83,
+  "end": 14.25
+ },
+ {
+  "word": "On",
+  "start": 14.39,
+  "end": 14.51
+ },
+ {
+  "word": "December",
+  "start": 14.51,
+  "end": 14.79
+ },
+ {
+  "word": "fourteenth",
+  "start": 14.79,
+  "end": 15.28
+ },
+ {
+  "word": "last",
+  "start": 15.28,
+  "end": 15.58
+ },
+ {
+  "word": "year",
+  "start": 15.58,
+  "end": 15.79
+ },
+ {
+  "word": "two",
+  "start": 15.79,
+  "end": 16.18
+ },
+ {
+  "word": "gunmen",
+  "start": 16.18,
+  "end": 16.63
+ },
+ {
+  "word": "attacked",
+  "start": 16.63,
+  "end": 16.96
+ },
+ {
+  "word": "a",
+  "start": 16.96,
+  "end": 17.07
+ },
+ {
+  "word": "Hanukkah",
+  "start": 17.07,
+  "end": 17.43
+ },
+ {
+  "word": "celebration",
+  "start": 17.43,
+  "end": 17.98
+ },
+ {
+  "word": "here",
+  "start": 17.98,
+  "end": 18.2
+ },
+ {
+  "word": "killing",
+  "start": 18.2,
+  "end": 18.58
+ },
+ {
+  "word": "fifteen",
+  "start": 18.58,
+  "end": 19.15
+ },
+ {
+  "word": "people",
+  "start": 19.15,
+  "end": 19.61
+ },
+ {
+  "word": "aged",
+  "start": 19.61,
+  "end": 19.93
+ },
+ {
+  "word": "ten",
+  "start": 19.93,
+  "end": 20.26
+ },
+ {
+  "word": "to",
+  "start": 20.26,
+  "end": 20.39
+ },
+ {
+  "word": "eighty-seven",
+  "start": 20.39,
+  "end": 21.24
+ },
+ {
+  "word": "and",
+  "start": 21.24,
+  "end": 21.43
+ },
+ {
+  "word": "wounding",
+  "start": 21.43,
+  "end": 21.87
+ },
+ {
+  "word": "forty",
+  "start": 21.87,
+  "end": 22.33
+ },
+ {
+  "word": "Last",
+  "start": 22.49,
+  "end": 22.73
+ },
+ {
+  "word": "month",
+  "start": 22.73,
+  "end": 22.97
+ },
+ {
+  "word": "the",
+  "start": 22.97,
+  "end": 23.17
+ },
+ {
+  "word": "toll",
+  "start": 23.17,
+  "end": 23.4
+ },
+ {
+  "word": "rose",
+  "start": 23.4,
+  "end": 23.62
+ },
+ {
+  "word": "to",
+  "start": 23.62,
+  "end": 23.71
+ },
+ {
+  "word": "sixteen",
+  "start": 23.71,
+  "end": 24.41
+ },
+ {
+  "word": "when",
+  "start": 24.41,
+  "end": 24.75
+ },
+ {
+  "word": "ninety-year-old",
+  "start": 24.75,
+  "end": 25.37
+ },
+ {
+  "word": "Holocaust",
+  "start": 25.37,
+  "end": 25.82
+ },
+ {
+  "word": "survivor",
+  "start": 25.82,
+  "end": 26.2
+ },
+ {
+  "word": "Eva",
+  "start": 26.2,
+  "end": 26.48
+ },
+ {
+  "word": "Geller",
+  "start": 26.48,
+  "end": 26.87
+ },
+ {
+  "word": "died",
+  "start": 26.87,
+  "end": 27.16
+ },
+ {
+  "word": "of",
+  "start": 27.16,
+  "end": 27.24
+ },
+ {
+  "word": "her",
+  "start": 27.24,
+  "end": 27.36
+ },
+ {
+  "word": "injuries",
+  "start": 27.36,
+  "end": 27.8
+ },
+ {
+  "word": "Prime",
+  "start": 27.8,
+  "end": 28.14
+ },
+ {
+  "word": "Minister",
+  "start": 28.14,
+  "end": 28.61
+ },
+ {
+  "word": "Anthony",
+  "start": 28.61,
+  "end": 28.96
+ },
+ {
+  "word": "Albanese",
+  "start": 28.96,
+  "end": 29.48
+ },
+ {
+  "word": "told",
+  "start": 29.48,
+  "end": 29.65
+ },
+ {
+  "word": "the",
+  "start": 29.65,
+  "end": 29.71
+ },
+ {
+  "word": "crowd",
+  "start": 29.71,
+  "end": 30.12
+ },
+ {
+  "word": "an",
+  "start": 30.12,
+  "end": 30.25
+ },
+ {
+  "word": "attack",
+  "start": 30.25,
+  "end": 30.62
+ },
+ {
+  "word": "on",
+  "start": 30.62,
+  "end": 30.79
+ },
+ {
+  "word": "Jewish",
+  "start": 30.79,
+  "end": 31.15
+ },
+ {
+  "word": "Australians",
+  "start": 31.15,
+  "end": 31.78
+ },
+ {
+  "word": "is",
+  "start": 31.78,
+  "end": 32.07
+ },
+ {
+  "word": "an",
+  "start": 32.07,
+  "end": 32.16
+ },
+ {
+  "word": "attack",
+  "start": 32.16,
+  "end": 32.46
+ },
+ {
+  "word": "on",
+  "start": 32.46,
+  "end": 32.59
+ },
+ {
+  "word": "all",
+  "start": 32.75,
+  "end": 33.01
+ },
+ {
+  "word": "Australians",
+  "start": 33.01,
+  "end": 33.66
+ },
+ {
+  "word": "A",
+  "start": 33.86,
+  "end": 33.92
+ },
+ {
+  "word": "minute",
+  "start": 33.92,
+  "end": 34.16
+ },
+ {
+  "word": "of",
+  "start": 34.16,
+  "end": 34.24
+ },
+ {
+  "word": "silence",
+  "start": 34.24,
+  "end": 34.88
+ },
+ {
+  "word": "a",
+  "start": 34.88,
+  "end": 34.94
+ },
+ {
+  "word": "menorah",
+  "start": 34.94,
+  "end": 35.38
+ },
+ {
+  "word": "lighting",
+  "start": 35.38,
+  "end": 35.79
+ },
+ {
+  "word": "and",
+  "start": 35.79,
+  "end": 36.02
+ },
+ {
+  "word": "thousands",
+  "start": 36.02,
+  "end": 36.61
+ },
+ {
+  "word": "of",
+  "start": 36.61,
+  "end": 36.69
+ },
+ {
+  "word": "phone",
+  "start": 36.69,
+  "end": 37.03
+ },
+ {
+  "word": "torches",
+  "start": 37.03,
+  "end": 37.46
+ },
+ {
+  "word": "answered",
+  "start": 37.46,
+  "end": 37.73
+ },
+ {
+  "word": "the",
+  "start": 37.73,
+  "end": 37.79
+ },
+ {
+  "word": "darkness",
+  "start": 37.79,
+  "end": 38.29
+ },
+ {
+  "word": "One",
+  "start": 38.46,
+  "end": 38.77
+ },
+ {
+  "word": "year",
+  "start": 38.77,
+  "end": 39.04
+ },
+ {
+  "word": "on",
+  "start": 39.04,
+  "end": 39.44
+ },
+ {
+  "word": "Bondi",
+  "start": 39.44,
+  "end": 39.81
+ },
+ {
+  "word": "chose",
+  "start": 39.81,
+  "end": 40.1
+ },
+ {
+  "word": "light",
+  "start": 40.1,
+  "end": 40.61
+ },
+ {
+  "word": "The",
+  "start": 40.61,
+  "end": 40.7
+ },
+ {
+  "word": "Daily",
+  "start": 40.7,
+  "end": 41.05
+ },
+ {
+  "word": "Toon",
+  "start": 41.05,
+  "end": 41.37
+ },
+ {
+  "word": "News",
+  "start": 41.37,
+  "end": 41.91
+ }
+]
