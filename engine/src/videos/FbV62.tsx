@@ -59,17 +59,17 @@ const pop = (t: number, a: number) => seg(t, a, a + 0.55, Easing.out(Easing.back
 const Parliament = () => (<>
   <Box p={[0, 6.2, -11.5]} s={[26, 12.4, 0.4]} color="#1c2c50" line={0} />
   {[-9.5, -6.4, -3.2, 3.2, 6.4, 9.5].map((x) => (<group key={x}>
-    <Box p={[x, 4.4, -9.6]} s={[1.15, 8.8, 1.15]} color="#e8ddc2" line={1} />
-    <Box p={[x, 9.05, -9.6]} s={[1.6, 0.5, 1.6]} color="#c9a227" line={1} />
+    <Box p={[x, 3.5, -9.6]} s={[1.15, 7.0, 1.15]} color="#e8ddc2" line={1} />
+    <Box p={[x, 7.25, -9.6]} s={[1.6, 0.5, 1.6]} color="#c9a227" line={1} />
     <Box p={[x, 0.25, -9.6]} s={[1.6, 0.5, 1.6]} color="#c9a227" line={1} />
   </group>))}
-  <Box p={[0, 9.55, -9.6]} s={[22, 0.55, 1.7]} color="#e8ddc2" line={1} />
+  <Box p={[0, 7.75, -9.6]} s={[22, 0.55, 1.7]} color="#e8ddc2" line={1} />
   <Box p={[0, 1.05, -6.4]} s={[13, 0.5, 2.6]} color="#7a5a34" line={1} />
   <Box p={[0, 0.55, -5.2]} s={[15, 0.45, 2.2]} color="#8a683e" line={1} />
 </>);
 const Podium = ({ x = 0, z = -3.4 }: { x?: number; z?: number }) => (<group position={[x, 0, z]}>
   <Box p={[0, 1.55, 0]} s={[2.1, 3.1, 1.3]} color="#5a3d22" line={1} />
-  <Box p={[0, 3.2, 0]} s={[2.5, 0.28, 1.6]} color="#c9a227" line={1} />
+  <Box p={[0, 2.9, 0]} s={[2.5, 0.28, 1.6]} color="#c9a227" line={1} />
   <Box p={[0, 1.9, 0.7]} s={[1.15, 1.15, 0.1]} color="#2a4a8c" line={0} />
 </group>);
 const SeatRows = ({ blue = 0, red = 0, gold = 0 }: { blue?: number; red?: number; gold?: number }) => {
@@ -90,12 +90,12 @@ const City = () => (<>
 /* S1 0-4.36 hook: 19 years, lose it in 7 days */
 const K1: Key[] = [{ t: 0, pos: [0, 4.4, 11.9], look: [0, 4.6, -6], fov: 60 }, { t: 4.36, pos: [0, 4.2, 10.4], look: [0, 4.6, -6], fov: 58 }];
 const S1 = ({ t, f }: Ctx) => (<>
-  <Cam t={t} keys={K1} impacts={[[0.2, 0.12], [3.3, 0.1]]} /><Lights warm="#ffe9c4" />
+  <Cam t={t} keys={K1} impacts={[[0.2, 0.12], [2.9, 0.1]]} /><Lights warm="#ffe9c4" />
   <Floor kind="tile" a="#2c3550" b="#212940" unit={2.6} w={56} d={46} />
   <Parliament /><Podium />
   <Person p={[0, 0, -2.1]} h={4.5} look={netanyahu} f={f} pose={{ mood: "gulp", arms: "chest", nerv: 0.6, sweat: 0.9, lookX: 0 }} />
-  <Person p={[-3.4, 0, -1.7]} h={4.2} look={voter} f={f} pose={{ mood: "shock", arms: "head", nerv: 0.5, lookX: 0.5 }} />
-  <Person p={[3.4, 0, -1.7]} h={4.3} look={eisenkot} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.9, armR: [0.9, 0.5], lookX: -0.5 }} />
+  <Person p={[-2.9, 0, -1.7]} h={4.2} look={voter} f={f} pose={{ mood: "shock", arms: "head", nerv: 0.5, lookX: 0.5 }} />
+  <Person p={[2.9, 0, -1.7]} h={4.3} look={eisenkot} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.9, armR: [0.9, 0.5], lookX: -0.5 }} />
   {t < 3.2 ? <B k={pop(t, 0.1)} frame="#e8b93a" lines={[{ t: "19 YEARS", s: 140, c: "#ffd36a" }, { t: "NETANYAHU", s: 112, c: "#f5f7fa" }]} /> : null}
   {t >= 3.2 ? <B k={pop(t, 3.3)} frame="#d83a3a" lines={[{ t: "LOSE IT ALL", s: 112, c: "#ff9a8a" }, { t: "IN 7 DAYS?", s: 112, c: "#f5f7fa" }]} /> : null}
 </>);
@@ -106,8 +106,8 @@ const S2 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K2} impacts={[[4.6, 0.09], [8.8, 0.1]]} /><Lights warm="#cfe8ff" />
   <Floor kind="tile" a="#243a5e" b="#1a2c48" unit={2.6} w={58} d={48} />
   <Parliament />
-  <Person p={[-3.2, 0, -1.8]} h={4.4} look={eisenkot} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.95, armR: [0.95, 0.5], lookX: 0.5 }} />
-  <Person p={[3.2, 0, -1.8]} h={4.4} look={president} f={f} pose={{ mood: "worry", arms: "chest", lookX: -0.5 }} />
+  <Person p={[-2.9, 0, -1.8]} h={4.4} look={eisenkot} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.95, armR: [0.95, 0.5], lookX: 0.5 }} />
+  <Person p={[2.9, 0, -1.8]} h={4.4} look={president} f={f} pose={{ mood: "worry", arms: "chest", lookX: -0.5 }} />
   <Podium x={0} z={-3.6} />
   {t < 8.6 ? <B k={pop(t, 4.6)} frame="#8ae8ff" lines={[{ t: "EISENKOT", s: 116, c: "#8ae8ff" }, { t: "TOLD THE PRESIDENT", s: 72, c: "#f5f7fa" }, { t: "DECEMBER 6", s: 80, c: "#ffd36a" }]} /> : null}
   {t >= 8.6 ? <B k={pop(t, 8.8)} frame="#2fd46a" lines={[{ t: "I HAVE FORMED", s: 96, c: "#8ae8a8" }, { t: "A GOVERNMENT", s: 104, c: "#f5f7fa" }]} /> : null}
@@ -120,8 +120,8 @@ const S3 = ({ t, f }: Ctx) => (<>
   <Floor kind="tile" a="#4a3a28" b="#382c1e" unit={2.6} w={58} d={48} />
   <Parliament /><Podium />
   <Person p={[0, 0, -2.1]} h={4.5} look={netanyahu} f={f} pose={{ mood: "worry", arms: "down", nerv: 0.55, sweat: 0.8, lookX: 0 }} />
-  <Person p={[-3.4, 0, -1.7]} h={4.2} look={voter} f={f} pose={{ mood: "worry", arms: "chest", nerv: 0.4, lookX: 0.5 }} />
-  <Person p={[3.4, 0, -1.7]} h={4.3} look={eisenkot} f={f} pose={{ mood: "deadpan", arms: "chest", lookX: -0.5 }} />
+  <Person p={[-2.9, 0, -1.7]} h={4.2} look={voter} f={f} pose={{ mood: "worry", arms: "chest", nerv: 0.4, lookX: 0.5 }} />
+  <Person p={[2.9, 0, -1.7]} h={4.3} look={eisenkot} f={f} pose={{ mood: "deadpan", arms: "chest", lookX: -0.5 }} />
   {t < 15.3 ? <B k={pop(t, 10.9)} frame="#ffb84a" lines={[{ t: "CARETAKER PM", s: 108, c: "#ffb84a" }, { t: "STILL IN OFFICE", s: 84, c: "#f5f7fa" }]} /> : null}
   {t >= 15.3 ? <B k={pop(t, 15.5)} frame="#e8b93a" lines={[{ t: "SINCE DEC 2022", s: 104, c: "#ffd36a" }, { t: "THIS TIME", s: 88, c: "#f5f7fa" }]} /> : null}
 </>);
@@ -129,12 +129,12 @@ const S3 = ({ t, f }: Ctx) => (<>
 /* S4 17.19-25.71 PAYOFF: 47 of 120 vs ~53 */
 const K4: Key[] = [{ t: 17.19, pos: [0, 4.5, 11.6], look: [0, 4.5, -6], fov: 60 }, { t: 25.71, pos: [0, 4.3, 10.0], look: [0, 4.5, -6], fov: 58 }];
 const S4 = ({ t, f }: Ctx) => (<>
-  <Cam t={t} keys={K4} impacts={[[17.4, 0.1], [20.1, 0.13], [23.4, 0.1]]} /><Lights warm="#ffe9c4" />
+  <Cam t={t} keys={K4} impacts={[[17.4, 0.1], [20.1, 0.13], [22.9, 0.1]]} /><Lights warm="#ffe9c4" />
   <Floor kind="tile" a="#2a3a6e" b="#202c54" unit={2.6} w={58} d={48} />
   <Box p={[0, 6.2, -11.5]} s={[26, 12.4, 0.4]} color="#16224a" line={0} />
   <SeatRows blue={24} red={26} gold={10} />
-  <Person p={[-3.3, 0, -1.7]} h={4.3} look={eisenkot} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.95, armR: [0.95, 0.6], lookX: 0.5 }} />
-  <Person p={[3.3, 0, -1.7]} h={4.4} look={netanyahu} f={f} pose={{ mood: "gulp", arms: "chest", nerv: 0.6, sweat: 0.9, lookX: -0.5 }} />
+  <Person p={[-2.9, 0, -1.7]} h={4.3} look={eisenkot} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.95, armR: [0.95, 0.6], lookX: 0.5 }} />
+  <Person p={[2.9, 0, -1.7]} h={4.4} look={netanyahu} f={f} pose={{ mood: "gulp", arms: "chest", nerv: 0.6, sweat: 0.9, lookX: -0.5 }} />
   {t < 19.9 ? <B k={pop(t, 17.4)} frame="#ffd36a" lines={[{ t: "HERE IS", s: 104, c: "#ffd36a" }, { t: "THE TWIST", s: 112, c: "#f5f7fa" }]} /> : null}
   {t >= 19.9 && t < 23.2 ? <B k={pop(t, 20.1)} frame="#2a7ad8" lines={[{ t: "47 OF 120", s: 148, c: "#8ac8ff" }, { t: "KNESSET SEATS", s: 84, c: "#f5f7fa" }]} /> : null}
   {t >= 23.2 ? <B k={pop(t, 23.4)} frame="#d83a3a" lines={[{ t: "NETANYAHU BLOC", s: 88, c: "#ff9a8a" }, { t: "ABOUT 53", s: 124, c: "#f5f7fa" }]} /> : null}
@@ -148,8 +148,8 @@ const S5 = ({ t, f }: Ctx) => (<>
   <Box p={[0, 6.2, -11.5]} s={[26, 12.4, 0.4]} color="#241636" line={0} />
   <SeatRows blue={14} red={16} gold={19} />
   <Person p={[0, 0, -2.2]} h={4.4} look={rep} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.9, armR: [0.9, 0.5], lookX: 0 }} />
-  <Person p={[-3.4, 0, -1.7]} h={4.3} look={eisenkot} f={f} pose={{ mood: "worry", arms: "chest", nerv: 0.4, lookX: 0.5 }} />
-  <Person p={[3.4, 0, -1.7]} h={4.4} look={netanyahu} f={f} pose={{ mood: "gulp", arms: "head", nerv: 0.6, sweat: 0.9, lookX: -0.5 }} />
+  <Person p={[-2.9, 0, -1.7]} h={4.3} look={eisenkot} f={f} pose={{ mood: "worry", arms: "chest", nerv: 0.4, lookX: 0.5 }} />
+  <Person p={[2.9, 0, -1.7]} h={4.4} look={netanyahu} f={f} pose={{ mood: "gulp", arms: "head", nerv: 0.6, sweat: 0.9, lookX: -0.5 }} />
   {t < 28.4 ? <B k={pop(t, 26.0)} frame="#e8b93a" lines={[{ t: "ARAB PARTIES", s: 96, c: "#ffd36a" }, { t: "19 SEATS", s: 128, c: "#f5f7fa" }]} /> : null}
   {t >= 28.4 ? <B k={pop(t, 28.6)} frame="#ff5a9a" lines={[{ t: "SUPPORT OR ABSTAIN", s: 80, c: "#ff9ac4" }, { t: "COULD TIP IT", s: 104, c: "#f5f7fa" }]} /> : null}
 </>);
@@ -160,11 +160,11 @@ const S6 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K6} impacts={[[32.0, 0.1], [34.4, 0.11]]} /><Lights warm="#cfe8ff" />
   <Floor kind="tile" a="#1e3a4a" b="#162c38" unit={2.6} w={58} d={48} />
   <Parliament />
-  <Box p={[0, 2.7, -4.6]} s={[2.2, 3.2, 0.35]} color="#f5f7fa" line={1} />
+  <Box p={[0, 2.7, -4.6]} s={[2.2, 2.9, 0.35]} color="#f5f7fa" line={1} />
   <Box p={[0, 3.9, -4.4]} s={[2.2, 0.8, 0.12]} color="#d83a3a" line={0} />
   <Glow p={[0, 2.7, -4.1]} r={1.6} color="#ffb84a" o={0.4} />
-  <Person p={[-3.3, 0, -1.7]} h={4.3} look={eisenkot} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.9, armR: [0.9, 0.5], lookX: 0.5 }} />
-  <Person p={[3.3, 0, -1.7]} h={4.4} look={netanyahu} f={f} pose={{ mood: "gulp", arms: "chest", nerv: 0.6, sweat: 0.9, lookX: -0.5 }} />
+  <Person p={[-2.9, 0, -1.7]} h={4.3} look={eisenkot} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.9, armR: [0.9, 0.5], lookX: 0.5 }} />
+  <Person p={[2.9, 0, -1.7]} h={4.4} look={netanyahu} f={f} pose={{ mood: "gulp", arms: "chest", nerv: 0.6, sweat: 0.9, lookX: -0.5 }} />
   {t < 34.2 ? <B k={pop(t, 32.0)} frame="#8ae8ff" lines={[{ t: "CONFIDENCE VOTE", s: 88, c: "#8ae8ff" }, { t: "WITHIN 7 DAYS", s: 104, c: "#f5f7fa" }]} /> : null}
   {t >= 34.2 ? <B k={pop(t, 34.4)} frame="#d83a3a" lines={[{ t: "BY ABOUT", s: 88, c: "#ff9a8a" }, { t: "DECEMBER 14", s: 112, c: "#f5f7fa" }]} /> : null}
 </>);
@@ -179,12 +179,12 @@ const S7 = ({ t, f }: Ctx) => (<>
   <StreetLamp p={[-8.6, 0, -3.6]} /><StreetLamp p={[8.6, 0, -3.6]} />
   <Plant p={[-6.8, 0, -2.6]} /><Plant p={[6.8, 0, -2.6]} />
   <Person p={[0, 0, -2.1]} h={4.5} look={netanyahu} f={f} pose={{ mood: "worry", arms: "chest", nerv: 0.5, sweat: 0.8, lookX: 0 }} />
-  <Person p={[-3.4, 0, -1.8]} h={4.3} look={eisenkot} f={f} pose={{ mood: "deadpan", arms: "chest", lookX: 0.5 }} />
-  <Person p={[3.4, 0, -1.8]} h={4.2} look={voter} f={f} pose={{ mood: "shock", arms: "head", nerv: 0.5, lookX: -0.5 }} />
+  <Person p={[-2.9, 0, -1.8]} h={4.3} look={eisenkot} f={f} pose={{ mood: "deadpan", arms: "chest", lookX: 0.5 }} />
+  <Person p={[2.9, 0, -1.8]} h={4.2} look={voter} f={f} pose={{ mood: "shock", arms: "head", nerv: 0.5, lookX: -0.5 }} />
   {t < 39.4 ? <B k={pop(t, 36.1)} frame="#e8b93a" lines={[{ t: "19 YEARS AT THE TOP", s: 76, c: "#ffd36a" }, { t: "SINCE 1996", s: 112, c: "#f5f7fa" }]} /> : null}
   {t >= 39.4 && t < 41.2 ? <B k={pop(t, 39.6)} frame="#d83a3a" lines={[{ t: "ONE SINGLE", s: 104, c: "#ff9a8a" }, { t: "VOTE DECIDES", s: 104, c: "#f5f7fa" }]} /> : null}
   {t >= 41.2 && t < 42.75 ? <B k={pop(t, 41.4)} frame="#ffb84a" lines={[{ t: "HE IS NOT", s: 104, c: "#ffb84a" }, { t: "OUT YET", s: 128, c: "#f5f7fa" }]} /> : null}
-  {t >= 42.75 ? <group position={[0, 7.7, -5.2]} scale={[pop(t, 42.9), pop(t, 42.9), 1]}><Sign p={[0, 0, 0]} s={[12.6, 2.4]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={170} frame="#7a4a8c" /></group> : null}
+  {t >= 42.75 ? <group position={[0, 8.3, -5.2]} scale={[pop(t, 42.9), pop(t, 42.9), 1]}><Sign p={[0, 0, 0]} s={[11.2, 2.3]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={170} frame="#7a4a8c" /></group> : null}
 </>);
 
 const CUTS = [0, 4.36, 10.61, 17.19, 25.71, 31.69, 35.87, 44.23];
