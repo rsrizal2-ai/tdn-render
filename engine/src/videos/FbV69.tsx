@@ -9,6 +9,9 @@
 // graphic detail, no depiction of victims. Hook-first, payoff middle.
 // 9:16 720x1280 30fps, 1310 frames (43.59 s). Production only.
 // CUTS=[0,4.24,10.13,17.22,23.72,30.06,33.17,40.08,43.59]
+import React from "react";
+import { AbsoluteFill, Sequence, useCurrentFrame, Easing, Audio, staticFile } from "remotion";
+import { ThreeCanvas } from "@remotion/three";
 import { Box, CanvasPlane } from "../style/toon";
 import { Look } from "../style/puppet";
 import { Person, Lights, Grade, Sign, seg, lerp, clamp, V3 } from "../style/kit";
