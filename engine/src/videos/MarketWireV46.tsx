@@ -133,14 +133,14 @@ const S1=({t}:Ctx)=>{const hK=seg(t,1.82,2.37,Easing.out(Easing.back(1.7)));cons
 <Cam t={t} keys={K1} impacts={[[0.15,0.08],[1.9,0.08],[9.4,0.08],[15.7,0.08]]}/><Lights warm="#ffe9c4"/>
 <Floor kind="tile" a="#241114" b="#1b0d0f" unit={2.4} w={60} d={56}/>
 <Box p={[0,6.2,-12.5]} s={[30,12.4,0.4]} color="#2c1218" line={0}/>
-<Sign p={[0,17.2,-12]} s={[11.8,0.95]} text="THE MARKET WIRE — DECEMBER" bg="#101828" fg="#ffd36a" size={88} frame="#c9a227"/>
+<Sign p={[0,17.2,-12]} s={[11.8,0.95]} text="THE MARKET WIRE — DECEMBER" bg="#101828" fg="#ffd36a" size={145} frame="#c9a227"/>
 {t<9.29?<Board p={[0,11.2,-10.6]} w={16.0} bg="#2a0f14" frame="#e5233a" lines={[{t:"3,000",s:150,c:"#ff9a8a"},{t:"JOBS CUT",s:128,c:"#f5f7fa"}]}/>:null}
-{hK>0.02&&t<3.53?<group position={[0,7.4,-10.5]} scale={[hK,hK,1]}><Sign p={[0,0,0]} s={[15.5,1.25]} text="HIRED IN BANGALORE" bg="#101828" fg="#8ae8ff" size={125} frame="#38b6d9"/></group>:null}
-{kK>0.02&&t<8.25?<group position={[0,7.4,-10.5]} scale={[kK,kK,1]}><Sign p={[0,0,0]} s={[15.5,1.25]} text="KROGER: LARGEST GROCERY CHAIN" bg="#101828" fg="#ffd36a" size={82} frame="#c9a227"/></group>:null}
-{yK>0.02&&t<9.29?<group position={[0,7.4,-10.5]} scale={[yK,yK,1]}><Sign p={[0,0,0]} s={[14.0,1.25]} text="OVER THREE YEARS" bg="#101828" fg="#ffd36a" size={120} frame="#c9a227"/></group>:null}
+{hK>0.02&&t<3.53?<group position={[0,7.4,-10.5]} scale={[hK,hK,1]}><Sign p={[0,0,0]} s={[15.5,1.25]} text="HIRED IN BANGALORE" bg="#101828" fg="#8ae8ff" size={250} frame="#38b6d9"/></group>:null}
+{kK>0.02&&t<8.25?<group position={[0,7.4,-10.5]} scale={[kK,kK,1]}><Sign p={[0,0,0]} s={[15.5,1.25]} text="KROGER: LARGEST GROCERY CHAIN" bg="#101828" fg="#ffd36a" size={175} frame="#c9a227"/></group>:null}
+{yK>0.02&&t<9.29?<group position={[0,7.4,-10.5]} scale={[yK,yK,1]}><Sign p={[0,0,0]} s={[14.0,1.25]} text="OVER THREE YEARS" bg="#101828" fg="#ffd36a" size={250} frame="#c9a227"/></group>:null}
 {pK>0.02&&t<12.18?<group position={[0,11.2,-10.6]} scale={[pK,pK,1]}><Board p={[0,0,0]} w={16.0} bg="#2a0f14" frame="#e5233a" lines={[{t:"37%",s:150,c:"#ff9a8a"},{t:"OF HQ WORKFORCE",s:96,c:"#f5f7fa"}]}/></group>:null}
 {fK>0.02?<group position={[0,11.2,-10.6]} scale={[fK,fK,1]}><Board p={[0,0,0]} w={16.0} bg="#101828" frame="#38b6d9" lines={[{t:"FINANCE + SUPPLY CHAIN",s:72,c:"#8ae8ff"},{t:"DATA ANALYTICS",s:96,c:"#f5f7fa"}]}/></group>:null}
-{bK>0.02?<group position={[0,7.4,-10.5]} scale={[bK,bK,1]}><Sign p={[0,0,0]} s={[15.5,1.25]} text="BANGALORE CAPABILITY CENTER" bg="#0d2f1a" fg="#8affc1" size={88} frame="#2fd46a"/></group>:null}
+{bK>0.02?<group position={[0,7.4,-10.5]} scale={[bK,bK,1]}><Sign p={[0,0,0]} s={[15.5,1.25]} text="BANGALORE CAPABILITY CENTER" bg="#0d2f1a" fg="#8affc1" size={185} frame="#2fd46a"/></group>:null}
 <Glow p={[0,11,-11]} r={7} color="#e5233a" o={0.12}/>
 <Bull p={[-4.55,0,-3.6]} t={t} pose="point"/><Plant p={[6.6,0,-4.5]}/></>);};
 
@@ -150,11 +150,11 @@ const S2=({t}:Ctx)=>{const sK=seg(t,17.23,17.78,Easing.out(Easing.back(1.7)));co
 <Cam t={t} keys={K2} impacts={[[18.6,0.09],[22.9,0.08]]}/><Lights warm="#cfd8ff"/>
 <Floor kind="tile" a="#131c2e" b="#0f1624" unit={2.4} w={60} d={52}/>
 <Box p={[0,6.4,-12.5]} s={[30,12.8,0.4]} color="#16233a" line={0}/>
-<Sign p={[0,15.8,-11]} s={[13.5,1.2]} text="THE CRITICS" bg="#2a0f14" fg="#ff9a8a" size={120} frame="#e5233a"/>
+<Sign p={[0,15.8,-11]} s={[13.5,1.2]} text="THE CRITICS" bg="#2a0f14" fg="#ff9a8a" size={240} frame="#e5233a"/>
 {sK>0.02&&t<21.26?<group position={[0,11.2,-10.6]} scale={[sK,sK,1]}><Board p={[0,0,0]} w={16.0} bg="#2a0f14" frame="#e5233a" lines={[{t:"SEN. SCHMITT:",s:72,c:"#ffd36a"},{t:"BETRAYING AMERICAN",s:84,c:"#f5f7fa"},{t:"WORKERS",s:84,c:"#f5f7fa"}]}/></group>:null}
-{cK>0.02&&t<21.26?<group position={[0,7.4,-10.5]} scale={[cK,cK,1]}><Sign p={[0,0,0]} s={[15.5,1.25]} text="CHEAP FOREIGN LABOR" bg="#101828" fg="#ff9a8a" size={115} frame="#e5233a"/></group>:null}
+{cK>0.02&&t<21.26?<group position={[0,7.4,-10.5]} scale={[cK,cK,1]}><Sign p={[0,0,0]} s={[15.5,1.25]} text="CHEAP FOREIGN LABOR" bg="#101828" fg="#ff9a8a" size={250} frame="#e5233a"/></group>:null}
 {kK>0.02?<group position={[0,11.2,-10.6]} scale={[kK,kK,1]}><Board p={[0,0,0]} w={16.0} bg="#101828" frame="#c9a227" lines={[{t:"REP. KHANNA WANTS",s:72,c:"#ffd36a"},{t:"TAX PENALTIES",s:110,c:"#f5f7fa"}]}/></group>:null}
-{oK>0.02?<group position={[0,7.4,-10.5]} scale={[oK,oK,1]}><Sign p={[0,0,0]} s={[14.0,1.25]} text="FOR OFFSHORING" bg="#2a0f14" fg="#ff9a8a" size={120} frame="#e5233a"/></group>:null}
+{oK>0.02?<group position={[0,7.4,-10.5]} scale={[oK,oK,1]}><Sign p={[0,0,0]} s={[14.0,1.25]} text="FOR OFFSHORING" bg="#2a0f14" fg="#ff9a8a" size={250} frame="#e5233a"/></group>:null}
 <Bull p={[4.5,0,-3.4]} t={t} pose="down" s={0.8}/><Plant p={[-6.6,0,-4.5]}/></>);};
 
 /* S3 24.16-36.62 the twist: $662M profit, 2-3% margins */
@@ -163,10 +163,10 @@ const S3=({t}:Ctx)=>{const wK=seg(t,24.16,24.71,Easing.out(Easing.back(1.7)));co
 <Cam t={t} keys={K3} impacts={[[24.6,0.09],[26.3,0.1],[30.0,0.09]]}/><Lights warm="#ffe9c4"/>
 <Floor kind="tile" a="#241a12" b="#1b140c" unit={2.4} w={60} d={52}/>
 <Box p={[0,6.4,-12.5]} s={[30,12.8,0.4]} color="#2e2114" line={0}/>
-{wK>0.02&&t<26.17?<group position={[0,11.6,-10.6]} scale={[wK,wK,1]}><Sign p={[0,0,0]} s={[14.0,1.4]} text="HERE IS THE TWIST" bg="#101828" fg="#ffd36a" size={125} frame="#c9a227"/></group>:null}
+{wK>0.02&&t<26.17?<group position={[0,11.6,-10.6]} scale={[wK,wK,1]}><Sign p={[0,0,0]} s={[14.0,1.4]} text="HERE IS THE TWIST" bg="#101828" fg="#ffd36a" size={265} frame="#c9a227"/></group>:null}
 {pK>0.02&&t<29.81?<group position={[0,11.2,-10.6]} scale={[pK,pK,1]}><Board p={[0,0,0]} w={16.0} bg="#0d2f1a" frame="#2fd46a" lines={[{t:"QUARTERLY PROFIT",s:68,c:"#8affc1"},{t:"$662 MILLION",s:118,c:"#f5f7fa"}]}/></group>:null}
 {mK>0.02?<group position={[0,11.2,-10.6]} scale={[mK,mK,1]}><Board p={[0,0,0]} w={16.0} bg="#101828" frame="#c9a227" lines={[{t:"$662M PROFIT",s:112,c:"#8affc1"},{t:"2–3% MARGIN",s:112,c:"#ffd36a"}]}/></group>:null}
-{dK>0.02?<group position={[0,7.4,-10.5]} scale={[dK,dK,1]}><Sign p={[0,0,0]} s={[15.5,1.25]} text="$35–$50 OF FOOD = $1" bg="#2a0f14" fg="#ff9a8a" size={118} frame="#e5233a"/></group>:null}
+{dK>0.02?<group position={[0,7.4,-10.5]} scale={[dK,dK,1]}><Sign p={[0,0,0]} s={[15.5,1.25]} text="$35–$50 OF FOOD = $1" bg="#2a0f14" fg="#ff9a8a" size={250} frame="#e5233a"/></group>:null}
 <Glow p={[0,11,-11]} r={7} color="#c9a227" o={0.1}/>
 <Bull p={[-4.5,0,-3.4]} t={t} pose="shrug" s={0.8}/><Plant p={[6.6,0,-4.5]}/></>);};
 
@@ -176,13 +176,13 @@ const S4=({t}:Ctx)=>{const lK=seg(t,36.62,37.17,Easing.out(Easing.back(1.7)));co
 <Cam t={t} keys={K4} impacts={[[40.6,0.1],[44.6,0.08],[48.8,0.08]]}/><Lights warm="#bcd2ff"/>
 <Floor kind="tile" a="#1d2a44" b="#182338" unit={2.4} w={60} d={52}/>
 <Box p={[0,6.4,-12.5]} s={[30,12.8,0.4]} color="#26334d" line={0}/>
-<Sign p={[0,15.8,-11]} s={[13.5,1.2]} text="KROGER'S DEFENSE" bg="#101828" fg="#8ae8ff" size={110} frame="#38b6d9"/>
+<Sign p={[0,15.8,-11]} s={[13.5,1.2]} text="KROGER'S DEFENSE" bg="#101828" fg="#8ae8ff" size={240} frame="#38b6d9"/>
 {lK>0.02&&t<40.51?<group position={[0,11.2,-10.6]} scale={[lK,lK,1]}><Board p={[0,0,0]} w={16.0} bg="#101828" frame="#38b6d9" lines={[{t:"CUTS FUND",s:80,c:"#8ae8ff"},{t:"LOWER PRICES",s:110,c:"#f5f7fa"}]}/></group>:null}
-{fK>0.02&&t<40.51?<group position={[0,7.4,-10.5]} scale={[fK,fK,1]}><Sign p={[0,0,0]} s={[15.5,1.25]} text="+ FRONTLINE STORES" bg="#0d2f1a" fg="#8affc1" size={118} frame="#2fd46a"/></group>:null}
+{fK>0.02&&t<40.51?<group position={[0,7.4,-10.5]} scale={[fK,fK,1]}><Sign p={[0,0,0]} s={[15.5,1.25]} text="+ FRONTLINE STORES" bg="#0d2f1a" fg="#8affc1" size={250} frame="#2fd46a"/></group>:null}
 {bK>0.02&&t<43.58?<group position={[0,11.2,-10.6]} scale={[bK,bK,1]}><Board p={[0,0,0]} w={16.0} bg="#0d2f1a" frame="#2fd46a" lines={[{t:"$4 BILLION",s:130,c:"#8affc1"},{t:"BY 2029",s:110,c:"#f5f7fa"}]}/></group>:null}
-{aK>0.02&&t<43.58?<group position={[0,7.4,-10.5]} scale={[aK,aK,1]}><Sign p={[0,0,0]} s={[15.5,1.25]} text="ANNUAL SAVINGS TARGET" bg="#101828" fg="#ffd36a" size={105} frame="#c9a227"/></group>:null}
+{aK>0.02&&t<43.58?<group position={[0,7.4,-10.5]} scale={[aK,aK,1]}><Sign p={[0,0,0]} s={[15.5,1.25]} text="ANNUAL SAVINGS TARGET" bg="#101828" fg="#ffd36a" size={240} frame="#c9a227"/></group>:null}
 {wK>0.02&&t<48.65?<group position={[0,11.2,-10.6]} scale={[wK,wK,1]}><Board p={[0,0,0]} w={16.0} bg="#2a0f14" frame="#e5233a" lines={[{t:"WASHINGTON COSTS",s:88,c:"#ff9a8a"},{t:"PUSH WORK ABROAD",s:88,c:"#f5f7fa"}]}/></group>:null}
-{cK>0.02&&t<48.65?<group position={[0,7.4,-10.5]} scale={[cK,cK,1]}><Sign p={[0,0,0]} s={[15.5,1.25]} text="PAYROLL • HEALTHCARE • RULES" bg="#101828" fg="#ffd36a" size={82} frame="#c9a227"/></group>:null}
+{cK>0.02&&t<48.65?<group position={[0,7.4,-10.5]} scale={[cK,cK,1]}><Sign p={[0,0,0]} s={[15.5,1.25]} text="PAYROLL • HEALTHCARE • RULES" bg="#101828" fg="#ffd36a" size={180} frame="#c9a227"/></group>:null}
 {rK>0.02?<group position={[0,11.2,-10.6]} scale={[rK,rK,1]}><Board p={[0,0,0]} w={16.0} bg="#2a0f14" frame="#e5233a" lines={[{t:"RESTRICTIONS COULD",s:80,c:"#ff9a8a"},{t:"RAISE PRICES",s:110,c:"#f5f7fa"}]}/></group>:null}
 <Bull p={[4.5,0,-3.4]} t={t} pose="thumb" s={0.8}/><Plant p={[-6.6,0,-4.5]}/></>);};
 
@@ -193,10 +193,10 @@ const S5=({t}:Ctx)=>{const qK=seg(t,50.14,50.69,Easing.out(Easing.back(1.7)));co
 <Floor kind="tile" a="#131c2e" b="#0f1624" unit={2.4} w={60} d={52}/>
 <Box p={[0,6.4,-12.5]} s={[30,12.8,0.4]} color="#16233a" line={0}/>
 {qK>0.02&&t<53.44?<group position={[0.8,11.2,-10.6]} scale={[qK,qK,1]}><Board p={[0,0,0]} w={14.5} bg="#101828" frame="#38b6d9" lines={[{t:"HOW MANY JOBS",s:96,c:"#8ae8ff"},{t:"ACTUALLY MOVE?",s:96,c:"#f5f7fa"}]}/></group>:null}
-{wK>0.02&&t<53.44?<group position={[0.8,7.6,-10.4]} scale={[wK,wK,1]}><Sign p={[0,0,0]} s={[14.5,1.25]} text="KROGER WON'T SAY" bg="#2a0f14" fg="#ff9a8a" size={118} frame="#e5233a"/></group>:null}
+{wK>0.02&&t<53.44?<group position={[0.8,7.6,-10.4]} scale={[wK,wK,1]}><Sign p={[0,0,0]} s={[14.5,1.25]} text="KROGER WON'T SAY" bg="#2a0f14" fg="#ff9a8a" size={250} frame="#e5233a"/></group>:null}
 {gK>0.02&&t<55.26?<group position={[0.8,11.2,-10.6]} scale={[gK,gK,1]}><Board p={[0,0,0]} w={14.5} bg="#2a0f14" frame="#e5233a" lines={[{t:"GREED, OR",s:104,c:"#ff9a8a"},{t:"WASHINGTON MATH?",s:88,c:"#ffd36a"}]}/></group>:null}
-{t<55.26?<Sign p={[0.8,15.6,-11]} s={[11.0,1.2]} text="THE MARKET WIRE" bg="#12081f" fg="#ffd36a" size={92} frame="#c9a227"/>:null}
-{nK>0.02?<group position={[0.8,8.8,-9.6]} scale={[nK,nK,1]}><Board p={[0,0,0]} w={15.0} bg="#2a0f14" frame="#e5233a" lines={[{t:"NOT FINANCIAL",s:104,c:"#ff9a8a"},{t:"ADVICE",s:104,c:"#ff9a8a"}]}/></group>:null}
+{t<55.26?<Sign p={[0.8,15.6,-11]} s={[11.0,1.2]} text="THE MARKET WIRE" bg="#12081f" fg="#ffd36a" size={235} frame="#c9a227"/>:null}
+{nK>0.02?<group position={[0.4,8.8,-9.6]} scale={[nK,nK,1]}><Board p={[0,0,0]} w={15.0} bg="#2a0f14" frame="#e5233a" lines={[{t:"NOT FINANCIAL",s:104,c:"#ff9a8a"},{t:"ADVICE",s:104,c:"#ff9a8a"}]}/></group>:null}
 <Bull p={[-4.55,0,-3.5]} t={t} pose="shrug" s={0.7}/></>);};
 
 const CUTS=[0,17.23,24.16,36.62,50.14,56.46];
