@@ -57,10 +57,9 @@ const Board: React.FC<{ p: V3; w: number; lines: { t: string; s?: number; c?: st
 
 const Court = () => (<>
   <Box p={[0, 6.4, -11.5]} s={[24, 12.8, 0.6]} color="#8a7a5e" line={1} />
-  {[-8,-4,0,4,8].map((x,i)=>(<Cyl key={i} p={[x,5.2,-10.6]} rt={0.55} rb={0.65} h={10.4} color="#e8dcc2" line={1} />))}
+  {[-8,-4,0,4,8].map((x,i)=>(<Box key={i} p={[x,5.2,-10.6]} s={[1.1,10.4,1.1]} color="#e8dcc2" line={1} />))}
   <Box p={[0, 10.9, -10.6]} s={[21, 1.1, 1.2]} color="#c9b48a" line={1} />
   <Box p={[0, 0.35, -8.6]} s={[18, 0.7, 3.2]} color="#b8a27a" line={1} />
-  <Glow p={[0, 9.4, -10]} r={3.4} color="#ffd98a" o={0.22} />
 </>);
 const Bench = () => (<>
   <Box p={[0, 1.5, -7.6]} s={[13, 3.0, 1.4]} color="#5a3a22" line={1} />
