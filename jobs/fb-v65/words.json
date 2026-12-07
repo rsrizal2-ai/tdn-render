@@ -1,0 +1,632 @@
+[
+ {
+  "word": "The",
+  "start": 0.0,
+  "end": 0.25
+ },
+ {
+  "word": "NSA",
+  "start": 0.25,
+  "end": 0.61
+ },
+ {
+  "word": "told",
+  "start": 0.61,
+  "end": 0.93
+ },
+ {
+  "word": "Google",
+  "start": 0.93,
+  "end": 1.5
+ },
+ {
+  "word": "OpenAI",
+  "start": 1.5,
+  "end": 2.16
+ },
+ {
+  "word": "and",
+  "start": 2.16,
+  "end": 2.44
+ },
+ {
+  "word": "Anthropic",
+  "start": 2.44,
+  "end": 3.14
+ },
+ {
+  "word": "stop",
+  "start": 3.14,
+  "end": 3.52
+ },
+ {
+  "word": "hunting",
+  "start": 3.52,
+  "end": 3.9
+ },
+ {
+  "word": "encryption",
+  "start": 3.9,
+  "end": 4.33
+ },
+ {
+  "word": "flaws",
+  "start": 4.33,
+  "end": 4.62
+ },
+ {
+  "word": "with",
+  "start": 4.62,
+  "end": 4.74
+ },
+ {
+  "word": "AI",
+  "start": 4.74,
+  "end": 5.14
+ },
+ {
+  "word": "And",
+  "start": 5.14,
+  "end": 5.56
+ },
+ {
+  "word": "all",
+  "start": 5.56,
+  "end": 5.8
+ },
+ {
+  "word": "three",
+  "start": 5.8,
+  "end": 6.06
+ },
+ {
+  "word": "obeyed",
+  "start": 6.06,
+  "end": 6.54
+ },
+ {
+  "word": "Anthropic",
+  "start": 6.54,
+  "end": 7.01
+ },
+ {
+  "word": "alone",
+  "start": 7.01,
+  "end": 7.32
+ },
+ {
+  "word": "has",
+  "start": 7.32,
+  "end": 7.45
+ },
+ {
+  "word": "lost",
+  "start": 7.45,
+  "end": 7.72
+ },
+ {
+  "word": "nearly",
+  "start": 7.72,
+  "end": 8.0
+ },
+ {
+  "word": "two",
+  "start": 8.0,
+  "end": 8.34
+ },
+ {
+  "word": "months",
+  "start": 8.34,
+  "end": 8.71
+ },
+ {
+  "word": "Reuters",
+  "start": 8.89,
+  "end": 9.22
+ },
+ {
+  "word": "reports",
+  "start": 9.22,
+  "end": 9.71
+ },
+ {
+  "word": "Anthropic",
+  "start": 9.71,
+  "end": 10.19
+ },
+ {
+  "word": "paused",
+  "start": 10.19,
+  "end": 10.58
+ },
+ {
+  "word": "in",
+  "start": 10.58,
+  "end": 10.79
+ },
+ {
+  "word": "October",
+  "start": 10.79,
+  "end": 11.42
+ },
+ {
+  "word": "Google",
+  "start": 11.42,
+  "end": 11.82
+ },
+ {
+  "word": "in",
+  "start": 11.82,
+  "end": 11.89
+ },
+ {
+  "word": "November",
+  "start": 11.89,
+  "end": 12.41
+ },
+ {
+  "word": "after",
+  "start": 12.65,
+  "end": 12.93
+ },
+ {
+  "word": "America's",
+  "start": 12.93,
+  "end": 13.38
+ },
+ {
+  "word": "top",
+  "start": 13.38,
+  "end": 13.7
+ },
+ {
+  "word": "code-breaking",
+  "start": 13.7,
+  "end": 14.26
+ },
+ {
+  "word": "agency",
+  "start": 14.26,
+  "end": 14.72
+ },
+ {
+  "word": "asked",
+  "start": 14.72,
+  "end": 14.99
+ },
+ {
+  "word": "them",
+  "start": 14.99,
+  "end": 15.12
+ },
+ {
+  "word": "to",
+  "start": 15.12,
+  "end": 15.22
+ },
+ {
+  "word": "freeze",
+  "start": 15.22,
+  "end": 15.89
+ },
+ {
+  "word": "AI-powered",
+  "start": 15.89,
+  "end": 16.51
+ },
+ {
+  "word": "cryptography",
+  "start": 16.51,
+  "end": 17.11
+ },
+ {
+  "word": "research",
+  "start": 17.11,
+  "end": 17.58
+ },
+ {
+  "word": "Here",
+  "start": 17.81,
+  "end": 18.02
+ },
+ {
+  "word": "is",
+  "start": 18.02,
+  "end": 18.11
+ },
+ {
+  "word": "the",
+  "start": 18.11,
+  "end": 18.18
+ },
+ {
+  "word": "payoff",
+  "start": 18.18,
+  "end": 18.55
+ },
+ {
+  "word": "the",
+  "start": 18.68,
+  "end": 18.82
+ },
+ {
+  "word": "NSA",
+  "start": 18.82,
+  "end": 19.25
+ },
+ {
+  "word": "may",
+  "start": 19.25,
+  "end": 19.41
+ },
+ {
+  "word": "now",
+  "start": 19.41,
+  "end": 19.72
+ },
+ {
+  "word": "demand",
+  "start": 19.72,
+  "end": 20.09
+ },
+ {
+  "word": "security",
+  "start": 20.09,
+  "end": 20.66
+ },
+ {
+  "word": "clearances",
+  "start": 20.66,
+  "end": 21.19
+ },
+ {
+  "word": "for",
+  "start": 21.19,
+  "end": 21.36
+ },
+ {
+  "word": "AI",
+  "start": 21.36,
+  "end": 21.65
+ },
+ {
+  "word": "researchers",
+  "start": 21.65,
+  "end": 22.41
+ },
+ {
+  "word": "limit",
+  "start": 22.41,
+  "end": 22.85
+ },
+ {
+  "word": "commercial",
+  "start": 22.85,
+  "end": 23.28
+ },
+ {
+  "word": "code-breaking",
+  "start": 23.28,
+  "end": 23.87
+ },
+ {
+  "word": "probes",
+  "start": 23.87,
+  "end": 24.24
+ },
+ {
+  "word": "and",
+  "start": 24.24,
+  "end": 24.63
+ },
+ {
+  "word": "get",
+  "start": 24.63,
+  "end": 24.91
+ },
+ {
+  "word": "first",
+  "start": 24.91,
+  "end": 25.27
+ },
+ {
+  "word": "look",
+  "start": 25.27,
+  "end": 25.49
+ },
+ {
+  "word": "at",
+  "start": 25.49,
+  "end": 25.74
+ },
+ {
+  "word": "every",
+  "start": 25.74,
+  "end": 26.11
+ },
+ {
+  "word": "major",
+  "start": 26.11,
+  "end": 26.42
+ },
+ {
+  "word": "discovery",
+  "start": 26.42,
+  "end": 26.94
+ },
+ {
+  "word": "This",
+  "start": 27.09,
+  "end": 27.23
+ },
+ {
+  "word": "follows",
+  "start": 27.23,
+  "end": 27.57
+ },
+ {
+  "word": "a",
+  "start": 27.57,
+  "end": 27.76
+ },
+ {
+  "word": "December",
+  "start": 27.76,
+  "end": 28.19
+ },
+ {
+  "word": "second",
+  "start": 28.19,
+  "end": 28.55
+ },
+ {
+  "word": "warning",
+  "start": 28.55,
+  "end": 28.97
+ },
+ {
+  "word": "that",
+  "start": 28.97,
+  "end": 29.24
+ },
+ {
+  "word": "AI",
+  "start": 29.24,
+  "end": 29.52
+ },
+ {
+  "word": "findings",
+  "start": 29.52,
+  "end": 29.96
+ },
+ {
+  "word": "affect",
+  "start": 29.96,
+  "end": 30.26
+ },
+ {
+  "word": "some",
+  "start": 30.26,
+  "end": 30.61
+ },
+ {
+  "word": "cryptography",
+  "start": 30.61,
+  "end": 31.25
+ },
+ {
+  "word": "currently",
+  "start": 31.25,
+  "end": 31.78
+ },
+ {
+  "word": "in",
+  "start": 31.78,
+  "end": 31.9
+ },
+ {
+  "word": "use",
+  "start": 31.9,
+  "end": 32.21
+ },
+ {
+  "word": "pushing",
+  "start": 32.21,
+  "end": 32.6
+ },
+ {
+  "word": "everyone",
+  "start": 32.76,
+  "end": 33.3
+ },
+ {
+  "word": "toward",
+  "start": 33.3,
+  "end": 33.56
+ },
+ {
+  "word": "post-quantum",
+  "start": 33.56,
+  "end": 34.27
+ },
+ {
+  "word": "defenses",
+  "start": 34.27,
+  "end": 34.83
+ },
+ {
+  "word": "Bitcoin",
+  "start": 34.96,
+  "end": 35.4
+ },
+ {
+  "word": "crashed",
+  "start": 35.4,
+  "end": 35.75
+ },
+ {
+  "word": "below",
+  "start": 35.75,
+  "end": 36.09
+ },
+ {
+  "word": "forty-five",
+  "start": 36.09,
+  "end": 36.72
+ },
+ {
+  "word": "thousand",
+  "start": 36.72,
+  "end": 37.17
+ },
+ {
+  "word": "dollars",
+  "start": 37.17,
+  "end": 37.54
+ },
+ {
+  "word": "in",
+  "start": 37.54,
+  "end": 37.61
+ },
+ {
+  "word": "the",
+  "start": 37.61,
+  "end": 37.67
+ },
+ {
+  "word": "scare",
+  "start": 37.67,
+  "end": 38.0
+ },
+ {
+  "word": "But",
+  "start": 38.0,
+  "end": 38.4
+ },
+ {
+  "word": "no",
+  "start": 38.4,
+  "end": 38.69
+ },
+ {
+  "word": "algorithm",
+  "start": 38.69,
+  "end": 39.14
+ },
+ {
+  "word": "is",
+  "start": 39.14,
+  "end": 39.25
+ },
+ {
+  "word": "publicly",
+  "start": 39.25,
+  "end": 39.78
+ },
+ {
+  "word": "confirmed",
+  "start": 39.78,
+  "end": 40.22
+ },
+ {
+  "word": "broken",
+  "start": 40.22,
+  "end": 40.69
+ },
+ {
+  "word": "and",
+  "start": 40.69,
+  "end": 41.16
+ },
+ {
+  "word": "agencies",
+  "start": 41.16,
+  "end": 41.65
+ },
+ {
+  "word": "say",
+  "start": 41.65,
+  "end": 41.84
+ },
+ {
+  "word": "there",
+  "start": 41.84,
+  "end": 42.01
+ },
+ {
+  "word": "is",
+  "start": 42.01,
+  "end": 42.12
+ },
+ {
+  "word": "no",
+  "start": 42.12,
+  "end": 42.64
+ },
+ {
+  "word": "immediate",
+  "start": 42.64,
+  "end": 43.2
+ },
+ {
+  "word": "widespread",
+  "start": 43.2,
+  "end": 43.75
+ },
+ {
+  "word": "threat",
+  "start": 43.75,
+  "end": 44.15
+ },
+ {
+  "word": "The",
+  "start": 44.15,
+  "end": 44.26
+ },
+ {
+  "word": "spies",
+  "start": 44.26,
+  "end": 44.63
+ },
+ {
+  "word": "just",
+  "start": 44.63,
+  "end": 44.81
+ },
+ {
+  "word": "told",
+  "start": 44.81,
+  "end": 45.05
+ },
+ {
+  "word": "AI",
+  "start": 45.05,
+  "end": 45.47
+ },
+ {
+  "word": "stop",
+  "start": 45.65,
+  "end": 46.31
+ },
+ {
+  "word": "The",
+  "start": 46.31,
+  "end": 46.45
+ },
+ {
+  "word": "Daily",
+  "start": 46.45,
+  "end": 46.81
+ },
+ {
+  "word": "Toon",
+  "start": 46.81,
+  "end": 47.15
+ },
+ {
+  "word": "News",
+  "start": 47.15,
+  "end": 47.65
+ }
+]
