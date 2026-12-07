@@ -1,0 +1,652 @@
+[
+ {
+  "word": "One",
+  "start": 0.06,
+  "end": 0.26
+ },
+ {
+  "word": "hundred",
+  "start": 0.26,
+  "end": 0.5
+ },
+ {
+  "word": "fourteen",
+  "start": 0.5,
+  "end": 0.97
+ },
+ {
+  "word": "drones",
+  "start": 0.97,
+  "end": 1.35
+ },
+ {
+  "word": "in",
+  "start": 1.35,
+  "end": 1.49
+ },
+ {
+  "word": "one",
+  "start": 1.49,
+  "end": 1.78
+ },
+ {
+  "word": "night",
+  "start": 1.78,
+  "end": 2.27
+ },
+ {
+  "word": "and",
+  "start": 2.27,
+  "end": 2.51
+ },
+ {
+  "word": "seventy-eight",
+  "start": 2.51,
+  "end": 3.2
+ },
+ {
+  "word": "were",
+  "start": 3.2,
+  "end": 3.39
+ },
+ {
+  "word": "jet-powered",
+  "start": 3.39,
+  "end": 4.17
+ },
+ {
+  "word": "Ukraine's",
+  "start": 4.17,
+  "end": 4.56
+ },
+ {
+  "word": "air",
+  "start": 4.56,
+  "end": 4.72
+ },
+ {
+  "word": "force",
+  "start": 4.72,
+  "end": 5.03
+ },
+ {
+  "word": "says",
+  "start": 5.03,
+  "end": 5.35
+ },
+ {
+  "word": "Russia",
+  "start": 5.35,
+  "end": 5.64
+ },
+ {
+  "word": "launched",
+  "start": 5.64,
+  "end": 6.08
+ },
+ {
+  "word": "the",
+  "start": 6.08,
+  "end": 6.16
+ },
+ {
+  "word": "strike",
+  "start": 6.16,
+  "end": 6.45
+ },
+ {
+  "word": "drones",
+  "start": 6.45,
+  "end": 6.77
+ },
+ {
+  "word": "overnight",
+  "start": 6.77,
+  "end": 7.39
+ },
+ {
+  "word": "most",
+  "start": 7.39,
+  "end": 7.59
+ },
+ {
+  "word": "of",
+  "start": 7.59,
+  "end": 7.65
+ },
+ {
+  "word": "them",
+  "start": 7.65,
+  "end": 7.84
+ },
+ {
+  "word": "faster",
+  "start": 7.84,
+  "end": 8.31
+ },
+ {
+  "word": "Shahed",
+  "start": 8.31,
+  "end": 8.76
+ },
+ {
+  "word": "types",
+  "start": 8.76,
+  "end": 9.09
+ },
+ {
+  "word": "that",
+  "start": 9.09,
+  "end": 9.31
+ },
+ {
+  "word": "give",
+  "start": 9.31,
+  "end": 9.51
+ },
+ {
+  "word": "defences",
+  "start": 9.51,
+  "end": 9.96
+ },
+ {
+  "word": "far",
+  "start": 9.96,
+  "end": 10.29
+ },
+ {
+  "word": "less",
+  "start": 10.29,
+  "end": 10.51
+ },
+ {
+  "word": "time",
+  "start": 10.51,
+  "end": 10.72
+ },
+ {
+  "word": "to",
+  "start": 10.72,
+  "end": 10.8
+ },
+ {
+  "word": "react",
+  "start": 10.8,
+  "end": 11.33
+ },
+ {
+  "word": "By",
+  "start": 11.33,
+  "end": 11.51
+ },
+ {
+  "word": "eight",
+  "start": 11.62,
+  "end": 11.83
+ },
+ {
+  "word": "in",
+  "start": 11.83,
+  "end": 11.92
+ },
+ {
+  "word": "the",
+  "start": 11.92,
+  "end": 11.98
+ },
+ {
+  "word": "morning",
+  "start": 11.98,
+  "end": 12.54
+ },
+ {
+  "word": "Ukrainian",
+  "start": 12.54,
+  "end": 12.95
+ },
+ {
+  "word": "defences",
+  "start": 12.95,
+  "end": 13.38
+ },
+ {
+  "word": "had",
+  "start": 13.38,
+  "end": 13.58
+ },
+ {
+  "word": "downed",
+  "start": 13.58,
+  "end": 14.01
+ },
+ {
+  "word": "or",
+  "start": 14.01,
+  "end": 14.29
+ },
+ {
+  "word": "suppressed",
+  "start": 14.29,
+  "end": 14.82
+ },
+ {
+  "word": "eighty-eight",
+  "start": 14.82,
+  "end": 15.51
+ },
+ {
+  "word": "and",
+  "start": 15.51,
+  "end": 15.63
+ },
+ {
+  "word": "the",
+  "start": 15.63,
+  "end": 15.69
+ },
+ {
+  "word": "attack",
+  "start": 15.69,
+  "end": 15.95
+ },
+ {
+  "word": "was",
+  "start": 15.95,
+  "end": 16.04
+ },
+ {
+  "word": "still",
+  "start": 16.04,
+  "end": 16.44
+ },
+ {
+  "word": "going",
+  "start": 16.44,
+  "end": 16.77
+ },
+ {
+  "word": "when",
+  "start": 16.77,
+  "end": 16.87
+ },
+ {
+  "word": "that",
+  "start": 16.87,
+  "end": 17.02
+ },
+ {
+  "word": "count",
+  "start": 17.02,
+  "end": 17.26
+ },
+ {
+  "word": "was",
+  "start": 17.26,
+  "end": 17.38
+ },
+ {
+  "word": "made",
+  "start": 17.38,
+  "end": 17.81
+ },
+ {
+  "word": "But",
+  "start": 17.81,
+  "end": 18.08
+ },
+ {
+  "word": "here",
+  "start": 18.08,
+  "end": 18.44
+ },
+ {
+  "word": "is",
+  "start": 18.44,
+  "end": 18.54
+ },
+ {
+  "word": "the",
+  "start": 18.54,
+  "end": 18.6
+ },
+ {
+  "word": "cost",
+  "start": 18.6,
+  "end": 19.16
+ },
+ {
+  "word": "hits",
+  "start": 19.16,
+  "end": 19.34
+ },
+ {
+  "word": "were",
+  "start": 19.34,
+  "end": 19.48
+ },
+ {
+  "word": "recorded",
+  "start": 19.48,
+  "end": 19.86
+ },
+ {
+  "word": "at",
+  "start": 19.86,
+  "end": 19.97
+ },
+ {
+  "word": "nineteen",
+  "start": 19.97,
+  "end": 20.66
+ },
+ {
+  "word": "locations",
+  "start": 20.66,
+  "end": 21.32
+ },
+ {
+  "word": "and",
+  "start": 21.32,
+  "end": 21.5
+ },
+ {
+  "word": "officials",
+  "start": 21.5,
+  "end": 21.84
+ },
+ {
+  "word": "say",
+  "start": 21.84,
+  "end": 22.01
+ },
+ {
+  "word": "seven",
+  "start": 22.01,
+  "end": 22.53
+ },
+ {
+  "word": "people",
+  "start": 22.53,
+  "end": 22.8
+ },
+ {
+  "word": "were",
+  "start": 22.8,
+  "end": 22.93
+ },
+ {
+  "word": "killed",
+  "start": 22.93,
+  "end": 23.32
+ },
+ {
+  "word": "and",
+  "start": 23.32,
+  "end": 23.53
+ },
+ {
+  "word": "forty-seven",
+  "start": 23.53,
+  "end": 24.31
+ },
+ {
+  "word": "injured",
+  "start": 24.31,
+  "end": 24.64
+ },
+ {
+  "word": "across",
+  "start": 24.64,
+  "end": 24.92
+ },
+ {
+  "word": "the",
+  "start": 24.92,
+  "end": 24.99
+ },
+ {
+  "word": "country",
+  "start": 24.99,
+  "end": 25.4
+ },
+ {
+  "word": "In",
+  "start": 25.55,
+  "end": 25.74
+ },
+ {
+  "word": "Kryvyi",
+  "start": 25.74,
+  "end": 26.07
+ },
+ {
+  "word": "Rih",
+  "start": 26.07,
+  "end": 26.52
+ },
+ {
+  "word": "President",
+  "start": 26.52,
+  "end": 26.91
+ },
+ {
+  "word": "Zelenskyy's",
+  "start": 26.91,
+  "end": 27.35
+ },
+ {
+  "word": "hometown",
+  "start": 27.35,
+  "end": 28.03
+ },
+ {
+  "word": "a",
+  "start": 28.03,
+  "end": 28.1
+ },
+ {
+  "word": "drone",
+  "start": 28.1,
+  "end": 28.52
+ },
+ {
+  "word": "hit",
+  "start": 28.52,
+  "end": 28.66
+ },
+ {
+  "word": "a",
+  "start": 28.66,
+  "end": 28.72
+ },
+ {
+  "word": "five-storey",
+  "start": 28.72,
+  "end": 29.62
+ },
+ {
+  "word": "apartment",
+  "start": 29.62,
+  "end": 30.03
+ },
+ {
+  "word": "building",
+  "start": 30.03,
+  "end": 30.43
+ },
+ {
+  "word": "killing",
+  "start": 30.43,
+  "end": 30.76
+ },
+ {
+  "word": "one",
+  "start": 30.76,
+  "end": 30.95
+ },
+ {
+  "word": "man",
+  "start": 30.95,
+  "end": 31.24
+ },
+ {
+  "word": "and",
+  "start": 31.24,
+  "end": 31.43
+ },
+ {
+  "word": "injuring",
+  "start": 31.43,
+  "end": 31.78
+ },
+ {
+  "word": "six",
+  "start": 31.78,
+  "end": 32.3
+ },
+ {
+  "word": "Glide",
+  "start": 32.5,
+  "end": 32.83
+ },
+ {
+  "word": "bombs",
+  "start": 32.83,
+  "end": 33.17
+ },
+ {
+  "word": "on",
+  "start": 33.17,
+  "end": 33.28
+ },
+ {
+  "word": "homes",
+  "start": 33.28,
+  "end": 33.64
+ },
+ {
+  "word": "in",
+  "start": 33.64,
+  "end": 33.74
+ },
+ {
+  "word": "Izium",
+  "start": 33.74,
+  "end": 34.2
+ },
+ {
+  "word": "killed",
+  "start": 34.2,
+  "end": 34.48
+ },
+ {
+  "word": "two",
+  "start": 34.48,
+  "end": 34.81
+ },
+ {
+  "word": "women",
+  "start": 34.81,
+  "end": 35.14
+ },
+ {
+  "word": "and",
+  "start": 35.14,
+  "end": 35.33
+ },
+ {
+  "word": "wounded",
+  "start": 35.33,
+  "end": 35.65
+ },
+ {
+  "word": "eleven",
+  "start": 35.65,
+  "end": 36.23
+ },
+ {
+  "word": "including",
+  "start": 36.23,
+  "end": 36.59
+ },
+ {
+  "word": "five",
+  "start": 36.59,
+  "end": 37.01
+ },
+ {
+  "word": "children",
+  "start": 37.01,
+  "end": 37.45
+ },
+ {
+  "word": "Faster",
+  "start": 37.63,
+  "end": 38.02
+ },
+ {
+  "word": "drones",
+  "start": 38.02,
+  "end": 38.64
+ },
+ {
+  "word": "shorter",
+  "start": 38.64,
+  "end": 39.11
+ },
+ {
+  "word": "warning",
+  "start": 39.11,
+  "end": 39.48
+ },
+ {
+  "word": "homes",
+  "start": 39.63,
+  "end": 39.96
+ },
+ {
+  "word": "in",
+  "start": 39.96,
+  "end": 40.02
+ },
+ {
+  "word": "the",
+  "start": 40.02,
+  "end": 40.08
+ },
+ {
+  "word": "line",
+  "start": 40.08,
+  "end": 40.36
+ },
+ {
+  "word": "of",
+  "start": 40.36,
+  "end": 40.43
+ },
+ {
+  "word": "fire",
+  "start": 40.43,
+  "end": 41.0
+ },
+ {
+  "word": "The",
+  "start": 41.0,
+  "end": 41.07
+ },
+ {
+  "word": "Daily",
+  "start": 41.07,
+  "end": 41.42
+ },
+ {
+  "word": "Toon",
+  "start": 41.42,
+  "end": 41.75
+ },
+ {
+  "word": "News",
+  "start": 41.75,
+  "end": 42.27
+ }
+]
