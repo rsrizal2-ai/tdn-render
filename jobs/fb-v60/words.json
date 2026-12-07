@@ -1,0 +1,662 @@
+[
+ {
+  "word": "China",
+  "start": 0.0,
+  "end": 0.39
+ },
+ {
+  "word": "reportedly",
+  "start": 0.39,
+  "end": 1.11
+ },
+ {
+  "word": "fired",
+  "start": 1.11,
+  "end": 1.42
+ },
+ {
+  "word": "the",
+  "start": 1.42,
+  "end": 1.48
+ },
+ {
+  "word": "first",
+  "start": 1.48,
+  "end": 1.84
+ },
+ {
+  "word": "weapon",
+  "start": 1.84,
+  "end": 2.11
+ },
+ {
+  "word": "ever",
+  "start": 2.25,
+  "end": 2.52
+ },
+ {
+  "word": "from",
+  "start": 2.52,
+  "end": 2.68
+ },
+ {
+  "word": "space",
+  "start": 2.68,
+  "end": 3.15
+ },
+ {
+  "word": "and",
+  "start": 3.15,
+  "end": 3.47
+ },
+ {
+  "word": "America",
+  "start": 3.47,
+  "end": 3.85
+ },
+ {
+  "word": "says",
+  "start": 3.85,
+  "end": 4.14
+ },
+ {
+  "word": "the",
+  "start": 4.14,
+  "end": 4.22
+ },
+ {
+  "word": "veil",
+  "start": 4.22,
+  "end": 4.63
+ },
+ {
+  "word": "is",
+  "start": 4.63,
+  "end": 4.75
+ },
+ {
+  "word": "gone",
+  "start": 4.75,
+  "end": 5.38
+ },
+ {
+  "word": "Reuters",
+  "start": 5.38,
+  "end": 5.77
+ },
+ {
+  "word": "says",
+  "start": 5.77,
+  "end": 6.07
+ },
+ {
+  "word": "the",
+  "start": 6.07,
+  "end": 6.31
+ },
+ {
+  "word": "Shiyan",
+  "start": 6.31,
+  "end": 6.78
+ },
+ {
+  "word": "thirty-three",
+  "start": 6.78,
+  "end": 7.24
+ },
+ {
+  "word": "satellite",
+  "start": 7.24,
+  "end": 7.81
+ },
+ {
+  "word": "launched",
+  "start": 7.81,
+  "end": 8.13
+ },
+ {
+  "word": "in",
+  "start": 8.13,
+  "end": 8.2
+ },
+ {
+  "word": "March",
+  "start": 8.2,
+  "end": 8.68
+ },
+ {
+  "word": "fired",
+  "start": 8.68,
+  "end": 8.94
+ },
+ {
+  "word": "a",
+  "start": 8.94,
+  "end": 8.98
+ },
+ {
+  "word": "projectile",
+  "start": 8.98,
+  "end": 9.81
+ },
+ {
+  "word": "in",
+  "start": 9.81,
+  "end": 9.91
+ },
+ {
+  "word": "late",
+  "start": 9.91,
+  "end": 10.19
+ },
+ {
+  "word": "October",
+  "start": 10.19,
+  "end": 10.73
+ },
+ {
+  "word": "from",
+  "start": 10.73,
+  "end": 10.88
+ },
+ {
+  "word": "about",
+  "start": 10.88,
+  "end": 11.17
+ },
+ {
+  "word": "five",
+  "start": 11.17,
+  "end": 11.5
+ },
+ {
+  "word": "hundred",
+  "start": 11.5,
+  "end": 11.74
+ },
+ {
+  "word": "kilometers",
+  "start": 11.74,
+  "end": 12.19
+ },
+ {
+  "word": "up",
+  "start": 12.19,
+  "end": 12.47
+ },
+ {
+  "word": "trying",
+  "start": 12.47,
+  "end": 12.74
+ },
+ {
+  "word": "to",
+  "start": 12.74,
+  "end": 12.86
+ },
+ {
+  "word": "intercept",
+  "start": 12.86,
+  "end": 13.38
+ },
+ {
+  "word": "a",
+  "start": 13.38,
+  "end": 13.42
+ },
+ {
+  "word": "missile",
+  "start": 13.42,
+  "end": 13.81
+ },
+ {
+  "word": "launched",
+  "start": 13.81,
+  "end": 14.1
+ },
+ {
+  "word": "from",
+  "start": 14.1,
+  "end": 14.22
+ },
+ {
+  "word": "Earth",
+  "start": 14.32,
+  "end": 14.65
+ },
+ {
+  "word": "Here",
+  "start": 14.88,
+  "end": 15.06
+ },
+ {
+  "word": "is",
+  "start": 15.06,
+  "end": 15.13
+ },
+ {
+  "word": "the",
+  "start": 15.13,
+  "end": 15.21
+ },
+ {
+  "word": "twist",
+  "start": 15.21,
+  "end": 15.69
+ },
+ {
+  "word": "nobody",
+  "start": 15.69,
+  "end": 16.23
+ },
+ {
+  "word": "knows",
+  "start": 16.23,
+  "end": 16.49
+ },
+ {
+  "word": "if",
+  "start": 16.49,
+  "end": 16.57
+ },
+ {
+  "word": "it",
+  "start": 16.57,
+  "end": 16.7
+ },
+ {
+  "word": "actually",
+  "start": 16.7,
+  "end": 17.14
+ },
+ {
+  "word": "hit",
+  "start": 17.14,
+  "end": 17.69
+ },
+ {
+  "word": "No",
+  "start": 17.69,
+  "end": 17.84
+ },
+ {
+  "word": "success",
+  "start": 17.84,
+  "end": 18.29
+ },
+ {
+  "word": "has",
+  "start": 18.29,
+  "end": 18.41
+ },
+ {
+  "word": "been",
+  "start": 18.41,
+  "end": 18.55
+ },
+ {
+  "word": "proven",
+  "start": 18.55,
+  "end": 19.02
+ },
+ {
+  "word": "and",
+  "start": 19.02,
+  "end": 19.35
+ },
+ {
+  "word": "China",
+  "start": 19.35,
+  "end": 19.62
+ },
+ {
+  "word": "has",
+  "start": 19.62,
+  "end": 19.78
+ },
+ {
+  "word": "not",
+  "start": 19.78,
+  "end": 20.14
+ },
+ {
+  "word": "confirmed",
+  "start": 20.14,
+  "end": 20.57
+ },
+ {
+  "word": "the",
+  "start": 20.57,
+  "end": 20.64
+ },
+ {
+  "word": "test",
+  "start": 20.64,
+  "end": 21.2
+ },
+ {
+  "word": "Admiral",
+  "start": 21.2,
+  "end": 21.58
+ },
+ {
+  "word": "Samuel",
+  "start": 21.58,
+  "end": 22.0
+ },
+ {
+  "word": "Paparo",
+  "start": 22.0,
+  "end": 22.54
+ },
+ {
+  "word": "said",
+  "start": 22.54,
+  "end": 22.86
+ },
+ {
+  "word": "Beijing",
+  "start": 22.86,
+  "end": 23.34
+ },
+ {
+  "word": "allegedly",
+  "start": 23.34,
+  "end": 23.96
+ },
+ {
+  "word": "masked",
+  "start": 23.96,
+  "end": 24.5
+ },
+ {
+  "word": "it",
+  "start": 24.5,
+  "end": 24.63
+ },
+ {
+  "word": "with",
+  "start": 24.63,
+  "end": 24.78
+ },
+ {
+  "word": "a",
+  "start": 24.78,
+  "end": 24.91
+ },
+ {
+  "word": "surface-to-air",
+  "start": 24.91,
+  "end": 25.61
+ },
+ {
+  "word": "launch",
+  "start": 25.61,
+  "end": 25.97
+ },
+ {
+  "word": "calling",
+  "start": 25.97,
+  "end": 26.33
+ },
+ {
+  "word": "it",
+  "start": 26.33,
+  "end": 26.43
+ },
+ {
+  "word": "the",
+  "start": 26.43,
+  "end": 26.52
+ },
+ {
+  "word": "first",
+  "start": 26.52,
+  "end": 27.02
+ },
+ {
+  "word": "employment",
+  "start": 27.02,
+  "end": 27.53
+ },
+ {
+  "word": "of",
+  "start": 27.53,
+  "end": 27.63
+ },
+ {
+  "word": "a",
+  "start": 27.63,
+  "end": 27.67
+ },
+ {
+  "word": "weapon",
+  "start": 27.67,
+  "end": 28.07
+ },
+ {
+  "word": "from",
+  "start": 28.07,
+  "end": 28.22
+ },
+ {
+  "word": "space",
+  "start": 28.22,
+  "end": 28.77
+ },
+ {
+  "word": "If",
+  "start": 28.94,
+  "end": 29.25
+ },
+ {
+  "word": "satellites",
+  "start": 29.25,
+  "end": 29.72
+ },
+ {
+  "word": "can",
+  "start": 29.72,
+  "end": 29.83
+ },
+ {
+  "word": "shoot",
+  "start": 29.83,
+  "end": 30.05
+ },
+ {
+  "word": "missiles",
+  "start": 30.05,
+  "end": 30.48
+ },
+ {
+  "word": "every",
+  "start": 30.61,
+  "end": 31.02
+ },
+ {
+  "word": "orbit",
+  "start": 31.02,
+  "end": 31.35
+ },
+ {
+  "word": "becomes",
+  "start": 31.35,
+  "end": 31.63
+ },
+ {
+  "word": "a",
+  "start": 31.63,
+  "end": 31.67
+ },
+ {
+  "word": "battlefield",
+  "start": 31.67,
+  "end": 32.51
+ },
+ {
+  "word": "Washington",
+  "start": 32.51,
+  "end": 32.97
+ },
+ {
+  "word": "is",
+  "start": 32.97,
+  "end": 33.07
+ },
+ {
+  "word": "spending",
+  "start": 33.07,
+  "end": 33.46
+ },
+ {
+  "word": "one",
+  "start": 33.46,
+  "end": 33.69
+ },
+ {
+  "word": "hundred",
+  "start": 33.69,
+  "end": 34.03
+ },
+ {
+  "word": "eighty",
+  "start": 34.03,
+  "end": 34.28
+ },
+ {
+  "word": "billion",
+  "start": 34.28,
+  "end": 34.87
+ },
+ {
+  "word": "dollars",
+  "start": 34.87,
+  "end": 35.28
+ },
+ {
+  "word": "on",
+  "start": 35.28,
+  "end": 35.37
+ },
+ {
+  "word": "its",
+  "start": 35.37,
+  "end": 35.5
+ },
+ {
+  "word": "Golden",
+  "start": 35.5,
+  "end": 35.99
+ },
+ {
+  "word": "Dome",
+  "start": 35.99,
+  "end": 36.3
+ },
+ {
+  "word": "shield",
+  "start": 36.3,
+  "end": 36.76
+ },
+ {
+  "word": "while",
+  "start": 36.76,
+  "end": 37.15
+ },
+ {
+  "word": "Moscow",
+  "start": 37.15,
+  "end": 37.67
+ },
+ {
+  "word": "and",
+  "start": 37.67,
+  "end": 37.78
+ },
+ {
+  "word": "Beijing",
+  "start": 37.78,
+  "end": 38.22
+ },
+ {
+  "word": "expand",
+  "start": 38.22,
+  "end": 38.72
+ },
+ {
+  "word": "their",
+  "start": 38.72,
+  "end": 38.85
+ },
+ {
+  "word": "space",
+  "start": 38.85,
+  "end": 39.17
+ },
+ {
+  "word": "arsenals",
+  "start": 39.17,
+  "end": 39.74
+ },
+ {
+  "word": "raising",
+  "start": 39.74,
+  "end": 39.99
+ },
+ {
+  "word": "fears",
+  "start": 39.99,
+  "end": 40.35
+ },
+ {
+  "word": "the",
+  "start": 40.35,
+  "end": 40.51
+ },
+ {
+  "word": "next",
+  "start": 40.51,
+  "end": 40.79
+ },
+ {
+  "word": "war",
+  "start": 40.79,
+  "end": 41.11
+ },
+ {
+  "word": "could",
+  "start": 41.11,
+  "end": 41.34
+ },
+ {
+  "word": "begin",
+  "start": 41.34,
+  "end": 41.77
+ },
+ {
+  "word": "overhead",
+  "start": 41.77,
+  "end": 42.45
+ },
+ {
+  "word": "The",
+  "start": 42.61,
+  "end": 42.69
+ },
+ {
+  "word": "Daily",
+  "start": 42.69,
+  "end": 42.97
+ },
+ {
+  "word": "Toon",
+  "start": 42.97,
+  "end": 43.23
+ },
+ {
+  "word": "News",
+  "start": 43.23,
+  "end": 43.63
+ }
+]
