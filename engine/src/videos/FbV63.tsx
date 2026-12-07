@@ -95,20 +95,20 @@ const S1 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K1} impacts={[[0.3, 0.12]]} /><Lights warm="#ffe9c4" />
   <Floor kind="tile" a="#14263e" b="#0e1c30" unit={2.6} w={56} d={46} />
   <City /><Servers />
-  <Person p={[-3.3, 0, -1.7]} h={4.4} look={agent} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.95, armR: [0.95, 0.5], lookX: 0.5 }} />
-  <Person p={[3.3, 0, -1.7]} h={4.2} look={jensen} f={f} pose={{ mood: "shock", arms: "head", nerv: 0.6, sweat: 0.8, lookX: -0.5 }} />
+  <Person p={[-2.8, 0, -1.7]} h={4.4} look={agent} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.95, armR: [0.95, 0.5], lookX: 0.5 }} />
+  <Person p={[2.8, 0, -1.7]} h={4.2} look={jensen} f={f} pose={{ mood: "shock", arms: "head", nerv: 0.6, sweat: 0.8, lookX: -0.5 }} />
   <Chip p={[0, 0.3, -2.6]} />
   <B k={pop(t, 0.1)} frame="#2fd46a" lines={[{ t: "$13.3 BILLION", s: 118, c: "#8ae8a8" }, { t: "FBI ASKS QUESTIONS", s: 76, c: "#f5f7fa" }]} />
 </>);
 
 /* S2 4.10-13.15 CBS, Alice, unregistered foreign agent? */
-const K2: Key[] = [{ t: 4.10, pos: [-1.2, 4.4, 11.3], look: [0, 4.4, -6], fov: 60 }, { t: 13.15, pos: [-0.4, 4.2, 9.9], look: [0, 4.4, -6], fov: 58 }];
+const K2: Key[] = [{ t: 4.10, pos: [0, 4.4, 11.3], look: [0, 4.4, -6], fov: 60 }, { t: 13.15, pos: [0, 4.2, 9.9], look: [0, 4.4, -6], fov: 58 }];
 const S2 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K2} impacts={[[4.3, 0.09], [8.9, 0.1], [11.4, 0.1]]} /><Lights warm="#cfe8ff" />
   <Floor kind="tile" a="#1e2c42" b="#162234" unit={2.6} w={58} d={48} />
   <Servers />
-  <Person p={[-3.3, 0, -1.7]} h={4.4} look={agent} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.9, armR: [0.9, 0.6], lookX: 0.5 }} />
-  <Person p={[3.3, 0, -1.7]} h={4.2} look={alice} f={f} pose={{ mood: "worry", arms: "chest", nerv: 0.6, sweat: 0.8, lookX: -0.5 }} />
+  <Person p={[-2.8, 0, -1.7]} h={4.4} look={agent} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.9, armR: [0.9, 0.6], lookX: 0.5 }} />
+  <Person p={[2.8, 0, -1.7]} h={4.2} look={alice} f={f} pose={{ mood: "worry", arms: "chest", nerv: 0.6, sweat: 0.8, lookX: -0.5 }} />
   <Chip p={[0, 0.3, -2.8]} />
   {t < 8.8 ? <B k={pop(t, 4.3)} frame="#8ae8ff" lines={[{ t: "CBS: FBI PROBES", s: 92, c: "#8ae8ff" }, { t: "ALICE HUANG", s: 110, c: "#f5f7fa" }]} /> : null}
   {t >= 8.8 && t < 11.3 ? <B k={pop(t, 8.9)} frame="#ffb84a" lines={[{ t: "EX-MEGASPEED CEO", s: 88, c: "#ffb84a" }, { t: "SINGAPORE FIRM", s: 92, c: "#f5f7fa" }]} /> : null}
@@ -121,8 +121,8 @@ const S3 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K3} impacts={[[13.3, 0.09], [15.6, 0.1]]} /><Lights warm="#ffe9c4" />
   <Floor kind="tile" a="#4a3428" b="#38281e" unit={2.6} w={58} d={48} />
   <City />
-  <Person p={[-3.3, 0, -1.7]} h={4.2} look={alice} f={f} pose={{ mood: "worry", arms: "chest", nerv: 0.5, sweat: 0.7, lookX: 0.5 }} />
-  <Person p={[3.3, 0, -1.7]} h={4.2} look={jensen} f={f} pose={{ mood: "gulp", arms: "down", nerv: 0.6, sweat: 0.8, lookX: -0.5 }} />
+  <Person p={[-2.8, 0, -1.7]} h={4.2} look={alice} f={f} pose={{ mood: "worry", arms: "chest", nerv: 0.5, sweat: 0.7, lookX: 0.5 }} />
+  <Person p={[2.8, 0, -1.7]} h={4.2} look={jensen} f={f} pose={{ mood: "gulp", arms: "down", nerv: 0.6, sweat: 0.8, lookX: -0.5 }} />
   <Chip p={[0, 0.3, -2.8]} />
   {t < 15.5 ? <B k={pop(t, 13.3)} frame="#ff9ac4" lines={[{ t: "HER RELATIONSHIP", s: 88, c: "#ff9ac4" }, { t: "WITH JENSEN HUANG", s: 84, c: "#f5f7fa" }]} /> : null}
   {t >= 15.5 ? <B k={pop(t, 15.6)} frame="#e5233a" lines={[{ t: "TRIGGERED HIS", s: 92, c: "#ff9a8a" }, { t: "BRIEF EXIT", s: 118, c: "#f5f7fa" }]} /> : null}
@@ -135,8 +135,8 @@ const S4 = ({ t, f }: Ctx) => (<>
   <Floor kind="tile" a="#2a3a6e" b="#202c54" unit={2.6} w={58} d={48} />
   <Servers />
   <Person p={[0, 0, -2.3]} h={4.4} look={official} f={f} pose={{ mood: "deadpan", arms: "chest", lookX: 0 }} />
-  <Person p={[-3.3, 0, -1.7]} h={4.2} look={alice} f={f} pose={{ mood: "shock", arms: "head", nerv: 0.6, sweat: 0.8, lookX: 0.5 }} />
-  <Person p={[3.3, 0, -1.7]} h={4.2} look={jensen} f={f} pose={{ mood: "gulp", arms: "chest", nerv: 0.6, sweat: 0.8, lookX: -0.5 }} />
+  <Person p={[-2.8, 0, -1.7]} h={4.2} look={alice} f={f} pose={{ mood: "shock", arms: "head", nerv: 0.6, sweat: 0.8, lookX: 0.5 }} />
+  <Person p={[2.8, 0, -1.7]} h={4.2} look={jensen} f={f} pose={{ mood: "gulp", arms: "chest", nerv: 0.6, sweat: 0.8, lookX: -0.5 }} />
   {t < 18.9 ? <B k={pop(t, 17.7)} frame="#ffd36a" lines={[{ t: "HERE IS", s: 104, c: "#ffd36a" }, { t: "THE TWIST", s: 118, c: "#f5f7fa" }]} /> : null}
   {t >= 18.9 ? <B k={pop(t, 19.0)} frame="#2fd46a" lines={[{ t: "NOT CHARGED", s: 124, c: "#8ae8a8" }, { t: "WITH ANY CRIME", s: 88, c: "#f5f7fa" }]} /> : null}
 </>);
@@ -147,8 +147,8 @@ const S5 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K5} impacts={[[20.9, 0.09], [24.5, 0.09]]} /><Lights warm="#d8ffd8" />
   <Floor kind="tile" a="#1e4a38" b="#16382a" unit={2.6} w={58} d={48} />
   <City /><Servers />
-  <Person p={[-3.3, 0, -1.7]} h={4.4} look={agent} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.9, armR: [0.9, 0.5], lookX: 0.5 }} />
-  <Person p={[3.3, 0, -1.7]} h={4.2} look={alice} f={f} pose={{ mood: "worry", arms: "chest", nerv: 0.5, sweat: 0.7, lookX: -0.5 }} />
+  <Person p={[-2.8, 0, -1.7]} h={4.4} look={agent} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.9, armR: [0.9, 0.5], lookX: 0.5 }} />
+  <Person p={[2.8, 0, -1.7]} h={4.2} look={alice} f={f} pose={{ mood: "worry", arms: "chest", nerv: 0.5, sweat: 0.7, lookX: -0.5 }} />
   <Chip p={[0, 0.3, -2.6]} />
   {t < 24.4 ? <B k={pop(t, 20.9)} frame="#ffb84a" lines={[{ t: "SECOND PROBE:", s: 92, c: "#ffb84a" }, { t: "CHIPS TO CHINA?", s: 100, c: "#f5f7fa" }]} /> : null}
   {t >= 24.4 ? <B k={pop(t, 24.5)} frame="#2fd46a" lines={[{ t: "$13.3B CONTRACTS", s: 92, c: "#8ae8a8" }, { t: "EXPORT-CONTROLLED", s: 76, c: "#f5f7fa" }]} /> : null}
@@ -161,8 +161,8 @@ const S6 = ({ t, f }: Ctx) => (<>
   <Floor kind="tile" a="#46284a" b="#341e38" unit={2.6} w={58} d={48} />
   <City />
   <Person p={[0, 0, -2.3]} h={4.4} look={official} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.9, armR: [0.9, 0.5], lookX: 0 }} />
-  <Person p={[-3.3, 0, -1.7]} h={4.2} look={alice} f={f} pose={{ mood: "worry", arms: "chest", nerv: 0.4, lookX: 0.5 }} />
-  <Person p={[3.3, 0, -1.7]} h={4.2} look={jensen} f={f} pose={{ mood: "worry", arms: "down", nerv: 0.4, lookX: -0.5 }} />
+  <Person p={[-2.8, 0, -1.7]} h={4.2} look={alice} f={f} pose={{ mood: "worry", arms: "chest", nerv: 0.4, lookX: 0.5 }} />
+  <Person p={[2.8, 0, -1.7]} h={4.2} look={jensen} f={f} pose={{ mood: "worry", arms: "down", nerv: 0.4, lookX: -0.5 }} />
   {t < 30.9 ? <B k={pop(t, 28.4)} frame="#ff5a9a" lines={[{ t: "BEIJING DENIES", s: 100, c: "#ff9ac4" }, { t: "SPY ALLEGATIONS", s: 88, c: "#f5f7fa" }]} /> : null}
   {t >= 30.9 ? <B k={pop(t, 31.0)} frame="#2fd46a" lines={[{ t: "AG: NO EVIDENCE", s: 96, c: "#8ae8a8" }, { t: "NVIDIA / JENSEN CRIMES", s: 68, c: "#f5f7fa" }]} /> : null}
 </>);
@@ -175,8 +175,8 @@ const S7 = ({ t, f }: Ctx) => (<>
   <City />
   <Box p={[0, 3.4, -6.2]} s={[3.2, 6.8, 0.4]} color="#6e4a2e" line={1} />
   <Glow p={[1.0, 3.4, -5.8]} r={0.35} color="#ffd36a" o={0.8} />
-  <Person p={[-3.3, 0, -1.7]} h={4.4} look={lawmaker} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.95, armR: [0.95, 0.5], lookX: 0.5 }} />
-  <Person p={[3.3, 0, -1.7]} h={4.2} look={jensen} f={f} pose={{ mood: "gulp", arms: "chest", nerv: 0.6, sweat: 0.8, lookX: -0.5 }} />
+  <Person p={[-2.8, 0, -1.7]} h={4.4} look={lawmaker} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.95, armR: [0.95, 0.5], lookX: 0.5 }} />
+  <Person p={[2.8, 0, -1.7]} h={4.2} look={jensen} f={f} pose={{ mood: "gulp", arms: "chest", nerv: 0.6, sweat: 0.8, lookX: -0.5 }} />
   {t < 36.9 ? <B k={pop(t, 35.4)} frame="#8ae8ff" lines={[{ t: "THIS WEEK:", s: 100, c: "#8ae8ff" }, { t: "JENSEN FACES LAWMAKERS", s: 66, c: "#f5f7fa" }]} /> : null}
   {t >= 36.9 ? <B k={pop(t, 37.0)} frame="#ffd36a" lines={[{ t: "BEHIND", s: 104, c: "#ffd36a" }, { t: "CLOSED DOORS", s: 110, c: "#f5f7fa" }]} /> : null}
 </>);
@@ -190,8 +190,8 @@ const S8 = ({ t, f }: Ctx) => (<>
   <City /><Servers />
   <StreetLamp p={[-8.6, 0, -3.6]} /><StreetLamp p={[8.6, 0, -3.6]} />
   <Plant p={[-6.8, 0, -2.6]} /><Plant p={[6.8, 0, -2.6]} />
-  <Person p={[-3.3, 0, -1.9]} h={4.2} look={alice} f={f} pose={{ mood: "worry", arms: "chest", nerv: 0.4, lookX: 0.5 }} />
-  <Person p={[3.3, 0, -1.9]} h={4.2} look={jensen} f={f} pose={{ mood: "worry", arms: "chest", nerv: 0.4, lookX: -0.5 }} />
+  <Person p={[-2.8, 0, -1.9]} h={4.2} look={alice} f={f} pose={{ mood: "worry", arms: "chest", nerv: 0.4, lookX: 0.5 }} />
+  <Person p={[2.8, 0, -1.9]} h={4.2} look={jensen} f={f} pose={{ mood: "worry", arms: "chest", nerv: 0.4, lookX: -0.5 }} />
   <Chip p={[0, 0.3, -2.7]} />
   {t < 41.5 ? <B k={pop(t, 38.9)} frame="#2fd46a" lines={[{ t: "$13 BILLION IN CHIPS", s: 80, c: "#8ae8a8" }, { t: "ONE RELATIONSHIP", s: 92, c: "#f5f7fa" }]} /> : null}
   {t >= 41.5 && t < 43.1 ? <B k={pop(t, 41.6)} frame="#e5233a" lines={[{ t: "TWO FEDERAL", s: 104, c: "#ff9a8a" }, { t: "INVESTIGATIONS", s: 104, c: "#f5f7fa" }]} /> : null}
