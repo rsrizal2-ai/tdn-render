@@ -63,16 +63,16 @@ const Ocean = ({ t, fin = true }: { t: number; fin?: boolean }) => (<>
   <Box p={[0, 1.15, -8.2]} s={[34, 2.3, 5.5]} color="#1a8aaa" line={0} />
   {[0, 1, 2].map((i) => <Box key={i} p={[Math.sin(t * 0.9 + i * 2.1) * 1.6, 2.15 - i * 0.55, -7.4 + i * 1.15]} s={[15 - i * 2.4, 0.22, 0.5]} color="#cfeffb" line={0} />)}
   <Glow p={[-7.6, 8.8, -10.5]} r={2.2} color="#ffd36a" o={0.75} />
-  {fin ? <group position={[4.9 + Math.sin(t * 0.55) * 0.9, 3.05, -8.9]} rotation={[0, 0, -0.42]}><Box p={[0, 0, 0]} s={[0.55, 2.3, 0.28]} color="#5a6a7a" line={1} /></group> : null}
+  {fin ? <group position={[-4.4 + Math.sin(t * 0.55) * 0.8, 3.25, -8.9]} rotation={[0, 0, -0.42]}><Box p={[0, 0, 0]} s={[0.75, 2.9, 0.3]} color="#42566a" line={1} /></group> : null}
 </>);
 const Surfboard = ({ p, rot = 0.18, broken = false }: { p: V3; rot?: number; broken?: boolean }) => (
   <group position={p} rotation={[0, 0, rot]}>
-    <Box p={[0, broken ? 1.35 : 2.15, 0]} s={[1.05, broken ? 2.7 : 4.3, 0.18]} color="#f2f5f7" line={1} />
-    <Box p={[0, broken ? 1.35 : 2.15, 0.13]} s={[0.34, broken ? 2.5 : 4.0, 0.08]} color="#e5233a" line={0} />
-    {broken ? <Box p={[0.28, 2.62, 0.16]} s={[0.55, 0.42, 0.08]} color="#0a2233" line={0} /> : null}
+    <Box p={[0, broken ? 1.15 : 1.8, 0]} s={[0.95, broken ? 2.3 : 3.6, 0.18]} color="#f2f5f7" line={1} />
+    <Box p={[0, broken ? 1.15 : 1.8, 0.13]} s={[0.26, broken ? 2.1 : 3.3, 0.08]} color="#1a9aaa" line={0} />
+    {broken ? <Box p={[0.24, 2.18, 0.16]} s={[0.55, 0.42, 0.08]} color="#0a2233" line={0} /> : null}
   </group>
 );
-const Tower = ({ x = 6.9 }: { x?: number }) => (<group position={[x, 0, -4.6]}>
+const Tower = ({ x = 5.4 }: { x?: number }) => (<group position={[x, 0, -4.6]}>
   <Box p={[-1.05, 1.8, 0]} s={[0.28, 3.6, 0.28]} color="#8a6a4a" line={1} />
   <Box p={[1.05, 1.8, 0]} s={[0.28, 3.6, 0.28]} color="#8a6a4a" line={1} />
   <Box p={[0, 4.15, 0]} s={[3.1, 1.7, 2.2]} color="#f2e2c4" line={1} />
@@ -84,11 +84,11 @@ const Tower = ({ x = 6.9 }: { x?: number }) => (<group position={[x, 0, -4.6]}>
 const K1: Key[] = [{ t: 0, pos: [0, 4.4, 11.9], look: [0, 4.6, -6], fov: 60 }, { t: 3.52, pos: [0, 4.2, 10.5], look: [0, 4.6, -6], fov: 58 }];
 const S1 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K1} impacts={[[0.3, 0.12]]} /><Lights warm="#ffe9c4" />
-  <Floor kind="tile" a="#e8cf9a" b="#dbc084" unit={2.6} w={56} d={46} />
+  <Floor kind="tile" a="#e8cf9a" b="#dbc084" unit={5.2} w={56} d={46} />
   <Ocean t={t} />
-  <Person p={[-3.3, 0, -1.7]} h={4.4} look={surfer} f={f} pose={{ mood: "worry", arms: "chest", nerv: 0.35, lookX: 0.5 }} />
-  <Person p={[3.3, 0, -1.7]} h={4.2} look={local} f={f} pose={{ mood: "shock", arms: "head", nerv: 0.55, sweat: 0.7, lookX: -0.5 }} />
-  <Surfboard p={[-1.75, 0, -1.45]} />
+  <Person p={[-2.55, 0, -1.7]} h={5.0} look={surfer} f={f} pose={{ mood: "worry", arms: "chest", nerv: 0.35, lookX: 0.5 }} />
+  <Person p={[2.55, 0, -1.7]} h={4.8} look={local} f={f} pose={{ mood: "shock", arms: "head", nerv: 0.55, sweat: 0.7, lookX: -0.5 }} />
+  <Surfboard p={[-1.25, 0, -1.45]} />
   <B k={pop(t, 0.1)} frame="#e5233a" lines={[{ t: "22 YEARS OLD.", s: 104, c: "#ffd36a" }, { t: "A 3-METRE", s: 92, c: "#f5f7fa" }, { t: "WHITE SHARK.", s: 92, c: "#ff9a8a" }]} />
 </>);
 
@@ -96,84 +96,84 @@ const S1 = ({ t, f }: Ctx) => (<>
 const K2: Key[] = [{ t: 3.52, pos: [-1.2, 4.4, 11.3], look: [0, 4.4, -6], fov: 60 }, { t: 9.74, pos: [-0.4, 4.2, 9.9], look: [0, 4.4, -6], fov: 58 }];
 const S2 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K2} impacts={[[3.7, 0.09], [5.9, 0.09], [8.3, 0.1]]} /><Lights warm="#ffe9c4" />
-  <Floor kind="tile" a="#e8cf9a" b="#dbc084" unit={2.6} w={58} d={48} />
+  <Floor kind="tile" a="#e8cf9a" b="#dbc084" unit={5.2} w={58} d={48} />
   <Ocean t={t} fin={false} /><Tower />
   <Plant p={[-6.8, 0, -2.6]} />
-  <Person p={[-3.3, 0, -1.7]} h={4.4} look={surfer} f={f} pose={{ mood: "worry", arms: "down", lookX: 0.5 }} />
-  <Person p={[3.3, 0, -1.7]} h={4.2} look={local} f={f} pose={{ mood: "worry", arms: "chest", nerv: 0.4, lookX: -0.5 }} />
-  <Surfboard p={[-1.75, 0, -1.45]} />
-  {t < 5.8 ? <B k={pop(t, 3.7)} frame="#ffd36a" lines={[{ t: "PHILLIP DAVIES", s: 92, c: "#ffd36a" }, { t: "SUNDAY MORNING", s: 88, c: "#f5f7fa" }]} /> : null}
-  {t >= 5.8 && t < 8.2 ? <B k={pop(t, 5.9)} frame="#8ae8ff" lines={[{ t: "HANDKERCHIEF BEACH", s: 70, c: "#8ae8ff" }, { t: "UNPATROLLED", s: 100, c: "#f5f7fa" }]} /> : null}
-  {t >= 8.2 ? <B k={pop(t, 8.3)} frame="#ffd36a" lines={[{ t: "NEAR NAROOMA", s: 92, c: "#ffd36a" }, { t: "NEW SOUTH WALES", s: 80, c: "#f5f7fa" }]} /> : null}
+  <Person p={[-2.55, 0, -1.7]} h={5.0} look={surfer} f={f} pose={{ mood: "worry", arms: "down", lookX: 0.5 }} />
+  <Person p={[2.55, 0, -1.7]} h={4.8} look={local} f={f} pose={{ mood: "worry", arms: "chest", nerv: 0.4, lookX: -0.5 }} />
+  <Surfboard p={[-1.25, 0, -1.45]} />
+  {t < 5.65 ? <B k={pop(t, 3.7)} frame="#ffd36a" lines={[{ t: "PHILLIP DAVIES", s: 92, c: "#ffd36a" }, { t: "SUNDAY MORNING", s: 88, c: "#f5f7fa" }]} /> : null}
+  {t >= 5.65 && t < 8.05 ? <B k={pop(t, 5.65)} frame="#8ae8ff" lines={[{ t: "HANDKERCHIEF BEACH", s: 70, c: "#8ae8ff" }, { t: "UNPATROLLED", s: 100, c: "#f5f7fa" }]} /> : null}
+  {t >= 8.05 ? <B k={pop(t, 8.05)} frame="#ffd36a" lines={[{ t: "NEAR NAROOMA", s: 92, c: "#ffd36a" }, { t: "NEW SOUTH WALES", s: 80, c: "#f5f7fa" }]} /> : null}
 </>);
 
 /* S3 9.74-14.94 7:40 emergency, did not resurface */
 const K3: Key[] = [{ t: 9.74, pos: [0, 4.4, 11.1], look: [0, 4.4, -6], fov: 60 }, { t: 14.94, pos: [0, 4.2, 10.0], look: [0, 4.4, -6], fov: 58 }];
 const S3 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K3} impacts={[[9.9, 0.1], [12.7, 0.09], [14.0, 0.1]]} /><Lights warm="#ffd8c4" />
-  <Floor kind="tile" a="#dcc090" b="#cbb078" unit={2.6} w={58} d={48} />
+  <Floor kind="tile" a="#dcc090" b="#cbb078" unit={5.2} w={58} d={48} />
   <Ocean t={t} />
-  <Person p={[-3.3, 0, -1.7]} h={4.4} look={rescuer} f={f} pose={{ mood: "shock", arms: "point", armK: 0.92, armR: [0.92, 0.5], nerv: 0.45, lookX: 0.5 }} />
-  <Person p={[3.3, 0, -1.7]} h={4.2} look={local} f={f} pose={{ mood: "shock", arms: "head", nerv: 0.6, sweat: 0.85, lookX: -0.5 }} />
-  {t < 12.6 ? <B k={pop(t, 9.9)} frame="#e5233a" lines={[{ t: "7:40 AM", s: 124, c: "#ff9a8a" }, { t: "EMERGENCY CALL", s: 88, c: "#f5f7fa" }]} /> : null}
-  {t >= 12.6 ? <B k={pop(t, 12.7)} frame="#ffd36a" lines={[{ t: "HE DID NOT", s: 100, c: "#ffd36a" }, { t: "RESURFACE", s: 112, c: "#f5f7fa" }]} /> : null}
+  <Person p={[-2.55, 0, -1.7]} h={5.0} look={rescuer} f={f} pose={{ mood: "shock", arms: "point", armK: 0.92, armR: [0.92, 0.5], nerv: 0.45, lookX: 0.5 }} />
+  <Person p={[2.55, 0, -1.7]} h={4.8} look={local} f={f} pose={{ mood: "shock", arms: "head", nerv: 0.6, sweat: 0.85, lookX: -0.5 }} />
+  {t < 12.45 ? <B k={pop(t, 9.9)} frame="#e5233a" lines={[{ t: "7:40 AM", s: 124, c: "#ff9a8a" }, { t: "EMERGENCY CALL", s: 88, c: "#f5f7fa" }]} /> : null}
+  {t >= 12.45 ? <B k={pop(t, 12.45)} frame="#ffd36a" lines={[{ t: "HE DID NOT", s: 100, c: "#ffd36a" }, { t: "RESURFACE", s: 112, c: "#f5f7fa" }]} /> : null}
 </>);
 
 /* S4 14.94-18.59 search, board found */
 const K4: Key[] = [{ t: 14.94, pos: [0, 4.4, 11.1], look: [0, 4.4, -6], fov: 60 }, { t: 18.59, pos: [0, 4.2, 9.8], look: [0, 4.4, -6], fov: 58 }];
 const S4 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K4} impacts={[[15.1, 0.09], [17.0, 0.1]]} /><Lights warm="#cfe8ff" />
-  <Floor kind="tile" a="#d8c498" b="#c8b284" unit={2.6} w={58} d={48} />
+  <Floor kind="tile" a="#d8c498" b="#c8b284" unit={5.2} w={58} d={48} />
   <Ocean t={t} fin={false} />
-  <Person p={[-3.3, 0, -1.7]} h={4.4} look={rescuer} f={f} pose={{ mood: "worry", arms: "point", armK: 0.9, armR: [0.9, 0.45], nerv: 0.4, lookX: 0.5 }} />
-  <Person p={[3.3, 0, -1.7]} h={4.2} look={official} f={f} pose={{ mood: "deadpan", arms: "chest", lookX: -0.5 }} />
+  <Person p={[-2.55, 0, -1.7]} h={5.0} look={rescuer} f={f} pose={{ mood: "worry", arms: "point", armK: 0.9, armR: [0.9, 0.45], nerv: 0.4, lookX: 0.5 }} />
+  <Person p={[2.55, 0, -1.7]} h={4.8} look={official} f={f} pose={{ mood: "deadpan", arms: "chest", lookX: -0.5 }} />
   <Surfboard p={[0.2, 0, -2.0]} rot={-0.32} broken />
-  {t < 16.9 ? <B k={pop(t, 15.1)} frame="#8ae8ff" lines={[{ t: "A SEARCH", s: 104, c: "#8ae8ff" }, { t: "FOLLOWED", s: 104, c: "#f5f7fa" }]} /> : null}
-  {t >= 16.9 ? <B k={pop(t, 17.0)} frame="#ffd36a" lines={[{ t: "HIS SURFBOARD", s: 92, c: "#ffd36a" }, { t: "WAS FOUND", s: 104, c: "#f5f7fa" }]} /> : null}
+  {t < 16.75 ? <B k={pop(t, 15.1)} frame="#8ae8ff" lines={[{ t: "A SEARCH", s: 104, c: "#8ae8ff" }, { t: "FOLLOWED", s: 104, c: "#f5f7fa" }]} /> : null}
+  {t >= 16.75 ? <B k={pop(t, 16.75)} frame="#ffd36a" lines={[{ t: "HIS SURFBOARD", s: 92, c: "#ffd36a" }, { t: "WAS FOUND", s: 104, c: "#f5f7fa" }]} /> : null}
 </>);
 
 /* S5 18.59-25.65 payoff: bite marks 2.8-3.2m white shark */
 const K5: Key[] = [{ t: 18.59, pos: [0, 4.4, 11.3], look: [0, 4.4, -6], fov: 60 }, { t: 25.65, pos: [0, 4.2, 9.8], look: [0, 4.4, -6], fov: 58 }];
 const S5 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K5} impacts={[[18.8, 0.1], [21.1, 0.11], [23.1, 0.11]]} /><Lights warm="#e8f4ff" />
-  <Floor kind="tile" a="#c8d4dc" b="#b4c2cc" unit={2.6} w={58} d={48} />
+  <Floor kind="tile" a="#c8d4dc" b="#b4c2cc" unit={5.2} w={58} d={48} />
   <Box p={[0, 5.2, -11]} s={[30, 10.4, 0.5]} color="#20384c" line={0} />
   <Glow p={[0, 7.4, -9.5]} r={3.6} color="#8ae8ff" o={0.35} />
-  <Person p={[-3.3, 0, -1.7]} h={4.4} look={scientist} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.94, armR: [0.94, 0.5], lookX: 0.5 }} />
-  <Person p={[3.3, 0, -1.7]} h={4.2} look={official} f={f} pose={{ mood: "worry", arms: "chest", nerv: 0.35, lookX: -0.5 }} />
+  <Person p={[-2.55, 0, -1.7]} h={5.0} look={scientist} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.94, armR: [0.94, 0.5], lookX: 0.5 }} />
+  <Person p={[2.55, 0, -1.7]} h={4.8} look={official} f={f} pose={{ mood: "worry", arms: "chest", nerv: 0.35, lookX: -0.5 }} />
   <Surfboard p={[0.1, 0, -2.1]} rot={-0.22} broken />
-  {t < 21.0 ? <B k={pop(t, 18.8)} frame="#8ae8ff" lines={[{ t: "SCIENTISTS READ", s: 84, c: "#8ae8ff" }, { t: "THE BOARD", s: 108, c: "#f5f7fa" }]} /> : null}
-  {t >= 21.0 && t < 23.0 ? <B k={pop(t, 21.1)} frame="#e5233a" lines={[{ t: "BITE MARKS", s: 116, c: "#ff9a8a" }, { t: "TOLD THE STORY", s: 84, c: "#f5f7fa" }]} /> : null}
-  {t >= 23.0 ? <B k={pop(t, 23.1)} frame="#ffd36a" lines={[{ t: "WHITE SHARK", s: 104, c: "#ffd36a" }, { t: "2.8 - 3.2 METRES", s: 84, c: "#f5f7fa" }]} /> : null}
+  {t < 20.85 ? <B k={pop(t, 18.8)} frame="#8ae8ff" lines={[{ t: "SCIENTISTS READ", s: 84, c: "#8ae8ff" }, { t: "THE BOARD", s: 108, c: "#f5f7fa" }]} /> : null}
+  {t >= 20.85 && t < 22.85 ? <B k={pop(t, 20.85)} frame="#e5233a" lines={[{ t: "BITE MARKS", s: 116, c: "#ff9a8a" }, { t: "TOLD THE STORY", s: 84, c: "#f5f7fa" }]} /> : null}
+  {t >= 22.85 ? <B k={pop(t, 22.85)} frame="#ffd36a" lines={[{ t: "WHITE SHARK", s: 104, c: "#ffd36a" }, { t: "2.8 - 3.2 METRES", s: 84, c: "#f5f7fa" }]} /> : null}
 </>);
 
 /* S6 25.65-34.19 first serious Narooma, first fatal since 2014 */
 const K6: Key[] = [{ t: 25.65, pos: [0, 4.4, 11.3], look: [0, 4.4, -6], fov: 60 }, { t: 34.19, pos: [0, 4.2, 9.8], look: [0, 4.4, -6], fov: 58 }];
 const S6 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K6} impacts={[[25.9, 0.1], [29.7, 0.1], [32.1, 0.1]]} /><Lights warm="#ffe9c4" />
-  <Floor kind="tile" a="#e0c898" b="#d0b480" unit={2.6} w={58} d={48} />
+  <Floor kind="tile" a="#e0c898" b="#d0b480" unit={5.2} w={58} d={48} />
   <Ocean t={t} />
-  <Person p={[0, 0, -2.3]} h={4.4} look={official} f={f} pose={{ mood: "deadpan", arms: "chest", lookX: 0 }} />
-  <Person p={[-3.3, 0, -1.7]} h={4.2} look={local} f={f} pose={{ mood: "shock", arms: "chest", nerv: 0.5, sweat: 0.7, lookX: 0.5 }} />
-  <Person p={[3.3, 0, -1.7]} h={4.2} look={rescuer} f={f} pose={{ mood: "worry", arms: "down", nerv: 0.4, lookX: -0.5 }} />
-  {t < 29.6 ? <B k={pop(t, 25.9)} frame="#ffd36a" lines={[{ t: "FIRST SERIOUS", s: 96, c: "#ffd36a" }, { t: "ATTACK RECORDED", s: 80, c: "#f5f7fa" }]} /> : null}
-  {t >= 29.6 && t < 32.0 ? <B k={pop(t, 29.7)} frame="#8ae8ff" lines={[{ t: "IN THE NAROOMA", s: 84, c: "#8ae8ff" }, { t: "AREA", s: 120, c: "#f5f7fa" }]} /> : null}
-  {t >= 32.0 ? <B k={pop(t, 32.1)} frame="#e5233a" lines={[{ t: "FIRST FATAL HERE", s: 84, c: "#ff9a8a" }, { t: "SINCE 2014", s: 112, c: "#f5f7fa" }]} /> : null}
+  <Person p={[0, 0, -2.3]} h={5.0} look={official} f={f} pose={{ mood: "deadpan", arms: "chest", lookX: 0 }} />
+  <Person p={[-2.55, 0, -1.7]} h={4.8} look={local} f={f} pose={{ mood: "shock", arms: "chest", nerv: 0.5, sweat: 0.7, lookX: 0.5 }} />
+  <Person p={[2.55, 0, -1.7]} h={4.8} look={rescuer} f={f} pose={{ mood: "worry", arms: "down", nerv: 0.4, lookX: -0.5 }} />
+  {t < 29.45 ? <B k={pop(t, 25.9)} frame="#ffd36a" lines={[{ t: "FIRST SERIOUS", s: 96, c: "#ffd36a" }, { t: "ATTACK RECORDED", s: 80, c: "#f5f7fa" }]} /> : null}
+  {t >= 29.45 && t < 31.85 ? <B k={pop(t, 29.45)} frame="#8ae8ff" lines={[{ t: "IN THE NAROOMA", s: 84, c: "#8ae8ff" }, { t: "AREA", s: 120, c: "#f5f7fa" }]} /> : null}
+  {t >= 31.85 ? <B k={pop(t, 31.85)} frame="#e5233a" lines={[{ t: "FIRST FATAL HERE", s: 84, c: "#ff9a8a" }, { t: "SINCE 2014", s: 112, c: "#f5f7fa" }]} /> : null}
 </>);
 
 /* S7 34.19-39.71 no lifeguards, young local, brand */
 const K7: Key[] = [{ t: 34.19, pos: [0, 4.5, 11.5], look: [0, 4.5, -6], fov: 60 }, { t: 39.71, pos: [0, 4.3, 10.1], look: [0, 4.5, -6], fov: 58 }];
 const S7 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K7} impacts={[[34.4, 0.1], [36.0, 0.09]]} /><Lights warm="#ffe0c4" />
-  <Floor kind="tile" a="#e8cf9a" b="#dbc084" unit={2.6} w={60} d={52} />
-  <Ocean t={t} fin={false} /><Tower x={-6.9} />
+  <Floor kind="tile" a="#e8cf9a" b="#dbc084" unit={5.2} w={60} d={52} />
+  <Ocean t={t} fin={false} /><Tower x={-5.4} />
   <Plant p={[6.8, 0, -2.6]} />
-  <Person p={[-3.3, 0, -1.9]} h={4.2} look={local} f={f} pose={{ mood: "worry", arms: "chest", nerv: 0.35, lookX: 0.5 }} />
-  <Person p={[3.3, 0, -1.9]} h={4.2} look={surfer} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.5 }} />
-  <Surfboard p={[1.75, 0, -1.6]} rot={-0.16} />
-  {t < 35.9 ? <B k={pop(t, 34.4)} frame="#e5233a" lines={[{ t: "NO LIFEGUARDS", s: 100, c: "#ff9a8a" }, { t: "ON THAT BEACH", s: 92, c: "#f5f7fa" }]} /> : null}
-  {t >= 35.9 && t < 38.05 ? <B k={pop(t, 36.0)} frame="#ffd36a" lines={[{ t: "A YOUNG LOCAL,", s: 88, c: "#ffd36a" }, { t: "DOING WHAT HE LOVED", s: 68, c: "#f5f7fa" }]} /> : null}
-  {t >= 38.05 ? <group position={[0, 7.7, -5.2]} scale={[pop(t, 38.2), pop(t, 38.2), 1]}><Sign p={[0, 0, 0]} s={[12.6, 2.4]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={170} frame="#7a4a8c" /></group> : null}
+  <Person p={[-2.55, 0, -1.9]} h={4.8} look={local} f={f} pose={{ mood: "worry", arms: "chest", nerv: 0.35, lookX: 0.5 }} />
+  <Person p={[2.55, 0, -1.9]} h={4.8} look={surfer} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.5 }} />
+  <Surfboard p={[1.35, 0, -1.6]} rot={-0.16} />
+  {t < 35.75 ? <B k={pop(t, 34.4)} frame="#e5233a" lines={[{ t: "NO LIFEGUARDS", s: 100, c: "#ff9a8a" }, { t: "ON THAT BEACH", s: 92, c: "#f5f7fa" }]} /> : null}
+  {t >= 35.75 && t < 37.95 ? <B k={pop(t, 35.75)} frame="#ffd36a" lines={[{ t: "A YOUNG LOCAL,", s: 88, c: "#ffd36a" }, { t: "DOING WHAT HE LOVED", s: 68, c: "#f5f7fa" }]} /> : null}
+  {t >= 38.05 ? <group position={[0, 7.35, -5.2]} scale={[pop(t, 38.2), pop(t, 38.2), 1]}><Sign p={[0, 0, 0]} s={[10.6, 2.0]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={170} frame="#7a4a8c" /></group> : null}
 </>);
 
 const CUTS = [0, 3.52, 9.74, 14.94, 18.59, 25.65, 34.19, 39.71];
