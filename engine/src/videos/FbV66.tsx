@@ -80,9 +80,9 @@ const Candles=()=> (<>{[-4.8,-3.2,-1.6,0,1.6,3.2,4.8].map((x,i)=>(<group key={x}
 const K1: Key[]=[{t:0,pos:[0,4.4,11.9],look:[0,4.6,-6],fov:60},{t:4.36,pos:[0,4.2,10.5],look:[0,4.6,-6],fov:58}];
 const S1=({t,f}:Ctx)=>(<>
  <Cam t={t} keys={K1} impacts={[[0.3,0.08]]}/><Lights warm="#ffd8a8"/>
- <Floor kind="tile" a="#5e4a36" b="#4a3a2a" unit={2.6} w={56} d={46}/><Road/><Vehicle/><Drone x={2.6} y={8.4}/>
- <Person p={[-3.4,0,-1.7]} h={4.2} look={customer} f={f} pose={{mood:"worry",arms:"chest",lookX:0.5}}/>
- <Person p={[3.4,0,-1.7]} h={4.2} look={official} f={f} pose={{mood:"worry",arms:"down",lookX:-0.5}}/>
+ <Floor kind="tile" a="#5e4a36" b="#4a3a2a" unit={2.6} w={56} d={46}/><Road/><Vehicle/><Drone x={0} y={6.9}/>
+ <Person p={[-3.0,0,-1.7]} h={4.2} look={customer} f={f} pose={{mood:"worry",arms:"chest",lookX:0.5}}/>
+ <Person p={[-3.0,0,-1.7]} h={4.2} look={official} f={f} pose={{mood:"worry",arms:"down",lookX:-0.5}}/>
  <B k={pop(t,0.1)} frame="#ffb84a" lines={[{t:"23 CIVILIANS",s:122,c:"#ffb84a"},{t:"ONE DRONE",s:122,c:"#f5f7fa"}]}/>
 </>);
 /* S2 rights group */
@@ -90,8 +90,8 @@ const K2: Key[]=[{t:4.36,pos:[-1,4.4,11.3],look:[0,4.4,-6],fov:60},{t:10.76,pos:
 const S2=({t,f}:Ctx)=>(<>
  <Cam t={t} keys={K2} impacts={[[4.5,0.07],[7.1,0.07],[9.6,0.07]]}/><Lights warm="#ffe9c4"/>
  <Floor kind="tile" a="#4a4238" b="#38302a" unit={2.6} w={58} d={48}/><Road/><Vehicle/>
- <Person p={[-3.4,0,-1.7]} h={4.4} look={official} f={f} pose={{mood:"deadpan",arms:"point",armK:0.9,armR:[0.9,0.5],lookX:0.5}}/>
- <Person p={[3.4,0,-1.7]} h={4.2} look={customer} f={f} pose={{mood:"worry",arms:"chest",lookX:-0.5}}/>
+ <Person p={[-3.0,0,-1.7]} h={4.4} look={official} f={f} pose={{mood:"deadpan",arms:"point",armK:0.9,armR:[0.9,0.5],lookX:0.5}}/>
+ <Person p={[-3.0,0,-1.7]} h={4.2} look={customer} f={f} pose={{mood:"worry",arms:"chest",lookX:-0.5}}/>
  {t<7.0?<B k={pop(t,4.5)} frame="#8ae8ff" lines={[{t:"EMERGENCY",s:104,c:"#8ae8ff"},{t:"LAWYERS REPORT",s:92,c:"#f5f7fa"}]}/>:null}
  {t>=7.0&&t<9.5?<B k={pop(t,7.1)} frame="#ffb84a" lines={[{t:"VEHICLE STRUCK",s:92,c:"#ffb84a"},{t:"WEST KORDOFAN",s:96,c:"#f5f7fa"}]}/>:null}
  {t>=9.5?<B k={pop(t,9.6)} frame="#8ae8ff" lines={[{t:"EVENING OF",s:92,c:"#8ae8ff"},{t:"DECEMBER 4",s:112,c:"#f5f7fa"}]}/>:null}
@@ -101,8 +101,8 @@ const K3: Key[]=[{t:10.76,pos:[0,4.4,11.1],look:[0,4.4,-6],fov:60},{t:17.53,pos:
 const S3=({t,f}:Ctx)=>(<>
  <Cam t={t} keys={K3} impacts={[[10.9,0.07],[14.2,0.08],[15.9,0.07]]}/><Lights warm="#ffd8a8"/>
  <Floor kind="tile" a="#5e4632" b="#483626" unit={2.6} w={58} d={48}/><Road/><Vehicle/><Candles/>
- <Person p={[-3.4,0,-1.4]} h={4.2} look={customer} f={f} pose={{mood:"worry",arms:"chest",lookX:0.5}}/>
- <Person p={[3.4,0,-1.4]} h={4.2} look={courier} f={f} pose={{mood:"worry",arms:"down",lookX:-0.5}}/>
+ <Person p={[-3.0,0,-1.4]} h={4.2} look={customer} f={f} pose={{mood:"worry",arms:"chest",lookX:0.5}}/>
+ <Person p={[-3.0,0,-1.4]} h={4.2} look={courier} f={f} pose={{mood:"worry",arms:"down",lookX:-0.5}}/>
  {t<14.1?<B k={pop(t,10.9)} frame="#ffd36a" lines={[{t:"HEADING HOME",s:104,c:"#ffd36a"},{t:"FROM A GATHERING",s:84,c:"#f5f7fa"}]}/>:null}
  {t>=14.1&&t<15.8?<B k={pop(t,14.2)} frame="#ffb84a" lines={[{t:"GROUP SAYS",s:96,c:"#ffb84a"},{t:"23 PEOPLE DIED",s:96,c:"#f5f7fa"}]}/>:null}
  {t>=15.8?<B k={pop(t,15.9)} frame="#ffb84a" lines={[{t:"5 CHILDREN",s:108,c:"#ffb84a"},{t:"5 WOMEN",s:108,c:"#f5f7fa"}]}/>:null}
@@ -111,10 +111,10 @@ const S3=({t,f}:Ctx)=>(<>
 const K4: Key[]=[{t:17.53,pos:[0,4.4,11.1],look:[0,4.4,-6],fov:60},{t:21.3,pos:[0,4.2,9.8],look:[0,4.4,-6],fov:58}];
 const S4=({t,f}:Ctx)=>(<>
  <Cam t={t} keys={K4} impacts={[[17.7,0.08],[19.9,0.08]]}/><Lights warm="#ffe9c4"/>
- <Floor kind="tile" a="#2e3a52" b="#222c40" unit={2.6} w={58} d={48}/><Road/><Drone x={0} y={8.6}/>
+ <Floor kind="tile" a="#2e3a52" b="#222c40" unit={2.6} w={58} d={48}/><Road/><Drone x={0} y={6.9}/>
  <Person p={[0,0,-2.3]} h={4.4} look={official} f={f} pose={{mood:"deadpan",arms:"chest",lookX:0}}/>
- <Person p={[-3.4,0,-1.7]} h={4.2} look={customer} f={f} pose={{mood:"worry",arms:"chest",lookX:0.5}}/>
- <Person p={[3.4,0,-1.7]} h={4.2} look={courier} f={f} pose={{mood:"worry",arms:"down",lookX:-0.5}}/>
+ <Person p={[-3.0,0,-1.7]} h={4.2} look={customer} f={f} pose={{mood:"worry",arms:"chest",lookX:0.5}}/>
+ <Person p={[-3.0,0,-1.7]} h={4.2} look={courier} f={f} pose={{mood:"worry",arms:"down",lookX:-0.5}}/>
  {t<19.8?<B k={pop(t,17.7)} frame="#ffd36a" lines={[{t:"WHAT REMAINS",s:100,c:"#ffd36a"},{t:"UNKNOWN?",s:122,c:"#f5f7fa"}]}/>:null}
  {t>=19.8?<B k={pop(t,19.9)} frame="#ffb84a" lines={[{t:"THE TOLL +",s:104,c:"#ffb84a"},{t:"WHO FIRED IT",s:104,c:"#f5f7fa"}]}/>:null}
 </>);
@@ -123,8 +123,8 @@ const K5: Key[]=[{t:21.3,pos:[0,4.4,11.3],look:[0,4.4,-6],fov:60},{t:26.72,pos:[
 const S5=({t,f}:Ctx)=>(<>
  <Cam t={t} keys={K5} impacts={[[21.5,0.07],[24.2,0.07],[25.6,0.08]]}/><Lights warm="#ffe9c4"/>
  <Floor kind="tile" a="#463a52" b="#352c40" unit={2.6} w={58} d={48}/><Road/>
- <Person p={[-3.4,0,-1.7]} h={4.4} look={official} f={f} pose={{mood:"deadpan",arms:"point",armK:0.95,armR:[0.95,0.5],lookX:0.5}}/>
- <Person p={[3.4,0,-1.7]} h={4.4} look={hacker} f={f} pose={{mood:"deadpan",arms:"chest",lookX:-0.5}}/>
+ <Person p={[-3.0,0,-1.7]} h={4.4} look={official} f={f} pose={{mood:"deadpan",arms:"point",armK:0.95,armR:[0.95,0.5],lookX:0.5}}/>
+ <Person p={[-3.0,0,-1.7]} h={4.4} look={hacker} f={f} pose={{mood:"deadpan",arms:"chest",lookX:-0.5}}/>
  {t<24.1?<B k={pop(t,21.5)} frame="#c4a8ff" lines={[{t:"TASIS ACCUSED",s:100,c:"#c4a8ff"},{t:"SUDAN'S ARMY",s:100,c:"#f5f7fa"}]}/>:null}
  {t>=24.1&&t<25.5?<B k={pop(t,24.2)} frame="#ffb84a" lines={[{t:"AN ACCUSATION",s:96,c:"#ffb84a"},{t:"NOT A VERDICT",s:96,c:"#f5f7fa"}]}/>:null}
  {t>=25.5?<B k={pop(t,25.6)} frame="#ffb84a" lines={[{t:"CLAIMED TOLL:",s:92,c:"#ffb84a"},{t:"30 KILLED",s:118,c:"#f5f7fa"}]}/>:null}
@@ -134,8 +134,8 @@ const K6: Key[]=[{t:26.72,pos:[0,4.4,11.3],look:[0,4.4,-6],fov:60},{t:31.78,pos:
 const S6=({t,f}:Ctx)=>(<>
  <Cam t={t} keys={K6} impacts={[[26.9,0.07],[28.8,0.07],[30.8,0.07]]}/><Lights warm="#cfe8ff"/>
  <Floor kind="tile" a="#2a3e52" b="#1e2e40" unit={2.6} w={58} d={48}/><Road/><Candles/>
- <Person p={[-3.4,0,-1.4]} h={4.4} look={hacker} f={f} pose={{mood:"deadpan",arms:"chest",lookX:0.5}}/>
- <Person p={[3.4,0,-1.4]} h={4.2} look={official} f={f} pose={{mood:"worry",arms:"down",lookX:-0.5}}/>
+ <Person p={[-3.0,0,-1.4]} h={4.4} look={hacker} f={f} pose={{mood:"deadpan",arms:"chest",lookX:0.5}}/>
+ <Person p={[-3.0,0,-1.4]} h={4.2} look={official} f={f} pose={{mood:"worry",arms:"down",lookX:-0.5}}/>
  {t<28.7?<B k={pop(t,26.9)} frame="#8ae8ff" lines={[{t:"ARMY: NO",s:108,c:"#8ae8ff"},{t:"COMMENT",s:118,c:"#f5f7fa"}]}/>:null}
  {t>=28.7&&t<30.7?<B k={pop(t,28.8)} frame="#ffd36a" lines={[{t:"AFP COULD NOT",s:96,c:"#ffd36a"},{t:"VERIFY NUMBERS",s:96,c:"#f5f7fa"}]}/>:null}
  {t>=30.7?<B k={pop(t,30.8)} frame="#ffb84a" lines={[{t:"TOLL UNVERIFIED",s:92,c:"#ffb84a"},{t:"CLAIMS ONLY",s:104,c:"#f5f7fa"}]}/>:null}
@@ -145,8 +145,8 @@ const K7: Key[]=[{t:31.78,pos:[0,4.4,11.1],look:[0,4.4,-6],fov:60},{t:37.42,pos:
 const S7=({t,f}:Ctx)=>(<>
  <Cam t={t} keys={K7} impacts={[[32,0.07],[34.8,0.07],[36.4,0.07]]}/><Lights warm="#ffd8a8"/>
  <Floor kind="tile" a="#5e4632" b="#483626" unit={2.6} w={58} d={48}/><Road/><Candles/>
- <Person p={[-3.4,0,-1.4]} h={4.2} look={customer} f={f} pose={{mood:"worry",arms:"chest",lookX:0.5}}/>
- <Person p={[3.4,0,-1.4]} h={4.2} look={courier} f={f} pose={{mood:"worry",arms:"chest",lookX:-0.5}}/>
+ <Person p={[-3.0,0,-1.4]} h={4.2} look={customer} f={f} pose={{mood:"worry",arms:"chest",lookX:0.5}}/>
+ <Person p={[-3.0,0,-1.4]} h={4.2} look={courier} f={f} pose={{mood:"worry",arms:"chest",lookX:-0.5}}/>
  {t<34.7?<B k={pop(t,32)} frame="#ffd36a" lines={[{t:"SUDAN'S WAR",s:108,c:"#ffd36a"},{t:"SINCE APRIL 2023",s:92,c:"#f5f7fa"}]}/>:null}
  {t>=34.7&&t<36.3?<B k={pop(t,34.8)} frame="#ffb84a" lines={[{t:"TENS OF THOUSANDS",s:80,c:"#ffb84a"},{t:"KILLED",s:118,c:"#f5f7fa"}]}/>:null}
  {t>=36.3?<B k={pop(t,36.4)} frame="#ffb84a" lines={[{t:"MILLIONS",s:118,c:"#ffb84a"},{t:"DISPLACED",s:118,c:"#f5f7fa"}]}/>:null}
@@ -159,8 +159,8 @@ const S8=({t,f}:Ctx)=>(<>
  <Box p={[0,5.8,-11]} s={[27,11.6,0.4]} color="#241a12" line={0}/><Road/><Candles/>
  <StreetLamp p={[-8.6,0,-3.6]}/><StreetLamp p={[8.6,0,-3.6]}/>
  <Plant p={[-6.8,0,-2.6]}/><Plant p={[6.8,0,-2.6]}/>
- <Person p={[-3.4,0,-1.6]} h={4.2} look={customer} f={f} pose={{mood:"worry",arms:"chest",lookX:0.5}}/>
- <Person p={[3.4,0,-1.6]} h={4.2} look={official} f={f} pose={{mood:"worry",arms:"chest",lookX:-0.5}}/>
+ <Person p={[-3.0,0,-1.6]} h={4.2} look={customer} f={f} pose={{mood:"worry",arms:"chest",lookX:0.5}}/>
+ <Person p={[-3.0,0,-1.6]} h={4.2} look={official} f={f} pose={{mood:"worry",arms:"chest",lookX:-0.5}}/>
  {t<39.6?<B k={pop(t,37.6)} frame="#ffd36a" lines={[{t:"FAMILIES DESERVE",s:88,c:"#ffd36a"},{t:"ANSWERS",s:118,c:"#f5f7fa"}]}/>:null}
  {t>=39.6&&t<40.9?<B k={pop(t,39.7)} frame="#ffb84a" lines={[{t:"THEY WERE SIMPLY",s:84,c:"#ffb84a"},{t:"GOING HOME",s:112,c:"#f5f7fa"}]}/>:null}
  {t>=40.9?<group position={[0,7.7,-5.2]} scale={[pop(t,41.05),pop(t,41.05),1]}><Sign p={[0,0,0]} s={[12.6,2.4]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={170} frame="#7a4a8c"/></group>:null}
