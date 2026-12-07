@@ -162,7 +162,7 @@ const S4 = ({ t, f }: Ctx) => {
   return (<>
     <Cam t={t} keys={K4} impacts={[[15.4, 0.1], [17.7, 0.1], [20.4, 0.12]]} /><Lights warm="#ffe9c4" />
     <Sea />
-    <Jet p={[4.6, 8.4 - Math.max(0, t - 15.03) * 0.35, -7.2]} rz={-0.7} flip={-1} />
+    {t < 17.4 ? <Jet p={[5.0, 8.2 - Math.max(0, t - 15.03) * 0.5, -7.2]} rz={-0.7} flip={-1} /> : null}
     <group position={[1.9, 6.3 - clamp((t - 15.4) / 2.2) * 2.6, -5.4]}>
       <Box p={[0, 0.85, 0]} s={[2.5, 0.35, 1.1]} color="#ff8a3a" line={1} />
       <Box p={[-0.95, 0.25, 0]} s={[0.09, 1.1, 0.09]} color="#f5f7fa" line={0} />
@@ -184,7 +184,7 @@ const S5 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K5} impacts={[[23.4, 0.09], [25.0, 0.1], [28.7, 0.1]]} /><Lights warm="#d8ffd8" />
   <Sea /><Glow p={[0, 6.5, -9]} r={4.0} color="#2fd46a" o={0.3} />
   <Boat p={[-3.4, 0.15, -4.4]} />
-  <Heli p={[4.2, 7.8, -6.6]} f={f} />
+  <Heli p={[3.7, 7.0, -6.6]} f={f} />
   <Person p={[-3.3, 0, -1.7]} h={4.4} look={pilot} f={f} pose={{ mood: "grin", arms: "point", armK: 0.9, armR: [0.9, 0.7], lookX: 0.5 }} />
   <Person p={[3.3, 0, -1.7]} h={4.2} look={spokesman} f={f} pose={{ mood: "deadpan", arms: "chest", lookX: -0.5 }} />
   {t < 24.6 ? <B k={pop(t, 23.4)} frame="#2fd46a" lines={[{ t: "SURVIVED", s: 118, c: "#8ae8a8" }, { t: "GOOD CONDITION", s: 92, c: "#f5f7fa" }]} /> : null}
@@ -228,10 +228,7 @@ const S8 = ({ t, f }: Ctx) => (<>
   <Floor kind="tile" a="#3a2a3e" b="#2c2030" unit={2.6} w={60} d={52} />
   <Box p={[0, 5.8, -11]} s={[27, 11.6, 0.4]} color="#1a1226" line={0} />
   <City />
-  <Jet p={[-4.8, 6.2, -7.6]} rz={-0.45} />
-  <Jet p={[-1.6, 7.0, -8.2]} rz={-0.45} flip={-1} />
-  <Jet p={[1.6, 7.0, -8.2]} rz={-0.45} />
-  <Jet p={[4.8, 6.2, -7.6]} rz={-0.45} flip={-1} />
+{t < 42.7 ? <><Jet p={[-4.8, 6.2, -7.6]} rz={-0.45} /><Jet p={[-1.6, 7.0, -8.2]} rz={-0.45} flip={-1} /><Jet p={[1.6, 7.0, -8.2]} rz={-0.45} /><Jet p={[4.8, 6.2, -7.6]} rz={-0.45} flip={-1} /></> : null}
   <StreetLamp p={[-8.6, 0, -3.6]} /><StreetLamp p={[8.6, 0, -3.6]} />
   <Plant p={[-6.8, 0, -2.6]} /><Plant p={[6.8, 0, -2.6]} />
   <Person p={[-3.3, 0, -1.9]} h={4.2} look={pilot} f={f} pose={{ mood: "worry", arms: "chest", nerv: 0.4, lookX: 0.5 }} />
