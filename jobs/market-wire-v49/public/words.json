@@ -1,0 +1,807 @@
+[
+ {
+  "word": "Two",
+  "start": 0.0,
+  "end": 0.18
+ },
+ {
+  "word": "thousand",
+  "start": 0.18,
+  "end": 0.53
+ },
+ {
+  "word": "seventy-seven",
+  "start": 0.53,
+  "end": 1.19
+ },
+ {
+  "word": "points",
+  "start": 1.19,
+  "end": 1.48
+ },
+ {
+  "word": "gone",
+  "start": 1.48,
+  "end": 1.81
+ },
+ {
+  "word": "in",
+  "start": 1.81,
+  "end": 1.99
+ },
+ {
+  "word": "one",
+  "start": 1.99,
+  "end": 2.4
+ },
+ {
+  "word": "day",
+  "start": 2.4,
+  "end": 2.69
+ },
+ {
+  "word": "Taiwan",
+  "start": 2.78,
+  "end": 3.15
+ },
+ {
+  "word": "just",
+  "start": 3.15,
+  "end": 3.36
+ },
+ {
+  "word": "crashed",
+  "start": 3.36,
+  "end": 3.85
+ },
+ {
+  "word": "five",
+  "start": 3.85,
+  "end": 4.18
+ },
+ {
+  "word": "point",
+  "start": 4.18,
+  "end": 4.42
+ },
+ {
+  "word": "one",
+  "start": 4.42,
+  "end": 4.59
+ },
+ {
+  "word": "percent",
+  "start": 4.59,
+  "end": 4.98
+ },
+ {
+  "word": "and",
+  "start": 4.98,
+  "end": 5.26
+ },
+ {
+  "word": "one",
+  "start": 5.26,
+  "end": 5.68
+ },
+ {
+  "word": "chip",
+  "start": 5.68,
+  "end": 5.89
+ },
+ {
+  "word": "giant",
+  "start": 5.89,
+  "end": 6.25
+ },
+ {
+  "word": "did",
+  "start": 6.25,
+  "end": 6.44
+ },
+ {
+  "word": "nearly",
+  "start": 6.44,
+  "end": 6.69
+ },
+ {
+  "word": "half",
+  "start": 6.69,
+  "end": 7.07
+ },
+ {
+  "word": "the",
+  "start": 7.07,
+  "end": 7.14
+ },
+ {
+  "word": "damage",
+  "start": 7.14,
+  "end": 7.57
+ },
+ {
+  "word": "The",
+  "start": 7.74,
+  "end": 7.8
+ },
+ {
+  "word": "Taiex",
+  "start": 7.8,
+  "end": 8.26
+ },
+ {
+  "word": "closed",
+  "start": 8.26,
+  "end": 8.57
+ },
+ {
+  "word": "Monday",
+  "start": 8.57,
+  "end": 8.9
+ },
+ {
+  "word": "down",
+  "start": 8.9,
+  "end": 9.17
+ },
+ {
+  "word": "two",
+  "start": 9.17,
+  "end": 9.39
+ },
+ {
+  "word": "thousand",
+  "start": 9.39,
+  "end": 9.74
+ },
+ {
+  "word": "seventy-seven",
+  "start": 9.74,
+  "end": 10.29
+ },
+ {
+  "word": "points",
+  "start": 10.29,
+  "end": 10.64
+ },
+ {
+  "word": "at",
+  "start": 10.64,
+  "end": 10.83
+ },
+ {
+  "word": "thirty-eight",
+  "start": 10.83,
+  "end": 11.35
+ },
+ {
+  "word": "thousand",
+  "start": 11.35,
+  "end": 11.82
+ },
+ {
+  "word": "eight",
+  "start": 11.82,
+  "end": 11.98
+ },
+ {
+  "word": "hundred",
+  "start": 11.98,
+  "end": 12.21
+ },
+ {
+  "word": "eighty-six",
+  "start": 12.21,
+  "end": 12.73
+ },
+ {
+  "word": "below",
+  "start": 12.86,
+  "end": 13.28
+ },
+ {
+  "word": "forty",
+  "start": 13.28,
+  "end": 13.58
+ },
+ {
+  "word": "thousand",
+  "start": 13.58,
+  "end": 14.06
+ },
+ {
+  "word": "only",
+  "start": 14.06,
+  "end": 14.31
+ },
+ {
+  "word": "the",
+  "start": 14.31,
+  "end": 14.4
+ },
+ {
+  "word": "fourth",
+  "start": 14.4,
+  "end": 14.86
+ },
+ {
+  "word": "two-thousand-point",
+  "start": 14.86,
+  "end": 15.59
+ },
+ {
+  "word": "drop",
+  "start": 15.59,
+  "end": 15.84
+ },
+ {
+  "word": "in",
+  "start": 15.84,
+  "end": 15.9
+ },
+ {
+  "word": "its",
+  "start": 15.9,
+  "end": 16.03
+ },
+ {
+  "word": "history",
+  "start": 16.03,
+  "end": 16.52
+ },
+ {
+  "word": "TSMC",
+  "start": 16.69,
+  "end": 17.34
+ },
+ {
+  "word": "fell",
+  "start": 17.34,
+  "end": 17.55
+ },
+ {
+  "word": "five",
+  "start": 17.55,
+  "end": 17.9
+ },
+ {
+  "word": "point",
+  "start": 17.9,
+  "end": 18.15
+ },
+ {
+  "word": "three",
+  "start": 18.15,
+  "end": 18.31
+ },
+ {
+  "word": "percent",
+  "start": 18.31,
+  "end": 18.71
+ },
+ {
+  "word": "to",
+  "start": 18.71,
+  "end": 18.89
+ },
+ {
+  "word": "two",
+  "start": 18.89,
+  "end": 19.18
+ },
+ {
+  "word": "thousand",
+  "start": 19.18,
+  "end": 19.54
+ },
+ {
+  "word": "one",
+  "start": 19.54,
+  "end": 19.75
+ },
+ {
+  "word": "hundred",
+  "start": 19.75,
+  "end": 19.98
+ },
+ {
+  "word": "forty",
+  "start": 19.98,
+  "end": 20.4
+ },
+ {
+  "word": "Taiwan",
+  "start": 20.4,
+  "end": 20.83
+ },
+ {
+  "word": "dollars",
+  "start": 20.83,
+  "end": 21.34
+ },
+ {
+  "word": "contributing",
+  "start": 21.34,
+  "end": 21.76
+ },
+ {
+  "word": "about",
+  "start": 21.76,
+  "end": 21.96
+ },
+ {
+  "word": "nine",
+  "start": 21.96,
+  "end": 22.34
+ },
+ {
+  "word": "hundred",
+  "start": 22.34,
+  "end": 22.58
+ },
+ {
+  "word": "sixty",
+  "start": 22.58,
+  "end": 22.98
+ },
+ {
+  "word": "points",
+  "start": 22.98,
+  "end": 23.46
+ },
+ {
+  "word": "nearly",
+  "start": 23.46,
+  "end": 23.67
+ },
+ {
+  "word": "half",
+  "start": 23.67,
+  "end": 24.01
+ },
+ {
+  "word": "the",
+  "start": 24.01,
+  "end": 24.09
+ },
+ {
+  "word": "fall",
+  "start": 24.09,
+  "end": 24.63
+ },
+ {
+  "word": "Hon",
+  "start": 24.63,
+  "end": 24.83
+ },
+ {
+  "word": "Hai",
+  "start": 24.83,
+  "end": 25.12
+ },
+ {
+  "word": "lost",
+  "start": 25.12,
+  "end": 25.41
+ },
+ {
+  "word": "four",
+  "start": 25.41,
+  "end": 25.63
+ },
+ {
+  "word": "percent",
+  "start": 25.63,
+  "end": 26.21
+ },
+ {
+  "word": "MediaTek",
+  "start": 26.21,
+  "end": 26.74
+ },
+ {
+  "word": "three",
+  "start": 26.74,
+  "end": 26.98
+ },
+ {
+  "word": "point",
+  "start": 26.98,
+  "end": 27.22
+ },
+ {
+  "word": "three",
+  "start": 27.22,
+  "end": 27.61
+ },
+ {
+  "word": "and",
+  "start": 27.61,
+  "end": 28.0
+ },
+ {
+  "word": "Delta",
+  "start": 28.0,
+  "end": 28.28
+ },
+ {
+  "word": "Electronics",
+  "start": 28.28,
+  "end": 28.87
+ },
+ {
+  "word": "hit",
+  "start": 28.87,
+  "end": 29.0
+ },
+ {
+  "word": "the",
+  "start": 29.0,
+  "end": 29.1
+ },
+ {
+  "word": "ten",
+  "start": 29.1,
+  "end": 29.53
+ },
+ {
+  "word": "percent",
+  "start": 29.53,
+  "end": 29.9
+ },
+ {
+  "word": "daily",
+  "start": 29.9,
+  "end": 30.17
+ },
+ {
+  "word": "limit",
+  "start": 30.17,
+  "end": 30.64
+ },
+ {
+  "word": "The",
+  "start": 30.64,
+  "end": 30.74
+ },
+ {
+  "word": "trigger",
+  "start": 30.74,
+  "end": 31.09
+ },
+ {
+  "word": "Nvidia",
+  "start": 31.3,
+  "end": 31.79
+ },
+ {
+  "word": "is",
+  "start": 31.79,
+  "end": 32.06
+ },
+ {
+  "word": "re-evaluating",
+  "start": 32.06,
+  "end": 32.95
+ },
+ {
+  "word": "certain",
+  "start": 32.95,
+  "end": 33.26
+ },
+ {
+  "word": "shipments",
+  "start": 33.26,
+  "end": 33.76
+ },
+ {
+  "word": "of",
+  "start": 33.76,
+  "end": 33.85
+ },
+ {
+  "word": "controlled",
+  "start": 33.85,
+  "end": 34.35
+ },
+ {
+  "word": "products",
+  "start": 34.35,
+  "end": 34.78
+ },
+ {
+  "word": "in",
+  "start": 34.78,
+  "end": 34.86
+ },
+ {
+  "word": "Taiwan",
+  "start": 34.86,
+  "end": 35.4
+ },
+ {
+  "word": "for",
+  "start": 35.66,
+  "end": 35.75
+ },
+ {
+  "word": "compliance",
+  "start": 35.75,
+  "end": 36.35
+ },
+ {
+  "word": "with",
+  "start": 36.35,
+  "end": 36.47
+ },
+ {
+  "word": "U.S",
+  "start": 36.47,
+  "end": 36.8
+ },
+ {
+  "word": "export",
+  "start": 36.8,
+  "end": 37.21
+ },
+ {
+  "word": "rules",
+  "start": 37.21,
+  "end": 37.63
+ },
+ {
+  "word": "while",
+  "start": 37.63,
+  "end": 37.84
+ },
+ {
+  "word": "Taipei",
+  "start": 37.84,
+  "end": 38.34
+ },
+ {
+  "word": "studies",
+  "start": 38.34,
+  "end": 38.68
+ },
+ {
+  "word": "wider",
+  "start": 38.68,
+  "end": 39.17
+ },
+ {
+  "word": "chip",
+  "start": 39.17,
+  "end": 39.43
+ },
+ {
+  "word": "export",
+  "start": 39.43,
+  "end": 39.82
+ },
+ {
+  "word": "controls",
+  "start": 39.82,
+  "end": 40.27
+ },
+ {
+  "word": "and",
+  "start": 40.27,
+  "end": 40.44
+ },
+ {
+  "word": "cooperates",
+  "start": 40.44,
+  "end": 41.02
+ },
+ {
+  "word": "with",
+  "start": 41.02,
+  "end": 41.12
+ },
+ {
+  "word": "U.S",
+  "start": 41.12,
+  "end": 41.4
+ },
+ {
+  "word": "investigators",
+  "start": 41.4,
+  "end": 42.08
+ },
+ {
+  "word": "In",
+  "start": 42.26,
+  "end": 42.41
+ },
+ {
+  "word": "two",
+  "start": 42.41,
+  "end": 42.74
+ },
+ {
+  "word": "sessions",
+  "start": 42.74,
+  "end": 43.23
+ },
+ {
+  "word": "Taiwan",
+  "start": 43.23,
+  "end": 43.7
+ },
+ {
+  "word": "has",
+  "start": 43.7,
+  "end": 43.81
+ },
+ {
+  "word": "lost",
+  "start": 43.81,
+  "end": 44.12
+ },
+ {
+  "word": "three",
+  "start": 44.12,
+  "end": 44.45
+ },
+ {
+  "word": "thousand",
+  "start": 44.45,
+  "end": 44.85
+ },
+ {
+  "word": "one",
+  "start": 44.85,
+  "end": 45.13
+ },
+ {
+  "word": "hundred",
+  "start": 45.13,
+  "end": 45.39
+ },
+ {
+  "word": "fifty-seven",
+  "start": 45.39,
+  "end": 46.09
+ },
+ {
+  "word": "points",
+  "start": 46.09,
+  "end": 46.45
+ },
+ {
+  "word": "about",
+  "start": 46.57,
+  "end": 46.76
+ },
+ {
+  "word": "seven",
+  "start": 46.76,
+  "end": 47.19
+ },
+ {
+  "word": "point",
+  "start": 47.19,
+  "end": 47.39
+ },
+ {
+  "word": "five",
+  "start": 47.39,
+  "end": 47.64
+ },
+ {
+  "word": "percent",
+  "start": 47.64,
+  "end": 48.27
+ },
+ {
+  "word": "Foreign",
+  "start": 48.27,
+  "end": 48.61
+ },
+ {
+  "word": "investors",
+  "start": 48.61,
+  "end": 49.11
+ },
+ {
+  "word": "net",
+  "start": 49.11,
+  "end": 49.44
+ },
+ {
+  "word": "sold",
+  "start": 49.44,
+  "end": 49.83
+ },
+ {
+  "word": "ten",
+  "start": 49.83,
+  "end": 50.18
+ },
+ {
+  "word": "point",
+  "start": 50.18,
+  "end": 50.42
+ },
+ {
+  "word": "seven",
+  "start": 50.42,
+  "end": 50.74
+ },
+ {
+  "word": "billion",
+  "start": 50.74,
+  "end": 51.36
+ },
+ {
+  "word": "Taiwan",
+  "start": 51.36,
+  "end": 51.77
+ },
+ {
+  "word": "dollars",
+  "start": 51.77,
+  "end": 52.13
+ },
+ {
+  "word": "Monday",
+  "start": 52.13,
+  "end": 52.44
+ },
+ {
+  "word": "One",
+  "start": 52.65,
+  "end": 52.93
+ },
+ {
+  "word": "compliance",
+  "start": 52.93,
+  "end": 53.38
+ },
+ {
+  "word": "review",
+  "start": 53.38,
+  "end": 53.84
+ },
+ {
+  "word": "One",
+  "start": 53.84,
+  "end": 54.18
+ },
+ {
+  "word": "island",
+  "start": 54.18,
+  "end": 54.74
+ },
+ {
+  "word": "One",
+  "start": 54.74,
+  "end": 55.03
+ },
+ {
+  "word": "brutal",
+  "start": 55.03,
+  "end": 55.6
+ },
+ {
+  "word": "close",
+  "start": 55.6,
+  "end": 56.06
+ },
+ {
+  "word": "Not",
+  "start": 56.21,
+  "end": 56.62
+ },
+ {
+  "word": "financial",
+  "start": 56.62,
+  "end": 57.08
+ },
+ {
+  "word": "advice",
+  "start": 57.08,
+  "end": 57.55
+ }
+]
