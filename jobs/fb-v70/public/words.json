@@ -1,0 +1,647 @@
+[
+ {
+  "word": "Thirty",
+  "start": 0.0,
+  "end": 0.28
+ },
+ {
+  "word": "years",
+  "start": 0.28,
+  "end": 0.54
+ },
+ {
+  "word": "for",
+  "start": 0.54,
+  "end": 0.65
+ },
+ {
+  "word": "murder",
+  "start": 0.65,
+  "end": 1.02
+ },
+ {
+  "word": "She",
+  "start": 1.18,
+  "end": 1.36
+ },
+ {
+  "word": "walked",
+  "start": 1.36,
+  "end": 1.7
+ },
+ {
+  "word": "out",
+  "start": 1.7,
+  "end": 1.82
+ },
+ {
+  "word": "in",
+  "start": 1.82,
+  "end": 1.89
+ },
+ {
+  "word": "her",
+  "start": 1.89,
+  "end": 1.98
+ },
+ {
+  "word": "daughter's",
+  "start": 1.98,
+  "end": 2.35
+ },
+ {
+  "word": "clothes",
+  "start": 2.35,
+  "end": 2.74
+ },
+ {
+  "word": "Jessica",
+  "start": 2.92,
+  "end": 3.28
+ },
+ {
+  "word": "Lancini",
+  "start": 3.28,
+  "end": 3.84
+ },
+ {
+  "word": "forty-four",
+  "start": 3.84,
+  "end": 4.54
+ },
+ {
+  "word": "a",
+  "start": 4.54,
+  "end": 4.65
+ },
+ {
+  "word": "former",
+  "start": 4.65,
+  "end": 4.97
+ },
+ {
+  "word": "psychiatrist",
+  "start": 4.97,
+  "end": 5.64
+ },
+ {
+  "word": "was",
+  "start": 5.64,
+  "end": 5.8
+ },
+ {
+  "word": "serving",
+  "start": 5.8,
+  "end": 6.08
+ },
+ {
+  "word": "thirty",
+  "start": 6.08,
+  "end": 6.43
+ },
+ {
+  "word": "years",
+  "start": 6.43,
+  "end": 6.82
+ },
+ {
+  "word": "for",
+  "start": 6.82,
+  "end": 6.92
+ },
+ {
+  "word": "killing",
+  "start": 6.92,
+  "end": 7.18
+ },
+ {
+  "word": "her",
+  "start": 7.18,
+  "end": 7.28
+ },
+ {
+  "word": "husband",
+  "start": 7.28,
+  "end": 7.65
+ },
+ {
+  "word": "On",
+  "start": 7.83,
+  "end": 7.94
+ },
+ {
+  "word": "Sunday",
+  "start": 7.94,
+  "end": 8.23
+ },
+ {
+  "word": "afternoon",
+  "start": 8.23,
+  "end": 8.82
+ },
+ {
+  "word": "inside",
+  "start": 8.82,
+  "end": 9.26
+ },
+ {
+  "word": "Haren",
+  "start": 9.26,
+  "end": 9.68
+ },
+ {
+  "word": "prison",
+  "start": 9.68,
+  "end": 9.99
+ },
+ {
+  "word": "in",
+  "start": 9.99,
+  "end": 10.08
+ },
+ {
+  "word": "Brussels",
+  "start": 10.08,
+  "end": 10.65
+ },
+ {
+  "word": "she",
+  "start": 10.65,
+  "end": 10.8
+ },
+ {
+  "word": "met",
+  "start": 10.8,
+  "end": 10.95
+ },
+ {
+  "word": "her",
+  "start": 10.95,
+  "end": 11.04
+ },
+ {
+  "word": "fifteen-year-old",
+  "start": 11.04,
+  "end": 11.82
+ },
+ {
+  "word": "daughter",
+  "start": 11.82,
+  "end": 12.21
+ },
+ {
+  "word": "in",
+  "start": 12.21,
+  "end": 12.31
+ },
+ {
+  "word": "a",
+  "start": 12.31,
+  "end": 12.39
+ },
+ {
+  "word": "private",
+  "start": 12.39,
+  "end": 12.83
+ },
+ {
+  "word": "visiting",
+  "start": 12.83,
+  "end": 13.16
+ },
+ {
+  "word": "room",
+  "start": 13.16,
+  "end": 13.51
+ },
+ {
+  "word": "Then",
+  "start": 13.51,
+  "end": 13.79
+ },
+ {
+  "word": "they",
+  "start": 13.79,
+  "end": 13.91
+ },
+ {
+  "word": "swapped",
+  "start": 13.91,
+  "end": 14.29
+ },
+ {
+  "word": "clothes",
+  "start": 14.29,
+  "end": 14.66
+ },
+ {
+  "word": "Lancini",
+  "start": 14.85,
+  "end": 15.26
+ },
+ {
+  "word": "walked",
+  "start": 15.26,
+  "end": 15.58
+ },
+ {
+  "word": "out",
+  "start": 15.58,
+  "end": 15.68
+ },
+ {
+  "word": "with",
+  "start": 15.68,
+  "end": 15.8
+ },
+ {
+  "word": "her",
+  "start": 15.8,
+  "end": 15.87
+ },
+ {
+  "word": "boyfriend",
+  "start": 15.87,
+  "end": 16.49
+ },
+ {
+  "word": "and",
+  "start": 16.49,
+  "end": 16.67
+ },
+ {
+  "word": "another",
+  "start": 16.67,
+  "end": 16.93
+ },
+ {
+  "word": "daughter",
+  "start": 16.93,
+  "end": 17.42
+ },
+ {
+  "word": "Her",
+  "start": 17.42,
+  "end": 17.51
+ },
+ {
+  "word": "fifteen-year-old",
+  "start": 17.51,
+  "end": 18.16
+ },
+ {
+  "word": "stayed",
+  "start": 18.16,
+  "end": 18.4
+ },
+ {
+  "word": "locked",
+  "start": 18.4,
+  "end": 18.75
+ },
+ {
+  "word": "inside",
+  "start": 18.75,
+  "end": 19.24
+ },
+ {
+  "word": "Ninety",
+  "start": 19.4,
+  "end": 19.73
+ },
+ {
+  "word": "minutes",
+  "start": 19.73,
+  "end": 19.97
+ },
+ {
+  "word": "later",
+  "start": 19.97,
+  "end": 20.31
+ },
+ {
+  "word": "the",
+  "start": 20.31,
+  "end": 20.43
+ },
+ {
+  "word": "getaway",
+  "start": 20.43,
+  "end": 20.82
+ },
+ {
+  "word": "car",
+  "start": 20.82,
+  "end": 21.05
+ },
+ {
+  "word": "was",
+  "start": 21.05,
+  "end": 21.2
+ },
+ {
+  "word": "found",
+  "start": 21.2,
+  "end": 21.43
+ },
+ {
+  "word": "in",
+  "start": 21.43,
+  "end": 21.56
+ },
+ {
+  "word": "Couvin",
+  "start": 21.56,
+  "end": 22.15
+ },
+ {
+  "word": "about",
+  "start": 22.15,
+  "end": 22.41
+ },
+ {
+  "word": "one",
+  "start": 22.41,
+  "end": 22.69
+ },
+ {
+  "word": "hundred",
+  "start": 22.69,
+  "end": 23.0
+ },
+ {
+  "word": "fifteen",
+  "start": 23.0,
+  "end": 23.5
+ },
+ {
+  "word": "kilometres",
+  "start": 23.5,
+  "end": 23.97
+ },
+ {
+  "word": "south",
+  "start": 23.97,
+  "end": 24.38
+ },
+ {
+  "word": "near",
+  "start": 24.38,
+  "end": 24.55
+ },
+ {
+  "word": "France",
+  "start": 24.55,
+  "end": 25.01
+ },
+ {
+  "word": "A",
+  "start": 25.19,
+  "end": 25.25
+ },
+ {
+  "word": "prison",
+  "start": 25.25,
+  "end": 25.55
+ },
+ {
+  "word": "spokesperson",
+  "start": 25.55,
+  "end": 26.26
+ },
+ {
+  "word": "called",
+  "start": 26.26,
+  "end": 26.49
+ },
+ {
+  "word": "the",
+  "start": 26.49,
+  "end": 26.58
+ },
+ {
+  "word": "escape",
+  "start": 26.58,
+  "end": 27.01
+ },
+ {
+  "word": "meticulously",
+  "start": 27.01,
+  "end": 27.83
+ },
+ {
+  "word": "planned",
+  "start": 27.83,
+  "end": 28.21
+ },
+ {
+  "word": "Lancini",
+  "start": 28.4,
+  "end": 28.8
+ },
+ {
+  "word": "is",
+  "start": 28.8,
+  "end": 28.91
+ },
+ {
+  "word": "now",
+  "start": 28.91,
+  "end": 29.12
+ },
+ {
+  "word": "on",
+  "start": 29.12,
+  "end": 29.31
+ },
+ {
+  "word": "Belgium's",
+  "start": 29.31,
+  "end": 29.89
+ },
+ {
+  "word": "and",
+  "start": 29.89,
+  "end": 30.1
+ },
+ {
+  "word": "Europe's",
+  "start": 30.1,
+  "end": 30.54
+ },
+ {
+  "word": "most-wanted",
+  "start": 30.54,
+  "end": 31.25
+ },
+ {
+  "word": "lists",
+  "start": 31.25,
+  "end": 31.62
+ },
+ {
+  "word": "Her",
+  "start": 31.77,
+  "end": 31.86
+ },
+ {
+  "word": "final",
+  "start": 31.86,
+  "end": 32.2
+ },
+ {
+  "word": "appeal",
+  "start": 32.2,
+  "end": 32.57
+ },
+ {
+  "word": "was",
+  "start": 32.57,
+  "end": 32.8
+ },
+ {
+  "word": "rejected",
+  "start": 32.8,
+  "end": 33.25
+ },
+ {
+  "word": "on",
+  "start": 33.25,
+  "end": 33.36
+ },
+ {
+  "word": "December",
+  "start": 33.36,
+  "end": 33.75
+ },
+ {
+  "word": "second",
+  "start": 33.75,
+  "end": 34.35
+ },
+ {
+  "word": "days",
+  "start": 34.35,
+  "end": 34.73
+ },
+ {
+  "word": "before",
+  "start": 34.73,
+  "end": 34.99
+ },
+ {
+  "word": "she",
+  "start": 34.99,
+  "end": 35.1
+ },
+ {
+  "word": "vanished",
+  "start": 35.1,
+  "end": 35.71
+ },
+ {
+  "word": "Her",
+  "start": 35.71,
+  "end": 35.8
+ },
+ {
+  "word": "lawyer",
+  "start": 35.8,
+  "end": 36.26
+ },
+ {
+  "word": "urged",
+  "start": 36.26,
+  "end": 36.6
+ },
+ {
+  "word": "her",
+  "start": 36.6,
+  "end": 36.71
+ },
+ {
+  "word": "to",
+  "start": 36.71,
+  "end": 36.77
+ },
+ {
+  "word": "surrender",
+  "start": 36.77,
+  "end": 37.22
+ },
+ {
+  "word": "by",
+  "start": 37.22,
+  "end": 37.35
+ },
+ {
+  "word": "Tuesday",
+  "start": 37.35,
+  "end": 37.84
+ },
+ {
+  "word": "noon",
+  "start": 37.84,
+  "end": 38.39
+ },
+ {
+  "word": "On",
+  "start": 38.39,
+  "end": 38.49
+ },
+ {
+  "word": "Tuesday",
+  "start": 38.49,
+  "end": 38.91
+ },
+ {
+  "word": "she",
+  "start": 39.05,
+  "end": 39.14
+ },
+ {
+  "word": "was",
+  "start": 39.14,
+  "end": 39.28
+ },
+ {
+  "word": "still",
+  "start": 39.28,
+  "end": 39.62
+ },
+ {
+  "word": "on",
+  "start": 39.62,
+  "end": 39.75
+ },
+ {
+  "word": "the",
+  "start": 39.75,
+  "end": 39.81
+ },
+ {
+  "word": "run",
+  "start": 39.81,
+  "end": 40.14
+ },
+ {
+  "word": "The",
+  "start": 40.3,
+  "end": 40.37
+ },
+ {
+  "word": "Daily",
+  "start": 40.37,
+  "end": 40.77
+ },
+ {
+  "word": "Toon",
+  "start": 40.77,
+  "end": 41.12
+ },
+ {
+  "word": "News",
+  "start": 41.12,
+  "end": 41.58
+ }
+]
