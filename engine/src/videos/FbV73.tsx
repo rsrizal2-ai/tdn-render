@@ -70,8 +70,8 @@ const Stadium = () => (<>
 const Ball = ({ t, x0 = -2.4, y0 = 4.4, dx = 6.5, dy = -1.6, period = 2.2 }: { t: number; x0?: number; y0?: number; dx?: number; dy?: number; period?: number }) => {
   const k = (t % period) / period;
   return <group position={[x0 + dx * k, y0 + dy * k + Math.sin(k * Math.PI) * 0.7, -3.2]}>
-    <Box p={[0, 0, 0]} s={[0.62, 0.62, 0.62]} color="#f5f7fa" line={1} />
-    <Box p={[0, 0, 0.33]} s={[0.5, 0.12, 0.05]} color="#c8102e" line={0} />
+    <Box p={[0, 0, 0]} s={[0.95, 0.95, 0.95]} color="#f5f7fa" line={1} />
+    <Box p={[0, 0, 0.49]} s={[0.75, 0.16, 0.05]} color="#c8102e" line={0} />
   </group>;
 };
 const Court = () => (<>
@@ -82,14 +82,14 @@ const Court = () => (<>
 </>);
 const Money = ({ t }: { t: number }) => (<>
   {[-4.4, -2.2, 0, 2.2, 4.4].map((x, i) => (
-    <group key={x} position={[x, 1.1 + Math.abs(Math.sin(t * 2.4 + i)) * 0.5, -3.6]}>
+    <group key={x} position={[x, 2.6 + Math.abs(Math.sin(t * 2.4 + i)) * 0.5, -3.4]}>
       <Box p={[0, 0, 0]} s={[1.7, 0.85, 0.16]} color="#3f9e5f" line={1} />
       <Box p={[0, 0, 0.1]} s={[0.55, 0.55, 0.05]} color="#d8f2de" line={0} />
     </group>))}
 </>);
 const Bars = () => (<>
-  {[-5.4, -3.6, -1.8, 0, 1.8, 3.6, 5.4].map((x) => <Box key={x} p={[x, 4.6, -4.6]} s={[0.34, 9.2, 0.34]} color="#3a3f4a" line={1} />)}
-  <Box p={[0, 8.9, -4.6]} s={[12.4, 0.4, 0.4]} color="#3a3f4a" line={1} />
+  {[-5.4, -3.6, -1.8, 0, 1.8, 3.6, 5.4].map((x) => <Box key={x} p={[x, 3.4, -4.6]} s={[0.34, 6.8, 0.34]} color="#3a3f4a" line={1} />)}
+  <Box p={[0, 6.7, -4.6]} s={[12.4, 0.4, 0.4]} color="#3a3f4a" line={1} />
 </>);
 const K = (a: number, b: number): Key[] => [{ t: a, pos: [0, 4.4, 11.6], look: [0, 4.5, -6], fov: 60 }, { t: b, pos: [0, 4.2, 10.2], look: [0, 4.5, -6], fov: 58 }];
 
