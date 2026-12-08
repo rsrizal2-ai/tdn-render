@@ -72,7 +72,7 @@ const Cliffs = () => (<>
 const Flames = ({t,x=1.6}:{t:number;x?:number}) => (<group position={[x,0,0]}>
  {[0,1,2].map(i=>{const h=2.6+Math.sin(t*9+i*2.1)*0.55; return <Cyl key={i} p={[-0.9+i*0.9,4.6+h/2,0.4]} rt={0.12} rb={0.62} h={h} color={i===1?"#ffd23a":"#f06414"} line={0}/>;})}
  <Glow p={[0,5.6,0.8]} r={2.1} color="#ff8c2a" o={0.75}/>
- {[0,1,2].map(i=><Ball key={i} p={[-0.6+i*0.7+Math.sin(t*1.4+i)*0.3,7.6+((t*1.1+i*1.3)%2.2),0.2]} r={0.75+i*0.18} color="#3a3f4a"/>)}
+ {[0,1,2].map(i=><Ball key={i} p={[1.5+i*0.55+Math.sin(t*1.4+i)*0.25,7.3+((t*0.9+i*1.1)%1.7),0.2]} r={0.42+i*0.1} color="#3a3f4a"/>)}
 </group>);
 const Tanker = ({t,x=0,z=-7.6,s=1,fire=false,tilt=0}:{t:number;x?:number;z?:number;s?:number;fire?:boolean;tilt?:number}) => (
  <group position={[x,0.85+Math.sin(t*1.6)*0.08,z]} rotation={[0,0,tilt]} scale={[s,s,s]}>
@@ -141,7 +141,7 @@ const S5=({t,f}:Ctx)=>(<>
 const S6=({t,f}:Ctx)=>(<>
  <Cam t={t} keys={K(26.13,32.29)} impacts={[[26.25,0.09],[28.05,0.12],[29.9,0.09]]}/><Lights warm="#cfe8f4"/>
  <Floor kind="tile" a="#16456e" b="#123858" unit={2.6} w={58} d={48}/><Cliffs/><Sea t={t}/><Tanker t={t} z={-8.8} s={0.88}/>
- <Mine x={-4.6}/><Mine x={4.8} y={1.05}/><Mine x={0.4} y={0.75} z={-3.4}/>
+ <Mine x={-4.4} z={-2.7}/><Mine x={4.5} y={1.0} z={-2.7}/><Mine x={0} y={0.8} z={-2.9}/>
  <Person p={[2.7,0,-0.9]} h={4.4} look={officialB} f={f} pose={{mood:"deadpan",arms:"point",armK:0.95,armR:[0.95,0.45],lookX:-0.5}}/>
  <Person p={[-2.7,0,-0.9]} h={4.4} look={officialA} f={f} pose={{mood:"worry",arms:"chest",lookX:0.5}}/>
  {t<27.2?<B k={pop(t,26.25)} frame="#3ecf7a" lines={[{t:"IRAN'S NAVY",s:112,c:"#8af0b8"},{t:"SAYS:",s:116,c:"#f5f7fa"}]}/>:null}
