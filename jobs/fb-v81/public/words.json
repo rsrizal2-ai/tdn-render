@@ -1,0 +1,607 @@
+[
+ {
+  "word": "Nine-two",
+  "start": 0.07,
+  "end": 0.77
+ },
+ {
+  "word": "First",
+  "start": 0.77,
+  "end": 1.08
+ },
+ {
+  "word": "time",
+  "start": 1.08,
+  "end": 1.29
+ },
+ {
+  "word": "ever",
+  "start": 1.29,
+  "end": 1.6
+ },
+ {
+  "word": "The",
+  "start": 1.76,
+  "end": 1.84
+ },
+ {
+  "word": "New",
+  "start": 1.84,
+  "end": 1.99
+ },
+ {
+  "word": "Jersey",
+  "start": 1.99,
+  "end": 2.24
+ },
+ {
+  "word": "Devils",
+  "start": 2.24,
+  "end": 2.59
+ },
+ {
+  "word": "humiliated",
+  "start": 2.59,
+  "end": 3.61
+ },
+ {
+  "word": "the",
+  "start": 3.61,
+  "end": 3.68
+ },
+ {
+  "word": "Rangers",
+  "start": 3.68,
+  "end": 4.19
+ },
+ {
+  "word": "at",
+  "start": 4.19,
+  "end": 4.28
+ },
+ {
+  "word": "Madison",
+  "start": 4.28,
+  "end": 4.67
+ },
+ {
+  "word": "Square",
+  "start": 4.67,
+  "end": 4.94
+ },
+ {
+  "word": "Garden",
+  "start": 4.94,
+  "end": 5.25
+ },
+ {
+  "word": "on",
+  "start": 5.25,
+  "end": 5.35
+ },
+ {
+  "word": "Monday",
+  "start": 5.35,
+  "end": 5.61
+ },
+ {
+  "word": "night",
+  "start": 5.61,
+  "end": 6.02
+ },
+ {
+  "word": "and",
+  "start": 6.02,
+  "end": 6.14
+ },
+ {
+  "word": "the",
+  "start": 6.14,
+  "end": 6.2
+ },
+ {
+  "word": "record",
+  "start": 6.2,
+  "end": 6.53
+ },
+ {
+  "word": "books",
+  "start": 6.53,
+  "end": 6.82
+ },
+ {
+  "word": "broke",
+  "start": 6.82,
+  "end": 7.29
+ },
+ {
+  "word": "with",
+  "start": 7.29,
+  "end": 7.47
+ },
+ {
+  "word": "them",
+  "start": 7.47,
+  "end": 7.64
+ },
+ {
+  "word": "It",
+  "start": 7.81,
+  "end": 7.88
+ },
+ {
+  "word": "was",
+  "start": 7.88,
+  "end": 8.09
+ },
+ {
+  "word": "one-one",
+  "start": 8.09,
+  "end": 8.74
+ },
+ {
+  "word": "early",
+  "start": 8.74,
+  "end": 9.0
+ },
+ {
+  "word": "in",
+  "start": 9.0,
+  "end": 9.07
+ },
+ {
+  "word": "the",
+  "start": 9.07,
+  "end": 9.13
+ },
+ {
+  "word": "second",
+  "start": 9.13,
+  "end": 9.41
+ },
+ {
+  "word": "period",
+  "start": 9.41,
+  "end": 9.77
+ },
+ {
+  "word": "Then",
+  "start": 9.77,
+  "end": 10.05
+ },
+ {
+  "word": "New",
+  "start": 10.05,
+  "end": 10.19
+ },
+ {
+  "word": "Jersey",
+  "start": 10.19,
+  "end": 10.51
+ },
+ {
+  "word": "scored",
+  "start": 10.51,
+  "end": 10.76
+ },
+ {
+  "word": "six",
+  "start": 10.76,
+  "end": 11.29
+ },
+ {
+  "word": "straight",
+  "start": 11.29,
+  "end": 11.7
+ },
+ {
+  "word": "goals",
+  "start": 11.7,
+  "end": 12.1
+ },
+ {
+  "word": "in",
+  "start": 12.1,
+  "end": 12.23
+ },
+ {
+  "word": "twelve",
+  "start": 12.23,
+  "end": 12.64
+ },
+ {
+  "word": "minutes",
+  "start": 12.64,
+  "end": 12.98
+ },
+ {
+  "word": "and",
+  "start": 12.98,
+  "end": 13.17
+ },
+ {
+  "word": "ten",
+  "start": 13.17,
+  "end": 13.47
+ },
+ {
+  "word": "seconds",
+  "start": 13.47,
+  "end": 13.95
+ },
+ {
+  "word": "Luke",
+  "start": 14.12,
+  "end": 14.3
+ },
+ {
+  "word": "Evangelista",
+  "start": 14.3,
+  "end": 14.9
+ },
+ {
+  "word": "finished",
+  "start": 14.9,
+  "end": 15.2
+ },
+ {
+  "word": "with",
+  "start": 15.2,
+  "end": 15.34
+ },
+ {
+  "word": "six",
+  "start": 15.34,
+  "end": 15.67
+ },
+ {
+  "word": "points",
+  "start": 15.67,
+  "end": 16.06
+ },
+ {
+  "word": "one",
+  "start": 16.22,
+  "end": 16.44
+ },
+ {
+  "word": "goal",
+  "start": 16.44,
+  "end": 16.73
+ },
+ {
+  "word": "and",
+  "start": 16.73,
+  "end": 16.86
+ },
+ {
+  "word": "five",
+  "start": 16.86,
+  "end": 17.25
+ },
+ {
+  "word": "assists",
+  "start": 17.25,
+  "end": 17.74
+ },
+ {
+  "word": "tying",
+  "start": 17.74,
+  "end": 18.22
+ },
+ {
+  "word": "Kirk",
+  "start": 18.22,
+  "end": 18.48
+ },
+ {
+  "word": "Muller's",
+  "start": 18.48,
+  "end": 18.91
+ },
+ {
+  "word": "Devils",
+  "start": 18.91,
+  "end": 19.28
+ },
+ {
+  "word": "record",
+  "start": 19.28,
+  "end": 19.63
+ },
+ {
+  "word": "from",
+  "start": 19.63,
+  "end": 19.8
+ },
+ {
+  "word": "nineteen",
+  "start": 19.8,
+  "end": 20.18
+ },
+ {
+  "word": "eighty-six",
+  "start": 20.18,
+  "end": 20.78
+ },
+ {
+  "word": "That",
+  "start": 20.96,
+  "end": 21.23
+ },
+ {
+  "word": "is",
+  "start": 21.23,
+  "end": 21.36
+ },
+ {
+  "word": "the",
+  "start": 21.36,
+  "end": 21.43
+ },
+ {
+  "word": "payoff",
+  "start": 21.43,
+  "end": 21.91
+ },
+ {
+  "word": "nine",
+  "start": 22.03,
+  "end": 22.49
+ },
+ {
+  "word": "goals",
+  "start": 22.49,
+  "end": 22.79
+ },
+ {
+  "word": "against",
+  "start": 22.79,
+  "end": 23.01
+ },
+ {
+  "word": "the",
+  "start": 23.01,
+  "end": 23.07
+ },
+ {
+  "word": "Rangers",
+  "start": 23.07,
+  "end": 23.5
+ },
+ {
+  "word": "for",
+  "start": 23.5,
+  "end": 23.58
+ },
+ {
+  "word": "the",
+  "start": 23.58,
+  "end": 23.65
+ },
+ {
+  "word": "first",
+  "start": 23.65,
+  "end": 24.06
+ },
+ {
+  "word": "time",
+  "start": 24.06,
+  "end": 24.28
+ },
+ {
+  "word": "ever",
+  "start": 24.28,
+  "end": 24.78
+ },
+ {
+  "word": "and",
+  "start": 24.78,
+  "end": 25.01
+ },
+ {
+  "word": "New",
+  "start": 25.01,
+  "end": 25.12
+ },
+ {
+  "word": "Jersey's",
+  "start": 25.12,
+  "end": 25.47
+ },
+ {
+  "word": "first",
+  "start": 25.47,
+  "end": 25.78
+ },
+ {
+  "word": "nine-goal",
+  "start": 25.78,
+  "end": 26.43
+ },
+ {
+  "word": "game",
+  "start": 26.43,
+  "end": 26.69
+ },
+ {
+  "word": "since",
+  "start": 26.69,
+  "end": 26.91
+ },
+ {
+  "word": "two",
+  "start": 26.91,
+  "end": 27.12
+ },
+ {
+  "word": "thousand",
+  "start": 27.12,
+  "end": 27.73
+ },
+ {
+  "word": "Captain",
+  "start": 27.73,
+  "end": 28.06
+ },
+ {
+  "word": "Nico",
+  "start": 28.06,
+  "end": 28.39
+ },
+ {
+  "word": "Hischier",
+  "start": 28.39,
+  "end": 28.83
+ },
+ {
+  "word": "added",
+  "start": 28.83,
+  "end": 29.06
+ },
+ {
+  "word": "five",
+  "start": 29.06,
+  "end": 29.43
+ },
+ {
+  "word": "points",
+  "start": 29.43,
+  "end": 29.84
+ },
+ {
+  "word": "Luke",
+  "start": 29.97,
+  "end": 30.13
+ },
+ {
+  "word": "Hughes",
+  "start": 30.13,
+  "end": 30.47
+ },
+ {
+  "word": "scored",
+  "start": 30.47,
+  "end": 30.75
+ },
+ {
+  "word": "twice",
+  "start": 30.75,
+  "end": 31.15
+ },
+ {
+  "word": "in",
+  "start": 31.15,
+  "end": 31.23
+ },
+ {
+  "word": "the",
+  "start": 31.23,
+  "end": 31.3
+ },
+ {
+  "word": "third",
+  "start": 31.3,
+  "end": 31.8
+ },
+ {
+  "word": "The",
+  "start": 31.8,
+  "end": 31.89
+ },
+ {
+  "word": "Devils",
+  "start": 31.89,
+  "end": 32.17
+ },
+ {
+  "word": "have",
+  "start": 32.17,
+  "end": 32.26
+ },
+ {
+  "word": "now",
+  "start": 32.26,
+  "end": 32.43
+ },
+ {
+  "word": "won",
+  "start": 32.43,
+  "end": 32.62
+ },
+ {
+  "word": "eight",
+  "start": 32.8,
+  "end": 33.0
+ },
+ {
+  "word": "straight",
+  "start": 33.0,
+  "end": 33.31
+ },
+ {
+  "word": "games",
+  "start": 33.31,
+  "end": 33.7
+ },
+ {
+  "word": "and",
+  "start": 33.82,
+  "end": 33.97
+ },
+ {
+  "word": "Devils",
+  "start": 33.97,
+  "end": 34.3
+ },
+ {
+  "word": "fans",
+  "start": 34.3,
+  "end": 34.58
+ },
+ {
+  "word": "were",
+  "start": 34.58,
+  "end": 34.68
+ },
+ {
+  "word": "chanting",
+  "start": 34.68,
+  "end": 35.14
+ },
+ {
+  "word": "we",
+  "start": 35.14,
+  "end": 35.52
+ },
+ {
+  "word": "want",
+  "start": 35.52,
+  "end": 35.82
+ },
+ {
+  "word": "ten",
+  "start": 35.82,
+  "end": 36.27
+ },
+ {
+  "word": "The",
+  "start": 36.44,
+  "end": 36.52
+ },
+ {
+  "word": "Daily",
+  "start": 36.52,
+  "end": 36.94
+ },
+ {
+  "word": "Toon",
+  "start": 36.94,
+  "end": 37.26
+ },
+ {
+  "word": "News",
+  "start": 37.26,
+  "end": 37.83
+ }
+]
