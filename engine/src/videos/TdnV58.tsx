@@ -160,7 +160,7 @@ const S6 = ({ t, f }: Ctx) => {
     <Person p={[3.6,0,-3.0]} h={3.8} look={law2} f={f} pose={{mood:"worry",arms:"down",lookX:-0.4}} />
     <Person p={[6.8,0,-3.8]} h={3.8} look={siegmund} f={f} pose={{mood:"grin",arms:"point",lookX:-0.6}} />
     {b0K > 0.02 && t < 35.6 ? <group position={[0, 12.8, -10.2]} scale={[b0K, b0K, 1]}><Board p={[0, 0, 0]} w={12.6} bg="#101828" frame="#e5233a" lines={[{ t: "AT LEAST FIVE", s: 80, c: "#ffd36a" }, { t: "CROSSED OVER", s: 76, c: "#f5f7fa" }]} /></group> : null}
-    {b1K > 0.02 ? <group position={[0, 12.8, -10.2]} scale={[b1K, b1K, 1]}><Board p={[0, 0, 0]} w={12.6} bg="#101828" frame="#e5233a" lines={[{ t: "THE "FIREWALL"", s: 76, c: "#f5f7fa" }, { t: "CRACKED", s: 96, c: "#ff9a8a" }]} /></group> : null}
+    {b1K > 0.02 ? <group position={[0, 12.8, -10.2]} scale={[b1K, b1K, 1]}><Board p={[0, 0, 0]} w={12.6} bg="#101828" frame="#e5233a" lines={[{ t: "THE 'FIREWALL'", s: 76, c: "#f5f7fa" }, { t: "CRACKED", s: 96, c: "#ff9a8a" }]} /></group> : null}
   </>);
 };
 const K7: Key[] = [{ t: 40.35, pos: [0, 4.4, 18.2], look: [0, 4.6, -6], fov: 60 }, { t: 47.74, pos: [0, 4.2, 16.4], look: [0, 4.6, -6], fov: 58 }];
@@ -210,7 +210,7 @@ const S9 = ({ t, f }: Ctx) => {
     <Person p={[-4.4,0,-3.2]} h={3.8} look={law2} f={f} pose={{mood:"deadpan",arms:"point",lookX:0.5}} />
     <Person p={[2.6,0,-3.4]} h={3.8} look={siegmund} f={f} pose={{mood:"angry",arms:"chest",lookX:-0.4}} />
     <Person p={[6.4,0,-4.0]} h={3.8} look={law1} f={f} pose={{mood:"worry",arms:"down",lookX:-0.5}} />
-    {b0K > 0.02 && t < 58.7 ? <group position={[0, 12.8, -10.2]} scale={[b0K, b0K, 1]}><Board p={[0, 0, 0]} w={12.6} bg="#101828" frame="#e5233a" lines={[{ t: ""CONFIRMED RIGHT-WING", s: 58, c: "#ff9a8a" }, { t: "EXTREMIST"", s: 84, c: "#ff9a8a" }]} /></group> : null}
+    {b0K > 0.02 && t < 58.7 ? <group position={[0, 12.8, -10.2]} scale={[b0K, b0K, 1]}><Board p={[0, 0, 0]} w={12.6} bg="#101828" frame="#e5233a" lines={[{ t: "'CONFIRMED RIGHT-WING", s: 58, c: "#ff9a8a" }, { t: "EXTREMIST'", s: 84, c: "#ff9a8a" }]} /></group> : null}
     {b1K > 0.02 ? <group position={[0, 12.8, -10.2]} scale={[b1K, b1K, 1]}><Board p={[0, 0, 0]} w={12.6} bg="#101828" frame="#2fd46a" lines={[{ t: "AfD REJECTS", s: 80, c: "#f5f7fa" }, { t: "THE LABEL", s: 84, c: "#8ae8a8" }]} /></group> : null}
   </>);
 };
