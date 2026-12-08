@@ -72,7 +72,7 @@ const Base = () => (<>
   <Box p={[0, 2.45, -8.8]} s={[9.2, 0.5, 2.4]} color="#4a5a3a" line={1} />
   <Barrier p={[-5.6, 0, -3.2]} w={3.4} /><Barrier p={[5.6, 0, -3.2]} w={3.4} />
 </>);
-const Plane = ({ x = 0, y = 6.4, z = -8 }: { x?: number; y?: number; z?: number }) => (<group position={[x, y, z]} rotation={[0, 0, 0.1]}>
+const Plane = ({ x = 0, y = 6.4, z = -8 }: { x?: number; y?: number; z?: number }) => (<group position={[x, y, z]} rotation={[0, 0, 0.1]} scale={[0.72, 0.72, 0.72]}>
   <Cyl p={[0, 0, 0]} rt={0.85} h={7.5} color="#8c9aa8" line={1} rot={[0, 0, Math.PI / 2]} />
   <Ball p={[3.9, 0, 0]} r={0.85} color="#7c8a98" />
   <Box p={[-0.4, 0.1, 0]} s={[2.2, 0.22, 5.6]} color="#6e7d8c" line={1} />
@@ -152,7 +152,7 @@ const S6 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(21.09, 26.78)} impacts={[[21.3, 0.1], [24.0, 0.1]]} /><Lights warm="#d8e8f4" />
   <Floor kind="tile" a="#2c3a34" b="#222e28" unit={2.6} w={58} d={48} /><Base /><Flag x={4.8} />
   <Plane x={6.5 - (t - 21.09) * 2.2} y={7.4} z={-7.2} />
-  <Arrow3D p={[-4.6, 5.4, -5.5]} rot={[0, 0, -2.2]} L={3.6} color="#ff8a5a" />
+  <Arrow3D p={[-3.7, 5.2, -5.5]} rot={[0, 0, -2.2]} L={3.6} color="#ff8a5a" />
   <Person p={[-2.9, 0, -0.9]} h={4.3} look={soldier} f={f} pose={{ mood: "worry", arms: "chest", lookX: 0.5 }} />
   <Person p={[2.9, 0, -0.9]} h={4.3} look={ally} f={f} pose={{ mood: "worry", arms: "chest", lookX: -0.5 }} />
   {t < 23.8 ? <B k={pop(t, 21.25)} frame="#3a74c4" lines={[{ t: "SUSPEND ALL SUPPORT", s: 84, c: "#a8c8f0" }, { t: "FOR UKRAINE", s: 108, c: "#ffd36a" }]} /> : null}
