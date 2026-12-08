@@ -137,7 +137,7 @@ const S1=({t}:Ctx)=>{const hK=seg(t,1.14,1.69,Easing.out(Easing.back(1.7)));cons
 <Sign p={[0,17.2,-12]} s={[11.8,0.95]} text="THE MARKET WIRE — DECEMBER" bg="#101828" fg="#ffd36a" size={145} frame="#c9a227"/>
 {t<6.89?<Board p={[0,11.2,-10.6]} w={16.0} bg="#2a0f14" frame="#e5233a" lines={[{t:"99%",s:190,c:"#ff9a8a"},{t:"HIKE PRICED IN",s:104,c:"#f5f7fa"}]}/>:null}
 {hK>0.02&&t<6.89?<group position={[0,7.4,-10.5]} scale={[hK,hK,1]}><Sign p={[0,0,0]} s={[15.5,1.25]} text="THE FED HIKES WEDNESDAY" bg="#101828" fg="#8ae8ff" size={215} frame="#38b6d9"/></group>:null}
-{rK>0.02&&t<11.42?<group position={[0,11.2,-10.6]} scale={[rK,rK,1]}><Board p={[0,0,0]} w={16.0} bg="#2a0f14" frame="#e5233a" lines={[{t:"FUTURES PRICE:",s:72,c:"#ff9a8a"},{t:"4.00% → 4.25%",s:128,c:"#f5f7fa"}]}/></group>:null}
+{rK>0.02&&t<11.42?<group position={[0,11.2,-10.6]} scale={[rK,rK,1]}><Board p={[0,0,0]} w={16.0} bg="#2a0f14" frame="#e5233a" lines={[{t:"FUTURES PRICE:",s:72,c:"#ff9a8a"},{t:"4.00% → 4.25%",s:108,c:"#f5f7fa"}]}/></group>:null}
 {qK>0.02&&t<11.42?<group position={[0,7.4,-10.5]} scale={[qK,qK,1]}><Sign p={[0,0,0]} s={[15.5,1.25]} text="A QUARTER-POINT RISE" bg="#101828" fg="#ffd36a" size={230} frame="#c9a227"/></group>:null}
 {pK>0.02?<group position={[0,11.2,-10.6]} scale={[pK,pK,1]}><Board p={[0,0,0]} w={16.0} bg="#101828" frame="#38b6d9" lines={[{t:"POLYMARKET: ANY CUT",s:72,c:"#8ae8ff"},{t:"JUST 0.3%",s:140,c:"#f5f7fa"}]}/></group>:null}
 <Glow p={[0,11,-11]} r={7} color="#e5233a" o={0.12}/>
@@ -181,7 +181,7 @@ const S4=({t}:Ctx)=>{const oK=seg(t,46.25,46.8,Easing.out(Easing.back(1.7)));con
 {oK>0.02&&t<50.12?<group position={[0,11.2,-10.6]} scale={[oK,oK,1]}><Board p={[0,0,0]} w={16.0} bg="#101828" frame="#38b6d9" lines={[{t:"OCT 2027: FIRST CUT ODDS",s:60,c:"#8ae8ff"},{t:"ONLY 12%",s:140,c:"#ffd36a"}]}/></group>:null}
 {wK>0.02&&t<54.5?<group position={[0,11.2,-10.6]} scale={[wK,wK,1]}><Board p={[0,0,0]} w={16.0} bg="#101828" frame="#c9a227" lines={[{t:"WATCH THE DOTS,",s:96,c:"#ffd36a"},{t:"NOT THE DECISION",s:80,c:"#f5f7fa"}]}/></group>:null}
 {eK>0.02&&t<54.5?<group position={[0,7.4,-10.5]} scale={[eK,eK,1]}><Sign p={[0,0,0]} s={[15.5,1.25]} text="WEDNESDAY 2 P.M. EASTERN" bg="#101828" fg="#8ae8ff" size={215} frame="#38b6d9"/></group>:null}
-{hK>0.02?<group position={[0,11.2,-10.6]} scale={[hK,hK,1]}><Board p={[0,0,0]} w={16.0} bg="#2a0f14" frame="#e5233a" lines={[{t:"ONE HAWKISH DOT",s:96,c:"#ff9a8a"},{t:"COULD REPRICE ALL",s:80,c:"#f5f7fa"}]}/></group>:null}
+{hK>0.02?<group position={[0,11.2,-10.6]} scale={[hK,hK,1]}><Board p={[0,0,0]} w={16.0} bg="#2a0f14" frame="#e5233a" lines={[{t:"ONE HAWKISH DOT",s:82,c:"#ff9a8a"},{t:"COULD REPRICE ALL",s:70,c:"#f5f7fa"}]}/></group>:null}
 <Bull p={[4.5,0,-3.4]} t={t} pose="point" s={0.8}/><Plant p={[-6.6,0,-4.5]}/></>);};
 
 /* S5 56.69-60.52 stocks/bonds/crypto repriced? NFA closer */
