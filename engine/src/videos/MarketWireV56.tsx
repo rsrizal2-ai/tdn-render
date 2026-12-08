@@ -122,7 +122,7 @@ const S1=({t}:Ctx)=>{const bK=seg(t,2.51,3.06,Easing.out(Easing.back(1.7)));cons
 {bK>0.02&&t<4.65?<group position={[0,7.4,-10.5]} scale={[bK,bK,1]}><Sign p={[0,0,0]} s={[15.5,1.25]} text="BLACKROCK JUST STEPPED IN" bg="#101828" fg="#ffd36a" size={215} frame="#c9a227"/></group>:null}
 {gK>0.02&&t<9.66?<group position={[0,11.2,-10.6]} scale={[gK,gK,1]}><Board p={[0,0,0]} w={16.0} bg="#101828" frame="#38b6d9" lines={[{t:"9 GIANTS PLEDGE",s:104,c:"#8ae8ff"},{t:"BLACKROCK • FIDELITY • COINBASE",s:52,c:"#f5f7fa"}]}/></group>:null}
 {gK>0.02&&t<9.66?<Sign p={[0,7.4,-10.5]} s={[15.5,1.25]} text="STRATEGY + FIVE MORE" bg="#101828" fg="#ffd36a" size={230} frame="#c9a227"/>:null}
-{pK>0.02?<group position={[0,11.2,-10.6]} scale={[pK,pK,1]}><Board p={[0,0,0]} w={16.0} bg="#0d2f1a" frame="#2fd46a" lines={[{t:"FUND • REVIEW • TEST",s:88,c:"#8affc1"},{t:"POST-QUANTUM SIGNATURES",s:62,c:"#f5f7fa"}]}/></group>:null}
+{pK>0.02?<group position={[0,11.2,-10.6]} scale={[pK,pK,1]}><Board p={[0,0,0]} w={16.0} bg="#0d2f1a" frame="#2fd46a" lines={[{t:"FUND • REVIEW • TEST",s:82,c:"#8affc1"},{t:"POST-QUANTUM SIGNATURES",s:62,c:"#f5f7fa"}]}/></group>:null}
 <Glow p={[0,11,-11]} r={7} color="#f7931a" o={0.12}/>
 <Bull p={[-4.55,0,-3.6]} t={t} pose="point"/><Plant p={[6.6,0,-4.5]}/></>);};
 
@@ -133,10 +133,10 @@ const S2=({t}:Ctx)=>{const dK=seg(t,13.17,13.72,Easing.out(Easing.back(1.7)));co
 <Floor kind="tile" a="#131c2e" b="#0f1624" unit={2.4} w={60} d={52}/>
 <Box p={[0,6.4,-12.5]} s={[30,12.8,0.4]} color="#16233a" line={0}/>
 <Sign p={[0,15.8,-11]} s={[13.5,1.2]} text="THE DEFENSE PLAN" bg="#0d2f1a" fg="#8affc1" size={240} frame="#2fd46a"/>
-{dK>0.02&&t<17.38?<group position={[0,11.2,-10.6]} scale={[dK,dK,1]}><Board p={[0,0,0]} w={16.0} bg="#101828" frame="#38b6d9" lines={[{t:"DRAFT PROPOSALS",s:104,c:"#8ae8ff"},{t:"AIMED FOR LATE JANUARY",s:66,c:"#f5f7fa"}]}/></group>:null}
+{dK>0.02&&t<17.38?<group position={[0,11.2,-10.6]} scale={[dK,dK,1]}><Board p={[0,0,0]} w={16.0} bg="#101828" frame="#38b6d9" lines={[{t:"DRAFT PROPOSALS",s:96,c:"#8ae8ff"},{t:"AIMED FOR LATE JANUARY",s:66,c:"#f5f7fa"}]}/></group>:null}
 {jK>0.02&&t<17.38?<group position={[0,7.4,-10.5]} scale={[jK,jK,1]}><Sign p={[0,0,0]} s={[15.5,1.25]} text="JANUARY 2027" bg="#101828" fg="#ffd36a" size={265} frame="#c9a227"/></group>:null}
 {sK>0.02&&t<21.05?<group position={[0,11.2,-10.6]} scale={[sK,sK,1]}><Board p={[0,0,0]} w={16.0} bg="#101828" frame="#c9a227" lines={[{t:"ENGINEERING +",s:96,c:"#ffd36a"},{t:"CRYPTOGRAPHY STAFF",s:76,c:"#f5f7fa"}]}/></group>:null}
-{oK>0.02?<group position={[0,11.2,-10.6]} scale={[oK,oK,1]}><Board p={[0,0,0]} w={16.0} bg="#0d2f1a" frame="#2fd46a" lines={[{t:"OPEN DEVELOPMENT",s:88,c:"#8affc1"},{t:"PROCESS RESPECTED",s:88,c:"#f5f7fa"}]}/></group>:null}
+{oK>0.02?<group position={[0,11.2,-10.6]} scale={[oK,oK,1]}><Board p={[0,0,0]} w={16.0} bg="#0d2f1a" frame="#2fd46a" lines={[{t:"OPEN DEVELOPMENT",s:82,c:"#8affc1"},{t:"PROCESS RESPECTED",s:88,c:"#f5f7fa"}]}/></group>:null}
 <Bull p={[4.5,0,-3.4]} t={t} pose="thumb" s={0.8}/><Plant p={[-6.6,0,-4.5]}/></>);};
 
 /* S3 23.49-39.25 payoff: why rush, 6M / 30.2%, $245-292B estimate */
@@ -147,8 +147,9 @@ const S3=({t}:Ctx)=>{const wK=seg(t,23.49,24.04,Easing.out(Easing.back(1.7)));co
 <Box p={[0,6.4,-12.5]} s={[30,12.8,0.4]} color="#2c1218" line={0}/>
 {wK>0.02&&t<26.25?<group position={[0,11.6,-10.6]} scale={[wK,wK,1]}><Sign p={[0,0,0]} s={[14.0,1.4]} text="WHY THE RUSH?" bg="#2a0f14" fg="#ff9a8a" size={300} frame="#e5233a"/></group>:null}
 {gK>0.02&&t<26.25?<Sign p={[0,7.3,-10.5]} s={[13.5,1.1]} text="GLASSNODE, IN MAY" bg="#101828" fg="#8ae8ff" size={250} frame="#38b6d9"/>:null}
-{eK>0.02&&t<32.08?<group position={[0,11.2,-10.6]} scale={[eK,eK,1]}><Board p={[0,0,0]} w={16.0} bg="#2a1a08" frame="#f7931a" lines={[{t:"~6 MILLION BTC",s:118,c:"#ffb84d"},{t:"30.2% OF SUPPLY",s:92,c:"#f5f7fa"}]}/></group>:null}
+{eK>0.02&&t<34.02?<group position={[0,11.2,-10.6]} scale={[eK,eK,1]}><Board p={[0,0,0]} w={16.0} bg="#2a1a08" frame="#f7931a" lines={[{t:"~6 MILLION BTC",s:118,c:"#ffb84d"},{t:"30.2% OF SUPPLY",s:92,c:"#f5f7fa"}]}/></group>:null}
 {kK>0.02&&t<32.08?<group position={[0,7.4,-10.5]} scale={[kK,kK,1]}><Sign p={[0,0,0]} s={[15.5,1.25]} text="VISIBLE PUBLIC KEYS" bg="#2a0f14" fg="#ff9a8a" size={240} frame="#e5233a"/></group>:null}
+{t>=32.08&&t<34.02?<Sign p={[0,7.4,-10.5]} s={[15.5,1.25]} text="AT WEEKEND PRICES" bg="#101828" fg="#ffd36a" size={240} frame="#c9a227"/>:null}
 {mK>0.02&&t<37.87?<group position={[0,11.2,-10.6]} scale={[mK,mK,1]}><Board p={[0,0,0]} w={16.0} bg="#2a0f14" frame="#e5233a" lines={[{t:"$245–292 BILLION",s:104,c:"#ff9a8a"},{t:"AT WEEKEND PRICES",s:76,c:"#f5f7fa"}]}/></group>:null}
 {nK>0.02?<group position={[0,11.2,-10.6]} scale={[nK,nK,1]}><Board p={[0,0,0]} w={16.0} bg="#101828" frame="#38b6d9" lines={[{t:"AN ESTIMATE,",s:104,c:"#8ae8ff"},{t:"NOT A LOSS",s:118,c:"#ffd36a"}]}/></group>:null}
 <Glow p={[0,11,-11]} r={7} color="#e5233a" o={0.12}/>
@@ -173,7 +174,7 @@ const S5=({t}:Ctx)=>{const qK=seg(t,49.24,49.79,Easing.out(Easing.back(1.7)));co
 <Cam t={t} keys={K5} impacts={[[49.4,0.08],[54.45,0.08],[55.95,0.09]]}/><Lights warm="#ffe9c4"/>
 <Floor kind="tile" a="#131c2e" b="#0f1624" unit={2.4} w={60} d={52}/>
 <Box p={[0,6.4,-12.5]} s={[30,12.8,0.4]} color="#16233a" line={0}/>
-{qK>0.02&&t<52.42?<group position={[0,11.2,-10.6]} scale={[qK,qK,1]}><Board p={[0,0,0]} w={16.0} bg="#0d2f1a" frame="#2fd46a" lines={[{t:"NO QUANTUM BREAK",s:92,c:"#8affc1"},{t:"KNOWN TODAY",s:118,c:"#f5f7fa"}]}/></group>:null}
+{qK>0.02&&t<52.42?<group position={[0,11.2,-10.6]} scale={[qK,qK,1]}><Board p={[0,0,0]} w={16.0} bg="#0d2f1a" frame="#2fd46a" lines={[{t:"NO QUANTUM BREAK",s:86,c:"#8affc1"},{t:"KNOWN TODAY",s:118,c:"#f5f7fa"}]}/></group>:null}
 {cK>0.02&&t<54.3?<group position={[0,11.2,-10.6]} scale={[cK,cK,1]}><Board p={[0,0,0]} w={16.0} bg="#101828" frame="#38b6d9" lines={[{t:"ANY UPGRADE STILL",s:80,c:"#8ae8ff"},{t:"NEEDS CONSENSUS",s:92,c:"#ffd36a"}]}/></group>:null}
 {gK>0.02&&t<55.79?<group position={[0.8,11.2,-10.6]} scale={[gK,gK,1]}><Board p={[0,0,0]} w={14.5} bg="#2a1a08" frame="#f7931a" lines={[{t:"DEFENSE, OR",s:112,c:"#ffb84d"},{t:"DEADLINE?",s:112,c:"#ffd36a"}]}/></group>:null}
 {t<55.79?<Sign p={[0.8,15.6,-11]} s={[11.0,1.2]} text="THE MARKET WIRE" bg="#12081f" fg="#ffd36a" size={235} frame="#c9a227"/>:null}
