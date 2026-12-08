@@ -61,8 +61,9 @@ const Ocean = ({ t }: { t: number }) => (<>
   <Box p={[0, 0.55, -6.2]} s={[34, 1.1, 7]} color="#174a72" line={0} />
   {[0, 1, 2, 3].map(i => <Box key={i} p={[-11 + ((t * 2.2 + i * 6) % 22), 1.18, -4.6 - i * 1.1]} s={[3.6, 0.16, 0.5]} color="#bfe6f8" line={0} />)}
 </>);
-const Ship = ({ x = 0, z = -8.4, bob = 0 }: { x?: number; z?: number; bob?: number }) => (<group position={[x, bob, z]}>
-  <Box p={[0, 1.7, 0]} s={[11, 1.7, 2.6]} color="#20344a" line={1} />
+const Ship = ({ x = 0, z = -8.4, bob = 0 }: { x?: number; z?: number; bob?: number }) => (<group position={[x, 1.15 + bob, z]} scale={[1.12, 1.12, 1]}>
+  <Box p={[0, 1.7, 0]} s={[11, 1.7, 2.6]} color="#284a68" line={1} />
+  <Box p={[0, 2.35, 1.32]} s={[10.6, 0.42, 0.1]} color="#e86a17" line={0} />
   <Box p={[5.9, 1.55, 0]} s={[2.2, 1.3, 2.3]} color="#2a4a66" line={1} />
   <Box p={[-1.6, 3.4, 0]} s={[4.6, 1.9, 2.2]} color="#f0f3f6" line={1} />
   <Box p={[-1.6, 4.75, 0]} s={[3.4, 0.85, 1.9]} color="#d8e2ea" line={1} />
@@ -83,7 +84,7 @@ const Sonar = ({ t }: { t: number }) => (<>
   {[0, 1, 2].map(i => { const r = 1.2 + ((t * 1.4 + i * 1.3) % 3.9); return <group key={i} position={[3.4, 1.25, -4.2]}><Box p={[0, -r * 0.28, 0]} s={[r * 2, 0.14, 0.14]} color="#5fe8c8" line={0} /></group>; })}
 </>);
 const Candles = () => (<>
-  {[-3.6, -1.8, 0, 1.8, 3.6].map(x => (<group key={x} position={[x, 0, -3.4]}>
+  {[-4.8, -2.4, 0, 2.4, 4.8].map(x => (<group key={x} position={[x, 0.9, -5.2]}>
     <Box p={[0, 0.75, 0]} s={[0.55, 1.5, 0.55]} color="#f5efe0" line={1} />
     <Glow p={[0, 1.85, 0.2]} r={0.55} color="#ffb84a" o={0.8} />
   </group>))}
@@ -100,7 +101,7 @@ const S1 = ({ t, f }: Ctx) => (<>
 </>);
 const S2 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(5.2, 9.29)} impacts={[[5.3, 0.08], [8.4, 0.08]]} /><Lights warm="#d8ecf8" />
-  <Floor kind="tile" a="#1e3a50" b="#182e40" unit={2.6} w={58} d={48} /><Ocean t={t} /><Plane x={-1 + (t - 5.2) * 0.55} y={7.0} /><Sonar t={t} />
+  <Floor kind="tile" a="#1e3a50" b="#182e40" unit={2.6} w={58} d={48} /><Ocean t={t} /><Plane x={-1.5 + (t - 5.2) * 0.55} y={8.3} /><Sonar t={t} />
   <Person p={[-2.7, 0, -0.9]} h={4.3} look={crew} f={f} pose={{ mood: "worry", arms: "point", armK: 0.9, armR: [0.9, 0.5], lookX: 0.5 }} />
   <Person p={[2.7, 0, -0.9]} h={4.2} look={neighbour} f={f} pose={{ mood: "worry", arms: "chest", lookX: -0.5 }} />
   {t < 7.6 ? <B k={pop(t, 5.3)} frame="#8ac8e8" lines={[{ t: "MH370 SEARCH", s: 108, c: "#a8d8f0" }, { t: "RESUMED", s: 120, c: "#f5f7fa" }]} /> : null}
@@ -141,7 +142,7 @@ const S6 = ({ t, f }: Ctx) => (<>
 </>);
 const S7 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(31.21, 39.59)} impacts={[[31.3, 0.08], [34.5, 0.1], [37.9, 0.08]]} /><Lights warm="#cfe0ee" />
-  <Floor kind="tile" a="#223044" b="#1a2636" unit={2.6} w={58} d={48} /><Ocean t={t} /><Plane x={-2.5 + (t - 31.21) * 0.45} y={7.0} /><Stars p={[0, 10.5, -12]} s={[26, 10]} t={t} />
+  <Floor kind="tile" a="#223044" b="#1a2636" unit={2.6} w={58} d={48} /><Ocean t={t} /><Plane x={-3 + (t - 31.21) * 0.45} y={8.3} /><Stars p={[0, 10.5, -12]} s={[26, 10]} t={t} />
   <Person p={[-2.7, 0, -0.9]} h={4.2} look={neighbour} f={f} pose={{ mood: "worry", arms: "chest", lookX: 0.5 }} />
   <Person p={[2.7, 0, -0.9]} h={4.3} look={elder} f={f} pose={{ mood: "worry", arms: "chest", lookX: -0.5 }} />
   {t < 34.3 ? <B k={pop(t, 31.3)} frame="#e8b84a" lines={[{ t: "CONTRACT UNTIL", s: 96, c: "#ffd36a" }, { t: "30 JUNE 2027", s: 108, c: "#f5f7fa" }]} /> : null}
