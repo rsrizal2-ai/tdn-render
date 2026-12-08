@@ -102,8 +102,8 @@ const S3 = ({ t, f }: Ctx) => (<>
   <Floor kind="tile" a="#e2ecf6" b="#ccdcee" unit={2.6} w={58} d={48} /><Rink /><Goal /><Puck t={t} x0={-3} />
   <Glow p={[0, 6.4, -5]} r={1.1} color="#ffd36a" o={0.7} />
   <Person p={[0, 0, -1.6]} h={4.5} look={devil} f={f} pose={{ mood: "grin", arms: "up", lookX: 0 }} /><Stick x={1.4} tilt={-0.7} />
-  <Person p={[-3.4, 0, -0.9]} h={4.2} look={devil2} f={f} pose={{ mood: "laugh", arms: "up", lookX: 0.5 }} />
-  <Person p={[3.4, 0, -0.9]} h={4.2} look={ranger} f={f} pose={{ mood: "gulp", arms: "down", lookX: -0.5 }} />
+  <Person p={[-3.0, 0, -0.9]} h={4.2} look={devil2} f={f} pose={{ mood: "laugh", arms: "up", lookX: 0.5 }} />
+  <Person p={[3.0, 0, -0.9]} h={4.2} look={ranger} f={f} pose={{ mood: "gulp", arms: "down", lookX: -0.5 }} />
   {t < 16.2 ? <B k={pop(t, 14.3)} frame="#e01a36" lines={[{ t: "EVANGELISTA", s: 104, c: "#ffd36a" }, { t: "6 POINTS", s: 128, c: "#f5f7fa" }]} /> : null}
   {t >= 16.2 && t < 18.2 ? <B k={pop(t, 16.3)} frame="#ffd36a" lines={[{ t: "1 GOAL", s: 120, c: "#ffd36a" }, { t: "5 ASSISTS", s: 120, c: "#f5f7fa" }]} /> : null}
   {t >= 18.2 ? <B k={pop(t, 18.3)} frame="#8ac8e8" lines={[{ t: "TYING MULLER", s: 104, c: "#a8d8f0" }, { t: "1986 RECORD", s: 104, c: "#f5f7fa" }]} /> : null}
