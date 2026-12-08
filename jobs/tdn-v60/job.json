@@ -1,0 +1,12 @@
+{
+ "composition": "TdnV60",
+ "durationInFrames": 2003,
+ "fps": 30,
+ "height": 1280,
+ "job": "tdn-v60",
+ "output": "tdn-60-trump-vs-the-subway-killing.mp4",
+ "render": {"concurrency": 3, "gl": "swangle", "scale": 1.5},
+ "stills": {"frames": [15, 150, 300, 540, 720, 900, 1140, 1350, 1560, 1740, 1890, 1980], "scale": 0.4},
+ "video": "TDN #60 — Trump vs the Subway Killing (9 Dec 2026)",
+ "width": 720
+}
