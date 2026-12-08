@@ -81,8 +81,8 @@ const Screen=({x=0,red=false}:{x?:number;red?:boolean})=>(<group position={[x,3.
 const Shield=()=>(<group position={[0,3.4,-6.6]}>
  <Box p={[0,0.4,0]} s={[4.6,4.4,0.4]} color="#1e7a4e" line={1}/>
  <Box p={[0,-2.2,0]} s={[2.6,1.6,0.4]} color="#1e7a4e" line={1}/>
- <group rotation={[0,0,-0.7]}><Box p={[-0.7,0.1,0.3]} s={[0.55,1.7,0.15]} color="#f5f7fa" line={0}/></group>
- <group rotation={[0,0,0.65]}><Box p={[0.75,0.55,0.3]} s={[0.55,2.7,0.15]} color="#f5f7fa" line={0}/></group>
+ <group rotation={[0,0,-0.785]}><Box p={[-0.75,-0.15,0.3]} s={[0.55,1.15,0.15]} color="#f5f7fa" line={0}/></group>
+ <group rotation={[0,0,-0.68]}><Box p={[0.55,0.45,0.3]} s={[0.55,2.6,0.15]} color="#f5f7fa" line={0}/></group>
 </group>);
 const Cards=()=>(<>
  {[[-3.6,"#2e6a8c"],[0,"#c9a227"],[3.6,"#5e3d8c"]].map(([x,c],i)=>(
@@ -131,7 +131,7 @@ const S4=({t,f}:Ctx)=>(<>
 </>);
 const S5=({t,f}:Ctx)=>(<>
  <Cam t={t} keys={K(19.94,25.63)} impacts={[[20.9,0.09],[21.4,0.11],[23.5,0.08]]}/><Lights warm="#e2f4e4"/>
- <Floor kind="tile" a="#27403a" b="#1e322c" unit={2.6} w={58} d={48}/><Shield/><Cards/>
+ <Floor kind="tile" a="#27403a" b="#1e322c" unit={2.6} w={58} d={48}/><Cards/>
  <Person p={[-2.7,0,-0.9]} h={4.2} look={customer} f={f} pose={{mood:"shock",arms:"chest",lookX:0.5}}/>
  <Person p={[2.7,0,-0.9]} h={4.3} look={postie} f={f} pose={{mood:"worry",arms:"point",armK:0.9,armR:[0.9,0.5],lookX:-0.5}}/>
  {t<21.2?<B k={pop(t,20.0)} frame="#e8b84a" lines={[{t:"BUT HERE IS",s:104,c:"#ffd36a"},{t:"THE TWIST",s:124,c:"#f5f7fa"}]}/>:null}
