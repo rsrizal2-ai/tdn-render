@@ -81,7 +81,7 @@ const Screen=({x=0,red=false}:{x?:number;red?:boolean})=>(<group position={[x,3.
 const Shield=()=>(<group position={[0,3.4,-6.6]}>
  <Box p={[0,0.4,0]} s={[4.6,4.4,0.4]} color="#1e7a4e" line={1}/>
  <Box p={[0,-2.2,0]} s={[2.6,1.6,0.4]} color="#1e7a4e" line={1}/>
- <group rotation={[0,0,-0.785]}><Box p={[-0.75,-0.15,0.3]} s={[0.55,1.15,0.15]} color="#f5f7fa" line={0}/></group>
+ <group rotation={[0,0,0.785]}><Box p={[-0.75,-0.15,0.3]} s={[0.55,1.15,0.15]} color="#f5f7fa" line={0}/></group>
  <group rotation={[0,0,-0.68]}><Box p={[0.55,0.45,0.3]} s={[0.55,2.6,0.15]} color="#f5f7fa" line={0}/></group>
 </group>);
 const Cards=()=>(<>
