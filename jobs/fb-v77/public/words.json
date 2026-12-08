@@ -1,0 +1,662 @@
+[
+ {
+  "word": "Under",
+  "start": 0.0,
+  "end": 0.27
+ },
+ {
+  "word": "sixteen",
+  "start": 0.27,
+  "end": 0.91
+ },
+ {
+  "word": "No",
+  "start": 0.91,
+  "end": 1.14
+ },
+ {
+  "word": "TikTok",
+  "start": 1.14,
+  "end": 1.66
+ },
+ {
+  "word": "No",
+  "start": 1.66,
+  "end": 1.84
+ },
+ {
+  "word": "YouTube",
+  "start": 1.84,
+  "end": 2.25
+ },
+ {
+  "word": "Britain",
+  "start": 2.43,
+  "end": 2.67
+ },
+ {
+  "word": "plans",
+  "start": 2.67,
+  "end": 2.95
+ },
+ {
+  "word": "to",
+  "start": 2.95,
+  "end": 3.03
+ },
+ {
+  "word": "ban",
+  "start": 3.03,
+  "end": 3.54
+ },
+ {
+  "word": "under-sixteens",
+  "start": 3.54,
+  "end": 4.36
+ },
+ {
+  "word": "from",
+  "start": 4.36,
+  "end": 4.51
+ },
+ {
+  "word": "around",
+  "start": 4.51,
+  "end": 4.79
+ },
+ {
+  "word": "two",
+  "start": 4.79,
+  "end": 5.17
+ },
+ {
+  "word": "hundred",
+  "start": 5.17,
+  "end": 5.65
+ },
+ {
+  "word": "social",
+  "start": 5.65,
+  "end": 5.96
+ },
+ {
+  "word": "media",
+  "start": 5.96,
+  "end": 6.2
+ },
+ {
+  "word": "services",
+  "start": 6.2,
+  "end": 6.77
+ },
+ {
+  "word": "but",
+  "start": 6.77,
+  "end": 7.09
+ },
+ {
+  "word": "wait",
+  "start": 7.09,
+  "end": 7.39
+ },
+ {
+  "word": "until",
+  "start": 7.39,
+  "end": 7.57
+ },
+ {
+  "word": "you",
+  "start": 7.57,
+  "end": 7.68
+ },
+ {
+  "word": "hear",
+  "start": 7.68,
+  "end": 7.81
+ },
+ {
+  "word": "what",
+  "start": 7.81,
+  "end": 7.96
+ },
+ {
+  "word": "is",
+  "start": 7.96,
+  "end": 8.04
+ },
+ {
+  "word": "still",
+  "start": 8.04,
+  "end": 8.5
+ },
+ {
+  "word": "missing",
+  "start": 8.5,
+  "end": 8.84
+ },
+ {
+  "word": "The",
+  "start": 9.03,
+  "end": 9.11
+ },
+ {
+  "word": "government",
+  "start": 9.11,
+  "end": 9.46
+ },
+ {
+  "word": "expects",
+  "start": 9.46,
+  "end": 9.86
+ },
+ {
+  "word": "TikTok",
+  "start": 9.86,
+  "end": 10.45
+ },
+ {
+  "word": "YouTube",
+  "start": 10.45,
+  "end": 11.08
+ },
+ {
+  "word": "Instagram",
+  "start": 11.08,
+  "end": 11.85
+ },
+ {
+  "word": "Facebook",
+  "start": 11.85,
+  "end": 12.49
+ },
+ {
+  "word": "X",
+  "start": 12.49,
+  "end": 12.99
+ },
+ {
+  "word": "Snapchat",
+  "start": 12.99,
+  "end": 13.64
+ },
+ {
+  "word": "Reddit",
+  "start": 13.64,
+  "end": 14.03
+ },
+ {
+  "word": "Threads",
+  "start": 14.03,
+  "end": 14.54
+ },
+ {
+  "word": "Twitch",
+  "start": 14.54,
+  "end": 15.02
+ },
+ {
+  "word": "Discord",
+  "start": 15.02,
+  "end": 15.62
+ },
+ {
+  "word": "and",
+  "start": 15.62,
+  "end": 15.98
+ },
+ {
+  "word": "Pinterest",
+  "start": 15.98,
+  "end": 16.44
+ },
+ {
+  "word": "to",
+  "start": 16.44,
+  "end": 16.5
+ },
+ {
+  "word": "be",
+  "start": 16.5,
+  "end": 16.59
+ },
+ {
+  "word": "covered",
+  "start": 16.59,
+  "end": 17.12
+ },
+ {
+  "word": "From",
+  "start": 17.12,
+  "end": 17.49
+ },
+ {
+  "word": "May",
+  "start": 17.49,
+  "end": 17.66
+ },
+ {
+  "word": "twenty-sixth",
+  "start": 17.66,
+  "end": 18.35
+ },
+ {
+  "word": "twenty",
+  "start": 18.35,
+  "end": 18.58
+ },
+ {
+  "word": "twenty-seven",
+  "start": 18.58,
+  "end": 19.27
+ },
+ {
+  "word": "the",
+  "start": 19.27,
+  "end": 19.34
+ },
+ {
+  "word": "minimum",
+  "start": 19.34,
+  "end": 19.78
+ },
+ {
+  "word": "account",
+  "start": 19.78,
+  "end": 20.11
+ },
+ {
+  "word": "age",
+  "start": 20.11,
+  "end": 20.31
+ },
+ {
+  "word": "would",
+  "start": 20.31,
+  "end": 20.43
+ },
+ {
+  "word": "rise",
+  "start": 20.43,
+  "end": 20.71
+ },
+ {
+  "word": "from",
+  "start": 20.71,
+  "end": 20.87
+ },
+ {
+  "word": "thirteen",
+  "start": 20.87,
+  "end": 21.44
+ },
+ {
+  "word": "to",
+  "start": 21.44,
+  "end": 21.55
+ },
+ {
+  "word": "sixteen",
+  "start": 21.55,
+  "end": 22.19
+ },
+ {
+  "word": "with",
+  "start": 22.3,
+  "end": 22.48
+ },
+ {
+  "word": "highly",
+  "start": 22.48,
+  "end": 22.98
+ },
+ {
+  "word": "effective",
+  "start": 22.98,
+  "end": 23.39
+ },
+ {
+  "word": "age",
+  "start": 23.39,
+  "end": 23.63
+ },
+ {
+  "word": "checks",
+  "start": 23.63,
+  "end": 24.0
+ },
+ {
+  "word": "Here",
+  "start": 24.19,
+  "end": 24.48
+ },
+ {
+  "word": "is",
+  "start": 24.48,
+  "end": 24.6
+ },
+ {
+  "word": "the",
+  "start": 24.6,
+  "end": 24.67
+ },
+ {
+  "word": "twist",
+  "start": 24.67,
+  "end": 25.13
+ },
+ {
+  "word": "the",
+  "start": 25.13,
+  "end": 25.25
+ },
+ {
+  "word": "final",
+  "start": 25.25,
+  "end": 25.62
+ },
+ {
+  "word": "list",
+  "start": 25.62,
+  "end": 25.92
+ },
+ {
+  "word": "does",
+  "start": 25.92,
+  "end": 26.1
+ },
+ {
+  "word": "not",
+  "start": 26.1,
+  "end": 26.45
+ },
+ {
+  "word": "exist",
+  "start": 26.45,
+  "end": 26.84
+ },
+ {
+  "word": "yet",
+  "start": 26.84,
+  "end": 27.23
+ },
+ {
+  "word": "Regulator",
+  "start": 27.23,
+  "end": 27.7
+ },
+ {
+  "word": "Ofcom",
+  "start": 27.7,
+  "end": 28.23
+ },
+ {
+  "word": "must",
+  "start": 28.23,
+  "end": 28.41
+ },
+ {
+  "word": "publish",
+  "start": 28.41,
+  "end": 28.77
+ },
+ {
+  "word": "it",
+  "start": 28.77,
+  "end": 28.9
+ },
+ {
+  "word": "in",
+  "start": 28.9,
+  "end": 29.06
+ },
+ {
+  "word": "May",
+  "start": 29.06,
+  "end": 29.46
+ },
+ {
+  "word": "twenty",
+  "start": 29.46,
+  "end": 29.7
+ },
+ {
+  "word": "twenty-seven",
+  "start": 29.7,
+  "end": 30.35
+ },
+ {
+  "word": "and",
+  "start": 30.35,
+  "end": 30.76
+ },
+ {
+  "word": "companies",
+  "start": 30.76,
+  "end": 31.13
+ },
+ {
+  "word": "that",
+  "start": 31.13,
+  "end": 31.24
+ },
+ {
+  "word": "break",
+  "start": 31.24,
+  "end": 31.52
+ },
+ {
+  "word": "the",
+  "start": 31.52,
+  "end": 31.59
+ },
+ {
+  "word": "rules",
+  "start": 31.59,
+  "end": 31.96
+ },
+ {
+  "word": "could",
+  "start": 31.96,
+  "end": 32.08
+ },
+ {
+  "word": "face",
+  "start": 32.08,
+  "end": 32.3
+ },
+ {
+  "word": "fines",
+  "start": 32.3,
+  "end": 32.6
+ },
+ {
+  "word": "up",
+  "start": 32.6,
+  "end": 32.68
+ },
+ {
+  "word": "to",
+  "start": 32.68,
+  "end": 32.8
+ },
+ {
+  "word": "eighteen",
+  "start": 32.97,
+  "end": 33.46
+ },
+ {
+  "word": "million",
+  "start": 33.46,
+  "end": 34.02
+ },
+ {
+  "word": "pounds",
+  "start": 34.02,
+  "end": 34.52
+ },
+ {
+  "word": "or",
+  "start": 34.52,
+  "end": 34.78
+ },
+ {
+  "word": "ten",
+  "start": 34.89,
+  "end": 35.17
+ },
+ {
+  "word": "percent",
+  "start": 35.17,
+  "end": 35.6
+ },
+ {
+  "word": "of",
+  "start": 35.6,
+  "end": 35.7
+ },
+ {
+  "word": "qualifying",
+  "start": 35.7,
+  "end": 36.38
+ },
+ {
+  "word": "worldwide",
+  "start": 36.38,
+  "end": 36.91
+ },
+ {
+  "word": "revenue",
+  "start": 36.91,
+  "end": 37.27
+ },
+ {
+  "word": "WhatsApp",
+  "start": 37.46,
+  "end": 38.16
+ },
+ {
+  "word": "Roblox",
+  "start": 38.16,
+  "end": 38.74
+ },
+ {
+  "word": "and",
+  "start": 38.74,
+  "end": 38.86
+ },
+ {
+  "word": "Spotify",
+  "start": 38.86,
+  "end": 39.42
+ },
+ {
+  "word": "are",
+  "start": 39.55,
+  "end": 39.63
+ },
+ {
+  "word": "expected",
+  "start": 39.63,
+  "end": 39.98
+ },
+ {
+  "word": "to",
+  "start": 39.98,
+  "end": 40.05
+ },
+ {
+  "word": "stay",
+  "start": 40.05,
+  "end": 40.39
+ },
+ {
+  "word": "out",
+  "start": 40.39,
+  "end": 40.85
+ },
+ {
+  "word": "So",
+  "start": 40.85,
+  "end": 41.11
+ },
+ {
+  "word": "the",
+  "start": 41.11,
+  "end": 41.23
+ },
+ {
+  "word": "ban",
+  "start": 41.23,
+  "end": 41.48
+ },
+ {
+  "word": "has",
+  "start": 41.48,
+  "end": 41.63
+ },
+ {
+  "word": "a",
+  "start": 41.63,
+  "end": 41.69
+ },
+ {
+  "word": "date",
+  "start": 41.69,
+  "end": 42.23
+ },
+ {
+  "word": "but",
+  "start": 42.23,
+  "end": 42.52
+ },
+ {
+  "word": "not",
+  "start": 42.52,
+  "end": 42.89
+ },
+ {
+  "word": "yet",
+  "start": 42.89,
+  "end": 43.07
+ },
+ {
+  "word": "its",
+  "start": 43.07,
+  "end": 43.22
+ },
+ {
+  "word": "full",
+  "start": 43.22,
+  "end": 43.51
+ },
+ {
+  "word": "guest",
+  "start": 43.51,
+  "end": 43.81
+ },
+ {
+  "word": "list",
+  "start": 43.81,
+  "end": 44.26
+ },
+ {
+  "word": "The",
+  "start": 44.26,
+  "end": 44.46
+ },
+ {
+  "word": "Daily",
+  "start": 44.46,
+  "end": 44.91
+ },
+ {
+  "word": "Toon",
+  "start": 44.91,
+  "end": 45.29
+ },
+ {
+  "word": "News",
+  "start": 45.29,
+  "end": 45.79
+ }
+]

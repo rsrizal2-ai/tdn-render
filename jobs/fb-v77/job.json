@@ -1,0 +1,39 @@
+{
+ "composition": "FbV77",
+ "durationInFrames": 1377,
+ "fps": 30,
+ "height": 1280,
+ "job": "fb-v77",
+ "output": "fb-77-under-16-no-tiktok-no-youtube.mp4",
+ "render": {
+  "concurrency": 3,
+  "gl": "swangle",
+  "scale": 1.5
+ },
+ "stills": {
+  "frames": [
+   15,
+   54,
+   105,
+   174,
+   240,
+   315,
+   405,
+   480,
+   555,
+   645,
+   705,
+   780,
+   864,
+   954,
+   1020,
+   1080,
+   1170,
+   1275,
+   1356
+  ],
+  "scale": 0.4
+ },
+ "video": "FB REEL #77 \u2014 Under 16? No TikTok. No YouTube. (UK under-16 social media ban ~200 services from 26 May 2027, fines up to GBP18m/10% global revenue, final Ofcom list May 2027; FB 18:00 slot, batch 9 Dec 2026)",
+ "width": 720
+}
