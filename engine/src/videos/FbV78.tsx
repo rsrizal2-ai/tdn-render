@@ -89,8 +89,8 @@ const S3=({t,f}:Ctx)=>(<>
  <Floor kind="tile" a="#1c2434" b="#161c28" unit={2.6} w={58} d={48}/><Chart drop={1.8}/><Coins t={t} water/>
  <Person p={[-2.7,0,-0.9]} h={4.3} look={trader} f={f} pose={{mood:"shock",arms:"point",armK:0.9,armR:[0.9,0.4],lookX:0.5}}/>
  <Person p={[2.7,0,-0.9]} h={4.2} look={holder} f={f} pose={{mood:"worry",arms:"chest",lookX:-0.5}}/>
- {t<12.0?<B k={pop(t,9.7)} frame="#8ac8e8" lines={[{t:"WEEKEND LOW",s:100,c:"#a8d8f0"},{t:"NEAR $41,000",s:112,c:"#f5f7fa"}]}/>:null}
- {t>=12.0?<B k={pop(t,12.1)} frame="#c22a2a" lines={[{t:"WEAKEST SINCE",s:100,c:"#ff6a5a"},{t:"JANUARY 2024",s:104,c:"#f5f7fa"}]}/>:null}
+ {t<11.9?<B k={pop(t,9.7)} frame="#8ac8e8" lines={[{t:"WEEKEND LOW",s:100,c:"#a8d8f0"},{t:"NEAR $41,000",s:112,c:"#f5f7fa"}]}/>:null}
+ {t>=11.9?<B k={pop(t,11.95)} frame="#c22a2a" lines={[{t:"WEAKEST SINCE",s:100,c:"#ff6a5a"},{t:"JANUARY 2024",s:104,c:"#f5f7fa"}]}/>:null}
 </>);
 const S4=({t,f}:Ctx)=>(<>
  <Cam t={t} keys={K(14.45,19.44)} impacts={[[14.6,0.11],[16.9,0.12]]}/><Lights warm="#f4d8c8"/>
@@ -133,7 +133,7 @@ const S8=({t,f}:Ctx)=>(<>
  <Person p={[-2.7,0,-0.9]} h={4.2} look={holder} f={f} pose={{mood:"worry",arms:"chest",lookX:0.4}}/>
  <Person p={[2.7,0,-0.9]} h={4.3} look={trader} f={f} pose={{mood:"worry",arms:"chest",lookX:-0.4}}/>
  {t<37.2?<B k={pop(t,35.1)} frame="#c22a2a" lines={[{t:"CAPITULATION,",s:104,c:"#ff6a5a"},{t:"NOT CALM",s:116,c:"#f5f7fa"}]}/>:null}
- {t>=37.2&&t<38.6?<B k={pop(t,37.3)} frame="#e8b84a" lines={[{t:"A BOUNCE IS NOT",s:96,c:"#ffd36a"},{t:"A BOTTOM",s:116,c:"#f5f7fa"}]}/>:null}
+ {t>=37.2&&t<38.65?<B k={pop(t,37.3)} frame="#e8b84a" lines={[{t:"A BOUNCE IS NOT",s:96,c:"#ffd36a"},{t:"A BOTTOM",s:116,c:"#f5f7fa"}]}/>:null}
  {t>=38.6?<group position={[0,8.2,-5.2]} scale={[pop(t,38.7),pop(t,38.7),1]}><Sign p={[0,0,0]} s={[12.6,2.4]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={170} frame="#7a4a8c"/></group>:null}
 </>);
 const CUTS=[0,4.32,9.49,14.45,19.44,23.87,28.71,34.95,40.05];
