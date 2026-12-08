@@ -212,7 +212,7 @@ const S13 = ({ t, f }: Ctx) => {
   <Person p={[-5.2,0,-2.8]} h={3.8} look={bidder2} f={f} pose={{mood:"grin",arms:"point",lookX:0.6}} />
   <Person p={[5.2,0,-2.8]} h={3.8} look={bidder1} f={f} pose={{mood:"shock",arms:"chest",lookX:-0.6}} />
   {t < 65.05 ? <BTop k={bk(t, 61.41)} frame="#2fd46a" lines={[{ t: "15 YEARS LATER:", s: 72, c: "#f5f7fa" }, { t: "MORE THAN 7x!", s: 104, c: "#8ae8a8" }]} /> : null}
-  {brandK > 0.02 ? <group position={[0, 8.2, -6.5]} scale={[brandK, brandK, 1]}><Sign p={[0, 0, 0]} s={[8.6, 0.95]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={130} frame="#7a4a8c" /></group> : null}
+  {brandK > 0.02 ? <group position={[0, 10.1, -6.5]} scale={[brandK, brandK, 1]}><Sign p={[0, 0, 0]} s={[8.6, 0.95]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={130} frame="#7a4a8c" /></group> : null}
   </>);
 };
 const CUTS = [0, 7.05, 14.68, 18.6, 23.01, 26.57, 31.4, 36.35, 40.11, 46.34, 49.12, 55.03, 61.31, 66.59];
