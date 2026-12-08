@@ -1,0 +1,12 @@
+{
+ "composition": "TdnV61",
+ "durationInFrames": 1997,
+ "fps": 30,
+ "height": 1280,
+ "job": "tdn-v61",
+ "output": "tdn-61-300-million-stars-one-image.mp4",
+ "render": {"concurrency": 3, "gl": "swangle", "scale": 1.5},
+ "stills": {"frames": [15, 150, 300, 540, 720, 900, 1140, 1350, 1560, 1740, 1890, 1980], "scale": 0.4},
+ "video": "TDN #61 — 300 Million Stars. One Image. (9 Dec 2026)",
+ "width": 720
+}
