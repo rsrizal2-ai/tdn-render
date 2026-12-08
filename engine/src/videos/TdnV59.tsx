@@ -182,9 +182,9 @@ const S11 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={cam(49.12, 55.03)} /><Lights warm="#ffe2b8" />
   <Floor kind="carpet" a="#5e1a2e" b="#4e1424" unit={2.6} w={58} d={48} /><Hall />
   <Pedestal p={[-3.8, 0, -3.8]} />
-  <group position={[-3.8, 4.6, -3.8]}><Box p={[0,0,0]} s={[1.5,2.0,0.6]} color="#e8e8f2" line={2} />{[-0.45,-0.15,0.15,0.45].map((x,i)=>(<Box key={i} p={[x,1.45,0]} s={[0.26,1.0,0.5]} color="#e8e8f2" line={2} />))}<Glow p={[0,0.4,-0.8]} r={1.8} color="#ffffff" o={0.35} /></group>
+  <group position={[-3.8, 4.9, -3.8]} scale={1.7}><Box p={[0,0,0]} s={[1.5,2.0,0.6]} color="#e8e8f2" line={2} />{[-0.45,-0.15,0.15,0.45].map((x,i)=>(<Box key={i} p={[x,1.45,0]} s={[0.26,1.0,0.5]} color="#e8e8f2" line={2} />))}<Glow p={[0,0.4,-0.8]} r={1.8} color="#ffffff" o={0.35} /></group>
   <Pedestal p={[3.8, 0, -3.8]} />
-  <group position={[3.8, 3.4, -3.8]}><Box p={[-0.7,0,0]} s={[1.1,0.55,2.4]} color="#1c1c2e" line={2} /><Box p={[0.7,0,0]} s={[1.1,0.55,2.4]} color="#1c1c2e" line={2} /><Box p={[-0.7,0.42,0.5]} s={[1.15,0.3,0.9]} color="#f5f7fa" line={1} /><Box p={[0.7,0.42,0.5]} s={[1.15,0.3,0.9]} color="#f5f7fa" line={1} /></group>
+  <group position={[3.8, 4.2, -3.8]} scale={1.9}><Box p={[-0.7,0,0]} s={[1.1,0.55,2.4]} color="#1c1c2e" line={2} /><Box p={[0.7,0,0]} s={[1.1,0.55,2.4]} color="#1c1c2e" line={2} /><Box p={[-0.7,0.42,0.5]} s={[1.15,0.3,0.9]} color="#f5f7fa" line={1} /><Box p={[0.7,0.42,0.5]} s={[1.15,0.3,0.9]} color="#f5f7fa" line={1} /></group>
   <Person p={[0,0,-2.4]} h={3.8} look={bidder2} f={f} pose={{mood:"shock",arms:"head",sweat:0.7}} />
   {t < 52.0 ? <BTop k={bk(t, 49.22)} frame="#e5233a" lines={[{ t: "SEQUINED GLOVE", s: 76, c: "#f5f7fa" }, { t: "$1.5 MILLION", s: 92, c: "#ffd36a" }]} /> : null}
   {t >= 52.0 ? <BTop k={bk(t, 52.1)} lines={[{ t: "EVEN THE LOAFERS:", s: 68, c: "#f5f7fa" }, { t: "NEARLY $900K", s: 88, c: "#ffd36a" }]} /> : null}
