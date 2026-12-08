@@ -133,11 +133,11 @@ const S1=({t}:Ctx)=>{const hK=seg(t,2.83,3.38,Easing.out(Easing.back(1.7)));cons
 <Floor kind="tile" a="#241114" b="#1b0d0f" unit={2.4} w={60} d={56}/>
 <Box p={[0,6.2,-12.5]} s={[30,12.4,0.4]} color="#2c1218" line={0}/>
 <Sign p={[0,17.2,-12]} s={[11.8,0.95]} text="THE MARKET WIRE — DECEMBER" bg="#101828" fg="#ffd36a" size={145} frame="#c9a227"/>
-{t<5.88?<Board p={[0,11.2,-10.6]} w={16.0} bg="#2a0f14" frame="#e5233a" lines={[{t:"-$23.7 BILLION",s:118,c:"#ff9a8a"},{t:"UNDERWATER",s:110,c:"#f5f7fa"}]}/>:null}
+{t<5.88?<Board p={[0,11.2,-10.6]} w={14.8} bg="#2a0f14" frame="#e5233a" lines={[{t:"-$23.7 BILLION",s:118,c:"#ff9a8a"},{t:"UNDERWATER",s:110,c:"#f5f7fa"}]}/>:null}
 {hK>0.02&&t<5.88?<group position={[0,7.4,-10.5]} scale={[hK,hK,1]}><Sign p={[0,0,0]} s={[15.5,1.25]} text="HE BOUGHT 500 MORE BITCOIN" bg="#101828" fg="#ffd36a" size={185} frame="#c9a227"/></group>:null}
-{dK>0.02&&t<9.9?<group position={[0,11.2,-10.6]} scale={[dK,dK,1]}><Board p={[0,0,0]} w={16.0} bg="#101828" frame="#f7931a" lines={[{t:"SAYLOR'S STRATEGY",s:76,c:"#ffd36a"},{t:"+500 BTC",s:128,c:"#f5f7fa"}]}/></group>:null}
+{dK>0.02&&t<9.9?<group position={[0,11.2,-10.6]} scale={[dK,dK,1]}><Board p={[0,0,0]} w={14.8} bg="#101828" frame="#f7931a" lines={[{t:"SAYLOR'S STRATEGY",s:76,c:"#ffd36a"},{t:"+500 BTC",s:128,c:"#f5f7fa"}]}/></group>:null}
 {dK>0.02&&t<9.9?<Sign p={[0,7.4,-10.5]} s={[13.5,1.1]} text="NOV 30 — DEC 6" bg="#101828" fg="#8ae8ff" size={240} frame="#38b6d9"/>:null}
-{pK>0.02?<group position={[0,11.2,-10.6]} scale={[pK,pK,1]}><Board p={[0,0,0]} w={16.0} bg="#101828" frame="#38b6d9" lines={[{t:"$24.1 MILLION",s:104,c:"#8ae8ff"},{t:"$48,270 EACH",s:96,c:"#f5f7fa"}]}/></group>:null}
+{pK>0.02?<group position={[0,11.2,-10.6]} scale={[pK,pK,1]}><Board p={[0,0,0]} w={14.8} bg="#101828" frame="#38b6d9" lines={[{t:"$24.1 MILLION",s:104,c:"#8ae8ff"},{t:"$48,270 EACH",s:96,c:"#f5f7fa"}]}/></group>:null}
 <Glow p={[0,11,-11]} r={7} color="#e5233a" o={0.12}/>
 <Bull p={[-4.55,0,-3.6]} t={t} pose="point"/><Plant p={[6.6,0,-4.5]}/></>);};
 
@@ -148,8 +148,8 @@ const S2=({t}:Ctx)=>{const nK=seg(t,15.74,16.29,Easing.out(Easing.back(1.7)));co
 <Floor kind="tile" a="#131c2e" b="#0f1624" unit={2.4} w={60} d={52}/>
 <Box p={[0,6.4,-12.5]} s={[30,12.8,0.4]} color="#16233a" line={0}/>
 <Sign p={[0,15.8,-11]} s={[13.5,1.2]} text="THE STACK" bg="#101828" fg="#ffd36a" size={240} frame="#c9a227"/>
-{nK>0.02&&t<20.61?<group position={[0,11.2,-10.6]} scale={[nK,nK,1]}><Board p={[0,0,0]} w={16.0} bg="#101828" frame="#f7931a" lines={[{t:"853,000 BTC",s:132,c:"#ffd36a"},{t:"$64.3 BILLION COST",s:72,c:"#f5f7fa"}]}/></group>:null}
-{aK>0.02?<group position={[0,11.2,-10.6]} scale={[aK,aK,1]}><Board p={[0,0,0]} w={16.0} bg="#2a0f14" frame="#e5233a" lines={[{t:"AVERAGE COST",s:72,c:"#ff9a8a"},{t:"$75,409 / COIN",s:104,c:"#f5f7fa"}]}/></group>:null}
+{nK>0.02&&t<20.61?<group position={[0,11.2,-10.6]} scale={[nK,nK,1]}><Board p={[0,0,0]} w={14.8} bg="#101828" frame="#f7931a" lines={[{t:"853,000 BTC",s:132,c:"#ffd36a"},{t:"$64.3 BILLION COST",s:72,c:"#f5f7fa"}]}/></group>:null}
+{aK>0.02?<group position={[0,11.2,-10.6]} scale={[aK,aK,1]}><Board p={[0,0,0]} w={14.8} bg="#2a0f14" frame="#e5233a" lines={[{t:"AVERAGE COST",s:72,c:"#ff9a8a"},{t:"$75,409 / COIN",s:104,c:"#f5f7fa"}]}/></group>:null}
 <Bull p={[4.5,0,-3.4]} t={t} pose="down" s={0.8}/><Plant p={[-6.6,0,-4.5]}/></>);};
 
 /* S3 23.04-36.76 payoff: $40.6B value, -$23.7B paper, not realised */
@@ -162,7 +162,7 @@ const S3=({t}:Ctx)=>{const wK=seg(t,23.04,23.59,Easing.out(Easing.back(1.7)));co
 {aK>0.02&&t<33.27?<group position={[-3.6,10.9,-10.6]} scale={[aK,aK,1]}><Tile p={[0,0,0]} w={7.0} label="BITCOIN MON" value="$47,600" pct="BTC" up={false}/></group>:null}
 {mK>0.02&&t<33.27?<group position={[3.6,10.9,-10.6]} scale={[mK,mK,1]}><Tile p={[0,0,0]} w={7.0} label="STACK VALUE" value="$40.6B" pct="-$23.7B" up={false}/></group>:null}
 {aK>0.02&&t<33.27?<Sign p={[0,7.3,-10.5]} s={[13.5,1.1]} text="BELOW COST" bg="#2a0f14" fg="#ff9a8a" size={250} frame="#e5233a"/>:null}
-{gK>0.02?<group position={[0,11.2,-10.6]} scale={[gK,gK,1]}><Board p={[0,0,0]} w={16.0} bg="#101828" frame="#38b6d9" lines={[{t:"PAPER LOSS ONLY",s:88,c:"#8ae8ff"},{t:"NOT REALISED BY SELLING",s:62,c:"#f5f7fa"}]}/></group>:null}
+{gK>0.02?<group position={[0,11.2,-10.6]} scale={[gK,gK,1]}><Board p={[0,0,0]} w={14.8} bg="#101828" frame="#38b6d9" lines={[{t:"PAPER LOSS ONLY",s:88,c:"#8ae8ff"},{t:"NOT REALISED BY SELLING",s:62,c:"#f5f7fa"}]}/></group>:null}
 <Glow p={[0,11,-11]} r={7} color="#c9a227" o={0.1}/>
 <Bull p={[-4.5,0,-3.4]} t={t} pose="shrug" s={0.8}/><Plant p={[6.6,0,-4.5]}/></>);};
 
@@ -173,9 +173,9 @@ const S4=({t}:Ctx)=>{const hK=seg(t,38.28,38.83,Easing.out(Easing.back(1.7)));co
 <Floor kind="tile" a="#1d2a44" b="#182338" unit={2.4} w={60} d={52}/>
 <Box p={[0,6.4,-12.5]} s={[30,12.8,0.4]} color="#26334d" line={0}/>
 <Sign p={[0,15.8,-11]} s={[13.5,1.2]} text="HOW HE PAID" bg="#101828" fg="#8ae8ff" size={240} frame="#38b6d9"/>
-{hK>0.02&&t<42.63?<group position={[0,11.2,-10.6]} scale={[hK,hK,1]}><Board p={[0,0,0]} w={16.0} bg="#101828" frame="#c9a227" lines={[{t:"SOLD ITS OWN SHARES",s:68,c:"#ffd36a"},{t:"$319.7 MILLION",s:104,c:"#f5f7fa"}]}/></group>:null}
-{cK>0.02&&t<47.41?<group position={[0,11.2,-10.6]} scale={[cK,cK,1]}><Board p={[0,0,0]} w={16.0} bg="#2a0f14" frame="#e5233a" lines={[{t:"ONLY $24.1M TO BTC",s:76,c:"#ff9a8a"},{t:"MOST REPAID PREFERRED",s:62,c:"#f5f7fa"}]}/></group>:null}
-{sK>0.02?<group position={[0,11.2,-10.6]} scale={[sK,sK,1]}><Board p={[0,0,0]} w={16.0} bg="#0d2f1a" frame="#2fd46a" lines={[{t:"~4% OF ALL BITCOIN",s:80,c:"#8affc1"},{t:"21M MAX SUPPLY",s:96,c:"#ffd36a"}]}/></group>:null}
+{hK>0.02&&t<42.63?<group position={[0,11.2,-10.6]} scale={[hK,hK,1]}><Board p={[0,0,0]} w={14.8} bg="#101828" frame="#c9a227" lines={[{t:"SOLD ITS OWN SHARES",s:68,c:"#ffd36a"},{t:"$319.7 MILLION",s:104,c:"#f5f7fa"}]}/></group>:null}
+{cK>0.02&&t<47.41?<group position={[0,11.2,-10.6]} scale={[cK,cK,1]}><Board p={[0,0,0]} w={14.8} bg="#2a0f14" frame="#e5233a" lines={[{t:"ONLY $24.1M TO BTC",s:76,c:"#ff9a8a"},{t:"MOST REPAID PREFERRED",s:62,c:"#f5f7fa"}]}/></group>:null}
+{sK>0.02?<group position={[0,11.2,-10.6]} scale={[sK,sK,1]}><Board p={[0,0,0]} w={14.8} bg="#0d2f1a" frame="#2fd46a" lines={[{t:"~4% OF ALL BITCOIN",s:80,c:"#8affc1"},{t:"21M MAX SUPPLY",s:96,c:"#ffd36a"}]}/></group>:null}
 <Bull p={[4.5,0,-3.4]} t={t} pose="thumb" s={0.8}/><Plant p={[-6.6,0,-4.5]}/></>);};
 
 /* S5 50.97-54.10 conviction or doubling down? NFA closer */
@@ -186,7 +186,7 @@ const S5=({t}:Ctx)=>{const gK=seg(t,50.97,51.42,Easing.out(Easing.back(1.7)));co
 <Box p={[0,6.4,-12.5]} s={[30,12.8,0.4]} color="#16233a" line={0}/>
 {gK>0.02&&t<52.84?<group position={[0.8,11.2,-10.6]} scale={[gK,gK,1]}><Board p={[0,0,0]} w={14.5} bg="#2a0f14" frame="#e5233a" lines={[{t:"CONVICTION, OR",s:92,c:"#ff9a8a"},{t:"DOUBLING DOWN?",s:92,c:"#ffd36a"}]}/></group>:null}
 {t<52.84?<Sign p={[0.8,15.6,-11]} s={[11.0,1.2]} text="THE MARKET WIRE" bg="#12081f" fg="#ffd36a" size={235} frame="#c9a227"/>:null}
-{nK>0.02?<group position={[0.3,8.8,-9.6]} scale={[nK,nK,1]}><Board p={[0,0,0]} w={14.4} bg="#2a0f14" frame="#e5233a" lines={[{t:"NOT FINANCIAL",s:104,c:"#ff9a8a"},{t:"ADVICE",s:104,c:"#ff9a8a"}]}/></group>:null}
+{nK>0.02?<group position={[0.3,8.8,-9.6]} scale={[nK,nK,1]}><Board p={[0,0,0]} w={13.6} bg="#2a0f14" frame="#e5233a" lines={[{t:"NOT FINANCIAL",s:104,c:"#ff9a8a"},{t:"ADVICE",s:104,c:"#ff9a8a"}]}/></group>:null}
 <Bull p={[-4.55,0,-3.5]} t={t} pose="shrug" s={0.7}/></>);};
 
 const CUTS=[0,14.42,23.04,36.76,50.97,54.10];
