@@ -1,0 +1,657 @@
+[
+ {
+  "word": "Five",
+  "start": 0.0,
+  "end": 0.3
+ },
+ {
+  "word": "million",
+  "start": 0.3,
+  "end": 0.78
+ },
+ {
+  "word": "people",
+  "start": 0.78,
+  "end": 1.13
+ },
+ {
+  "word": "Australia",
+  "start": 1.3,
+  "end": 1.74
+ },
+ {
+  "word": "Post",
+  "start": 1.74,
+  "end": 2.05
+ },
+ {
+  "word": "was",
+  "start": 2.05,
+  "end": 2.17
+ },
+ {
+  "word": "hacked",
+  "start": 2.17,
+  "end": 2.62
+ },
+ {
+  "word": "and",
+  "start": 2.62,
+  "end": 2.87
+ },
+ {
+  "word": "your",
+  "start": 2.87,
+  "end": 3.05
+ },
+ {
+  "word": "parcel",
+  "start": 3.05,
+  "end": 3.42
+ },
+ {
+  "word": "data",
+  "start": 3.42,
+  "end": 3.7
+ },
+ {
+  "word": "may",
+  "start": 3.7,
+  "end": 4.04
+ },
+ {
+  "word": "be",
+  "start": 4.04,
+  "end": 4.19
+ },
+ {
+  "word": "exposed",
+  "start": 4.19,
+  "end": 4.84
+ },
+ {
+  "word": "Sender",
+  "start": 4.84,
+  "end": 5.33
+ },
+ {
+  "word": "and",
+  "start": 5.33,
+  "end": 5.46
+ },
+ {
+  "word": "receiver",
+  "start": 5.46,
+  "end": 5.86
+ },
+ {
+  "word": "details",
+  "start": 5.86,
+  "end": 6.33
+ },
+ {
+  "word": "from",
+  "start": 6.33,
+  "end": 6.49
+ },
+ {
+  "word": "parcels",
+  "start": 6.49,
+  "end": 6.95
+ },
+ {
+  "word": "are",
+  "start": 6.95,
+  "end": 7.21
+ },
+ {
+  "word": "exactly",
+  "start": 7.21,
+  "end": 8.03
+ },
+ {
+  "word": "the",
+  "start": 8.03,
+  "end": 8.12
+ },
+ {
+  "word": "kind",
+  "start": 8.12,
+  "end": 8.34
+ },
+ {
+  "word": "of",
+  "start": 8.34,
+  "end": 8.4
+ },
+ {
+  "word": "data",
+  "start": 8.4,
+  "end": 8.64
+ },
+ {
+  "word": "scammers",
+  "start": 8.64,
+  "end": 9.07
+ },
+ {
+  "word": "love",
+  "start": 9.07,
+  "end": 9.49
+ },
+ {
+  "word": "to",
+  "start": 9.49,
+  "end": 9.63
+ },
+ {
+  "word": "abuse",
+  "start": 9.63,
+  "end": 10.03
+ },
+ {
+  "word": "The",
+  "start": 10.25,
+  "end": 10.31
+ },
+ {
+  "word": "government-owned",
+  "start": 10.31,
+  "end": 10.92
+ },
+ {
+  "word": "postal",
+  "start": 10.92,
+  "end": 11.26
+ },
+ {
+  "word": "service",
+  "start": 11.26,
+  "end": 11.65
+ },
+ {
+  "word": "detected",
+  "start": 11.65,
+  "end": 12.19
+ },
+ {
+  "word": "the",
+  "start": 12.19,
+  "end": 12.27
+ },
+ {
+  "word": "intrusion",
+  "start": 12.27,
+  "end": 12.68
+ },
+ {
+  "word": "on",
+  "start": 12.68,
+  "end": 12.83
+ },
+ {
+  "word": "Friday",
+  "start": 12.83,
+  "end": 13.32
+ },
+ {
+  "word": "December",
+  "start": 13.32,
+  "end": 13.66
+ },
+ {
+  "word": "fourth",
+  "start": 13.66,
+  "end": 14.17
+ },
+ {
+  "word": "but",
+  "start": 14.17,
+  "end": 14.52
+ },
+ {
+  "word": "only",
+  "start": 14.52,
+  "end": 14.78
+ },
+ {
+  "word": "told",
+  "start": 14.78,
+  "end": 14.98
+ },
+ {
+  "word": "the",
+  "start": 14.98,
+  "end": 15.04
+ },
+ {
+  "word": "public",
+  "start": 15.04,
+  "end": 15.37
+ },
+ {
+  "word": "on",
+  "start": 15.37,
+  "end": 15.53
+ },
+ {
+  "word": "Tuesday",
+  "start": 15.53,
+  "end": 16.1
+ },
+ {
+  "word": "For",
+  "start": 16.27,
+  "end": 16.35
+ },
+ {
+  "word": "customers",
+  "start": 16.35,
+  "end": 16.98
+ },
+ {
+  "word": "names",
+  "start": 16.98,
+  "end": 17.62
+ },
+ {
+  "word": "addresses",
+  "start": 17.62,
+  "end": 18.32
+ },
+ {
+  "word": "and",
+  "start": 18.32,
+  "end": 18.57
+ },
+ {
+  "word": "email",
+  "start": 18.57,
+  "end": 18.91
+ },
+ {
+  "word": "addresses",
+  "start": 18.91,
+  "end": 19.36
+ },
+ {
+  "word": "were",
+  "start": 19.36,
+  "end": 19.48
+ },
+ {
+  "word": "accessed",
+  "start": 19.48,
+  "end": 19.94
+ },
+ {
+  "word": "But",
+  "start": 19.94,
+  "end": 20.43
+ },
+ {
+  "word": "here",
+  "start": 20.43,
+  "end": 20.65
+ },
+ {
+  "word": "is",
+  "start": 20.65,
+  "end": 20.74
+ },
+ {
+  "word": "the",
+  "start": 20.74,
+  "end": 20.8
+ },
+ {
+  "word": "twist",
+  "start": 20.8,
+  "end": 21.29
+ },
+ {
+  "word": "no",
+  "start": 21.29,
+  "end": 21.64
+ },
+ {
+  "word": "banking",
+  "start": 21.64,
+  "end": 21.98
+ },
+ {
+  "word": "details",
+  "start": 21.98,
+  "end": 22.55
+ },
+ {
+  "word": "no",
+  "start": 22.55,
+  "end": 22.82
+ },
+ {
+  "word": "credit",
+  "start": 22.82,
+  "end": 23.1
+ },
+ {
+  "word": "cards",
+  "start": 23.1,
+  "end": 23.46
+ },
+ {
+  "word": "and",
+  "start": 23.46,
+  "end": 23.71
+ },
+ {
+  "word": "no",
+  "start": 23.71,
+  "end": 24.11
+ },
+ {
+  "word": "identity",
+  "start": 24.11,
+  "end": 24.57
+ },
+ {
+  "word": "documents",
+  "start": 24.57,
+  "end": 25.01
+ },
+ {
+  "word": "were",
+  "start": 25.01,
+  "end": 25.11
+ },
+ {
+  "word": "taken",
+  "start": 25.11,
+  "end": 25.51
+ },
+ {
+  "word": "Staff",
+  "start": 25.63,
+  "end": 26.19
+ },
+ {
+  "word": "were",
+  "start": 26.19,
+  "end": 26.32
+ },
+ {
+  "word": "hit",
+  "start": 26.32,
+  "end": 26.48
+ },
+ {
+  "word": "harder",
+  "start": 26.48,
+  "end": 27.03
+ },
+ {
+  "word": "Three",
+  "start": 27.03,
+  "end": 27.41
+ },
+ {
+  "word": "hundred",
+  "start": 27.41,
+  "end": 27.69
+ },
+ {
+  "word": "thirty-five",
+  "start": 27.69,
+  "end": 28.38
+ },
+ {
+  "word": "thousand",
+  "start": 28.38,
+  "end": 29.05
+ },
+ {
+  "word": "current",
+  "start": 29.05,
+  "end": 29.43
+ },
+ {
+  "word": "and",
+  "start": 29.43,
+  "end": 29.54
+ },
+ {
+  "word": "former",
+  "start": 29.54,
+  "end": 29.87
+ },
+ {
+  "word": "employees",
+  "start": 29.87,
+  "end": 30.37
+ },
+ {
+  "word": "may",
+  "start": 30.48,
+  "end": 30.8
+ },
+ {
+  "word": "have",
+  "start": 30.8,
+  "end": 30.93
+ },
+ {
+  "word": "lost",
+  "start": 30.93,
+  "end": 31.25
+ },
+ {
+  "word": "phone",
+  "start": 31.25,
+  "end": 31.55
+ },
+ {
+  "word": "numbers",
+  "start": 31.55,
+  "end": 32.05
+ },
+ {
+  "word": "birth",
+  "start": 32.05,
+  "end": 32.37
+ },
+ {
+  "word": "dates",
+  "start": 32.37,
+  "end": 32.74
+ },
+ {
+  "word": "salaries",
+  "start": 32.74,
+  "end": 33.42
+ },
+ {
+  "word": "and",
+  "start": 33.42,
+  "end": 33.68
+ },
+ {
+  "word": "superannuation",
+  "start": 33.68,
+  "end": 34.51
+ },
+ {
+  "word": "details",
+  "start": 34.51,
+  "end": 35.01
+ },
+ {
+  "word": "Australia",
+  "start": 35.19,
+  "end": 35.59
+ },
+ {
+  "word": "Post",
+  "start": 35.59,
+  "end": 35.91
+ },
+ {
+  "word": "says",
+  "start": 35.91,
+  "end": 36.15
+ },
+ {
+  "word": "the",
+  "start": 36.15,
+  "end": 36.28
+ },
+ {
+  "word": "incident",
+  "start": 36.28,
+  "end": 36.68
+ },
+ {
+  "word": "is",
+  "start": 36.68,
+  "end": 36.91
+ },
+ {
+  "word": "contained",
+  "start": 36.91,
+  "end": 37.73
+ },
+ {
+  "word": "deliveries",
+  "start": 37.73,
+  "end": 38.19
+ },
+ {
+  "word": "are",
+  "start": 38.19,
+  "end": 38.38
+ },
+ {
+  "word": "unaffected",
+  "start": 38.38,
+  "end": 39.05
+ },
+ {
+  "word": "and",
+  "start": 39.05,
+  "end": 39.43
+ },
+ {
+  "word": "affected",
+  "start": 39.43,
+  "end": 39.86
+ },
+ {
+  "word": "people",
+  "start": 39.86,
+  "end": 40.15
+ },
+ {
+  "word": "are",
+  "start": 40.15,
+  "end": 40.22
+ },
+ {
+  "word": "being",
+  "start": 40.22,
+  "end": 40.43
+ },
+ {
+  "word": "contacted",
+  "start": 40.43,
+  "end": 41.24
+ },
+ {
+  "word": "It",
+  "start": 41.24,
+  "end": 41.32
+ },
+ {
+  "word": "has",
+  "start": 41.32,
+  "end": 41.43
+ },
+ {
+  "word": "warned",
+  "start": 41.43,
+  "end": 41.87
+ },
+ {
+  "word": "everyone",
+  "start": 41.87,
+  "end": 42.41
+ },
+ {
+  "word": "to",
+  "start": 42.41,
+  "end": 42.52
+ },
+ {
+  "word": "watch",
+  "start": 42.52,
+  "end": 42.84
+ },
+ {
+  "word": "for",
+  "start": 42.84,
+  "end": 42.94
+ },
+ {
+  "word": "scams",
+  "start": 42.94,
+  "end": 43.46
+ },
+ {
+  "word": "and",
+  "start": 43.46,
+  "end": 43.71
+ },
+ {
+  "word": "never",
+  "start": 43.71,
+  "end": 44.27
+ },
+ {
+  "word": "share",
+  "start": 44.27,
+  "end": 44.51
+ },
+ {
+  "word": "passwords",
+  "start": 44.51,
+  "end": 45.04
+ },
+ {
+  "word": "or",
+  "start": 45.04,
+  "end": 45.13
+ },
+ {
+  "word": "codes",
+  "start": 45.13,
+  "end": 45.58
+ },
+ {
+  "word": "The",
+  "start": 45.74,
+  "end": 45.84
+ },
+ {
+  "word": "Daily",
+  "start": 45.84,
+  "end": 46.2
+ },
+ {
+  "word": "Toon",
+  "start": 46.2,
+  "end": 46.54
+ },
+ {
+  "word": "News",
+  "start": 46.54,
+  "end": 47.14
+ }
+]
