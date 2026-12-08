@@ -1,0 +1,34 @@
+{
+ "composition": "MarketWireV54",
+ "durationInFrames": 1816,
+ "fps": 30,
+ "height": 1280,
+ "job": "market-wire-v54",
+ "output": "market-wire-54-99-certain-the-fed-hikes-tomorrow.mp4",
+ "render": {
+  "concurrency": 3,
+  "gl": "swangle",
+  "scale": 1.5
+ },
+ "stills": {
+  "frames": [
+   15,
+   150,
+   300,
+   420,
+   600,
+   750,
+   900,
+   1050,
+   1200,
+   1350,
+   1500,
+   1650,
+   1750,
+   1805
+  ],
+  "scale": 0.4
+ },
+ "video": "MARKET WIRE #54 \u2014 99% Certain: The Fed Hikes Tomorrow (Fed/FOMC, 9 Dec 2026)",
+ "width": 720
+}

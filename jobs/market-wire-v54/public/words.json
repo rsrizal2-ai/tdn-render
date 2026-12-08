@@ -1,0 +1,802 @@
+[
+ {
+  "word": "Ninety-nine",
+  "start": 0.0,
+  "end": 0.6
+ },
+ {
+  "word": "percent",
+  "start": 0.6,
+  "end": 1.14
+ },
+ {
+  "word": "Markets",
+  "start": 1.14,
+  "end": 1.59
+ },
+ {
+  "word": "are",
+  "start": 1.59,
+  "end": 1.79
+ },
+ {
+  "word": "almost",
+  "start": 1.79,
+  "end": 2.16
+ },
+ {
+  "word": "certain",
+  "start": 2.16,
+  "end": 2.67
+ },
+ {
+  "word": "the",
+  "start": 2.67,
+  "end": 2.74
+ },
+ {
+  "word": "Fed",
+  "start": 2.74,
+  "end": 3.04
+ },
+ {
+  "word": "hikes",
+  "start": 3.04,
+  "end": 3.34
+ },
+ {
+  "word": "rates",
+  "start": 3.34,
+  "end": 3.64
+ },
+ {
+  "word": "on",
+  "start": 3.64,
+  "end": 3.75
+ },
+ {
+  "word": "Wednesday",
+  "start": 3.75,
+  "end": 4.22
+ },
+ {
+  "word": "and",
+  "start": 4.22,
+  "end": 4.71
+ },
+ {
+  "word": "here",
+  "start": 4.71,
+  "end": 4.97
+ },
+ {
+  "word": "is",
+  "start": 4.97,
+  "end": 5.06
+ },
+ {
+  "word": "the",
+  "start": 5.06,
+  "end": 5.14
+ },
+ {
+  "word": "twist",
+  "start": 5.14,
+  "end": 5.61
+ },
+ {
+  "word": "nobody",
+  "start": 5.61,
+  "end": 6.24
+ },
+ {
+  "word": "expected",
+  "start": 6.24,
+  "end": 6.89
+ },
+ {
+  "word": "Futures",
+  "start": 6.89,
+  "end": 7.38
+ },
+ {
+  "word": "price",
+  "start": 7.38,
+  "end": 7.66
+ },
+ {
+  "word": "a",
+  "start": 7.66,
+  "end": 7.75
+ },
+ {
+  "word": "quarter-point",
+  "start": 7.75,
+  "end": 8.53
+ },
+ {
+  "word": "rise",
+  "start": 8.53,
+  "end": 8.9
+ },
+ {
+  "word": "to",
+  "start": 8.9,
+  "end": 8.98
+ },
+ {
+  "word": "four",
+  "start": 8.98,
+  "end": 9.46
+ },
+ {
+  "word": "to",
+  "start": 9.46,
+  "end": 9.67
+ },
+ {
+  "word": "four",
+  "start": 9.67,
+  "end": 9.92
+ },
+ {
+  "word": "point",
+  "start": 9.92,
+  "end": 10.15
+ },
+ {
+  "word": "two",
+  "start": 10.15,
+  "end": 10.31
+ },
+ {
+  "word": "five",
+  "start": 10.31,
+  "end": 10.56
+ },
+ {
+  "word": "percent",
+  "start": 10.56,
+  "end": 11.1
+ },
+ {
+  "word": "while",
+  "start": 11.1,
+  "end": 11.42
+ },
+ {
+  "word": "Polymarket",
+  "start": 11.42,
+  "end": 12.2
+ },
+ {
+  "word": "gives",
+  "start": 12.2,
+  "end": 12.47
+ },
+ {
+  "word": "any",
+  "start": 12.64,
+  "end": 12.95
+ },
+ {
+  "word": "cut",
+  "start": 12.95,
+  "end": 13.32
+ },
+ {
+  "word": "just",
+  "start": 13.32,
+  "end": 13.69
+ },
+ {
+  "word": "zero",
+  "start": 13.69,
+  "end": 14.28
+ },
+ {
+  "word": "point",
+  "start": 14.28,
+  "end": 14.57
+ },
+ {
+  "word": "three",
+  "start": 14.57,
+  "end": 14.88
+ },
+ {
+  "word": "percent",
+  "start": 14.88,
+  "end": 15.54
+ },
+ {
+  "word": "That",
+  "start": 15.54,
+  "end": 15.78
+ },
+ {
+  "word": "is",
+  "start": 15.78,
+  "end": 15.89
+ },
+ {
+  "word": "happening",
+  "start": 15.89,
+  "end": 16.35
+ },
+ {
+  "word": "days",
+  "start": 16.35,
+  "end": 16.86
+ },
+ {
+  "word": "after",
+  "start": 16.86,
+  "end": 17.3
+ },
+ {
+  "word": "November",
+  "start": 17.3,
+  "end": 17.74
+ },
+ {
+  "word": "payrolls",
+  "start": 17.74,
+  "end": 18.3
+ },
+ {
+  "word": "fell",
+  "start": 18.3,
+  "end": 18.53
+ },
+ {
+  "word": "by",
+  "start": 18.53,
+  "end": 18.68
+ },
+ {
+  "word": "six",
+  "start": 18.68,
+  "end": 19.14
+ },
+ {
+  "word": "thousand",
+  "start": 19.14,
+  "end": 19.79
+ },
+ {
+  "word": "missing",
+  "start": 19.79,
+  "end": 20.1
+ },
+ {
+  "word": "forecasts",
+  "start": 20.1,
+  "end": 20.75
+ },
+ {
+  "word": "near",
+  "start": 20.75,
+  "end": 20.93
+ },
+ {
+  "word": "ninety",
+  "start": 20.93,
+  "end": 21.5
+ },
+ {
+  "word": "thousand",
+  "start": 21.5,
+  "end": 22.12
+ },
+ {
+  "word": "with",
+  "start": 22.12,
+  "end": 22.35
+ },
+ {
+  "word": "September",
+  "start": 22.35,
+  "end": 22.84
+ },
+ {
+  "word": "and",
+  "start": 22.84,
+  "end": 22.93
+ },
+ {
+  "word": "October",
+  "start": 22.93,
+  "end": 23.46
+ },
+ {
+  "word": "revised",
+  "start": 23.46,
+  "end": 23.93
+ },
+ {
+  "word": "down",
+  "start": 23.93,
+  "end": 24.25
+ },
+ {
+  "word": "another",
+  "start": 24.25,
+  "end": 24.54
+ },
+ {
+  "word": "seventy-eight",
+  "start": 24.54,
+  "end": 25.31
+ },
+ {
+  "word": "thousand",
+  "start": 25.31,
+  "end": 25.79
+ },
+ {
+  "word": "Unemployment",
+  "start": 26.02,
+  "end": 26.55
+ },
+ {
+  "word": "still",
+  "start": 26.55,
+  "end": 26.79
+ },
+ {
+  "word": "fell",
+  "start": 26.79,
+  "end": 27.11
+ },
+ {
+  "word": "to",
+  "start": 27.11,
+  "end": 27.2
+ },
+ {
+  "word": "four",
+  "start": 27.2,
+  "end": 27.49
+ },
+ {
+  "word": "percent",
+  "start": 27.49,
+  "end": 28.05
+ },
+ {
+  "word": "but",
+  "start": 28.05,
+  "end": 28.34
+ },
+ {
+  "word": "only",
+  "start": 28.62,
+  "end": 28.94
+ },
+ {
+  "word": "as",
+  "start": 28.94,
+  "end": 29.09
+ },
+ {
+  "word": "one",
+  "start": 29.09,
+  "end": 29.46
+ },
+ {
+  "word": "hundred",
+  "start": 29.46,
+  "end": 29.82
+ },
+ {
+  "word": "seventy-eight",
+  "start": 29.82,
+  "end": 30.59
+ },
+ {
+  "word": "thousand",
+  "start": 30.59,
+  "end": 31.16
+ },
+ {
+  "word": "people",
+  "start": 31.16,
+  "end": 31.52
+ },
+ {
+  "word": "left",
+  "start": 31.52,
+  "end": 31.83
+ },
+ {
+  "word": "the",
+  "start": 31.83,
+  "end": 31.89
+ },
+ {
+  "word": "labor",
+  "start": 31.89,
+  "end": 32.22
+ },
+ {
+  "word": "force",
+  "start": 32.22,
+  "end": 32.61
+ },
+ {
+  "word": "Here",
+  "start": 32.83,
+  "end": 33.03
+ },
+ {
+  "word": "is",
+  "start": 33.03,
+  "end": 33.11
+ },
+ {
+  "word": "the",
+  "start": 33.11,
+  "end": 33.18
+ },
+ {
+  "word": "payoff",
+  "start": 33.18,
+  "end": 33.71
+ },
+ {
+  "word": "Wednesday's",
+  "start": 33.71,
+  "end": 34.36
+ },
+ {
+  "word": "hike",
+  "start": 34.36,
+  "end": 34.65
+ },
+ {
+  "word": "is",
+  "start": 34.65,
+  "end": 34.84
+ },
+ {
+  "word": "already",
+  "start": 35.01,
+  "end": 35.51
+ },
+ {
+  "word": "priced",
+  "start": 35.51,
+  "end": 35.91
+ },
+ {
+  "word": "in",
+  "start": 35.91,
+  "end": 36.23
+ },
+ {
+  "word": "so",
+  "start": 36.23,
+  "end": 36.51
+ },
+ {
+  "word": "the",
+  "start": 36.51,
+  "end": 36.65
+ },
+ {
+  "word": "real",
+  "start": 36.65,
+  "end": 37.13
+ },
+ {
+  "word": "shock",
+  "start": 37.13,
+  "end": 37.68
+ },
+ {
+  "word": "would",
+  "start": 37.68,
+  "end": 37.83
+ },
+ {
+  "word": "be",
+  "start": 37.83,
+  "end": 37.95
+ },
+ {
+  "word": "the",
+  "start": 37.95,
+  "end": 38.09
+ },
+ {
+  "word": "twenty",
+  "start": 38.09,
+  "end": 38.49
+ },
+ {
+  "word": "twenty-seven",
+  "start": 38.49,
+  "end": 39.29
+ },
+ {
+  "word": "dot",
+  "start": 39.29,
+  "end": 39.59
+ },
+ {
+  "word": "plot",
+  "start": 39.59,
+  "end": 40.11
+ },
+ {
+  "word": "Futures",
+  "start": 40.11,
+  "end": 40.56
+ },
+ {
+  "word": "price",
+  "start": 40.56,
+  "end": 40.86
+ },
+ {
+  "word": "more",
+  "start": 40.86,
+  "end": 41.27
+ },
+ {
+  "word": "hikes",
+  "start": 41.27,
+  "end": 41.59
+ },
+ {
+  "word": "next",
+  "start": 41.59,
+  "end": 41.87
+ },
+ {
+  "word": "year",
+  "start": 41.87,
+  "end": 42.13
+ },
+ {
+  "word": "and",
+  "start": 42.13,
+  "end": 42.32
+ },
+ {
+  "word": "no",
+  "start": 42.32,
+  "end": 42.81
+ },
+ {
+  "word": "cut",
+  "start": 42.81,
+  "end": 43.14
+ },
+ {
+  "word": "at",
+  "start": 43.14,
+  "end": 43.39
+ },
+ {
+  "word": "any",
+  "start": 43.39,
+  "end": 43.73
+ },
+ {
+  "word": "meeting",
+  "start": 43.73,
+  "end": 44.15
+ },
+ {
+  "word": "through",
+  "start": 44.15,
+  "end": 44.33
+ },
+ {
+  "word": "September",
+  "start": 44.33,
+  "end": 44.95
+ },
+ {
+  "word": "twenty",
+  "start": 44.95,
+  "end": 45.25
+ },
+ {
+  "word": "twenty-seven",
+  "start": 45.25,
+  "end": 45.93
+ },
+ {
+  "word": "October",
+  "start": 46.25,
+  "end": 46.78
+ },
+ {
+  "word": "is",
+  "start": 46.78,
+  "end": 46.89
+ },
+ {
+  "word": "the",
+  "start": 46.89,
+  "end": 46.96
+ },
+ {
+  "word": "first",
+  "start": 46.96,
+  "end": 47.49
+ },
+ {
+  "word": "with",
+  "start": 47.49,
+  "end": 47.62
+ },
+ {
+  "word": "cut",
+  "start": 47.62,
+  "end": 47.91
+ },
+ {
+  "word": "odds",
+  "start": 47.91,
+  "end": 48.25
+ },
+ {
+  "word": "and",
+  "start": 48.25,
+  "end": 48.55
+ },
+ {
+  "word": "only",
+  "start": 48.55,
+  "end": 48.81
+ },
+ {
+  "word": "twelve",
+  "start": 48.81,
+  "end": 49.36
+ },
+ {
+  "word": "percent",
+  "start": 49.36,
+  "end": 49.88
+ },
+ {
+  "word": "So",
+  "start": 50.12,
+  "end": 50.34
+ },
+ {
+  "word": "watch",
+  "start": 50.34,
+  "end": 50.8
+ },
+ {
+  "word": "the",
+  "start": 50.8,
+  "end": 50.89
+ },
+ {
+  "word": "dots",
+  "start": 50.89,
+  "end": 51.38
+ },
+ {
+  "word": "not",
+  "start": 51.38,
+  "end": 51.62
+ },
+ {
+  "word": "the",
+  "start": 51.62,
+  "end": 51.69
+ },
+ {
+  "word": "decision",
+  "start": 51.69,
+  "end": 52.38
+ },
+ {
+  "word": "when",
+  "start": 52.38,
+  "end": 52.56
+ },
+ {
+  "word": "it",
+  "start": 52.56,
+  "end": 52.63
+ },
+ {
+  "word": "lands",
+  "start": 52.63,
+  "end": 52.96
+ },
+ {
+  "word": "at",
+  "start": 52.96,
+  "end": 53.06
+ },
+ {
+  "word": "two",
+  "start": 53.06,
+  "end": 53.4
+ },
+ {
+  "word": "p.m",
+  "start": 53.4,
+  "end": 53.83
+ },
+ {
+  "word": "Eastern",
+  "start": 53.83,
+  "end": 54.34
+ },
+ {
+  "word": "One",
+  "start": 54.5,
+  "end": 54.86
+ },
+ {
+  "word": "hawkish",
+  "start": 54.86,
+  "end": 55.34
+ },
+ {
+  "word": "dot",
+  "start": 55.34,
+  "end": 55.72
+ },
+ {
+  "word": "could",
+  "start": 55.72,
+  "end": 56.09
+ },
+ {
+  "word": "reprice",
+  "start": 56.09,
+  "end": 56.69
+ },
+ {
+  "word": "stocks",
+  "start": 56.69,
+  "end": 57.17
+ },
+ {
+  "word": "bonds",
+  "start": 57.17,
+  "end": 57.68
+ },
+ {
+  "word": "and",
+  "start": 57.68,
+  "end": 57.81
+ },
+ {
+  "word": "crypto",
+  "start": 57.81,
+  "end": 58.29
+ },
+ {
+  "word": "alike",
+  "start": 58.29,
+  "end": 58.78
+ },
+ {
+  "word": "Not",
+  "start": 58.95,
+  "end": 59.39
+ },
+ {
+  "word": "financial",
+  "start": 59.39,
+  "end": 59.92
+ },
+ {
+  "word": "advice",
+  "start": 59.92,
+  "end": 60.52
+ }
+]
