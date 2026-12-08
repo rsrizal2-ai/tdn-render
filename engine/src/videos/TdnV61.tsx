@@ -56,7 +56,7 @@ const Stars = ({ seed = 1 }: { seed?: number }) => (<>
     return <Box key={i} p={[x, y, -11.2]} s={[s, s, 0.05]} color={i % 4 === 0 ? "#ffd36a" : "#eaf2ff"} line={0} />;
   })}
 </>);
-const Telescope = ({ p = [4.8, 0, -5.2] as V3 }: { p?: V3 }) => (<group position={p}>
+const Telescope = ({ p = [3.9, 0, -5.2] as V3 }: { p?: V3 }) => (<group position={p}>
   <Cyl p={[0, 2.6, 0]} rt={1.15} h={4.6} color="#d8deea" line={1} />
   <Cyl p={[0, 5.0, 0]} rt={1.3} h={0.35} color="#c9a227" line={1} />
   <Box p={[-2.2, 2.4, 0]} s={[2.6, 1.5, 0.12]} color="#243a6e" line={1} />
@@ -74,8 +74,8 @@ const S1 = ({ t, f }: Ctx) => {
     <Floor kind="tile" a="#1a2450" b="#141c40" unit={2.6} w={58} d={48} />
     <Stars seed={1} />
     <Telescope />
-    <Person p={[-3.1,0,-3.2]} h={3.8} look={astro} f={f} pose={{mood:"shock",arms:"point",lookX:0.6}} />
-    <Person p={[-5.7,0,-4.0]} h={3.6} look={sci} f={f} pose={{mood:"grin",arms:"chest",lookX:0.5}} />
+    <Person p={[-2.6,0,-3.2]} h={4.6} look={astro} f={f} pose={{mood:"shock",arms:"point",lookX:0.6}} />
+    <Person p={[-4.9,0,-4.0]} h={4.3} look={sci} f={f} pose={{mood:"grin",arms:"chest",lookX:0.5}} />
     {b0K > 0.02 && t < 2.55 ? <group position={[0, 12.8, -10.2]} scale={[b0K, b0K, 1]}><Board p={[0, 0, 0]} w={12.6} frame="#ffd36a" lines={[{ t: "300 MILLION STARS", s: 72, c: "#ffd36a" }, { t: "ONE IMAGE", s: 96, c: "#f5f7fa" }]} /></group> : null}
     {b1K > 0.02 && t < 5.68 ? <group position={[0, 12.8, -10.2]} scale={[b1K, b1K, 1]}><Board p={[0, 0, 0]} w={12.6} frame="#7ab8ff" lines={[{ t: "JUST THE", s: 80, c: "#f5f7fa" }, { t: "BEGINNING", s: 88, c: "#8ae8ff" }]} /></group> : null}
   </>);
@@ -90,8 +90,8 @@ const S2 = ({ t, f }: Ctx) => {
     <Floor kind="tile" a="#22305e" b="#1a264c" unit={2.6} w={58} d={48} />
     <Stars seed={2} />
     <Telescope />
-    <Person p={[-3.1,0,-3.2]} h={3.8} look={astro} f={f} pose={{mood:"grin",arms:"point",lookX:0.6}} />
-    <Person p={[-5.7,0,-4.0]} h={3.6} look={sci} f={f} pose={{mood:"grin",arms:"chest",lookX:0.5}} />
+    <Person p={[-2.6,0,-3.2]} h={4.6} look={astro} f={f} pose={{mood:"grin",arms:"point",lookX:0.6}} />
+    <Person p={[-4.9,0,-4.0]} h={4.3} look={sci} f={f} pose={{mood:"grin",arms:"chest",lookX:0.5}} />
     {b0K > 0.02 && t < 10.2 ? <group position={[0, 12.8, -10.2]} scale={[b0K, b0K, 1]}><Board p={[0, 0, 0]} w={12.6} frame="#c9a227" lines={[{ t: "NASA: FIRST 7", s: 72, c: "#f5f7fa" }, { t: "SCIENCE IMAGES", s: 72, c: "#ffd36a" }]} /></group> : null}
     {b1K > 0.02 && t < 14.4 ? <group position={[0, 12.8, -10.2]} scale={[b1K, b1K, 1]}><Board p={[0, 0, 0]} w={12.6} frame="#7ab8ff" lines={[{ t: "ROMAN SPACE", s: 80, c: "#f5f7fa" }, { t: "TELESCOPE", s: 88, c: "#8ae8ff" }]} /></group> : null}
   </>);
@@ -107,8 +107,8 @@ const S3 = ({ t, f }: Ctx) => {
     <Floor kind="tile" a="#2a1e56" b="#201744" unit={2.6} w={58} d={48} />
     <Stars seed={3} />
     <Telescope />
-    <Person p={[-3.1,0,-3.2]} h={3.8} look={astro} f={f} pose={{mood:"shock",arms:"point",lookX:0.6}} />
-    <Person p={[-5.7,0,-4.0]} h={3.6} look={sci} f={f} pose={{mood:"grin",arms:"chest",lookX:0.5}} />
+    <Person p={[-2.6,0,-3.2]} h={4.6} look={astro} f={f} pose={{mood:"shock",arms:"point",lookX:0.6}} />
+    <Person p={[-4.9,0,-4.0]} h={4.3} look={sci} f={f} pose={{mood:"grin",arms:"chest",lookX:0.5}} />
     {b0K > 0.02 && t < 19.9 ? <group position={[0, 12.8, -10.2]} scale={[b0K, b0K, 1]}><Board p={[0, 0, 0]} w={12.6} frame="#c9a227" lines={[{ t: "MILKY WAY HEART", s: 68, c: "#f5f7fa" }, { t: "26,000 LIGHT-YEARS", s: 60, c: "#ffd36a" }]} /></group> : null}
     {b1K > 0.02 && t < 23.8 ? <group position={[0, 12.8, -10.2]} scale={[b1K, b1K, 1]}><Board p={[0, 0, 0]} w={12.6} frame="#7ab8ff" lines={[{ t: "28 VIEWS", s: 88, c: "#f5f7fa" }, { t: "10 BILLION PIXELS", s: 60, c: "#8ae8ff" }]} /></group> : null}
     {b2K > 0.02 && t < 26.9 ? <group position={[0, 12.8, -10.2]} scale={[b2K, b2K, 1]}><Board p={[0, 0, 0]} w={12.6} frame="#ffd36a" lines={[{ t: "300 MILLION", s: 88, c: "#ffd36a" }, { t: "STARS, ONE FRAME", s: 60, c: "#f5f7fa" }]} /></group> : null}
@@ -125,8 +125,8 @@ const S4 = ({ t, f }: Ctx) => {
     <Floor kind="tile" a="#3e1c44" b="#321636" unit={2.6} w={58} d={48} />
     <Stars seed={4} />
     <Telescope />
-    <Person p={[-3.1,0,-3.2]} h={3.8} look={astro} f={f} pose={{mood:"grin",arms:"point",lookX:0.6}} />
-    <Person p={[-5.7,0,-4.0]} h={3.6} look={sci} f={f} pose={{mood:"grin",arms:"chest",lookX:0.5}} />
+    <Person p={[-2.6,0,-3.2]} h={4.6} look={astro} f={f} pose={{mood:"grin",arms:"point",lookX:0.6}} />
+    <Person p={[-4.9,0,-4.0]} h={4.3} look={sci} f={f} pose={{mood:"grin",arms:"chest",lookX:0.5}} />
     {b0K > 0.02 && t < 32.5 ? <group position={[0, 12.8, -10.2]} scale={[b0K, b0K, 1]}><Board p={[0, 0, 0]} w={12.6} frame="#ff9a5a" lines={[{ t: "CARINA: COSMIC", s: 68, c: "#f5f7fa" }, { t: "CLIFFS", s: 96, c: "#ffb27a" }]} /></group> : null}
     {b1K > 0.02 && t < 35.8 ? <group position={[0, 12.8, -10.2]} scale={[b1K, b1K, 1]}><Board p={[0, 0, 0]} w={12.6} frame="#c9a227" lines={[{ t: "1.3 BILLION PIXELS", s: 60, c: "#ffd36a" }, { t: "2.5 MILLION STARS", s: 60, c: "#f5f7fa" }]} /></group> : null}
     {b2K > 0.02 && t < 39.8 ? <group position={[0, 12.8, -10.2]} scale={[b2K, b2K, 1]}><Board p={[0, 0, 0]} w={12.6} frame="#7ab8ff" lines={[{ t: "ISAACMAN:", s: 76, c: "#f5f7fa" }, { t: "RELATIVELY MODEST", s: 56, c: "#8ae8ff" }]} /></group> : null}
@@ -143,8 +143,8 @@ const S5 = ({ t, f }: Ctx) => {
     <Floor kind="tile" a="#18304e" b="#12263e" unit={2.6} w={58} d={48} />
     <Stars seed={5} />
     <Telescope />
-    <Person p={[-3.1,0,-3.2]} h={3.8} look={astro} f={f} pose={{mood:"shock",arms:"point",lookX:0.6}} />
-    <Person p={[-5.7,0,-4.0]} h={3.6} look={sci} f={f} pose={{mood:"grin",arms:"chest",lookX:0.5}} />
+    <Person p={[-2.6,0,-3.2]} h={4.6} look={astro} f={f} pose={{mood:"shock",arms:"point",lookX:0.6}} />
+    <Person p={[-4.9,0,-4.0]} h={4.3} look={sci} f={f} pose={{mood:"grin",arms:"chest",lookX:0.5}} />
     {b0K > 0.02 && t < 43.6 ? <group position={[0, 12.8, -10.2]} scale={[b0K, b0K, 1]}><Board p={[0, 0, 0]} w={12.6} frame="#c9a227" lines={[{ t: "SAME MIRROR SIZE", s: 64, c: "#f5f7fa" }, { t: "AS HUBBLE", s: 88, c: "#ffd36a" }]} /></group> : null}
     {b1K > 0.02 && t < 46.9 ? <group position={[0, 12.8, -10.2]} scale={[b1K, b1K, 1]}><Board p={[0, 0, 0]} w={12.6} frame="#2fd46a" lines={[{ t: "VIEW: 100x", s: 88, c: "#8ae8a8" }, { t: "WIDER", s: 88, c: "#f5f7fa" }]} /></group> : null}
     {b2K > 0.02 && t < 50.38 ? <group position={[0, 12.8, -10.2]} scale={[b2K, b2K, 1]}><Board p={[0, 0, 0]} w={12.6} frame="#2fd46a" lines={[{ t: "SURVEYS ~1,000x", s: 64, c: "#f5f7fa" }, { t: "FASTER", s: 96, c: "#8ae8a8" }]} /></group> : null}
@@ -160,8 +160,8 @@ const S6 = ({ t, f }: Ctx) => {
     <Floor kind="tile" a="#1c344e" b="#162a40" unit={2.6} w={58} d={48} />
     <Stars seed={6} />
     <Telescope />
-    <Person p={[-3.1,0,-3.2]} h={3.8} look={astro} f={f} pose={{mood:"grin",arms:"point",lookX:0.6}} />
-    <Person p={[-5.7,0,-4.0]} h={3.6} look={sci} f={f} pose={{mood:"grin",arms:"chest",lookX:0.5}} />
+    <Person p={[-2.6,0,-3.2]} h={4.6} look={astro} f={f} pose={{mood:"grin",arms:"point",lookX:0.6}} />
+    <Person p={[-4.9,0,-4.0]} h={4.3} look={sci} f={f} pose={{mood:"grin",arms:"chest",lookX:0.5}} />
     {b0K > 0.02 && t < 54.8 ? <group position={[0, 12.8, -10.2]} scale={[b0K, b0K, 1]}><Board p={[0, 0, 0]} w={12.6} frame="#c9a227" lines={[{ t: "LAUNCHED AUG 30", s: 68, c: "#f5f7fa" }, { t: "EARLY, UNDER BUDGET", s: 56, c: "#ffd36a" }]} /></group> : null}
     {b1K > 0.02 && t < 60.0 ? <group position={[0, 12.8, -10.2]} scale={[b1K, b1K, 1]}><Board p={[0, 0, 0]} w={12.6} frame="#ffd36a" lines={[{ t: "FUEL FOR 22 YEARS", s: 64, c: "#ffd36a" }, { t: "PLANNED: 10", s: 80, c: "#f5f7fa" }]} /></group> : null}
   </>);
@@ -177,8 +177,8 @@ const S7 = ({ t, f }: Ctx) => {
     <Floor kind="tile" a="#1a2450" b="#141c40" unit={2.6} w={58} d={48} />
     <Stars seed={7} />
     <Telescope />
-    <Person p={[-3.1,0,-3.2]} h={3.8} look={astro} f={f} pose={{mood:"shock",arms:"point",lookX:0.6}} />
-    <Person p={[-5.7,0,-4.0]} h={3.6} look={sci} f={f} pose={{mood:"grin",arms:"chest",lookX:0.5}} />
+    <Person p={[-2.6,0,-3.2]} h={4.6} look={astro} f={f} pose={{mood:"shock",arms:"point",lookX:0.6}} />
+    <Person p={[-4.9,0,-4.0]} h={4.3} look={sci} f={f} pose={{mood:"grin",arms:"chest",lookX:0.5}} />
     {b0K > 0.02 && t < 62.2 ? <group position={[0, 12.8, -10.2]} scale={[b0K, b0K, 1]}><Board p={[0, 0, 0]} w={12.6} frame="#7ab8ff" lines={[{ t: "FULL SCIENCE", s: 80, c: "#f5f7fa" }, { t: "BEGINS IN JANUARY", s: 56, c: "#8ae8ff" }]} /></group> : null}
     {b1K > 0.02 && t < 65.0 ? <group position={[0, 12.8, -10.2]} scale={[b1K, b1K, 1]}><Board p={[0, 0, 0]} w={12.6} frame="#ffd36a" lines={[{ t: "300 MILLION STARS", s: 64, c: "#ffd36a" }, { t: "WAS THE WARM-UP", s: 68, c: "#f5f7fa" }]} /></group> : null}
     {brandK > 0.02 ? <group position={[0, 8.2, -6.5]} scale={[brandK, brandK, 1]}><Sign p={[0, 0, 0]} s={[8.6, 0.95]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={130} frame="#7a4a8c" /></group> : null}
