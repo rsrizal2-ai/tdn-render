@@ -1,0 +1,30 @@
+{
+ "composition": "TdnV58",
+ "durationInFrames": 2066,
+ "fps": 30,
+ "height": 1280,
+ "job": "tdn-v58",
+ "output": "tdn-58-first-time-since-world-war-ii.mp4",
+ "render": {
+  "concurrency": 3,
+  "gl": "swangle",
+  "scale": 1.5
+ },
+ "stills": {
+  "frames": [
+   15,
+   240,
+   480,
+   720,
+   900,
+   1140,
+   1350,
+   1560,
+   1800,
+   2000
+  ],
+  "scale": 0.4
+ },
+ "video": "TDN #58 — First Time Since World War II. (9 Dec 2026)",
+ "width": 720
+}

@@ -1,0 +1,997 @@
+[
+ {
+  "word": "Forty-four",
+  "start": 0.0,
+  "end": 0.54
+ },
+ {
+  "word": "votes",
+  "start": 0.54,
+  "end": 0.86
+ },
+ {
+  "word": "just",
+  "start": 0.86,
+  "end": 1.06
+ },
+ {
+  "word": "broke",
+  "start": 1.06,
+  "end": 1.34
+ },
+ {
+  "word": "an",
+  "start": 1.34,
+  "end": 1.43
+ },
+ {
+  "word": "eighty-one-year",
+  "start": 1.43,
+  "end": 2.52
+ },
+ {
+  "word": "taboo",
+  "start": 2.52,
+  "end": 3.02
+ },
+ {
+  "word": "in",
+  "start": 3.02,
+  "end": 3.11
+ },
+ {
+  "word": "Germany",
+  "start": 3.11,
+  "end": 3.5
+ },
+ {
+  "word": "and",
+  "start": 3.78,
+  "end": 4.09
+ },
+ {
+  "word": "nobody",
+  "start": 4.09,
+  "end": 4.52
+ },
+ {
+  "word": "knows",
+  "start": 4.52,
+  "end": 4.8
+ },
+ {
+  "word": "who",
+  "start": 4.8,
+  "end": 4.9
+ },
+ {
+  "word": "cast",
+  "start": 4.9,
+  "end": 5.21
+ },
+ {
+  "word": "the",
+  "start": 5.21,
+  "end": 5.27
+ },
+ {
+  "word": "five",
+  "start": 5.27,
+  "end": 5.65
+ },
+ {
+  "word": "that",
+  "start": 5.65,
+  "end": 5.75
+ },
+ {
+  "word": "mattered",
+  "start": 5.75,
+  "end": 6.05
+ },
+ {
+  "word": "most",
+  "start": 6.05,
+  "end": 6.47
+ },
+ {
+  "word": "On",
+  "start": 6.73,
+  "end": 6.87
+ },
+ {
+  "word": "Tuesday",
+  "start": 6.87,
+  "end": 7.22
+ },
+ {
+  "word": "December",
+  "start": 7.22,
+  "end": 7.59
+ },
+ {
+  "word": "eighth",
+  "start": 7.59,
+  "end": 8.06
+ },
+ {
+  "word": "Ulrich",
+  "start": 8.06,
+  "end": 8.36
+ },
+ {
+  "word": "Siegmund",
+  "start": 8.36,
+  "end": 8.81
+ },
+ {
+  "word": "of",
+  "start": 8.81,
+  "end": 8.93
+ },
+ {
+  "word": "the",
+  "start": 8.93,
+  "end": 9.06
+ },
+ {
+  "word": "far-right",
+  "start": 9.06,
+  "end": 9.62
+ },
+ {
+  "word": "AfD",
+  "start": 9.62,
+  "end": 10.19
+ },
+ {
+  "word": "was",
+  "start": 10.38,
+  "end": 10.48
+ },
+ {
+  "word": "elected",
+  "start": 10.48,
+  "end": 10.79
+ },
+ {
+  "word": "Minister-President",
+  "start": 10.79,
+  "end": 11.69
+ },
+ {
+  "word": "of",
+  "start": 11.69,
+  "end": 11.79
+ },
+ {
+  "word": "Saxony-Anhalt",
+  "start": 11.79,
+  "end": 12.87
+ },
+ {
+  "word": "He",
+  "start": 12.87,
+  "end": 12.96
+ },
+ {
+  "word": "is",
+  "start": 12.96,
+  "end": 13.04
+ },
+ {
+  "word": "the",
+  "start": 13.04,
+  "end": 13.12
+ },
+ {
+  "word": "first",
+  "start": 13.12,
+  "end": 13.6
+ },
+ {
+  "word": "far-right",
+  "start": 13.6,
+  "end": 14.13
+ },
+ {
+  "word": "politician",
+  "start": 14.13,
+  "end": 14.67
+ },
+ {
+  "word": "to",
+  "start": 14.67,
+  "end": 14.76
+ },
+ {
+  "word": "lead",
+  "start": 14.76,
+  "end": 14.95
+ },
+ {
+  "word": "a",
+  "start": 14.95,
+  "end": 15.0
+ },
+ {
+  "word": "German",
+  "start": 15.0,
+  "end": 15.45
+ },
+ {
+  "word": "state",
+  "start": 15.45,
+  "end": 15.83
+ },
+ {
+  "word": "since",
+  "start": 15.83,
+  "end": 16.05
+ },
+ {
+  "word": "World",
+  "start": 16.05,
+  "end": 16.33
+ },
+ {
+  "word": "War",
+  "start": 16.33,
+  "end": 16.49
+ },
+ {
+  "word": "Two",
+  "start": 16.49,
+  "end": 16.85
+ },
+ {
+  "word": "and",
+  "start": 17.08,
+  "end": 17.33
+ },
+ {
+  "word": "his",
+  "start": 17.33,
+  "end": 17.48
+ },
+ {
+  "word": "party",
+  "start": 17.48,
+  "end": 17.74
+ },
+ {
+  "word": "now",
+  "start": 17.74,
+  "end": 18.02
+ },
+ {
+  "word": "enters",
+  "start": 18.02,
+  "end": 18.29
+ },
+ {
+  "word": "the",
+  "start": 18.29,
+  "end": 18.48
+ },
+ {
+  "word": "upper",
+  "start": 18.48,
+  "end": 18.72
+ },
+ {
+  "word": "house",
+  "start": 18.72,
+  "end": 18.96
+ },
+ {
+  "word": "of",
+  "start": 18.96,
+  "end": 19.03
+ },
+ {
+  "word": "parliament",
+  "start": 19.03,
+  "end": 19.54
+ },
+ {
+  "word": "Here",
+  "start": 19.78,
+  "end": 19.95
+ },
+ {
+  "word": "is",
+  "start": 19.95,
+  "end": 20.03
+ },
+ {
+  "word": "the",
+  "start": 20.03,
+  "end": 20.1
+ },
+ {
+  "word": "math",
+  "start": 20.1,
+  "end": 20.39
+ },
+ {
+  "word": "The",
+  "start": 20.39,
+  "end": 20.76
+ },
+ {
+  "word": "state",
+  "start": 20.76,
+  "end": 21.06
+ },
+ {
+  "word": "parliament",
+  "start": 21.06,
+  "end": 21.45
+ },
+ {
+  "word": "has",
+  "start": 21.45,
+  "end": 21.66
+ },
+ {
+  "word": "eighty-three",
+  "start": 21.79,
+  "end": 22.32
+ },
+ {
+  "word": "seats",
+  "start": 22.32,
+  "end": 22.71
+ },
+ {
+  "word": "Siegmund",
+  "start": 22.88,
+  "end": 23.3
+ },
+ {
+  "word": "needed",
+  "start": 23.3,
+  "end": 23.57
+ },
+ {
+  "word": "forty-two",
+  "start": 23.57,
+  "end": 24.27
+ },
+ {
+  "word": "votes",
+  "start": 24.27,
+  "end": 24.65
+ },
+ {
+  "word": "His",
+  "start": 24.77,
+  "end": 24.89
+ },
+ {
+  "word": "own",
+  "start": 24.89,
+  "end": 25.12
+ },
+ {
+  "word": "party",
+  "start": 25.12,
+  "end": 25.41
+ },
+ {
+  "word": "holds",
+  "start": 25.41,
+  "end": 25.65
+ },
+ {
+  "word": "only",
+  "start": 25.65,
+  "end": 25.82
+ },
+ {
+  "word": "thirty-nine",
+  "start": 25.82,
+  "end": 26.68
+ },
+ {
+  "word": "In",
+  "start": 26.68,
+  "end": 26.78
+ },
+ {
+  "word": "the",
+  "start": 26.78,
+  "end": 26.84
+ },
+ {
+  "word": "first",
+  "start": 26.84,
+  "end": 27.21
+ },
+ {
+  "word": "secret",
+  "start": 27.21,
+  "end": 27.54
+ },
+ {
+  "word": "ballot",
+  "start": 27.54,
+  "end": 27.88
+ },
+ {
+  "word": "he",
+  "start": 27.88,
+  "end": 28.0
+ },
+ {
+  "word": "got",
+  "start": 28.0,
+  "end": 28.19
+ },
+ {
+  "word": "forty-one",
+  "start": 28.19,
+  "end": 28.88
+ },
+ {
+  "word": "one",
+  "start": 28.88,
+  "end": 29.31
+ },
+ {
+  "word": "short",
+  "start": 29.31,
+  "end": 29.88
+ },
+ {
+  "word": "In",
+  "start": 29.88,
+  "end": 29.98
+ },
+ {
+  "word": "the",
+  "start": 29.98,
+  "end": 30.04
+ },
+ {
+  "word": "second",
+  "start": 30.04,
+  "end": 30.51
+ },
+ {
+  "word": "he",
+  "start": 30.51,
+  "end": 30.67
+ },
+ {
+  "word": "suddenly",
+  "start": 30.67,
+  "end": 31.14
+ },
+ {
+  "word": "had",
+  "start": 31.14,
+  "end": 31.27
+ },
+ {
+  "word": "forty-four",
+  "start": 31.27,
+  "end": 32.26
+ },
+ {
+  "word": "That",
+  "start": 32.26,
+  "end": 32.37
+ },
+ {
+  "word": "means",
+  "start": 32.37,
+  "end": 32.54
+ },
+ {
+  "word": "at",
+  "start": 32.54,
+  "end": 32.6
+ },
+ {
+  "word": "least",
+  "start": 32.6,
+  "end": 32.84
+ },
+ {
+  "word": "five",
+  "start": 32.84,
+  "end": 33.3
+ },
+ {
+  "word": "lawmakers",
+  "start": 33.3,
+  "end": 33.85
+ },
+ {
+  "word": "from",
+  "start": 33.85,
+  "end": 34.0
+ },
+ {
+  "word": "other",
+  "start": 34.07,
+  "end": 34.28
+ },
+ {
+  "word": "parties",
+  "start": 34.28,
+  "end": 34.7
+ },
+ {
+  "word": "crossed",
+  "start": 34.7,
+  "end": 35.07
+ },
+ {
+  "word": "the",
+  "start": 35.07,
+  "end": 35.36
+ },
+ {
+  "word": "so-called",
+  "start": 35.36,
+  "end": 35.79
+ },
+ {
+  "word": "firewall",
+  "start": 35.79,
+  "end": 36.61
+ },
+ {
+  "word": "the",
+  "start": 36.61,
+  "end": 36.79
+ },
+ {
+  "word": "pledge",
+  "start": 36.79,
+  "end": 37.26
+ },
+ {
+  "word": "by",
+  "start": 37.26,
+  "end": 37.41
+ },
+ {
+  "word": "mainstream",
+  "start": 37.41,
+  "end": 37.92
+ },
+ {
+  "word": "parties",
+  "start": 37.92,
+  "end": 38.25
+ },
+ {
+  "word": "never",
+  "start": 38.25,
+  "end": 38.78
+ },
+ {
+  "word": "to",
+  "start": 38.78,
+  "end": 38.89
+ },
+ {
+  "word": "help",
+  "start": 38.89,
+  "end": 39.09
+ },
+ {
+  "word": "the",
+  "start": 39.09,
+  "end": 39.21
+ },
+ {
+  "word": "AfD",
+  "start": 39.21,
+  "end": 39.66
+ },
+ {
+  "word": "into",
+  "start": 39.66,
+  "end": 39.84
+ },
+ {
+  "word": "power",
+  "start": 39.84,
+  "end": 40.35
+ },
+ {
+  "word": "Because",
+  "start": 40.35,
+  "end": 40.57
+ },
+ {
+  "word": "the",
+  "start": 40.57,
+  "end": 40.63
+ },
+ {
+  "word": "ballot",
+  "start": 40.63,
+  "end": 40.9
+ },
+ {
+  "word": "was",
+  "start": 40.9,
+  "end": 40.99
+ },
+ {
+  "word": "secret",
+  "start": 40.99,
+  "end": 41.5
+ },
+ {
+  "word": "their",
+  "start": 41.5,
+  "end": 41.65
+ },
+ {
+  "word": "names",
+  "start": 41.65,
+  "end": 41.96
+ },
+ {
+  "word": "remain",
+  "start": 41.96,
+  "end": 42.24
+ },
+ {
+  "word": "hidden",
+  "start": 42.24,
+  "end": 42.81
+ },
+ {
+  "word": "Protests",
+  "start": 42.81,
+  "end": 43.4
+ },
+ {
+  "word": "disrupted",
+  "start": 43.4,
+  "end": 43.85
+ },
+ {
+  "word": "both",
+  "start": 43.85,
+  "end": 44.18
+ },
+ {
+  "word": "rounds",
+  "start": 44.18,
+  "end": 44.69
+ },
+ {
+  "word": "A",
+  "start": 44.69,
+  "end": 44.74
+ },
+ {
+  "word": "fire",
+  "start": 44.74,
+  "end": 45.14
+ },
+ {
+  "word": "alarm",
+  "start": 45.14,
+  "end": 45.42
+ },
+ {
+  "word": "even",
+  "start": 45.42,
+  "end": 45.62
+ },
+ {
+  "word": "paused",
+  "start": 45.62,
+  "end": 46.0
+ },
+ {
+  "word": "his",
+  "start": 46.0,
+  "end": 46.13
+ },
+ {
+  "word": "swearing-in",
+  "start": 46.13,
+  "end": 46.7
+ },
+ {
+  "word": "for",
+  "start": 46.7,
+  "end": 46.8
+ },
+ {
+  "word": "five",
+  "start": 46.8,
+  "end": 47.18
+ },
+ {
+  "word": "minutes",
+  "start": 47.18,
+  "end": 47.57
+ },
+ {
+  "word": "Then",
+  "start": 47.74,
+  "end": 48.13
+ },
+ {
+  "word": "Siegmund",
+  "start": 48.13,
+  "end": 48.6
+ },
+ {
+  "word": "a",
+  "start": 48.6,
+  "end": 48.78
+ },
+ {
+  "word": "thirty-six-year-old",
+  "start": 48.78,
+  "end": 49.71
+ },
+ {
+  "word": "former",
+  "start": 49.71,
+  "end": 50.04
+ },
+ {
+  "word": "fragrance",
+  "start": 50.04,
+  "end": 50.56
+ },
+ {
+  "word": "salesman",
+  "start": 50.56,
+  "end": 51.03
+ },
+ {
+  "word": "appointed",
+  "start": 51.03,
+  "end": 51.47
+ },
+ {
+  "word": "an",
+  "start": 51.47,
+  "end": 51.57
+ },
+ {
+  "word": "eight-man",
+  "start": 51.71,
+  "end": 52.21
+ },
+ {
+  "word": "cabinet",
+  "start": 52.21,
+  "end": 52.61
+ },
+ {
+  "word": "with",
+  "start": 52.61,
+  "end": 52.78
+ },
+ {
+  "word": "no",
+  "start": 52.78,
+  "end": 53.17
+ },
+ {
+  "word": "women",
+  "start": 53.17,
+  "end": 53.47
+ },
+ {
+  "word": "at",
+  "start": 53.47,
+  "end": 53.58
+ },
+ {
+  "word": "all",
+  "start": 53.58,
+  "end": 53.77
+ },
+ {
+  "word": "Germany's",
+  "start": 54.03,
+  "end": 54.45
+ },
+ {
+  "word": "domestic",
+  "start": 54.45,
+  "end": 54.88
+ },
+ {
+  "word": "intelligence",
+  "start": 54.88,
+  "end": 55.41
+ },
+ {
+  "word": "classifies",
+  "start": 55.41,
+  "end": 55.93
+ },
+ {
+  "word": "the",
+  "start": 55.93,
+  "end": 56.04
+ },
+ {
+  "word": "AfD",
+  "start": 56.04,
+  "end": 56.52
+ },
+ {
+  "word": "as",
+  "start": 56.52,
+  "end": 56.68
+ },
+ {
+  "word": "confirmed",
+  "start": 56.84,
+  "end": 57.53
+ },
+ {
+  "word": "right-wing",
+  "start": 57.53,
+  "end": 58.05
+ },
+ {
+  "word": "extremist",
+  "start": 58.05,
+  "end": 58.8
+ },
+ {
+  "word": "The",
+  "start": 58.8,
+  "end": 58.88
+ },
+ {
+  "word": "party",
+  "start": 58.88,
+  "end": 59.14
+ },
+ {
+  "word": "rejects",
+  "start": 59.14,
+  "end": 59.55
+ },
+ {
+  "word": "that",
+  "start": 59.55,
+  "end": 59.71
+ },
+ {
+  "word": "label",
+  "start": 59.71,
+  "end": 60.09
+ },
+ {
+  "word": "Chancellor",
+  "start": 60.2,
+  "end": 60.68
+ },
+ {
+  "word": "Friedrich",
+  "start": 60.68,
+  "end": 61.05
+ },
+ {
+  "word": "Merz",
+  "start": 61.05,
+  "end": 61.44
+ },
+ {
+  "word": "promised",
+  "start": 61.44,
+  "end": 61.93
+ },
+ {
+  "word": "institutions",
+  "start": 61.93,
+  "end": 62.53
+ },
+ {
+  "word": "remain",
+  "start": 62.53,
+  "end": 62.81
+ },
+ {
+  "word": "vigilant",
+  "start": 62.81,
+  "end": 63.37
+ },
+ {
+  "word": "But",
+  "start": 63.37,
+  "end": 63.53
+ },
+ {
+  "word": "the",
+  "start": 63.53,
+  "end": 63.6
+ },
+ {
+  "word": "firewall",
+  "start": 63.6,
+  "end": 64.18
+ },
+ {
+  "word": "now",
+  "start": 64.18,
+  "end": 64.36
+ },
+ {
+  "word": "has",
+  "start": 64.36,
+  "end": 64.52
+ },
+ {
+  "word": "a",
+  "start": 64.52,
+  "end": 64.56
+ },
+ {
+  "word": "crack",
+  "start": 64.56,
+  "end": 65.1
+ },
+ {
+  "word": "and",
+  "start": 65.1,
+  "end": 65.36
+ },
+ {
+  "word": "five",
+  "start": 65.36,
+  "end": 65.83
+ },
+ {
+  "word": "anonymous",
+  "start": 65.83,
+  "end": 66.36
+ },
+ {
+  "word": "votes",
+  "start": 66.36,
+  "end": 66.64
+ },
+ {
+  "word": "made",
+  "start": 66.64,
+  "end": 66.82
+ },
+ {
+  "word": "history",
+  "start": 66.82,
+  "end": 67.46
+ },
+ {
+  "word": "The",
+  "start": 67.46,
+  "end": 67.55
+ },
+ {
+  "word": "Daily",
+  "start": 67.55,
+  "end": 67.95
+ },
+ {
+  "word": "Toon",
+  "start": 67.95,
+  "end": 68.32
+ },
+ {
+  "word": "News",
+  "start": 68.32,
+  "end": 68.78
+ }
+]
