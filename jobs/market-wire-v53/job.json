@@ -1,0 +1,19 @@
+{
+ "composition": "MarketWireV53",
+ "durationInFrames": 1496,
+ "fps": 30,
+ "height": 1280,
+ "job": "market-wire-v53",
+ "output": "market-wire-53-214-million-came-back.mp4",
+ "render": {
+  "concurrency": 3,
+  "gl": "swangle",
+  "scale": 1.5
+ },
+ "stills": {
+  "frames": [15, 150, 270, 400, 560, 700, 850, 1000, 1150, 1300, 1420, 1490],
+  "scale": 0.4
+ },
+ "video": "MARKET WIRE #53 — $214 Million Came Back (BTC ETF inflows, 9 Dec 2026)",
+ "width": 720
+}
