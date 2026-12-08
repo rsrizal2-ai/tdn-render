@@ -1,0 +1,4 @@
+TDN #59 TdnV59, 1998 frames @30fps (66.59s), 720x1280 scale1.5
+Hook board frame0: "$13.3 MILLION!" huge + "ONE JACKET" + red jacket on auction pedestal
+Scenes (cuts s, from words.json): 0 hook auction hall red jacket price board; 7.05 Julien's Abu Dhabi gavel Dec 7; 14.68 record board most expensive music-video clothing; 18.06 1983 Thriller set candy-red jacket pre-zombie; 23.01 zombie transformation silhouette / designer Landis; 26.10 jacket details winged shoulders/collar/buckles/silk; 31.40 only two made / distressed twin Rock Hall Cleveland; 36.35 MTV Dec 2 1983 premiere 14 min $500k; 46.34 100+ items glove $1.5M loafers ~$900k; 55.03 payoff board $1.8M in 2011 -> >7x; 65.10 THE DAILY TOON NEWS brand sign closing.
+Visual change every 2-3s via boards/camera pushes inside scenes. Generic toon stand-in, no real face/logo likeness.

@@ -1,0 +1,30 @@
+{
+ "composition": "TdnV59",
+ "durationInFrames": 1998,
+ "fps": 30,
+ "height": 1280,
+ "job": "tdn-v59",
+ "output": "tdn-59-13-3-million-one-jacket.mp4",
+ "render": {
+  "concurrency": 3,
+  "gl": "swangle",
+  "scale": 1.5
+ },
+ "stills": {
+  "frames": [
+   15,
+   240,
+   480,
+   720,
+   900,
+   1140,
+   1350,
+   1560,
+   1800,
+   1950
+  ],
+  "scale": 0.4
+ },
+ "video": "TDN #59 \u2014 $13.3 Million. One Jacket. (9 Dec 2026)",
+ "width": 720
+}
