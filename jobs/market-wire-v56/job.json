@@ -1,0 +1,35 @@
+{
+ "composition": "MarketWireV56",
+ "durationInFrames": 1706,
+ "fps": 30,
+ "height": 1280,
+ "job": "market-wire-v56",
+ "output": "market-wire-56-6-million-bitcoin-at-risk.mp4",
+ "render": {
+  "concurrency": 3,
+  "gl": "swangle",
+  "scale": 1.5
+ },
+ "stills": {
+  "frames": [
+   15,
+   90,
+   180,
+   330,
+   480,
+   660,
+   840,
+   1020,
+   1170,
+   1290,
+   1440,
+   1560,
+   1640,
+   1685,
+   1700
+  ],
+  "scale": 0.4
+ },
+ "video": "MARKET WIRE #56 \u2014 6 Million Bitcoin at Risk (9 Dec 2026)",
+ "width": 720
+}
