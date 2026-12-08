@@ -93,7 +93,7 @@ const S1=({t,f}:Ctx)=>{const wk=seg(t,0.2,2.8); return (<>
  <Floor kind="tile" a="#3e3a34" b="#322e28" unit={2.6} w={58} d={48}/><PrisonWall gate={seg(t,0.1,1.2)}/>
  <StreetLamp p={[-8.2,0,-3.4]}/><StreetLamp p={[8.2,0,-3.4]}/>
  <Person p={[lerp(-0.6,1.2,wk),0,-1.2]} h={4.4} look={woman} f={f} pose={{mood:"deadpan",arms:"down",walk:wk*7,speed:0.8,lookX:0.2}}/>
- <Person p={[-3.4,0,-1.6]} h={4.3} look={guard} f={f} pose={{mood:"shock",arms:"point",armK:0.9,armR:[0.9,0.5],lookX:0.6}}/>
+ <Person p={[-2.8,0,-1.6]} h={4.3} look={guard} f={f} pose={{mood:"shock",arms:"point",armK:0.9,armR:[0.9,0.5],lookX:0.6}}/>
  {t<1.18?<B k={pop(t,0.05)} frame="#e23b3b" lines={[{t:"30 YEARS",s:150,c:"#ffd36a"},{t:"FOR MURDER",s:112,c:"#f5f7fa"}]}/>:null}
  {t>=1.18?<B k={pop(t,1.25)} frame="#e8b84a" lines={[{t:"SHE WALKED OUT",s:104,c:"#ffd36a"},{t:"IN HER DAUGHTER'S CLOTHES",s:68,c:"#f5f7fa"}]}/>:null}
 </>);};
@@ -101,8 +101,8 @@ const S2=({t,f}:Ctx)=>(<>
  <Cam t={t} keys={K(2.92,7.83)} impacts={[[3.0,0.08],[5.0,0.08],[6.9,0.08]]}/><Lights warm="#d8e4f0"/>
  <Floor kind="tile" a="#2c3440" b="#222a34" unit={2.6} w={58} d={48}/><PrisonWall/><Bars z={-5.6}/>
  <Person p={[0,0,-2.2]} h={4.4} look={inmate} f={f} pose={{mood:"deadpan",arms:"chest",lookX:0}}/>
- <Person p={[-3.2,0,-1.0]} h={4.3} look={guard} f={f} pose={{mood:"deadpan",arms:"down",lookX:0.5}}/>
- <Person p={[3.2,0,-1.0]} h={4.3} look={lawyer} f={f} pose={{mood:"worry",arms:"chest",lookX:-0.5}}/>
+ <Person p={[-2.7,0,-1.0]} h={4.3} look={guard} f={f} pose={{mood:"deadpan",arms:"down",lookX:0.5}}/>
+ <Person p={[2.7,0,-1.0]} h={4.3} look={lawyer} f={f} pose={{mood:"worry",arms:"chest",lookX:-0.5}}/>
  {t<4.6?<B k={pop(t,3.0)} frame="#8ac8e8" lines={[{t:"JESSICA LANCINI",s:96,c:"#a8d8f0"},{t:"AGE 44",s:124,c:"#f5f7fa"}]}/>:null}
  {t>=4.6&&t<6.1?<B k={pop(t,4.7)} frame="#e8b84a" lines={[{t:"FORMER",s:104,c:"#ffd36a"},{t:"PSYCHIATRIST",s:96,c:"#f5f7fa"}]}/>:null}
  {t>=6.1?<B k={pop(t,6.2)} frame="#e23b3b" lines={[{t:"SERVING 30 YEARS",s:88,c:"#ffb08a"},{t:"KILLING HER HUSBAND",s:80,c:"#f5f7fa"}]}/>:null}
@@ -111,9 +111,9 @@ const S3=({t,f}:Ctx)=>(<>
  <Cam t={t} keys={K(7.83,13.51)} impacts={[[7.9,0.08],[9.4,0.08],[11.2,0.09]]}/><Lights warm="#ffe9c4"/>
  <Floor kind="tile" a="#3a342c" b="#2e2a24" unit={2.6} w={58} d={48}/><PrisonWall/>
  <Chair p={[-2.2,0,-3.6]} color="#4a5a7a"/><Chair p={[2.2,0,-3.6]} color="#7a4a5a"/>
- <CoatStand x={-4.6} color="#6a7280"/><CoatStand x={4.6} color="#b3122e"/>
+ <CoatStand x={-4.0} color="#6a7280"/><CoatStand x={4.0} color="#b3122e"/>
  <Person p={[-1.6,0,-1.4]} h={4.4} look={inmate} f={f} pose={{mood:"deadpan",arms:"chest",lookX:0.4}}/>
- <Person p={[2.8,0,-1.2]} h={4.3} look={guard} f={f} pose={{mood:"deadpan",arms:"down",lookX:-0.5}}/>
+ <Person p={[2.6,0,-1.2]} h={4.3} look={guard} f={f} pose={{mood:"deadpan",arms:"down",lookX:-0.5}}/>
  {t<9.3?<B k={pop(t,7.9)} frame="#e8b84a" lines={[{t:"SUNDAY AFTERNOON",s:88,c:"#ffd36a"},{t:"HAREN PRISON, BRUSSELS",s:72,c:"#f5f7fa"}]}/>:null}
  {t>=9.3&&t<11.1?<B k={pop(t,9.4)} frame="#8ac8e8" lines={[{t:"SHE MET HER",s:100,c:"#a8d8f0"},{t:"15-YEAR-OLD DAUGHTER",s:76,c:"#f5f7fa"}]}/>:null}
  {t>=11.1?<B k={pop(t,11.2)} frame="#c96a4a" lines={[{t:"PRIVATE",s:112,c:"#ffb08a"},{t:"VISITING ROOM",s:96,c:"#f5f7fa"}]}/>:null}
@@ -121,9 +121,9 @@ const S3=({t,f}:Ctx)=>(<>
 const S4=({t,f}:Ctx)=>{const wk=seg(t,14.9,17.4); return (<>
  <Cam t={t} keys={K(13.51,19.40)} impacts={[[13.6,0.1],[14.0,0.12],[17.6,0.12]]}/><Lights warm="#ffe9c4"/>
  <Floor kind="tile" a="#342e3a" b="#2a2430" unit={2.6} w={58} d={48}/><PrisonWall gate={seg(t,14.6,15.6)}/>
- <CoatStand x={-4.8} color="#6a7280"/><CoatStand x={4.8} color="#b3122e"/>
+ <CoatStand x={-4.0} color="#6a7280"/><CoatStand x={4.0} color="#b3122e"/>
  <Person p={[lerp(-1.2,1.6,wk),0,-1.2]} h={4.4} look={woman} f={f} pose={{mood:"deadpan",arms:"down",walk:wk*7,speed:wk<1?0.85:0,lookX:0.3}}/>
- <Person p={[3.4,0,-1.8]} h={4.3} look={boyfriend} f={f} pose={{mood:"deadpan",arms:"down",lookX:-0.4}}/>
+ <Person p={[2.9,0,-2.2]} h={4.3} look={boyfriend} f={f} pose={{mood:"deadpan",arms:"down",lookX:-0.4}}/>
  {t<14.85?<B k={pop(t,13.6)} frame="#e23b3b" lines={[{t:"THEY SWAPPED",s:104,c:"#ffd36a"},{t:"CLOTHES",s:140,c:"#f5f7fa"}]}/>:null}
  {t>=14.85&&t<17.42?<B k={pop(t,14.95)} frame="#e8b84a" lines={[{t:"SHE WALKED OUT",s:100,c:"#ffd36a"},{t:"WITH HER BOYFRIEND",s:84,c:"#f5f7fa"}]}/>:null}
  {t>=17.42?<B k={pop(t,17.5)} frame="#8ac8e8" lines={[{t:"HER DAUGHTER",s:104,c:"#a8d8f0"},{t:"STAYED LOCKED INSIDE",s:76,c:"#f5f7fa"}]}/>:null}
@@ -132,7 +132,7 @@ const S5=({t,f}:Ctx)=>(<>
  <Cam t={t} keys={K(19.40,25.19)} impacts={[[19.5,0.09],[20.6,0.08],[22.8,0.1]]}/><Lights warm="#d8e8f4"/>
  <Floor kind="tile" a="#26323e" b="#1e2832" unit={2.6} w={58} d={48}/>
  <Box p={[0,3.2,-11]} s={[34,6.4,1.6]} color="#2e4a34" line={1}/>
- <Taxi p={[0,0,-5.2]} rotY={0.5} color="#8a929e"/><Barrier p={[-4.6,0,-3.0]}/><Barrier p={[4.6,0,-3.0]}/>
+ <Taxi p={[0,0,-4.0]} rotY={0.35} color="#c23b4a"/><StreetLamp p={[-7.6,0,-3.2]}/><StreetLamp p={[7.6,0,-3.2]}/><Plant p={[-5.8,0,-2.2]}/><Plant p={[5.8,0,-2.2]}/><Barrier p={[-4.6,0,-3.0]}/><Barrier p={[4.6,0,-3.0]}/>
  <Person p={[-2.9,0,-0.9]} h={4.3} look={guard} f={f} pose={{mood:"shock",arms:"point",armK:0.9,armR:[0.9,0.4],lookX:0.5}}/>
  <Person p={[2.9,0,-0.9]} h={4.3} look={official} f={f} pose={{mood:"worry",arms:"chest",lookX:-0.5}}/>
  {t<20.4?<B k={pop(t,19.5)} frame="#e8b84a" lines={[{t:"90 MINUTES LATER",s:92,c:"#ffd36a"},{t:"CAR FOUND",s:116,c:"#f5f7fa"}]}/>:null}
@@ -144,8 +144,8 @@ const S6=({t,f}:Ctx)=>(<>
  <Floor kind="tile" a="#2c2c3e" b="#222232" unit={2.6} w={58} d={48}/><PrisonWall/>
  <Stars p={[0,10.5,-12]} s={[26,10]} t={t}/>
  <Person p={[0,0,-2.0]} h={4.4} look={official} f={f} pose={{mood:"deadpan",arms:"point",armK:0.9,armR:[0.9,0.5],lookX:0}}/>
- <Person p={[-3.0,0,-0.9]} h={4.3} look={guard} f={f} pose={{mood:"worry",arms:"chest",lookX:0.5}}/>
- <Person p={[3.0,0,-0.9]} h={4.3} look={lawyer} f={f} pose={{mood:"worry",arms:"chest",lookX:-0.5}}/>
+ <Person p={[-2.7,0,-0.9]} h={4.3} look={guard} f={f} pose={{mood:"worry",arms:"chest",lookX:0.5}}/>
+ <Person p={[2.7,0,-0.9]} h={4.3} look={lawyer} f={f} pose={{mood:"worry",arms:"chest",lookX:-0.5}}/>
  {t<27.1?<B k={pop(t,25.3)} frame="#8ac8e8" lines={[{t:"PRISON SPOKESPERSON",s:76,c:"#a8d8f0"},{t:"'METICULOUSLY PLANNED'",s:68,c:"#f5f7fa"}]}/>:null}
  {t>=27.1&&t<28.5?<B k={pop(t,27.2)} frame="#e8b84a" lines={[{t:"NOW ON THE",s:100,c:"#ffd36a"},{t:"MOST-WANTED LISTS",s:88,c:"#f5f7fa"}]}/>:null}
  {t>=28.5?<B k={pop(t,28.6)} frame="#e23b3b" lines={[{t:"BELGIUM + EUROPE",s:96,c:"#ffb08a"},{t:"MOST WANTED",s:116,c:"#f5f7fa"}]}/>:null}
@@ -153,9 +153,9 @@ const S6=({t,f}:Ctx)=>(<>
 const S7=({t,f}:Ctx)=>(<>
  <Cam t={t} keys={K(31.77,35.71)} impacts={[[31.9,0.09],[33.4,0.09],[35.2,0.1]]}/><Lights warm="#d8e4f0"/>
  <Floor kind="tile" a="#33302a" b="#282520" unit={2.6} w={58} d={48}/><PrisonWall/>
- <Calendar p={[-5.2,4.6,-5.4]} month="DEC" day="2" s={2.2}/>
+ <Calendar p={[-4.1,4.6,-5.4]} month="DEC" day="2" s={2.2}/>
  <Person p={[0,0,-2.0]} h={4.4} look={lawyer} f={f} pose={{mood:"deadpan",arms:"chest",lookX:0}}/>
- <Person p={[3.0,0,-0.9]} h={4.4} look={woman} f={f} pose={{mood:"deadpan",arms:"down",lookX:-0.4}}/>
+ <Person p={[2.7,0,-0.9]} h={4.4} look={woman} f={f} pose={{mood:"deadpan",arms:"down",lookX:-0.4}}/>
  {t<33.3?<B k={pop(t,31.9)} frame="#e8b84a" lines={[{t:"FINAL APPEAL",s:104,c:"#ffd36a"},{t:"REJECTED",s:124,c:"#f5f7fa"}]}/>:null}
  {t>=33.3&&t<35.1?<B k={pop(t,33.4)} frame="#8ac8e8" lines={[{t:"DECEMBER 2",s:116,c:"#a8d8f0"},{t:"DAYS BEFORE",s:100,c:"#f5f7fa"}]}/>:null}
  {t>=35.1?<B k={pop(t,35.2)} frame="#e23b3b" lines={[{t:"SHE VANISHED",s:112,c:"#ffb08a"},{t:"DAYS LATER",s:100,c:"#f5f7fa"}]}/>:null}
@@ -164,10 +164,10 @@ const S8=({t,f}:Ctx)=>{const wk=seg(t,38.5,40.2); return (<>
  <Cam t={t} keys={K(35.71,41.58)} impacts={[[35.9,0.08],[37.0,0.09],[38.6,0.11]]}/><Lights warm="#ffe9c4"/>
  <Floor kind="tile" a="#2c2c3e" b="#222232" unit={2.6} w={60} d={52}/><PrisonWall gate={1}/>
  <Stars p={[0,10.5,-12]} s={[26,10]} t={t}/>
- <Clock p={[5.4,5.2,-5.4]} r={1.1} t={t} speed={2}/>
+ <Clock p={[4.3,5.2,-5.4]} r={1.1} t={t} speed={2}/>
  <StreetLamp p={[-8.4,0,-3.6]}/><StreetLamp p={[8.4,0,-3.6]}/>
  <Person p={[-2.9,0,-0.9]} h={4.3} look={lawyer} f={f} pose={{mood:"worry",arms:"point",armK:0.9,armR:[0.9,0.5],lookX:0.5}}/>
- <Person p={[lerp(1.2,3.6,wk),0,-1.4]} h={4.4} look={woman} f={f} pose={{mood:"deadpan",arms:"down",walk:wk*6,speed:wk>0&&wk<1?0.8:0,lookX:0.4}}/>
+ <Person p={[lerp(1.0,2.8,wk),0,-1.4]} h={4.4} look={woman} f={f} pose={{mood:"deadpan",arms:"down",walk:wk*6,speed:wk>0&&wk<1?0.8:0,lookX:0.4}}/>
  {t<37.0?<B k={pop(t,35.9)} frame="#8ac8e8" lines={[{t:"LAWYER: SURRENDER",s:88,c:"#a8d8f0"},{t:"BY TUESDAY NOON",s:92,c:"#f5f7fa"}]}/>:null}
  {t>=37.0&&t<40.3?<B k={pop(t,38.6)} frame="#e23b3b" lines={[{t:"TUESDAY:",s:112,c:"#ffd36a"},{t:"STILL ON THE RUN",s:96,c:"#f5f7fa"}]}/>:null}
  {t>=40.3?<group position={[0,8.2,-5.2]} scale={[pop(t,40.45),pop(t,40.45),1]}><Sign p={[0,0,0]} s={[12.6,2.4]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={170} frame="#7a4a8c"/></group>:null}
