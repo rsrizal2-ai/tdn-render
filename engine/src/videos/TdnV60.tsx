@@ -88,8 +88,8 @@ const S1 = ({ t, f }: Ctx) => (<>
   <Floor kind="marble" a="#3e4a5e" b="#323c4e" unit={2.6} w={58} d={48} /><Hall />
   <Door p={[-4.4, 0, -5.2]} color="#2a7ae5" /><Door p={[4.4, 0, -5.2]} color="#8c1220" />
   <Gavel p={[0, 0.7, -3.4]} />
-  <Person p={[-6.8,0,-2.8]} h={3.8} look={reporter} f={f} pose={{mood:"shock",arms:"chest",lookX:0.6}} />
-  <Person p={[6.8,0,-2.8]} h={3.8} look={lawyer} f={f} pose={{mood:"deadpan",arms:"chest",lookX:-0.6}} />
+  <Person p={[-5.4,0,-2.8]} h={3.8} look={reporter} f={f} pose={{mood:"shock",arms:"chest",lookX:0.6}} />
+  <Person p={[5.4,0,-2.8]} h={3.8} look={lawyer} f={f} pose={{mood:"deadpan",arms:"chest",lookX:-0.6}} />
   {t < 3.6 ? <BTop k={bk(t, -0.55)} frame="#e5233a" lines={[{ t: "18 MONTHS", s: 118, c: "#ffd36a" }, { t: "MAXIMUM PLACEMENT", s: 62, c: "#f5f7fa" }]} /> : null}
   {t >= 3.6 ? <BTop k={bk(t, 3.7)} frame="#e5233a" lines={[{ t: "TRUMP DEMANDS", s: 80, c: "#f5f7fa" }, { t: "RETRIBUTION", s: 96, c: "#ff9a8a" }]} /> : null}
 </>);
@@ -98,7 +98,7 @@ const S2 = ({ t, f }: Ctx) => (<>
   <Floor kind="carpet" a="#6a1a2e" b="#581426" unit={2.6} w={58} d={48} /><Hall />
   <Curtain p={[-8.6, 5.2, -9.8]} s={[3.4, 10.4]} color="#8c1220" />
   <Curtain p={[8.6, 5.2, -9.8]} s={[3.4, 10.4]} color="#1c2a4a" />
-  <Person p={[0,0,-3.4]} h={4.3} look={president} f={f} pose={{mood:"shock",arms:"point"}} />
+  <Person p={[0,0,-3.4]} h={4.6} look={president} f={f} pose={{mood:"shock",arms:"point"}} />
   <Person p={[-5.6,0,-2.6]} h={3.8} look={reporter} f={f} pose={{mood:"deadpan",arms:"point",lookX:0.5}} />
   <Person p={[5.6,0,-2.6]} h={3.8} look={lawyer} f={f} pose={{mood:"deadpan",arms:"chest",lookX:-0.5}} />
   {t < 11.6 ? <BTop k={bk(t, 7.48)} frame="#2a7ae5" lines={[{ t: "DECEMBER 7", s: 92, c: "#ffd36a" }, { t: "TRUMP SPEAKS OUT", s: 66, c: "#f5f7fa" }]} /> : null}
@@ -138,7 +138,7 @@ const S6 = ({ t, f }: Ctx) => (<>
   <Door p={[0, 0, -5.6]} color="#2a7ae5" />
   <Gavel p={[-4.8, 0.7, -3.4]} />
   <Person p={[4.8,0,-2.8]} h={3.9} look={judge} f={f} pose={{mood:"deadpan",arms:"point",lookX:-0.5}} />
-  <Person p={[-6.8,0,-2.6]} h={3.8} look={reporter} f={f} pose={{mood:"shock",arms:"chest",lookX:0.5}} />
+  <Person p={[-5.6,0,-2.6]} h={3.8} look={reporter} f={f} pose={{mood:"shock",arms:"chest",lookX:0.5}} />
   {t < 37.4 ? <BTop k={bk(t, 33.98)} frame="#2a7ae5" lines={[{ t: "YOUNGEST: AGE 12", s: 76, c: "#ffd36a" }, { t: "AT THE TIME", s: 80, c: "#f5f7fa" }]} /> : null}
   {t >= 37.4 && t < 42.3 ? <BTop k={bk(t, 37.5)} frame="#2a7ae5" lines={[{ t: "FAMILY COURT", s: 96, c: "#8ac2ff" }, { t: "UNDER NEW YORK LAW", s: 62, c: "#f5f7fa" }]} /> : null}
   {t >= 42.3 ? <BTop k={bk(t, 42.4)} frame="#c9a227" lines={[{ t: "GENERAL DENIAL", s: 84, c: "#ffd36a" }, { t: "NOTHING PROVEN YET", s: 62, c: "#f5f7fa" }]} /> : null}
@@ -158,8 +158,8 @@ const S8 = ({ t, f }: Ctx) => (<>
   <Floor kind="marble" a="#4a2a3a" b="#3c2230" unit={2.6} w={58} d={48} /><Hall />
   <Door p={[-4.6, 0, -5.4]} color="#8c1220" /><Door p={[4.6, 0, -5.4]} color="#2a7ae5" />
   <Gavel p={[0, 0.7, -3.2]} />
-  <Person p={[-7.0,0,-2.6]} h={3.8} look={reporter} f={f} pose={{mood:"shock",arms:"head",sweat:0.6,lookX:0.5}} />
-  <Person p={[7.0,0,-2.6]} h={3.8} look={lawyer} f={f} pose={{mood:"shock",arms:"chest",lookX:-0.5}} />
+  <Person p={[-5.6,0,-2.6]} h={3.8} look={reporter} f={f} pose={{mood:"shock",arms:"head",sweat:0.6,lookX:0.5}} />
+  <Person p={[5.6,0,-2.6]} h={3.8} look={lawyer} f={f} pose={{mood:"shock",arms:"chest",lookX:-0.5}} />
   {t < 55.4 ? <BTop k={bk(t, 49.66)} frame="#e5233a" lines={[{ t: "AGE 17 FACES", s: 76, c: "#f5f7fa" }, { t: "25 YEARS TO LIFE", s: 80, c: "#ff9a8a" }]} /> : null}
   {t >= 55.4 && t < 58.5 ? <BTop k={bk(t, 55.5)} frame="#2a7ae5" lines={[{ t: "AGE 13 FACES", s: 76, c: "#f5f7fa" }, { t: "18 MONTHS MAX", s: 92, c: "#8ac2ff" }]} /> : null}
   {t >= 58.5 ? <BTop k={bk(t, 58.6)} frame="#c9a227" lines={[{ t: "EXTENDABLE +12 MO.", s: 68, c: "#ffd36a" }, { t: "UNTIL AGE 18", s: 84, c: "#f5f7fa" }]} /> : null}
@@ -172,8 +172,8 @@ const S9 = ({ t, f }: Ctx) => {
   <Plant p={[-8.6,0,-3.6]} /><Plant p={[8.6,0,-3.6]} />
   <Door p={[-4.4, 0, -5.4]} color="#8c1220" /><Door p={[4.4, 0, -5.4]} color="#2a7ae5" />
   <Candle p={[0, 0, -3.2]} t={t} />
-  <Person p={[-7.0,0,-2.6]} h={3.8} look={reporter} f={f} pose={{mood:"deadpan",arms:"chest",lookX:0.5}} />
-  <Person p={[7.0,0,-2.6]} h={3.8} look={judge} f={f} pose={{mood:"deadpan",arms:"chest",lookX:-0.5}} />
+  <Person p={[-5.6,0,-2.6]} h={3.8} look={reporter} f={f} pose={{mood:"deadpan",arms:"chest",lookX:0.5}} />
+  <Person p={[5.6,0,-2.6]} h={3.8} look={judge} f={f} pose={{mood:"deadpan",arms:"chest",lookX:-0.5}} />
   {t < 65.2 ? <BTop k={bk(t, 62.05)} frame="#e5233a" lines={[{ t: "SAME KILLING.", s: 84, c: "#f5f7fa" }, { t: "TWO COURTS.", s: 92, c: "#ffd36a" }]} /> : null}
   {brandK > 0.02 ? <group position={[0, 8.2, -6.5]} scale={[brandK, brandK, 1]}><Sign p={[0, 0, 0]} s={[8.6, 0.95]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={130} frame="#7a4a8c" /></group> : null}
   </>);
