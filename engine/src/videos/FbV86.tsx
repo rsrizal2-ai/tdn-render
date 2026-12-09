@@ -62,7 +62,7 @@ const pop = (t: number, a: number) => seg(t, a, a + 0.55, Easing.out(Easing.back
 const Court = () => (<>
   <Box p={[0, 7.6, -11]} s={[30, 15.2, 0.6]} color="#2e3444" line={1} />
   {[-7.5, -4.5, 4.5, 7.5].map((x) => <Box key={x} p={[x, 4.6, -10.4]} s={[1.15, 9.2, 0.7]} color="#8a93a6" line={1} />)}
-  <Box p={[0, 9.35, -10.4]} s={[30, 0.55, 0.8]} color="#c9a227" line={0} />
+  <Box p={[0, 8.55, -10.4]} s={[30, 0.55, 0.8]} color="#c9a227" line={0} />
   <Box p={[0, 1.05, -6.4]} s={[13, 2.1, 1.5]} color="#4a3220" line={1} />
   <Box p={[0, 2.2, -6.4]} s={[13.6, 0.28, 1.8]} color="#6a4a2c" line={1} />
   {[-5.4, -3.6, 3.6, 5.4].map((x, i) => <Box key={x} p={[x, 6.4 + (i % 2), -10.6]} s={[1.2, 1.7, 0.3]} color={i % 2 ? "#7a2a30" : "#c9a227"} line={0} />)}
@@ -75,12 +75,12 @@ const Money = ({ x, h = 3 }: { x: number; h?: number }) => (<group position={[x,
 </group>);
 const Gavel = ({ t }: { t: number }) => {
   const a = -0.5 + Math.max(0, Math.sin(t * 2.2)) * 0.35;
-  return <group position={[3.9, 2.7, -4.6]} rotation={[0, 0, a]}>
+  return <group position={[3.35, 2.7, -4.6]} rotation={[0, 0, a]}>
     <Box p={[0, 0.55, 0]} s={[1.7, 0.62, 0.62]} color="#6a4a2c" line={1} />
     <Box p={[0.55, -0.65, 0]} s={[0.3, 1.9, 0.3]} color="#8c6a44" line={1} />
   </group>;
 };
-const Scales = () => (<group position={[-4.1, 0, -4.8]}>
+const Scales = () => (<group position={[-3.55, 0, -4.8]}>
   <Box p={[0, 2.4, 0]} s={[0.28, 4.8, 0.28]} color="#c9a227" line={1} />
   <Box p={[0, 4.75, 0]} s={[3.4, 0.24, 0.24]} color="#c9a227" line={1} />
   <Box p={[-1.55, 3.85, 0]} s={[0.12, 1.6, 0.12]} color="#e8c85a" line={0} />
@@ -92,7 +92,7 @@ const K = (a: number, b: number): Key[] => [{ t: a, pos: [0, 4.4, 11.6], look: [
 
 const S1 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(0, 10.52)} impacts={[[0.2, 0.12], [3.1, 0.09], [8.0, 0.1]]} /><Lights warm="#f0e2cc" />
-  <Floor kind="tile" a="#3a4152" b="#2e3444" unit={2.6} w={58} d={48} /><Court /><Scales /><Money x={4.3} h={4} />
+  <Floor kind="tile" a="#3a4152" b="#2e3444" unit={2.6} w={58} d={48} /><Court /><Scales /><Money x={3.85} h={4} />
   <Person p={[-1.7, 0, -1.2]} h={4.3} look={official} f={f} pose={{ mood: "worry", arms: "down", lookX: 0.3 }} />
   <Person p={[1.9, 0, -1.2]} h={4.2} look={judge} f={f} pose={{ mood: "deadpan", arms: "chest", lookX: -0.4 }} />
   {t < 3.0 ? <B k={pop(t, 0.1)} frame="#c0392b" lines={[{ t: "EXECUTED FOR", s: 104, c: "#ff8a7a" }, { t: "$331 MILLION", s: 124, c: "#ffd36a" }]} /> : null}
@@ -110,7 +110,7 @@ const S2 = ({ t, f }: Ctx) => (<>
 </>);
 const S3 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(18.6, 25.69)} impacts={[[18.8, 0.1], [20.2, 0.12], [23.1, 0.11]]} /><Lights warm="#ffe9c4" />
-  <Floor kind="tile" a="#3a4152" b="#2e3444" unit={2.6} w={58} d={48} /><Court /><Money x={-4.2} h={5} /><Money x={4.2} h={5} />
+  <Floor kind="tile" a="#3a4152" b="#2e3444" unit={2.6} w={58} d={48} /><Court /><Money x={-3.7} h={5} /><Money x={3.7} h={5} />
   <Glow p={[0, 6.6, -5]} r={1.15} color="#ffd36a" o={0.65} />
   <Person p={[0, 0, -1.5]} h={4.4} look={official} f={f} pose={{ mood: "worry", arms: "head", lookX: 0 }} />
   {t < 20.1 ? <B k={pop(t, 18.75)} frame="#ffd36a" lines={[{ t: "THE PAYOFF", s: 124, c: "#ffd36a" }, { t: "COURTS FOUND", s: 100, c: "#f5f7fa" }]} /> : null}
@@ -119,7 +119,7 @@ const S3 = ({ t, f }: Ctx) => (<>
 </>);
 const S4 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(25.69, 33.48)} impacts={[[26.2, 0.1], [28.2, 0.1], [30.0, 0.11]]} /><Lights warm="#f0e2cc" />
-  <Floor kind="tile" a="#343c4e" b="#2a3040" unit={2.6} w={58} d={48} /><Court /><Scales /><Money x={4.3} h={3} />
+  <Floor kind="tile" a="#343c4e" b="#2a3040" unit={2.6} w={58} d={48} /><Court /><Scales /><Money x={3.85} h={3} />
   <Person p={[-1.7, 0, -1.2]} h={4.3} look={judge} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.9, armR: [0.9, 0.5], lookX: 0.4 }} />
   <Person p={[1.9, 0, -1.2]} h={4.2} look={official} f={f} pose={{ mood: "gulp", arms: "chest", lookX: -0.4 }} />
   {t < 28.1 ? <B k={pop(t, 25.85)} frame="#c0392b" lines={[{ t: "BRIBERY +", s: 120, c: "#ff8a7a" }, { t: "EMBEZZLEMENT", s: 104, c: "#f5f7fa" }]} /> : null}
@@ -141,7 +141,7 @@ const S6 = ({ t, f }: Ctx) => (<>
   <Person p={[1.8, 0, -1.2]} h={4.2} look={judge} f={f} pose={{ mood: "deadpan", arms: "chest", lookX: -0.3 }} />
   {t < 40.4 ? <B k={pop(t, 38.1)} frame="#8ac8e8" lines={[{ t: "RARE, AND OFTEN", s: 96, c: "#a8d8f0" }, { t: "SUSPENDED", s: 120, c: "#f5f7fa" }]} /> : null}
   {t >= 40.4 && t < 42.55 ? <B k={pop(t, 40.5)} frame="#c0392b" lines={[{ t: "NO", s: 170, c: "#ff8a7a" }, { t: "REPRIEVE", s: 128, c: "#f5f7fa" }]} /> : null}
-  {t >= 42.55 ? <group position={[0, 8.2, -5.2]} scale={[pop(t, 42.65), pop(t, 42.65), 1]}><Sign p={[0, 0, 0]} s={[12.6, 2.4]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={170} frame="#7a4a8c" /></group> : null}
+  {t >= 42.55 ? <group position={[0, 7.35, -5.2]} scale={[pop(t, 42.65), pop(t, 42.65), 1]}><Sign p={[0, 0, 0]} s={[12.6, 2.4]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={170} frame="#7a4a8c" /></group> : null}
 </>);
 
 const CUTS = [0, 10.52, 18.6, 25.69, 33.48, 37.94, 43.86];
