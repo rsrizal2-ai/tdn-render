@@ -8,6 +8,8 @@
 // Verified 10 Dec 2026: CNN + WSJ + Reuters (>=2 independent).
 // Hook-first, payoff middle. 9:16 720x1280 30fps, 1280 frames (42.57 s).
 // CUTS=[0,8.65,15.2,21.12,31.72,38.44,42.57]
+import React from "react";
+import { AbsoluteFill, Sequence, useCurrentFrame, Easing, Audio, staticFile } from "remotion";
 import { ThreeCanvas } from "@remotion/three";
 import { Box, CanvasPlane } from "../style/toon";
 import { Look } from "../style/puppet";
