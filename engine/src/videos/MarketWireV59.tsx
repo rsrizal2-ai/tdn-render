@@ -185,7 +185,7 @@ const S5=({t}:Ctx)=>{const hK=seg(t,43.29,43.84,Easing.out(Easing.back(1.7)));co
 <Box p={[0,6.4,-12.5]} s={[30,12.8,0.4]} color="#2c1218" line={0}/>
 {hK>0.02&&t<49.68?<group position={[0,11.2,-10.6]} scale={[hK,hK,1]}><Board p={[0,0,0]} w={16.0} bg="#101828" frame="#38b6d9" lines={[{t:"BINANCE FUNDING: MOST",s:76,c:"#8ae8ff"},{t:"NEGATIVE IN 6 MONTHS",s:84,c:"#f5f7fa"}]}/></group>:null}
 {hK>0.02&&t<49.68?<Sign p={[0,7.3,-10.5]} s={[14.5,1.1]} text="DECEMBER 7 — SANTIMENT" bg="#101828" fg="#ffd36a" size={200} frame="#c9a227"/>:null}
-{jK>0.02?<group position={[0,11.2,-10.6]} scale={[jK,jK,1]}><Board p={[0,0,0]} w={16.0} bg="#2a0f14" frame="#e5233a" lines={[{t:"FEAR & GREED: 5/100",s:96,c:"#ff9a8a"},{t:"EXTREME FEAR",s:92,c:"#f5f7fa"}]}/></group>:null}
+{jK>0.02?<group position={[0,11.2,-10.6]} scale={[jK,jK,1]}><Board p={[0,0,0]} w={16.0} bg="#2a0f14" frame="#e5233a" lines={[{t:"FEAR & GREED: 5/100",s:82,c:"#ff9a8a"},{t:"EXTREME FEAR",s:92,c:"#f5f7fa"}]}/></group>:null}
 <Bull p={[-4.5,0,-3.4]} t={t} pose="down" s={0.8}/><Plant p={[6.6,0,-4.5]}/></>);};
 
 /* S6 52.73-55.82 squeeze or comeback? NFA closer */
