@@ -1,0 +1,12 @@
+{
+ "composition": "TdnV63",
+ "durationInFrames": 1815,
+ "fps": 30,
+ "height": 1280,
+ "job": "tdn-v63",
+ "output": "tdn-63-570-light-years-apart.mp4",
+ "render": {"concurrency": 3, "gl": "swangle", "scale": 1.5},
+ "stills": {"frames": [15, 120, 300, 540, 720, 900, 1080, 1260, 1440, 1620, 1740, 1800], "scale": 0.4},
+ "video": "TDN #63 — 570 Light-Years Apart (10 Dec 2026)",
+ "width": 720
+}
