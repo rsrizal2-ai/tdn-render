@@ -1,0 +1,777 @@
+[
+ {
+  "word": "Five",
+  "start": 0.0,
+  "end": 0.31
+ },
+ {
+  "word": "thirty",
+  "start": 0.31,
+  "end": 0.58
+ },
+ {
+  "word": "P",
+  "start": 0.58,
+  "end": 0.79
+ },
+ {
+  "word": "M",
+  "start": 0.79,
+  "end": 0.95
+ },
+ {
+  "word": "Eastern",
+  "start": 0.95,
+  "end": 1.4
+ },
+ {
+  "word": "That",
+  "start": 1.4,
+  "end": 1.8
+ },
+ {
+  "word": "is",
+  "start": 1.8,
+  "end": 2.06
+ },
+ {
+  "word": "Nvidia's",
+  "start": 2.06,
+  "end": 2.44
+ },
+ {
+  "word": "deadline",
+  "start": 2.44,
+  "end": 2.96
+ },
+ {
+  "word": "today",
+  "start": 2.96,
+  "end": 3.44
+ },
+ {
+  "word": "and",
+  "start": 3.44,
+  "end": 3.87
+ },
+ {
+  "word": "one",
+  "start": 3.87,
+  "end": 4.1
+ },
+ {
+  "word": "hundred",
+  "start": 4.1,
+  "end": 4.3
+ },
+ {
+  "word": "fifteen",
+  "start": 4.3,
+  "end": 4.71
+ },
+ {
+  "word": "point",
+  "start": 4.71,
+  "end": 4.99
+ },
+ {
+  "word": "eight",
+  "start": 4.99,
+  "end": 5.24
+ },
+ {
+  "word": "billion",
+  "start": 5.24,
+  "end": 5.74
+ },
+ {
+  "word": "dollars",
+  "start": 5.74,
+  "end": 6.1
+ },
+ {
+  "word": "of",
+  "start": 6.1,
+  "end": 6.2
+ },
+ {
+  "word": "revenue",
+  "start": 6.2,
+  "end": 6.65
+ },
+ {
+  "word": "still",
+  "start": 6.65,
+  "end": 7.09
+ },
+ {
+  "word": "has",
+  "start": 7.09,
+  "end": 7.31
+ },
+ {
+  "word": "no",
+  "start": 7.31,
+  "end": 7.67
+ },
+ {
+  "word": "filed",
+  "start": 7.67,
+  "end": 8.06
+ },
+ {
+  "word": "report",
+  "start": 8.06,
+  "end": 8.39
+ },
+ {
+  "word": "behind",
+  "start": 8.39,
+  "end": 8.69
+ },
+ {
+  "word": "it",
+  "start": 8.69,
+  "end": 8.98
+ },
+ {
+  "word": "Nvidia's",
+  "start": 8.98,
+  "end": 9.31
+ },
+ {
+  "word": "delayed",
+  "start": 9.31,
+  "end": 9.89
+ },
+ {
+  "word": "ten-Q",
+  "start": 9.89,
+  "end": 10.54
+ },
+ {
+  "word": "for",
+  "start": 10.54,
+  "end": 10.66
+ },
+ {
+  "word": "the",
+  "start": 10.66,
+  "end": 10.83
+ },
+ {
+  "word": "quarter",
+  "start": 10.83,
+  "end": 11.21
+ },
+ {
+  "word": "ended",
+  "start": 11.21,
+  "end": 11.43
+ },
+ {
+  "word": "October",
+  "start": 11.43,
+  "end": 11.79
+ },
+ {
+  "word": "twenty-fifth",
+  "start": 11.79,
+  "end": 12.37
+ },
+ {
+  "word": "was",
+  "start": 12.37,
+  "end": 12.69
+ },
+ {
+  "word": "due",
+  "start": 12.69,
+  "end": 12.9
+ },
+ {
+  "word": "December",
+  "start": 12.9,
+  "end": 13.25
+ },
+ {
+  "word": "fourth",
+  "start": 13.25,
+  "end": 13.87
+ },
+ {
+  "word": "A",
+  "start": 13.87,
+  "end": 13.92
+ },
+ {
+  "word": "five-day",
+  "start": 13.92,
+  "end": 14.34
+ },
+ {
+  "word": "extension",
+  "start": 14.34,
+  "end": 14.86
+ },
+ {
+  "word": "made",
+  "start": 14.86,
+  "end": 15.11
+ },
+ {
+  "word": "Wednesday",
+  "start": 15.11,
+  "end": 15.66
+ },
+ {
+  "word": "December",
+  "start": 15.66,
+  "end": 16.0
+ },
+ {
+  "word": "ninth",
+  "start": 16.0,
+  "end": 16.41
+ },
+ {
+  "word": "the",
+  "start": 16.41,
+  "end": 16.53
+ },
+ {
+  "word": "last",
+  "start": 16.53,
+  "end": 16.97
+ },
+ {
+  "word": "day",
+  "start": 16.97,
+  "end": 17.24
+ },
+ {
+  "word": "with",
+  "start": 17.37,
+  "end": 17.49
+ },
+ {
+  "word": "a",
+  "start": 17.49,
+  "end": 17.61
+ },
+ {
+  "word": "five",
+  "start": 17.61,
+  "end": 17.94
+ },
+ {
+  "word": "thirty",
+  "start": 17.94,
+  "end": 18.19
+ },
+ {
+  "word": "P",
+  "start": 18.19,
+  "end": 18.39
+ },
+ {
+  "word": "M",
+  "start": 18.39,
+  "end": 18.53
+ },
+ {
+  "word": "Eastern",
+  "start": 18.53,
+  "end": 18.97
+ },
+ {
+  "word": "filing",
+  "start": 18.97,
+  "end": 19.35
+ },
+ {
+  "word": "cutoff",
+  "start": 19.35,
+  "end": 19.73
+ },
+ {
+  "word": "Here",
+  "start": 19.93,
+  "end": 20.18
+ },
+ {
+  "word": "is",
+  "start": 20.18,
+  "end": 20.44
+ },
+ {
+  "word": "the",
+  "start": 20.44,
+  "end": 20.52
+ },
+ {
+  "word": "payoff",
+  "start": 20.52,
+  "end": 20.96
+ },
+ {
+  "word": "Semafor",
+  "start": 21.09,
+  "end": 21.68
+ },
+ {
+  "word": "reportedly",
+  "start": 21.68,
+  "end": 22.3
+ },
+ {
+  "word": "says",
+  "start": 22.3,
+  "end": 22.62
+ },
+ {
+  "word": "Nvidia",
+  "start": 22.62,
+  "end": 22.99
+ },
+ {
+  "word": "is",
+  "start": 22.99,
+  "end": 23.15
+ },
+ {
+  "word": "on",
+  "start": 23.15,
+  "end": 23.45
+ },
+ {
+  "word": "track",
+  "start": 23.45,
+  "end": 23.76
+ },
+ {
+  "word": "to",
+  "start": 23.76,
+  "end": 23.84
+ },
+ {
+  "word": "file",
+  "start": 23.84,
+  "end": 24.13
+ },
+ {
+  "word": "before",
+  "start": 24.13,
+  "end": 24.59
+ },
+ {
+  "word": "that",
+  "start": 24.59,
+  "end": 24.79
+ },
+ {
+  "word": "deadline",
+  "start": 24.79,
+  "end": 25.22
+ },
+ {
+  "word": "after",
+  "start": 25.22,
+  "end": 25.64
+ },
+ {
+  "word": "its",
+  "start": 25.64,
+  "end": 25.79
+ },
+ {
+  "word": "finance",
+  "start": 25.79,
+  "end": 26.16
+ },
+ {
+  "word": "team",
+  "start": 26.16,
+  "end": 26.42
+ },
+ {
+  "word": "reportedly",
+  "start": 26.42,
+  "end": 26.92
+ },
+ {
+  "word": "worked",
+  "start": 26.92,
+  "end": 27.22
+ },
+ {
+  "word": "overnight",
+  "start": 27.22,
+  "end": 27.9
+ },
+ {
+  "word": "Reportedly",
+  "start": 27.9,
+  "end": 28.78
+ },
+ {
+  "word": "not",
+  "start": 28.78,
+  "end": 29.16
+ },
+ {
+  "word": "filed",
+  "start": 29.16,
+  "end": 29.55
+ },
+ {
+  "word": "yet",
+  "start": 29.55,
+  "end": 30.0
+ },
+ {
+  "word": "That",
+  "start": 30.0,
+  "end": 30.15
+ },
+ {
+  "word": "revenue",
+  "start": 30.15,
+  "end": 30.5
+ },
+ {
+  "word": "was",
+  "start": 30.5,
+  "end": 30.76
+ },
+ {
+  "word": "up",
+  "start": 30.76,
+  "end": 30.9
+ },
+ {
+  "word": "one",
+  "start": 30.9,
+  "end": 31.17
+ },
+ {
+  "word": "hundred",
+  "start": 31.17,
+  "end": 31.46
+ },
+ {
+  "word": "three",
+  "start": 31.46,
+  "end": 31.85
+ },
+ {
+  "word": "percent",
+  "start": 31.85,
+  "end": 32.28
+ },
+ {
+  "word": "from",
+  "start": 32.28,
+  "end": 32.43
+ },
+ {
+  "word": "a",
+  "start": 32.43,
+  "end": 32.47
+ },
+ {
+  "word": "year",
+  "start": 32.47,
+  "end": 32.7
+ },
+ {
+  "word": "earlier",
+  "start": 32.7,
+  "end": 33.18
+ },
+ {
+  "word": "By",
+  "start": 33.18,
+  "end": 33.4
+ },
+ {
+  "word": "eleven",
+  "start": 33.4,
+  "end": 33.83
+ },
+ {
+  "word": "fifty-six",
+  "start": 33.83,
+  "end": 34.32
+ },
+ {
+  "word": "A",
+  "start": 34.32,
+  "end": 34.53
+ },
+ {
+  "word": "M",
+  "start": 34.53,
+  "end": 34.65
+ },
+ {
+  "word": "Eastern",
+  "start": 34.65,
+  "end": 35.06
+ },
+ {
+  "word": "Nvidia",
+  "start": 35.2,
+  "end": 35.53
+ },
+ {
+  "word": "shares",
+  "start": 35.53,
+  "end": 35.88
+ },
+ {
+  "word": "were",
+  "start": 35.88,
+  "end": 36.03
+ },
+ {
+  "word": "up",
+  "start": 36.03,
+  "end": 36.32
+ },
+ {
+  "word": "two",
+  "start": 36.32,
+  "end": 36.52
+ },
+ {
+  "word": "point",
+  "start": 36.52,
+  "end": 36.8
+ },
+ {
+  "word": "zero",
+  "start": 36.8,
+  "end": 37.09
+ },
+ {
+  "word": "five",
+  "start": 37.09,
+  "end": 37.37
+ },
+ {
+  "word": "percent",
+  "start": 37.37,
+  "end": 37.87
+ },
+ {
+  "word": "at",
+  "start": 37.87,
+  "end": 38.11
+ },
+ {
+  "word": "one",
+  "start": 38.11,
+  "end": 38.4
+ },
+ {
+  "word": "hundred",
+  "start": 38.4,
+  "end": 38.66
+ },
+ {
+  "word": "thirty-two",
+  "start": 38.66,
+  "end": 39.13
+ },
+ {
+  "word": "dollars",
+  "start": 39.13,
+  "end": 39.53
+ },
+ {
+  "word": "fifty-two",
+  "start": 39.53,
+  "end": 40.06
+ },
+ {
+  "word": "cents",
+  "start": 40.06,
+  "end": 40.45
+ },
+ {
+  "word": "intraday",
+  "start": 40.59,
+  "end": 41.13
+ },
+ {
+  "word": "not",
+  "start": 41.13,
+  "end": 41.51
+ },
+ {
+  "word": "a",
+  "start": 41.51,
+  "end": 41.55
+ },
+ {
+  "word": "close",
+  "start": 41.55,
+  "end": 42.15
+ },
+ {
+  "word": "The",
+  "start": 42.15,
+  "end": 42.23
+ },
+ {
+  "word": "delay",
+  "start": 42.23,
+  "end": 42.59
+ },
+ {
+  "word": "follows",
+  "start": 42.59,
+  "end": 42.99
+ },
+ {
+  "word": "a",
+  "start": 42.99,
+  "end": 43.14
+ },
+ {
+  "word": "board",
+  "start": 43.14,
+  "end": 43.48
+ },
+ {
+  "word": "investigation",
+  "start": 43.48,
+  "end": 44.35
+ },
+ {
+  "word": "and",
+  "start": 44.35,
+  "end": 44.71
+ },
+ {
+  "word": "admitted",
+  "start": 44.71,
+  "end": 45.18
+ },
+ {
+  "word": "material",
+  "start": 45.18,
+  "end": 45.85
+ },
+ {
+  "word": "weaknesses",
+  "start": 45.85,
+  "end": 46.41
+ },
+ {
+  "word": "in",
+  "start": 46.41,
+  "end": 46.59
+ },
+ {
+  "word": "internal",
+  "start": 46.59,
+  "end": 46.98
+ },
+ {
+  "word": "controls",
+  "start": 46.98,
+  "end": 47.66
+ },
+ {
+  "word": "Miss",
+  "start": 47.66,
+  "end": 47.87
+ },
+ {
+  "word": "the",
+  "start": 47.87,
+  "end": 47.95
+ },
+ {
+  "word": "cutoff",
+  "start": 47.95,
+  "end": 48.42
+ },
+ {
+  "word": "and",
+  "start": 48.42,
+  "end": 48.75
+ },
+ {
+  "word": "the",
+  "start": 48.75,
+  "end": 48.81
+ },
+ {
+  "word": "late",
+  "start": 48.81,
+  "end": 49.12
+ },
+ {
+  "word": "filing",
+  "start": 49.12,
+  "end": 49.51
+ },
+ {
+  "word": "becomes",
+  "start": 49.51,
+  "end": 49.87
+ },
+ {
+  "word": "official",
+  "start": 49.87,
+  "end": 50.36
+ },
+ {
+  "word": "Will",
+  "start": 50.56,
+  "end": 50.68
+ },
+ {
+  "word": "the",
+  "start": 50.68,
+  "end": 50.82
+ },
+ {
+  "word": "paperwork",
+  "start": 50.82,
+  "end": 51.25
+ },
+ {
+  "word": "land",
+  "start": 51.25,
+  "end": 51.48
+ },
+ {
+  "word": "in",
+  "start": 51.48,
+  "end": 51.59
+ },
+ {
+  "word": "time",
+  "start": 51.59,
+  "end": 51.92
+ },
+ {
+  "word": "Not",
+  "start": 52.07,
+  "end": 52.42
+ },
+ {
+  "word": "financial",
+  "start": 52.42,
+  "end": 52.88
+ },
+ {
+  "word": "advice",
+  "start": 52.88,
+  "end": 53.36
+ }
+]

@@ -1,0 +1,32 @@
+{
+ "composition": "MarketWireV60",
+ "durationInFrames": 1601,
+ "fps": 30,
+ "height": 1280,
+ "job": "market-wire-v60",
+ "output": "market-wire-60-nvidias-deadline-is-today.mp4",
+ "render": {
+  "concurrency": 3,
+  "gl": "swangle",
+  "scale": 1.5
+ },
+ "stills": {
+  "frames": [
+   15,
+   120,
+   250,
+   400,
+   550,
+   700,
+   850,
+   1000,
+   1150,
+   1350,
+   1500,
+   1593
+  ],
+  "scale": 0.4
+ },
+ "video": "MARKET WIRE #60 \u2014 Nvidia's Deadline Is Today (10-Q due 9 Dec 2026, 5:30 PM ET)",
+ "width": 720
+}
