@@ -113,8 +113,8 @@ const S2 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(8.71, 13.87)} impacts={[[8.8, 0.08], [11.3, 0.1]]} /><Lights warm="#e2e6ee" />
   <Floor kind="tile" a="#80806a" b="#6c6c58" unit={2.6} w={58} d={48} /><Hills /><Village damaged /><Candles t={t} />
   <Person p={[0, 0, -1.6]} h={4.4} look={aid} f={f} pose={{ mood: "worry", arms: "chest", lookX: 0 }} />
-  <Person p={[-3.0, 0, -0.9]} h={4.2} look={villager} f={f} pose={{ mood: "worry", arms: "down", lookX: 0.5 }} />
-  <Person p={[3.0, 0, -0.9]} h={4.2} look={villager2} f={f} pose={{ mood: "gulp", arms: "chest", lookX: -0.5 }} />
+  <Person p={[-2.7, 0, -0.9]} h={4.2} look={villager} f={f} pose={{ mood: "worry", arms: "down", lookX: 0.5 }} />
+  <Person p={[2.7, 0, -0.9]} h={4.2} look={villager2} f={f} pose={{ mood: "gulp", arms: "chest", lookX: -0.5 }} />
   {t < 11.2 ? <B k={pop(t, 8.8)} frame="#e8e2d4" lines={[{ t: "AMNESTY", s: 130, c: "#f5f0e6" }, { t: "CONFIRMED AT LEAST", s: 80, c: "#c8d4de" }]} /> : null}
   {t >= 11.2 ? <B k={pop(t, 11.3)} frame="#c8b88a" lines={[{ t: "72 KILLED", s: 140, c: "#e8c88a" }, { t: "ACROSS 7 VILLAGES", s: 88, c: "#f5f0e6" }]} /> : null}
 </>);
@@ -137,14 +137,14 @@ const S4 = ({ t, f }: Ctx) => (<>
   <Person p={[2.7, 0, -0.9]} h={4.2} look={villager2} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.4 }} />
   {t < 24.1 ? <B k={pop(t, 22.6)} frame="#c8b88a" lines={[{ t: "THE DEVASTATING", s: 96, c: "#f5f0e6" }, { t: "SCALE", s: 140, c: "#e8c88a" }]} /> : null}
   {t >= 24.1 && t < 25.6 ? <B k={pop(t, 24.2)} frame="#8a9aaa" lines={[{ t: "LOCAL ASSOCIATION", s: 92, c: "#f5f0e6" }, { t: "SAYS MORE THAN", s: 96, c: "#c8d4de" }]} /> : null}
-  {t >= 25.6 ? <B k={pop(t, 25.7)} frame="#c8b88a" lines={[{ t: "10,000 DISPLACED", s: 118, c: "#e8c88a" }, { t: "NOW HOMELESS", s: 96, c: "#f5f0e6" }]} /> : null}
+  {t >= 25.6 ? <B k={pop(t, 25.7)} frame="#c8b88a" lines={[{ t: "10,000 DISPLACED", s: 98, c: "#e8c88a" }, { t: "NOW HOMELESS", s: 96, c: "#f5f0e6" }]} /> : null}
 </>);
 const S5 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(28.01, 34.45)} impacts={[[28.1, 0.08], [29.9, 0.08], [31.5, 0.09]]} /><Lights warm="#e2e6ee" />
   <Floor kind="tile" a="#7c7c66" b="#686856" unit={2.6} w={58} d={48} /><Hills /><Village damaged />
   <Person p={[0, 0, -1.6]} h={4.5} look={official} f={f} pose={{ mood: "worry", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0 }} />
-  <Person p={[-3.0, 0, -0.9]} h={4.2} look={villager} f={f} pose={{ mood: "worry", arms: "down", lookX: 0.5 }} />
-  <Person p={[3.0, 0, -0.9]} h={4.2} look={villager2} f={f} pose={{ mood: "worry", arms: "chest", lookX: -0.5 }} />
+  <Person p={[-2.7, 0, -0.9]} h={4.2} look={villager} f={f} pose={{ mood: "worry", arms: "down", lookX: 0.5 }} />
+  <Person p={[2.7, 0, -0.9]} h={4.2} look={villager2} f={f} pose={{ mood: "worry", arms: "chest", lookX: -0.5 }} />
   {t < 29.8 ? <B k={pop(t, 28.1)} frame="#8a9aaa" lines={[{ t: "PRESIDENT TINUBU", s: 98, c: "#f5f0e6" }, { t: "ORDERED", s: 110, c: "#c8d4de" }]} /> : null}
   {t >= 29.8 && t < 31.4 ? <B k={pop(t, 29.9)} frame="#c8b88a" lines={[{ t: "INVESTIGATION", s: 110, c: "#e8c88a" }, { t: "+ MORE TROOPS", s: 104, c: "#f5f0e6" }]} /> : null}
   {t >= 31.4 ? <B k={pop(t, 31.5)} frame="#a85a4a" lines={[{ t: "5 SECURITY", s: 124, c: "#f0b8a0" }, { t: "ALSO KILLED", s: 110, c: "#f5f0e6" }]} /> : null}
