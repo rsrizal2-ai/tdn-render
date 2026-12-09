@@ -63,8 +63,8 @@ const Hole = ({ p, r = 1.15, disc = "#ff9a3a" }: { p: V3; r?: number; disc?: str
   <Cyl p={[0, r * 1.9, 0]} rt={0.14} rb={0.34} h={r * 1.7} color="#8ae8ff" line={0} />
 </group>);
 const Pair = () => (<>
-  <Hole p={[2.6, 3.4, -5.6]} r={1.25} />
-  <Hole p={[6.1, 5.1, -6.4]} r={1.0} disc="#ff6a8a" />
+  <Hole p={[1.3, 3.5, -5.6]} r={1.25} />
+  <Hole p={[4.4, 5.3, -6.4]} r={0.95} disc="#ff6a8a" />
 </>);
 
 const K1: Key[] = [{ t: 0, pos: [0, 4.6, 13.8], look: [0, 4.6, -6], fov: 60 }, { t: 6.2, pos: [0, 4.4, 12.4], look: [0, 4.6, -6], fov: 58 }];
@@ -77,9 +77,9 @@ const S1 = ({ t, f }: Ctx) => {
     <Floor kind="tile" a="#1a2450" b="#141c40" unit={2.6} w={58} d={48} />
     <Stars seed={1} />
     <Pair />
-    <Person p={[-2.6,0,-3.2]} h={4.6} look={astro} f={f} pose={{mood:"shock",arms:"point",lookX:0.6}} />
-    <Person p={[-4.9,0,-4.0]} h={4.3} look={sci} f={f} pose={{mood:"grin",arms:"chest",lookX:0.5}} />
-    {b0K > 0.02 && t < 3.4 ? <group position={[0, 12.8, -10.2]} scale={[b0K, b0K, 1]}><Board p={[0, 0, 0]} w={12.6} frame="#ffd36a" lines={[{ t: "570 LIGHT-YEARS", s: 68, c: "#ffd36a" }, { t: "APART", s: 110, c: "#f5f7fa" }]} /></group> : null}
+    <Person p={[-1.8,0,-3.2]} h={4.6} look={astro} f={f} pose={{mood:"shock",arms:"point",lookX:0.6}} />
+    <Person p={[-4.0,0,-4.0]} h={4.3} look={sci} f={f} pose={{mood:"grin",arms:"chest",lookX:0.5}} />
+    {b0K > 0.02 && t < 3.4 ? <group position={[0, 12.8, -10.2]} scale={[b0K, b0K, 1]}><Board p={[0, 0, 0]} w={12.6} frame="#ffd36a" lines={[{ t: "570 LIGHT-YEARS", s: 88, c: "#ffd36a" }, { t: "APART", s: 140, c: "#f5f7fa" }]} /></group> : null}
     {b1K > 0.02 && t < 6.12 ? <group position={[0, 12.8, -10.2]} scale={[b1K, b1K, 1]}><Board p={[0, 0, 0]} w={12.6} frame="#7ab8ff" lines={[{ t: "TWO SUPERMASSIVE", s: 64, c: "#f5f7fa" }, { t: "BLACK HOLES", s: 88, c: "#8ae8ff" }]} /></group> : null}
   </>);
 };
@@ -93,8 +93,8 @@ const S2 = ({ t, f }: Ctx) => {
     <Floor kind="tile" a="#22305e" b="#1a264c" unit={2.6} w={58} d={48} />
     <Stars seed={2} />
     <Pair />
-    <Person p={[-2.6,0,-3.2]} h={4.6} look={astro} f={f} pose={{mood:"grin",arms:"point",lookX:0.6}} />
-    <Person p={[-4.9,0,-4.0]} h={4.3} look={sci} f={f} pose={{mood:"grin",arms:"chest",lookX:0.5}} />
+    <Person p={[-1.8,0,-3.2]} h={4.6} look={astro} f={f} pose={{mood:"grin",arms:"point",lookX:0.6}} />
+    <Person p={[-4.0,0,-4.0]} h={4.3} look={sci} f={f} pose={{mood:"grin",arms:"chest",lookX:0.5}} />
     {b0K > 0.02 && t < 11.3 ? <group position={[0, 12.8, -10.2]} scale={[b0K, b0K, 1]}><Board p={[0, 0, 0]} w={12.6} frame="#c9a227" lines={[{ t: "NASA CHANDRA", s: 84, c: "#f5f7fa" }, { t: "CONFIRMS IT", s: 84, c: "#ffd36a" }]} /></group> : null}
     {b1K > 0.02 && t < 15.1 ? <group position={[0, 12.8, -10.2]} scale={[b1K, b1K, 1]}><Board p={[0, 0, 0]} w={12.6} frame="#7ab8ff" lines={[{ t: "UNIVERSE: ONLY", s: 68, c: "#f5f7fa" }, { t: "2 BILLION YEARS OLD", s: 56, c: "#8ae8ff" }]} /></group> : null}
   </>);
@@ -110,8 +110,8 @@ const S3 = ({ t, f }: Ctx) => {
     <Floor kind="tile" a="#2a1e56" b="#201744" unit={2.6} w={58} d={48} />
     <Stars seed={3} />
     <Pair />
-    <Person p={[-2.6,0,-3.2]} h={4.6} look={astro} f={f} pose={{mood:"shock",arms:"point",lookX:0.6}} />
-    <Person p={[-4.9,0,-4.0]} h={4.3} look={sci} f={f} pose={{mood:"grin",arms:"chest",lookX:0.5}} />
+    <Person p={[-1.8,0,-3.2]} h={4.6} look={astro} f={f} pose={{mood:"shock",arms:"point",lookX:0.6}} />
+    <Person p={[-4.0,0,-4.0]} h={4.3} look={sci} f={f} pose={{mood:"grin",arms:"chest",lookX:0.5}} />
     {b0K > 0.02 && t < 18.65 ? <group position={[0, 12.8, -10.2]} scale={[b0K, b0K, 1]}><Board p={[0, 0, 0]} w={12.6} frame="#ffd36a" lines={[{ t: "EACH: 10 MILLION+", s: 60, c: "#ffd36a" }, { t: "TIMES THE SUN", s: 72, c: "#f5f7fa" }]} /></group> : null}
     {b1K > 0.02 && t < 21.55 ? <group position={[0, 12.8, -10.2]} scale={[b1K, b1K, 1]}><Board p={[0, 0, 0]} w={12.6} frame="#ff9a5a" lines={[{ t: "ONE: UP TO", s: 76, c: "#f5f7fa" }, { t: "23M SOLAR MASSES", s: 58, c: "#ffb27a" }]} /></group> : null}
     {b2K > 0.02 && t < 22.85 ? <group position={[0, 12.8, -10.2]} scale={[b2K, b2K, 1]}><Board p={[0, 0, 0]} w={12.6} frame="#2fd46a" lines={[{ t: "BOTH STILL", s: 80, c: "#f5f7fa" }, { t: "GROWING", s: 88, c: "#8ae8a8" }]} /></group> : null}
@@ -128,8 +128,8 @@ const S4 = ({ t, f }: Ctx) => {
     <Floor kind="tile" a="#3e1c44" b="#321636" unit={2.6} w={58} d={48} />
     <Stars seed={4} />
     <Pair />
-    <Person p={[-2.6,0,-3.2]} h={4.6} look={astro} f={f} pose={{mood:"grin",arms:"point",lookX:0.6}} />
-    <Person p={[-4.9,0,-4.0]} h={4.3} look={sci} f={f} pose={{mood:"grin",arms:"chest",lookX:0.5}} />
+    <Person p={[-1.8,0,-3.2]} h={4.6} look={astro} f={f} pose={{mood:"grin",arms:"point",lookX:0.6}} />
+    <Person p={[-4.0,0,-4.0]} h={4.3} look={sci} f={f} pose={{mood:"grin",arms:"chest",lookX:0.5}} />
     {b0K > 0.02 && t < 26.55 ? <group position={[0, 12.8, -10.2]} scale={[b0K, b0K, 1]}><Board p={[0, 0, 0]} w={12.6} frame="#7ab8ff" lines={[{ t: "TOO FAR TO", s: 80, c: "#f5f7fa" }, { t: "SEPARATE ALONE", s: 64, c: "#8ae8ff" }]} /></group> : null}
     {b1K > 0.02 && t < 29.45 ? <group position={[0, 12.8, -10.2]} scale={[b1K, b1K, 1]}><Board p={[0, 0, 0]} w={12.6} frame="#c9a227" lines={[{ t: "A GALAXY BENDS", s: 68, c: "#f5f7fa" }, { t: "THEIR LIGHT", s: 84, c: "#ffd36a" }]} /></group> : null}
     {b2K > 0.02 && t < 33.0 ? <group position={[0, 12.8, -10.2]} scale={[b2K, b2K, 1]}><Board p={[0, 0, 0]} w={12.6} frame="#ffd36a" lines={[{ t: "A NATURAL", s: 84, c: "#f5f7fa" }, { t: "COSMIC LENS", s: 84, c: "#ffd36a" }]} /></group> : null}
@@ -146,8 +146,8 @@ const S5 = ({ t, f }: Ctx) => {
     <Floor kind="tile" a="#18304e" b="#12263e" unit={2.6} w={58} d={48} />
     <Stars seed={5} />
     <Pair />
-    <Person p={[-2.6,0,-3.2]} h={4.6} look={astro} f={f} pose={{mood:"shock",arms:"point",lookX:0.6}} />
-    <Person p={[-4.9,0,-4.0]} h={4.3} look={sci} f={f} pose={{mood:"grin",arms:"chest",lookX:0.5}} />
+    <Person p={[-1.8,0,-3.2]} h={4.6} look={astro} f={f} pose={{mood:"shock",arms:"point",lookX:0.6}} />
+    <Person p={[-4.0,0,-4.0]} h={4.3} look={sci} f={f} pose={{mood:"grin",arms:"chest",lookX:0.5}} />
     {b0K > 0.02 && t < 36.55 ? <group position={[0, 12.8, -10.2]} scale={[b0K, b0K, 1]}><Board p={[0, 0, 0]} w={12.6} frame="#ff9a5a" lines={[{ t: "TWO GALAXIES", s: 80, c: "#f5f7fa" }, { t: "COLLIDED", s: 92, c: "#ffb27a" }]} /></group> : null}
     {b1K > 0.02 && t < 38.3 ? <group position={[0, 12.8, -10.2]} scale={[b1K, b1K, 1]}><Board p={[0, 0, 0]} w={12.6} frame="#7ab8ff" lines={[{ t: "EACH CARRIED A", s: 64, c: "#f5f7fa" }, { t: "BLACK HOLE", s: 84, c: "#8ae8ff" }]} /></group> : null}
     {b2K > 0.02 && t < 42.28 ? <group position={[0, 12.8, -10.2]} scale={[b2K, b2K, 1]}><Board p={[0, 0, 0]} w={12.6} frame="#2fd46a" lines={[{ t: "GRAVITY DRAGGED", s: 64, c: "#f5f7fa" }, { t: "THEM INWARD", s: 76, c: "#8ae8a8" }]} /></group> : null}
@@ -166,8 +166,8 @@ const S6 = ({ t, f }: Ctx) => {
     <Floor kind="tile" a="#1c344e" b="#162a40" unit={2.6} w={58} d={48} />
     <Stars seed={6} />
     <Pair />
-    <Person p={[-2.6,0,-3.2]} h={4.6} look={astro} f={f} pose={{mood:"shock",arms:"point",lookX:0.6}} />
-    <Person p={[-4.9,0,-4.0]} h={4.3} look={sci} f={f} pose={{mood:"grin",arms:"chest",lookX:0.5}} />
+    <Person p={[-1.8,0,-3.2]} h={4.6} look={astro} f={f} pose={{mood:"shock",arms:"point",lookX:0.6}} />
+    <Person p={[-4.0,0,-4.0]} h={4.3} look={sci} f={f} pose={{mood:"grin",arms:"chest",lookX:0.5}} />
     {b0K > 0.02 && t < 45.6 ? <group position={[0, 12.8, -10.2]} scale={[b0K, b0K, 1]}><Board p={[0, 0, 0]} w={12.6} frame="#ff5a5a" lines={[{ t: "NOT YET BOUND", s: 76, c: "#f5f7fa" }, { t: "TO EACH OTHER", s: 68, c: "#ff9a9a" }]} /></group> : null}
     {b1K > 0.02 && t < 49.9 ? <group position={[0, 12.8, -10.2]} scale={[b1K, b1K, 1]}><Board p={[0, 0, 0]} w={12.6} frame="#ffd36a" lines={[{ t: "MUST SHRINK UNDER", s: 60, c: "#f5f7fa" }, { t: "100 LIGHT-YEARS", s: 72, c: "#ffd36a" }]} /></group> : null}
     {b2K > 0.02 && t < 53.9 ? <group position={[0, 12.8, -10.2]} scale={[b2K, b2K, 1]}><Board p={[0, 0, 0]} w={12.6} frame="#7ab8ff" lines={[{ t: "GRAVITATIONAL", s: 72, c: "#8ae8ff" }, { t: "WAVES", s: 96, c: "#f5f7fa" }]} /></group> : null}
@@ -184,8 +184,8 @@ const S7 = ({ t, f }: Ctx) => {
     <Floor kind="tile" a="#1a2450" b="#141c40" unit={2.6} w={58} d={48} />
     <Stars seed={7} />
     <Pair />
-    <Person p={[-2.6,0,-3.2]} h={4.6} look={astro} f={f} pose={{mood:"grin",arms:"point",lookX:0.6}} />
-    <Person p={[-4.9,0,-4.0]} h={4.3} look={sci} f={f} pose={{mood:"grin",arms:"chest",lookX:0.5}} />
+    <Person p={[-1.8,0,-3.2]} h={4.6} look={astro} f={f} pose={{mood:"grin",arms:"point",lookX:0.6}} />
+    <Person p={[-4.0,0,-4.0]} h={4.3} look={sci} f={f} pose={{mood:"grin",arms:"chest",lookX:0.5}} />
     {brandK > 0.02 ? <group position={[0, 8.2, -6.5]} scale={[brandK, brandK, 1]}><Sign p={[0, 0, 0]} s={[8.6, 0.95]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={130} frame="#7a4a8c" /></group> : null}
   </>);
 };
