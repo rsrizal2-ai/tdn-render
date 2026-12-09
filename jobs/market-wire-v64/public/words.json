@@ -1,0 +1,797 @@
+[
+ {
+  "word": "Four",
+  "start": 0.0,
+  "end": 0.28
+ },
+ {
+  "word": "hundred",
+  "start": 0.28,
+  "end": 0.68
+ },
+ {
+  "word": "eighteen",
+  "start": 0.68,
+  "end": 1.17
+ },
+ {
+  "word": "million",
+  "start": 1.17,
+  "end": 1.68
+ },
+ {
+  "word": "dollars",
+  "start": 1.68,
+  "end": 2.07
+ },
+ {
+  "word": "in",
+  "start": 2.07,
+  "end": 2.21
+ },
+ {
+  "word": "one",
+  "start": 2.21,
+  "end": 2.4
+ },
+ {
+  "word": "day",
+  "start": 2.4,
+  "end": 2.66
+ },
+ {
+  "word": "That",
+  "start": 2.78,
+  "end": 2.96
+ },
+ {
+  "word": "is",
+  "start": 2.96,
+  "end": 3.06
+ },
+ {
+  "word": "what",
+  "start": 3.06,
+  "end": 3.23
+ },
+ {
+  "word": "just",
+  "start": 3.23,
+  "end": 3.61
+ },
+ {
+  "word": "poured",
+  "start": 3.61,
+  "end": 3.96
+ },
+ {
+  "word": "into",
+  "start": 3.96,
+  "end": 4.17
+ },
+ {
+  "word": "U.S",
+  "start": 4.17,
+  "end": 4.63
+ },
+ {
+  "word": "spot",
+  "start": 4.63,
+  "end": 4.92
+ },
+ {
+  "word": "Bitcoin",
+  "start": 4.92,
+  "end": 5.35
+ },
+ {
+  "word": "ETFs",
+  "start": 5.35,
+  "end": 5.88
+ },
+ {
+  "word": "their",
+  "start": 5.88,
+  "end": 6.1
+ },
+ {
+  "word": "biggest",
+  "start": 6.1,
+  "end": 6.51
+ },
+ {
+  "word": "inflow",
+  "start": 6.51,
+  "end": 6.93
+ },
+ {
+  "word": "since",
+  "start": 6.93,
+  "end": 7.27
+ },
+ {
+  "word": "October",
+  "start": 7.27,
+  "end": 7.69
+ },
+ {
+  "word": "twenty-first",
+  "start": 7.69,
+  "end": 8.34
+ },
+ {
+  "word": "On",
+  "start": 8.5,
+  "end": 8.64
+ },
+ {
+  "word": "Tuesday",
+  "start": 8.64,
+  "end": 9.04
+ },
+ {
+  "word": "December",
+  "start": 9.04,
+  "end": 9.36
+ },
+ {
+  "word": "eighth",
+  "start": 9.36,
+  "end": 9.73
+ },
+ {
+  "word": "the",
+  "start": 9.73,
+  "end": 9.83
+ },
+ {
+  "word": "funds",
+  "start": 9.83,
+  "end": 10.1
+ },
+ {
+  "word": "took",
+  "start": 10.1,
+  "end": 10.27
+ },
+ {
+  "word": "in",
+  "start": 10.27,
+  "end": 10.44
+ },
+ {
+  "word": "four",
+  "start": 10.44,
+  "end": 10.74
+ },
+ {
+  "word": "hundred",
+  "start": 10.74,
+  "end": 10.97
+ },
+ {
+  "word": "eighteen",
+  "start": 10.97,
+  "end": 11.43
+ },
+ {
+  "word": "point",
+  "start": 11.43,
+  "end": 11.65
+ },
+ {
+  "word": "one",
+  "start": 11.65,
+  "end": 11.99
+ },
+ {
+  "word": "three",
+  "start": 11.99,
+  "end": 12.24
+ },
+ {
+  "word": "million",
+  "start": 12.24,
+  "end": 12.72
+ },
+ {
+  "word": "dollars",
+  "start": 12.72,
+  "end": 13.05
+ },
+ {
+  "word": "net",
+  "start": 13.05,
+  "end": 13.5
+ },
+ {
+  "word": "according",
+  "start": 13.5,
+  "end": 13.8
+ },
+ {
+  "word": "to",
+  "start": 13.8,
+  "end": 13.95
+ },
+ {
+  "word": "SoSoValue",
+  "start": 13.95,
+  "end": 14.64
+ },
+ {
+  "word": "Fidelity's",
+  "start": 14.83,
+  "end": 15.31
+ },
+ {
+  "word": "FBTC",
+  "start": 15.31,
+  "end": 16.04
+ },
+ {
+  "word": "led",
+  "start": 16.04,
+  "end": 16.29
+ },
+ {
+  "word": "with",
+  "start": 16.29,
+  "end": 16.5
+ },
+ {
+  "word": "two",
+  "start": 16.5,
+  "end": 16.75
+ },
+ {
+  "word": "hundred",
+  "start": 16.75,
+  "end": 16.97
+ },
+ {
+  "word": "ninety-eight",
+  "start": 16.97,
+  "end": 17.46
+ },
+ {
+  "word": "point",
+  "start": 17.46,
+  "end": 17.76
+ },
+ {
+  "word": "one",
+  "start": 17.76,
+  "end": 17.9
+ },
+ {
+  "word": "nine",
+  "start": 17.9,
+  "end": 18.21
+ },
+ {
+  "word": "million",
+  "start": 18.21,
+  "end": 18.72
+ },
+ {
+  "word": "about",
+  "start": 18.72,
+  "end": 19.02
+ },
+ {
+  "word": "six",
+  "start": 19.02,
+  "end": 19.3
+ },
+ {
+  "word": "thousand",
+  "start": 19.3,
+  "end": 19.69
+ },
+ {
+  "word": "two",
+  "start": 19.69,
+  "end": 19.86
+ },
+ {
+  "word": "hundred",
+  "start": 19.86,
+  "end": 20.07
+ },
+ {
+  "word": "sixty",
+  "start": 20.07,
+  "end": 20.48
+ },
+ {
+  "word": "Bitcoin",
+  "start": 20.48,
+  "end": 20.92
+ },
+ {
+  "word": "BlackRock's",
+  "start": 21.07,
+  "end": 21.54
+ },
+ {
+  "word": "IBIT",
+  "start": 21.54,
+  "end": 22.22
+ },
+ {
+  "word": "added",
+  "start": 22.22,
+  "end": 22.51
+ },
+ {
+  "word": "one",
+  "start": 22.51,
+  "end": 22.79
+ },
+ {
+  "word": "hundred",
+  "start": 22.79,
+  "end": 23.02
+ },
+ {
+  "word": "thirty-five",
+  "start": 23.02,
+  "end": 23.55
+ },
+ {
+  "word": "point",
+  "start": 23.55,
+  "end": 23.86
+ },
+ {
+  "word": "eight",
+  "start": 23.86,
+  "end": 24.05
+ },
+ {
+  "word": "six",
+  "start": 24.05,
+  "end": 24.34
+ },
+ {
+  "word": "million",
+  "start": 24.34,
+  "end": 24.7
+ },
+ {
+  "word": "about",
+  "start": 24.83,
+  "end": 25.09
+ },
+ {
+  "word": "two",
+  "start": 25.09,
+  "end": 25.26
+ },
+ {
+  "word": "thousand",
+  "start": 25.26,
+  "end": 25.59
+ },
+ {
+  "word": "eight",
+  "start": 25.59,
+  "end": 25.75
+ },
+ {
+  "word": "hundred",
+  "start": 25.75,
+  "end": 25.96
+ },
+ {
+  "word": "fifty",
+  "start": 25.96,
+  "end": 26.34
+ },
+ {
+  "word": "Bitcoin",
+  "start": 26.34,
+  "end": 26.78
+ },
+ {
+  "word": "Here",
+  "start": 26.98,
+  "end": 27.15
+ },
+ {
+  "word": "is",
+  "start": 27.15,
+  "end": 27.24
+ },
+ {
+  "word": "the",
+  "start": 27.24,
+  "end": 27.3
+ },
+ {
+  "word": "payoff",
+  "start": 27.3,
+  "end": 27.68
+ },
+ {
+  "word": "together",
+  "start": 27.68,
+  "end": 28.47
+ },
+ {
+  "word": "those",
+  "start": 28.47,
+  "end": 28.74
+ },
+ {
+  "word": "two",
+  "start": 28.74,
+  "end": 28.92
+ },
+ {
+  "word": "funds",
+  "start": 28.92,
+  "end": 29.28
+ },
+ {
+  "word": "took",
+  "start": 29.28,
+  "end": 29.47
+ },
+ {
+  "word": "in",
+  "start": 29.47,
+  "end": 29.6
+ },
+ {
+  "word": "four",
+  "start": 29.6,
+  "end": 29.96
+ },
+ {
+  "word": "hundred",
+  "start": 29.96,
+  "end": 30.23
+ },
+ {
+  "word": "thirty-four",
+  "start": 30.23,
+  "end": 30.88
+ },
+ {
+  "word": "million",
+  "start": 30.88,
+  "end": 31.41
+ },
+ {
+  "word": "more",
+  "start": 31.54,
+  "end": 31.71
+ },
+ {
+  "word": "than",
+  "start": 31.71,
+  "end": 31.91
+ },
+ {
+  "word": "the",
+  "start": 31.91,
+  "end": 32.03
+ },
+ {
+  "word": "entire",
+  "start": 32.03,
+  "end": 32.6
+ },
+ {
+  "word": "market's",
+  "start": 32.6,
+  "end": 33.0
+ },
+ {
+  "word": "net",
+  "start": 33.0,
+  "end": 33.33
+ },
+ {
+  "word": "total",
+  "start": 33.33,
+  "end": 33.8
+ },
+ {
+  "word": "because",
+  "start": 33.8,
+  "end": 34.2
+ },
+ {
+  "word": "smaller",
+  "start": 34.2,
+  "end": 34.56
+ },
+ {
+  "word": "funds",
+  "start": 34.56,
+  "end": 34.87
+ },
+ {
+  "word": "still",
+  "start": 34.87,
+  "end": 35.22
+ },
+ {
+  "word": "lost",
+  "start": 35.22,
+  "end": 35.5
+ },
+ {
+  "word": "money",
+  "start": 35.5,
+  "end": 35.81
+ },
+ {
+  "word": "Two",
+  "start": 35.94,
+  "end": 36.1
+ },
+ {
+  "word": "days",
+  "start": 36.1,
+  "end": 36.31
+ },
+ {
+  "word": "now",
+  "start": 36.31,
+  "end": 36.53
+ },
+ {
+  "word": "total",
+  "start": 36.53,
+  "end": 36.8
+ },
+ {
+  "word": "six",
+  "start": 36.8,
+  "end": 37.15
+ },
+ {
+  "word": "hundred",
+  "start": 37.15,
+  "end": 37.41
+ },
+ {
+  "word": "thirty-two",
+  "start": 37.41,
+  "end": 37.95
+ },
+ {
+  "word": "million",
+  "start": 37.95,
+  "end": 38.36
+ },
+ {
+  "word": "the",
+  "start": 38.48,
+  "end": 38.55
+ },
+ {
+  "word": "first",
+  "start": 38.55,
+  "end": 38.93
+ },
+ {
+  "word": "back-to-back",
+  "start": 38.93,
+  "end": 39.43
+ },
+ {
+  "word": "gains",
+  "start": 39.43,
+  "end": 39.79
+ },
+ {
+  "word": "since",
+  "start": 39.79,
+  "end": 40.04
+ },
+ {
+  "word": "late",
+  "start": 40.04,
+  "end": 40.34
+ },
+ {
+  "word": "October",
+  "start": 40.34,
+  "end": 40.87
+ },
+ {
+  "word": "after",
+  "start": 40.87,
+  "end": 41.21
+ },
+ {
+  "word": "a",
+  "start": 41.21,
+  "end": 41.24
+ },
+ {
+  "word": "record",
+  "start": 41.24,
+  "end": 41.76
+ },
+ {
+  "word": "six",
+  "start": 41.76,
+  "end": 42.11
+ },
+ {
+  "word": "point",
+  "start": 42.11,
+  "end": 42.37
+ },
+ {
+  "word": "two",
+  "start": 42.37,
+  "end": 42.55
+ },
+ {
+  "word": "billion",
+  "start": 42.55,
+  "end": 43.11
+ },
+ {
+  "word": "dollar",
+  "start": 43.11,
+  "end": 43.41
+ },
+ {
+  "word": "November",
+  "start": 43.41,
+  "end": 43.84
+ },
+ {
+  "word": "exodus",
+  "start": 43.84,
+  "end": 44.33
+ },
+ {
+  "word": "That",
+  "start": 44.51,
+  "end": 44.69
+ },
+ {
+  "word": "is",
+  "start": 44.69,
+  "end": 44.9
+ },
+ {
+  "word": "investor",
+  "start": 44.9,
+  "end": 45.46
+ },
+ {
+  "word": "money",
+  "start": 45.46,
+  "end": 45.73
+ },
+ {
+  "word": "flowing",
+  "start": 45.73,
+  "end": 46.12
+ },
+ {
+  "word": "into",
+  "start": 46.12,
+  "end": 46.24
+ },
+ {
+  "word": "the",
+  "start": 46.24,
+  "end": 46.32
+ },
+ {
+  "word": "funds",
+  "start": 46.32,
+  "end": 46.7
+ },
+ {
+  "word": "not",
+  "start": 46.7,
+  "end": 46.98
+ },
+ {
+  "word": "Fidelity",
+  "start": 46.98,
+  "end": 47.6
+ },
+ {
+  "word": "or",
+  "start": 47.6,
+  "end": 47.72
+ },
+ {
+  "word": "BlackRock",
+  "start": 47.72,
+  "end": 48.31
+ },
+ {
+  "word": "betting",
+  "start": 48.31,
+  "end": 48.62
+ },
+ {
+  "word": "their",
+  "start": 48.62,
+  "end": 48.8
+ },
+ {
+  "word": "own",
+  "start": 48.8,
+  "end": 48.9
+ },
+ {
+  "word": "cash",
+  "start": 48.9,
+  "end": 49.34
+ },
+ {
+  "word": "December",
+  "start": 49.45,
+  "end": 49.83
+ },
+ {
+  "word": "is",
+  "start": 49.83,
+  "end": 49.94
+ },
+ {
+  "word": "still",
+  "start": 49.94,
+  "end": 50.37
+ },
+ {
+  "word": "negative",
+  "start": 50.37,
+  "end": 50.74
+ },
+ {
+  "word": "overall",
+  "start": 50.74,
+  "end": 51.23
+ },
+ {
+  "word": "Recovery",
+  "start": 51.36,
+  "end": 51.93
+ },
+ {
+  "word": "or",
+  "start": 51.93,
+  "end": 52.35
+ },
+ {
+  "word": "dead-cat",
+  "start": 52.46,
+  "end": 52.91
+ },
+ {
+  "word": "bounce",
+  "start": 52.91,
+  "end": 53.33
+ },
+ {
+  "word": "Not",
+  "start": 53.5,
+  "end": 53.86
+ },
+ {
+  "word": "financial",
+  "start": 53.86,
+  "end": 54.34
+ },
+ {
+  "word": "advice",
+  "start": 54.34,
+  "end": 54.87
+ }
+]
