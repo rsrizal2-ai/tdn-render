@@ -59,7 +59,7 @@ const B = ({ k, frame, lines, y = 11.15 }: { k: number; frame: string; lines: { 
   k > 0.02 ? <group position={[0, y, -10.2]} scale={[k, k, 1]}><Board p={[0, 0, 0]} w={12.6} bg="#0c1424" frame={frame} lines={lines} /></group> : null;
 const pop = (t: number, a: number) => seg(t, a, a + 0.55, Easing.out(Easing.back(1.7)));
 
-const Arch = ({ blocked = false }: { blocked?: boolean }) => (<group position={[0, 0, -7.2]}>
+const Arch = ({ blocked = false }: { blocked?: boolean }) => (<group position={[0, 0, -7.2]} scale={[0.82, 0.82, 1]}>
   <Box p={[-3.4, 3.6, 0]} s={[1.9, 7.2, 1.4]} color="#e8e2d4" line={1} />
   <Box p={[3.4, 3.6, 0]} s={[1.9, 7.2, 1.4]} color="#e8e2d4" line={1} />
   <Box p={[0, 7.9, 0]} s={[8.8, 1.5, 1.5]} color="#f2ecdc" line={1} />
@@ -86,7 +86,7 @@ const Coins = ({ t }: { t: number }) => (<>
     return <Box key={x} p={[x, y, -3.6]} s={[0.72, 0.72, 0.18]} color="#ffd36a" line={1} />;
   })}
 </>);
-const Money = ({ x = 4.7 }: { x?: number }) => (<group position={[x, 0, -2.4]}>
+const Money = ({ x = -3.95 }: { x?: number }) => (<group position={[x, 0, -2.4]}>
   <Box p={[0, 0.45, 0]} s={[1.9, 0.9, 1.2]} color="#2e7a3a" line={1} />
   <Box p={[0.15, 1.25, 0]} s={[1.7, 0.7, 1.1]} color="#3a9a4a" line={1} />
   <Box p={[-0.1, 1.9, 0]} s={[1.5, 0.6, 1.0]} color="#2e7a3a" line={1} />
@@ -96,8 +96,8 @@ const K = (a: number, b: number): Key[] => [{ t: a, pos: [0, 4.4, 11.6], look: [
 const S1 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(0, 8.62)} impacts={[[0.2, 0.12], [2.8, 0.1], [5.8, 0.1]]} /><Lights warm="#ffe9c4" />
   <Floor kind="tile" a="#d8dce2" b="#bcc2cc" unit={2.6} w={58} d={48} /><Columns /><Arch /><Coins t={t} />
-  <Person p={[-2.6, 0, -0.9]} h={4.3} look={trump} f={f} pose={{ mood: "grin", arms: "point", armK: 0.9, armR: [0.9, 0.5], lookX: 0.5 }} />
-  <Person p={[2.7, 0, -0.9]} h={4.2} look={critic} f={f} pose={{ mood: "shock", arms: "head", lookX: -0.5 }} />
+  <Person p={[-2.45, 0, -0.9]} h={4.3} look={trump} f={f} pose={{ mood: "grin", arms: "point", armK: 0.9, armR: [0.9, 0.5], lookX: 0.5 }} />
+  <Person p={[2.5, 0, -0.9]} h={4.2} look={critic} f={f} pose={{ mood: "shock", arms: "head", lookX: -0.5 }} />
   {t < 2.7 ? <B k={pop(t, 0.1)} frame="#c9a227" lines={[{ t: "$300 MILLION", s: 132, c: "#ffd36a" }, { t: "FOR AN ARCH?", s: 112, c: "#f5f7fa" }]} /> : null}
   {t >= 2.7 && t < 5.7 ? <B k={pop(t, 2.8)} frame="#e01a36" lines={[{ t: "TIKTOK SETTLEMENT", s: 84, c: "#ff8a9a" }, { t: "MONEY", s: 132, c: "#f5f7fa" }]} /> : null}
   {t >= 5.7 ? <B k={pop(t, 5.8)} frame="#ffd36a" lines={[{ t: "250-FOOT", s: 132, c: "#ffd36a" }, { t: "TRIUMPHAL ARCH", s: 92, c: "#f5f7fa" }]} /> : null}
@@ -105,8 +105,8 @@ const S1 = ({ t, f }: Ctx) => (<>
 const S2 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(8.62, 17.17)} impacts={[[8.8, 0.09], [11.4, 0.1], [15.7, 0.1]]} /><Lights warm="#eaf4ff" />
   <Floor kind="tile" a="#d2d8e0" b="#b4bcc8" unit={2.6} w={58} d={48} /><Columns /><Arch />
-  <Person p={[-2.6, 0, -0.9]} h={4.3} look={vance} f={f} pose={{ mood: "smile", arms: "point", armK: 0.9, armR: [0.9, 0.5], lookX: 0.5 }} />
-  <Person p={[2.7, 0, -0.9]} h={4.2} look={critic} f={f} pose={{ mood: "worry", arms: "chest", lookX: -0.5 }} />
+  <Person p={[-2.45, 0, -0.9]} h={4.3} look={vance} f={f} pose={{ mood: "smile", arms: "point", armK: 0.9, armR: [0.9, 0.5], lookX: 0.5 }} />
+  <Person p={[2.5, 0, -0.9]} h={4.2} look={critic} f={f} pose={{ mood: "worry", arms: "chest", lookX: -0.5 }} />
   <Money />
   {t < 11.3 ? <B k={pop(t, 8.8)} frame="#8ac8e8" lines={[{ t: "VANCE CONFIRMED", s: 92, c: "#a8d8f0" }, { t: "IT MONDAY", s: 116, c: "#f5f7fa" }]} /> : null}
   {t >= 11.3 && t < 15.6 ? <B k={pop(t, 11.4)} frame="#e01a36" lines={[{ t: "CHILDREN'S PRIVACY", s: 80, c: "#ff8a9a" }, { t: "LAWSUIT", s: 124, c: "#f5f7fa" }]} /> : null}
@@ -116,9 +116,9 @@ const S3 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(17.17, 25.12)} impacts={[[17.4, 0.11], [20.4, 0.12], [23.5, 0.1]]} /><Lights warm="#fff2d8" />
   <Floor kind="tile" a="#dcd8ce" b="#c2bcac" unit={2.6} w={58} d={48} /><Columns /><Arch /><Coins t={t} />
   <Person p={[0, 0, -1.6]} h={4.5} look={trump} f={f} pose={{ mood: "grin", arms: "up", lookX: 0 }} />
-  <Person p={[-3.1, 0, -0.9]} h={4.2} look={vance} f={f} pose={{ mood: "smile", arms: "up", lookX: 0.5 }} />
-  <Person p={[3.1, 0, -0.9]} h={4.2} look={critic} f={f} pose={{ mood: "gulp", arms: "down", lookX: -0.5 }} />
-  <Money x={-4.9} /><Money x={4.9} />
+  <Person p={[-2.85, 0, -0.9]} h={4.2} look={vance} f={f} pose={{ mood: "smile", arms: "up", lookX: 0.5 }} />
+  <Person p={[2.85, 0, -0.9]} h={4.2} look={critic} f={f} pose={{ mood: "gulp", arms: "down", lookX: -0.5 }} />
+  <Money x={-3.8} /><Money x={3.8} />
   {t < 20.3 ? <B k={pop(t, 17.4)} frame="#ffd36a" lines={[{ t: "$300 MILLION", s: 124, c: "#ffd36a" }, { t: "PAID AT ONCE", s: 108, c: "#f5f7fa" }]} /> : null}
   {t >= 20.3 && t < 23.4 ? <B k={pop(t, 20.4)} frame="#e01a36" lines={[{ t: "WIRE IT TO THE", s: 100, c: "#ff8a9a" }, { t: "TREASURER", s: 128, c: "#f5f7fa" }]} /> : null}
   {t >= 23.4 ? <B k={pop(t, 23.5)} frame="#8ac8e8" lines={[{ t: "OF THE UNITED", s: 108, c: "#a8d8f0" }, { t: "STATES", s: 132, c: "#f5f7fa" }]} /> : null}
@@ -127,8 +127,8 @@ const S4 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(25.12, 30.63)} impacts={[[25.3, 0.12], [28.9, 0.11]]} /><Lights warm="#ffe9c4" />
   <Floor kind="tile" a="#d8dce2" b="#bcc2cc" unit={2.6} w={58} d={48} /><Columns /><Arch />
   <Glow p={[0, 6.2, -5]} r={1.2} color="#ffd36a" o={0.7} />
-  <Person p={[-2.6, 0, -0.9]} h={4.3} look={trump} f={f} pose={{ mood: "laugh", arms: "up", lookX: 0.5 }} />
-  <Person p={[2.7, 0, -0.9]} h={4.2} look={critic} f={f} pose={{ mood: "shock", arms: "head", lookX: -0.5 }} />
+  <Person p={[-2.45, 0, -0.9]} h={4.3} look={trump} f={f} pose={{ mood: "laugh", arms: "up", lookX: 0.5 }} />
+  <Person p={[2.5, 0, -0.9]} h={4.2} look={critic} f={f} pose={{ mood: "shock", arms: "head", lookX: -0.5 }} />
   <Money />
   {t < 28.8 ? <B k={pop(t, 25.3)} frame="#ffd36a" lines={[{ t: "INTERIOR DEPT", s: 108, c: "#ffd36a" }, { t: "ACCOUNT", s: 128, c: "#f5f7fa" }]} /> : null}
   {t >= 28.8 ? <B k={pop(t, 28.9)} frame="#e01a36" lines={[{ t: "NO CONGRESS", s: 116, c: "#ff8a9a" }, { t: "APPROVAL", s: 124, c: "#f5f7fa" }]} /> : null}
@@ -136,8 +136,8 @@ const S4 = ({ t, f }: Ctx) => (<>
 const S5 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(30.63, 37.32)} impacts={[[30.8, 0.1], [32.7, 0.11], [34.4, 0.1]]} /><Lights warm="#eaf4ff" />
   <Floor kind="tile" a="#d2d8e0" b="#b4bcc8" unit={2.6} w={58} d={48} /><Columns /><Arch />
-  <Person p={[-2.6, 0, -0.9]} h={4.3} look={trump} f={f} pose={{ mood: "grin", arms: "point", armK: 0.9, armR: [0.9, 0.5], lookX: 0.5 }} />
-  <Person p={[2.7, 0, -0.9]} h={4.2} look={critic} f={f} pose={{ mood: "angry", arms: "point", armK: 0.9, armR: [-0.9, 0.5], lookX: -0.5 }} />
+  <Person p={[-2.45, 0, -0.9]} h={4.3} look={trump} f={f} pose={{ mood: "grin", arms: "point", armK: 0.9, armR: [0.9, 0.5], lookX: 0.5 }} />
+  <Person p={[2.5, 0, -0.9]} h={4.2} look={critic} f={f} pose={{ mood: "angry", arms: "point", armK: 0.9, armR: [-0.9, 0.5], lookX: -0.5 }} />
   {t < 32.6 ? <B k={pop(t, 30.8)} frame="#ffd36a" lines={[{ t: "\"ENTITLED\"", s: 124, c: "#ffd36a" }, { t: "SAYS TRUMP", s: 108, c: "#f5f7fa" }]} /> : null}
   {t >= 32.6 && t < 34.3 ? <B k={pop(t, 32.7)} frame="#e01a36" lines={[{ t: "DEMOCRATS:", s: 112, c: "#ff8a9a" }, { t: "ILLEGAL", s: 136, c: "#f5f7fa" }]} /> : null}
   {t >= 34.3 ? <B k={pop(t, 34.4)} frame="#8ac8e8" lines={[{ t: "DOJ VETTED IT", s: 104, c: "#a8d8f0" }, { t: "AS LEGAL", s: 124, c: "#f5f7fa" }]} /> : null}
@@ -145,8 +145,8 @@ const S5 = ({ t, f }: Ctx) => (<>
 const S6 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(37.32, 41.23)} impacts={[[37.5, 0.12], [40.0, 0.08]]} /><Lights warm="#ffe9c4" />
   <Floor kind="tile" a="#dcd8ce" b="#c2bcac" unit={2.6} w={60} d={52} /><Columns /><Arch blocked /><Stars p={[0, 10.5, -12]} s={[26, 10]} t={t} />
-  <Person p={[-2.6, 0, -0.9]} h={4.3} look={judge} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.9, armR: [0.9, 0.5], lookX: 0.4 }} />
-  <Person p={[2.7, 0, -0.9]} h={4.2} look={trump} f={f} pose={{ mood: "worry", arms: "chest", lookX: -0.4 }} />
+  <Person p={[-2.45, 0, -0.9]} h={4.3} look={judge} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.9, armR: [0.9, 0.5], lookX: 0.4 }} />
+  <Person p={[2.5, 0, -0.9]} h={4.2} look={trump} f={f} pose={{ mood: "worry", arms: "chest", lookX: -0.4 }} />
   {t < 39.9 ? <B k={pop(t, 37.5)} frame="#e01a36" lines={[{ t: "TWO JUDGES", s: 120, c: "#ff8a9a" }, { t: "BLOCKED IT", s: 124, c: "#f5f7fa" }]} /> : null}
   {t >= 39.9 ? <group position={[0, 8.2, -5.2]} scale={[pop(t, 40.0), pop(t, 40.0), 1]}><Sign p={[0, 0, 0]} s={[12.6, 2.4]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={170} frame="#7a4a8c" /></group> : null}
 </>);
