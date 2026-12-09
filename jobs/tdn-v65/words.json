@@ -1,0 +1,947 @@
+[
+ {
+  "word": "Twenty",
+  "start": 0.0,
+  "end": 0.34
+ },
+ {
+  "word": "points",
+  "start": 0.34,
+  "end": 0.87
+ },
+ {
+  "word": "Memphis",
+  "start": 0.87,
+  "end": 1.2
+ },
+ {
+  "word": "had",
+  "start": 1.2,
+  "end": 1.33
+ },
+ {
+  "word": "nineteen",
+  "start": 1.33,
+  "end": 2.0
+ },
+ {
+  "word": "One",
+  "start": 2.1,
+  "end": 2.39
+ },
+ {
+  "word": "player",
+  "start": 2.39,
+  "end": 2.81
+ },
+ {
+  "word": "outscored",
+  "start": 2.81,
+  "end": 3.37
+ },
+ {
+  "word": "an",
+  "start": 3.37,
+  "end": 3.5
+ },
+ {
+  "word": "entire",
+  "start": 3.5,
+  "end": 4.06
+ },
+ {
+  "word": "team",
+  "start": 4.06,
+  "end": 4.38
+ },
+ {
+  "word": "in",
+  "start": 4.38,
+  "end": 4.56
+ },
+ {
+  "word": "one",
+  "start": 4.56,
+  "end": 4.95
+ },
+ {
+  "word": "quarter",
+  "start": 4.95,
+  "end": 5.35
+ },
+ {
+  "word": "On",
+  "start": 5.52,
+  "end": 5.66
+ },
+ {
+  "word": "Tuesday",
+  "start": 5.66,
+  "end": 6.0
+ },
+ {
+  "word": "night",
+  "start": 6.0,
+  "end": 6.26
+ },
+ {
+  "word": "in",
+  "start": 6.26,
+  "end": 6.38
+ },
+ {
+  "word": "Memphis",
+  "start": 6.38,
+  "end": 6.83
+ },
+ {
+  "word": "Victor",
+  "start": 6.97,
+  "end": 7.27
+ },
+ {
+  "word": "Wembanyama",
+  "start": 7.27,
+  "end": 7.83
+ },
+ {
+  "word": "opened",
+  "start": 7.83,
+  "end": 8.33
+ },
+ {
+  "word": "the",
+  "start": 8.33,
+  "end": 8.56
+ },
+ {
+  "word": "NBA",
+  "start": 8.56,
+  "end": 9.01
+ },
+ {
+  "word": "Cup",
+  "start": 9.01,
+  "end": 9.24
+ },
+ {
+  "word": "semifinal",
+  "start": 9.24,
+  "end": 9.93
+ },
+ {
+  "word": "like",
+  "start": 9.93,
+  "end": 10.18
+ },
+ {
+  "word": "the",
+  "start": 10.18,
+  "end": 10.3
+ },
+ {
+  "word": "game",
+  "start": 10.3,
+  "end": 10.53
+ },
+ {
+  "word": "was",
+  "start": 10.53,
+  "end": 10.7
+ },
+ {
+  "word": "already",
+  "start": 10.7,
+  "end": 11.26
+ },
+ {
+  "word": "his",
+  "start": 11.26,
+  "end": 11.57
+ },
+ {
+  "word": "He",
+  "start": 11.7,
+  "end": 11.82
+ },
+ {
+  "word": "reached",
+  "start": 11.82,
+  "end": 12.07
+ },
+ {
+  "word": "double",
+  "start": 12.07,
+  "end": 12.33
+ },
+ {
+  "word": "figures",
+  "start": 12.33,
+  "end": 12.7
+ },
+ {
+  "word": "in",
+  "start": 12.7,
+  "end": 12.79
+ },
+ {
+  "word": "under",
+  "start": 12.97,
+  "end": 13.19
+ },
+ {
+  "word": "three",
+  "start": 13.19,
+  "end": 13.57
+ },
+ {
+  "word": "minutes",
+  "start": 13.57,
+  "end": 13.97
+ },
+ {
+  "word": "Four",
+  "start": 14.06,
+  "end": 14.44
+ },
+ {
+  "word": "three-pointers",
+  "start": 14.44,
+  "end": 14.99
+ },
+ {
+  "word": "later",
+  "start": 14.99,
+  "end": 15.42
+ },
+ {
+  "word": "he",
+  "start": 15.42,
+  "end": 15.53
+ },
+ {
+  "word": "had",
+  "start": 15.53,
+  "end": 15.72
+ },
+ {
+  "word": "twenty",
+  "start": 15.72,
+  "end": 16.24
+ },
+ {
+  "word": "points",
+  "start": 16.24,
+  "end": 16.62
+ },
+ {
+  "word": "in",
+  "start": 16.62,
+  "end": 16.88
+ },
+ {
+  "word": "nine",
+  "start": 16.88,
+  "end": 17.25
+ },
+ {
+  "word": "minutes",
+  "start": 17.25,
+  "end": 17.67
+ },
+ {
+  "word": "San",
+  "start": 17.87,
+  "end": 18.06
+ },
+ {
+  "word": "Antonio",
+  "start": 18.06,
+  "end": 18.45
+ },
+ {
+  "word": "led",
+  "start": 18.45,
+  "end": 18.73
+ },
+ {
+  "word": "twenty-eight",
+  "start": 18.73,
+  "end": 19.29
+ },
+ {
+  "word": "to",
+  "start": 19.29,
+  "end": 19.38
+ },
+ {
+  "word": "nineteen",
+  "start": 19.38,
+  "end": 19.95
+ },
+ {
+  "word": "Wembanyama",
+  "start": 20.11,
+  "end": 20.57
+ },
+ {
+  "word": "had",
+  "start": 20.57,
+  "end": 20.77
+ },
+ {
+  "word": "twenty",
+  "start": 20.77,
+  "end": 21.23
+ },
+ {
+  "word": "Every",
+  "start": 21.37,
+  "end": 21.72
+ },
+ {
+  "word": "Memphis",
+  "start": 21.72,
+  "end": 22.06
+ },
+ {
+  "word": "player",
+  "start": 22.06,
+  "end": 22.31
+ },
+ {
+  "word": "combined",
+  "start": 22.31,
+  "end": 22.87
+ },
+ {
+  "word": "had",
+  "start": 22.87,
+  "end": 23.05
+ },
+ {
+  "word": "nineteen",
+  "start": 23.05,
+  "end": 23.74
+ },
+ {
+  "word": "It",
+  "start": 23.93,
+  "end": 24.01
+ },
+ {
+  "word": "was",
+  "start": 24.01,
+  "end": 24.11
+ },
+ {
+  "word": "the",
+  "start": 24.11,
+  "end": 24.17
+ },
+ {
+  "word": "most",
+  "start": 24.17,
+  "end": 24.58
+ },
+ {
+  "word": "points",
+  "start": 24.58,
+  "end": 24.89
+ },
+ {
+  "word": "anyone",
+  "start": 25.04,
+  "end": 25.44
+ },
+ {
+  "word": "has",
+  "start": 25.44,
+  "end": 25.57
+ },
+ {
+  "word": "scored",
+  "start": 25.57,
+  "end": 25.89
+ },
+ {
+  "word": "in",
+  "start": 25.89,
+  "end": 26.0
+ },
+ {
+  "word": "a",
+  "start": 26.0,
+  "end": 26.05
+ },
+ {
+  "word": "quarter",
+  "start": 26.05,
+  "end": 26.59
+ },
+ {
+  "word": "of",
+  "start": 26.59,
+  "end": 26.66
+ },
+ {
+  "word": "an",
+  "start": 26.66,
+  "end": 26.76
+ },
+ {
+  "word": "NBA",
+  "start": 26.76,
+  "end": 27.26
+ },
+ {
+  "word": "Cup",
+  "start": 27.26,
+  "end": 27.48
+ },
+ {
+  "word": "semifinal",
+  "start": 27.48,
+  "end": 28.25
+ },
+ {
+  "word": "And",
+  "start": 28.25,
+  "end": 28.4
+ },
+ {
+  "word": "Memphis",
+  "start": 28.4,
+  "end": 28.71
+ },
+ {
+  "word": "never",
+  "start": 28.71,
+  "end": 29.15
+ },
+ {
+  "word": "recovered",
+  "start": 29.15,
+  "end": 29.77
+ },
+ {
+  "word": "The",
+  "start": 29.77,
+  "end": 29.83
+ },
+ {
+  "word": "Spurs",
+  "start": 29.83,
+  "end": 30.16
+ },
+ {
+  "word": "never",
+  "start": 30.16,
+  "end": 30.59
+ },
+ {
+  "word": "trailed",
+  "start": 30.59,
+  "end": 31.15
+ },
+ {
+  "word": "stretched",
+  "start": 31.15,
+  "end": 31.57
+ },
+ {
+  "word": "the",
+  "start": 31.57,
+  "end": 31.63
+ },
+ {
+  "word": "lead",
+  "start": 31.63,
+  "end": 31.86
+ },
+ {
+  "word": "to",
+  "start": 31.86,
+  "end": 31.94
+ },
+ {
+  "word": "twenty",
+  "start": 31.94,
+  "end": 32.45
+ },
+ {
+  "word": "and",
+  "start": 32.45,
+  "end": 32.74
+ },
+ {
+  "word": "won",
+  "start": 32.74,
+  "end": 32.9
+ },
+ {
+  "word": "one",
+  "start": 32.9,
+  "end": 33.25
+ },
+ {
+  "word": "hundred",
+  "start": 33.25,
+  "end": 33.56
+ },
+ {
+  "word": "nine",
+  "start": 33.56,
+  "end": 33.87
+ },
+ {
+  "word": "to",
+  "start": 33.87,
+  "end": 33.97
+ },
+ {
+  "word": "ninety-one",
+  "start": 33.97,
+  "end": 34.73
+ },
+ {
+  "word": "Wembanyama",
+  "start": 34.91,
+  "end": 35.34
+ },
+ {
+  "word": "finished",
+  "start": 35.34,
+  "end": 35.65
+ },
+ {
+  "word": "with",
+  "start": 35.65,
+  "end": 35.76
+ },
+ {
+  "word": "thirty-five",
+  "start": 35.76,
+  "end": 36.42
+ },
+ {
+  "word": "points",
+  "start": 36.42,
+  "end": 36.82
+ },
+ {
+  "word": "fourteen",
+  "start": 36.82,
+  "end": 37.39
+ },
+ {
+  "word": "rebounds",
+  "start": 37.39,
+  "end": 37.87
+ },
+ {
+  "word": "and",
+  "start": 37.87,
+  "end": 37.96
+ },
+ {
+  "word": "three",
+  "start": 37.96,
+  "end": 38.26
+ },
+ {
+  "word": "blocks",
+  "start": 38.26,
+  "end": 38.84
+ },
+ {
+  "word": "Stephon",
+  "start": 38.84,
+  "end": 39.17
+ },
+ {
+  "word": "Castle",
+  "start": 39.17,
+  "end": 39.63
+ },
+ {
+  "word": "added",
+  "start": 39.63,
+  "end": 39.89
+ },
+ {
+  "word": "twenty",
+  "start": 39.89,
+  "end": 40.39
+ },
+ {
+  "word": "That",
+  "start": 40.55,
+  "end": 40.71
+ },
+ {
+  "word": "is",
+  "start": 40.71,
+  "end": 40.85
+ },
+ {
+  "word": "ten",
+  "start": 40.85,
+  "end": 41.36
+ },
+ {
+  "word": "straight",
+  "start": 41.36,
+  "end": 41.77
+ },
+ {
+  "word": "games",
+  "start": 41.77,
+  "end": 42.15
+ },
+ {
+  "word": "with",
+  "start": 42.15,
+  "end": 42.24
+ },
+ {
+  "word": "at",
+  "start": 42.24,
+  "end": 42.31
+ },
+ {
+  "word": "least",
+  "start": 42.31,
+  "end": 42.56
+ },
+ {
+  "word": "twenty-five",
+  "start": 42.56,
+  "end": 43.27
+ },
+ {
+  "word": "points",
+  "start": 43.27,
+  "end": 43.62
+ },
+ {
+  "word": "for",
+  "start": 43.62,
+  "end": 43.72
+ },
+ {
+  "word": "Wembanyama",
+  "start": 43.72,
+  "end": 44.28
+ },
+ {
+  "word": "and",
+  "start": 44.46,
+  "end": 44.69
+ },
+ {
+  "word": "San",
+  "start": 44.69,
+  "end": 44.9
+ },
+ {
+  "word": "Antonio",
+  "start": 44.9,
+  "end": 45.4
+ },
+ {
+  "word": "is",
+  "start": 45.4,
+  "end": 45.52
+ },
+ {
+  "word": "now",
+  "start": 45.52,
+  "end": 45.67
+ },
+ {
+  "word": "twenty",
+  "start": 45.67,
+  "end": 46.31
+ },
+ {
+  "word": "and",
+  "start": 46.31,
+  "end": 46.44
+ },
+ {
+  "word": "five",
+  "start": 46.44,
+  "end": 46.97
+ },
+ {
+  "word": "But",
+  "start": 46.97,
+  "end": 47.36
+ },
+ {
+  "word": "here",
+  "start": 47.36,
+  "end": 47.67
+ },
+ {
+  "word": "is",
+  "start": 47.67,
+  "end": 47.76
+ },
+ {
+  "word": "the",
+  "start": 47.76,
+  "end": 47.83
+ },
+ {
+  "word": "payoff",
+  "start": 47.83,
+  "end": 48.24
+ },
+ {
+  "word": "For",
+  "start": 48.34,
+  "end": 48.43
+ },
+ {
+  "word": "the",
+  "start": 48.43,
+  "end": 48.53
+ },
+ {
+  "word": "second",
+  "start": 48.53,
+  "end": 49.03
+ },
+ {
+  "word": "straight",
+  "start": 49.03,
+  "end": 49.34
+ },
+ {
+  "word": "year",
+  "start": 49.34,
+  "end": 49.63
+ },
+ {
+  "word": "the",
+  "start": 49.63,
+  "end": 49.8
+ },
+ {
+  "word": "Spurs",
+  "start": 49.8,
+  "end": 50.19
+ },
+ {
+  "word": "are",
+  "start": 50.19,
+  "end": 50.34
+ },
+ {
+  "word": "in",
+  "start": 50.53,
+  "end": 50.69
+ },
+ {
+  "word": "the",
+  "start": 50.69,
+  "end": 50.83
+ },
+ {
+  "word": "NBA",
+  "start": 50.83,
+  "end": 51.22
+ },
+ {
+  "word": "Cup",
+  "start": 51.22,
+  "end": 51.44
+ },
+ {
+  "word": "final",
+  "start": 51.44,
+  "end": 51.82
+ },
+ {
+  "word": "On",
+  "start": 51.99,
+  "end": 52.1
+ },
+ {
+  "word": "Friday",
+  "start": 52.1,
+  "end": 52.57
+ },
+ {
+  "word": "in",
+  "start": 52.57,
+  "end": 52.67
+ },
+ {
+  "word": "Indianapolis",
+  "start": 52.67,
+  "end": 53.4
+ },
+ {
+  "word": "Boston",
+  "start": 53.4,
+  "end": 54.06
+ },
+ {
+  "word": "is",
+  "start": 54.06,
+  "end": 54.16
+ },
+ {
+  "word": "waiting",
+  "start": 54.16,
+  "end": 54.61
+ },
+ {
+  "word": "after",
+  "start": 54.61,
+  "end": 54.92
+ },
+ {
+  "word": "beating",
+  "start": 54.92,
+  "end": 55.17
+ },
+ {
+  "word": "Atlanta",
+  "start": 55.17,
+  "end": 55.64
+ },
+ {
+  "word": "one",
+  "start": 55.64,
+  "end": 55.98
+ },
+ {
+  "word": "hundred",
+  "start": 55.98,
+  "end": 56.22
+ },
+ {
+  "word": "eleven",
+  "start": 56.22,
+  "end": 56.62
+ },
+ {
+  "word": "to",
+  "start": 56.62,
+  "end": 56.71
+ },
+ {
+  "word": "ninety-seven",
+  "start": 56.71,
+  "end": 57.62
+ },
+ {
+  "word": "Wembanyama",
+  "start": 57.62,
+  "end": 58.28
+ },
+ {
+  "word": "against",
+  "start": 58.28,
+  "end": 58.57
+ },
+ {
+  "word": "Jayson",
+  "start": 58.57,
+  "end": 58.97
+ },
+ {
+  "word": "Tatum",
+  "start": 58.97,
+  "end": 59.35
+ },
+ {
+  "word": "One",
+  "start": 59.49,
+  "end": 59.87
+ },
+ {
+  "word": "trophy",
+  "start": 59.87,
+  "end": 60.35
+ },
+ {
+  "word": "And",
+  "start": 60.35,
+  "end": 60.78
+ },
+ {
+  "word": "if",
+  "start": 60.78,
+  "end": 60.89
+ },
+ {
+  "word": "Tuesday",
+  "start": 60.89,
+  "end": 61.28
+ },
+ {
+  "word": "was",
+  "start": 61.28,
+  "end": 61.44
+ },
+ {
+  "word": "the",
+  "start": 61.44,
+  "end": 61.51
+ },
+ {
+  "word": "warning",
+  "start": 61.51,
+  "end": 61.9
+ },
+ {
+  "word": "Boston",
+  "start": 62.09,
+  "end": 62.47
+ },
+ {
+  "word": "had",
+  "start": 62.47,
+  "end": 62.64
+ },
+ {
+  "word": "better",
+  "start": 62.64,
+  "end": 62.99
+ },
+ {
+  "word": "be",
+  "start": 62.99,
+  "end": 63.13
+ },
+ {
+  "word": "ready",
+  "start": 63.13,
+  "end": 63.47
+ },
+ {
+  "word": "The",
+  "start": 63.62,
+  "end": 63.71
+ },
+ {
+  "word": "Daily",
+  "start": 63.71,
+  "end": 64.14
+ },
+ {
+  "word": "Toon",
+  "start": 64.14,
+  "end": 64.45
+ },
+ {
+  "word": "News",
+  "start": 64.45,
+  "end": 64.89
+ }
+]

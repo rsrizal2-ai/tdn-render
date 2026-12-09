@@ -1,0 +1,32 @@
+{
+ "composition": "TdnV65",
+ "durationInFrames": 1950,
+ "fps": 30,
+ "height": 1280,
+ "job": "tdn-v65",
+ "output": "tdn-65-20-points-memphis-had-19.mp4",
+ "render": {
+  "concurrency": 3,
+  "gl": "swangle",
+  "scale": 1.5
+ },
+ "stills": {
+  "frames": [
+   15,
+   90,
+   300,
+   450,
+   650,
+   900,
+   1100,
+   1350,
+   1550,
+   1700,
+   1850,
+   1935
+  ],
+  "scale": 0.4
+ },
+ "video": "TDN #65 \u2014 20 Points. Memphis Had 19. (10 Dec 2026)",
+ "width": 720
+}
