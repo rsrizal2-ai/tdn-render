@@ -95,7 +95,7 @@ const K = (a: number, b: number): Key[] => [{ t: a, pos: [0, 4.4, 11.6], look: [
 const S1 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(0, 9.61)} impacts={[[0.2, 0.1], [2.9, 0.08], [5.9, 0.08], [8.4, 0.08]]} /><Lights warm="#d8dde8" />
   <Floor kind="tile" a="#5a6252" b="#4a5244" unit={2.6} w={58} d={48} /><City /><Launcher x={-3.4} />
-  <Missile x={-1.2 + Math.max(0, t - 3) * 0.55} y={4.6 + Math.max(0, t - 3) * 0.75} tilt={-0.55} />
+  <Missile x={-1.2 + Math.min(Math.max(0, t - 3), 2.2) * 0.4} y={4.4 + Math.min(Math.max(0, t - 3), 2.2) * 0.55} tilt={-0.55} />
   <Missile x={2.6} y={3.4} z={-7.5} tilt={-0.55} s={0.75} />
   <Stars p={[0, 10.5, -12]} s={[26, 9]} t={t} />
   <Person p={[-2.7, 0, -0.9]} h={4.3} look={officer} f={f} pose={{ mood: "shock", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5 }} />
