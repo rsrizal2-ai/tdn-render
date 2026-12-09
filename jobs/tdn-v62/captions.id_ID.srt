@@ -1,0 +1,55 @@
+1
+00:00:00,100 --> 00:00:00,970
+Seratus tahun. Satu dinosaurus.
+
+2
+00:00:00,970 --> 00:00:03,770
+Dan sains baru saja memecahnya jadi empat.
+
+3
+00:00:03,990 --> 00:00:12,220
+Velociraptor mongoliensis, pertama ditemukan di Gurun Gobi, Mongolia, pada 1923, dianggap satu spesies selama lebih dari seabad.
+
+4
+00:00:12,220 --> 00:00:18,030
+Tapi studi baru di jurnal P.N.A.S. bilang fosil terkenal itu sebenarnya menyembunyikan empat hewan berbeda.
+
+5
+00:00:18,230 --> 00:00:26,360
+Peneliti dari American Museum of Natural History dan Stony Brook University membuat algoritma statistik, dilatih dari variasi ciri hewan hidup.
+
+6
+00:00:26,500 --> 00:00:34,230
+Alih-alih menebak, algoritma itu fokus pada ciri tengkorak yang terbentuk sejak awal hidup, seperti posisi saraf dan pembuluh darah, yang nyaris tak berubah saat hewan tumbuh.
+
+7
+00:00:34,380 --> 00:00:38,750
+Lalu mereka menjalankannya pada fosil Gobi, kebanyakan digali pada 1990-an.
+
+8
+00:00:38,750 --> 00:00:45,970
+Hasilnya: Velociraptor mongoliensis asli, plus Velociraptor galtuul, dinamai dari kata Mongolia untuk gunung berapi,
+
+9
+00:00:46,110 --> 00:00:51,940
+Velociraptor djadokhtari, dan yang lebih aneh, Pterolestes fenex, genus yang benar-benar baru.
+
+10
+00:00:52,080 --> 00:00:55,630
+Namanya berarti pencuri bulu, dari tonjolan quill di tulangnya.
+
+11
+00:00:55,800 --> 00:01:02,910
+Penulis utama James Napoli bilang para ilmuwan terlalu mengoreksi, mengira perbedaan penentu spesies hanya variasi biasa.
+
+12
+00:01:03,050 --> 00:01:07,810
+Perbandingannya? Seperti menganggap singa, harimau, dan macan tutul itu kucing yang sama.
+
+13
+00:01:07,810 --> 00:01:09,650
+Satu ikon. Empat spesies.
+
+14
+00:01:09,770 --> 00:01:11,110
+The Daily Toon News.

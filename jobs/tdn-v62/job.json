@@ -1,0 +1,12 @@
+{
+ "composition": "TdnV62",
+ "durationInFrames": 2136,
+ "fps": 30,
+ "height": 1280,
+ "job": "tdn-v62",
+ "output": "tdn-62-velociraptor-was-wrong-for-100-years.mp4",
+ "render": {"concurrency": 3, "gl": "swangle", "scale": 1.5},
+ "stills": {"frames": [15, 90, 300, 540, 800, 1050, 1300, 1500, 1700, 1950, 2080, 2120], "scale": 0.4},
+ "video": "TDN #62 — Velociraptor Was Wrong for 100 Years (10 Dec 2026)",
+ "width": 720
+}

@@ -1,0 +1,937 @@
+[
+ {
+  "word": "One",
+  "start": 0.0,
+  "end": 0.33
+ },
+ {
+  "word": "hundred",
+  "start": 0.33,
+  "end": 0.58
+ },
+ {
+  "word": "years",
+  "start": 0.58,
+  "end": 0.97
+ },
+ {
+  "word": "One",
+  "start": 0.97,
+  "end": 1.35
+ },
+ {
+  "word": "dinosaur",
+  "start": 1.35,
+  "end": 1.87
+ },
+ {
+  "word": "And",
+  "start": 1.87,
+  "end": 2.14
+ },
+ {
+  "word": "science",
+  "start": 2.14,
+  "end": 2.54
+ },
+ {
+  "word": "just",
+  "start": 2.54,
+  "end": 2.78
+ },
+ {
+  "word": "split",
+  "start": 2.78,
+  "end": 3.17
+ },
+ {
+  "word": "it",
+  "start": 3.17,
+  "end": 3.24
+ },
+ {
+  "word": "into",
+  "start": 3.24,
+  "end": 3.38
+ },
+ {
+  "word": "four",
+  "start": 3.38,
+  "end": 3.77
+ },
+ {
+  "word": "Velociraptor",
+  "start": 3.99,
+  "end": 4.73
+ },
+ {
+  "word": "mongoliensis",
+  "start": 4.73,
+  "end": 5.79
+ },
+ {
+  "word": "first",
+  "start": 5.79,
+  "end": 6.1
+ },
+ {
+  "word": "found",
+  "start": 6.1,
+  "end": 6.39
+ },
+ {
+  "word": "in",
+  "start": 6.39,
+  "end": 6.56
+ },
+ {
+  "word": "Mongolia's",
+  "start": 6.56,
+  "end": 7.06
+ },
+ {
+  "word": "Gobi",
+  "start": 7.06,
+  "end": 7.49
+ },
+ {
+  "word": "Desert",
+  "start": 7.49,
+  "end": 7.95
+ },
+ {
+  "word": "in",
+  "start": 7.95,
+  "end": 8.06
+ },
+ {
+  "word": "nineteen",
+  "start": 8.06,
+  "end": 8.49
+ },
+ {
+  "word": "twenty-three",
+  "start": 8.49,
+  "end": 9.12
+ },
+ {
+  "word": "was",
+  "start": 9.27,
+  "end": 9.42
+ },
+ {
+  "word": "treated",
+  "start": 9.42,
+  "end": 9.75
+ },
+ {
+  "word": "as",
+  "start": 9.75,
+  "end": 9.87
+ },
+ {
+  "word": "a",
+  "start": 9.87,
+  "end": 9.96
+ },
+ {
+  "word": "single",
+  "start": 9.96,
+  "end": 10.41
+ },
+ {
+  "word": "species",
+  "start": 10.41,
+  "end": 10.95
+ },
+ {
+  "word": "for",
+  "start": 10.95,
+  "end": 11.16
+ },
+ {
+  "word": "more",
+  "start": 11.16,
+  "end": 11.45
+ },
+ {
+  "word": "than",
+  "start": 11.45,
+  "end": 11.57
+ },
+ {
+  "word": "a",
+  "start": 11.57,
+  "end": 11.61
+ },
+ {
+  "word": "century",
+  "start": 11.61,
+  "end": 12.22
+ },
+ {
+  "word": "But",
+  "start": 12.22,
+  "end": 12.55
+ },
+ {
+  "word": "a",
+  "start": 12.55,
+  "end": 12.61
+ },
+ {
+  "word": "new",
+  "start": 12.61,
+  "end": 12.82
+ },
+ {
+  "word": "study",
+  "start": 12.82,
+  "end": 13.14
+ },
+ {
+  "word": "in",
+  "start": 13.14,
+  "end": 13.23
+ },
+ {
+  "word": "the",
+  "start": 13.23,
+  "end": 13.29
+ },
+ {
+  "word": "journal",
+  "start": 13.29,
+  "end": 13.65
+ },
+ {
+  "word": "P.N.A.S",
+  "start": 13.65,
+  "end": 14.72
+ },
+ {
+  "word": "says",
+  "start": 14.72,
+  "end": 14.92
+ },
+ {
+  "word": "those",
+  "start": 14.92,
+  "end": 15.14
+ },
+ {
+  "word": "famous",
+  "start": 15.14,
+  "end": 15.57
+ },
+ {
+  "word": "fossils",
+  "start": 15.57,
+  "end": 16.06
+ },
+ {
+  "word": "actually",
+  "start": 16.06,
+  "end": 16.41
+ },
+ {
+  "word": "hide",
+  "start": 16.41,
+  "end": 16.64
+ },
+ {
+  "word": "four",
+  "start": 16.64,
+  "end": 17.09
+ },
+ {
+  "word": "different",
+  "start": 17.09,
+  "end": 17.55
+ },
+ {
+  "word": "animals",
+  "start": 17.55,
+  "end": 18.03
+ },
+ {
+  "word": "Researchers",
+  "start": 18.23,
+  "end": 18.75
+ },
+ {
+  "word": "from",
+  "start": 18.75,
+  "end": 19.08
+ },
+ {
+  "word": "the",
+  "start": 19.08,
+  "end": 19.18
+ },
+ {
+  "word": "American",
+  "start": 19.18,
+  "end": 19.54
+ },
+ {
+  "word": "Museum",
+  "start": 19.54,
+  "end": 19.92
+ },
+ {
+  "word": "of",
+  "start": 19.92,
+  "end": 20.01
+ },
+ {
+  "word": "Natural",
+  "start": 20.01,
+  "end": 20.32
+ },
+ {
+  "word": "History",
+  "start": 20.32,
+  "end": 20.85
+ },
+ {
+  "word": "and",
+  "start": 20.85,
+  "end": 20.99
+ },
+ {
+  "word": "Stony",
+  "start": 20.99,
+  "end": 21.36
+ },
+ {
+  "word": "Brook",
+  "start": 21.36,
+  "end": 21.55
+ },
+ {
+  "word": "University",
+  "start": 21.55,
+  "end": 22.11
+ },
+ {
+  "word": "built",
+  "start": 22.26,
+  "end": 22.5
+ },
+ {
+  "word": "a",
+  "start": 22.5,
+  "end": 22.61
+ },
+ {
+  "word": "statistical",
+  "start": 22.61,
+  "end": 23.31
+ },
+ {
+  "word": "algorithm",
+  "start": 23.31,
+  "end": 23.93
+ },
+ {
+  "word": "trained",
+  "start": 23.93,
+  "end": 24.25
+ },
+ {
+  "word": "on",
+  "start": 24.25,
+  "end": 24.5
+ },
+ {
+  "word": "how",
+  "start": 24.5,
+  "end": 24.7
+ },
+ {
+  "word": "traits",
+  "start": 24.7,
+  "end": 25.08
+ },
+ {
+  "word": "vary",
+  "start": 25.08,
+  "end": 25.47
+ },
+ {
+  "word": "in",
+  "start": 25.47,
+  "end": 25.6
+ },
+ {
+  "word": "living",
+  "start": 25.6,
+  "end": 25.93
+ },
+ {
+  "word": "animals",
+  "start": 25.93,
+  "end": 26.36
+ },
+ {
+  "word": "Instead",
+  "start": 26.5,
+  "end": 26.77
+ },
+ {
+  "word": "of",
+  "start": 26.77,
+  "end": 26.85
+ },
+ {
+  "word": "guessing",
+  "start": 26.85,
+  "end": 27.34
+ },
+ {
+  "word": "it",
+  "start": 27.48,
+  "end": 27.6
+ },
+ {
+  "word": "focused",
+  "start": 27.6,
+  "end": 27.96
+ },
+ {
+  "word": "on",
+  "start": 27.96,
+  "end": 28.13
+ },
+ {
+  "word": "skull",
+  "start": 28.13,
+  "end": 28.54
+ },
+ {
+  "word": "features",
+  "start": 28.54,
+  "end": 29.0
+ },
+ {
+  "word": "set",
+  "start": 29.0,
+  "end": 29.36
+ },
+ {
+  "word": "early",
+  "start": 29.36,
+  "end": 29.67
+ },
+ {
+  "word": "in",
+  "start": 29.67,
+  "end": 29.78
+ },
+ {
+  "word": "life",
+  "start": 29.78,
+  "end": 30.13
+ },
+ {
+  "word": "like",
+  "start": 30.25,
+  "end": 30.39
+ },
+ {
+  "word": "nerve",
+  "start": 30.39,
+  "end": 30.85
+ },
+ {
+  "word": "and",
+  "start": 30.85,
+  "end": 31.0
+ },
+ {
+  "word": "blood-vessel",
+  "start": 31.0,
+  "end": 31.56
+ },
+ {
+  "word": "positions",
+  "start": 31.56,
+  "end": 32.05
+ },
+ {
+  "word": "which",
+  "start": 32.05,
+  "end": 32.35
+ },
+ {
+  "word": "barely",
+  "start": 32.35,
+  "end": 32.9
+ },
+ {
+  "word": "change",
+  "start": 32.9,
+  "end": 33.32
+ },
+ {
+  "word": "as",
+  "start": 33.32,
+  "end": 33.44
+ },
+ {
+  "word": "an",
+  "start": 33.44,
+  "end": 33.52
+ },
+ {
+  "word": "animal",
+  "start": 33.52,
+  "end": 33.79
+ },
+ {
+  "word": "grows",
+  "start": 33.79,
+  "end": 34.23
+ },
+ {
+  "word": "Then",
+  "start": 34.38,
+  "end": 34.77
+ },
+ {
+  "word": "they",
+  "start": 34.77,
+  "end": 34.9
+ },
+ {
+  "word": "ran",
+  "start": 34.9,
+  "end": 35.15
+ },
+ {
+  "word": "it",
+  "start": 35.15,
+  "end": 35.24
+ },
+ {
+  "word": "on",
+  "start": 35.24,
+  "end": 35.47
+ },
+ {
+  "word": "Gobi",
+  "start": 35.47,
+  "end": 35.87
+ },
+ {
+  "word": "fossils",
+  "start": 35.87,
+  "end": 36.49
+ },
+ {
+  "word": "mostly",
+  "start": 36.49,
+  "end": 36.93
+ },
+ {
+  "word": "dug",
+  "start": 36.93,
+  "end": 37.29
+ },
+ {
+  "word": "up",
+  "start": 37.29,
+  "end": 37.44
+ },
+ {
+  "word": "in",
+  "start": 37.44,
+  "end": 37.57
+ },
+ {
+  "word": "the",
+  "start": 37.57,
+  "end": 37.73
+ },
+ {
+  "word": "nineteen",
+  "start": 37.73,
+  "end": 38.14
+ },
+ {
+  "word": "nineties",
+  "start": 38.14,
+  "end": 38.75
+ },
+ {
+  "word": "The",
+  "start": 38.75,
+  "end": 38.85
+ },
+ {
+  "word": "result",
+  "start": 38.85,
+  "end": 39.4
+ },
+ {
+  "word": "the",
+  "start": 39.4,
+  "end": 39.53
+ },
+ {
+  "word": "original",
+  "start": 39.53,
+  "end": 40.2
+ },
+ {
+  "word": "Velociraptor",
+  "start": 40.2,
+  "end": 40.93
+ },
+ {
+  "word": "mongoliensis",
+  "start": 40.93,
+  "end": 41.81
+ },
+ {
+  "word": "plus",
+  "start": 41.81,
+  "end": 42.25
+ },
+ {
+  "word": "Velociraptor",
+  "start": 42.38,
+  "end": 43.09
+ },
+ {
+  "word": "galtuul",
+  "start": 43.09,
+  "end": 43.82
+ },
+ {
+  "word": "named",
+  "start": 43.82,
+  "end": 44.11
+ },
+ {
+  "word": "for",
+  "start": 44.11,
+  "end": 44.23
+ },
+ {
+  "word": "the",
+  "start": 44.23,
+  "end": 44.43
+ },
+ {
+  "word": "Mongolian",
+  "start": 44.43,
+  "end": 44.98
+ },
+ {
+  "word": "word",
+  "start": 44.98,
+  "end": 45.21
+ },
+ {
+  "word": "for",
+  "start": 45.21,
+  "end": 45.32
+ },
+ {
+  "word": "volcano",
+  "start": 45.32,
+  "end": 45.97
+ },
+ {
+  "word": "Velociraptor",
+  "start": 46.11,
+  "end": 46.96
+ },
+ {
+  "word": "djadokhtari",
+  "start": 46.96,
+  "end": 47.76
+ },
+ {
+  "word": "and",
+  "start": 47.76,
+  "end": 48.21
+ },
+ {
+  "word": "something",
+  "start": 48.21,
+  "end": 48.5
+ },
+ {
+  "word": "stranger",
+  "start": 48.5,
+  "end": 49.15
+ },
+ {
+  "word": "Pterolestes",
+  "start": 49.37,
+  "end": 50.17
+ },
+ {
+  "word": "fenex",
+  "start": 50.17,
+  "end": 50.73
+ },
+ {
+  "word": "a",
+  "start": 50.86,
+  "end": 50.91
+ },
+ {
+  "word": "whole",
+  "start": 50.91,
+  "end": 51.29
+ },
+ {
+  "word": "new",
+  "start": 51.29,
+  "end": 51.46
+ },
+ {
+  "word": "genus",
+  "start": 51.46,
+  "end": 51.94
+ },
+ {
+  "word": "Its",
+  "start": 52.08,
+  "end": 52.24
+ },
+ {
+  "word": "name",
+  "start": 52.24,
+  "end": 52.5
+ },
+ {
+  "word": "means",
+  "start": 52.5,
+  "end": 52.83
+ },
+ {
+  "word": "feather",
+  "start": 52.83,
+  "end": 53.29
+ },
+ {
+  "word": "thief",
+  "start": 53.29,
+  "end": 53.67
+ },
+ {
+  "word": "after",
+  "start": 53.67,
+  "end": 54.13
+ },
+ {
+  "word": "quill",
+  "start": 54.13,
+  "end": 54.57
+ },
+ {
+  "word": "knobs",
+  "start": 54.57,
+  "end": 54.93
+ },
+ {
+  "word": "on",
+  "start": 54.93,
+  "end": 55.04
+ },
+ {
+  "word": "its",
+  "start": 55.04,
+  "end": 55.16
+ },
+ {
+  "word": "bones",
+  "start": 55.16,
+  "end": 55.63
+ },
+ {
+  "word": "Lead",
+  "start": 55.8,
+  "end": 56.08
+ },
+ {
+  "word": "author",
+  "start": 56.08,
+  "end": 56.47
+ },
+ {
+  "word": "James",
+  "start": 56.47,
+  "end": 56.92
+ },
+ {
+  "word": "Napoli",
+  "start": 56.92,
+  "end": 57.42
+ },
+ {
+  "word": "says",
+  "start": 57.42,
+  "end": 57.84
+ },
+ {
+  "word": "scientists",
+  "start": 57.84,
+  "end": 58.38
+ },
+ {
+  "word": "overcorrected",
+  "start": 58.38,
+  "end": 59.39
+ },
+ {
+  "word": "mistaking",
+  "start": 59.39,
+  "end": 60.07
+ },
+ {
+  "word": "species-defining",
+  "start": 60.07,
+  "end": 61.08
+ },
+ {
+  "word": "differences",
+  "start": 61.08,
+  "end": 61.62
+ },
+ {
+  "word": "for",
+  "start": 61.62,
+  "end": 61.81
+ },
+ {
+  "word": "simple",
+  "start": 61.94,
+  "end": 62.3
+ },
+ {
+  "word": "variation",
+  "start": 62.3,
+  "end": 62.91
+ },
+ {
+  "word": "His",
+  "start": 63.05,
+  "end": 63.21
+ },
+ {
+  "word": "comparison",
+  "start": 63.21,
+  "end": 63.68
+ },
+ {
+  "word": "It",
+  "start": 63.68,
+  "end": 63.87
+ },
+ {
+  "word": "is",
+  "start": 63.87,
+  "end": 64.06
+ },
+ {
+  "word": "like",
+  "start": 64.06,
+  "end": 64.22
+ },
+ {
+  "word": "thinking",
+  "start": 64.22,
+  "end": 64.65
+ },
+ {
+  "word": "lions",
+  "start": 64.65,
+  "end": 65.27
+ },
+ {
+  "word": "tigers",
+  "start": 65.27,
+  "end": 65.77
+ },
+ {
+  "word": "and",
+  "start": 65.77,
+  "end": 65.87
+ },
+ {
+  "word": "leopards",
+  "start": 65.87,
+  "end": 66.32
+ },
+ {
+  "word": "were",
+  "start": 66.32,
+  "end": 66.5
+ },
+ {
+  "word": "all",
+  "start": 66.65,
+  "end": 66.83
+ },
+ {
+  "word": "the",
+  "start": 66.83,
+  "end": 66.91
+ },
+ {
+  "word": "same",
+  "start": 66.91,
+  "end": 67.27
+ },
+ {
+  "word": "cat",
+  "start": 67.27,
+  "end": 67.81
+ },
+ {
+  "word": "One",
+  "start": 67.81,
+  "end": 68.17
+ },
+ {
+  "word": "icon",
+  "start": 68.17,
+  "end": 68.78
+ },
+ {
+  "word": "Four",
+  "start": 68.78,
+  "end": 69.12
+ },
+ {
+  "word": "species",
+  "start": 69.12,
+  "end": 69.65
+ },
+ {
+  "word": "The",
+  "start": 69.77,
+  "end": 69.88
+ },
+ {
+  "word": "Daily",
+  "start": 69.88,
+  "end": 70.3
+ },
+ {
+  "word": "Toon",
+  "start": 70.3,
+  "end": 70.59
+ },
+ {
+  "word": "News",
+  "start": 70.59,
+  "end": 71.11
+ }
+]

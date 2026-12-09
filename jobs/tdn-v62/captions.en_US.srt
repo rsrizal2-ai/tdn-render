@@ -1,0 +1,55 @@
+1
+00:00:00,100 --> 00:00:00,970
+One hundred years
+
+2
+00:00:00,970 --> 00:00:03,770
+One dinosaur And science just split it into four
+
+3
+00:00:03,990 --> 00:00:12,220
+Velociraptor mongoliensis first found in Mongolia's Gobi Desert in nineteen twenty-three was treated as a single species for more than a century
+
+4
+00:00:12,220 --> 00:00:18,030
+But a new study in the journal P.N.A.S says those famous fossils actually hide four different animals
+
+5
+00:00:18,230 --> 00:00:26,360
+Researchers from the American Museum of Natural History and Stony Brook University built a statistical algorithm trained on how traits vary in living animals
+
+6
+00:00:26,500 --> 00:00:34,230
+Instead of guessing it focused on skull features set early in life like nerve and blood-vessel positions which barely change as an animal grows
+
+7
+00:00:34,380 --> 00:00:38,750
+Then they ran it on Gobi fossils mostly dug up in the nineteen nineties
+
+8
+00:00:38,750 --> 00:00:45,970
+The result the original Velociraptor mongoliensis plus Velociraptor galtuul named for the Mongolian word for volcano
+
+9
+00:00:46,110 --> 00:00:51,940
+Velociraptor djadokhtari and something stranger Pterolestes fenex a whole new genus
+
+10
+00:00:52,080 --> 00:00:55,630
+Its name means feather thief after quill knobs on its bones
+
+11
+00:00:55,800 --> 00:01:02,910
+Lead author James Napoli says scientists overcorrected mistaking species-defining differences for simple variation
+
+12
+00:01:03,050 --> 00:01:07,810
+His comparison It is like thinking lions tigers and leopards were all the same cat
+
+13
+00:01:07,810 --> 00:01:09,650
+One icon Four species
+
+14
+00:01:09,770 --> 00:01:11,110
+The Daily Toon News
