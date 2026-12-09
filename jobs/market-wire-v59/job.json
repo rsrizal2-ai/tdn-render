@@ -1,0 +1,33 @@
+{
+ "composition": "MarketWireV59",
+ "durationInFrames": 1678,
+ "fps": 30,
+ "height": 1280,
+ "job": "market-wire-v59",
+ "output": "market-wire-59-bitcoin-reclaims-50000.mp4",
+ "render": {
+  "concurrency": 3,
+  "gl": "swangle",
+  "scale": 1.5
+ },
+ "stills": {
+  "frames": [
+   15,
+   120,
+   250,
+   400,
+   550,
+   700,
+   780,
+   950,
+   1100,
+   1350,
+   1550,
+   1600,
+   1670
+  ],
+  "scale": 0.4
+ },
+ "video": "MARKET WIRE #59 \u2014 Bitcoin Reclaims $50,000 (9 Dec 2026)",
+ "width": 720
+}
