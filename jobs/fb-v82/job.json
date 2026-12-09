@@ -1,0 +1,34 @@
+{
+ "composition": "FbV82",
+ "durationInFrames": 1280,
+ "fps": 30,
+ "height": 1280,
+ "job": "fb-v82",
+ "output": "fb-82-99-floors-hit-overnight.mp4",
+ "render": {
+  "concurrency": 3,
+  "gl": "swangle",
+  "scale": 1.5
+ },
+ "stills": {
+  "frames": [
+   15,
+   120,
+   210,
+   300,
+   400,
+   480,
+   570,
+   660,
+   790,
+   900,
+   1000,
+   1100,
+   1200,
+   1260
+  ],
+  "scale": 0.4
+ },
+ "video": "FB REEL #82 \u2014 99 Floors. Hit Overnight. (Kingdom Tower Riyadh struck by projectile, 13 injured, Houthis blamed/claimed, type undetermined; FB 04:00 slot, premake 10 Dec 2026)",
+ "width": 720
+}
