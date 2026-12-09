@@ -74,9 +74,9 @@ const Hoop = ({ x }: { x: number }) => (
 );
 const Court = ({ t }: { t: number }) => (<>
   <Floor kind="plank" a="#c98a4a" b="#b57838" unit={2.6} w={58} d={48} /><Arena />
-  <Hoop x={-4.9} /><Hoop x={4.9} />
+  <Hoop x={-4.3} /><Hoop x={4.3} />
   <Ball p={[1.35, 1.15 + Math.abs(Math.sin(t * 3.2)) * 1.5, 0.4]} r={0.52} color="#e86a1e" />
-  <Glow p={[0, 8.6, -4]} r={2.6} color="#ffe9a8" o={0.5} />
+  <Glow p={[0, 8.6, -4]} r={1.2} color="#ffe9a8" o={0.25} />
 </>);
 const K = (a: number, b: number): Key[] => [{ t: a, pos: [0, 4.4, 11.6], look: [0, 4.5, -6], fov: 60 }, { t: b, pos: [0, 4.2, 10.2], look: [0, 4.5, -6], fov: 58 }];
 
