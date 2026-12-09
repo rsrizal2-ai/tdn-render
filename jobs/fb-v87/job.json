@@ -1,0 +1,33 @@
+{
+ "composition": "FbV87",
+ "durationInFrames": 1239,
+ "fps": 30,
+ "height": 1280,
+ "job": "fb-v87",
+ "output": "fb-87-300-million-for-an-arch.mp4",
+ "render": {
+  "concurrency": 3,
+  "gl": "swangle",
+  "scale": 1.5
+ },
+ "stills": {
+  "frames": [
+   15,
+   120,
+   210,
+   330,
+   480,
+   570,
+   700,
+   840,
+   950,
+   1050,
+   1130,
+   1180,
+   1215
+  ],
+  "scale": 0.4
+ },
+ "video": "FB REEL #87 \u2014 $300 Million for an Arch? (Trump taps $300M TikTok settlement for Washington projects incl. 250-foot triumphal arch; Vance confirmed; Democrats illegal vs DOJ vetted legal; two judges blocked; FB 14:00 slot, premake 10 Dec 2026)",
+ "width": 720
+}
