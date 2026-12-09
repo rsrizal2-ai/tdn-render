@@ -1,0 +1,782 @@
+[
+ {
+  "word": "Trump",
+  "start": 0.0,
+  "end": 0.29
+ },
+ {
+  "word": "demanded",
+  "start": 0.29,
+  "end": 0.73
+ },
+ {
+  "word": "a",
+  "start": 0.73,
+  "end": 0.81
+ },
+ {
+  "word": "giant",
+  "start": 0.81,
+  "end": 1.4
+ },
+ {
+  "word": "rate",
+  "start": 1.4,
+  "end": 1.63
+ },
+ {
+  "word": "cut",
+  "start": 1.63,
+  "end": 1.92
+ },
+ {
+  "word": "The",
+  "start": 1.92,
+  "end": 2.05
+ },
+ {
+  "word": "Fed",
+  "start": 2.05,
+  "end": 2.41
+ },
+ {
+  "word": "hiked",
+  "start": 2.41,
+  "end": 2.72
+ },
+ {
+  "word": "anyway",
+  "start": 2.72,
+  "end": 3.17
+ },
+ {
+  "word": "unanimously",
+  "start": 3.17,
+  "end": 3.83
+ },
+ {
+  "word": "On",
+  "start": 4.01,
+  "end": 4.12
+ },
+ {
+  "word": "Wednesday",
+  "start": 4.12,
+  "end": 4.68
+ },
+ {
+  "word": "the",
+  "start": 4.68,
+  "end": 4.79
+ },
+ {
+  "word": "Federal",
+  "start": 4.79,
+  "end": 5.11
+ },
+ {
+  "word": "Reserve",
+  "start": 5.11,
+  "end": 5.51
+ },
+ {
+  "word": "raised",
+  "start": 5.51,
+  "end": 5.89
+ },
+ {
+  "word": "its",
+  "start": 5.89,
+  "end": 6.03
+ },
+ {
+  "word": "target",
+  "start": 6.03,
+  "end": 6.34
+ },
+ {
+  "word": "range",
+  "start": 6.34,
+  "end": 6.68
+ },
+ {
+  "word": "by",
+  "start": 6.68,
+  "end": 6.92
+ },
+ {
+  "word": "a",
+  "start": 6.92,
+  "end": 6.95
+ },
+ {
+  "word": "quarter",
+  "start": 6.95,
+  "end": 7.31
+ },
+ {
+  "word": "point",
+  "start": 7.31,
+  "end": 7.78
+ },
+ {
+  "word": "to",
+  "start": 7.78,
+  "end": 8.03
+ },
+ {
+  "word": "four",
+  "start": 8.03,
+  "end": 8.48
+ },
+ {
+  "word": "to",
+  "start": 8.48,
+  "end": 8.71
+ },
+ {
+  "word": "four",
+  "start": 8.71,
+  "end": 8.94
+ },
+ {
+  "word": "point",
+  "start": 8.94,
+  "end": 9.18
+ },
+ {
+  "word": "two",
+  "start": 9.18,
+  "end": 9.33
+ },
+ {
+  "word": "five",
+  "start": 9.33,
+  "end": 9.56
+ },
+ {
+  "word": "percent",
+  "start": 9.56,
+  "end": 9.99
+ },
+ {
+  "word": "That",
+  "start": 10.26,
+  "end": 10.43
+ },
+ {
+  "word": "is",
+  "start": 10.43,
+  "end": 10.57
+ },
+ {
+  "word": "the",
+  "start": 10.57,
+  "end": 10.7
+ },
+ {
+  "word": "second",
+  "start": 10.7,
+  "end": 11.18
+ },
+ {
+  "word": "hike",
+  "start": 11.18,
+  "end": 11.42
+ },
+ {
+  "word": "this",
+  "start": 11.42,
+  "end": 11.6
+ },
+ {
+  "word": "year",
+  "start": 11.6,
+  "end": 11.88
+ },
+ {
+  "word": "and",
+  "start": 11.88,
+  "end": 12.09
+ },
+ {
+  "word": "the",
+  "start": 12.09,
+  "end": 12.15
+ },
+ {
+  "word": "vote",
+  "start": 12.15,
+  "end": 12.42
+ },
+ {
+  "word": "was",
+  "start": 12.42,
+  "end": 12.66
+ },
+ {
+  "word": "twelve",
+  "start": 12.66,
+  "end": 13.19
+ },
+ {
+  "word": "to",
+  "start": 13.19,
+  "end": 13.31
+ },
+ {
+  "word": "zero",
+  "start": 13.31,
+  "end": 13.8
+ },
+ {
+  "word": "Here",
+  "start": 13.98,
+  "end": 14.21
+ },
+ {
+  "word": "is",
+  "start": 14.21,
+  "end": 14.31
+ },
+ {
+  "word": "the",
+  "start": 14.31,
+  "end": 14.38
+ },
+ {
+  "word": "payoff",
+  "start": 14.38,
+  "end": 14.88
+ },
+ {
+  "word": "Chair",
+  "start": 14.88,
+  "end": 15.13
+ },
+ {
+  "word": "Kevin",
+  "start": 15.13,
+  "end": 15.52
+ },
+ {
+  "word": "Warsh",
+  "start": 15.52,
+  "end": 15.96
+ },
+ {
+  "word": "said",
+  "start": 15.96,
+  "end": 16.28
+ },
+ {
+  "word": "monetary",
+  "start": 16.28,
+  "end": 16.79
+ },
+ {
+  "word": "policy",
+  "start": 16.79,
+  "end": 17.29
+ },
+ {
+  "word": "is",
+  "start": 17.29,
+  "end": 17.51
+ },
+ {
+  "word": "independent",
+  "start": 17.51,
+  "end": 18.21
+ },
+ {
+  "word": "after",
+  "start": 18.21,
+  "end": 18.64
+ },
+ {
+  "word": "a",
+  "start": 18.64,
+  "end": 18.7
+ },
+ {
+  "word": "White",
+  "start": 18.7,
+  "end": 18.97
+ },
+ {
+  "word": "House",
+  "start": 18.97,
+  "end": 19.2
+ },
+ {
+  "word": "aide",
+  "start": 19.2,
+  "end": 19.43
+ },
+ {
+  "word": "reportedly",
+  "start": 19.43,
+  "end": 19.96
+ },
+ {
+  "word": "emailed",
+  "start": 19.96,
+  "end": 20.31
+ },
+ {
+  "word": "governors",
+  "start": 20.31,
+  "end": 20.75
+ },
+ {
+  "word": "relaying",
+  "start": 20.75,
+  "end": 21.25
+ },
+ {
+  "word": "Trump's",
+  "start": 21.25,
+  "end": 21.55
+ },
+ {
+  "word": "demand",
+  "start": 21.55,
+  "end": 22.02
+ },
+ {
+  "word": "for",
+  "start": 22.02,
+  "end": 22.15
+ },
+ {
+  "word": "lower",
+  "start": 22.15,
+  "end": 22.49
+ },
+ {
+  "word": "rates",
+  "start": 22.49,
+  "end": 22.91
+ },
+ {
+  "word": "Trump",
+  "start": 23.07,
+  "end": 23.32
+ },
+ {
+  "word": "fired",
+  "start": 23.32,
+  "end": 23.66
+ },
+ {
+  "word": "back",
+  "start": 23.66,
+  "end": 23.99
+ },
+ {
+  "word": "that",
+  "start": 23.99,
+  "end": 24.11
+ },
+ {
+  "word": "the",
+  "start": 24.11,
+  "end": 24.19
+ },
+ {
+  "word": "Fed",
+  "start": 24.19,
+  "end": 24.44
+ },
+ {
+  "word": "is",
+  "start": 24.44,
+  "end": 24.54
+ },
+ {
+  "word": "trying",
+  "start": 24.54,
+  "end": 24.8
+ },
+ {
+  "word": "to",
+  "start": 24.8,
+  "end": 25.0
+ },
+ {
+  "word": "quote",
+  "start": 25.0,
+  "end": 25.39
+ },
+ {
+  "word": "kill",
+  "start": 25.39,
+  "end": 25.77
+ },
+ {
+  "word": "the",
+  "start": 25.77,
+  "end": 25.89
+ },
+ {
+  "word": "economy",
+  "start": 25.89,
+  "end": 26.4
+ },
+ {
+  "word": "and",
+  "start": 26.4,
+  "end": 26.62
+ },
+ {
+  "word": "demanded",
+  "start": 26.62,
+  "end": 27.04
+ },
+ {
+  "word": "the",
+  "start": 27.04,
+  "end": 27.2
+ },
+ {
+  "word": "lowest",
+  "start": 27.2,
+  "end": 27.78
+ },
+ {
+  "word": "rate",
+  "start": 27.78,
+  "end": 28.01
+ },
+ {
+  "word": "in",
+  "start": 28.01,
+  "end": 28.11
+ },
+ {
+  "word": "the",
+  "start": 28.11,
+  "end": 28.18
+ },
+ {
+  "word": "world",
+  "start": 28.18,
+  "end": 28.73
+ },
+ {
+  "word": "Warsh",
+  "start": 28.89,
+  "end": 29.16
+ },
+ {
+  "word": "pointed",
+  "start": 29.16,
+  "end": 29.47
+ },
+ {
+  "word": "to",
+  "start": 29.47,
+  "end": 29.62
+ },
+ {
+  "word": "inflation",
+  "start": 29.62,
+  "end": 30.15
+ },
+ {
+  "word": "at",
+  "start": 30.15,
+  "end": 30.27
+ },
+ {
+  "word": "three",
+  "start": 30.27,
+  "end": 30.6
+ },
+ {
+  "word": "point",
+  "start": 30.6,
+  "end": 30.85
+ },
+ {
+  "word": "eight",
+  "start": 30.85,
+  "end": 31.0
+ },
+ {
+  "word": "percent",
+  "start": 31.0,
+  "end": 31.53
+ },
+ {
+  "word": "nearly",
+  "start": 31.53,
+  "end": 31.77
+ },
+ {
+  "word": "double",
+  "start": 31.77,
+  "end": 32.24
+ },
+ {
+  "word": "the",
+  "start": 32.24,
+  "end": 32.32
+ },
+ {
+  "word": "Fed's",
+  "start": 32.32,
+  "end": 32.66
+ },
+ {
+  "word": "two",
+  "start": 32.66,
+  "end": 32.9
+ },
+ {
+  "word": "percent",
+  "start": 32.9,
+  "end": 33.26
+ },
+ {
+  "word": "target",
+  "start": 33.26,
+  "end": 33.83
+ },
+ {
+  "word": "Markets",
+  "start": 33.83,
+  "end": 34.22
+ },
+ {
+  "word": "had",
+  "start": 34.22,
+  "end": 34.39
+ },
+ {
+  "word": "priced",
+  "start": 34.39,
+  "end": 34.74
+ },
+ {
+  "word": "about",
+  "start": 34.74,
+  "end": 34.93
+ },
+ {
+  "word": "a",
+  "start": 34.93,
+  "end": 35.02
+ },
+ {
+  "word": "ninety-five",
+  "start": 35.02,
+  "end": 35.85
+ },
+ {
+  "word": "percent",
+  "start": 35.85,
+  "end": 36.18
+ },
+ {
+  "word": "chance",
+  "start": 36.18,
+  "end": 36.49
+ },
+ {
+  "word": "of",
+  "start": 36.49,
+  "end": 36.56
+ },
+ {
+  "word": "this",
+  "start": 36.56,
+  "end": 36.73
+ },
+ {
+  "word": "hike",
+  "start": 36.73,
+  "end": 37.0
+ },
+ {
+  "word": "and",
+  "start": 37.0,
+  "end": 37.24
+ },
+ {
+  "word": "all",
+  "start": 37.24,
+  "end": 37.57
+ },
+ {
+  "word": "one",
+  "start": 37.57,
+  "end": 37.85
+ },
+ {
+  "word": "hundred",
+  "start": 37.85,
+  "end": 38.15
+ },
+ {
+  "word": "one",
+  "start": 38.15,
+  "end": 38.54
+ },
+ {
+  "word": "economists",
+  "start": 38.54,
+  "end": 39.13
+ },
+ {
+  "word": "in",
+  "start": 39.13,
+  "end": 39.22
+ },
+ {
+  "word": "a",
+  "start": 39.22,
+  "end": 39.3
+ },
+ {
+  "word": "Reuters",
+  "start": 39.3,
+  "end": 39.74
+ },
+ {
+  "word": "survey",
+  "start": 39.74,
+  "end": 40.07
+ },
+ {
+  "word": "expected",
+  "start": 40.07,
+  "end": 40.57
+ },
+ {
+  "word": "it",
+  "start": 40.57,
+  "end": 40.82
+ },
+ {
+  "word": "Now",
+  "start": 40.82,
+  "end": 41.24
+ },
+ {
+  "word": "the",
+  "start": 41.24,
+  "end": 41.44
+ },
+ {
+  "word": "median",
+  "start": 41.44,
+  "end": 41.88
+ },
+ {
+  "word": "Fed",
+  "start": 41.88,
+  "end": 42.12
+ },
+ {
+  "word": "projection",
+  "start": 42.12,
+  "end": 42.64
+ },
+ {
+  "word": "signals",
+  "start": 42.64,
+  "end": 43.06
+ },
+ {
+  "word": "two",
+  "start": 43.06,
+  "end": 43.41
+ },
+ {
+  "word": "more",
+  "start": 43.41,
+  "end": 43.67
+ },
+ {
+  "word": "quarter-point",
+  "start": 43.67,
+  "end": 44.32
+ },
+ {
+  "word": "hikes",
+  "start": 44.32,
+  "end": 44.64
+ },
+ {
+  "word": "in",
+  "start": 44.64,
+  "end": 44.8
+ },
+ {
+  "word": "twenty",
+  "start": 44.8,
+  "end": 45.12
+ },
+ {
+  "word": "twenty-seven",
+  "start": 45.12,
+  "end": 45.77
+ },
+ {
+  "word": "Giant",
+  "start": 45.95,
+  "end": 46.36
+ },
+ {
+  "word": "cut",
+  "start": 46.36,
+  "end": 46.57
+ },
+ {
+  "word": "demanded",
+  "start": 46.57,
+  "end": 47.2
+ },
+ {
+  "word": "hike",
+  "start": 47.2,
+  "end": 47.45
+ },
+ {
+  "word": "delivered",
+  "start": 47.45,
+  "end": 48.04
+ },
+ {
+  "word": "Who",
+  "start": 48.04,
+  "end": 48.16
+ },
+ {
+  "word": "blinks",
+  "start": 48.16,
+  "end": 48.42
+ },
+ {
+  "word": "first",
+  "start": 48.42,
+  "end": 48.81
+ },
+ {
+  "word": "Not",
+  "start": 48.95,
+  "end": 49.48
+ },
+ {
+  "word": "financial",
+  "start": 49.48,
+  "end": 49.96
+ },
+ {
+  "word": "advice",
+  "start": 49.96,
+  "end": 50.51
+ }
+]

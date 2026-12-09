@@ -1,0 +1,33 @@
+{
+ "composition": "MarketWireV63",
+ "durationInFrames": 1518,
+ "fps": 30,
+ "height": 1280,
+ "job": "market-wire-v63",
+ "output": "market-wire-63-trump-vs-the-fed.mp4",
+ "render": {
+  "concurrency": 3,
+  "gl": "swangle",
+  "scale": 1.5
+ },
+ "stills": {
+  "frames": [
+   15,
+   90,
+   240,
+   360,
+   480,
+   600,
+   720,
+   840,
+   960,
+   1080,
+   1260,
+   1410,
+   1500
+  ],
+  "scale": 0.4
+ },
+ "video": "MARKET WIRE #63 \u2014 Trump vs the Fed (Fed hikes 25 bp to 4.00-4.25%, 9 Dec 2026)",
+ "width": 720
+}
