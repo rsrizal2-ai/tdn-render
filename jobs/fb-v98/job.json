@@ -1,0 +1,31 @@
+{
+ "composition": "FbV98",
+ "durationInFrames": 1350,
+ "fps": 30,
+ "height": 1280,
+ "job": "fb-v98",
+ "output": "fb-98-1-7-million-passports-stolen.mp4",
+ "render": {
+  "concurrency": 3,
+  "gl": "swangle",
+  "scale": 1.5
+ },
+ "stills": {
+  "frames": [
+   15,
+   150,
+   330,
+   450,
+   570,
+   700,
+   850,
+   950,
+   1080,
+   1230,
+   1335
+  ],
+  "scale": 0.4
+ },
+ "video": "FB REEL #98 \u2014 1.7 Million Passports Stolen (Singapore Changi Airport breach, passport info for about 1.7M passengers exfiltrated, detected Dec 6, flights never stopped, no card/banking data; FB 12:00 slot, premake 11 Dec 2026)",
+ "width": 720
+}
