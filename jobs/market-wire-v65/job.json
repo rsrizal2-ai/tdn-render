@@ -1,0 +1,12 @@
+{
+ "composition": "MarketWireV65",
+ "durationInFrames": 1630,
+ "fps": 30,
+ "height": 1280,
+ "job": "market-wire-v65",
+ "output": "market-wire-65-fed-hiked-promised-more.mp4",
+ "render": {"concurrency": 3, "gl": "swangle", "scale": 1.5},
+ "stills": {"frames": [15,120,250,400,550,700,820,950,1100,1250,1400,1550,1620], "scale": 0.4},
+ "video": "MARKET WIRE #65 — The Fed Hiked. Then Promised More. (FOMC 12-0 hike, dot plot 2027)",
+ "width": 720
+}
