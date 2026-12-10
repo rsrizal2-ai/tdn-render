@@ -8,6 +8,8 @@
 // 9:16 720x1280 30fps, 1689 frames (56.21 s).
 // CUTS = [0, 7.97, 18.72, 29.52, 38.43, 51.49, 56.21].
 // Closing NFA board big/centred, bull far left small (MW64 pattern).
+import React from "react";
+import { AbsoluteFill, Sequence, useCurrentFrame, Easing, Audio, staticFile } from "remotion";
 import { ThreeCanvas } from "@remotion/three";
 import { Box, Cyl, Ball, CanvasPlane } from "../style/toon";
 import { Lights, Grade, Sign, seg, lerp, clamp, V3 } from "../style/kit";
