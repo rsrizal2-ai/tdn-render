@@ -1,0 +1,35 @@
+{
+ "composition": "FbV93",
+ "durationInFrames": 1281,
+ "fps": 30,
+ "height": 1280,
+ "job": "fb-v93",
+ "output": "fb-93-63-goals-63-games.mp4",
+ "render": {
+  "concurrency": 3,
+  "gl": "swangle",
+  "scale": 1.5
+ },
+ "stills": {
+  "frames": [
+   15,
+   90,
+   200,
+   270,
+   360,
+   460,
+   560,
+   660,
+   760,
+   860,
+   950,
+   1040,
+   1130,
+   1210,
+   1265
+  ],
+  "scale": 0.4
+ },
+ "video": "FB REEL #93 \u2014 63 Goals. 63 Games. (Barcelona beat Man City 2-1 at Camp Nou, Fermin Lopez 34', Haaland equalizer 63rd UCL goal in 63rd game 7th all-time, Raphinha 78' winner; FB 02:00 slot, premake 10 Dec 2026)",
+ "width": 720
+}
