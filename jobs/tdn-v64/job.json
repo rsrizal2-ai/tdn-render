@@ -1,0 +1,33 @@
+{
+ "composition": "TdnV64",
+ "durationInFrames": 2025,
+ "fps": 30,
+ "height": 1280,
+ "job": "tdn-v64",
+ "output": "tdn-64-dani-alves-finally-free.mp4",
+ "render": {
+  "concurrency": 3,
+  "gl": "swangle",
+  "scale": 1.5
+ },
+ "stills": {
+  "frames": [
+   15,
+   120,
+   300,
+   450,
+   650,
+   900,
+   1100,
+   1350,
+   1550,
+   1750,
+   1900,
+   1980,
+   2010
+  ],
+  "scale": 0.4
+ },
+ "video": "TDN #64 \u2014 Dani Alves: Finally Free (10 Dec 2026)",
+ "width": 720
+}
