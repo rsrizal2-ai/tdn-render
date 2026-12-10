@@ -70,8 +70,8 @@ const PlanetGrid = ({ dim = false }: { dim?: boolean }) => (<>
   })}
 </>);
 const Hosts = ({ f, mood = "shock" }: { f: number; mood?: string }) => (<>
-  <Person p={[-2.6, 0, -3.2]} h={4.6} look={astro} f={f} pose={{ mood: mood as never, arms: "point", lookX: 0.6 }} />
-  <Person p={[-4.9, 0, -4.0]} h={4.3} look={sci} f={f} pose={{ mood: "grin", arms: "chest", lookX: 0.5 }} />
+  <Person p={[-1.9, 0, -3.2]} h={4.6} look={astro} f={f} pose={{ mood: mood as never, arms: "point", lookX: 0.6 }} />
+  <Person p={[-3.9, 0, -4.0]} h={4.3} look={sci} f={f} pose={{ mood: "grin", arms: "chest", lookX: 0.5 }} />
 </>);
 const Orbits = ({ t, glow = false }: { t: number; glow?: boolean }) => (<>
   <Ball p={[2.8, 5.6, -7.5]} r={1.9} color="#ff9a5a" />
