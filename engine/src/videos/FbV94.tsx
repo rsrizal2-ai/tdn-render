@@ -131,7 +131,7 @@ const S6 = ({ t, f }: Ctx) => (<>
   <Person p={[2.7, 0, -0.9]} h={4.2} look={exec} f={f} pose={{ mood: "shock", arms: "head", lookX: -0.4 }} />
   {t < 41.8 ? <B k={pop(t, 38.65)} frame="#76b900" lines={[{ t: "ALL DENY", s: 150, c: "#a8e063" }, { t: "WRONGDOING", s: 128, c: "#f5f7fa" }]} /> : null}
   {t >= 41.8 && t < 44.85 ? <B k={pop(t, 41.85)} frame="#e0483e" lines={[{ t: "SHARES DOWN", s: 128, c: "#ff9a8a" }, { t: "OVER 40%", s: 160, c: "#f5f7fa" }]} /> : null}
-  {t >= 44.85 ? <group position={[-1.2, 8.2, -5.2]} scale={[pop(t, 44.95), pop(t, 44.95), 1]}><Sign p={[0, 0, 0]} s={[11.2, 2.2]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={170} frame="#7a4a8c" /></group> : null}
+  {t >= 44.85 ? <group position={[0, 8.2, -5.2]} scale={[pop(t, 44.95), pop(t, 44.95), 1]}><Sign p={[0, 0, 0]} s={[10.6, 2.1]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={170} frame="#7a4a8c" /></group> : null}
 </>);
 
 const CUTS = [0, 8.26, 17.06, 22.48, 29.63, 38.58, 46.52];
