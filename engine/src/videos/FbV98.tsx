@@ -84,9 +84,9 @@ const S1 = ({ t, f }: Ctx) => (<>
   <Floor kind="tile" a="#1a2a38" b="#141f2a" unit={2.6} w={58} d={48} /><Terminal /><Plane /><Passports t={t} />
   <Person p={[-2.7, 0, -0.9]} h={4.5} look={traveler} f={f} pose={{ mood: "shock", arms: "head", lookX: 0.5 }} />
   <Person p={[2.7, 0, -0.9]} h={4.2} look={hacker} f={f} pose={{ mood: "gulp", arms: "chest", lookX: -0.5 }} />
-  {t < 3.7 ? <B k={pop(t, 0.05)} frame="#e0483e" lines={[{ t: "1.7 MILLION", s: 150, c: "#ffd36a" }, { t: "PASSPORTS STOLEN", s: 104, c: "#f5f7fa" }]} /> : null}
-  {t >= 3.7 && t < 8.47 ? <B k={pop(t, 3.75)} frame="#2fb3c9" lines={[{ t: "SINGAPORE CHANGI", s: 104, c: "#9fd8e8" }, { t: "HACKERS GOT IN", s: 128, c: "#f5f7fa" }]} /> : null}
-  {t >= 8.47 ? <B k={pop(t, 8.52)} frame="#e0483e" lines={[{ t: "1.7M PASSENGERS", s: 118, c: "#ffd36a" }, { t: "SINGLE BREACH", s: 128, c: "#f5f7fa" }]} /> : null}
+  {t < 3.7 ? <B k={pop(t, 0.05)} frame="#e0483e" lines={[{ t: "1.7 MILLION", s: 143, c: "#ffd36a" }, { t: "PASSPORTS STOLEN", s: 98, c: "#f5f7fa" }]} /> : null}
+  {t >= 3.7 && t < 8.47 ? <B k={pop(t, 3.75)} frame="#2fb3c9" lines={[{ t: "SINGAPORE CHANGI", s: 98, c: "#9fd8e8" }, { t: "HACKERS GOT IN", s: 112, c: "#f5f7fa" }]} /> : null}
+  {t >= 8.47 ? <B k={pop(t, 8.52)} frame="#e0483e" lines={[{ t: "1.7M PASSENGERS", s: 105, c: "#ffd36a" }, { t: "SINGLE BREACH", s: 121, c: "#f5f7fa" }]} /> : null}
 </>);
 const S2 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(12.03, 17.55)} impacts={[[12.1, 0.09], [14.0, 0.1], [16.65, 0.1]]} /><Lights warm="#eaf4ff" />
@@ -104,27 +104,27 @@ const S3 = ({ t, f }: Ctx) => (<>
   <Person p={[0, 0, -1.6]} h={4.6} look={officer} f={f} pose={{ mood: "shock", arms: "up", lookX: 0 }} />
   <Person p={[-3.0, 0, -0.9]} h={4.2} look={traveler} f={f} pose={{ mood: "worry", arms: "chest", lookX: 0.5 }} />
   <Person p={[3.0, 0, -0.9]} h={4.2} look={agent} f={f} pose={{ mood: "gulp", arms: "down", lookX: -0.5 }} />
-  {t < 19.93 ? <B k={pop(t, 17.6)} frame="#ffd36a" lines={[{ t: "THE PAYOFF", s: 140, c: "#ffd36a" }, { t: "FLIGHTS NEVER STOPPED", s: 88, c: "#f5f7fa" }]} /> : null}
-  {t >= 19.93 && t < 24.03 ? <B k={pop(t, 19.98)} frame="#3ecf6e" lines={[{ t: "NO CRITICAL SYSTEMS", s: 92, c: "#a8e063" }, { t: "FLIGHT SAFETY SAFE", s: 104, c: "#f5f7fa" }]} /> : null}
-  {t >= 24.03 ? <B k={pop(t, 24.08)} frame="#3ecf6e" lines={[{ t: "NO CREDIT CARD", s: 118, c: "#a8e063" }, { t: "OR BANKING DATA", s: 118, c: "#f5f7fa" }]} /> : null}
+  {t < 19.93 ? <B k={pop(t, 17.6)} frame="#ffd36a" lines={[{ t: "THE PAYOFF", s: 140, c: "#ffd36a" }, { t: "FLIGHTS NEVER STOPPED", s: 75, c: "#f5f7fa" }]} /> : null}
+  {t >= 19.93 && t < 24.03 ? <B k={pop(t, 19.98)} frame="#3ecf6e" lines={[{ t: "NO CRITICAL SYSTEMS", s: 83, c: "#a8e063" }, { t: "FLIGHT SAFETY SAFE", s: 87, c: "#f5f7fa" }]} /> : null}
+  {t >= 24.03 ? <B k={pop(t, 24.08)} frame="#3ecf6e" lines={[{ t: "NO CREDIT CARD", s: 112, c: "#a8e063" }, { t: "OR BANKING DATA", s: 105, c: "#f5f7fa" }]} /> : null}
 </>);
 const S4 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(26.8, 33.01)} impacts={[[26.85, 0.1], [29.15, 0.09], [31.25, 0.1]]} /><Lights warm="#ffe9c4" />
   <Floor kind="tile" a="#222a33" b="#1a2129" unit={2.6} w={58} d={48} /><Terminal /><Plane x={-4.4} />
   <Person p={[-2.7, 0, -0.9]} h={4.5} look={officer} f={f} pose={{ mood: "worry", arms: "chest", lookX: 0.5 }} />
   <Person p={[2.7, 0, -0.9]} h={4.2} look={agent} f={f} pose={{ mood: "gulp", arms: "down", lookX: -0.5 }} />
-  {t < 29.09 ? <B k={pop(t, 26.85)} frame="#2fb3c9" lines={[{ t: "SYSTEMS ISOLATED", s: 104, c: "#9fd8e8" }, { t: "AUTHORITIES TOLD", s: 104, c: "#f5f7fa" }]} /> : null}
+  {t < 29.09 ? <B k={pop(t, 26.85)} frame="#2fb3c9" lines={[{ t: "SYSTEMS ISOLATED", s: 98, c: "#9fd8e8" }, { t: "AUTHORITIES TOLD", s: 98, c: "#f5f7fa" }]} /> : null}
   {t >= 29.09 && t < 31.19 ? <B k={pop(t, 29.14)} frame="#ffd36a" lines={[{ t: "OPERATOR", s: 150, c: "#ffd36a" }, { t: "APOLOGIZED", s: 140, c: "#f5f7fa" }]} /> : null}
-  {t >= 31.19 ? <B k={pop(t, 31.24)} frame="#e0483e" lines={[{ t: "OUTSIDE SPECIALISTS", s: 92, c: "#ff9a8a" }, { t: "INVESTIGATING", s: 128, c: "#f5f7fa" }]} /> : null}
+  {t >= 31.19 ? <B k={pop(t, 31.24)} frame="#e0483e" lines={[{ t: "OUTSIDE SPECIALISTS", s: 83, c: "#ff9a8a" }, { t: "INVESTIGATING", s: 121, c: "#f5f7fa" }]} /> : null}
 </>);
 const S5 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(33.01, 40.88)} impacts={[[33.05, 0.09], [35.75, 0.1], [38.7, 0.1]]} /><Lights warm="#eaf4ff" />
   <Floor kind="tile" a="#1a2a38" b="#141f2a" unit={2.6} w={58} d={48} /><Terminal /><Passports t={t} x0={-3} />
   <Person p={[-2.7, 0, -0.9]} h={4.3} look={traveler} f={f} pose={{ mood: "worry", arms: "point", armK: 0.9, armR: [0.9, 0.5], lookX: 0.5 }} />
   <Person p={[2.7, 0, -0.9]} h={4.5} look={hacker} f={f} pose={{ mood: "shock", arms: "head", lookX: -0.5 }} />
-  {t < 35.72 ? <B k={pop(t, 33.06)} frame="#e0483e" lines={[{ t: "DANGER FOLLOWS", s: 118, c: "#ff9a8a" }, { t: "PASSENGERS HOME", s: 118, c: "#f5f7fa" }]} /> : null}
-  {t >= 35.72 && t < 38.66 ? <B k={pop(t, 35.77)} frame="#ffd36a" lines={[{ t: "WATCH FOR", s: 140, c: "#ffd36a" }, { t: "IDENTITY FRAUD", s: 128, c: "#f5f7fa" }]} /> : null}
-  {t >= 38.66 ? <B k={pop(t, 38.71)} frame="#e0483e" lines={[{ t: "PHISHING MESSAGES", s: 104, c: "#ff9a8a" }, { t: "PRETENDING TO BE...", s: 104, c: "#f5f7fa" }]} /> : null}
+  {t < 35.72 ? <B k={pop(t, 33.06)} frame="#e0483e" lines={[{ t: "DANGER FOLLOWS", s: 112, c: "#ff9a8a" }, { t: "PASSENGERS HOME", s: 105, c: "#f5f7fa" }]} /> : null}
+  {t >= 35.72 && t < 38.66 ? <B k={pop(t, 35.77)} frame="#ffd36a" lines={[{ t: "WATCH FOR", s: 140, c: "#ffd36a" }, { t: "IDENTITY FRAUD", s: 112, c: "#f5f7fa" }]} /> : null}
+  {t >= 38.66 ? <B k={pop(t, 38.71)} frame="#e0483e" lines={[{ t: "PHISHING MESSAGES", s: 92, c: "#ff9a8a" }, { t: "PRETENDING TO BE...", s: 83, c: "#f5f7fa" }]} /> : null}
 </>);
 const S6 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(40.88, 44.89)} impacts={[[40.9, 0.1], [43.4, 0.08]]} /><Lights warm="#ffe9c4" />
@@ -132,7 +132,7 @@ const S6 = ({ t, f }: Ctx) => (<>
   <Person p={[-2.7, 0, -0.9]} h={4.3} look={traveler} f={f} pose={{ mood: "worry", arms: "chest", lookX: 0.4 }} />
   <Person p={[0, 0, -1.8]} h={4.6} look={officer} f={f} pose={{ mood: "gulp", arms: "down", lookX: 0 }} />
   <Person p={[2.7, 0, -0.9]} h={4.2} look={agent} f={f} pose={{ mood: "shock", arms: "head", lookX: -0.4 }} />
-  {t < 43.35 ? <B k={pop(t, 40.93)} frame="#e0483e" lines={[{ t: "AIRLINES · AIRPORTS", s: 104, c: "#ff9a8a" }, { t: "GOVERNMENT AGENCIES", s: 96, c: "#f5f7fa" }]} /> : null}
+  {t < 43.35 ? <B k={pop(t, 40.93)} frame="#e0483e" lines={[{ t: "AIRLINES · AIRPORTS", s: 83, c: "#ff9a8a" }, { t: "GOVERNMENT AGENCIES", s: 83, c: "#f5f7fa" }]} /> : null}
   {t >= 43.35 ? <group position={[0, 8.2, -5.2]} scale={[pop(t, 43.45), pop(t, 43.45), 1]}><Sign p={[0, 0, 0]} s={[10.6, 2.1]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={170} frame="#7a4a8c" /></group> : null}
 </>);
 
