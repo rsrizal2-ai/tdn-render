@@ -1,0 +1,36 @@
+{
+ "composition": "FbV99",
+ "durationInFrames": 1349,
+ "fps": 30,
+ "height": 1280,
+ "job": "fb-v99",
+ "output": "fb-99-25-students-kidnapped.mp4",
+ "render": {
+  "concurrency": 3,
+  "gl": "swangle",
+  "scale": 1.5
+ },
+ "stills": {
+  "frames": [
+   15,
+   90,
+   180,
+   270,
+   360,
+   450,
+   540,
+   630,
+   720,
+   810,
+   900,
+   990,
+   1080,
+   1170,
+   1260,
+   1340
+  ],
+  "scale": 0.4
+ },
+ "video": "FB REEL #99 \u2014 25 Students Kidnapped (Agunbelewo Secondary School Kogi noon Tue 8 Dec, 85 students some fled, count 19->25 14 girls 11 boys, teacher Seun Abraham killed, no claim, search under way, 40+ Borno since May; FB 14:00 slot, premake 11 Dec 2026)",
+ "width": 720
+}

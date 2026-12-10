@@ -1,0 +1,657 @@
+[
+ {
+  "word": "Twenty-five",
+  "start": 0.0,
+  "end": 0.67
+ },
+ {
+  "word": "students",
+  "start": 0.67,
+  "end": 1.06
+ },
+ {
+  "word": "taken",
+  "start": 1.06,
+  "end": 1.5
+ },
+ {
+  "word": "One",
+  "start": 1.5,
+  "end": 1.66
+ },
+ {
+  "word": "teacher",
+  "start": 1.66,
+  "end": 1.97
+ },
+ {
+  "word": "dead",
+  "start": 1.97,
+  "end": 2.29
+ },
+ {
+  "word": "Gunmen",
+  "start": 2.5,
+  "end": 2.82
+ },
+ {
+  "word": "raided",
+  "start": 2.82,
+  "end": 3.12
+ },
+ {
+  "word": "a",
+  "start": 3.12,
+  "end": 3.16
+ },
+ {
+  "word": "school",
+  "start": 3.16,
+  "end": 3.61
+ },
+ {
+  "word": "in",
+  "start": 3.61,
+  "end": 3.68
+ },
+ {
+  "word": "Nigeria",
+  "start": 3.68,
+  "end": 4.25
+ },
+ {
+  "word": "at",
+  "start": 4.25,
+  "end": 4.43
+ },
+ {
+  "word": "noon",
+  "start": 4.43,
+  "end": 4.91
+ },
+ {
+  "word": "and",
+  "start": 4.91,
+  "end": 5.07
+ },
+ {
+  "word": "the",
+  "start": 5.07,
+  "end": 5.13
+ },
+ {
+  "word": "search",
+  "start": 5.13,
+  "end": 5.42
+ },
+ {
+  "word": "is",
+  "start": 5.42,
+  "end": 5.52
+ },
+ {
+  "word": "still",
+  "start": 5.52,
+  "end": 5.93
+ },
+ {
+  "word": "on",
+  "start": 5.93,
+  "end": 6.32
+ },
+ {
+  "word": "Police",
+  "start": 6.32,
+  "end": 6.64
+ },
+ {
+  "word": "say",
+  "start": 6.64,
+  "end": 6.87
+ },
+ {
+  "word": "unidentified",
+  "start": 6.87,
+  "end": 7.66
+ },
+ {
+  "word": "armed",
+  "start": 7.66,
+  "end": 7.97
+ },
+ {
+  "word": "men",
+  "start": 7.97,
+  "end": 8.21
+ },
+ {
+  "word": "stormed",
+  "start": 8.21,
+  "end": 8.7
+ },
+ {
+  "word": "Agunbelewo",
+  "start": 8.7,
+  "end": 9.54
+ },
+ {
+  "word": "Secondary",
+  "start": 9.54,
+  "end": 10.05
+ },
+ {
+  "word": "School",
+  "start": 10.05,
+  "end": 10.43
+ },
+ {
+  "word": "in",
+  "start": 10.43,
+  "end": 10.64
+ },
+ {
+  "word": "Kogi",
+  "start": 10.64,
+  "end": 11.04
+ },
+ {
+  "word": "State",
+  "start": 11.04,
+  "end": 11.44
+ },
+ {
+  "word": "on",
+  "start": 11.44,
+  "end": 11.55
+ },
+ {
+  "word": "Tuesday",
+  "start": 11.55,
+  "end": 12.02
+ },
+ {
+  "word": "Some",
+  "start": 12.17,
+  "end": 12.32
+ },
+ {
+  "word": "of",
+  "start": 12.32,
+  "end": 12.39
+ },
+ {
+  "word": "the",
+  "start": 12.39,
+  "end": 12.45
+ },
+ {
+  "word": "school's",
+  "start": 12.45,
+  "end": 12.85
+ },
+ {
+  "word": "eighty-five",
+  "start": 12.85,
+  "end": 13.38
+ },
+ {
+  "word": "students",
+  "start": 13.38,
+  "end": 13.76
+ },
+ {
+  "word": "fled",
+  "start": 13.76,
+  "end": 14.07
+ },
+ {
+  "word": "Here",
+  "start": 14.27,
+  "end": 14.44
+ },
+ {
+  "word": "is",
+  "start": 14.44,
+  "end": 14.51
+ },
+ {
+  "word": "the",
+  "start": 14.51,
+  "end": 14.59
+ },
+ {
+  "word": "payoff",
+  "start": 14.59,
+  "end": 15.03
+ },
+ {
+  "word": "officers",
+  "start": 15.18,
+  "end": 15.63
+ },
+ {
+  "word": "first",
+  "start": 15.63,
+  "end": 15.91
+ },
+ {
+  "word": "counted",
+  "start": 15.91,
+  "end": 16.21
+ },
+ {
+  "word": "nineteen",
+  "start": 16.21,
+  "end": 16.92
+ },
+ {
+  "word": "missing",
+  "start": 16.92,
+  "end": 17.23
+ },
+ {
+  "word": "students",
+  "start": 17.23,
+  "end": 17.71
+ },
+ {
+  "word": "then",
+  "start": 17.87,
+  "end": 18.02
+ },
+ {
+  "word": "checked",
+  "start": 18.02,
+  "end": 18.25
+ },
+ {
+  "word": "again",
+  "start": 18.25,
+  "end": 18.69
+ },
+ {
+  "word": "and",
+  "start": 18.69,
+  "end": 18.9
+ },
+ {
+  "word": "raised",
+  "start": 18.9,
+  "end": 19.14
+ },
+ {
+  "word": "the",
+  "start": 19.14,
+  "end": 19.2
+ },
+ {
+  "word": "number",
+  "start": 19.2,
+  "end": 19.39
+ },
+ {
+  "word": "to",
+  "start": 19.39,
+  "end": 19.45
+ },
+ {
+  "word": "twenty-five",
+  "start": 19.45,
+  "end": 20.38
+ },
+ {
+  "word": "fourteen",
+  "start": 20.38,
+  "end": 20.93
+ },
+ {
+  "word": "girls",
+  "start": 20.93,
+  "end": 21.34
+ },
+ {
+  "word": "and",
+  "start": 21.34,
+  "end": 21.44
+ },
+ {
+  "word": "eleven",
+  "start": 21.44,
+  "end": 21.87
+ },
+ {
+  "word": "boys",
+  "start": 21.87,
+  "end": 22.29
+ },
+ {
+  "word": "Teacher",
+  "start": 22.47,
+  "end": 22.8
+ },
+ {
+  "word": "Seun",
+  "start": 22.8,
+  "end": 23.25
+ },
+ {
+  "word": "Abraham",
+  "start": 23.25,
+  "end": 23.78
+ },
+ {
+  "word": "was",
+  "start": 23.78,
+  "end": 23.91
+ },
+ {
+  "word": "killed",
+  "start": 23.91,
+  "end": 24.59
+ },
+ {
+  "word": "No",
+  "start": 24.59,
+  "end": 24.83
+ },
+ {
+  "word": "group",
+  "start": 24.83,
+  "end": 25.08
+ },
+ {
+  "word": "has",
+  "start": 25.08,
+  "end": 25.25
+ },
+ {
+  "word": "claimed",
+  "start": 25.25,
+  "end": 25.51
+ },
+ {
+  "word": "responsibility",
+  "start": 25.51,
+  "end": 26.26
+ },
+ {
+  "word": "and",
+  "start": 26.26,
+  "end": 26.57
+ },
+ {
+  "word": "police",
+  "start": 26.57,
+  "end": 26.85
+ },
+ {
+  "word": "have",
+  "start": 26.85,
+  "end": 26.97
+ },
+ {
+  "word": "not",
+  "start": 26.97,
+  "end": 27.34
+ },
+ {
+  "word": "identified",
+  "start": 27.34,
+  "end": 27.84
+ },
+ {
+  "word": "the",
+  "start": 27.84,
+  "end": 27.94
+ },
+ {
+  "word": "attackers",
+  "start": 27.94,
+  "end": 28.46
+ },
+ {
+  "word": "Extra",
+  "start": 28.64,
+  "end": 28.95
+ },
+ {
+  "word": "security",
+  "start": 28.95,
+  "end": 29.37
+ },
+ {
+  "word": "forces",
+  "start": 29.37,
+  "end": 29.73
+ },
+ {
+  "word": "are",
+  "start": 29.73,
+  "end": 29.8
+ },
+ {
+  "word": "now",
+  "start": 29.8,
+  "end": 29.96
+ },
+ {
+  "word": "searching",
+  "start": 29.96,
+  "end": 30.45
+ },
+ {
+  "word": "the",
+  "start": 30.45,
+  "end": 30.57
+ },
+ {
+  "word": "area",
+  "start": 30.57,
+  "end": 30.92
+ },
+ {
+  "word": "while",
+  "start": 31.06,
+  "end": 31.28
+ },
+ {
+  "word": "families",
+  "start": 31.28,
+  "end": 31.74
+ },
+ {
+  "word": "wait",
+  "start": 31.74,
+  "end": 31.91
+ },
+ {
+  "word": "for",
+  "start": 31.91,
+  "end": 32.04
+ },
+ {
+  "word": "news",
+  "start": 32.04,
+  "end": 32.43
+ },
+ {
+  "word": "School",
+  "start": 32.63,
+  "end": 32.96
+ },
+ {
+  "word": "abductions",
+  "start": 32.96,
+  "end": 33.42
+ },
+ {
+  "word": "are",
+  "start": 33.42,
+  "end": 33.53
+ },
+ {
+  "word": "common",
+  "start": 33.53,
+  "end": 34.08
+ },
+ {
+  "word": "in",
+  "start": 34.08,
+  "end": 34.18
+ },
+ {
+  "word": "Nigeria",
+  "start": 34.18,
+  "end": 34.73
+ },
+ {
+  "word": "where",
+  "start": 34.87,
+  "end": 35.08
+ },
+ {
+  "word": "armed",
+  "start": 35.08,
+  "end": 35.36
+ },
+ {
+  "word": "groups",
+  "start": 35.36,
+  "end": 35.65
+ },
+ {
+  "word": "target",
+  "start": 35.65,
+  "end": 35.98
+ },
+ {
+  "word": "children",
+  "start": 35.98,
+  "end": 36.41
+ },
+ {
+  "word": "to",
+  "start": 36.41,
+  "end": 36.59
+ },
+ {
+  "word": "pressure",
+  "start": 36.59,
+  "end": 36.96
+ },
+ {
+  "word": "the",
+  "start": 36.96,
+  "end": 37.05
+ },
+ {
+  "word": "government",
+  "start": 37.05,
+  "end": 37.65
+ },
+ {
+  "word": "and",
+  "start": 37.65,
+  "end": 37.84
+ },
+ {
+  "word": "demand",
+  "start": 37.84,
+  "end": 38.16
+ },
+ {
+  "word": "ransoms",
+  "start": 38.16,
+  "end": 38.76
+ },
+ {
+  "word": "More",
+  "start": 38.94,
+  "end": 39.06
+ },
+ {
+  "word": "than",
+  "start": 39.06,
+  "end": 39.19
+ },
+ {
+  "word": "forty",
+  "start": 39.19,
+  "end": 39.71
+ },
+ {
+  "word": "schoolchildren",
+  "start": 39.71,
+  "end": 40.42
+ },
+ {
+  "word": "taken",
+  "start": 40.42,
+  "end": 40.72
+ },
+ {
+  "word": "in",
+  "start": 40.72,
+  "end": 40.9
+ },
+ {
+  "word": "Borno",
+  "start": 40.9,
+  "end": 41.31
+ },
+ {
+  "word": "State",
+  "start": 41.31,
+  "end": 41.81
+ },
+ {
+  "word": "have",
+  "start": 41.81,
+  "end": 41.92
+ },
+ {
+  "word": "been",
+  "start": 41.92,
+  "end": 42.05
+ },
+ {
+  "word": "in",
+  "start": 42.05,
+  "end": 42.14
+ },
+ {
+  "word": "captivity",
+  "start": 42.14,
+  "end": 42.75
+ },
+ {
+  "word": "since",
+  "start": 42.75,
+  "end": 42.98
+ },
+ {
+  "word": "May",
+  "start": 42.98,
+  "end": 43.66
+ },
+ {
+  "word": "The",
+  "start": 43.66,
+  "end": 43.74
+ },
+ {
+  "word": "Daily",
+  "start": 43.74,
+  "end": 44.09
+ },
+ {
+  "word": "Toon",
+  "start": 44.09,
+  "end": 44.43
+ },
+ {
+  "word": "News",
+  "start": 44.43,
+  "end": 44.88
+ }
+]
