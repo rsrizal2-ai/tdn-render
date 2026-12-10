@@ -89,7 +89,7 @@ const Car = ({ x = 0, y = 0.85 }: { x?: number; y?: number }) => (<group positio
   {[-1.9, 1.9].map((wx) => <Box key={wx} p={[wx, -0.15, 0.95]} s={[0.95, 0.95, 0.35]} color="#14141c" line={1} />)}
   <Box p={[2.85, 0.5, 0.5]} s={[0.22, 0.4, 0.5]} color="#ffd36a" line={0} />
 </group>);
-const Boat = () => (<group position={[0, 1.15, -5.6]}>
+const Boat = () => (<group position={[0, 1.15, -5.6]} scale={[0.78, 0.78, 0.78]}>
   <Box p={[0, 0, 0]} s={[9.5, 1.1, 2.4]} color="#f5f7fa" line={1} />
   <Box p={[0, -0.65, 0]} s={[8.2, 0.5, 2.1]} color="#0e6e8c" line={1} />
   <Box p={[-2.6, 1.15, 0]} s={[2.6, 1.5, 1.9]} color="#1288ad" line={1} />
@@ -101,9 +101,9 @@ const K = (a: number, b: number): Key[] => [{ t: a, pos: [0, 4.4, 11.6], look: [
 const S1 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(0, 8.87)} impacts={[[0.2, 0.12], [3.3, 0.09], [4.5, 0.1], [7.0, 0.09]]} /><Lights warm="#dff2ff" />
   <Floor kind="tile" a="#bfe0f2" b="#9ccbe8" unit={2.6} w={58} d={48} /><Ocean t={t} />
-  <Shark t={t} y={5.6} s={1.05} /><Car y={0.95} />
-  <Person p={[-3.4, 0, -0.9]} h={4.0} look={fan} f={f} pose={{ mood: "shock", arms: "head", lookX: 0.5 }} />
-  <Person p={[3.4, 0, -0.9]} h={4.0} look={researcher2} f={f} pose={{ mood: "shock", arms: "up", lookX: -0.5 }} />
+  <Shark t={t} x={0.5} y={5.5} s={0.62} /><Car y={0.95} />
+  <Person p={[-2.7, 0, -0.9]} h={4.3} look={fan} f={f} pose={{ mood: "shock", arms: "head", lookX: 0.5 }} />
+  <Person p={[2.7, 0, -0.9]} h={4.3} look={researcher2} f={f} pose={{ mood: "shock", arms: "up", lookX: -0.5 }} />
   {t < 2.1 ? <B k={pop(t, 0.1)} frame="#e01a36" lines={[{ t: "ONE TON", s: 150, c: "#ffd36a" }, { t: "LONGER THAN A CAR", s: 84, c: "#f5f7fa" }]} /> : null}
   {t >= 2.1 && t < 4.3 ? <B k={pop(t, 2.2)} frame="#ffd36a" lines={[{ t: "GREAT WHITE", s: 104, c: "#a8d8f0" }, { t: "MAGNUS", s: 150, c: "#f5f7fa" }]} /> : null}
   {t >= 4.3 && t < 6.9 ? <B k={pop(t, 4.4)} frame="#e01a36" lines={[{ t: "LARGEST MALE", s: 116, c: "#ffd36a" }, { t: "EVER TAGGED", s: 116, c: "#f5f7fa" }]} /> : null}
@@ -112,7 +112,7 @@ const S1 = ({ t, f }: Ctx) => (<>
 const S2 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(8.87, 12.4)} impacts={[[9.0, 0.08], [10.0, 0.09], [11.0, 0.09]]} /><Lights warm="#dff2ff" />
   <Floor kind="tile" a="#b8dcf0" b="#94c4e4" unit={2.6} w={58} d={48} /><Ocean t={t} /><Boat />
-  <Shark t={t} y={5.9} s={0.92} />
+  <Shark t={t} x={0.45} y={5.8} s={0.58} />
   <Person p={[-2.7, 1.7, -3.6]} h={3.9} look={researcher} f={f} pose={{ mood: "grin", arms: "point", armK: 0.9, armR: [0.9, 0.5], lookX: 0.5 }} />
   <Person p={[2.7, 1.7, -3.6]} h={3.9} look={researcher2} f={f} pose={{ mood: "grin", arms: "up", lookX: -0.5 }} />
   {t < 10.6 ? <B k={pop(t, 9.0)} frame="#ffd36a" lines={[{ t: "TAGGED", s: 130, c: "#ffd36a" }, { t: "DECEMBER 5", s: 116, c: "#f5f7fa" }]} /> : null}
@@ -121,11 +121,11 @@ const S2 = ({ t, f }: Ctx) => (<>
 const S3 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(12.4, 18.32)} impacts={[[12.6, 0.09], [15.0, 0.1], [16.0, 0.11]]} /><Lights warm="#eaf6ff" />
   <Floor kind="tile" a="#c4e4f4" b="#a2cfe9" unit={2.6} w={58} d={48} /><Ocean t={t} />
-  <Shark t={t} y={5.3} s={1.08} />
+  <Shark t={t} x={0.5} y={5.4} s={0.64} />
   {[-4.5, -3, -1.5, 0, 1.5, 3, 4.5].map((x) => <Box key={x} p={[x, 2.55, -3.6]} s={[0.16, 0.85, 0.16]} color="#ffd36a" line={0} />)}
   <Box p={[0, 2.2, -3.6]} s={[10.4, 0.22, 0.22]} color="#ffd36a" line={1} />
-  <Person p={[-3.4, 0, -0.9]} h={4.0} look={researcher} f={f} pose={{ mood: "grin", arms: "point", armK: 0.9, armR: [0.9, 0.5], lookX: 0.5 }} />
-  <Person p={[3.4, 0, -0.9]} h={4.0} look={fan} f={f} pose={{ mood: "shock", arms: "head", lookX: -0.5 }} />
+  <Person p={[-2.7, 0, -0.9]} h={4.3} look={researcher} f={f} pose={{ mood: "grin", arms: "point", armK: 0.9, armR: [0.9, 0.5], lookX: 0.5 }} />
+  <Person p={[2.7, 0, -0.9]} h={4.3} look={fan} f={f} pose={{ mood: "shock", arms: "head", lookX: -0.5 }} />
   {t < 14.9 ? <B k={pop(t, 12.6)} frame="#ffd36a" lines={[{ t: "15 FEET 11 INCHES", s: 88, c: "#ffd36a" }, { t: "LONG", s: 130, c: "#f5f7fa" }]} /> : null}
   {t >= 14.9 ? <B k={pop(t, 15.0)} frame="#e01a36" lines={[{ t: "ESTIMATED", s: 96, c: "#a8d8f0" }, { t: "2,215 POUNDS", s: 124, c: "#ffd36a" }]} /> : null}
 </>);
@@ -133,10 +133,10 @@ const S4 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(18.32, 25.28)} impacts={[[18.5, 0.1], [19.5, 0.12], [21.5, 0.1], [23.4, 0.1]]} /><Lights warm="#ffe9c4" />
   <Floor kind="tile" a="#bfe0f2" b="#9ccbe8" unit={2.6} w={58} d={48} /><Ocean t={t} />
   <Glow p={[0, 6.6, -5.5]} r={1.2} color="#ffd36a" o={0.7} />
-  <Shark t={t} y={6.3} s={1.02} />
-  <Shark t={t + 1.3} y={2.7} s={0.62} flip={-1} />
-  <Person p={[-3.4, 0, -0.9]} h={4.0} look={researcher2} f={f} pose={{ mood: "laugh", arms: "up", lookX: 0.5 }} />
-  <Person p={[3.4, 0, -0.9]} h={4.0} look={fan} f={f} pose={{ mood: "shock", arms: "head", lookX: -0.5 }} />
+  <Shark t={t} x={0.5} y={6.2} s={0.62} />
+  <Shark t={t + 1.3} x={-0.3} y={3.1} s={0.4} flip={-1} />
+  <Person p={[-2.7, 0, -0.9]} h={4.3} look={researcher2} f={f} pose={{ mood: "laugh", arms: "up", lookX: 0.5 }} />
+  <Person p={[2.7, 0, -0.9]} h={4.3} look={fan} f={f} pose={{ mood: "shock", arms: "head", lookX: -0.5 }} />
   {t < 19.4 ? <B k={pop(t, 18.5)} frame="#e01a36" lines={[{ t: "THE PAYOFF", s: 130, c: "#ffd36a" }, { t: "MAGNUS VS RECORD", s: 88, c: "#f5f7fa" }]} /> : null}
   {t >= 19.4 && t < 21.4 ? <B k={pop(t, 19.5)} frame="#ffd36a" lines={[{ t: "OVER 2 FEET", s: 116, c: "#ffd36a" }, { t: "LONGER", s: 140, c: "#f5f7fa" }]} /> : null}
   {t >= 21.4 && t < 23.3 ? <B k={pop(t, 21.5)} frame="#e01a36" lines={[{ t: "+500 POUNDS", s: 124, c: "#ffd36a" }, { t: "HEAVIER", s: 140, c: "#f5f7fa" }]} /> : null}
@@ -145,9 +145,9 @@ const S4 = ({ t, f }: Ctx) => (<>
 const S5 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(25.28, 31.46)} impacts={[[25.5, 0.09], [28.5, 0.1], [31.0, 0.09]]} /><Lights warm="#dff2ff" />
   <Floor kind="tile" a="#b8dcf0" b="#94c4e4" unit={2.6} w={58} d={48} /><Ocean t={t} />
-  <Shark t={t} y={5.5} s={1.0} />
-  <Person p={[-3.4, 0, -0.9]} h={4.0} look={researcher} f={f} pose={{ mood: "grin", arms: "up", lookX: 0.5 }} />
-  <Person p={[3.4, 0, -0.9]} h={4.0} look={researcher2} f={f} pose={{ mood: "grin", arms: "point", armK: 0.9, armR: [-0.9, 0.5], lookX: -0.5 }} />
+  <Shark t={t} x={0.5} y={5.5} s={0.62} />
+  <Person p={[-2.7, 0, -0.9]} h={4.3} look={researcher} f={f} pose={{ mood: "grin", arms: "up", lookX: 0.5 }} />
+  <Person p={[2.7, 0, -0.9]} h={4.3} look={researcher2} f={f} pose={{ mood: "grin", arms: "point", armK: 0.9, armR: [-0.9, 0.5], lookX: -0.5 }} />
   {t < 27.2 ? <B k={pop(t, 25.5)} frame="#ffd36a" lines={[{ t: "MAGNUS", s: 140, c: "#ffd36a" }, { t: "LATIN FOR GREAT", s: 92, c: "#f5f7fa" }]} /> : null}
   {t >= 27.2 && t < 30.2 ? <B k={pop(t, 27.4)} frame="#8ac8e8" lines={[{ t: "ESTIMATED AGE", s: 96, c: "#a8d8f0" }, { t: "35 TO 45 YEARS", s: 104, c: "#f5f7fa" }]} /> : null}
   {t >= 30.2 ? <B k={pop(t, 30.4)} frame="#e01a36" lines={[{ t: "AND STILL", s: 116, c: "#ffd36a" }, { t: "GROWING", s: 140, c: "#f5f7fa" }]} /> : null}
@@ -155,11 +155,11 @@ const S5 = ({ t, f }: Ctx) => (<>
 const S6 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(31.46, 38.37)} impacts={[[32.0, 0.1], [35.2, 0.1], [37.1, 0.08]]} /><Lights warm="#ffe9c4" />
   <Floor kind="tile" a="#c4e4f4" b="#a2cfe9" unit={2.6} w={60} d={52} /><Ocean t={t} /><Stars p={[0, 10.5, -12]} s={[26, 10]} t={t} />
-  <Shark t={t} y={5.7} s={0.95} />
-  <Glow p={[3.6, 7.6, -4.2]} r={0.55 + Math.sin(t * 5) * 0.12} color="#ff5a6a" o={0.9} />
-  <Person p={[-3.4, 0, -0.9]} h={4.0} look={fan} f={f} pose={{ mood: "laugh", arms: "up", lookX: 0.4 }} />
+  <Shark t={t} x={0.45} y={5.7} s={0.6} />
+  <Glow p={[3.4, 6.9, -4.2]} r={0.55 + Math.sin(t * 5) * 0.12} color="#ff5a6a" o={0.9} />
+  <Person p={[-2.7, 0, -0.9]} h={4.3} look={fan} f={f} pose={{ mood: "laugh", arms: "up", lookX: 0.4 }} />
   <Person p={[0, 0, -1.8]} h={4.1} look={researcher} f={f} pose={{ mood: "grin", arms: "up", lookX: 0 }} />
-  <Person p={[3.4, 0, -0.9]} h={4.0} look={researcher2} f={f} pose={{ mood: "laugh", arms: "up", lookX: -0.4 }} />
+  <Person p={[2.7, 0, -0.9]} h={4.3} look={researcher2} f={f} pose={{ mood: "laugh", arms: "up", lookX: -0.4 }} />
   {t < 34.6 ? <B k={pop(t, 31.7)} frame="#8ac8e8" lines={[{ t: "SATELLITE TAG", s: 112, c: "#a8d8f0" }, { t: "WHERE GIANTS TRAVEL", s: 80, c: "#f5f7fa" }]} /> : null}
   {t >= 34.6 && t < 36.9 ? <B k={pop(t, 34.8)} frame="#ffd36a" lines={[{ t: "FOLLOW MAGNUS", s: 108, c: "#ffd36a" }, { t: "OCEARCH TRACKER", s: 100, c: "#f5f7fa" }]} /> : null}
   {t >= 36.9 ? <group position={[0, 8.2, -5.2]} scale={[pop(t, 37.0), pop(t, 37.0), 1]}><Sign p={[0, 0, 0]} s={[12.6, 2.4]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={170} frame="#7a4a8c" /></group> : null}
