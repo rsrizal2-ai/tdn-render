@@ -151,7 +151,7 @@ const S2=({t}:Ctx)=>{const nK=seg(t,9.71,10.26,Easing.out(Easing.back(1.7)));con
 <Box p={[0,6.4,-12.5]} s={[30,12.8,0.4]} color="#16233a" line={0}/>
 <Sign p={[0,15.8,-11]} s={[13.5,1.2]} text="UNANIMOUS" bg="#2a0f14" fg="#ff9a8a" size={230} frame="#e5233a"/>
 {nK>0.02&&t<11.89?<group position={[0,11.2,-10.6]} scale={[nK,nK,1]}><Board p={[0,0,0]} w={16.0} bg="#101828" frame="#e5233a" lines={[{t:"2ND HIKE",s:120,c:"#ff9a8a"},{t:"OF 2026",s:92,c:"#f5f7fa"}]}/></group>:null}
-{dK>0.02?<group position={[0,11.2,-10.6]} scale={[dK,dK,1]}><Board p={[0,0,0]} w={16.0} bg="#101828" frame="#38b6d9" lines={[{t:"EVERY POLICYMAKER",s:92,c:"#8ae8ff"},{t:"AGREED",s:104,c:"#f5f7fa"}]}/></group>:null}
+{dK>0.02?<group position={[0,11.2,-10.6]} scale={[dK,dK,1]}><Board p={[0,0,0]} w={16.0} bg="#101828" frame="#38b6d9" lines={[{t:"EVERY POLICYMAKER",s:72,c:"#8ae8ff"},{t:"AGREED",s:104,c:"#f5f7fa"}]}/></group>:null}
 <Bull p={[4.5,0,-3.4]} t={t} pose="shrug" s={0.8}/><Plant p={[-6.6,0,-4.5]}/></>);};
 
 /* S3 14.38-25.13 payoff: dot plot, two more hikes in 2027 to 4.6% */
