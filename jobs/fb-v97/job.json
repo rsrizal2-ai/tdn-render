@@ -1,0 +1,12 @@
+{
+ "composition": "FbV97",
+ "durationInFrames": 1295,
+ "fps": 30,
+ "height": 1280,
+ "job": "fb-v97",
+ "output": "fb-97-drone-missed-the-president.mp4",
+ "render": {"concurrency": 3, "gl": "swangle", "scale": 1.5},
+ "stills": {"frames": [15, 150, 420, 600, 780, 960, 1140, 1280], "scale": 0.4},
+ "video": "FB #97 — Drone Missed the President (11 Dec 2026)",
+ "width": 720
+}

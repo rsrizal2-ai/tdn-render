@@ -1,0 +1,657 @@
+[
+ {
+  "word": "The",
+  "start": 0.0,
+  "end": 0.18
+ },
+ {
+  "word": "drone",
+  "start": 0.18,
+  "end": 0.5
+ },
+ {
+  "word": "missed",
+  "start": 0.5,
+  "end": 0.82
+ },
+ {
+  "word": "the",
+  "start": 0.82,
+  "end": 0.9
+ },
+ {
+  "word": "president",
+  "start": 0.9,
+  "end": 1.46
+ },
+ {
+  "word": "and",
+  "start": 1.46,
+  "end": 1.68
+ },
+ {
+  "word": "two",
+  "start": 1.68,
+  "end": 1.84
+ },
+ {
+  "word": "civilians",
+  "start": 1.84,
+  "end": 2.31
+ },
+ {
+  "word": "died",
+  "start": 2.31,
+  "end": 2.58
+ },
+ {
+  "word": "instead",
+  "start": 2.58,
+  "end": 3.18
+ },
+ {
+  "word": "On",
+  "start": 3.18,
+  "end": 3.31
+ },
+ {
+  "word": "Wednesday",
+  "start": 3.31,
+  "end": 3.81
+ },
+ {
+  "word": "President",
+  "start": 3.81,
+  "end": 4.39
+ },
+ {
+  "word": "Abelardo",
+  "start": 4.39,
+  "end": 5.02
+ },
+ {
+  "word": "de",
+  "start": 5.02,
+  "end": 5.15
+ },
+ {
+  "word": "la",
+  "start": 5.15,
+  "end": 5.31
+ },
+ {
+  "word": "Espriella",
+  "start": 5.31,
+  "end": 6.02
+ },
+ {
+  "word": "flew",
+  "start": 6.02,
+  "end": 6.33
+ },
+ {
+  "word": "into",
+  "start": 6.33,
+  "end": 6.6
+ },
+ {
+  "word": "Pasto",
+  "start": 6.6,
+  "end": 7.19
+ },
+ {
+  "word": "near",
+  "start": 7.19,
+  "end": 7.46
+ },
+ {
+  "word": "Ecuador's",
+  "start": 7.46,
+  "end": 7.83
+ },
+ {
+  "word": "border",
+  "start": 7.83,
+  "end": 8.31
+ },
+ {
+  "word": "for",
+  "start": 8.31,
+  "end": 8.44
+ },
+ {
+  "word": "a",
+  "start": 8.44,
+  "end": 8.47
+ },
+ {
+  "word": "security",
+  "start": 8.47,
+  "end": 8.85
+ },
+ {
+  "word": "council",
+  "start": 8.85,
+  "end": 9.24
+ },
+ {
+  "word": "He",
+  "start": 9.37,
+  "end": 9.48
+ },
+ {
+  "word": "says",
+  "start": 9.48,
+  "end": 9.8
+ },
+ {
+  "word": "an",
+  "start": 9.8,
+  "end": 10.0
+ },
+ {
+  "word": "explosive",
+  "start": 10.0,
+  "end": 10.58
+ },
+ {
+  "word": "drone",
+  "start": 10.58,
+  "end": 10.92
+ },
+ {
+  "word": "was",
+  "start": 10.92,
+  "end": 11.05
+ },
+ {
+  "word": "sent",
+  "start": 11.05,
+  "end": 11.28
+ },
+ {
+  "word": "at",
+  "start": 11.28,
+  "end": 11.34
+ },
+ {
+  "word": "his",
+  "start": 11.34,
+  "end": 11.47
+ },
+ {
+  "word": "helicopter",
+  "start": 11.47,
+  "end": 12.11
+ },
+ {
+  "word": "as",
+  "start": 12.11,
+  "end": 12.2
+ },
+ {
+  "word": "it",
+  "start": 12.2,
+  "end": 12.27
+ },
+ {
+  "word": "landed",
+  "start": 12.27,
+  "end": 12.92
+ },
+ {
+  "word": "It",
+  "start": 12.92,
+  "end": 13.01
+ },
+ {
+  "word": "missed",
+  "start": 13.01,
+  "end": 13.41
+ },
+ {
+  "word": "by",
+  "start": 13.41,
+  "end": 13.53
+ },
+ {
+  "word": "a",
+  "start": 13.53,
+  "end": 13.6
+ },
+ {
+  "word": "few",
+  "start": 13.6,
+  "end": 13.81
+ },
+ {
+  "word": "blocks",
+  "start": 13.81,
+  "end": 14.23
+ },
+ {
+  "word": "and",
+  "start": 14.23,
+  "end": 14.49
+ },
+ {
+  "word": "exploded",
+  "start": 14.49,
+  "end": 15.1
+ },
+ {
+  "word": "inside",
+  "start": 15.1,
+  "end": 15.39
+ },
+ {
+  "word": "a",
+  "start": 15.39,
+  "end": 15.42
+ },
+ {
+  "word": "house",
+  "start": 15.42,
+  "end": 15.8
+ },
+ {
+  "word": "with",
+  "start": 15.8,
+  "end": 15.95
+ },
+ {
+  "word": "a",
+  "start": 15.95,
+  "end": 16.07
+ },
+ {
+  "word": "sewing",
+  "start": 16.07,
+  "end": 16.47
+ },
+ {
+  "word": "workshop",
+  "start": 16.47,
+  "end": 17.03
+ },
+ {
+  "word": "That",
+  "start": 17.03,
+  "end": 17.26
+ },
+ {
+  "word": "is",
+  "start": 17.26,
+  "end": 17.39
+ },
+ {
+  "word": "the",
+  "start": 17.39,
+  "end": 17.59
+ },
+ {
+  "word": "payoff",
+  "start": 17.59,
+  "end": 18.13
+ },
+ {
+  "word": "no",
+  "start": 18.13,
+  "end": 18.39
+ },
+ {
+  "word": "one",
+  "start": 18.39,
+  "end": 18.55
+ },
+ {
+  "word": "wanted",
+  "start": 18.55,
+  "end": 19.13
+ },
+ {
+  "word": "a",
+  "start": 19.13,
+  "end": 19.16
+ },
+ {
+  "word": "woman",
+  "start": 19.16,
+  "end": 19.43
+ },
+ {
+  "word": "was",
+  "start": 19.43,
+  "end": 19.55
+ },
+ {
+  "word": "killed",
+  "start": 19.55,
+  "end": 20.13
+ },
+ {
+  "word": "her",
+  "start": 20.13,
+  "end": 20.2
+ },
+ {
+  "word": "father",
+  "start": 20.2,
+  "end": 20.59
+ },
+ {
+  "word": "later",
+  "start": 20.59,
+  "end": 20.86
+ },
+ {
+  "word": "died",
+  "start": 20.86,
+  "end": 21.19
+ },
+ {
+  "word": "in",
+  "start": 21.19,
+  "end": 21.28
+ },
+ {
+  "word": "hospital",
+  "start": 21.28,
+  "end": 21.85
+ },
+ {
+  "word": "and",
+  "start": 21.85,
+  "end": 22.13
+ },
+ {
+  "word": "the",
+  "start": 22.13,
+  "end": 22.2
+ },
+ {
+  "word": "president",
+  "start": 22.2,
+  "end": 22.7
+ },
+ {
+  "word": "walked",
+  "start": 22.7,
+  "end": 22.92
+ },
+ {
+  "word": "away",
+  "start": 22.92,
+  "end": 23.16
+ },
+ {
+  "word": "unhurt",
+  "start": 23.34,
+  "end": 23.77
+ },
+ {
+  "word": "Officials",
+  "start": 23.97,
+  "end": 24.35
+ },
+ {
+  "word": "blame",
+  "start": 24.35,
+  "end": 24.66
+ },
+ {
+  "word": "a",
+  "start": 24.66,
+  "end": 24.85
+ },
+ {
+  "word": "dissident",
+  "start": 24.85,
+  "end": 25.4
+ },
+ {
+  "word": "faction",
+  "start": 25.4,
+  "end": 25.86
+ },
+ {
+  "word": "of",
+  "start": 25.86,
+  "end": 25.98
+ },
+ {
+  "word": "the",
+  "start": 25.98,
+  "end": 26.15
+ },
+ {
+  "word": "FARC",
+  "start": 26.15,
+  "end": 26.51
+ },
+ {
+  "word": "rebels",
+  "start": 26.51,
+  "end": 26.96
+ },
+ {
+  "word": "but",
+  "start": 26.96,
+  "end": 27.33
+ },
+ {
+  "word": "no",
+  "start": 27.33,
+  "end": 27.64
+ },
+ {
+  "word": "group",
+  "start": 27.64,
+  "end": 27.9
+ },
+ {
+  "word": "has",
+  "start": 27.9,
+  "end": 28.06
+ },
+ {
+  "word": "claimed",
+  "start": 28.06,
+  "end": 28.49
+ },
+ {
+  "word": "the",
+  "start": 28.49,
+  "end": 28.62
+ },
+ {
+  "word": "attack",
+  "start": 28.62,
+  "end": 29.21
+ },
+ {
+  "word": "Colombia",
+  "start": 29.21,
+  "end": 29.59
+ },
+ {
+  "word": "answered",
+  "start": 29.59,
+  "end": 29.96
+ },
+ {
+  "word": "with",
+  "start": 29.96,
+  "end": 30.22
+ },
+ {
+  "word": "300",
+  "start": 30.22,
+  "end": 30.89
+ },
+ {
+  "word": "military",
+  "start": 30.89,
+  "end": 31.3
+ },
+ {
+  "word": "police",
+  "start": 31.3,
+  "end": 31.65
+ },
+ {
+  "word": "patrolling",
+  "start": 31.65,
+  "end": 32.04
+ },
+ {
+  "word": "Pasto",
+  "start": 32.04,
+  "end": 32.53
+ },
+ {
+  "word": "and",
+  "start": 32.53,
+  "end": 32.96
+ },
+ {
+  "word": "the",
+  "start": 32.96,
+  "end": 33.02
+ },
+ {
+  "word": "United",
+  "start": 33.02,
+  "end": 33.31
+ },
+ {
+  "word": "States",
+  "start": 33.31,
+  "end": 33.69
+ },
+ {
+  "word": "pledged",
+  "start": 33.69,
+  "end": 34.03
+ },
+ {
+  "word": "support",
+  "start": 34.03,
+  "end": 34.44
+ },
+ {
+  "word": "for",
+  "start": 34.44,
+  "end": 34.55
+ },
+ {
+  "word": "the",
+  "start": 34.55,
+  "end": 34.61
+ },
+ {
+  "word": "hunt",
+  "start": 34.61,
+  "end": 35.15
+ },
+ {
+  "word": "Colombia",
+  "start": 35.15,
+  "end": 35.52
+ },
+ {
+  "word": "has",
+  "start": 35.52,
+  "end": 35.65
+ },
+ {
+  "word": "recorded",
+  "start": 35.65,
+  "end": 36.11
+ },
+ {
+  "word": "about",
+  "start": 36.11,
+  "end": 36.34
+ },
+ {
+  "word": "500",
+  "start": 36.34,
+  "end": 37.28
+ },
+ {
+  "word": "drone",
+  "start": 37.28,
+  "end": 37.55
+ },
+ {
+  "word": "attacks",
+  "start": 37.55,
+  "end": 37.95
+ },
+ {
+  "word": "since",
+  "start": 37.95,
+  "end": 38.19
+ },
+ {
+  "word": "early",
+  "start": 38.19,
+  "end": 38.47
+ },
+ {
+  "word": "2024",
+  "start": 38.47,
+  "end": 39.26
+ },
+ {
+  "word": "killing",
+  "start": 39.26,
+  "end": 39.66
+ },
+ {
+  "word": "35",
+  "start": 39.66,
+  "end": 40.37
+ },
+ {
+  "word": "members",
+  "start": 40.37,
+  "end": 40.7
+ },
+ {
+  "word": "of",
+  "start": 40.7,
+  "end": 40.78
+ },
+ {
+  "word": "the",
+  "start": 40.78,
+  "end": 40.84
+ },
+ {
+  "word": "military",
+  "start": 40.84,
+  "end": 41.37
+ },
+ {
+  "word": "The",
+  "start": 41.54,
+  "end": 41.71
+ },
+ {
+  "word": "Daily",
+  "start": 41.71,
+  "end": 42.16
+ },
+ {
+  "word": "Toon",
+  "start": 42.16,
+  "end": 42.56
+ },
+ {
+  "word": "News",
+  "start": 42.56,
+  "end": 43.08
+ }
+]
