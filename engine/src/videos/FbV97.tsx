@@ -88,7 +88,7 @@ const K = (a: number, b: number): Key[] => [{ t: a, pos: [0, 4.4, 11.6], look: [
 const S1 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(0, 3.18)} impacts={[[0.2, 0.14]]} /><Lights warm="#ffe2d8" />
   <Floor kind="tile" a="#2c1e24" b="#21161c" unit={2.6} w={58} d={48} /><Backdrop a="#241418" b="#e74c3c" />
-  <Heli x={-2.2} y={6.6} /><Drone x={2.6 + Math.sin(t * 2.4) * 0.5} y={7.6 + Math.sin(t * 3.1) * 0.25} />
+  <Heli x={-2.2} y={6.6} /><Drone x={2.6 + Math.sin(t * 2.4) * 0.5} y={6.7 + Math.sin(t * 3.1) * 0.2} />
   <Box p={[3.4, 5.4, -4.6]} s={[2.2, 0.32, 0.3]} color="#e74c3c" rot={[0, 0, 0.7]} line={0} />
   <Box p={[3.4, 5.4, -4.6]} s={[2.2, 0.32, 0.3]} color="#e74c3c" rot={[0, 0, -0.7]} line={0} />
   <Person p={[-2.7, 0, -0.9]} h={4.5} look={president} f={f} pose={{ mood: "shock", arms: "head", lookX: 0.5 }} />
@@ -135,7 +135,7 @@ const S5 = ({ t, f }: Ctx) => (<>
   <Floor kind="tile" a="#1e2a44" b="#162136" unit={2.6} w={58} d={48} /><Backdrop />
   <Box p={[0, 1.5, -3.2]} s={[2.2, 3.0, 0.7]} color="#4a3520" line={1} />
   <Box p={[0, 3.1, -3.2]} s={[2.7, 0.3, 0.9]} color="#6e4f2e" line={1} />
-  <Person p={[0, 0.4, -4.4]} h={4.6} look={official} f={f} pose={{ mood: "angry", arms: "point", armK: 0.9, armR: [0.9, 0.5], lookX: 0 }} />
+  <Person p={[0, 1.35, -4.4]} h={4.6} look={official} f={f} pose={{ mood: "angry", arms: "point", armK: 0.9, armR: [0.9, 0.5], lookX: 0 }} />
   <Person p={[-3.2, 0, -0.9]} h={4.3} look={president} f={f} pose={{ mood: "deadpan", arms: "chest", lookX: 0.4 }} />
   <Person p={[3.2, 0, -0.9]} h={4.3} look={police} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.4 }} />
   {t < 26.8 ? <B k={pop(t, 24.15)} frame="#5b9bd5" lines={[{ t: "OFFICIALS BLAME", s: 96, c: "#bfe3ff" }, { t: "FARC DISSIDENTS", s: 104, c: "#f5f7fa" }]} /> : null}
@@ -152,13 +152,13 @@ const S6 = ({ t, f }: Ctx) => (<>
 const S7 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(35.15, 43.08)} impacts={[[35.4, 0.1], [38.6, 0.1], [41.5, 0.09]]} /><Lights warm="#ffe9c4" />
   <Floor kind="tile" a="#1b2a44" b="#142136" unit={2.6} w={60} d={52} /><Backdrop /><Stars p={[0, 10.5, -12]} s={[26, 10]} t={t} />
-  <Drone x={-3.2 + Math.sin(t * 1.8) * 0.6} y={7.4} /><Drone x={3.2 + Math.cos(t * 1.6) * 0.6} y={8.1} />
+  <Drone x={-3.2 + Math.sin(t * 1.8) * 0.6} y={6.5} /><Drone x={3.2 + Math.cos(t * 1.6) * 0.6} y={6.9} />
   <Person p={[-2.7, 0, -0.9]} h={4.3} look={police} f={f} pose={{ mood: "worry", arms: "point", armK: 0.9, armR: [0.9, 0.5], lookX: 0.4 }} />
   <Person p={[0, 0, -1.8]} h={4.5} look={president} f={f} pose={{ mood: "deadpan", arms: "chest", lookX: 0 }} />
   <Person p={[2.7, 0, -0.9]} h={4.3} look={official} f={f} pose={{ mood: "gulp", arms: "down", lookX: -0.4 }} />
   {t < 38.4 ? <B k={pop(t, 35.35)} frame="#e67e22" lines={[{ t: "~500 DRONE ATTACKS", s: 88, c: "#ffb84d" }, { t: "SINCE EARLY 2024", s: 96, c: "#f5f7fa" }]} /> : null}
   {t >= 38.4 && t < 41.3 ? <B k={pop(t, 38.5)} frame="#e74c3c" lines={[{ t: "35 MILITARY", s: 118, c: "#ff9a8a" }, { t: "KILLED", s: 118, c: "#f5f7fa" }]} /> : null}
-  {t >= 41.3 ? <group position={[0, 8.2, -5.2]} scale={[pop(t, 41.45), pop(t, 41.45), 1]}><Sign p={[0, 0, 0]} s={[12.6, 2.4]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={170} frame="#7a4a8c" /></group> : null}
+  {t >= 41.3 ? <group position={[0, 8.2, -5.2]} scale={[pop(t, 41.45), pop(t, 41.45), 1]}><Sign p={[0, 0, 0]} s={[11.2, 2.15]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={138} frame="#7a4a8c" /></group> : null}
 </>);
 
 const CUTS = [0, 3.18, 9.37, 17.03, 23.97, 29.21, 35.15, 43.08];
