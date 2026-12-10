@@ -1,0 +1,12 @@
+{
+ "composition": "TdnV67",
+ "durationInFrames": 1854,
+ "fps": 30,
+ "height": 1280,
+ "job": "tdn-v67",
+ "output": "tdn-67-0-2-in-four-minutes.mp4",
+ "render": {"concurrency": 3, "gl": "swangle", "scale": 1.5},
+ "stills": {"frames": [15, 90, 300, 550, 800, 1050, 1300, 1550, 1750, 1840], "scale": 0.4},
+ "video": "TDN #67 — 0-2 in Four Minutes (11 Dec 2026)",
+ "width": 720
+}
