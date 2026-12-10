@@ -1,0 +1,12 @@
+{
+ "composition": "TdnV66",
+ "durationInFrames": 1884,
+ "fps": 30,
+ "height": 1280,
+ "job": "tdn-v66",
+ "output": "tdn-66-first-moons-beyond-our-solar-system.mp4",
+ "render": {"concurrency": 3, "gl": "swangle", "scale": 1.5},
+ "stills": {"frames": [15, 90, 300, 550, 900, 1150, 1400, 1650, 1800, 1870], "scale": 0.4},
+ "video": "TDN #66 — First Moons Beyond Our Solar System? (11 Dec 2026)",
+ "width": 720
+}

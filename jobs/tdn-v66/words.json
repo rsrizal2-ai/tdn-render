@@ -1,0 +1,972 @@
+[
+ {
+  "word": "Six",
+  "start": 0.0,
+  "end": 0.4
+ },
+ {
+  "word": "thousand",
+  "start": 0.4,
+  "end": 0.78
+ },
+ {
+  "word": "five",
+  "start": 0.78,
+  "end": 1.13
+ },
+ {
+  "word": "hundred",
+  "start": 1.13,
+  "end": 1.49
+ },
+ {
+  "word": "alien",
+  "start": 1.49,
+  "end": 1.87
+ },
+ {
+  "word": "worlds",
+  "start": 1.87,
+  "end": 2.4
+ },
+ {
+  "word": "Zero",
+  "start": 2.4,
+  "end": 2.81
+ },
+ {
+  "word": "moons",
+  "start": 2.81,
+  "end": 3.23
+ },
+ {
+  "word": "Until",
+  "start": 3.37,
+  "end": 3.67
+ },
+ {
+  "word": "now",
+  "start": 3.67,
+  "end": 4.19
+ },
+ {
+  "word": "Webb",
+  "start": 4.19,
+  "end": 4.53
+ },
+ {
+  "word": "may",
+  "start": 4.53,
+  "end": 4.88
+ },
+ {
+  "word": "have",
+  "start": 4.88,
+  "end": 4.99
+ },
+ {
+  "word": "just",
+  "start": 4.99,
+  "end": 5.21
+ },
+ {
+  "word": "found",
+  "start": 5.21,
+  "end": 5.49
+ },
+ {
+  "word": "the",
+  "start": 5.49,
+  "end": 5.56
+ },
+ {
+  "word": "first",
+  "start": 5.56,
+  "end": 5.89
+ },
+ {
+  "word": "three",
+  "start": 5.89,
+  "end": 6.34
+ },
+ {
+  "word": "Astronomers",
+  "start": 6.54,
+  "end": 7.02
+ },
+ {
+  "word": "have",
+  "start": 7.02,
+  "end": 7.13
+ },
+ {
+  "word": "confirmed",
+  "start": 7.13,
+  "end": 7.6
+ },
+ {
+  "word": "nearly",
+  "start": 7.6,
+  "end": 7.9
+ },
+ {
+  "word": "six",
+  "start": 7.9,
+  "end": 8.29
+ },
+ {
+  "word": "thousand",
+  "start": 8.29,
+  "end": 8.67
+ },
+ {
+  "word": "five",
+  "start": 8.67,
+  "end": 9.04
+ },
+ {
+  "word": "hundred",
+  "start": 9.04,
+  "end": 9.42
+ },
+ {
+  "word": "planets",
+  "start": 9.42,
+  "end": 9.79
+ },
+ {
+  "word": "beyond",
+  "start": 9.79,
+  "end": 10.11
+ },
+ {
+  "word": "our",
+  "start": 10.11,
+  "end": 10.21
+ },
+ {
+  "word": "Solar",
+  "start": 10.21,
+  "end": 10.5
+ },
+ {
+  "word": "System",
+  "start": 10.5,
+  "end": 10.84
+ },
+ {
+  "word": "Not",
+  "start": 11.03,
+  "end": 11.23
+ },
+ {
+  "word": "one",
+  "start": 11.23,
+  "end": 11.75
+ },
+ {
+  "word": "is",
+  "start": 11.75,
+  "end": 11.93
+ },
+ {
+  "word": "known",
+  "start": 11.93,
+  "end": 12.16
+ },
+ {
+  "word": "to",
+  "start": 12.16,
+  "end": 12.24
+ },
+ {
+  "word": "have",
+  "start": 12.24,
+  "end": 12.38
+ },
+ {
+  "word": "a",
+  "start": 12.38,
+  "end": 12.41
+ },
+ {
+  "word": "moon",
+  "start": 12.41,
+  "end": 12.76
+ },
+ {
+  "word": "They",
+  "start": 12.76,
+  "end": 12.98
+ },
+ {
+  "word": "are",
+  "start": 12.98,
+  "end": 13.18
+ },
+ {
+  "word": "simply",
+  "start": 13.18,
+  "end": 13.49
+ },
+ {
+  "word": "too",
+  "start": 13.49,
+  "end": 13.74
+ },
+ {
+  "word": "small",
+  "start": 13.74,
+  "end": 14.28
+ },
+ {
+  "word": "and",
+  "start": 14.28,
+  "end": 14.43
+ },
+ {
+  "word": "too",
+  "start": 14.43,
+  "end": 14.65
+ },
+ {
+  "word": "dim",
+  "start": 14.65,
+  "end": 14.97
+ },
+ {
+  "word": "to",
+  "start": 14.97,
+  "end": 15.07
+ },
+ {
+  "word": "see",
+  "start": 15.07,
+  "end": 15.43
+ },
+ {
+  "word": "Then",
+  "start": 15.64,
+  "end": 15.99
+ },
+ {
+  "word": "the",
+  "start": 15.99,
+  "end": 16.06
+ },
+ {
+  "word": "James",
+  "start": 16.06,
+  "end": 16.41
+ },
+ {
+  "word": "Webb",
+  "start": 16.41,
+  "end": 16.62
+ },
+ {
+  "word": "Space",
+  "start": 16.62,
+  "end": 16.92
+ },
+ {
+  "word": "Telescope",
+  "start": 16.92,
+  "end": 17.41
+ },
+ {
+  "word": "stared",
+  "start": 17.41,
+  "end": 17.9
+ },
+ {
+  "word": "into",
+  "start": 17.9,
+  "end": 18.08
+ },
+ {
+  "word": "the",
+  "start": 18.08,
+  "end": 18.2
+ },
+ {
+  "word": "Orion",
+  "start": 18.2,
+  "end": 18.67
+ },
+ {
+  "word": "Nebula",
+  "start": 18.67,
+  "end": 19.15
+ },
+ {
+  "word": "about",
+  "start": 19.15,
+  "end": 19.47
+ },
+ {
+  "word": "fifteen",
+  "start": 19.47,
+  "end": 19.9
+ },
+ {
+  "word": "hundred",
+  "start": 19.9,
+  "end": 20.16
+ },
+ {
+  "word": "light-years",
+  "start": 20.16,
+  "end": 20.57
+ },
+ {
+  "word": "away",
+  "start": 20.57,
+  "end": 20.88
+ },
+ {
+  "word": "It",
+  "start": 21.14,
+  "end": 21.23
+ },
+ {
+  "word": "watched",
+  "start": 21.23,
+  "end": 21.58
+ },
+ {
+  "word": "STORM",
+  "start": 21.58,
+  "end": 22.13
+ },
+ {
+  "word": "fifty-eight",
+  "start": 22.13,
+  "end": 22.89
+ },
+ {
+  "word": "a",
+  "start": 22.89,
+  "end": 23.01
+ },
+ {
+  "word": "glowing",
+  "start": 23.01,
+  "end": 23.57
+ },
+ {
+  "word": "young",
+  "start": 23.57,
+  "end": 23.82
+ },
+ {
+  "word": "planet",
+  "start": 23.82,
+  "end": 24.21
+ },
+ {
+  "word": "about",
+  "start": 24.21,
+  "end": 24.59
+ },
+ {
+  "word": "eight",
+  "start": 24.59,
+  "end": 24.77
+ },
+ {
+  "word": "and",
+  "start": 24.77,
+  "end": 24.86
+ },
+ {
+  "word": "a",
+  "start": 24.86,
+  "end": 24.89
+ },
+ {
+  "word": "half",
+  "start": 24.89,
+  "end": 25.16
+ },
+ {
+  "word": "times",
+  "start": 25.16,
+  "end": 25.53
+ },
+ {
+  "word": "the",
+  "start": 25.53,
+  "end": 25.59
+ },
+ {
+  "word": "mass",
+  "start": 25.59,
+  "end": 25.87
+ },
+ {
+  "word": "of",
+  "start": 25.87,
+  "end": 25.93
+ },
+ {
+  "word": "Jupiter",
+  "start": 25.93,
+  "end": 26.4
+ },
+ {
+  "word": "Four",
+  "start": 26.6,
+  "end": 26.96
+ },
+ {
+  "word": "times",
+  "start": 26.96,
+  "end": 27.43
+ },
+ {
+  "word": "its",
+  "start": 27.43,
+  "end": 27.57
+ },
+ {
+  "word": "light",
+  "start": 27.57,
+  "end": 27.83
+ },
+ {
+  "word": "dipped",
+  "start": 27.83,
+  "end": 28.37
+ },
+ {
+  "word": "Each",
+  "start": 28.37,
+  "end": 28.63
+ },
+ {
+  "word": "dip",
+  "start": 28.63,
+  "end": 28.85
+ },
+ {
+  "word": "was",
+  "start": 28.85,
+  "end": 29.02
+ },
+ {
+  "word": "real",
+  "start": 29.02,
+  "end": 29.59
+ },
+ {
+  "word": "and",
+  "start": 29.59,
+  "end": 29.87
+ },
+ {
+  "word": "together",
+  "start": 29.87,
+  "end": 30.41
+ },
+ {
+  "word": "they",
+  "start": 30.41,
+  "end": 30.61
+ },
+ {
+  "word": "are",
+  "start": 30.61,
+  "end": 30.66
+ },
+ {
+  "word": "the",
+  "start": 30.66,
+  "end": 30.76
+ },
+ {
+  "word": "strongest",
+  "start": 30.76,
+  "end": 31.5
+ },
+ {
+  "word": "exomoon",
+  "start": 31.5,
+  "end": 32.04
+ },
+ {
+  "word": "signals",
+  "start": 32.04,
+  "end": 32.53
+ },
+ {
+  "word": "ever",
+  "start": 32.53,
+  "end": 32.81
+ },
+ {
+  "word": "detected",
+  "start": 32.81,
+  "end": 33.61
+ },
+ {
+  "word": "The",
+  "start": 33.61,
+  "end": 33.68
+ },
+ {
+  "word": "best",
+  "start": 33.68,
+  "end": 34.0
+ },
+ {
+  "word": "explanation",
+  "start": 34.0,
+  "end": 34.56
+ },
+ {
+  "word": "is",
+  "start": 34.56,
+  "end": 34.78
+ },
+ {
+  "word": "three",
+  "start": 34.78,
+  "end": 35.19
+ },
+ {
+  "word": "candidate",
+  "start": 35.19,
+  "end": 35.61
+ },
+ {
+  "word": "moons",
+  "start": 35.61,
+  "end": 36.08
+ },
+ {
+  "word": "roughly",
+  "start": 36.08,
+  "end": 36.45
+ },
+ {
+  "word": "three",
+  "start": 36.45,
+  "end": 36.88
+ },
+ {
+  "word": "to",
+  "start": 36.88,
+  "end": 36.95
+ },
+ {
+  "word": "seven",
+  "start": 36.95,
+  "end": 37.32
+ },
+ {
+  "word": "times",
+  "start": 37.32,
+  "end": 37.66
+ },
+ {
+  "word": "Earth's",
+  "start": 37.66,
+  "end": 37.9
+ },
+ {
+  "word": "size",
+  "start": 37.9,
+  "end": 38.3
+ },
+ {
+  "word": "racing",
+  "start": 38.41,
+  "end": 38.86
+ },
+ {
+  "word": "around",
+  "start": 38.86,
+  "end": 39.08
+ },
+ {
+  "word": "the",
+  "start": 39.08,
+  "end": 39.14
+ },
+ {
+  "word": "planet",
+  "start": 39.14,
+  "end": 39.49
+ },
+ {
+  "word": "in",
+  "start": 39.49,
+  "end": 39.74
+ },
+ {
+  "word": "less",
+  "start": 39.74,
+  "end": 40.09
+ },
+ {
+  "word": "than",
+  "start": 40.09,
+  "end": 40.22
+ },
+ {
+  "word": "a",
+  "start": 40.22,
+  "end": 40.28
+ },
+ {
+  "word": "day",
+  "start": 40.28,
+  "end": 40.69
+ },
+ {
+  "word": "to",
+  "start": 40.69,
+  "end": 41.01
+ },
+ {
+  "word": "about",
+  "start": 41.01,
+  "end": 41.24
+ },
+ {
+  "word": "three",
+  "start": 41.24,
+  "end": 41.54
+ },
+ {
+  "word": "days",
+  "start": 41.54,
+  "end": 41.94
+ },
+ {
+  "word": "But",
+  "start": 42.24,
+  "end": 42.46
+ },
+ {
+  "word": "here",
+  "start": 42.46,
+  "end": 42.7
+ },
+ {
+  "word": "is",
+  "start": 42.7,
+  "end": 42.79
+ },
+ {
+  "word": "the",
+  "start": 42.79,
+  "end": 42.86
+ },
+ {
+  "word": "catch",
+  "start": 42.86,
+  "end": 43.24
+ },
+ {
+  "word": "Orbiting",
+  "start": 43.39,
+  "end": 43.77
+ },
+ {
+  "word": "clumps",
+  "start": 43.77,
+  "end": 44.13
+ },
+ {
+  "word": "of",
+  "start": 44.13,
+  "end": 44.24
+ },
+ {
+  "word": "dust",
+  "start": 44.24,
+  "end": 44.68
+ },
+ {
+  "word": "could",
+  "start": 44.68,
+  "end": 44.81
+ },
+ {
+  "word": "still",
+  "start": 44.81,
+  "end": 45.26
+ },
+ {
+  "word": "be",
+  "start": 45.26,
+  "end": 45.38
+ },
+ {
+  "word": "fooling",
+  "start": 45.38,
+  "end": 45.76
+ },
+ {
+  "word": "us",
+  "start": 45.76,
+  "end": 46.02
+ },
+ {
+  "word": "The",
+  "start": 46.02,
+  "end": 46.24
+ },
+ {
+  "word": "dips",
+  "start": 46.24,
+  "end": 46.55
+ },
+ {
+  "word": "look",
+  "start": 46.55,
+  "end": 46.72
+ },
+ {
+  "word": "smooth",
+  "start": 46.72,
+  "end": 47.28
+ },
+ {
+  "word": "and",
+  "start": 47.28,
+  "end": 47.42
+ },
+ {
+  "word": "symmetrical",
+  "start": 47.42,
+  "end": 48.14
+ },
+ {
+  "word": "which",
+  "start": 48.14,
+  "end": 48.46
+ },
+ {
+  "word": "favours",
+  "start": 48.46,
+  "end": 48.89
+ },
+ {
+  "word": "moons",
+  "start": 48.89,
+  "end": 49.47
+ },
+ {
+  "word": "yet",
+  "start": 49.47,
+  "end": 49.75
+ },
+ {
+  "word": "only",
+  "start": 49.75,
+  "end": 50.0
+ },
+ {
+  "word": "the",
+  "start": 50.0,
+  "end": 50.08
+ },
+ {
+  "word": "fastest",
+  "start": 50.08,
+  "end": 50.71
+ },
+ {
+  "word": "candidate",
+  "start": 50.71,
+  "end": 51.18
+ },
+ {
+  "word": "has",
+  "start": 51.18,
+  "end": 51.3
+ },
+ {
+  "word": "been",
+  "start": 51.3,
+  "end": 51.44
+ },
+ {
+  "word": "caught",
+  "start": 51.44,
+  "end": 51.73
+ },
+ {
+  "word": "crossing",
+  "start": 51.73,
+  "end": 52.13
+ },
+ {
+  "word": "twice",
+  "start": 52.13,
+  "end": 52.71
+ },
+ {
+  "word": "So",
+  "start": 53.07,
+  "end": 53.32
+ },
+ {
+  "word": "the",
+  "start": 53.32,
+  "end": 53.44
+ },
+ {
+  "word": "team",
+  "start": 53.44,
+  "end": 53.69
+ },
+ {
+  "word": "wants",
+  "start": 53.69,
+  "end": 53.88
+ },
+ {
+  "word": "more",
+  "start": 53.88,
+  "end": 54.2
+ },
+ {
+  "word": "Webb",
+  "start": 54.2,
+  "end": 54.44
+ },
+ {
+  "word": "time",
+  "start": 54.44,
+  "end": 54.84
+ },
+ {
+  "word": "One",
+  "start": 54.84,
+  "end": 55.06
+ },
+ {
+  "word": "more",
+  "start": 55.06,
+  "end": 55.27
+ },
+ {
+  "word": "matching",
+  "start": 55.27,
+  "end": 55.65
+ },
+ {
+  "word": "dip",
+  "start": 55.65,
+  "end": 55.86
+ },
+ {
+  "word": "could",
+  "start": 55.86,
+  "end": 56.01
+ },
+ {
+  "word": "change",
+  "start": 56.01,
+  "end": 56.31
+ },
+ {
+  "word": "everything",
+  "start": 56.42,
+  "end": 56.97
+ },
+ {
+  "word": "If",
+  "start": 57.1,
+  "end": 57.22
+ },
+ {
+  "word": "confirmed",
+  "start": 57.22,
+  "end": 57.77
+ },
+ {
+  "word": "these",
+  "start": 57.77,
+  "end": 58.03
+ },
+ {
+  "word": "would",
+  "start": 58.03,
+  "end": 58.12
+ },
+ {
+  "word": "be",
+  "start": 58.12,
+  "end": 58.21
+ },
+ {
+  "word": "the",
+  "start": 58.21,
+  "end": 58.3
+ },
+ {
+  "word": "first",
+  "start": 58.3,
+  "end": 58.73
+ },
+ {
+  "word": "moons",
+  "start": 58.73,
+  "end": 59.08
+ },
+ {
+  "word": "ever",
+  "start": 59.21,
+  "end": 59.52
+ },
+ {
+  "word": "found",
+  "start": 59.52,
+  "end": 59.91
+ },
+ {
+  "word": "beyond",
+  "start": 59.91,
+  "end": 60.22
+ },
+ {
+  "word": "our",
+  "start": 60.22,
+  "end": 60.32
+ },
+ {
+  "word": "Solar",
+  "start": 60.32,
+  "end": 60.61
+ },
+ {
+  "word": "System",
+  "start": 60.61,
+  "end": 60.97
+ },
+ {
+  "word": "The",
+  "start": 61.13,
+  "end": 61.23
+ },
+ {
+  "word": "Daily",
+  "start": 61.23,
+  "end": 61.7
+ },
+ {
+  "word": "Toon",
+  "start": 61.7,
+  "end": 62.11
+ },
+ {
+  "word": "News",
+  "start": 62.11,
+  "end": 62.69
+ }
+]
