@@ -1,0 +1,642 @@
+[
+ {
+  "word": "Bayern",
+  "start": 0.0,
+  "end": 0.48
+ },
+ {
+  "word": "conceded",
+  "start": 0.48,
+  "end": 0.93
+ },
+ {
+  "word": "five",
+  "start": 0.93,
+  "end": 1.54
+ },
+ {
+  "word": "at",
+  "start": 1.54,
+  "end": 1.66
+ },
+ {
+  "word": "home",
+  "start": 1.66,
+  "end": 1.96
+ },
+ {
+  "word": "Five",
+  "start": 2.09,
+  "end": 2.69
+ },
+ {
+  "word": "Slavia",
+  "start": 2.85,
+  "end": 3.22
+ },
+ {
+  "word": "Prague",
+  "start": 3.22,
+  "end": 3.66
+ },
+ {
+  "word": "stunned",
+  "start": 3.66,
+  "end": 4.22
+ },
+ {
+  "word": "Bayern",
+  "start": 4.22,
+  "end": 4.5
+ },
+ {
+  "word": "Munich",
+  "start": 4.5,
+  "end": 4.77
+ },
+ {
+  "word": "five-three",
+  "start": 4.77,
+  "end": 5.7
+ },
+ {
+  "word": "in",
+  "start": 5.7,
+  "end": 5.82
+ },
+ {
+  "word": "Munich",
+  "start": 5.82,
+  "end": 6.13
+ },
+ {
+  "word": "on",
+  "start": 6.13,
+  "end": 6.25
+ },
+ {
+  "word": "Tuesday",
+  "start": 6.25,
+  "end": 6.67
+ },
+ {
+  "word": "and",
+  "start": 6.81,
+  "end": 6.97
+ },
+ {
+  "word": "a",
+  "start": 6.97,
+  "end": 7.02
+ },
+ {
+  "word": "thirteen-year",
+  "start": 7.02,
+  "end": 7.81
+ },
+ {
+  "word": "fortress",
+  "start": 7.81,
+  "end": 8.25
+ },
+ {
+  "word": "finally",
+  "start": 8.25,
+  "end": 8.79
+ },
+ {
+  "word": "fell",
+  "start": 8.79,
+  "end": 9.1
+ },
+ {
+  "word": "Bayern",
+  "start": 9.28,
+  "end": 9.53
+ },
+ {
+  "word": "had",
+  "start": 9.53,
+  "end": 9.62
+ },
+ {
+  "word": "gone",
+  "start": 9.62,
+  "end": 9.81
+ },
+ {
+  "word": "forty",
+  "start": 9.81,
+  "end": 10.33
+ },
+ {
+  "word": "Champions",
+  "start": 10.33,
+  "end": 10.8
+ },
+ {
+  "word": "League",
+  "start": 10.8,
+  "end": 10.97
+ },
+ {
+  "word": "home",
+  "start": 10.97,
+  "end": 11.16
+ },
+ {
+  "word": "games",
+  "start": 11.16,
+  "end": 11.45
+ },
+ {
+  "word": "unbeaten",
+  "start": 11.45,
+  "end": 12.02
+ },
+ {
+  "word": "in",
+  "start": 12.02,
+  "end": 12.11
+ },
+ {
+  "word": "the",
+  "start": 12.11,
+  "end": 12.17
+ },
+ {
+  "word": "group",
+  "start": 12.17,
+  "end": 12.49
+ },
+ {
+  "word": "and",
+  "start": 12.49,
+  "end": 12.59
+ },
+ {
+  "word": "league",
+  "start": 12.59,
+  "end": 12.83
+ },
+ {
+  "word": "phase",
+  "start": 12.83,
+  "end": 13.25
+ },
+ {
+  "word": "stretching",
+  "start": 13.25,
+  "end": 13.55
+ },
+ {
+  "word": "back",
+  "start": 13.55,
+  "end": 13.71
+ },
+ {
+  "word": "to",
+  "start": 13.71,
+  "end": 13.87
+ },
+ {
+  "word": "December",
+  "start": 13.87,
+  "end": 14.31
+ },
+ {
+  "word": "twenty",
+  "start": 14.31,
+  "end": 14.64
+ },
+ {
+  "word": "thirteen",
+  "start": 14.64,
+  "end": 15.32
+ },
+ {
+  "word": "Then",
+  "start": 15.32,
+  "end": 15.63
+ },
+ {
+  "word": "Slavia",
+  "start": 15.63,
+  "end": 16.21
+ },
+ {
+  "word": "winless",
+  "start": 16.21,
+  "end": 16.76
+ },
+ {
+  "word": "in",
+  "start": 16.76,
+  "end": 16.94
+ },
+ {
+  "word": "twenty-four",
+  "start": 16.94,
+  "end": 17.76
+ },
+ {
+  "word": "straight",
+  "start": 17.76,
+  "end": 18.04
+ },
+ {
+  "word": "games",
+  "start": 18.04,
+  "end": 18.34
+ },
+ {
+  "word": "in",
+  "start": 18.34,
+  "end": 18.41
+ },
+ {
+  "word": "this",
+  "start": 18.41,
+  "end": 18.53
+ },
+ {
+  "word": "competition",
+  "start": 18.53,
+  "end": 19.09
+ },
+ {
+  "word": "scored",
+  "start": 19.2,
+  "end": 19.44
+ },
+ {
+  "word": "three",
+  "start": 19.44,
+  "end": 19.97
+ },
+ {
+  "word": "before",
+  "start": 19.97,
+  "end": 20.25
+ },
+ {
+  "word": "half-time",
+  "start": 20.25,
+  "end": 20.69
+ },
+ {
+  "word": "David",
+  "start": 20.82,
+  "end": 21.08
+ },
+ {
+  "word": "Jurasek",
+  "start": 21.08,
+  "end": 21.63
+ },
+ {
+  "word": "and",
+  "start": 21.63,
+  "end": 21.84
+ },
+ {
+  "word": "Oskar",
+  "start": 21.84,
+  "end": 22.16
+ },
+ {
+  "word": "Kubiak",
+  "start": 22.16,
+  "end": 22.65
+ },
+ {
+  "word": "scored",
+  "start": 22.65,
+  "end": 22.92
+ },
+ {
+  "word": "twice",
+  "start": 22.92,
+  "end": 23.32
+ },
+ {
+  "word": "each",
+  "start": 23.32,
+  "end": 23.68
+ },
+ {
+  "word": "Bayern",
+  "start": 23.81,
+  "end": 24.1
+ },
+ {
+  "word": "twice",
+  "start": 24.1,
+  "end": 24.56
+ },
+ {
+  "word": "fought",
+  "start": 24.56,
+  "end": 24.79
+ },
+ {
+  "word": "back",
+  "start": 24.79,
+  "end": 25.1
+ },
+ {
+  "word": "but",
+  "start": 25.1,
+  "end": 25.41
+ },
+ {
+  "word": "nineteen-year-old",
+  "start": 25.41,
+  "end": 26.04
+ },
+ {
+  "word": "Mubarak",
+  "start": 26.04,
+  "end": 26.46
+ },
+ {
+  "word": "Suleiman",
+  "start": 26.46,
+  "end": 26.98
+ },
+ {
+  "word": "sealed",
+  "start": 26.98,
+  "end": 27.45
+ },
+ {
+  "word": "it",
+  "start": 27.45,
+  "end": 27.53
+ },
+ {
+  "word": "at",
+  "start": 27.53,
+  "end": 27.62
+ },
+ {
+  "word": "five-three",
+  "start": 27.62,
+  "end": 28.39
+ },
+ {
+  "word": "That",
+  "start": 28.53,
+  "end": 28.84
+ },
+ {
+  "word": "is",
+  "start": 28.84,
+  "end": 28.94
+ },
+ {
+  "word": "the",
+  "start": 28.94,
+  "end": 29.02
+ },
+ {
+  "word": "payoff",
+  "start": 29.02,
+  "end": 29.44
+ },
+ {
+  "word": "Bayern",
+  "start": 29.55,
+  "end": 29.85
+ },
+ {
+  "word": "had",
+  "start": 29.85,
+  "end": 29.98
+ },
+ {
+  "word": "never",
+  "start": 29.98,
+  "end": 30.47
+ },
+ {
+  "word": "conceded",
+  "start": 30.47,
+  "end": 30.87
+ },
+ {
+  "word": "five",
+  "start": 30.87,
+  "end": 31.26
+ },
+ {
+  "word": "at",
+  "start": 31.26,
+  "end": 31.36
+ },
+ {
+  "word": "home",
+  "start": 31.36,
+  "end": 31.62
+ },
+ {
+  "word": "in",
+  "start": 31.62,
+  "end": 31.69
+ },
+ {
+  "word": "a",
+  "start": 31.69,
+  "end": 31.73
+ },
+ {
+  "word": "European",
+  "start": 31.73,
+  "end": 32.22
+ },
+ {
+  "word": "game",
+  "start": 32.22,
+  "end": 32.5
+ },
+ {
+  "word": "and",
+  "start": 32.5,
+  "end": 32.85
+ },
+ {
+  "word": "Slavia",
+  "start": 32.85,
+  "end": 33.27
+ },
+ {
+  "word": "had",
+  "start": 33.27,
+  "end": 33.39
+ },
+ {
+  "word": "not",
+  "start": 33.39,
+  "end": 33.7
+ },
+ {
+  "word": "won",
+  "start": 33.7,
+  "end": 34.02
+ },
+ {
+  "word": "in",
+  "start": 34.02,
+  "end": 34.1
+ },
+ {
+  "word": "this",
+  "start": 34.1,
+  "end": 34.22
+ },
+ {
+  "word": "competition",
+  "start": 34.22,
+  "end": 34.74
+ },
+ {
+  "word": "since",
+  "start": 34.74,
+  "end": 34.97
+ },
+ {
+  "word": "two",
+  "start": 34.97,
+  "end": 35.18
+ },
+ {
+  "word": "thousand",
+  "start": 35.18,
+  "end": 35.48
+ },
+ {
+  "word": "seven",
+  "start": 35.48,
+  "end": 36.12
+ },
+ {
+  "word": "Bayern",
+  "start": 36.12,
+  "end": 36.41
+ },
+ {
+  "word": "sit",
+  "start": 36.41,
+  "end": 36.6
+ },
+ {
+  "word": "sixteenth",
+  "start": 36.6,
+  "end": 37.21
+ },
+ {
+  "word": "with",
+  "start": 37.21,
+  "end": 37.49
+ },
+ {
+  "word": "eight",
+  "start": 37.49,
+  "end": 37.63
+ },
+ {
+  "word": "points",
+  "start": 37.63,
+  "end": 38.05
+ },
+ {
+  "word": "Two",
+  "start": 38.17,
+  "end": 38.39
+ },
+ {
+  "word": "league-phase",
+  "start": 38.39,
+  "end": 38.85
+ },
+ {
+  "word": "matches",
+  "start": 38.85,
+  "end": 39.18
+ },
+ {
+  "word": "remain",
+  "start": 39.18,
+  "end": 39.6
+ },
+ {
+  "word": "and",
+  "start": 39.6,
+  "end": 39.93
+ },
+ {
+  "word": "their",
+  "start": 39.93,
+  "end": 40.06
+ },
+ {
+  "word": "top-eight",
+  "start": 40.06,
+  "end": 40.59
+ },
+ {
+  "word": "hopes",
+  "start": 40.59,
+  "end": 40.87
+ },
+ {
+  "word": "are",
+  "start": 40.87,
+  "end": 40.92
+ },
+ {
+  "word": "now",
+  "start": 40.92,
+  "end": 41.07
+ },
+ {
+  "word": "hanging",
+  "start": 41.07,
+  "end": 41.5
+ },
+ {
+  "word": "by",
+  "start": 41.5,
+  "end": 41.63
+ },
+ {
+  "word": "a",
+  "start": 41.63,
+  "end": 41.71
+ },
+ {
+  "word": "thread",
+  "start": 41.71,
+  "end": 42.42
+ },
+ {
+  "word": "The",
+  "start": 42.42,
+  "end": 42.5
+ },
+ {
+  "word": "Daily",
+  "start": 42.5,
+  "end": 42.94
+ },
+ {
+  "word": "Toon",
+  "start": 42.94,
+  "end": 43.3
+ },
+ {
+  "word": "News",
+  "start": 43.3,
+  "end": 43.79
+ }
+]
