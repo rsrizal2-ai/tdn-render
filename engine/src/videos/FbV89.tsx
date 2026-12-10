@@ -67,7 +67,7 @@ const Goal = ({ x }: { x: number }) => (
     <Cyl p={[-2.2, 2.2, 0]} rt={0.14} h={4.4} color="#f5f0e6" line={1} />
     <Cyl p={[2.2, 2.2, 0]} rt={0.14} h={4.4} color="#f5f0e6" line={1} />
     <Box p={[0, 4.45, 0]} s={[4.7, 0.28, 0.28]} color="#f5f0e6" line={1} />
-    <Box p={[0, 2.2, -0.7]} s={[4.4, 4.4, 0.08]} color="#dfeaf4" line={0} />
+    <Box p={[0, 4.45, -0.7]} s={[4.4, 0.18, 0.18]} color="#c8dcea" line={0} />
   </group>
 );
 const Pitch = ({ t }: { t: number }) => (<>
@@ -84,7 +84,7 @@ const S1 = ({ t, f }: Ctx) => (<>
   <Person p={[0, 0, -1.4]} h={4.6} look={slavia} f={f} pose={{ mood: "grin", arms: "up", lookX: 0 }} />
   <Person p={[-2.7, 0, -0.9]} h={4.3} look={mate} f={f} pose={{ mood: "laugh", arms: "up", lookX: 0.5 }} />
   <Person p={[2.7, 0, -0.9]} h={4.3} look={bayern} f={f} pose={{ mood: "gulp", arms: "down", lookX: -0.5 }} />
-  {t < 2.8 ? <B k={pop(t, 0.1)} frame="#ffcf3f" lines={[{ t: "BAYERN CONCEDED", s: 104, c: "#f5f0e6" }, { t: "FIVE AT HOME", s: 150, c: "#ffcf3f" }]} /> : null}
+  {t < 2.8 ? <B k={pop(t, 0.1)} frame="#ffcf3f" lines={[{ t: "BAYERN CONCEDED", s: 92, c: "#f5f0e6" }, { t: "FIVE AT HOME", s: 150, c: "#ffcf3f" }]} /> : null}
   {t >= 2.8 && t < 4.7 ? <B k={pop(t, 2.9)} frame="#ffcf3f" lines={[{ t: "SLAVIA PRAGUE", s: 118, c: "#f5f0e6" }, { t: "STUNNED BAYERN", s: 104, c: "#ff8a8a" }]} /> : null}
   {t >= 4.7 && t < 6.8 ? <B k={pop(t, 4.8)} frame="#7ec8ff" lines={[{ t: "5 - 3", s: 190, c: "#ffcf3f" }, { t: "IN MUNICH · TUESDAY", s: 80, c: "#bfe2ff" }]} /> : null}
   {t >= 6.8 ? <B k={pop(t, 6.9)} frame="#ffcf3f" lines={[{ t: "13-YEAR FORTRESS", s: 104, c: "#f5f0e6" }, { t: "FINALLY FELL", s: 124, c: "#ffcf3f" }]} /> : null}
@@ -127,8 +127,8 @@ const S5 = ({ t, f }: Ctx) => (<>
   <Person p={[-2.7, 0, -0.9]} h={4.3} look={mate} f={f} pose={{ mood: "laugh", arms: "up", lookX: 0.5 }} />
   <Person p={[2.7, 0, -0.9]} h={4.3} look={bayern} f={f} pose={{ mood: "gulp", arms: "down", lookX: -0.5 }} />
   {t < 29.5 ? <B k={pop(t, 28.65)} frame="#ffcf3f" lines={[{ t: "HERE'S THE", s: 110, c: "#f5f0e6" }, { t: "PAYOFF", s: 160, c: "#ffcf3f" }]} /> : null}
-  {t >= 29.5 && t < 32.5 ? <B k={pop(t, 29.65)} frame="#ffcf3f" lines={[{ t: "NEVER CONCEDED FIVE", s: 92, c: "#f5f0e6" }, { t: "AT HOME IN EUROPE", s: 96, c: "#ffcf3f" }]} /> : null}
-  {t >= 32.5 && t < 34.7 ? <B k={pop(t, 32.65)} frame="#7ec8ff" lines={[{ t: "SLAVIA HAD NOT WON", s: 92, c: "#f5f0e6" }, { t: "IN THIS COMPETITION", s: 88, c: "#bfe2ff" }]} /> : null}
+  {t >= 29.5 && t < 32.5 ? <B k={pop(t, 29.65)} frame="#ffcf3f" lines={[{ t: "NEVER CONCEDED FIVE", s: 76, c: "#f5f0e6" }, { t: "AT HOME IN EUROPE", s: 84, c: "#ffcf3f" }]} /> : null}
+  {t >= 32.5 && t < 34.7 ? <B k={pop(t, 32.65)} frame="#7ec8ff" lines={[{ t: "SLAVIA HAD NOT WON", s: 78, c: "#f5f0e6" }, { t: "IN THIS COMPETITION", s: 76, c: "#bfe2ff" }]} /> : null}
   {t >= 34.7 ? <B k={pop(t, 34.85)} frame="#ffcf3f" lines={[{ t: "SINCE", s: 110, c: "#f5f0e6" }, { t: "2007", s: 190, c: "#ffcf3f" }]} /> : null}
 </>);
 const S6 = ({ t, f }: Ctx) => (<>
@@ -139,8 +139,8 @@ const S6 = ({ t, f }: Ctx) => (<>
   <Person p={[2.7, 0, -0.9]} h={4.3} look={slavia} f={f} pose={{ mood: "grin", arms: "up", lookX: -0.5 }} />
   {t < 38.1 ? <B k={pop(t, 36.25)} frame="#7ec8ff" lines={[{ t: "BAYERN SIT 16TH", s: 110, c: "#f5f0e6" }, { t: "WITH 8 POINTS", s: 118, c: "#bfe2ff" }]} /> : null}
   {t >= 38.1 && t < 39.6 ? <B k={pop(t, 38.25)} frame="#7ec8ff" lines={[{ t: "TWO MATCHES", s: 124, c: "#f5f0e6" }, { t: "REMAIN", s: 140, c: "#bfe2ff" }]} /> : null}
-  {t >= 39.6 && t < 42.4 ? <B k={pop(t, 39.75)} frame="#ffcf3f" lines={[{ t: "TOP-EIGHT HOPES", s: 104, c: "#f5f0e6" }, { t: "HANGING BY A THREAD", s: 84, c: "#ffcf3f" }]} /> : null}
-  {t >= 42.4 ? <group position={[0, 8.2, -5.2]} scale={[pop(t, 42.55), pop(t, 42.55), 1]}><Sign p={[0, 0, 0]} s={[12.6, 2.4]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={170} frame="#7a4a8c" /></group> : null}
+  {t >= 39.6 && t < 42.4 ? <B k={pop(t, 39.75)} frame="#ffcf3f" lines={[{ t: "TOP-EIGHT HOPES", s: 104, c: "#f5f0e6" }, { t: "HANGING BY A THREAD", s: 76, c: "#ffcf3f" }]} /> : null}
+  {t >= 42.4 ? <group position={[0, 8.2, -5.2]} scale={[pop(t, 42.55), pop(t, 42.55), 1]}><Sign p={[0, 0, 0]} s={[12.6, 2.4]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={148} frame="#7a4a8c" /></group> : null}
 </>);
 
 const CUTS = [0, 9.28, 15.32, 23.81, 28.53, 36.12, 43.79];
