@@ -1,0 +1,37 @@
+{
+ "composition": "MarketWireV68",
+ "durationInFrames": 1469,
+ "fps": 30,
+ "height": 1280,
+ "job": "market-wire-v68",
+ "output": "market-wire-68-trump-attacks-his-own-fed-chair.mp4",
+ "render": {
+  "concurrency": 3,
+  "gl": "swangle",
+  "scale": 1.5
+ },
+ "stills": {
+  "frames": [
+   15,
+   90,
+   180,
+   260,
+   360,
+   460,
+   560,
+   660,
+   760,
+   860,
+   960,
+   1060,
+   1160,
+   1260,
+   1360,
+   1430,
+   1460
+  ],
+  "scale": 0.4
+ },
+ "video": "MARKET WIRE #68 \u2014 Trump Attacks His Own Fed Chair (Trump vs Warsh, 10 Dec 2026; slot 17:00, premake 11 Dec)",
+ "width": 720
+}
