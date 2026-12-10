@@ -123,7 +123,7 @@ const SecCam = ({ x = -5.8, t }: { x?: number; t: number }) => (<group position=
 const S1 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(0, 8.99)} impacts={[[0.2, 0.12], [1.35, 0.1], [5.2, 0.08], [7.6, 0.09]]} /><Lights warm="#ffe9c4" />
   <Floor kind="tile" a="#3d5a3a" b="#334e31" unit={2.6} w={58} d={48} /><Backdrop /><group position={[0, 1.2, 0]}><Pond t={t} /><Fence />
-  <Croc p={[-1.9, 0.3, -2.9]} s={1.25} t={t} />
+  <Croc p={[-1.2, 0.3, -2.9]} s={1.25} t={t} />
   <Croc p={[2.4, 0.3, -4.8]} s={-1.05} t={t + 2} c="#4a8a42" />
   <Croc p={[0.4, 0.18, -5.9]} s={0.7} t={t + 4} c="#356b31" /></group>
   <Person p={[-2.55, 0, -0.7]} h={4.0} look={officer} f={f} pose={{ mood: "worry", arms: "point", armK: 0.9, armR: [0.9, 0.4], lookX: 0.6 }} />
@@ -160,7 +160,7 @@ const S3 = ({ t, f }: Ctx) => (<>
 const S4 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(22.11, 28.8)} impacts={[[22.25, 0.12], [25.35, 0.11], [27.85, 0.09]]} /><Lights warm="#ffe9c4" />
   <Floor kind="tile" a="#334e31" b="#2a4229" unit={2.6} w={58} d={48} /><Backdrop wall="#1e2a3d" trim="#e23b3b" /><group position={[0, 1.2, 0]}><Pond t={t} /><Fence />
-  <Croc p={[0, 0.32, -3.2]} s={1.45} t={t} />
+  <Croc p={[-0.7, 0.32, -3.2]} s={1.45} t={t} />
   <Croc p={[-4.6, 0.18, -5.6]} s={0.75} t={t + 2} c="#356b31" />
   <Croc p={[4.8, 0.18, -5.8]} s={-0.75} t={t + 5} c="#4a8a42" /></group>
   <Glow p={[0, 6.2, -5]} r={1.15} color="#e23b3b" o={0.55} />
