@@ -66,7 +66,7 @@ const K = (a: number, b: number): Key[] => [{ t: a, pos: [0, 4.4, 11.6], look: [
 // Faces +x; flip with s=-1. Gentle bob/swim sway from t, no gore.
 const Croc = ({ p, s = 1, t, c = "#3f7a3a", c2 = "#2e5c2b" }: { p: V3; s?: number; t: number; c?: string; c2?: string }) => {
   const bob = Math.sin(t * 1.6 + p[0]) * 0.06, sway = Math.sin(t * 1.1 + p[0] * 2) * 0.05;
-  return (<group position={[p[0], p[1] + bob, p[2]]} rotation={[0, sway, 0]} scale={[s, 1, 1]}>
+  return (<group position={[p[0], p[1] + bob, p[2]]} rotation={[0, sway, 0]} scale={[s, Math.abs(s), 1]}>
     <Box p={[0, 0.42, 0]} s={[3.4, 0.62, 1.05]} color={c} line={1} />
     <Box p={[0.2, 0.78, 0]} s={[2.6, 0.22, 0.8]} color={c2} line={0} />
     {[-1.1, -0.4, 0.3, 1.0].map((x) => <Box key={x} p={[x, 0.95, 0]} s={[0.34, 0.24, 0.5]} color={c2} line={0} />)}
@@ -122,10 +122,10 @@ const SecCam = ({ x = -5.8, t }: { x?: number; t: number }) => (<group position=
 
 const S1 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(0, 8.99)} impacts={[[0.2, 0.12], [1.35, 0.1], [5.2, 0.08], [7.6, 0.09]]} /><Lights warm="#ffe9c4" />
-  <Floor kind="tile" a="#3d5a3a" b="#334e31" unit={2.6} w={58} d={48} /><Backdrop /><Pond t={t} /><Fence />
+  <Floor kind="tile" a="#3d5a3a" b="#334e31" unit={2.6} w={58} d={48} /><Backdrop /><group position={[0, 1.2, 0]}><Pond t={t} /><Fence />
   <Croc p={[-1.9, 0.3, -2.9]} s={1.25} t={t} />
   <Croc p={[2.4, 0.3, -4.8]} s={-1.05} t={t + 2} c="#4a8a42" />
-  <Croc p={[0.4, 0.18, -5.9]} s={0.7} t={t + 4} c="#356b31" />
+  <Croc p={[0.4, 0.18, -5.9]} s={0.7} t={t + 4} c="#356b31" /></group>
   <Person p={[-2.55, 0, -0.7]} h={4.0} look={officer} f={f} pose={{ mood: "worry", arms: "point", armK: 0.9, armR: [0.9, 0.4], lookX: 0.6 }} />
   <Person p={[2.55, 0, -0.7]} h={3.9} look={suspect} f={f} pose={{ mood: "gulp", arms: "chest", lookX: -0.5 }} />
   {t < 2.6 ? <B k={pop(t, 0.1)} frame="#e23b3b" lines={[{ t: "10 CROCODILES", s: 112, c: "#ffd36a" }, { t: "ALLEGED", s: 150, c: "#ff7a7a" }]} /> : null}
@@ -148,9 +148,9 @@ const S2 = ({ t, f }: Ctx) => (<>
 </>);
 const S3 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(16.48, 22.11)} impacts={[[16.6, 0.09], [17.85, 0.11], [19.7, 0.08], [21.55, 0.08]]} /><Lights warm="#fff2d8" />
-  <Floor kind="tile" a="#3d5a3a" b="#334e31" unit={2.6} w={58} d={48} /><Backdrop /><Pond t={t} /><Crates /><SecCam t={t} />
+  <Floor kind="tile" a="#3d5a3a" b="#334e31" unit={2.6} w={58} d={48} /><Backdrop /><group position={[0, 1.2, 0]}><Pond t={t} />
   <Croc p={[-1.8, 0.3, -3.0]} s={1.25} t={t} />
-  <Croc p={[2.4, 0.3, -5.2]} s={-1.0} t={t + 3} c="#4a8a42" />
+  <Croc p={[2.4, 0.3, -5.2]} s={-1.0} t={t + 3} c="#4a8a42" /></group><Crates /><SecCam t={t} />
   <Person p={[-2.55, 0, -0.7]} h={4.0} look={officer2} f={f} pose={{ mood: "shock", arms: "head", lookX: 0.5 }} />
   <Person p={[2.55, 0, -0.7]} h={4.0} look={officer} f={f} pose={{ mood: "worry", arms: "point", armK: 0.9, armR: [-0.9, 0.4], lookX: -0.5 }} />
   {t < 19.55 ? <B k={pop(t, 16.6)} frame="#3f9142" lines={[{ t: "INSIDE: 10 LARGE", s: 90, c: "#9fe8a8" }, { t: "REPTILES", s: 150, c: "#f5f7fa" }]} /> : null}
@@ -159,11 +159,11 @@ const S3 = ({ t, f }: Ctx) => (<>
 </>);
 const S4 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(22.11, 28.8)} impacts={[[22.25, 0.12], [25.35, 0.11], [27.85, 0.09]]} /><Lights warm="#ffe9c4" />
-  <Floor kind="tile" a="#334e31" b="#2a4229" unit={2.6} w={58} d={48} /><Backdrop wall="#1e2a3d" trim="#e23b3b" /><Pond t={t} /><Fence />
-  <Glow p={[0, 6.2, -5]} r={1.15} color="#e23b3b" o={0.55} />
+  <Floor kind="tile" a="#334e31" b="#2a4229" unit={2.6} w={58} d={48} /><Backdrop wall="#1e2a3d" trim="#e23b3b" /><group position={[0, 1.2, 0]}><Pond t={t} /><Fence />
   <Croc p={[0, 0.32, -3.2]} s={1.45} t={t} />
   <Croc p={[-4.6, 0.18, -5.6]} s={0.75} t={t + 2} c="#356b31" />
-  <Croc p={[4.8, 0.18, -5.8]} s={-0.75} t={t + 5} c="#4a8a42" />
+  <Croc p={[4.8, 0.18, -5.8]} s={-0.75} t={t + 5} c="#4a8a42" /></group>
+  <Glow p={[0, 6.2, -5]} r={1.15} color="#e23b3b" o={0.55} />
   <Person p={[-2.6, 0, -0.6]} h={4.0} look={officer} f={f} pose={{ mood: "worry", arms: "chest", lookX: 0.5 }} />
   <Person p={[2.6, 0, -0.6]} h={3.9} look={officer2} f={f} pose={{ mood: "gulp", arms: "down", lookX: -0.5 }} />
   {t < 24.9 ? <B k={pop(t, 22.25)} frame="#e23b3b" lines={[{ t: "THE CHILLING", s: 110, c: "#ff9a9a" }, { t: "CLAIM", s: 160, c: "#f5f7fa" }]} /> : null}
@@ -185,10 +185,10 @@ const S5 = ({ t, f }: Ctx) => (<>
 </>);
 const S6 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(35.83, 45.93)} impacts={[[36.1, 0.09], [38.6, 0.1], [41.3, 0.08], [44.5, 0.08]]} /><Lights warm="#ffe9c4" />
-  <Floor kind="tile" a="#3d5a3a" b="#334e31" unit={2.6} w={60} d={52} /><Backdrop /><Pond t={t} />
-  <Stars p={[0, 10.5, -12]} s={[26, 10]} t={t} />
+  <Floor kind="tile" a="#3d5a3a" b="#334e31" unit={2.6} w={60} d={52} /><Backdrop /><group position={[0, 1.2, 0]}><Pond t={t} />
   <Croc p={[-1.8, 0.3, -3.0]} s={1.25} t={t} />
-  <Croc p={[2.4, 0.3, -5.0]} s={-1.05} t={t + 3} c="#4a8a42" />
+  <Croc p={[2.4, 0.3, -5.0]} s={-1.05} t={t + 3} c="#4a8a42" /></group>
+  <Stars p={[0, 10.5, -12]} s={[26, 10]} t={t} />
   <Person p={[-2.55, 0, -0.7]} h={4.0} look={ranger} f={f} pose={{ mood: "grin", arms: "point", armK: 0.9, armR: [0.9, 0.4], lookX: 0.5 }} />
   <Person p={[0.1, 0, -1.6]} h={4.2} look={officer} f={f} pose={{ mood: "worry", arms: "down", lookX: 0.2 }} />
   <Person p={[2.55, 0, -0.7]} h={3.9} look={suspect} f={f} pose={{ mood: "gulp", arms: "chest", lookX: -0.5 }} />
