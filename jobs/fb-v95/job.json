@@ -1,0 +1,34 @@
+{
+ "composition": "FbV95",
+ "durationInFrames": 1378,
+ "fps": 30,
+ "height": 1280,
+ "job": "fb-v95",
+ "output": "fb-95-10-crocodiles-alleged-body-disposal.mp4",
+ "render": {
+  "concurrency": 3,
+  "gl": "swangle",
+  "scale": 1.5
+ },
+ "stills": {
+  "frames": [
+   15,
+   90,
+   200,
+   330,
+   450,
+   560,
+   700,
+   800,
+   900,
+   1000,
+   1100,
+   1200,
+   1300,
+   1365
+  ],
+  "scale": 0.4
+ },
+ "video": "FB REEL #95 \u2014 10 Crocodiles. Alleged Body Disposal. (Ecuador Milagro raid, Las Aguilas, 10 crocodiles found, alleged victim disposal, Reuters: no evidence provided, 4 arrested; FB 06:00 slot, premake 11 Dec 2026)",
+ "width": 720
+}
