@@ -79,7 +79,7 @@ const S1 = ({ t, f }: Ctx) => (<>
   <Floor kind="marble" a="#241a38" b="#1a1228" unit={2.6} w={58} d={48} /><Carpet t={t} />
   <Person p={[-2.2, 0, -0.9]} h={4.3} look={downey} f={f} pose={{ mood: "grin", arms: "up", lookX: 0.5 }} />
   <Person p={[1.4, 0, -0.9]} h={4.1} look={kathryn} f={f} pose={{ mood: "laugh", arms: "up", lookX: -0.4 }} />
-  <Person p={[3.6, 0, -1.6]} h={4.2} look={simu} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.5 }} />
+  <Person p={[2.9, 0, -1.6]} h={4.2} look={simu} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.5 }} />
   {t < 1.4 ? <B k={pop(t, 0.1)} frame="#e01a36" lines={[{ t: "IRON MAN", s: 140, c: "#ffd36a" }, { t: "IGNORED HIM?", s: 112, c: "#f5f7fa" }]} /> : null}
   {t >= 1.4 && t < 5.6 ? <B k={pop(t, 1.5)} frame="#c9a227" lines={[{ t: "VIRAL CLIP", s: 120, c: "#ffd36a" }, { t: "LONDON PREMIERE", s: 92, c: "#f5f7fa" }]} /> : null}
   {t >= 5.6 ? <B k={pop(t, 5.7)} frame="#e01a36" lines={[{ t: "DOWNEY HUGS", s: 112, c: "#ffd36a" }, { t: "KATHRYN NEWTON", s: 92, c: "#f5f7fa" }]} /> : null}
@@ -87,9 +87,9 @@ const S1 = ({ t, f }: Ctx) => (<>
 const S2 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(7.96, 13.98)} impacts={[[8.1, 0.1], [9.8, 0.1], [11.9, 0.11]]} /><Lights warm="#ffe9c4" />
   <Floor kind="marble" a="#241a38" b="#1a1228" unit={2.6} w={58} d={48} /><Carpet t={t} />
-  <Person p={[-3.1, 0, -0.9]} h={4.3} look={downey} f={f} pose={{ mood: "grin", arms: "point", armK: 0.9, armR: [0.9, 0.5], lookX: 0.6 }} />
+  <Person p={[-2.5, 0, -0.9]} h={4.3} look={downey} f={f} pose={{ mood: "grin", arms: "point", armK: 0.9, armR: [0.9, 0.5], lookX: 0.6 }} />
   <Person p={[0, 0, -1.4]} h={4.2} look={simu} f={f} pose={{ mood: "shock", arms: "head", lookX: -0.4 }} />
-  <Person p={[3.1, 0, -0.9]} h={4.2} look={stan} f={f} pose={{ mood: "laugh", arms: "up", lookX: -0.5 }} />
+  <Person p={[2.5, 0, -0.9]} h={4.2} look={stan} f={f} pose={{ mood: "laugh", arms: "up", lookX: -0.5 }} />
   {t < 9.7 ? <B k={pop(t, 8.1)} frame="#e01a36" lines={[{ t: "WALKED PAST", s: 112, c: "#ff8a9a" }, { t: "SIMU LIU", s: 128, c: "#f5f7fa" }]} /> : null}
   {t >= 9.7 && t < 11.8 ? <B k={pop(t, 9.8)} frame="#c9a227" lines={[{ t: "EMBRACED", s: 120, c: "#ffd36a" }, { t: "SEBASTIAN STAN", s: 92, c: "#f5f7fa" }]} /> : null}
   {t >= 11.8 ? <B k={pop(t, 11.9)} frame="#e01a36" lines={[{ t: "FANS CALLED IT", s: 96, c: "#ff8a9a" }, { t: "A SNUB!", s: 140, c: "#f5f7fa" }]} /> : null}
@@ -107,10 +107,10 @@ const S3 = ({ t, f }: Ctx) => (<>
 const S4 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(19.73, 27.51)} impacts={[[20.0, 0.09], [24.5, 0.09], [26.2, 0.09]]} /><Lights warm="#ffe9c4" />
   <Floor kind="marble" a="#241a38" b="#1a1228" unit={2.6} w={58} d={48} /><Carpet t={t} />
-  <Person p={[-3.2, 0, -1.4]} h={4.2} look={kathryn} f={f} pose={{ mood: "smile", arms: "chest", lookX: 0.5 }} />
+  <Person p={[-2.8, 0, -1.4]} h={4.2} look={kathryn} f={f} pose={{ mood: "smile", arms: "chest", lookX: 0.5 }} />
   <Person p={[-1.6, 0, -0.9]} h={4.3} look={downey} f={f} pose={{ mood: "grin", arms: "shrug", lookX: 0.4 }} />
   <Person p={[1.6, 0, -0.9]} h={4.2} look={simu} f={f} pose={{ mood: "worry", arms: "chest", lookX: -0.4 }} />
-  <Person p={[3.4, 0, -1.4]} h={4.2} look={stan} f={f} pose={{ mood: "smile", arms: "chest", lookX: -0.5 }} />
+  <Person p={[2.8, 0, -1.4]} h={4.2} look={stan} f={f} pose={{ mood: "smile", arms: "chest", lookX: -0.5 }} />
   {t < 23.6 ? <B k={pop(t, 20.0)} frame="#c9a227" lines={[{ t: "JUST WELCOMING", s: 96, c: "#ffd36a" }, { t: "NEW CAST", s: 128, c: "#f5f7fa" }]} /> : null}
   {t >= 23.6 && t < 26.1 ? <B k={pop(t, 24.5)} frame="#8ac8e8" lines={[{ t: "NEW KID", s: 128, c: "#a8d8f0" }, { t: "AT SCHOOL", s: 112, c: "#f5f7fa" }]} /> : null}
   {t >= 26.1 ? <B k={pop(t, 26.2)} frame="#8ac8e8" lines={[{ t: "FORMED", s: 128, c: "#a8d8f0" }, { t: "CLIQUES", s: 128, c: "#f5f7fa" }]} /> : null}
