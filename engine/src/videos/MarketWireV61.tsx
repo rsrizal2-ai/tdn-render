@@ -138,7 +138,7 @@ const S1=({t}:Ctx)=>{const hK=seg(t,1.13,1.68,Easing.out(Easing.back(1.7)));cons
 <Floor kind="tile" a="#241016" b="#1a0b10" unit={2.4} w={60} d={56}/>
 <Box p={[0,6.2,-12.5]} s={[30,12.4,0.4]} color="#30141c" line={0}/>
 <Sign p={[0,17.2,-12]} s={[11.8,0.95]} text="THE MARKET WIRE — DECEMBER" bg="#101828" fg="#ffd36a" size={145} frame="#c9a227"/>
-<Board p={[0,11.2,-10.6]} w={16.0} bg="#2a0f14" frame="#e5233a" lines={[{t:"ZERO BITCOIN",s:140,c:"#ff9a8a"},{t:"GAMESTOP SOLD EVERY COIN",s:72,c:"#f5f7fa"}]}/>
+<Board p={[0,11.2,-10.6]} w={16.0} bg="#2a0f14" frame="#e5233a" lines={[{t:"ZERO BITCOIN",s:140,c:"#ff9a8a"},{t:"GAMESTOP SOLD EVERY COIN",s:58,c:"#f5f7fa"}]}/>
 {hK>0.02&&t<3.93?<group position={[0,7.4,-10.5]} scale={[hK,hK,1]}><Sign p={[0,0,0]} s={[15.5,1.25]} text="QUIETLY SOLD IT ALL" bg="#101828" fg="#8ae8ff" size={210} frame="#38b6d9"/></group>:null}
 {mK>0.02&&t<6.11?<group position={[0,7.4,-10.5]} scale={[mK,mK,1]}><Sign p={[0,0,0]} s={[15.5,1.25]} text="$500M TREASURY BET" bg="#101828" fg="#ffd36a" size={220} frame="#c9a227"/></group>:null}
 {nK>0.02?<group position={[0,7.4,-10.5]} scale={[nK,nK,1]}><Sign p={[0,0,0]} s={[15.5,1.25]} text="NOTHING LEFT" bg="#2a0f14" fg="#ff9a8a" size={250} frame="#e5233a"/></group>:null}
