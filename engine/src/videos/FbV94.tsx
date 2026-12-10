@@ -36,11 +36,11 @@ const Inner: React.FC<{ from: number; first?: boolean; trans: Trans; bg: string;
   const sc = !first && trans === "zoom" ? lerp(1.35, 1, ke) : 1;
   const tx = !first && trans === "whip" ? (1 - ke) * 720 : 0, blur = !first && trans === "whip" ? (1 - ke) * 14 : 0;
   return (
-    <AbsoluteFill style={{ opaexec: first || trans === "flash" || trans === "whip" ? 1 : k, transform: `translateX(${tx}px) scale(${sc})`, background: bg, filter: `saturate(1.32) contrast(1.07) brightness(1.02)${blur > 0.2 ? ` blur(${blur.toFixed(1)}px)` : ""}` }}>
+    <AbsoluteFill style={{ opacity: first || trans === "flash" || trans === "whip" ? 1 : k, transform: `translateX(${tx}px) scale(${sc})`, background: bg, filter: `saturate(1.32) contrast(1.07) brightness(1.02)${blur > 0.2 ? ` blur(${blur.toFixed(1)}px)` : ""}` }}>
       <ThreeCanvas width={720} height={1280} camera={{ fov: 60, position: [0, 2, 8], near: 0.1, far: 200 }} gl={{ antialias: true }}>
         <color attach="background" args={[bg]} />{children({ t, f })}
       </ThreeCanvas>
-      {!first && trans === "flash" ? <AbsoluteFill style={{ background: "#fff", opaexec: 1 - clamp(f / 7) }} /> : null}
+      {!first && trans === "flash" ? <AbsoluteFill style={{ background: "#fff", opacity: 1 - clamp(f / 7) }} /> : null}
     </AbsoluteFill>
   );
 };
@@ -103,7 +103,7 @@ const S3 = ({ t, f }: Ctx) => (<>
   <Person p={[3.0, 0, -0.9]} h={4.2} look={exec2} f={f} pose={{ mood: "gulp", arms: "down", lookX: -0.5 }} />
   {t < 18.3 ? <B k={pop(t, 17.15)} frame="#ffd36a" lines={[{ t: "THE PAYOFF", s: 140, c: "#ffd36a" }, { t: "HE RESIGNED", s: 128, c: "#f5f7fa" }]} /> : null}
   {t >= 18.3 && t < 20.6 ? <B k={pop(t, 18.35)} frame="#e0483e" lines={[{ t: "RESIGNED", s: 150, c: "#ff9a8a" }, { t: "NOVEMBER 11", s: 128, c: "#f5f7fa" }]} /> : null}
-  {t >= 20.6 ? <B k={pop(t, 20.65)} frame="#76b900" lines={[{ t: "BROUGHT BACK", s: 128, c: "#a8e063" }, { t: "11 DAYS LATER", s: 112, c: "#f5f7fa" }]} /> : null}
+  {t >= 20.6 ? <B k={pop(t, 20.65)} frame="#76b900" lines={[{ t: "BROUGHT BACK", s: 100, c: "#a8e063" }, { t: "11 DAYS LATER", s: 112, c: "#f5f7fa" }]} /> : null}
 </>);
 const S4 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(22.48, 29.63)} impacts={[[22.5, 0.1], [24.8, 0.09], [27.3, 0.1]]} /><Lights warm="#ffe9c4" />
@@ -131,7 +131,7 @@ const S6 = ({ t, f }: Ctx) => (<>
   <Person p={[2.7, 0, -0.9]} h={4.2} look={exec} f={f} pose={{ mood: "shock", arms: "head", lookX: -0.4 }} />
   {t < 41.8 ? <B k={pop(t, 38.65)} frame="#76b900" lines={[{ t: "ALL DENY", s: 150, c: "#a8e063" }, { t: "WRONGDOING", s: 128, c: "#f5f7fa" }]} /> : null}
   {t >= 41.8 && t < 44.85 ? <B k={pop(t, 41.85)} frame="#e0483e" lines={[{ t: "SHARES DOWN", s: 128, c: "#ff9a8a" }, { t: "OVER 40%", s: 160, c: "#f5f7fa" }]} /> : null}
-  {t >= 44.85 ? <group position={[0, 8.2, -5.2]} scale={[pop(t, 44.95), pop(t, 44.95), 1]}><Sign p={[0, 0, 0]} s={[12.6, 2.4]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={170} frame="#7a4a8c" /></group> : null}
+  {t >= 44.85 ? <group position={[0, 8.2, -5.2]} scale={[pop(t, 44.95), pop(t, 44.95), 1]}><Sign p={[0, 0, 0]} s={[11.2, 2.2]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={170} frame="#7a4a8c" /></group> : null}
 </>);
 
 const CUTS = [0, 8.26, 17.06, 22.48, 29.63, 38.58, 46.52];
