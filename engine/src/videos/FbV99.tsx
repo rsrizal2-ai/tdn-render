@@ -72,8 +72,8 @@ const K = (a: number, b: number): Key[] => [{ t: a, pos: [0, 4.4, 11.6], look: [
 const S1 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(0, 6.32)} impacts={[[0.2, 0.12], [2.4, 0.1], [4.6, 0.08]]} /><Lights warm="#ffe9c4" />
   <Floor kind="tile" a="#4a4234" b="#3c362a" unit={2.6} w={58} d={48} /><School /><Sun t={t} />
-  <Person p={[-2.7, 0, -0.9]} h={4.4} look={parent} f={f} pose={{ mood: "shock", arms: "head", lookX: 0.5 }} />
-  <Person p={[2.7, 0, -0.9]} h={4.4} look={officer} f={f} pose={{ mood: "worry", arms: "chest", lookX: -0.5 }} />
+  <Person p={[-2.35, 0, -0.9]} h={4.4} look={parent} f={f} pose={{ mood: "shock", arms: "head", lookX: 0.5 }} />
+  <Person p={[-2.35, 0, -0.9]} h={4.4} look={officer} f={f} pose={{ mood: "worry", arms: "chest", lookX: -0.5 }} />
   {t < 2.4 ? <B k={pop(t, 0.1)} frame="#e74c3c" lines={[{ t: "25 STUDENTS", s: 140, c: "#ffd36a" }, { t: "TAKEN", s: 150, c: "#f5f7fa" }]} /> : null}
   {t >= 2.4 && t < 4.5 ? <B k={pop(t, 2.5)} frame="#e74c3c" lines={[{ t: "1 TEACHER", s: 132, c: "#ff9a8a" }, { t: "DEAD", s: 150, c: "#f5f7fa" }]} /> : null}
   {t >= 4.5 ? <B k={pop(t, 4.6)} frame="#ffd36a" lines={[{ t: "NIGERIA SCHOOL RAID", s: 84, c: "#ffd36a" }, { t: "SEARCH STILL ON", s: 104, c: "#f5f7fa" }]} /> : null}
@@ -81,8 +81,8 @@ const S1 = ({ t, f }: Ctx) => (<>
 const S2 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(6.32, 14.27)} impacts={[[6.5, 0.09], [8.7, 0.1], [12.8, 0.09]]} /><Lights warm="#fff2d8" />
   <Floor kind="tile" a="#4a4234" b="#3c362a" unit={2.6} w={58} d={48} /><School /><Sun t={t} />
-  <Person p={[-2.7, 0, -0.9]} h={4.4} look={officer} f={f} pose={{ mood: "worry", arms: "point", armK: 0.9, armR: [0.9, 0.5], lookX: 0.5 }} />
-  <Person p={[2.7, 0, -0.9]} h={4.4} look={parent} f={f} pose={{ mood: "gulp", arms: "chest", lookX: -0.5 }} />
+  <Person p={[-2.35, 0, -0.9]} h={4.4} look={officer} f={f} pose={{ mood: "worry", arms: "point", armK: 0.9, armR: [0.9, 0.5], lookX: 0.5 }} />
+  <Person p={[-2.35, 0, -0.9]} h={4.4} look={parent} f={f} pose={{ mood: "gulp", arms: "chest", lookX: -0.5 }} />
   {t < 8.7 ? <B k={pop(t, 6.5)} frame="#c9a227" lines={[{ t: "UNIDENTIFIED", s: 112, c: "#ffd36a" }, { t: "ARMED MEN", s: 120, c: "#f5f7fa" }]} /> : null}
   {t >= 8.7 && t < 12.1 ? <B k={pop(t, 8.8)} frame="#c9a227" lines={[{ t: "AGUNBELEWO SCHOOL", s: 84, c: "#ffd36a" }, { t: "KOGI STATE · TUESDAY", s: 80, c: "#f5f7fa" }]} /> : null}
   {t >= 12.1 ? <B k={pop(t, 12.25)} frame="#e74c3c" lines={[{ t: "85 STUDENTS", s: 128, c: "#ffd36a" }, { t: "SOME FLED", s: 118, c: "#f5f7fa" }]} /> : null}
@@ -91,8 +91,8 @@ const S3 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(14.27, 22.47)} impacts={[[14.4, 0.1], [16.2, 0.1], [19.4, 0.13]]} /><Lights warm="#eaf4ff" />
   <Floor kind="tile" a="#2c3444" b="#222836" unit={2.6} w={58} d={48} /><School dark />
   <Glow p={[0, 6.4, -5]} r={1.1} color="#ffd36a" o={0.55} />
-  <Person p={[-2.7, 0, -0.9]} h={4.4} look={officer} f={f} pose={{ mood: "worry", arms: "point", armK: 0.9, armR: [0.9, 0.5], lookX: 0.5 }} />
-  <Person p={[2.7, 0, -0.9]} h={4.4} look={parent} f={f} pose={{ mood: "shock", arms: "head", lookX: -0.5 }} />
+  <Person p={[-2.35, 0, -0.9]} h={4.4} look={officer} f={f} pose={{ mood: "worry", arms: "point", armK: 0.9, armR: [0.9, 0.5], lookX: 0.5 }} />
+  <Person p={[-2.35, 0, -0.9]} h={4.4} look={parent} f={f} pose={{ mood: "shock", arms: "head", lookX: -0.5 }} />
   {t < 16.1 ? <B k={pop(t, 14.4)} frame="#ffd36a" lines={[{ t: "THE COUNT", s: 120, c: "#ffd36a" }, { t: "CHANGED", s: 132, c: "#f5f7fa" }]} /> : null}
   {t >= 16.1 && t < 19.3 ? <B k={pop(t, 16.25)} frame="#9b7ede" lines={[{ t: "FIRST COUNT", s: 104, c: "#c9b8ff" }, { t: "19 MISSING", s: 132, c: "#f5f7fa" }]} /> : null}
   {t >= 19.3 && t < 20.6 ? <B k={pop(t, 19.45)} frame="#e74c3c" lines={[{ t: "RECOUNTED", s: 112, c: "#ff9a8a" }, { t: "25", s: 190, c: "#ffd36a" }]} /> : null}
@@ -103,8 +103,8 @@ const S4 = ({ t, f }: Ctx) => (<>
   <Floor kind="tile" a="#342c38" b="#28222c" unit={2.6} w={58} d={48} /><School dark />
   <Glow p={[0, 1.6, -3.2]} r={0.85} color="#ffb84d" o={0.8} />
   <Box p={[0, 0.9, -3.2]} s={[0.35, 1.1, 0.35]} color="#f5f0e0" line={1} />
-  <Person p={[-2.9, 0, -0.9]} h={4.4} look={teacher} f={f} pose={{ mood: "worry", arms: "chest", lookX: 0.5 }} />
-  <Person p={[2.9, 0, -0.9]} h={4.4} look={officer} f={f} pose={{ mood: "gulp", arms: "down", lookX: -0.5 }} />
+  <Person p={[-2.45, 0, -0.9]} h={4.4} look={teacher} f={f} pose={{ mood: "worry", arms: "chest", lookX: 0.5 }} />
+  <Person p={[-2.45, 0, -0.9]} h={4.4} look={officer} f={f} pose={{ mood: "gulp", arms: "down", lookX: -0.5 }} />
   {t < 24.6 ? <B k={pop(t, 22.6)} frame="#c9a227" lines={[{ t: "TEACHER SEUN", s: 112, c: "#ffd36a" }, { t: "ABRAHAM KILLED", s: 104, c: "#f5f7fa" }]} /> : null}
   {t >= 24.6 && t < 28.6 ? <B k={pop(t, 24.7)} frame="#e74c3c" lines={[{ t: "NO CLAIM", s: 128, c: "#ff9a8a" }, { t: "ATTACKERS UNKNOWN", s: 84, c: "#f5f7fa" }]} /> : null}
   {t >= 28.6 ? <B k={pop(t, 28.75)} frame="#2ecc71" lines={[{ t: "SEARCH UNDER WAY", s: 92, c: "#8affc1" }, { t: "FAMILIES WAIT", s: 112, c: "#f5f7fa" }]} /> : null}
@@ -112,8 +112,8 @@ const S4 = ({ t, f }: Ctx) => (<>
 const S5 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(32.63, 38.94)} impacts={[[32.8, 0.1], [35.9, 0.1]]} /><Lights warm="#e8e2ff" />
   <Floor kind="tile" a="#2c2838" b="#211e2c" unit={2.6} w={58} d={48} /><School dark />
-  <Person p={[-2.7, 0, -0.9]} h={4.4} look={parent} f={f} pose={{ mood: "gulp", arms: "chest", lookX: 0.5 }} />
-  <Person p={[2.7, 0, -0.9]} h={4.4} look={officer} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.5 }} />
+  <Person p={[-2.35, 0, -0.9]} h={4.4} look={parent} f={f} pose={{ mood: "gulp", arms: "chest", lookX: 0.5 }} />
+  <Person p={[-2.35, 0, -0.9]} h={4.4} look={officer} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.5 }} />
   {t < 35.8 ? <B k={pop(t, 32.8)} frame="#9b7ede" lines={[{ t: "SCHOOL ABDUCTIONS", s: 88, c: "#c9b8ff" }, { t: "COMMON IN NIGERIA", s: 84, c: "#f5f7fa" }]} /> : null}
   {t >= 35.8 ? <B k={pop(t, 35.9)} frame="#e74c3c" lines={[{ t: "PRESSURE GOVERNMENT", s: 76, c: "#ff9a8a" }, { t: "DEMAND RANSOMS", s: 96, c: "#f5f7fa" }]} /> : null}
 </>);
@@ -121,8 +121,8 @@ const S6 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(38.94, 44.88)} impacts={[[39.1, 0.1], [42.2, 0.1], [43.7, 0.09]]} /><Lights warm="#ffe9c4" />
   <Floor kind="tile" a="#2c3444" b="#222836" unit={2.6} w={60} d={52} /><School dark /><Stars p={[0, 10.5, -12]} s={[26, 10]} t={t} />
   <Glow p={[0, 1.6, -3.2]} r={0.8} color="#ffb84d" o={0.7} />
-  <Person p={[-2.7, 0, -0.9]} h={4.4} look={parent} f={f} pose={{ mood: "worry", arms: "chest", lookX: 0.4 }} />
-  <Person p={[2.7, 0, -0.9]} h={4.4} look={officer} f={f} pose={{ mood: "gulp", arms: "down", lookX: -0.4 }} />
+  <Person p={[-2.35, 0, -0.9]} h={4.4} look={parent} f={f} pose={{ mood: "worry", arms: "chest", lookX: 0.4 }} />
+  <Person p={[-2.35, 0, -0.9]} h={4.4} look={officer} f={f} pose={{ mood: "gulp", arms: "down", lookX: -0.4 }} />
   {t < 42.1 ? <B k={pop(t, 39.1)} frame="#e74c3c" lines={[{ t: "40+ IN BORNO", s: 120, c: "#ff9a8a" }, { t: "SINCE MAY", s: 128, c: "#f5f7fa" }]} /> : null}
   {t >= 42.1 && t < 43.55 ? <B k={pop(t, 42.25)} frame="#c9a227" lines={[{ t: "STILL IN", s: 112, c: "#ffd36a" }, { t: "CAPTIVITY", s: 128, c: "#f5f7fa" }]} /> : null}
   {t >= 43.55 ? <group position={[0, 8.2, -5.2]} scale={[pop(t, 43.65), pop(t, 43.65), 1]}><Sign p={[0, 0, 0]} s={[12.6, 2.4]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={170} frame="#7a4a8c" /></group> : null}
