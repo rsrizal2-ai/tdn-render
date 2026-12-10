@@ -1,0 +1,647 @@
+[
+ {
+  "word": "One",
+  "start": 0.0,
+  "end": 0.39
+ },
+ {
+  "word": "dollar",
+  "start": 0.39,
+  "end": 0.69
+ },
+ {
+  "word": "a",
+  "start": 0.69,
+  "end": 0.72
+ },
+ {
+  "word": "year",
+  "start": 0.72,
+  "end": 1.15
+ },
+ {
+  "word": "That",
+  "start": 1.15,
+  "end": 1.41
+ },
+ {
+  "word": "is",
+  "start": 1.41,
+  "end": 1.67
+ },
+ {
+  "word": "Nvidia",
+  "start": 1.67,
+  "end": 2.08
+ },
+ {
+  "word": "CEO",
+  "start": 2.08,
+  "end": 2.59
+ },
+ {
+  "word": "Jensen",
+  "start": 2.59,
+  "end": 2.96
+ },
+ {
+  "word": "Huang's",
+  "start": 2.96,
+  "end": 3.29
+ },
+ {
+  "word": "new",
+  "start": 3.29,
+  "end": 3.64
+ },
+ {
+  "word": "salary",
+  "start": 3.64,
+  "end": 4.1
+ },
+ {
+  "word": "and",
+  "start": 4.1,
+  "end": 4.42
+ },
+ {
+  "word": "he",
+  "start": 4.42,
+  "end": 4.5
+ },
+ {
+  "word": "also",
+  "start": 4.5,
+  "end": 4.74
+ },
+ {
+  "word": "forfeited",
+  "start": 4.74,
+  "end": 5.19
+ },
+ {
+  "word": "one",
+  "start": 5.19,
+  "end": 5.28
+ },
+ {
+  "word": "hundred",
+  "start": 5.28,
+  "end": 5.88
+ },
+ {
+  "word": "eighty-nine",
+  "start": 5.88,
+  "end": 6.36
+ },
+ {
+  "word": "million",
+  "start": 6.36,
+  "end": 6.92
+ },
+ {
+  "word": "dollars",
+  "start": 6.92,
+  "end": 7.33
+ },
+ {
+  "word": "in",
+  "start": 7.33,
+  "end": 7.41
+ },
+ {
+  "word": "share",
+  "start": 7.41,
+  "end": 7.73
+ },
+ {
+  "word": "awards",
+  "start": 7.73,
+  "end": 8.26
+ },
+ {
+  "word": "Filings",
+  "start": 8.26,
+  "end": 8.68
+ },
+ {
+  "word": "disclosed",
+  "start": 8.68,
+  "end": 9.06
+ },
+ {
+  "word": "Wednesday",
+  "start": 9.06,
+  "end": 9.52
+ },
+ {
+  "word": "cut",
+  "start": 9.52,
+  "end": 9.79
+ },
+ {
+  "word": "his",
+  "start": 9.79,
+  "end": 9.95
+ },
+ {
+  "word": "base",
+  "start": 9.95,
+  "end": 10.23
+ },
+ {
+  "word": "pay",
+  "start": 10.23,
+  "end": 10.45
+ },
+ {
+  "word": "from",
+  "start": 10.45,
+  "end": 10.73
+ },
+ {
+  "word": "one",
+  "start": 10.73,
+  "end": 11.07
+ },
+ {
+  "word": "point",
+  "start": 11.07,
+  "end": 11.31
+ },
+ {
+  "word": "five",
+  "start": 11.31,
+  "end": 11.69
+ },
+ {
+  "word": "million",
+  "start": 11.69,
+  "end": 11.99
+ },
+ {
+  "word": "dollars",
+  "start": 11.99,
+  "end": 12.35
+ },
+ {
+  "word": "to",
+  "start": 12.35,
+  "end": 12.48
+ },
+ {
+  "word": "one",
+  "start": 12.48,
+  "end": 12.97
+ },
+ {
+  "word": "dollar",
+  "start": 12.97,
+  "end": 13.45
+ },
+ {
+  "word": "with",
+  "start": 13.45,
+  "end": 13.69
+ },
+ {
+  "word": "no",
+  "start": 13.69,
+  "end": 13.98
+ },
+ {
+  "word": "cash",
+  "start": 13.98,
+  "end": 14.27
+ },
+ {
+  "word": "bonuses",
+  "start": 14.27,
+  "end": 14.79
+ },
+ {
+  "word": "or",
+  "start": 14.79,
+  "end": 14.95
+ },
+ {
+  "word": "new",
+  "start": 14.95,
+  "end": 15.21
+ },
+ {
+  "word": "equity",
+  "start": 15.21,
+  "end": 15.55
+ },
+ {
+  "word": "through",
+  "start": 15.55,
+  "end": 15.85
+ },
+ {
+  "word": "early",
+  "start": 15.85,
+  "end": 16.13
+ },
+ {
+  "word": "twenty",
+  "start": 16.13,
+  "end": 16.39
+ },
+ {
+  "word": "twenty-eight",
+  "start": 16.39,
+  "end": 17.06
+ },
+ {
+  "word": "Here",
+  "start": 17.06,
+  "end": 17.34
+ },
+ {
+  "word": "is",
+  "start": 17.34,
+  "end": 17.42
+ },
+ {
+  "word": "the",
+  "start": 17.42,
+  "end": 17.49
+ },
+ {
+  "word": "payoff",
+  "start": 17.49,
+  "end": 18.03
+ },
+ {
+  "word": "Huang",
+  "start": 18.03,
+  "end": 18.32
+ },
+ {
+  "word": "resigned",
+  "start": 18.32,
+  "end": 18.83
+ },
+ {
+  "word": "November",
+  "start": 18.83,
+  "end": 19.21
+ },
+ {
+  "word": "eleventh",
+  "start": 19.21,
+  "end": 19.77
+ },
+ {
+  "word": "then",
+  "start": 19.77,
+  "end": 20.14
+ },
+ {
+  "word": "the",
+  "start": 20.14,
+  "end": 20.26
+ },
+ {
+  "word": "board",
+  "start": 20.26,
+  "end": 20.64
+ },
+ {
+  "word": "brought",
+  "start": 20.64,
+  "end": 20.83
+ },
+ {
+  "word": "him",
+  "start": 20.83,
+  "end": 20.94
+ },
+ {
+  "word": "back",
+  "start": 20.94,
+  "end": 21.16
+ },
+ {
+  "word": "eleven",
+  "start": 21.16,
+  "end": 21.7
+ },
+ {
+  "word": "days",
+  "start": 21.7,
+  "end": 21.97
+ },
+ {
+  "word": "later",
+  "start": 21.97,
+  "end": 22.48
+ },
+ {
+  "word": "The",
+  "start": 22.48,
+  "end": 22.57
+ },
+ {
+  "word": "scandal",
+  "start": 22.57,
+  "end": 23.0
+ },
+ {
+  "word": "centers",
+  "start": 23.0,
+  "end": 23.39
+ },
+ {
+  "word": "on",
+  "start": 23.39,
+  "end": 23.6
+ },
+ {
+  "word": "his",
+  "start": 23.6,
+  "end": 23.77
+ },
+ {
+  "word": "affair",
+  "start": 23.77,
+  "end": 24.17
+ },
+ {
+  "word": "with",
+  "start": 24.17,
+  "end": 24.32
+ },
+ {
+  "word": "a",
+  "start": 24.32,
+  "end": 24.46
+ },
+ {
+  "word": "former",
+  "start": 24.46,
+  "end": 24.79
+ },
+ {
+  "word": "Megaspeed",
+  "start": 24.79,
+  "end": 25.37
+ },
+ {
+  "word": "executive",
+  "start": 25.37,
+  "end": 25.87
+ },
+ {
+  "word": "whom",
+  "start": 26.14,
+  "end": 26.41
+ },
+ {
+  "word": "officials",
+  "start": 26.41,
+  "end": 26.78
+ },
+ {
+  "word": "reportedly",
+  "start": 26.78,
+  "end": 27.33
+ },
+ {
+  "word": "suspect",
+  "start": 27.33,
+  "end": 27.74
+ },
+ {
+  "word": "of",
+  "start": 27.74,
+  "end": 27.87
+ },
+ {
+  "word": "links",
+  "start": 27.87,
+  "end": 28.15
+ },
+ {
+  "word": "to",
+  "start": 28.15,
+  "end": 28.34
+ },
+ {
+  "word": "Chinese",
+  "start": 28.34,
+  "end": 28.81
+ },
+ {
+  "word": "intelligence",
+  "start": 28.81,
+  "end": 29.45
+ },
+ {
+  "word": "Megaspeed",
+  "start": 29.63,
+  "end": 30.12
+ },
+ {
+  "word": "is",
+  "start": 30.12,
+  "end": 30.3
+ },
+ {
+  "word": "also",
+  "start": 30.3,
+  "end": 30.69
+ },
+ {
+  "word": "suspected",
+  "start": 30.69,
+  "end": 31.15
+ },
+ {
+  "word": "of",
+  "start": 31.15,
+  "end": 31.32
+ },
+ {
+  "word": "helping",
+  "start": 31.32,
+  "end": 31.67
+ },
+ {
+  "word": "advanced",
+  "start": 31.67,
+  "end": 32.15
+ },
+ {
+  "word": "Nvidia",
+  "start": 32.15,
+  "end": 32.49
+ },
+ {
+  "word": "chips",
+  "start": 32.49,
+  "end": 32.78
+ },
+ {
+  "word": "reach",
+  "start": 32.78,
+  "end": 33.06
+ },
+ {
+  "word": "China",
+  "start": 33.06,
+  "end": 33.49
+ },
+ {
+  "word": "despite",
+  "start": 33.64,
+  "end": 34.14
+ },
+ {
+  "word": "export",
+  "start": 34.14,
+  "end": 34.55
+ },
+ {
+  "word": "controls",
+  "start": 34.55,
+  "end": 35.01
+ },
+ {
+  "word": "Huang",
+  "start": 35.21,
+  "end": 35.61
+ },
+ {
+  "word": "admitted",
+  "start": 35.61,
+  "end": 36.01
+ },
+ {
+  "word": "infidelity",
+  "start": 36.01,
+  "end": 36.65
+ },
+ {
+  "word": "denied",
+  "start": 36.77,
+  "end": 37.22
+ },
+ {
+  "word": "sharing",
+  "start": 37.22,
+  "end": 37.55
+ },
+ {
+  "word": "confidential",
+  "start": 37.55,
+  "end": 38.04
+ },
+ {
+  "word": "information",
+  "start": 38.04,
+  "end": 38.58
+ },
+ {
+  "word": "and",
+  "start": 38.58,
+  "end": 38.95
+ },
+ {
+  "word": "Beijing",
+  "start": 38.95,
+  "end": 39.65
+ },
+ {
+  "word": "Nvidia",
+  "start": 39.65,
+  "end": 40.04
+ },
+ {
+  "word": "and",
+  "start": 40.04,
+  "end": 40.17
+ },
+ {
+  "word": "Megaspeed",
+  "start": 40.17,
+  "end": 40.72
+ },
+ {
+  "word": "deny",
+  "start": 40.72,
+  "end": 41.1
+ },
+ {
+  "word": "wrongdoing",
+  "start": 41.1,
+  "end": 41.63
+ },
+ {
+  "word": "Nvidia",
+  "start": 41.8,
+  "end": 42.13
+ },
+ {
+  "word": "shares",
+  "start": 42.13,
+  "end": 42.49
+ },
+ {
+  "word": "are",
+  "start": 42.49,
+  "end": 42.56
+ },
+ {
+  "word": "down",
+  "start": 42.56,
+  "end": 42.92
+ },
+ {
+  "word": "over",
+  "start": 42.92,
+  "end": 43.08
+ },
+ {
+  "word": "forty",
+  "start": 43.08,
+  "end": 43.57
+ },
+ {
+  "word": "percent",
+  "start": 43.57,
+  "end": 44.03
+ },
+ {
+  "word": "since",
+  "start": 44.03,
+  "end": 44.24
+ },
+ {
+  "word": "October",
+  "start": 44.24,
+  "end": 44.69
+ },
+ {
+  "word": "The",
+  "start": 44.9,
+  "end": 45.08
+ },
+ {
+  "word": "Daily",
+  "start": 45.08,
+  "end": 45.56
+ },
+ {
+  "word": "Toon",
+  "start": 45.56,
+  "end": 45.96
+ },
+ {
+  "word": "News",
+  "start": 45.96,
+  "end": 46.52
+ }
+]

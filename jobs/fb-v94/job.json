@@ -1,0 +1,12 @@
+{
+ "composition": "FbV94",
+ "durationInFrames": 1398,
+ "fps": 30,
+ "height": 1280,
+ "job": "fb-v94",
+ "output": "fb-94-1-salary-189-million-gone.mp4",
+ "render": {"concurrency": 3, "gl": "swangle", "scale": 1.5},
+ "stills": {"frames": [15, 90, 180, 270, 360, 450, 540, 630, 720, 810, 900, 990, 1080, 1170, 1260, 1350, 1385], "scale": 0.4},
+ "video": "FB REEL #94 - $1 Salary. $189 Million Gone. (Nvidia CEO Jensen Huang pay cut to $1/yr, forfeited $189M awards, resigned Nov 11 reinstated 11 days later, alleged spy/chip claims denied, shares down >40% since Oct; FB 04:00 slot, premake 11 Dec 2026)",
+ "width": 720
+}
