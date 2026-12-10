@@ -1,0 +1,797 @@
+[
+ {
+  "word": "Zero",
+  "start": 0.09,
+  "end": 0.47
+ },
+ {
+  "word": "Bitcoin",
+  "start": 0.47,
+  "end": 1.13
+ },
+ {
+  "word": "GameStop",
+  "start": 1.13,
+  "end": 1.57
+ },
+ {
+  "word": "quietly",
+  "start": 1.57,
+  "end": 2.07
+ },
+ {
+  "word": "sold",
+  "start": 2.07,
+  "end": 2.43
+ },
+ {
+  "word": "every",
+  "start": 2.43,
+  "end": 2.83
+ },
+ {
+  "word": "coin",
+  "start": 2.83,
+  "end": 3.08
+ },
+ {
+  "word": "it",
+  "start": 3.08,
+  "end": 3.15
+ },
+ {
+  "word": "had",
+  "start": 3.15,
+  "end": 3.54
+ },
+ {
+  "word": "ending",
+  "start": 3.54,
+  "end": 3.82
+ },
+ {
+  "word": "a",
+  "start": 3.82,
+  "end": 3.93
+ },
+ {
+  "word": "five-hundred-million-dollar",
+  "start": 3.93,
+  "end": 5.31
+ },
+ {
+  "word": "treasury",
+  "start": 5.31,
+  "end": 5.7
+ },
+ {
+  "word": "bet",
+  "start": 5.7,
+  "end": 5.92
+ },
+ {
+  "word": "with",
+  "start": 5.92,
+  "end": 6.11
+ },
+ {
+  "word": "nothing",
+  "start": 6.11,
+  "end": 6.6
+ },
+ {
+  "word": "left",
+  "start": 6.6,
+  "end": 7.06
+ },
+ {
+  "word": "Its",
+  "start": 7.06,
+  "end": 7.24
+ },
+ {
+  "word": "filing",
+  "start": 7.24,
+  "end": 7.61
+ },
+ {
+  "word": "for",
+  "start": 7.61,
+  "end": 7.7
+ },
+ {
+  "word": "the",
+  "start": 7.7,
+  "end": 7.77
+ },
+ {
+  "word": "quarter",
+  "start": 7.77,
+  "end": 8.12
+ },
+ {
+  "word": "ended",
+  "start": 8.12,
+  "end": 8.46
+ },
+ {
+  "word": "October",
+  "start": 8.46,
+  "end": 8.81
+ },
+ {
+  "word": "thirty-first",
+  "start": 8.81,
+  "end": 9.49
+ },
+ {
+  "word": "says",
+  "start": 9.49,
+  "end": 9.85
+ },
+ {
+  "word": "GameStop",
+  "start": 9.85,
+  "end": 10.31
+ },
+ {
+  "word": "sold",
+  "start": 10.31,
+  "end": 10.52
+ },
+ {
+  "word": "about",
+  "start": 10.52,
+  "end": 10.79
+ },
+ {
+  "word": "three",
+  "start": 10.79,
+  "end": 11.14
+ },
+ {
+  "word": "thousand",
+  "start": 11.14,
+  "end": 11.61
+ },
+ {
+  "word": "eight",
+  "start": 11.61,
+  "end": 11.8
+ },
+ {
+  "word": "hundred",
+  "start": 11.8,
+  "end": 12.05
+ },
+ {
+  "word": "fifty-eight",
+  "start": 12.05,
+  "end": 12.58
+ },
+ {
+  "word": "Bitcoin",
+  "start": 12.58,
+  "end": 13.09
+ },
+ {
+  "word": "for",
+  "start": 13.09,
+  "end": 13.43
+ },
+ {
+  "word": "three",
+  "start": 13.43,
+  "end": 13.73
+ },
+ {
+  "word": "hundred",
+  "start": 13.73,
+  "end": 14.0
+ },
+ {
+  "word": "twenty-eight",
+  "start": 14.0,
+  "end": 14.5
+ },
+ {
+  "word": "point",
+  "start": 14.5,
+  "end": 14.73
+ },
+ {
+  "word": "seven",
+  "start": 14.73,
+  "end": 15.11
+ },
+ {
+  "word": "million",
+  "start": 15.11,
+  "end": 15.67
+ },
+ {
+  "word": "dollars",
+  "start": 15.67,
+  "end": 16.13
+ },
+ {
+  "word": "and",
+  "start": 16.27,
+  "end": 16.53
+ },
+ {
+  "word": "delivered",
+  "start": 16.53,
+  "end": 16.85
+ },
+ {
+  "word": "about",
+  "start": 16.85,
+  "end": 17.24
+ },
+ {
+  "word": "eight",
+  "start": 17.24,
+  "end": 17.42
+ },
+ {
+  "word": "hundred",
+  "start": 17.42,
+  "end": 17.66
+ },
+ {
+  "word": "sixty-four",
+  "start": 17.66,
+  "end": 18.29
+ },
+ {
+  "word": "more",
+  "start": 18.29,
+  "end": 18.65
+ },
+ {
+  "word": "to",
+  "start": 18.65,
+  "end": 18.8
+ },
+ {
+  "word": "settle",
+  "start": 18.8,
+  "end": 19.08
+ },
+ {
+  "word": "covered",
+  "start": 19.08,
+  "end": 19.39
+ },
+ {
+  "word": "calls",
+  "start": 19.39,
+  "end": 19.8
+ },
+ {
+  "word": "Here",
+  "start": 19.98,
+  "end": 20.17
+ },
+ {
+  "word": "is",
+  "start": 20.17,
+  "end": 20.25
+ },
+ {
+  "word": "the",
+  "start": 20.25,
+  "end": 20.32
+ },
+ {
+  "word": "payoff",
+  "start": 20.32,
+  "end": 20.69
+ },
+ {
+  "word": "counting",
+  "start": 20.82,
+  "end": 21.32
+ },
+ {
+  "word": "eighteen",
+  "start": 21.32,
+  "end": 21.79
+ },
+ {
+  "word": "point",
+  "start": 21.79,
+  "end": 22.02
+ },
+ {
+  "word": "two",
+  "start": 22.02,
+  "end": 22.25
+ },
+ {
+  "word": "million",
+  "start": 22.25,
+  "end": 22.79
+ },
+ {
+  "word": "in",
+  "start": 22.79,
+  "end": 22.91
+ },
+ {
+  "word": "option",
+  "start": 22.91,
+  "end": 23.26
+ },
+ {
+  "word": "premium",
+  "start": 23.26,
+  "end": 23.61
+ },
+ {
+  "word": "one",
+  "start": 23.79,
+  "end": 23.98
+ },
+ {
+  "word": "estimate",
+  "start": 23.98,
+  "end": 24.33
+ },
+ {
+  "word": "puts",
+  "start": 24.33,
+  "end": 24.56
+ },
+ {
+  "word": "the",
+  "start": 24.56,
+  "end": 24.75
+ },
+ {
+  "word": "total",
+  "start": 24.75,
+  "end": 25.09
+ },
+ {
+  "word": "return",
+  "start": 25.09,
+  "end": 25.5
+ },
+ {
+  "word": "near",
+  "start": 25.5,
+  "end": 25.76
+ },
+ {
+  "word": "three",
+  "start": 25.76,
+  "end": 26.11
+ },
+ {
+  "word": "hundred",
+  "start": 26.11,
+  "end": 26.34
+ },
+ {
+  "word": "forty-seven",
+  "start": 26.34,
+  "end": 27.05
+ },
+ {
+  "word": "million",
+  "start": 27.05,
+  "end": 27.69
+ },
+ {
+  "word": "a",
+  "start": 27.69,
+  "end": 27.77
+ },
+ {
+  "word": "shortfall",
+  "start": 27.77,
+  "end": 28.31
+ },
+ {
+  "word": "of",
+  "start": 28.31,
+  "end": 28.46
+ },
+ {
+  "word": "roughly",
+  "start": 28.46,
+  "end": 28.92
+ },
+ {
+  "word": "one",
+  "start": 28.92,
+  "end": 29.24
+ },
+ {
+  "word": "hundred",
+  "start": 29.24,
+  "end": 29.5
+ },
+ {
+  "word": "fifty-three",
+  "start": 29.5,
+  "end": 30.21
+ },
+ {
+  "word": "million",
+  "start": 30.21,
+  "end": 30.54
+ },
+ {
+  "word": "dollars",
+  "start": 30.54,
+  "end": 30.96
+ },
+ {
+  "word": "GameStop",
+  "start": 31.14,
+  "end": 31.57
+ },
+ {
+  "word": "bought",
+  "start": 31.57,
+  "end": 31.78
+ },
+ {
+  "word": "four",
+  "start": 31.78,
+  "end": 32.12
+ },
+ {
+  "word": "thousand",
+  "start": 32.12,
+  "end": 32.52
+ },
+ {
+  "word": "seven",
+  "start": 32.52,
+  "end": 32.9
+ },
+ {
+  "word": "hundred",
+  "start": 32.9,
+  "end": 33.19
+ },
+ {
+  "word": "ten",
+  "start": 33.19,
+  "end": 33.51
+ },
+ {
+  "word": "Bitcoin",
+  "start": 33.51,
+  "end": 33.96
+ },
+ {
+  "word": "in",
+  "start": 33.96,
+  "end": 34.1
+ },
+ {
+  "word": "May",
+  "start": 34.1,
+  "end": 34.39
+ },
+ {
+  "word": "twenty",
+  "start": 34.39,
+  "end": 34.64
+ },
+ {
+  "word": "twenty-five",
+  "start": 34.64,
+  "end": 35.2
+ },
+ {
+  "word": "averaging",
+  "start": 35.36,
+  "end": 35.72
+ },
+ {
+  "word": "about",
+  "start": 35.72,
+  "end": 35.99
+ },
+ {
+  "word": "one",
+  "start": 35.99,
+  "end": 36.29
+ },
+ {
+  "word": "hundred",
+  "start": 36.29,
+  "end": 36.52
+ },
+ {
+  "word": "six",
+  "start": 36.52,
+  "end": 36.88
+ },
+ {
+  "word": "thousand",
+  "start": 36.88,
+  "end": 37.21
+ },
+ {
+  "word": "dollars",
+  "start": 37.21,
+  "end": 37.51
+ },
+ {
+  "word": "a",
+  "start": 37.51,
+  "end": 37.54
+ },
+ {
+  "word": "coin",
+  "start": 37.54,
+  "end": 38.1
+ },
+ {
+  "word": "then",
+  "start": 38.1,
+  "end": 38.31
+ },
+ {
+  "word": "sold",
+  "start": 38.31,
+  "end": 38.77
+ },
+ {
+  "word": "near",
+  "start": 38.77,
+  "end": 39.15
+ },
+ {
+  "word": "eighty-five",
+  "start": 39.15,
+  "end": 39.63
+ },
+ {
+  "word": "thousand",
+  "start": 39.63,
+  "end": 40.01
+ },
+ {
+  "word": "two",
+  "start": 40.01,
+  "end": 40.26
+ },
+ {
+  "word": "hundred",
+  "start": 40.26,
+  "end": 40.74
+ },
+ {
+  "word": "roughly",
+  "start": 40.74,
+  "end": 41.06
+ },
+ {
+  "word": "twenty",
+  "start": 41.06,
+  "end": 41.53
+ },
+ {
+  "word": "percent",
+  "start": 41.53,
+  "end": 41.88
+ },
+ {
+  "word": "below",
+  "start": 41.88,
+  "end": 42.1
+ },
+ {
+  "word": "cost",
+  "start": 42.1,
+  "end": 42.68
+ },
+ {
+  "word": "By",
+  "start": 42.68,
+  "end": 42.83
+ },
+ {
+  "word": "December",
+  "start": 42.83,
+  "end": 43.25
+ },
+ {
+  "word": "eighth",
+  "start": 43.25,
+  "end": 43.7
+ },
+ {
+  "word": "Bitcoin",
+  "start": 43.7,
+  "end": 44.17
+ },
+ {
+  "word": "near",
+  "start": 44.17,
+  "end": 44.36
+ },
+ {
+  "word": "forty-seven",
+  "start": 44.36,
+  "end": 45.08
+ },
+ {
+  "word": "thousand",
+  "start": 45.08,
+  "end": 45.42
+ },
+ {
+  "word": "six",
+  "start": 45.42,
+  "end": 45.71
+ },
+ {
+  "word": "hundred",
+  "start": 45.71,
+  "end": 46.21
+ },
+ {
+  "word": "meant",
+  "start": 46.21,
+  "end": 46.42
+ },
+ {
+  "word": "that",
+  "start": 46.42,
+  "end": 46.74
+ },
+ {
+  "word": "exit",
+  "start": 46.74,
+  "end": 47.05
+ },
+ {
+  "word": "had",
+  "start": 47.05,
+  "end": 47.2
+ },
+ {
+  "word": "preserved",
+  "start": 47.2,
+  "end": 47.59
+ },
+ {
+  "word": "an",
+  "start": 47.59,
+  "end": 47.83
+ },
+ {
+  "word": "estimated",
+  "start": 47.83,
+  "end": 48.27
+ },
+ {
+  "word": "one",
+  "start": 48.27,
+  "end": 48.59
+ },
+ {
+  "word": "hundred",
+  "start": 48.59,
+  "end": 48.87
+ },
+ {
+  "word": "forty-five",
+  "start": 48.87,
+  "end": 49.46
+ },
+ {
+  "word": "million",
+  "start": 49.46,
+  "end": 50.1
+ },
+ {
+  "word": "versus",
+  "start": 50.1,
+  "end": 50.4
+ },
+ {
+  "word": "holding",
+  "start": 50.4,
+  "end": 50.74
+ },
+ {
+  "word": "At",
+  "start": 50.74,
+  "end": 51.13
+ },
+ {
+  "word": "October",
+  "start": 51.13,
+  "end": 51.47
+ },
+ {
+  "word": "thirty-first",
+  "start": 51.47,
+  "end": 52.22
+ },
+ {
+  "word": "no",
+  "start": 52.22,
+  "end": 52.4
+ },
+ {
+  "word": "Bitcoin",
+  "start": 52.4,
+  "end": 53.06
+ },
+ {
+  "word": "receivables",
+  "start": 53.06,
+  "end": 53.74
+ },
+ {
+  "word": "or",
+  "start": 53.74,
+  "end": 53.91
+ },
+ {
+  "word": "covered",
+  "start": 53.91,
+  "end": 54.26
+ },
+ {
+  "word": "calls",
+  "start": 54.26,
+  "end": 54.55
+ },
+ {
+  "word": "remained",
+  "start": 54.55,
+  "end": 55.08
+ },
+ {
+  "word": "Smart",
+  "start": 55.08,
+  "end": 55.36
+ },
+ {
+  "word": "escape",
+  "start": 55.36,
+  "end": 55.93
+ },
+ {
+  "word": "or",
+  "start": 55.93,
+  "end": 56.34
+ },
+ {
+  "word": "expensive",
+  "start": 56.51,
+  "end": 57.03
+ },
+ {
+  "word": "lesson",
+  "start": 57.03,
+  "end": 57.39
+ },
+ {
+  "word": "Not",
+  "start": 57.6,
+  "end": 57.98
+ },
+ {
+  "word": "financial",
+  "start": 57.98,
+  "end": 58.44
+ },
+ {
+  "word": "advice",
+  "start": 58.44,
+  "end": 58.89
+ }
+]
