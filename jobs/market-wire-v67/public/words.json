@@ -1,0 +1,757 @@
+[
+ {
+  "word": "Two",
+  "start": 0.0,
+  "end": 0.14
+ },
+ {
+  "word": "hundred",
+  "start": 0.14,
+  "end": 0.4
+ },
+ {
+  "word": "forty-five",
+  "start": 0.4,
+  "end": 1.05
+ },
+ {
+  "word": "percent",
+  "start": 1.05,
+  "end": 1.66
+ },
+ {
+  "word": "That",
+  "start": 1.66,
+  "end": 1.95
+ },
+ {
+  "word": "is",
+  "start": 1.95,
+  "end": 2.07
+ },
+ {
+  "word": "how",
+  "start": 2.07,
+  "end": 2.26
+ },
+ {
+  "word": "fast",
+  "start": 2.26,
+  "end": 2.68
+ },
+ {
+  "word": "Broadcom's",
+  "start": 2.68,
+  "end": 3.25
+ },
+ {
+  "word": "AI",
+  "start": 3.46,
+  "end": 3.79
+ },
+ {
+  "word": "chip",
+  "start": 3.79,
+  "end": 4.1
+ },
+ {
+  "word": "revenue",
+  "start": 4.1,
+  "end": 4.49
+ },
+ {
+  "word": "just",
+  "start": 4.49,
+  "end": 4.91
+ },
+ {
+  "word": "grew",
+  "start": 4.91,
+  "end": 5.21
+ },
+ {
+  "word": "and",
+  "start": 5.21,
+  "end": 5.52
+ },
+ {
+  "word": "the",
+  "start": 5.52,
+  "end": 5.59
+ },
+ {
+  "word": "payoff",
+  "start": 5.59,
+  "end": 6.16
+ },
+ {
+  "word": "is",
+  "start": 6.16,
+  "end": 6.36
+ },
+ {
+  "word": "a",
+  "start": 6.36,
+  "end": 6.46
+ },
+ {
+  "word": "one",
+  "start": 6.46,
+  "end": 6.85
+ },
+ {
+  "word": "hundred",
+  "start": 6.85,
+  "end": 7.28
+ },
+ {
+  "word": "twenty-five",
+  "start": 7.28,
+  "end": 8.03
+ },
+ {
+  "word": "billion",
+  "start": 8.03,
+  "end": 8.56
+ },
+ {
+  "word": "dollar",
+  "start": 8.56,
+  "end": 8.89
+ },
+ {
+  "word": "target",
+  "start": 8.89,
+  "end": 9.52
+ },
+ {
+  "word": "Late",
+  "start": 9.52,
+  "end": 9.73
+ },
+ {
+  "word": "Wednesday",
+  "start": 9.73,
+  "end": 10.1
+ },
+ {
+  "word": "Broadcom",
+  "start": 10.1,
+  "end": 10.6
+ },
+ {
+  "word": "reported",
+  "start": 10.6,
+  "end": 11.04
+ },
+ {
+  "word": "fiscal",
+  "start": 11.04,
+  "end": 11.5
+ },
+ {
+  "word": "fourth-quarter",
+  "start": 11.5,
+  "end": 12.29
+ },
+ {
+  "word": "AI",
+  "start": 12.29,
+  "end": 12.68
+ },
+ {
+  "word": "semiconductor",
+  "start": 12.68,
+  "end": 13.45
+ },
+ {
+  "word": "revenue",
+  "start": 13.45,
+  "end": 13.88
+ },
+ {
+  "word": "of",
+  "start": 13.88,
+  "end": 13.99
+ },
+ {
+  "word": "twenty-two",
+  "start": 13.99,
+  "end": 14.65
+ },
+ {
+  "word": "point",
+  "start": 14.65,
+  "end": 14.93
+ },
+ {
+  "word": "three",
+  "start": 14.93,
+  "end": 15.17
+ },
+ {
+  "word": "billion",
+  "start": 15.17,
+  "end": 15.77
+ },
+ {
+  "word": "dollars",
+  "start": 15.77,
+  "end": 16.42
+ },
+ {
+  "word": "up",
+  "start": 16.42,
+  "end": 16.71
+ },
+ {
+  "word": "two",
+  "start": 16.71,
+  "end": 16.98
+ },
+ {
+  "word": "hundred",
+  "start": 16.98,
+  "end": 17.25
+ },
+ {
+  "word": "forty-five",
+  "start": 17.25,
+  "end": 18.03
+ },
+ {
+  "word": "percent",
+  "start": 18.03,
+  "end": 18.49
+ },
+ {
+  "word": "from",
+  "start": 18.49,
+  "end": 18.66
+ },
+ {
+  "word": "a",
+  "start": 18.66,
+  "end": 18.69
+ },
+ {
+  "word": "year",
+  "start": 18.69,
+  "end": 18.94
+ },
+ {
+  "word": "earlier",
+  "start": 18.94,
+  "end": 19.39
+ },
+ {
+  "word": "and",
+  "start": 19.39,
+  "end": 19.92
+ },
+ {
+  "word": "above",
+  "start": 19.92,
+  "end": 20.31
+ },
+ {
+  "word": "its",
+  "start": 20.31,
+  "end": 20.49
+ },
+ {
+  "word": "own",
+  "start": 20.49,
+  "end": 20.88
+ },
+ {
+  "word": "twenty-one",
+  "start": 20.88,
+  "end": 21.47
+ },
+ {
+  "word": "point",
+  "start": 21.47,
+  "end": 21.75
+ },
+ {
+  "word": "seven",
+  "start": 21.75,
+  "end": 22.18
+ },
+ {
+  "word": "billion",
+  "start": 22.18,
+  "end": 22.5
+ },
+ {
+  "word": "forecast",
+  "start": 22.5,
+  "end": 23.29
+ },
+ {
+  "word": "Total",
+  "start": 23.29,
+  "end": 23.57
+ },
+ {
+  "word": "revenue",
+  "start": 23.57,
+  "end": 23.95
+ },
+ {
+  "word": "nearly",
+  "start": 23.95,
+  "end": 24.3
+ },
+ {
+  "word": "doubled",
+  "start": 24.3,
+  "end": 24.93
+ },
+ {
+  "word": "to",
+  "start": 24.93,
+  "end": 25.15
+ },
+ {
+  "word": "thirty-five",
+  "start": 25.15,
+  "end": 25.77
+ },
+ {
+  "word": "point",
+  "start": 25.77,
+  "end": 26.04
+ },
+ {
+  "word": "four",
+  "start": 26.04,
+  "end": 26.31
+ },
+ {
+  "word": "billion",
+  "start": 26.31,
+  "end": 26.73
+ },
+ {
+  "word": "while",
+  "start": 27.08,
+  "end": 27.39
+ },
+ {
+  "word": "adjusted",
+  "start": 27.39,
+  "end": 27.87
+ },
+ {
+  "word": "earnings",
+  "start": 27.87,
+  "end": 28.25
+ },
+ {
+  "word": "hit",
+  "start": 28.25,
+  "end": 28.45
+ },
+ {
+  "word": "three",
+  "start": 28.45,
+  "end": 28.79
+ },
+ {
+  "word": "dollars",
+  "start": 28.79,
+  "end": 29.18
+ },
+ {
+  "word": "ninety-one",
+  "start": 29.18,
+  "end": 29.82
+ },
+ {
+  "word": "cents",
+  "start": 29.82,
+  "end": 30.1
+ },
+ {
+  "word": "a",
+  "start": 30.1,
+  "end": 30.14
+ },
+ {
+  "word": "share",
+  "start": 30.14,
+  "end": 30.56
+ },
+ {
+  "word": "Here",
+  "start": 30.89,
+  "end": 31.07
+ },
+ {
+  "word": "is",
+  "start": 31.07,
+  "end": 31.17
+ },
+ {
+  "word": "the",
+  "start": 31.17,
+  "end": 31.25
+ },
+ {
+  "word": "payoff",
+  "start": 31.25,
+  "end": 31.71
+ },
+ {
+  "word": "chief",
+  "start": 31.87,
+  "end": 32.12
+ },
+ {
+  "word": "executive",
+  "start": 32.12,
+  "end": 32.63
+ },
+ {
+  "word": "Hock",
+  "start": 32.63,
+  "end": 33.01
+ },
+ {
+  "word": "Tan",
+  "start": 33.01,
+  "end": 33.43
+ },
+ {
+  "word": "raised",
+  "start": 33.43,
+  "end": 33.92
+ },
+ {
+  "word": "fiscal",
+  "start": 33.92,
+  "end": 34.42
+ },
+ {
+  "word": "twenty",
+  "start": 34.42,
+  "end": 34.77
+ },
+ {
+  "word": "twenty-seven",
+  "start": 34.77,
+  "end": 35.58
+ },
+ {
+  "word": "AI",
+  "start": 35.58,
+  "end": 35.92
+ },
+ {
+  "word": "revenue",
+  "start": 35.92,
+  "end": 36.37
+ },
+ {
+  "word": "guidance",
+  "start": 36.37,
+  "end": 36.85
+ },
+ {
+  "word": "to",
+  "start": 36.85,
+  "end": 37.05
+ },
+ {
+  "word": "one",
+  "start": 37.05,
+  "end": 37.46
+ },
+ {
+  "word": "hundred",
+  "start": 37.46,
+  "end": 37.79
+ },
+ {
+  "word": "twenty-five",
+  "start": 37.79,
+  "end": 38.39
+ },
+ {
+  "word": "billion",
+  "start": 38.39,
+  "end": 38.98
+ },
+ {
+  "word": "dollars",
+  "start": 38.98,
+  "end": 39.55
+ },
+ {
+  "word": "from",
+  "start": 39.55,
+  "end": 39.78
+ },
+ {
+  "word": "one",
+  "start": 39.78,
+  "end": 40.01
+ },
+ {
+  "word": "hundred",
+  "start": 40.01,
+  "end": 40.25
+ },
+ {
+  "word": "fifteen",
+  "start": 40.25,
+  "end": 40.78
+ },
+ {
+  "word": "billion",
+  "start": 40.78,
+  "end": 41.18
+ },
+ {
+  "word": "with",
+  "start": 41.31,
+  "end": 41.5
+ },
+ {
+  "word": "twenty-six",
+  "start": 41.5,
+  "end": 42.39
+ },
+ {
+  "word": "billion",
+  "start": 42.39,
+  "end": 42.83
+ },
+ {
+  "word": "expected",
+  "start": 42.83,
+  "end": 43.34
+ },
+ {
+  "word": "next",
+  "start": 43.34,
+  "end": 43.73
+ },
+ {
+  "word": "quarter",
+  "start": 43.73,
+  "end": 44.09
+ },
+ {
+  "word": "alone",
+  "start": 44.09,
+  "end": 44.74
+ },
+ {
+  "word": "Broadcom",
+  "start": 44.74,
+  "end": 45.21
+ },
+ {
+  "word": "shares",
+  "start": 45.21,
+  "end": 45.55
+ },
+ {
+  "word": "rose",
+  "start": 45.55,
+  "end": 45.93
+ },
+ {
+  "word": "about",
+  "start": 45.93,
+  "end": 46.21
+ },
+ {
+  "word": "two",
+  "start": 46.21,
+  "end": 46.48
+ },
+ {
+  "word": "percent",
+  "start": 46.48,
+  "end": 46.97
+ },
+ {
+  "word": "before",
+  "start": 46.97,
+  "end": 47.23
+ },
+ {
+  "word": "Thursday's",
+  "start": 47.23,
+  "end": 47.72
+ },
+ {
+  "word": "open",
+  "start": 47.72,
+  "end": 48.06
+ },
+ {
+  "word": "even",
+  "start": 48.19,
+  "end": 48.42
+ },
+ {
+  "word": "as",
+  "start": 48.42,
+  "end": 48.55
+ },
+ {
+  "word": "the",
+  "start": 48.55,
+  "end": 48.63
+ },
+ {
+  "word": "wider",
+  "start": 48.63,
+  "end": 49.07
+ },
+ {
+  "word": "market",
+  "start": 49.07,
+  "end": 49.51
+ },
+ {
+  "word": "later",
+  "start": 49.51,
+  "end": 49.83
+ },
+ {
+  "word": "sold",
+  "start": 49.83,
+  "end": 50.19
+ },
+ {
+  "word": "off",
+  "start": 50.19,
+  "end": 50.54
+ },
+ {
+  "word": "The",
+  "start": 50.7,
+  "end": 50.78
+ },
+ {
+  "word": "catch",
+  "start": 50.78,
+  "end": 51.21
+ },
+ {
+  "word": "Gross",
+  "start": 51.38,
+  "end": 51.75
+ },
+ {
+  "word": "margin",
+  "start": 51.75,
+  "end": 52.13
+ },
+ {
+  "word": "is",
+  "start": 52.13,
+  "end": 52.25
+ },
+ {
+  "word": "guided",
+  "start": 52.25,
+  "end": 52.73
+ },
+ {
+  "word": "down",
+  "start": 52.73,
+  "end": 53.32
+ },
+ {
+  "word": "and",
+  "start": 53.32,
+  "end": 53.74
+ },
+ {
+  "word": "custom",
+  "start": 53.74,
+  "end": 54.18
+ },
+ {
+  "word": "chips",
+  "start": 54.18,
+  "end": 54.45
+ },
+ {
+  "word": "depend",
+  "start": 54.45,
+  "end": 54.8
+ },
+ {
+  "word": "on",
+  "start": 54.8,
+  "end": 54.93
+ },
+ {
+  "word": "a",
+  "start": 54.93,
+  "end": 55.16
+ },
+ {
+  "word": "handful",
+  "start": 55.16,
+  "end": 55.76
+ },
+ {
+  "word": "of",
+  "start": 55.76,
+  "end": 55.85
+ },
+ {
+  "word": "giant",
+  "start": 55.85,
+  "end": 56.36
+ },
+ {
+  "word": "customers",
+  "start": 56.36,
+  "end": 56.96
+ },
+ {
+  "word": "Boom",
+  "start": 57.1,
+  "end": 57.55
+ },
+ {
+  "word": "or",
+  "start": 57.55,
+  "end": 57.92
+ },
+ {
+  "word": "concentration",
+  "start": 57.92,
+  "end": 58.69
+ },
+ {
+  "word": "risk",
+  "start": 58.69,
+  "end": 59.21
+ },
+ {
+  "word": "Not",
+  "start": 59.21,
+  "end": 59.4
+ },
+ {
+  "word": "financial",
+  "start": 59.4,
+  "end": 59.86
+ },
+ {
+  "word": "advice",
+  "start": 59.86,
+  "end": 60.34
+ }
+]
