@@ -151,7 +151,7 @@ const S2=({t}:Ctx)=>{const aK=seg(t,9.25,9.8,Easing.out(Easing.back(1.7)));const
 <Floor kind="tile" a="#131c2e" b="#0f1624" unit={2.4} w={60} d={52}/>
 <Box p={[0,6.4,-12.5]} s={[30,12.8,0.4]} color="#16233a" line={0}/>
 <Sign p={[0,15.8,-11]} s={[13.5,1.2]} text="THE CHAIRMAN" bg="#101828" fg="#8ae8ff" size={235} frame="#38b6d9"/>
-{aK>0.02&&t<13.18?<group position={[0,11.2,-10.6]} scale={[aK,aK,1]}><Board p={[0,0,0]} w={16.0} bg="#101828" frame="#38b6d9" lines={[{t:"KEVIN WARSH",s:130,c:"#8ae8ff"},{t:"TRUMP'S HANDPICKED CHAIR",s:72,c:"#f5f7fa"}]}/></group>:null}
+{aK>0.02&&t<13.18?<group position={[0,11.2,-10.6]} scale={[aK,aK,1]}><Board p={[0,0,0]} w={16.0} bg="#101828" frame="#38b6d9" lines={[{t:"KEVIN WARSH",s:130,c:"#8ae8ff"},{t:"TRUMP'S HANDPICKED CHAIR",s:58,c:"#f5f7fa"}]}/></group>:null}
 {bK>0.02?<group position={[0,11.2,-10.6]} scale={[bK,bK,1]}><Board p={[0,0,0]} w={16.0} bg="#2a0f14" frame="#e5233a" lines={[{t:"NOT EVEN SPOKEN",s:104,c:"#ff9a8a"},{t:"SINCE THE HIKE",s:92,c:"#f5f7fa"}]}/></group>:null}
 {bK>0.02?<Sign p={[0,7.3,-10.5]} s={[13.5,1.1]} text="WEDNESDAY: UNANIMOUS" bg="#101828" fg="#ffd36a" size={195} frame="#c9a227"/>:null}
 <Bull p={[4.5,0,-3.4]} t={t} pose="shrug" s={0.8}/><Plant p={[-6.6,0,-4.5]}/></>);};
@@ -165,7 +165,7 @@ const S3=({t}:Ctx)=>{const aK=seg(t,17.17,17.72,Easing.out(Easing.back(1.7)));co
 {aK>0.02&&t<18.94?<group position={[0,11.6,-10.6]} scale={[aK,aK,1]}><Sign p={[0,0,0]} s={[14.0,1.4]} text="HERE IS THE PAYOFF" bg="#101828" fg="#ffd36a" size={265} frame="#c9a227"/></group>:null}
 {bK>0.02&&t<21.64?<group position={[0,11.2,-10.6]} scale={[bK,bK,1]}><Board p={[0,0,0]} w={16.0} bg="#2a0f14" frame="#e5233a" lines={[{t:"“NOBODY HAS",s:104,c:"#f5f7fa"},{t:"THE COURAGE”",s:118,c:"#ff9a8a"}]}/></group>:null}
 {bK>0.02&&t<21.64?<Sign p={[0,7.3,-10.5]} s={[15.0,1.1]} text="TO DO WHAT SHOULD BE DONE" bg="#101828" fg="#ffd36a" size={170} frame="#c9a227"/>:null}
-{cK>0.02?<group position={[0,11.2,-10.6]} scale={[cK,cK,1]}><Board p={[0,0,0]} w={16.0} bg="#2a0f14" frame="#e5233a" lines={[{t:"“HE DOESN'T WANT TO",s:88,c:"#f5f7fa"},{t:"TAKE ON THE BOARD”",s:96,c:"#ff9a8a"}]}/></group>:null}
+{cK>0.02?<group position={[0,11.2,-10.6]} scale={[cK,cK,1]}><Board p={[0,0,0]} w={16.0} bg="#2a0f14" frame="#e5233a" lines={[{t:"“HE DOESN'T WANT TO",s:76,c:"#f5f7fa"},{t:"TAKE ON THE BOARD”",s:82,c:"#ff9a8a"}]}/></group>:null}
 {cK>0.02?<Sign p={[0,7.3,-10.5]} s={[13.5,1.1]} text="“IT'S NOT EASY FOR KEVIN”" bg="#101828" fg="#8ae8ff" size={180} frame="#38b6d9"/>:null}
 <Glow p={[0,11,-11]} r={7} color="#c9a227" o={0.1}/>
 <Bull p={[-4.5,0,-3.4]} t={t} pose="point" s={0.8}/><Plant p={[6.6,0,-4.5]}/></>);};
@@ -177,8 +177,8 @@ const S4=({t}:Ctx)=>{const aK=seg(t,24.32,24.87,Easing.out(Easing.back(1.7)));co
 <Floor kind="tile" a="#1d2a44" b="#182338" unit={2.4} w={60} d={52}/>
 <Box p={[0,6.4,-12.5]} s={[30,12.8,0.4]} color="#26334d" line={0}/>
 <Sign p={[0,15.8,-11]} s={[14.5,1.2]} text="WHAT TRUMP WANTS" bg="#101828" fg="#ffd36a" size={220} frame="#c9a227"/>
-{aK>0.02&&t<27.65?<group position={[0,11.2,-10.6]} scale={[aK,aK,1]}><Board p={[0,0,0]} w={16.0} bg="#101828" frame="#38b6d9" lines={[{t:"“A GOOD MAN”",s:118,c:"#8ae8ff"},{t:"BUT HE SHOULDN'T DO THAT",s:72,c:"#f5f7fa"}]}/></group>:null}
-{bK>0.02?<group position={[0,11.2,-10.6]} scale={[bK,bK,1]}><Board p={[0,0,0]} w={16.0} bg="#0d2a18" frame="#2fd46a" lines={[{t:"LOWEST RATES",s:118,c:"#7dffab"},{t:"ANYWHERE IN THE WORLD",s:80,c:"#f5f7fa"}]}/></group>:null}
+{aK>0.02&&t<27.65?<group position={[0,11.2,-10.6]} scale={[aK,aK,1]}><Board p={[0,0,0]} w={16.0} bg="#101828" frame="#38b6d9" lines={[{t:"“A GOOD MAN”",s:118,c:"#8ae8ff"},{t:"BUT HE SHOULDN'T DO THAT",s:58,c:"#f5f7fa"}]}/></group>:null}
+{bK>0.02?<group position={[0,11.2,-10.6]} scale={[bK,bK,1]}><Board p={[0,0,0]} w={16.0} bg="#0d2a18" frame="#2fd46a" lines={[{t:"LOWEST RATES",s:118,c:"#7dffab"},{t:"ANYWHERE IN THE WORLD",s:68,c:"#f5f7fa"}]}/></group>:null}
 <Bull p={[4.5,0,-3.4]} t={t} pose="thumb" s={0.8}/><Plant p={[-6.6,0,-4.5]}/></>);};
 
 /* S5 32.14-38.19 Reuters: most direct criticism yet */
@@ -188,7 +188,7 @@ const S5=({t}:Ctx)=>{const aK=seg(t,32.14,32.69,Easing.out(Easing.back(1.7)));co
 <Floor kind="tile" a="#241114" b="#1b0d0f" unit={2.4} w={60} d={52}/>
 <Box p={[0,6.4,-12.5]} s={[30,12.8,0.4]} color="#2c1218" line={0}/>
 <Sign p={[0,15.8,-11]} s={[11.0,1.2]} text="REUTERS" bg="#101828" fg="#ffd36a" size={260} frame="#c9a227"/>
-{aK>0.02&&t<35.42?<group position={[0,11.2,-10.6]} scale={[aK,aK,1]}><Board p={[0,0,0]} w={16.0} bg="#2a0f14" frame="#e5233a" lines={[{t:"MOST DIRECT",s:118,c:"#ff9a8a"},{t:"CRITICISM OF WARSH YET",s:80,c:"#f5f7fa"}]}/></group>:null}
+{aK>0.02&&t<35.42?<group position={[0,11.2,-10.6]} scale={[aK,aK,1]}><Board p={[0,0,0]} w={16.0} bg="#2a0f14" frame="#e5233a" lines={[{t:"MOST DIRECT",s:118,c:"#ff9a8a"},{t:"CRITICISM OF WARSH YET",s:66,c:"#f5f7fa"}]}/></group>:null}
 {bK>0.02?<group position={[0,11.2,-10.6]} scale={[bK,bK,1]}><Board p={[0,0,0]} w={16.0} bg="#101828" frame="#38b6d9" lines={[{t:"BEFORE: BLAMED",s:104,c:"#8ae8ff"},{t:"ONLY HIS COLLEAGUES",s:84,c:"#f5f7fa"}]}/></group>:null}
 <Bull p={[-4.5,0,-3.4]} t={t} pose="shrug" s={0.8}/><Plant p={[6.6,0,-4.5]}/></>);};
 
@@ -201,7 +201,7 @@ const S6=({t}:Ctx)=>{const aK=seg(t,38.19,38.74,Easing.out(Easing.back(1.7)));co
 <Sign p={[0,15.8,-11]} s={[14.5,1.2]} text="WHY THE FED IS HIKING" bg="#2a0f14" fg="#ff9a8a" size={190} frame="#e5233a"/>
 {aK>0.02&&t<42.75?<group position={[0,10.9,-10.6]} scale={[aK,aK,1]}><Tile p={[0,0,0]} w={7.4} label="INFLATION" value="3.7%" pct="TARGET 2%" up={false}/></group>:null}
 {aK>0.02&&t<42.75?<Sign p={[0,7.3,-10.5]} s={[13.5,1.1]} text="NEARLY TWICE THE TARGET" bg="#101828" fg="#ffd36a" size={185} frame="#c9a227"/>:null}
-{bK>0.02?<group position={[0,11.2,-10.6]} scale={[bK,bK,1]}><Board p={[0,0,0]} w={16.0} bg="#2a0f14" frame="#e5233a" lines={[{t:"2 MORE HIKES",s:130,c:"#ff9a8a"},{t:"TRADERS EXPECT IN 2027",s:80,c:"#f5f7fa"}]}/></group>:null}
+{bK>0.02?<group position={[0,11.2,-10.6]} scale={[bK,bK,1]}><Board p={[0,0,0]} w={16.0} bg="#2a0f14" frame="#e5233a" lines={[{t:"2 MORE HIKES",s:130,c:"#ff9a8a"},{t:"TRADERS EXPECT IN 2027",s:66,c:"#f5f7fa"}]}/></group>:null}
 <Bull p={[4.5,0,-3.4]} t={t} pose="down" s={0.8}/><Plant p={[-6.6,0,-4.5]}/></>);};
 
 /* S7 46.40-48.87 who wins? NFA closer */
