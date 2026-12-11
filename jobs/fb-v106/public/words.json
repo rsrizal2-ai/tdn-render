@@ -1,0 +1,617 @@
+[
+ {
+  "word": "Twenty-five",
+  "start": 0.0,
+  "end": 0.53
+ },
+ {
+  "word": "people",
+  "start": 0.53,
+  "end": 0.79
+ },
+ {
+  "word": "dead",
+  "start": 0.79,
+  "end": 1.15
+ },
+ {
+  "word": "Two",
+  "start": 1.15,
+  "end": 1.36
+ },
+ {
+  "word": "buses",
+  "start": 1.36,
+  "end": 1.83
+ },
+ {
+  "word": "One",
+  "start": 1.83,
+  "end": 2.23
+ },
+ {
+  "word": "day",
+  "start": 2.23,
+  "end": 2.5
+ },
+ {
+  "word": "That",
+  "start": 2.63,
+  "end": 2.9
+ },
+ {
+  "word": "is",
+  "start": 2.9,
+  "end": 3.04
+ },
+ {
+  "word": "what",
+  "start": 3.04,
+  "end": 3.31
+ },
+ {
+  "word": "Ukrainian",
+  "start": 3.31,
+  "end": 3.85
+ },
+ {
+  "word": "officials",
+  "start": 3.85,
+  "end": 4.3
+ },
+ {
+  "word": "say",
+  "start": 4.3,
+  "end": 4.54
+ },
+ {
+  "word": "happened",
+  "start": 4.54,
+  "end": 4.89
+ },
+ {
+  "word": "in",
+  "start": 4.89,
+  "end": 5.09
+ },
+ {
+  "word": "Zaporizhzhia",
+  "start": 5.09,
+  "end": 5.73
+ },
+ {
+  "word": "on",
+  "start": 5.73,
+  "end": 5.95
+ },
+ {
+  "word": "Friday",
+  "start": 5.95,
+  "end": 6.42
+ },
+ {
+  "word": "First",
+  "start": 6.6,
+  "end": 6.92
+ },
+ {
+  "word": "a",
+  "start": 6.92,
+  "end": 7.13
+ },
+ {
+  "word": "morning",
+  "start": 7.13,
+  "end": 7.5
+ },
+ {
+  "word": "minibus",
+  "start": 7.5,
+  "end": 8.02
+ },
+ {
+  "word": "in",
+  "start": 8.02,
+  "end": 8.11
+ },
+ {
+  "word": "the",
+  "start": 8.11,
+  "end": 8.37
+ },
+ {
+  "word": "Oleksandrivskyi",
+  "start": 8.37,
+  "end": 9.19
+ },
+ {
+  "word": "district",
+  "start": 9.19,
+  "end": 9.6
+ },
+ {
+  "word": "was",
+  "start": 9.6,
+  "end": 9.74
+ },
+ {
+  "word": "hit",
+  "start": 9.74,
+  "end": 10.05
+ },
+ {
+  "word": "killing",
+  "start": 10.05,
+  "end": 10.34
+ },
+ {
+  "word": "five",
+  "start": 10.34,
+  "end": 10.7
+ },
+ {
+  "word": "people",
+  "start": 10.7,
+  "end": 11.1
+ },
+ {
+  "word": "and",
+  "start": 11.1,
+  "end": 11.23
+ },
+ {
+  "word": "wounding",
+  "start": 11.23,
+  "end": 11.59
+ },
+ {
+  "word": "seven",
+  "start": 11.59,
+  "end": 12.03
+ },
+ {
+  "word": "Ukraine's",
+  "start": 12.22,
+  "end": 12.61
+ },
+ {
+  "word": "security",
+  "start": 12.61,
+  "end": 13.02
+ },
+ {
+  "word": "service",
+  "start": 13.02,
+  "end": 13.36
+ },
+ {
+  "word": "says",
+  "start": 13.36,
+  "end": 13.66
+ },
+ {
+  "word": "everyone",
+  "start": 13.78,
+  "end": 14.26
+ },
+ {
+  "word": "aboard",
+  "start": 14.26,
+  "end": 14.58
+ },
+ {
+  "word": "was",
+  "start": 14.58,
+  "end": 14.74
+ },
+ {
+  "word": "a",
+  "start": 14.74,
+  "end": 14.87
+ },
+ {
+  "word": "civilian",
+  "start": 14.87,
+  "end": 15.52
+ },
+ {
+  "word": "heading",
+  "start": 15.52,
+  "end": 15.75
+ },
+ {
+  "word": "to",
+  "start": 15.75,
+  "end": 15.83
+ },
+ {
+  "word": "work",
+  "start": 15.83,
+  "end": 16.28
+ },
+ {
+  "word": "school",
+  "start": 16.28,
+  "end": 16.81
+ },
+ {
+  "word": "or",
+  "start": 16.81,
+  "end": 16.97
+ },
+ {
+  "word": "personal",
+  "start": 16.97,
+  "end": 17.37
+ },
+ {
+  "word": "business",
+  "start": 17.37,
+  "end": 17.77
+ },
+ {
+  "word": "Then",
+  "start": 17.94,
+  "end": 18.34
+ },
+ {
+  "word": "hours",
+  "start": 18.34,
+  "end": 18.72
+ },
+ {
+  "word": "later",
+  "start": 18.72,
+  "end": 19.14
+ },
+ {
+  "word": "a",
+  "start": 19.14,
+  "end": 19.33
+ },
+ {
+  "word": "municipal",
+  "start": 19.33,
+  "end": 19.82
+ },
+ {
+  "word": "city",
+  "start": 19.82,
+  "end": 20.13
+ },
+ {
+  "word": "bus",
+  "start": 20.13,
+  "end": 20.38
+ },
+ {
+  "word": "was",
+  "start": 20.38,
+  "end": 20.49
+ },
+ {
+  "word": "struck",
+  "start": 20.49,
+  "end": 20.93
+ },
+ {
+  "word": "killing",
+  "start": 20.93,
+  "end": 21.21
+ },
+ {
+  "word": "twenty",
+  "start": 21.21,
+  "end": 21.71
+ },
+ {
+  "word": "more",
+  "start": 21.71,
+  "end": 21.93
+ },
+ {
+  "word": "people",
+  "start": 21.93,
+  "end": 22.29
+ },
+ {
+  "word": "and",
+  "start": 22.29,
+  "end": 22.5
+ },
+ {
+  "word": "injuring",
+  "start": 22.5,
+  "end": 22.81
+ },
+ {
+  "word": "over",
+  "start": 22.81,
+  "end": 23.02
+ },
+ {
+  "word": "a",
+  "start": 23.02,
+  "end": 23.05
+ },
+ {
+  "word": "dozen",
+  "start": 23.05,
+  "end": 23.52
+ },
+ {
+  "word": "others",
+  "start": 23.52,
+  "end": 24.02
+ },
+ {
+  "word": "including",
+  "start": 24.02,
+  "end": 24.33
+ },
+ {
+  "word": "a",
+  "start": 24.33,
+  "end": 24.37
+ },
+ {
+  "word": "child",
+  "start": 24.37,
+  "end": 25.08
+ },
+ {
+  "word": "President",
+  "start": 25.08,
+  "end": 25.53
+ },
+ {
+  "word": "Volodymyr",
+  "start": 25.53,
+  "end": 25.98
+ },
+ {
+  "word": "Zelenskyy",
+  "start": 25.98,
+  "end": 26.56
+ },
+ {
+  "word": "called",
+  "start": 26.56,
+  "end": 26.83
+ },
+ {
+  "word": "it",
+  "start": 26.83,
+  "end": 26.96
+ },
+ {
+  "word": "absolutely",
+  "start": 26.96,
+  "end": 27.64
+ },
+ {
+  "word": "insane",
+  "start": 27.64,
+  "end": 28.36
+ },
+ {
+  "word": "and",
+  "start": 28.36,
+  "end": 28.53
+ },
+ {
+  "word": "savage",
+  "start": 28.53,
+  "end": 29.25
+ },
+ {
+  "word": "saying",
+  "start": 29.39,
+  "end": 29.78
+ },
+ {
+  "word": "the",
+  "start": 29.78,
+  "end": 29.85
+ },
+ {
+  "word": "strike",
+  "start": 29.85,
+  "end": 30.17
+ },
+ {
+  "word": "was",
+  "start": 30.17,
+  "end": 30.31
+ },
+ {
+  "word": "deliberate",
+  "start": 30.31,
+  "end": 30.91
+ },
+ {
+  "word": "and",
+  "start": 30.91,
+  "end": 31.21
+ },
+ {
+  "word": "Russia",
+  "start": 31.21,
+  "end": 31.5
+ },
+ {
+  "word": "could",
+  "start": 31.5,
+  "end": 31.69
+ },
+ {
+  "word": "not",
+  "start": 31.69,
+  "end": 32.13
+ },
+ {
+  "word": "have",
+  "start": 32.13,
+  "end": 32.27
+ },
+ {
+  "word": "been",
+  "start": 32.27,
+  "end": 32.43
+ },
+ {
+  "word": "unaware",
+  "start": 32.55,
+  "end": 32.98
+ },
+ {
+  "word": "of",
+  "start": 32.98,
+  "end": 33.05
+ },
+ {
+  "word": "its",
+  "start": 33.05,
+  "end": 33.2
+ },
+ {
+  "word": "target",
+  "start": 33.2,
+  "end": 33.74
+ },
+ {
+  "word": "He",
+  "start": 33.74,
+  "end": 33.83
+ },
+ {
+  "word": "warned",
+  "start": 33.83,
+  "end": 34.11
+ },
+ {
+  "word": "blocking",
+  "start": 34.11,
+  "end": 34.58
+ },
+ {
+  "word": "life-saving",
+  "start": 34.58,
+  "end": 35.28
+ },
+ {
+  "word": "aid",
+  "start": 35.28,
+  "end": 35.61
+ },
+ {
+  "word": "after",
+  "start": 35.61,
+  "end": 35.85
+ },
+ {
+  "word": "such",
+  "start": 35.85,
+  "end": 36.05
+ },
+ {
+  "word": "killings",
+  "start": 36.05,
+  "end": 36.47
+ },
+ {
+  "word": "is",
+  "start": 36.47,
+  "end": 36.65
+ },
+ {
+  "word": "complicity",
+  "start": 36.65,
+  "end": 37.34
+ },
+ {
+  "word": "in",
+  "start": 37.34,
+  "end": 37.44
+ },
+ {
+  "word": "murder",
+  "start": 37.44,
+  "end": 38.16
+ },
+ {
+  "word": "Ukraine",
+  "start": 38.16,
+  "end": 38.5
+ },
+ {
+  "word": "has",
+  "start": 38.5,
+  "end": 38.74
+ },
+ {
+  "word": "opened",
+  "start": 38.74,
+  "end": 38.99
+ },
+ {
+  "word": "a",
+  "start": 38.99,
+  "end": 39.02
+ },
+ {
+  "word": "war-crimes",
+  "start": 39.02,
+  "end": 39.72
+ },
+ {
+  "word": "investigation",
+  "start": 39.72,
+  "end": 40.4
+ },
+ {
+  "word": "Russia",
+  "start": 40.59,
+  "end": 41.0
+ },
+ {
+  "word": "has",
+  "start": 41.0,
+  "end": 41.31
+ },
+ {
+  "word": "not",
+  "start": 41.31,
+  "end": 41.61
+ },
+ {
+  "word": "publicly",
+  "start": 41.61,
+  "end": 42.04
+ },
+ {
+  "word": "commented",
+  "start": 42.04,
+  "end": 42.57
+ },
+ {
+  "word": "The",
+  "start": 42.76,
+  "end": 42.83
+ },
+ {
+  "word": "Daily",
+  "start": 42.83,
+  "end": 43.24
+ },
+ {
+  "word": "Toon",
+  "start": 43.24,
+  "end": 43.63
+ },
+ {
+  "word": "News",
+  "start": 43.63,
+  "end": 44.18
+ }
+]

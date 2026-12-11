@@ -1,0 +1,12 @@
+{
+ "composition": "FbV106",
+ "durationInFrames": 1328,
+ "fps": 30,
+ "height": 1280,
+ "job": "fb-v106",
+ "output": "fb-106-25-dead-two-buses-one-day.mp4",
+ "render": {"concurrency": 3, "gl": "swangle", "scale": 1.5},
+ "stills": {"frames": [15, 90, 180, 270, 360, 450, 540, 630, 720, 810, 900, 990, 1080, 1170, 1260, 1310], "scale": 0.4},
+ "video": "FB REEL #106 - 25 Dead. Two Buses. One Day. (Zaporizhzhia 11 Dec 2026: minibus 5 dead, city bus 20 dead, Zelenskyy deliberate/absolutely insane, SBU war-crimes probe, Russia no comment; FB 04:00 slot, premake 12 Dec 2026)",
+ "width": 720
+}
