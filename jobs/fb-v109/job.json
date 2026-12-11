@@ -1,0 +1,12 @@
+{
+ "composition": "FbV109",
+ "durationInFrames": 1322,
+ "fps": 30,
+ "height": 1280,
+ "job": "fb-v109",
+ "output": "fb-109-120000-tents-flooded.mp4",
+ "render": {"concurrency": 3, "gl": "swangle", "scale": 1.5},
+ "stills": {"frames": [15, 90, 180, 300, 420, 540, 660, 780, 900, 1020, 1140, 1240, 1310], "scale": 0.4},
+ "video": "FB REEL #109 - 120,000 Tents Flooded (Gaza Thu 10 Dec, 11-day-old baby hypothermia, somber no comedy; FB 10:00, premake 12 Dec 2026)",
+ "width": 720
+}
