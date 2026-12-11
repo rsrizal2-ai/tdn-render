@@ -64,7 +64,7 @@ const Doc = ({ t, x = 2.9, y = 3.4 }: { t: number; x?: number; y?: number }) => 
     <Box p={[0, 0, 0]} s={[3.1, 4.3, 0.14]} color="#fff8e6" line={1} />
     {[1.55, 1.05, 0.55, 0.05, -0.45].map((yy, i) => <Box key={i} p={[0, yy, 0.09]} s={[2.4 - (i % 2) * 0.5, 0.16, 0.04]} color="#5a6478" line={0} />)}
     <Box p={[0, -1.35, 0.09]} s={[2.2, 0.1, 0.04]} color="#b03a3a" line={0} />
-    <Sign p={[0, -1.85, 0.1]} s={[2.5, 0.55]} text="UNSIGNED" bg="#b03a3a" fg="#ffffff" size={120} frame="#7a1f1f" />
+    <Sign p={[0, -1.85, 0.1]} s={[2.5, 0.55]} text="UNSIGNED" bg="#b03a3a" fg="#ffffff" size={88} frame="#7a1f1f" />
     <group position={[1.9, -0.9, 0.5]} rotation={[0, 0, -0.7]}>
       <Cyl p={[0, 0, 0]} rt={0.13} rb={0.17} h={2.6} color="#1c2a5a" line={1} />
       <Cyl p={[0, -1.55, 0]} rt={0.02} rb={0.14} h={0.55} color="#ffd36a" line={0} />
