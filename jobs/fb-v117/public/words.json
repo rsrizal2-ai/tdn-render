@@ -1,0 +1,662 @@
+[
+ {
+  "word": "One",
+  "start": 0.0,
+  "end": 0.34
+ },
+ {
+  "word": "winner",
+  "start": 0.34,
+  "end": 0.75
+ },
+ {
+  "word": "No",
+  "start": 0.75,
+  "end": 1.07
+ },
+ {
+  "word": "second",
+  "start": 1.07,
+  "end": 1.37
+ },
+ {
+  "word": "award",
+  "start": 1.37,
+  "end": 1.82
+ },
+ {
+  "word": "Reportedly",
+  "start": 1.82,
+  "end": 2.52
+ },
+ {
+  "word": "FIFA",
+  "start": 2.52,
+  "end": 2.91
+ },
+ {
+  "word": "will",
+  "start": 2.91,
+  "end": 3.21
+ },
+ {
+  "word": "not",
+  "start": 3.21,
+  "end": 3.62
+ },
+ {
+  "word": "present",
+  "start": 3.62,
+  "end": 4.02
+ },
+ {
+  "word": "its",
+  "start": 4.02,
+  "end": 4.14
+ },
+ {
+  "word": "Peace",
+  "start": 4.14,
+  "end": 4.35
+ },
+ {
+  "word": "Prize",
+  "start": 4.35,
+  "end": 4.74
+ },
+ {
+  "word": "in",
+  "start": 4.74,
+  "end": 4.97
+ },
+ {
+  "word": "twenty",
+  "start": 4.97,
+  "end": 5.2
+ },
+ {
+  "word": "twenty-six",
+  "start": 5.2,
+  "end": 5.81
+ },
+ {
+  "word": "leaving",
+  "start": 5.93,
+  "end": 6.24
+ },
+ {
+  "word": "Donald",
+  "start": 6.24,
+  "end": 6.54
+ },
+ {
+  "word": "Trump",
+  "start": 6.54,
+  "end": 6.81
+ },
+ {
+  "word": "as",
+  "start": 6.81,
+  "end": 7.01
+ },
+ {
+  "word": "its",
+  "start": 7.01,
+  "end": 7.15
+ },
+ {
+  "word": "first",
+  "start": 7.15,
+  "end": 7.67
+ },
+ {
+  "word": "and",
+  "start": 7.67,
+  "end": 7.98
+ },
+ {
+  "word": "possibly",
+  "start": 7.98,
+  "end": 8.62
+ },
+ {
+  "word": "only",
+  "start": 8.62,
+  "end": 9.15
+ },
+ {
+  "word": "recipient",
+  "start": 9.15,
+  "end": 9.85
+ },
+ {
+  "word": "Trump",
+  "start": 9.85,
+  "end": 10.13
+ },
+ {
+  "word": "received",
+  "start": 10.13,
+  "end": 10.49
+ },
+ {
+  "word": "the",
+  "start": 10.49,
+  "end": 10.74
+ },
+ {
+  "word": "inaugural",
+  "start": 10.74,
+  "end": 11.22
+ },
+ {
+  "word": "prize",
+  "start": 11.22,
+  "end": 11.6
+ },
+ {
+  "word": "from",
+  "start": 11.6,
+  "end": 11.87
+ },
+ {
+  "word": "Gianni",
+  "start": 11.87,
+  "end": 12.32
+ },
+ {
+  "word": "Infantino",
+  "start": 12.32,
+  "end": 13.08
+ },
+ {
+  "word": "at",
+  "start": 13.08,
+  "end": 13.2
+ },
+ {
+  "word": "the",
+  "start": 13.2,
+  "end": 13.38
+ },
+ {
+  "word": "World",
+  "start": 13.38,
+  "end": 13.68
+ },
+ {
+  "word": "Cup",
+  "start": 13.68,
+  "end": 13.88
+ },
+ {
+  "word": "draw",
+  "start": 13.88,
+  "end": 14.18
+ },
+ {
+  "word": "in",
+  "start": 14.18,
+  "end": 14.35
+ },
+ {
+  "word": "Washington",
+  "start": 14.35,
+  "end": 14.96
+ },
+ {
+  "word": "in",
+  "start": 14.96,
+  "end": 15.14
+ },
+ {
+  "word": "December",
+  "start": 15.14,
+  "end": 15.58
+ },
+ {
+  "word": "twenty",
+  "start": 15.58,
+  "end": 15.79
+ },
+ {
+  "word": "twenty-five",
+  "start": 15.79,
+  "end": 16.32
+ },
+ {
+  "word": "FIFA",
+  "start": 16.49,
+  "end": 16.79
+ },
+ {
+  "word": "said",
+  "start": 16.79,
+  "end": 17.06
+ },
+ {
+  "word": "it",
+  "start": 17.06,
+  "end": 17.13
+ },
+ {
+  "word": "would",
+  "start": 17.13,
+  "end": 17.26
+ },
+ {
+  "word": "be",
+  "start": 17.26,
+  "end": 17.44
+ },
+ {
+  "word": "annual",
+  "start": 17.44,
+  "end": 17.91
+ },
+ {
+  "word": "Here",
+  "start": 18.06,
+  "end": 18.41
+ },
+ {
+  "word": "is",
+  "start": 18.41,
+  "end": 18.55
+ },
+ {
+  "word": "the",
+  "start": 18.55,
+  "end": 18.61
+ },
+ {
+  "word": "payoff",
+  "start": 18.61,
+  "end": 19.12
+ },
+ {
+  "word": "after",
+  "start": 19.12,
+  "end": 19.52
+ },
+ {
+  "word": "widespread",
+  "start": 19.52,
+  "end": 20.31
+ },
+ {
+  "word": "backlash",
+  "start": 20.31,
+  "end": 20.96
+ },
+ {
+  "word": "FIFA's",
+  "start": 20.96,
+  "end": 21.38
+ },
+ {
+  "word": "social",
+  "start": 21.38,
+  "end": 21.76
+ },
+ {
+  "word": "responsibility",
+  "start": 21.76,
+  "end": 22.5
+ },
+ {
+  "word": "committee",
+  "start": 22.5,
+  "end": 22.92
+ },
+ {
+  "word": "reportedly",
+  "start": 22.92,
+  "end": 23.55
+ },
+ {
+  "word": "met",
+  "start": 23.55,
+  "end": 23.8
+ },
+ {
+  "word": "in",
+  "start": 23.8,
+  "end": 23.92
+ },
+ {
+  "word": "Zurich",
+  "start": 23.92,
+  "end": 24.39
+ },
+ {
+  "word": "and",
+  "start": 24.39,
+  "end": 24.75
+ },
+ {
+  "word": "handed",
+  "start": 24.75,
+  "end": 25.08
+ },
+ {
+  "word": "the",
+  "start": 25.08,
+  "end": 25.14
+ },
+ {
+  "word": "question",
+  "start": 25.14,
+  "end": 25.54
+ },
+ {
+  "word": "back",
+  "start": 25.54,
+  "end": 25.86
+ },
+ {
+  "word": "to",
+  "start": 25.86,
+  "end": 25.95
+ },
+ {
+  "word": "Infantino",
+  "start": 25.95,
+  "end": 26.6
+ },
+ {
+  "word": "for",
+  "start": 26.6,
+  "end": 26.87
+ },
+ {
+  "word": "alternative",
+  "start": 26.87,
+  "end": 27.41
+ },
+ {
+  "word": "proposals",
+  "start": 27.41,
+  "end": 27.99
+ },
+ {
+  "word": "A",
+  "start": 28.17,
+  "end": 28.24
+ },
+ {
+  "word": "final",
+  "start": 28.24,
+  "end": 28.7
+ },
+ {
+  "word": "decision",
+  "start": 28.7,
+  "end": 29.16
+ },
+ {
+  "word": "is",
+  "start": 29.16,
+  "end": 29.41
+ },
+ {
+  "word": "now",
+  "start": 29.41,
+  "end": 29.7
+ },
+ {
+  "word": "pushed",
+  "start": 29.7,
+  "end": 30.02
+ },
+ {
+  "word": "to",
+  "start": 30.02,
+  "end": 30.14
+ },
+ {
+  "word": "twenty",
+  "start": 30.14,
+  "end": 30.43
+ },
+ {
+  "word": "twenty-seven",
+  "start": 30.43,
+  "end": 31.19
+ },
+ {
+  "word": "with",
+  "start": 31.19,
+  "end": 31.36
+ },
+ {
+  "word": "no",
+  "start": 31.36,
+  "end": 31.68
+ },
+ {
+  "word": "resolution",
+  "start": 31.68,
+  "end": 32.21
+ },
+ {
+  "word": "expected",
+  "start": 32.21,
+  "end": 32.67
+ },
+ {
+  "word": "at",
+  "start": 32.67,
+  "end": 32.85
+ },
+ {
+  "word": "next",
+  "start": 32.85,
+  "end": 33.15
+ },
+ {
+  "word": "week's",
+  "start": 33.15,
+  "end": 33.39
+ },
+ {
+  "word": "council",
+  "start": 33.39,
+  "end": 33.74
+ },
+ {
+  "word": "meeting",
+  "start": 33.74,
+  "end": 34.02
+ },
+ {
+  "word": "in",
+  "start": 34.02,
+  "end": 34.13
+ },
+ {
+  "word": "Doha",
+  "start": 34.13,
+  "end": 34.55
+ },
+ {
+  "word": "FIFA",
+  "start": 34.74,
+  "end": 35.1
+ },
+ {
+  "word": "has",
+  "start": 35.1,
+  "end": 35.3
+ },
+ {
+  "word": "not",
+  "start": 35.3,
+  "end": 35.76
+ },
+ {
+  "word": "officially",
+  "start": 35.76,
+  "end": 36.37
+ },
+ {
+  "word": "confirmed",
+  "start": 36.37,
+  "end": 36.81
+ },
+ {
+  "word": "the",
+  "start": 36.81,
+  "end": 36.88
+ },
+ {
+  "word": "pause",
+  "start": 36.88,
+  "end": 37.36
+ },
+ {
+  "word": "and",
+  "start": 37.36,
+  "end": 37.6
+ },
+ {
+  "word": "there",
+  "start": 37.6,
+  "end": 37.71
+ },
+ {
+  "word": "is",
+  "start": 37.71,
+  "end": 37.83
+ },
+ {
+  "word": "no",
+  "start": 37.83,
+  "end": 38.18
+ },
+ {
+  "word": "sign",
+  "start": 38.18,
+  "end": 38.54
+ },
+ {
+  "word": "Trump",
+  "start": 38.54,
+  "end": 38.81
+ },
+ {
+  "word": "has",
+  "start": 38.81,
+  "end": 38.94
+ },
+ {
+  "word": "been",
+  "start": 38.94,
+  "end": 39.22
+ },
+ {
+  "word": "asked",
+  "start": 39.22,
+  "end": 39.48
+ },
+ {
+  "word": "to",
+  "start": 39.48,
+  "end": 39.55
+ },
+ {
+  "word": "return",
+  "start": 39.55,
+  "end": 39.93
+ },
+ {
+  "word": "it",
+  "start": 39.93,
+  "end": 40.22
+ },
+ {
+  "word": "If",
+  "start": 40.22,
+  "end": 40.33
+ },
+ {
+  "word": "the",
+  "start": 40.33,
+  "end": 40.4
+ },
+ {
+  "word": "prize",
+  "start": 40.4,
+  "end": 40.71
+ },
+ {
+  "word": "is",
+  "start": 40.71,
+  "end": 40.81
+ },
+ {
+  "word": "scrapped",
+  "start": 40.81,
+  "end": 41.48
+ },
+ {
+  "word": "its",
+  "start": 41.48,
+  "end": 41.66
+ },
+ {
+  "word": "entire",
+  "start": 41.66,
+  "end": 42.26
+ },
+ {
+  "word": "history",
+  "start": 42.26,
+  "end": 42.74
+ },
+ {
+  "word": "is",
+  "start": 42.74,
+  "end": 42.94
+ },
+ {
+  "word": "one",
+  "start": 42.94,
+  "end": 43.34
+ },
+ {
+  "word": "man",
+  "start": 43.34,
+  "end": 43.72
+ },
+ {
+  "word": "one",
+  "start": 43.72,
+  "end": 44.17
+ },
+ {
+  "word": "trophy",
+  "start": 44.17,
+  "end": 44.64
+ },
+ {
+  "word": "The",
+  "start": 44.75,
+  "end": 44.85
+ },
+ {
+  "word": "Daily",
+  "start": 44.85,
+  "end": 45.33
+ },
+ {
+  "word": "Toon",
+  "start": 45.33,
+  "end": 45.79
+ },
+ {
+  "word": "News",
+  "start": 45.79,
+  "end": 46.29
+ }
+]
