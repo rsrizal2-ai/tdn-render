@@ -75,25 +75,25 @@ const S1 = ({ t, f }: Ctx) => (<>
   <Fl /><Stadium /><Goalpost />
   <Person p={[-2.7, 0, -0.9]} h={4.5} look={qb} f={f} pose={{ mood: "grin", arms: "point", armK: 0.9, armR: [0.9, 0.6], lookX: 0.4 }} />
   <Person p={[2.7, 0, -0.9]} h={4.4} look={pat} f={f} pose={{ mood: "shock", arms: "chest", lookX: -0.4 }} />
-  {t < 2.2 ? <B k={pop(t, 0.05)} frame="#7a5af8" lines={[{ t: "WON 10-9", s: 180, c: "#c9b8ff" }, { t: "THREE TURNOVERS", s: 116, c: "#f5f7fa" }]} /> : null}
-  {t >= 2.2 ? <B k={pop(t, 2.3)} frame="#ffd36a" lines={[{ t: "VIKINGS SURVIVE", s: 116, c: "#ffd36a" }, { t: "THURSDAY NIGHT", s: 120, c: "#f5f7fa" }]} /> : null}
+  {t < 2.2 ? <B k={pop(t, 0.05)} frame="#7a5af8" lines={[{ t: "WON 10-9", s: 180, c: "#c9b8ff" }, { t: "THREE TURNOVERS", s: 96, c: "#f5f7fa" }]} /> : null}
+  {t >= 2.2 ? <B k={pop(t, 2.3)} frame="#ffd36a" lines={[{ t: "VIKINGS SURVIVE", s: 104, c: "#ffd36a" }, { t: "THURSDAY NIGHT", s: 108, c: "#f5f7fa" }]} /> : null}
 </>);
 const S2 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(5.26, 12.96)} impacts={[[5.35, 0.08], [7.5, 0.1], [10.1, 0.09]]} /><Lights warm="#fff2d8" />
   <Fl /><Stadium /><Ball x={1.6} y={3.6} />
   <Person p={[-2.9, 0, -0.9]} h={4.5} look={qb} f={f} pose={{ mood: "worry", arms: "point", armK: 0.9, armR: [0.9, 0.7], lookX: 0.5 }} />
   <Person p={[2.9, 0, -0.9]} h={4.4} look={wr} f={f} pose={{ mood: "grin", arms: "chest", lookX: -0.4 }} />
-  {t < 7.45 ? <B k={pop(t, 5.35)} frame="#7a5af8" lines={[{ t: "COUSINS: 266 YARDS", s: 100, c: "#c9b8ff" }, { t: "BUT...", s: 150, c: "#f5f7fa" }]} /> : null}
-  {t >= 7.45 && t < 10.0 ? <B k={pop(t, 7.55)} frame="#e0483e" lines={[{ t: "2 INTERCEPTIONS", s: 116, c: "#ff9a8a" }, { t: "+ LOST FUMBLE", s: 120, c: "#f5f7fa" }]} /> : null}
-  {t >= 10.0 ? <B k={pop(t, 10.1)} frame="#ffd36a" lines={[{ t: "JEFFERSON: 7 CATCHES", s: 92, c: "#ffd36a" }, { t: "83 YARDS", s: 150, c: "#f5f7fa" }]} /> : null}
+  {t < 7.45 ? <B k={pop(t, 5.35)} frame="#7a5af8" lines={[{ t: "COUSINS: 266 YARDS", s: 88, c: "#c9b8ff" }, { t: "BUT...", s: 150, c: "#f5f7fa" }]} /> : null}
+  {t >= 7.45 && t < 10.0 ? <B k={pop(t, 7.55)} frame="#e0483e" lines={[{ t: "2 INTERCEPTIONS", s: 100, c: "#ff9a8a" }, { t: "+ LOST FUMBLE", s: 120, c: "#f5f7fa" }]} /> : null}
+  {t >= 10.0 ? <B k={pop(t, 10.1)} frame="#ffd36a" lines={[{ t: "JEFFERSON: 7 CATCHES", s: 84, c: "#ffd36a" }, { t: "83 YARDS", s: 150, c: "#f5f7fa" }]} /> : null}
 </>);
 const S3 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(12.96, 19.47)} impacts={[[13.05, 0.08], [16.45, 0.1]]} /><Lights warm="#e8eef7" />
   <Fl /><Stadium /><Goalpost /><Ball x={0} y={5.6} />
   <Person p={[-2.9, 0, -0.9]} h={4.4} look={pat} f={f} pose={{ mood: "worry", arms: "down", lookX: 0.4 }} />
   <Person p={[2.9, 0, -0.9]} h={4.3} look={fan} f={f} pose={{ mood: "gulp", arms: "chest", lookX: -0.4 }} />
-  {t < 16.4 ? <B k={pop(t, 13.05)} frame="#3a6ea8" lines={[{ t: "PATRIOTS: NO TD", s: 124, c: "#a8c4e8" }, { t: "ONLY 3 FIELD GOALS", s: 100, c: "#f5f7fa" }]} /> : null}
-  {t >= 16.4 ? <B k={pop(t, 16.5)} frame="#ffd36a" lines={[{ t: "60-YARDER!", s: 150, c: "#ffd36a" }, { t: "GILLETTE RECORD", s: 116, c: "#f5f7fa" }]} /> : null}
+  {t < 16.4 ? <B k={pop(t, 13.05)} frame="#3a6ea8" lines={[{ t: "PATRIOTS: NO TD", s: 104, c: "#a8c4e8" }, { t: "ONLY 3 FIELD GOALS", s: 88, c: "#f5f7fa" }]} /> : null}
+  {t >= 16.4 ? <B k={pop(t, 16.5)} frame="#ffd36a" lines={[{ t: "60-YARDER!", s: 150, c: "#ffd36a" }, { t: "GILLETTE RECORD", s: 100, c: "#f5f7fa" }]} /> : null}
 </>);
 const S4 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(19.47, 25.38)} impacts={[[19.55, 0.1], [22.7, 0.09]]} /><Lights warm="#fff2d8" />
@@ -101,15 +101,15 @@ const S4 = ({ t, f }: Ctx) => (<>
   <Person p={[0, 0, -1.2]} h={4.5} look={wr} f={f} pose={{ mood: "grin", arms: "point", armK: 0.9, armR: [0.9, 0.8], lookX: 0 }} />
   <Person p={[3.1, 0, -0.9]} h={4.4} look={qb} f={f} pose={{ mood: "smile", arms: "chest", lookX: -0.5 }} />
   {t < 22.65 ? <B k={pop(t, 19.55)} frame="#7a5af8" lines={[{ t: "MASON: ONLY TD", s: 124, c: "#c9b8ff" }, { t: "3-YARD RUN", s: 140, c: "#f5f7fa" }]} /> : null}
-  {t >= 22.65 ? <B k={pop(t, 22.75)} frame="#ffd36a" lines={[{ t: "REICHARD 57-YARD", s: 112, c: "#ffd36a" }, { t: "FIELD GOAL", s: 140, c: "#f5f7fa" }]} /> : null}
+  {t >= 22.65 ? <B k={pop(t, 22.75)} frame="#ffd36a" lines={[{ t: "REICHARD 57-YARD", s: 100, c: "#ffd36a" }, { t: "FIELD GOAL", s: 140, c: "#f5f7fa" }]} /> : null}
 </>);
 const S5 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(25.38, 30.34)} impacts={[[25.45, 0.09], [28.3, 0.12]]} /><Lights warm="#fff2d8" />
   <Fl /><Stadium /><Ball x={-1.4} y={3.9} />
   <Person p={[-2.9, 0, -0.9]} h={4.4} look={pat} f={f} pose={{ mood: "shock", arms: "point", armK: 0.9, armR: [0.9, 0.7], lookX: 0.5 }} />
   <Person p={[2.9, 0, -0.9]} h={4.5} look={wr} f={f} pose={{ mood: "grin", arms: "chest", lookX: -0.4 }} />
-  {t < 28.25 ? <B k={pop(t, 25.45)} frame="#e0483e" lines={[{ t: "38 SECONDS LEFT", s: 116, c: "#ff9a8a" }, { t: "PATRIOTS DRIVING", s: 112, c: "#f5f7fa" }]} /> : null}
-  {t >= 28.25 ? <B k={pop(t, 28.35)} frame="#7a5af8" lines={[{ t: "THOMAS INTERCEPTS", s: 104, c: "#c9b8ff" }, { t: "SEALED! 10-9", s: 140, c: "#f5f7fa" }]} /> : null}
+  {t < 28.25 ? <B k={pop(t, 25.45)} frame="#e0483e" lines={[{ t: "38 SECONDS LEFT", s: 100, c: "#ff9a8a" }, { t: "PATRIOTS DRIVING", s: 96, c: "#f5f7fa" }]} /> : null}
+  {t >= 28.25 ? <B k={pop(t, 28.35)} frame="#7a5af8" lines={[{ t: "THOMAS INTERCEPTS", s: 92, c: "#c9b8ff" }, { t: "SEALED! 10-9", s: 140, c: "#f5f7fa" }]} /> : null}
 </>);
 const S6 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(30.34, 38.33)} impacts={[[30.45, 0.09], [33.45, 0.09], [36.25, 0.09]]} /><Lights warm="#e8eef7" />
@@ -117,9 +117,9 @@ const S6 = ({ t, f }: Ctx) => (<>
   <Person p={[-2.7, 0, -0.9]} h={4.5} look={qb} f={f} pose={{ mood: "grin", arms: "chest", lookX: 0.4 }} />
   <Person p={[0, 0, -1.8]} h={4.4} look={wr} f={f} pose={{ mood: "laugh", arms: "down", lookX: 0 }} />
   <Person p={[2.7, 0, -0.9]} h={4.3} look={fan} f={f} pose={{ mood: "shock", arms: "down", lookX: -0.4 }} />
-  {t < 33.4 ? <B k={pop(t, 30.45)} frame="#7a5af8" lines={[{ t: "MINNESOTA 10-3", s: 128, c: "#c9b8ff" }, { t: "THIRD STRAIGHT WIN", s: 96, c: "#f5f7fa" }]} /> : null}
+  {t < 33.4 ? <B k={pop(t, 30.45)} frame="#7a5af8" lines={[{ t: "MINNESOTA 10-3", s: 128, c: "#c9b8ff" }, { t: "THIRD STRAIGHT WIN", s: 88, c: "#f5f7fa" }]} /> : null}
   {t >= 33.4 && t < 36.2 ? <B k={pop(t, 33.5)} frame="#ffd36a" lines={[{ t: "FIRST WIN AT NE", s: 116, c: "#ffd36a" }, { t: "SINCE 2000", s: 150, c: "#f5f7fa" }]} /> : null}
-  {t >= 36.2 && t < 37.05 ? <B k={pop(t, 36.3)} frame="#ffd36a" lines={[{ t: "THURSDAY ROAD WIN", s: 104, c: "#ffd36a" }, { t: "FIRST SINCE 1978", s: 112, c: "#f5f7fa" }]} /> : null}
+  {t >= 36.2 && t < 37.05 ? <B k={pop(t, 36.3)} frame="#ffd36a" lines={[{ t: "THURSDAY ROAD WIN", s: 92, c: "#ffd36a" }, { t: "FIRST SINCE 1978", s: 100, c: "#f5f7fa" }]} /> : null}
   <Brand t={t} at={37.05} />
 </>);
 const CUTS = [0, 5.26, 12.96, 19.47, 25.38, 30.34, 38.33];
