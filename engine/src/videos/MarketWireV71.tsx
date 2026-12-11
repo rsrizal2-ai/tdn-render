@@ -161,7 +161,7 @@ const S3=({t}:Ctx)=>{const aK=seg(t,15.3,15.85,Easing.out(Easing.back(1.7)));con
 <Floor kind="tile" a="#241a12" b="#1b140c" unit={2.4} w={60} d={52}/>
 <Box p={[0,6.4,-12.5]} s={[30,12.8,0.4]} color="#2e2114" line={0}/>
 {aK>0.02&&t<18.55?<group position={[0,11.6,-10.6]} scale={[aK,aK,1]}><Sign p={[0,0,0]} s={[14.0,1.4]} text="HERE IS THE PAYOFF" bg="#101828" fg="#ffd36a" size={265} frame="#c9a227"/></group>:null}
-{aK>0.02&&t<18.55?<Board p={[0,8.2,-10.6]} w={15.0} bg="#2a0f14" frame="#e5233a" lines={[{t:"EVERYTHING FELL TOGETHER",s:72,c:"#ff9a8a"}]}/>:null}
+{aK>0.02&&t<18.55?<Board p={[0,8.2,-10.6]} w={15.0} bg="#2a0f14" frame="#e5233a" lines={[{t:"EVERYTHING FELL TOGETHER",s:58,c:"#ff9a8a"}]}/>:null}
 {mK>0.02&&t<25.07?<group position={[0,10.9,-10.6]} scale={[mK,mK,1]}><Tile p={[-3.9,0,0]} w={7.0} label="S&P 500" value="7,046.57" pct="-2.91%" up={false}/><Tile p={[3.9,0,0]} w={7.0} label="NASDAQ" value="23,334.34" pct="-3.03%" up={false}/></group>:null}
 {rK>0.02?<group position={[0,11.2,-10.6]} scale={[rK,rK,1]}><Board p={[0,0,0]} w={16.0} bg="#2a0f14" frame="#e5233a" lines={[{t:"~95% OF STOCKS",s:104,c:"#ff9a8a"},{t:"FINISHED RED",s:96,c:"#f5f7fa"}]}/></group>:null}
 <Glow p={[0,11,-11]} r={7} color="#c9a227" o={0.1}/>
