@@ -1,0 +1,32 @@
+{
+ "composition": "FbV114",
+ "durationInFrames": 1378,
+ "fps": 30,
+ "height": 1280,
+ "job": "fb-v114",
+ "output": "fb-114-87293-eth-woke-after-11-years.mp4",
+ "render": {
+  "concurrency": 3,
+  "gl": "swangle",
+  "scale": 1.5
+ },
+ "stills": {
+  "frames": [
+   15,
+   100,
+   220,
+   350,
+   500,
+   640,
+   730,
+   850,
+   980,
+   1080,
+   1230,
+   1360
+  ],
+  "scale": 0.4
+ },
+ "video": "FB REEL #114 - 87,293 ETH Woke After 11 Years (whale moved not sold, FB 20:00, premake 12 Dec 2026)",
+ "width": 720
+}

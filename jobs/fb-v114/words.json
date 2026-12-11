@@ -1,0 +1,657 @@
+[
+ {
+  "word": "Eighty-seven",
+  "start": 0.07,
+  "end": 0.59
+ },
+ {
+  "word": "thousand",
+  "start": 0.59,
+  "end": 1.12
+ },
+ {
+  "word": "two",
+  "start": 1.12,
+  "end": 1.33
+ },
+ {
+  "word": "hundred",
+  "start": 1.33,
+  "end": 1.56
+ },
+ {
+  "word": "ninety-three",
+  "start": 1.56,
+  "end": 2.22
+ },
+ {
+  "word": "Ethereum",
+  "start": 2.22,
+  "end": 2.87
+ },
+ {
+  "word": "just",
+  "start": 2.87,
+  "end": 3.21
+ },
+ {
+  "word": "woke",
+  "start": 3.21,
+  "end": 3.45
+ },
+ {
+  "word": "up",
+  "start": 3.45,
+  "end": 3.62
+ },
+ {
+  "word": "after",
+  "start": 3.62,
+  "end": 3.86
+ },
+ {
+  "word": "nearly",
+  "start": 3.86,
+  "end": 4.28
+ },
+ {
+  "word": "eleven",
+  "start": 4.28,
+  "end": 4.82
+ },
+ {
+  "word": "years",
+  "start": 4.82,
+  "end": 5.19
+ },
+ {
+  "word": "On",
+  "start": 5.32,
+  "end": 5.49
+ },
+ {
+  "word": "December",
+  "start": 5.49,
+  "end": 5.78
+ },
+ {
+  "word": "tenth",
+  "start": 5.78,
+  "end": 6.1
+ },
+ {
+  "word": "two",
+  "start": 6.1,
+  "end": 6.39
+ },
+ {
+  "word": "wallets",
+  "start": 6.39,
+  "end": 6.8
+ },
+ {
+  "word": "funded",
+  "start": 6.8,
+  "end": 7.07
+ },
+ {
+  "word": "in",
+  "start": 7.07,
+  "end": 7.18
+ },
+ {
+  "word": "January",
+  "start": 7.18,
+  "end": 7.61
+ },
+ {
+  "word": "twenty",
+  "start": 7.61,
+  "end": 7.86
+ },
+ {
+  "word": "sixteen",
+  "start": 7.86,
+  "end": 8.35
+ },
+ {
+  "word": "moved",
+  "start": 8.35,
+  "end": 8.72
+ },
+ {
+  "word": "the",
+  "start": 8.72,
+  "end": 8.78
+ },
+ {
+  "word": "coins",
+  "start": 8.78,
+  "end": 9.33
+ },
+ {
+  "word": "worth",
+  "start": 9.33,
+  "end": 9.56
+ },
+ {
+  "word": "about",
+  "start": 9.56,
+  "end": 9.92
+ },
+ {
+  "word": "one",
+  "start": 9.92,
+  "end": 10.19
+ },
+ {
+  "word": "hundred",
+  "start": 10.19,
+  "end": 10.53
+ },
+ {
+  "word": "twenty-seven",
+  "start": 10.53,
+  "end": 11.13
+ },
+ {
+  "word": "million",
+  "start": 11.13,
+  "end": 11.54
+ },
+ {
+  "word": "dollars",
+  "start": 11.54,
+  "end": 12.04
+ },
+ {
+  "word": "into",
+  "start": 12.04,
+  "end": 12.28
+ },
+ {
+  "word": "six",
+  "start": 12.28,
+  "end": 12.67
+ },
+ {
+  "word": "brand-new",
+  "start": 12.67,
+  "end": 13.47
+ },
+ {
+  "word": "addresses",
+  "start": 13.47,
+  "end": 14.11
+ },
+ {
+  "word": "Back",
+  "start": 14.11,
+  "end": 14.33
+ },
+ {
+  "word": "then",
+  "start": 14.33,
+  "end": 14.77
+ },
+ {
+  "word": "Ethereum",
+  "start": 14.77,
+  "end": 15.12
+ },
+ {
+  "word": "traded",
+  "start": 15.12,
+  "end": 15.38
+ },
+ {
+  "word": "around",
+  "start": 15.38,
+  "end": 15.69
+ },
+ {
+  "word": "one",
+  "start": 15.69,
+  "end": 15.91
+ },
+ {
+  "word": "dollar",
+  "start": 15.91,
+  "end": 16.17
+ },
+ {
+  "word": "forty-five",
+  "start": 16.17,
+  "end": 16.86
+ },
+ {
+  "word": "so",
+  "start": 16.97,
+  "end": 17.15
+ },
+ {
+  "word": "the",
+  "start": 17.15,
+  "end": 17.22
+ },
+ {
+  "word": "stash",
+  "start": 17.22,
+  "end": 17.57
+ },
+ {
+  "word": "was",
+  "start": 17.57,
+  "end": 17.72
+ },
+ {
+  "word": "worth",
+  "start": 17.72,
+  "end": 17.96
+ },
+ {
+  "word": "roughly",
+  "start": 17.96,
+  "end": 18.49
+ },
+ {
+  "word": "one",
+  "start": 18.49,
+  "end": 18.86
+ },
+ {
+  "word": "hundred",
+  "start": 18.86,
+  "end": 19.16
+ },
+ {
+  "word": "twenty-seven",
+  "start": 19.16,
+  "end": 19.76
+ },
+ {
+  "word": "thousand",
+  "start": 19.76,
+  "end": 20.09
+ },
+ {
+  "word": "dollars",
+  "start": 20.09,
+  "end": 20.46
+ },
+ {
+  "word": "That",
+  "start": 20.46,
+  "end": 20.7
+ },
+ {
+  "word": "is",
+  "start": 20.7,
+  "end": 20.79
+ },
+ {
+  "word": "about",
+  "start": 20.79,
+  "end": 20.99
+ },
+ {
+  "word": "a",
+  "start": 20.99,
+  "end": 21.08
+ },
+ {
+  "word": "one-thousand-times",
+  "start": 21.08,
+  "end": 22.38
+ },
+ {
+  "word": "rise",
+  "start": 22.38,
+  "end": 22.78
+ },
+ {
+  "word": "Here",
+  "start": 22.89,
+  "end": 23.05
+ },
+ {
+  "word": "is",
+  "start": 23.05,
+  "end": 23.12
+ },
+ {
+  "word": "the",
+  "start": 23.12,
+  "end": 23.18
+ },
+ {
+  "word": "payoff",
+  "start": 23.18,
+  "end": 23.66
+ },
+ {
+  "word": "moved",
+  "start": 23.66,
+  "end": 24.31
+ },
+ {
+  "word": "is",
+  "start": 24.31,
+  "end": 24.48
+ },
+ {
+  "word": "not",
+  "start": 24.48,
+  "end": 24.88
+ },
+ {
+  "word": "sold",
+  "start": 24.88,
+  "end": 25.47
+ },
+ {
+  "word": "No",
+  "start": 25.47,
+  "end": 25.7
+ },
+ {
+  "word": "coins",
+  "start": 25.7,
+  "end": 26.07
+ },
+ {
+  "word": "went",
+  "start": 26.07,
+  "end": 26.25
+ },
+ {
+  "word": "to",
+  "start": 26.25,
+  "end": 26.39
+ },
+ {
+  "word": "an",
+  "start": 26.39,
+  "end": 26.61
+ },
+ {
+  "word": "identifiable",
+  "start": 26.61,
+  "end": 27.34
+ },
+ {
+  "word": "exchange",
+  "start": 27.34,
+  "end": 27.86
+ },
+ {
+  "word": "and",
+  "start": 27.86,
+  "end": 28.18
+ },
+ {
+  "word": "the",
+  "start": 28.18,
+  "end": 28.24
+ },
+ {
+  "word": "new",
+  "start": 28.24,
+  "end": 28.39
+ },
+ {
+  "word": "wallets",
+  "start": 28.39,
+  "end": 28.74
+ },
+ {
+  "word": "had",
+  "start": 28.74,
+  "end": 28.84
+ },
+ {
+  "word": "shown",
+  "start": 28.84,
+  "end": 29.15
+ },
+ {
+  "word": "no",
+  "start": 29.15,
+  "end": 29.57
+ },
+ {
+  "word": "outbound",
+  "start": 29.57,
+  "end": 29.97
+ },
+ {
+  "word": "transfers",
+  "start": 29.97,
+  "end": 30.47
+ },
+ {
+  "word": "A",
+  "start": 30.65,
+  "end": 30.71
+ },
+ {
+  "word": "separate",
+  "start": 30.71,
+  "end": 31.2
+ },
+ {
+  "word": "genesis",
+  "start": 31.2,
+  "end": 31.73
+ },
+ {
+  "word": "wallet",
+  "start": 31.73,
+  "end": 32.1
+ },
+ {
+  "word": "sold",
+  "start": 32.1,
+  "end": 32.41
+ },
+ {
+  "word": "three",
+  "start": 32.41,
+  "end": 32.81
+ },
+ {
+  "word": "thousand",
+  "start": 32.81,
+  "end": 33.32
+ },
+ {
+  "word": "Ethereum",
+  "start": 33.32,
+  "end": 33.87
+ },
+ {
+  "word": "but",
+  "start": 33.87,
+  "end": 34.14
+ },
+ {
+  "word": "this",
+  "start": 34.14,
+  "end": 34.41
+ },
+ {
+  "word": "whale",
+  "start": 34.41,
+  "end": 34.7
+ },
+ {
+  "word": "has",
+  "start": 34.7,
+  "end": 34.89
+ },
+ {
+  "word": "not",
+  "start": 34.89,
+  "end": 35.44
+ },
+ {
+  "word": "So",
+  "start": 35.44,
+  "end": 35.63
+ },
+ {
+  "word": "the",
+  "start": 35.63,
+  "end": 35.71
+ },
+ {
+  "word": "headline",
+  "start": 35.71,
+  "end": 36.1
+ },
+ {
+  "word": "is",
+  "start": 36.1,
+  "end": 36.21
+ },
+ {
+  "word": "a",
+  "start": 36.21,
+  "end": 36.37
+ },
+ {
+  "word": "giant",
+  "start": 36.37,
+  "end": 36.95
+ },
+ {
+  "word": "wake-up",
+  "start": 36.95,
+  "end": 37.41
+ },
+ {
+  "word": "not",
+  "start": 37.41,
+  "end": 37.62
+ },
+ {
+  "word": "a",
+  "start": 37.62,
+  "end": 37.76
+ },
+ {
+  "word": "giant",
+  "start": 37.76,
+  "end": 38.27
+ },
+ {
+  "word": "dump",
+  "start": 38.27,
+  "end": 38.71
+ },
+ {
+  "word": "Watch",
+  "start": 38.71,
+  "end": 39.06
+ },
+ {
+  "word": "those",
+  "start": 39.06,
+  "end": 39.24
+ },
+ {
+  "word": "six",
+  "start": 39.24,
+  "end": 39.49
+ },
+ {
+  "word": "wallets",
+  "start": 39.49,
+  "end": 39.91
+ },
+ {
+  "word": "because",
+  "start": 39.91,
+  "end": 40.21
+ },
+ {
+  "word": "the",
+  "start": 40.21,
+  "end": 40.29
+ },
+ {
+  "word": "next",
+  "start": 40.29,
+  "end": 40.64
+ },
+ {
+  "word": "transfer",
+  "start": 40.64,
+  "end": 41.11
+ },
+ {
+  "word": "is",
+  "start": 41.11,
+  "end": 41.26
+ },
+ {
+  "word": "the",
+  "start": 41.26,
+  "end": 41.33
+ },
+ {
+  "word": "real",
+  "start": 41.33,
+  "end": 41.81
+ },
+ {
+  "word": "signal",
+  "start": 41.81,
+  "end": 42.31
+ },
+ {
+  "word": "This",
+  "start": 42.31,
+  "end": 42.46
+ },
+ {
+  "word": "is",
+  "start": 42.46,
+  "end": 42.61
+ },
+ {
+  "word": "not",
+  "start": 42.61,
+  "end": 43.12
+ },
+ {
+  "word": "financial",
+  "start": 43.12,
+  "end": 43.57
+ },
+ {
+  "word": "advice",
+  "start": 43.57,
+  "end": 43.96
+ },
+ {
+  "word": "The",
+  "start": 44.09,
+  "end": 44.18
+ },
+ {
+  "word": "Daily",
+  "start": 44.18,
+  "end": 44.6
+ },
+ {
+  "word": "Toon",
+  "start": 44.6,
+  "end": 44.95
+ },
+ {
+  "word": "News",
+  "start": 44.95,
+  "end": 45.42
+ }
+]
