@@ -1,0 +1,33 @@
+{
+ "composition": "MarketWireV72",
+ "durationInFrames": 1603,
+ "fps": 30,
+ "height": 1280,
+ "job": "market-wire-v72",
+ "output": "market-wire-72-oil-crashed-5-4-in-hours.mp4",
+ "render": {
+  "concurrency": 3,
+  "gl": "swangle",
+  "scale": 1.5
+ },
+ "stills": {
+  "frames": [
+   15,
+   120,
+   300,
+   450,
+   600,
+   750,
+   820,
+   950,
+   1100,
+   1300,
+   1450,
+   1550,
+   1595
+  ],
+  "scale": 0.4
+ },
+ "video": "MARKET WIRE #72 \u2014 Oil Crashed 5.4% in Hours (Brent $85.28 Fri 06:15 ET)",
+ "width": 720
+}
