@@ -49,16 +49,16 @@ const Board: React.FC<{ p: V3; w: number; lines: { t: string; s?: number; c?: st
 const Hoop = () => (<group position={[5.1, 0, -6.2]}>
   <Cyl p={[0.9, 3.4, -0.6]} rt={0.16} rb={0.2} h={6.8} color="#2a2a3a" line={1} />
   <Box p={[0.45, 6.55, -0.3]} s={[1.1, 0.18, 0.18]} color="#2a2a3a" line={1} />
-  <Box p={[0, 6.6, 0]} s={[2.3, 1.55, 0.12]} color="#f5f7fa" line={1} />
-  <Box p={[0, 6.35, 0.08]} s={[1.0, 0.75, 0.06]} color="#ff7a2a" line={0} />
+  <Box p={[0, 6.7, 0]} s={[3.1, 2.05, 0.12]} color="#f5f7fa" line={1} />
+  <Box p={[0, 6.4, 0.08]} s={[1.25, 0.95, 0.06]} color="#ff7a2a" line={0} />
   <Cyl p={[0, 5.85, 0.55]} rt={0.58} rb={0.58} h={0.09} color="#ff5a1a" line={0} />
-  <Cyl p={[0, 5.35, 0.55]} rt={0.55} rb={0.34} h={0.95} color="#e8ecf2" line={0} />
+  <Cyl p={[0, 5.45, 0.55]} rt={0.52} rb={0.3} h={0.75} color="#e8ecf2" line={0} />
 </group>);
 const Crowd = ({ t }: { t: number }) => (<>
   {[0, 1, 2].map((r) => <Box key={r} p={[0, 2.2 + r * 1.15, -11.5 - r * 1.1]} s={[24, 1.0, 1.0]} color={r % 2 ? "#241448" : "#1c0f3a"} line={0} />)}
   {Array.from({ length: 42 }, (_, i) => {
     const r = i % 3, x = -10.5 + (i * 1.73) % 21, bob = Math.abs(Math.sin(t * 3 + i * 1.7)) * 0.22;
-    return <Ball key={i} p={[x, 3.05 + r * 1.15 + bob, -11.2 - r * 1.1]} r={0.34} color={["#fdb927", "#552583", "#f9a01b", "#e8c8a8", "#7ab8ff"][i % 5]} />;
+    return <Ball key={i} p={[x, 3.05 + r * 1.15 + bob, -11.2 - r * 1.1]} r={0.27} color={["#8a6a2a", "#552583", "#8a5a1a", "#a8886a", "#3a4a6a"][i % 5]} />;
   })}
 </>);
 const BallArc = ({ t }: { t: number }) => {
