@@ -1,0 +1,32 @@
+{
+ "composition": "FbV113",
+ "durationInFrames": 1210,
+ "fps": 30,
+ "height": 1280,
+ "job": "fb-v113",
+ "output": "fb-113-419-4-trump-wont-sign.mp4",
+ "render": {
+  "concurrency": 3,
+  "gl": "swangle",
+  "scale": 1.5
+ },
+ "stills": {
+  "frames": [
+   15,
+   90,
+   200,
+   320,
+   450,
+   540,
+   620,
+   750,
+   900,
+   1020,
+   1130,
+   1195
+  ],
+  "scale": 0.4
+ },
+ "video": "FB REEL #113 - 419-4. Trump Won't Sign. (Epstein Files Transparency Act II, FB 18:00, premake 12 Dec 2026)",
+ "width": 720
+}

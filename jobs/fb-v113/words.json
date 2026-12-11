@@ -1,0 +1,632 @@
+[
+ {
+  "word": "Four",
+  "start": 0.0,
+  "end": 0.21
+ },
+ {
+  "word": "hundred",
+  "start": 0.21,
+  "end": 0.51
+ },
+ {
+  "word": "nineteen",
+  "start": 0.51,
+  "end": 1.01
+ },
+ {
+  "word": "to",
+  "start": 1.01,
+  "end": 1.11
+ },
+ {
+  "word": "four",
+  "start": 1.11,
+  "end": 1.65
+ },
+ {
+  "word": "That",
+  "start": 1.65,
+  "end": 1.92
+ },
+ {
+  "word": "was",
+  "start": 1.92,
+  "end": 2.18
+ },
+ {
+  "word": "the",
+  "start": 2.18,
+  "end": 2.26
+ },
+ {
+  "word": "House",
+  "start": 2.26,
+  "end": 2.55
+ },
+ {
+  "word": "vote",
+  "start": 2.55,
+  "end": 2.88
+ },
+ {
+  "word": "and",
+  "start": 2.88,
+  "end": 3.16
+ },
+ {
+  "word": "President",
+  "start": 3.16,
+  "end": 3.53
+ },
+ {
+  "word": "Trump",
+  "start": 3.53,
+  "end": 3.8
+ },
+ {
+  "word": "still",
+  "start": 3.8,
+  "end": 4.27
+ },
+ {
+  "word": "will",
+  "start": 4.27,
+  "end": 4.4
+ },
+ {
+  "word": "not",
+  "start": 4.4,
+  "end": 4.6
+ },
+ {
+  "word": "say",
+  "start": 4.6,
+  "end": 4.85
+ },
+ {
+  "word": "he",
+  "start": 4.85,
+  "end": 4.98
+ },
+ {
+  "word": "will",
+  "start": 4.98,
+  "end": 5.11
+ },
+ {
+  "word": "sign",
+  "start": 5.11,
+  "end": 5.62
+ },
+ {
+  "word": "On",
+  "start": 5.62,
+  "end": 5.78
+ },
+ {
+  "word": "December",
+  "start": 5.78,
+  "end": 6.07
+ },
+ {
+  "word": "tenth",
+  "start": 6.07,
+  "end": 6.42
+ },
+ {
+  "word": "he",
+  "start": 6.42,
+  "end": 6.58
+ },
+ {
+  "word": "called",
+  "start": 6.58,
+  "end": 6.81
+ },
+ {
+  "word": "the",
+  "start": 6.81,
+  "end": 7.07
+ },
+ {
+  "word": "Epstein",
+  "start": 7.07,
+  "end": 7.52
+ },
+ {
+  "word": "Files",
+  "start": 7.52,
+  "end": 7.86
+ },
+ {
+  "word": "Transparency",
+  "start": 7.86,
+  "end": 8.48
+ },
+ {
+  "word": "Act",
+  "start": 8.48,
+  "end": 8.7
+ },
+ {
+  "word": "Two",
+  "start": 8.7,
+  "end": 9.06
+ },
+ {
+  "word": "a",
+  "start": 9.06,
+  "end": 9.22
+ },
+ {
+  "word": "lot",
+  "start": 9.22,
+  "end": 9.65
+ },
+ {
+  "word": "of",
+  "start": 9.65,
+  "end": 9.75
+ },
+ {
+  "word": "time",
+  "start": 9.75,
+  "end": 10.08
+ },
+ {
+  "word": "wasted",
+  "start": 10.08,
+  "end": 10.68
+ },
+ {
+  "word": "saying",
+  "start": 10.68,
+  "end": 11.0
+ },
+ {
+  "word": "Congress",
+  "start": 11.0,
+  "end": 11.33
+ },
+ {
+  "word": "has",
+  "start": 11.33,
+  "end": 11.5
+ },
+ {
+  "word": "better",
+  "start": 11.5,
+  "end": 11.81
+ },
+ {
+  "word": "things",
+  "start": 11.81,
+  "end": 12.12
+ },
+ {
+  "word": "to",
+  "start": 12.12,
+  "end": 12.21
+ },
+ {
+  "word": "do",
+  "start": 12.21,
+  "end": 12.42
+ },
+ {
+  "word": "He",
+  "start": 12.59,
+  "end": 12.71
+ },
+ {
+  "word": "also",
+  "start": 12.71,
+  "end": 12.89
+ },
+ {
+  "word": "said",
+  "start": 12.89,
+  "end": 13.13
+ },
+ {
+  "word": "quote",
+  "start": 13.13,
+  "end": 13.58
+ },
+ {
+  "word": "I",
+  "start": 13.58,
+  "end": 13.68
+ },
+ {
+  "word": "wasn't",
+  "start": 13.68,
+  "end": 14.18
+ },
+ {
+  "word": "his",
+  "start": 14.18,
+  "end": 14.41
+ },
+ {
+  "word": "friend",
+  "start": 14.41,
+  "end": 14.83
+ },
+ {
+  "word": "The",
+  "start": 15.02,
+  "end": 15.08
+ },
+ {
+  "word": "bill",
+  "start": 15.08,
+  "end": 15.38
+ },
+ {
+  "word": "passed",
+  "start": 15.38,
+  "end": 15.72
+ },
+ {
+  "word": "the",
+  "start": 15.72,
+  "end": 15.79
+ },
+ {
+  "word": "House",
+  "start": 15.79,
+  "end": 16.07
+ },
+ {
+  "word": "on",
+  "start": 16.07,
+  "end": 16.27
+ },
+ {
+  "word": "December",
+  "start": 16.27,
+  "end": 16.58
+ },
+ {
+  "word": "first",
+  "start": 16.58,
+  "end": 17.12
+ },
+ {
+  "word": "then",
+  "start": 17.12,
+  "end": 17.28
+ },
+ {
+  "word": "the",
+  "start": 17.28,
+  "end": 17.34
+ },
+ {
+  "word": "Senate",
+  "start": 17.34,
+  "end": 17.72
+ },
+ {
+  "word": "unanimously",
+  "start": 17.72,
+  "end": 18.48
+ },
+ {
+  "word": "Here",
+  "start": 18.65,
+  "end": 18.92
+ },
+ {
+  "word": "is",
+  "start": 18.92,
+  "end": 19.01
+ },
+ {
+  "word": "the",
+  "start": 19.01,
+  "end": 19.08
+ },
+ {
+  "word": "payoff",
+  "start": 19.08,
+  "end": 19.54
+ },
+ {
+  "word": "that",
+  "start": 19.54,
+  "end": 19.9
+ },
+ {
+  "word": "margin",
+  "start": 19.9,
+  "end": 20.34
+ },
+ {
+  "word": "is",
+  "start": 20.34,
+  "end": 20.59
+ },
+ {
+  "word": "more",
+  "start": 20.59,
+  "end": 21.09
+ },
+ {
+  "word": "than",
+  "start": 21.09,
+  "end": 21.24
+ },
+ {
+  "word": "enough",
+  "start": 21.24,
+  "end": 21.54
+ },
+ {
+  "word": "to",
+  "start": 21.54,
+  "end": 21.65
+ },
+ {
+  "word": "override",
+  "start": 21.65,
+  "end": 22.11
+ },
+ {
+  "word": "a",
+  "start": 22.11,
+  "end": 22.15
+ },
+ {
+  "word": "veto",
+  "start": 22.15,
+  "end": 22.56
+ },
+ {
+  "word": "The",
+  "start": 22.76,
+  "end": 22.83
+ },
+ {
+  "word": "bill",
+  "start": 22.83,
+  "end": 23.21
+ },
+ {
+  "word": "would",
+  "start": 23.21,
+  "end": 23.35
+ },
+ {
+  "word": "let",
+  "start": 23.35,
+  "end": 23.55
+ },
+ {
+  "word": "survivors",
+  "start": 23.55,
+  "end": 24.47
+ },
+ {
+  "word": "state",
+  "start": 24.47,
+  "end": 24.72
+ },
+ {
+  "word": "attorneys",
+  "start": 24.72,
+  "end": 25.08
+ },
+ {
+  "word": "general",
+  "start": 25.08,
+  "end": 25.54
+ },
+ {
+  "word": "and",
+  "start": 25.54,
+  "end": 25.75
+ },
+ {
+  "word": "members",
+  "start": 25.75,
+  "end": 26.02
+ },
+ {
+  "word": "of",
+  "start": 26.02,
+  "end": 26.1
+ },
+ {
+  "word": "Congress",
+  "start": 26.1,
+  "end": 26.71
+ },
+ {
+  "word": "challenge",
+  "start": 26.71,
+  "end": 27.11
+ },
+ {
+  "word": "withheld",
+  "start": 27.11,
+  "end": 27.73
+ },
+ {
+  "word": "or",
+  "start": 27.73,
+  "end": 27.9
+ },
+ {
+  "word": "redacted",
+  "start": 27.9,
+  "end": 28.53
+ },
+ {
+  "word": "Justice",
+  "start": 28.53,
+  "end": 28.92
+ },
+ {
+  "word": "Department",
+  "start": 28.92,
+  "end": 29.3
+ },
+ {
+  "word": "records",
+  "start": 29.3,
+  "end": 29.7
+ },
+ {
+  "word": "in",
+  "start": 29.7,
+  "end": 29.83
+ },
+ {
+  "word": "court",
+  "start": 29.83,
+  "end": 30.31
+ },
+ {
+  "word": "Trump",
+  "start": 30.45,
+  "end": 30.68
+ },
+ {
+  "word": "has",
+  "start": 30.68,
+  "end": 30.91
+ },
+ {
+  "word": "reportedly",
+  "start": 30.91,
+  "end": 31.46
+ },
+ {
+  "word": "signed",
+  "start": 31.46,
+  "end": 31.71
+ },
+ {
+  "word": "six",
+  "start": 31.71,
+  "end": 32.12
+ },
+ {
+  "word": "other",
+  "start": 32.12,
+  "end": 32.44
+ },
+ {
+  "word": "bills",
+  "start": 32.44,
+  "end": 32.83
+ },
+ {
+  "word": "since",
+  "start": 32.83,
+  "end": 33.03
+ },
+ {
+  "word": "this",
+  "start": 33.03,
+  "end": 33.18
+ },
+ {
+  "word": "one",
+  "start": 33.18,
+  "end": 33.3
+ },
+ {
+  "word": "arrived",
+  "start": 33.3,
+  "end": 33.92
+ },
+ {
+  "word": "If",
+  "start": 33.92,
+  "end": 34.04
+ },
+ {
+  "word": "he",
+  "start": 34.04,
+  "end": 34.16
+ },
+ {
+  "word": "does",
+  "start": 34.16,
+  "end": 34.36
+ },
+ {
+  "word": "nothing",
+  "start": 34.36,
+  "end": 34.92
+ },
+ {
+  "word": "within",
+  "start": 34.92,
+  "end": 35.18
+ },
+ {
+  "word": "ten",
+  "start": 35.18,
+  "end": 35.56
+ },
+ {
+  "word": "days",
+  "start": 35.56,
+  "end": 35.99
+ },
+ {
+  "word": "excluding",
+  "start": 35.99,
+  "end": 36.55
+ },
+ {
+  "word": "Sundays",
+  "start": 36.55,
+  "end": 37.07
+ },
+ {
+  "word": "it",
+  "start": 37.19,
+  "end": 37.3
+ },
+ {
+  "word": "becomes",
+  "start": 37.3,
+  "end": 37.61
+ },
+ {
+  "word": "law",
+  "start": 37.61,
+  "end": 37.98
+ },
+ {
+  "word": "anyway",
+  "start": 37.98,
+  "end": 38.48
+ },
+ {
+  "word": "The",
+  "start": 38.6,
+  "end": 38.67
+ },
+ {
+  "word": "Daily",
+  "start": 38.67,
+  "end": 39.03
+ },
+ {
+  "word": "Toon",
+  "start": 39.03,
+  "end": 39.3
+ },
+ {
+  "word": "News",
+  "start": 39.3,
+  "end": 39.82
+ }
+]
