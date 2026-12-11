@@ -41,7 +41,7 @@ const Board: React.FC<{ p: V3; w: number; lines: { t: string; s?: number; c?: st
   <CanvasPlane p={p} s={[w, w * 0.34]} px={[1024, 348]} frame={frame} draw={(c, W, H) => {
     c.fillStyle = bg; c.fillRect(0, 0, W, H); c.textAlign = "center"; c.textBaseline = "middle";
     const total = lines.reduce((a, l) => a + (l.s ?? 92), 0); let y = (H - total) / 2;
-    for (const l of lines) { const s = l.s ?? 92; c.fillStyle = l.c ?? "#f5f7fa"; c.font = `900 ${s}px Inter, Arial`; c.fillText(l.t, W / 2, y + s / 2); y += s; }
+    for (const l of lines) { const s = l.s ?? 92; c.fillStyle = l.c ?? "#f5f7fa"; let fs = s; c.font = `900 ${fs}px Inter, Arial`; const tw = c.measureText(l.t).width; if (tw > W - 48) { fs = Math.floor(fs * (W - 48) / tw); c.font = `900 ${fs}px Inter, Arial`; } c.fillText(l.t, W / 2, y + s / 2); y += s; }
   }} />
 );
 const B = ({ k, frame, lines, y = 11.15 }: { k: number; frame: string; lines: { t: string; s?: number; c?: string }[]; y?: number }) =>
@@ -58,8 +58,8 @@ const Tent = ({ x, z, c }: { x: number; z: number; c: string }) => (<group posit
 const Back = ({ t }: { t: number }) => (<>
   <Box p={[0, 2.2, -11]} s={[32, 4.4, 0.6]} color="#1a2230" line={1} />
   {[-10,-6.5,-3,0.5,4,7.5,11].map((x,i)=><Box key={x} p={[x, 5.6+(i%3)*0.8, -12]} s={[1.8, 3.4+(i%3), 0.5]} color="#232f42" line={1} />)}
-  <Tent x={-4.6} z={-6.2} c="#8a7a5a" /><Tent x={0} z={-7.0} c="#6a7a8a" /><Tent x={4.6} z={-6.2} c="#7a6a52" />
-  <Box p={[0, 0.16, -3.4]} s={[30, 0.32, 7]} color="#2a5a8a" line={0} />
+  <group position={[0,0.4,0]} scale={[1.35,1.5,1]}><Tent x={-3.6} z={-6.0} c="#a8906a" /><Tent x={0} z={-6.8} c="#7a8a9a" /><Tent x={3.6} z={-6.0} c="#9a8662" /></group>
+  <Box p={[0, 0.1, -3.4]} s={[30, 0.2, 7]} color="#2a5a8a" line={0} />
   {Array.from({length:26},(_,i)=>{ const x=-11+(i*0.87)%22; const y=9.5-((t*3.2+i*1.37)%8); return <Box key={i} p={[x, y, -5.5-(i%4)]} s={[0.05, 0.65, 0.05]} color="#a8c8e8" line={0} />; })}
   {[-3.6,-1.2,1.2,3.6].map((x,i)=>(<group key={x} position={[x, 0, -2.2]}><Box p={[0, 0.3, 0]} s={[0.34, 0.6, 0.34]} color="#e8e2d4" line={1} /><Glow p={[0, 0.85 + Math.sin(t*3+i)*0.05, 0]} r={0.3} color="#ffb84a" o={0.8} /></group>))}
 </>);
