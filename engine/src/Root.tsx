@@ -2,6 +2,7 @@ import React from "react";
 import { Composition } from "remotion";
 import "@fontsource/inter/900.css";
 import { Main } from "./Main";
+import { MarketWireV73 } from "./videos/MarketWireV73";
 import { NvidiaV4 } from "./videos/NvidiaV4";
 import { TdnV1 } from "./videos/TdnV1";
 import { TdnV2 } from "./videos/TdnV2";
@@ -143,4 +144,5 @@ export const Root: React.FC = () => <>
   <Composition id="BedahNTP2" component={BedahNTP2} width={1280} height={720} fps={30} durationInFrames={4208} />
   <Composition id="BedahNTP3" component={BedahNTP3} width={1280} height={720} fps={30} durationInFrames={3992} />
   <Composition id="BedahNTP4" component={BedahNTP4} width={1280} height={720} fps={30} durationInFrames={5546} />
+  <Composition id="MarketWireV73" component={MarketWireV73} width={720} height={1280} fps={30} durationInFrames={1557} />
 </>;
