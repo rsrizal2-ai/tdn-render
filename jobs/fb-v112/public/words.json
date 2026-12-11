@@ -1,0 +1,637 @@
+[
+ {
+  "word": "Execution",
+  "start": 0.0,
+  "end": 0.7
+ },
+ {
+  "word": "number",
+  "start": 0.7,
+  "end": 1.04
+ },
+ {
+  "word": "twenty-two",
+  "start": 1.04,
+  "end": 1.7
+ },
+ {
+  "word": "Age",
+  "start": 1.81,
+  "end": 2.11
+ },
+ {
+  "word": "eighty",
+  "start": 2.11,
+  "end": 2.72
+ },
+ {
+  "word": "Florida",
+  "start": 2.72,
+  "end": 3.04
+ },
+ {
+  "word": "just",
+  "start": 3.04,
+  "end": 3.23
+ },
+ {
+  "word": "set",
+  "start": 3.23,
+  "end": 3.43
+ },
+ {
+  "word": "a",
+  "start": 3.43,
+  "end": 3.48
+ },
+ {
+  "word": "state",
+  "start": 3.48,
+  "end": 3.84
+ },
+ {
+  "word": "record",
+  "start": 3.84,
+  "end": 4.25
+ },
+ {
+  "word": "no",
+  "start": 4.25,
+  "end": 4.64
+ },
+ {
+  "word": "other",
+  "start": 4.64,
+  "end": 4.79
+ },
+ {
+  "word": "state",
+  "start": 4.79,
+  "end": 5.05
+ },
+ {
+  "word": "came",
+  "start": 5.05,
+  "end": 5.24
+ },
+ {
+  "word": "close",
+  "start": 5.24,
+  "end": 5.63
+ },
+ {
+  "word": "to",
+  "start": 5.63,
+  "end": 5.78
+ },
+ {
+  "word": "this",
+  "start": 5.78,
+  "end": 5.96
+ },
+ {
+  "word": "year",
+  "start": 5.96,
+  "end": 6.32
+ },
+ {
+  "word": "On",
+  "start": 6.32,
+  "end": 6.46
+ },
+ {
+  "word": "Thursday",
+  "start": 6.46,
+  "end": 6.78
+ },
+ {
+  "word": "evening",
+  "start": 6.78,
+  "end": 7.09
+ },
+ {
+  "word": "Willie",
+  "start": 7.2,
+  "end": 7.5
+ },
+ {
+  "word": "Seth",
+  "start": 7.5,
+  "end": 7.79
+ },
+ {
+  "word": "Crain",
+  "start": 7.79,
+  "end": 8.15
+ },
+ {
+  "word": "Junior",
+  "start": 8.15,
+  "end": 8.55
+ },
+ {
+  "word": "was",
+  "start": 8.55,
+  "end": 8.75
+ },
+ {
+  "word": "pronounced",
+  "start": 8.75,
+  "end": 9.1
+ },
+ {
+  "word": "dead",
+  "start": 9.1,
+  "end": 9.42
+ },
+ {
+  "word": "at",
+  "start": 9.42,
+  "end": 9.66
+ },
+ {
+  "word": "six",
+  "start": 9.66,
+  "end": 9.99
+ },
+ {
+  "word": "twelve",
+  "start": 9.99,
+  "end": 10.26
+ },
+ {
+  "word": "p.m",
+  "start": 10.26,
+  "end": 10.61
+ },
+ {
+  "word": "Eastern",
+  "start": 10.61,
+  "end": 11.09
+ },
+ {
+  "word": "after",
+  "start": 11.09,
+  "end": 11.42
+ },
+ {
+  "word": "lethal",
+  "start": 11.42,
+  "end": 11.9
+ },
+ {
+  "word": "injection",
+  "start": 11.9,
+  "end": 12.44
+ },
+ {
+  "word": "at",
+  "start": 12.44,
+  "end": 12.66
+ },
+ {
+  "word": "Florida",
+  "start": 12.66,
+  "end": 13.01
+ },
+ {
+  "word": "State",
+  "start": 13.01,
+  "end": 13.26
+ },
+ {
+  "word": "Prison",
+  "start": 13.26,
+  "end": 13.63
+ },
+ {
+  "word": "He",
+  "start": 13.75,
+  "end": 13.82
+ },
+ {
+  "word": "had",
+  "start": 13.82,
+  "end": 13.91
+ },
+ {
+  "word": "been",
+  "start": 13.91,
+  "end": 14.03
+ },
+ {
+  "word": "condemned",
+  "start": 14.03,
+  "end": 14.5
+ },
+ {
+  "word": "for",
+  "start": 14.5,
+  "end": 14.64
+ },
+ {
+  "word": "the",
+  "start": 14.64,
+  "end": 14.86
+ },
+ {
+  "word": "nineteen",
+  "start": 14.86,
+  "end": 15.26
+ },
+ {
+  "word": "ninety-eight",
+  "start": 15.26,
+  "end": 15.72
+ },
+ {
+  "word": "kidnapping",
+  "start": 15.72,
+  "end": 16.39
+ },
+ {
+  "word": "and",
+  "start": 16.39,
+  "end": 16.49
+ },
+ {
+  "word": "murder",
+  "start": 16.49,
+  "end": 17.0
+ },
+ {
+  "word": "of",
+  "start": 17.0,
+  "end": 17.09
+ },
+ {
+  "word": "a",
+  "start": 17.09,
+  "end": 17.19
+ },
+ {
+  "word": "seven-year-old",
+  "start": 17.19,
+  "end": 17.91
+ },
+ {
+  "word": "girl",
+  "start": 17.91,
+  "end": 18.35
+ },
+ {
+  "word": "whose",
+  "start": 18.35,
+  "end": 18.47
+ },
+ {
+  "word": "body",
+  "start": 18.47,
+  "end": 18.79
+ },
+ {
+  "word": "was",
+  "start": 18.79,
+  "end": 18.98
+ },
+ {
+  "word": "never",
+  "start": 18.98,
+  "end": 19.41
+ },
+ {
+  "word": "found",
+  "start": 19.41,
+  "end": 19.99
+ },
+ {
+  "word": "Here",
+  "start": 19.99,
+  "end": 20.26
+ },
+ {
+  "word": "is",
+  "start": 20.26,
+  "end": 20.35
+ },
+ {
+  "word": "the",
+  "start": 20.35,
+  "end": 20.42
+ },
+ {
+  "word": "payoff",
+  "start": 20.42,
+  "end": 20.89
+ },
+ {
+  "word": "this",
+  "start": 20.89,
+  "end": 21.16
+ },
+ {
+  "word": "was",
+  "start": 21.16,
+  "end": 21.34
+ },
+ {
+  "word": "Florida's",
+  "start": 21.34,
+  "end": 21.76
+ },
+ {
+  "word": "twenty-second",
+  "start": 21.76,
+  "end": 22.86
+ },
+ {
+  "word": "execution",
+  "start": 22.86,
+  "end": 23.45
+ },
+ {
+  "word": "in",
+  "start": 23.45,
+  "end": 23.69
+ },
+ {
+  "word": "one",
+  "start": 23.69,
+  "end": 24.05
+ },
+ {
+  "word": "year",
+  "start": 24.05,
+  "end": 24.44
+ },
+ {
+  "word": "a",
+  "start": 24.44,
+  "end": 24.51
+ },
+ {
+  "word": "state",
+  "start": 24.51,
+  "end": 24.91
+ },
+ {
+  "word": "record",
+  "start": 24.91,
+  "end": 25.37
+ },
+ {
+  "word": "and",
+  "start": 25.37,
+  "end": 25.55
+ },
+ {
+  "word": "the",
+  "start": 25.55,
+  "end": 25.61
+ },
+ {
+  "word": "fiftieth",
+  "start": 25.61,
+  "end": 26.36
+ },
+ {
+  "word": "under",
+  "start": 26.36,
+  "end": 26.69
+ },
+ {
+  "word": "Governor",
+  "start": 26.69,
+  "end": 27.04
+ },
+ {
+  "word": "Ron",
+  "start": 27.04,
+  "end": 27.31
+ },
+ {
+  "word": "DeSantis",
+  "start": 27.31,
+  "end": 27.89
+ },
+ {
+  "word": "Florida",
+  "start": 28.03,
+  "end": 28.39
+ },
+ {
+  "word": "alone",
+  "start": 28.39,
+  "end": 29.01
+ },
+ {
+  "word": "carried",
+  "start": 29.01,
+  "end": 29.32
+ },
+ {
+  "word": "out",
+  "start": 29.32,
+  "end": 29.46
+ },
+ {
+  "word": "more",
+  "start": 29.46,
+  "end": 29.64
+ },
+ {
+  "word": "than",
+  "start": 29.64,
+  "end": 29.76
+ },
+ {
+  "word": "half",
+  "start": 29.76,
+  "end": 30.3
+ },
+ {
+  "word": "of",
+  "start": 30.3,
+  "end": 30.42
+ },
+ {
+  "word": "all",
+  "start": 30.52,
+  "end": 30.83
+ },
+ {
+  "word": "forty-two",
+  "start": 30.83,
+  "end": 31.46
+ },
+ {
+  "word": "executions",
+  "start": 31.46,
+  "end": 32.04
+ },
+ {
+  "word": "in",
+  "start": 32.04,
+  "end": 32.11
+ },
+ {
+  "word": "the",
+  "start": 32.11,
+  "end": 32.17
+ },
+ {
+  "word": "United",
+  "start": 32.17,
+  "end": 32.5
+ },
+ {
+  "word": "States",
+  "start": 32.5,
+  "end": 32.83
+ },
+ {
+  "word": "this",
+  "start": 32.83,
+  "end": 32.99
+ },
+ {
+  "word": "year",
+  "start": 32.99,
+  "end": 33.35
+ },
+ {
+  "word": "Crain",
+  "start": 33.35,
+  "end": 33.77
+ },
+ {
+  "word": "maintained",
+  "start": 33.77,
+  "end": 34.24
+ },
+ {
+  "word": "his",
+  "start": 34.24,
+  "end": 34.37
+ },
+ {
+  "word": "innocence",
+  "start": 34.37,
+  "end": 34.92
+ },
+ {
+  "word": "in",
+  "start": 34.92,
+  "end": 35.01
+ },
+ {
+  "word": "his",
+  "start": 35.01,
+  "end": 35.12
+ },
+ {
+  "word": "last",
+  "start": 35.12,
+  "end": 35.4
+ },
+ {
+  "word": "words",
+  "start": 35.4,
+  "end": 35.91
+ },
+ {
+  "word": "He",
+  "start": 35.91,
+  "end": 35.99
+ },
+ {
+  "word": "was",
+  "start": 35.99,
+  "end": 36.15
+ },
+ {
+  "word": "only",
+  "start": 36.15,
+  "end": 36.41
+ },
+ {
+  "word": "the",
+  "start": 36.41,
+  "end": 36.5
+ },
+ {
+  "word": "third",
+  "start": 36.5,
+  "end": 37.06
+ },
+ {
+  "word": "person",
+  "start": 37.06,
+  "end": 37.48
+ },
+ {
+  "word": "in",
+  "start": 37.48,
+  "end": 37.61
+ },
+ {
+  "word": "his",
+  "start": 37.61,
+  "end": 37.78
+ },
+ {
+  "word": "eighties",
+  "start": 37.78,
+  "end": 38.48
+ },
+ {
+  "word": "executed",
+  "start": 38.48,
+  "end": 39.02
+ },
+ {
+  "word": "in",
+  "start": 39.02,
+  "end": 39.11
+ },
+ {
+  "word": "America",
+  "start": 39.11,
+  "end": 39.61
+ },
+ {
+  "word": "since",
+  "start": 39.72,
+  "end": 39.94
+ },
+ {
+  "word": "nineteen",
+  "start": 39.94,
+  "end": 40.51
+ },
+ {
+  "word": "seventy-six",
+  "start": 40.51,
+  "end": 41.39
+ },
+ {
+  "word": "The",
+  "start": 41.53,
+  "end": 41.66
+ },
+ {
+  "word": "Daily",
+  "start": 41.66,
+  "end": 42.15
+ },
+ {
+  "word": "Toon",
+  "start": 42.15,
+  "end": 42.58
+ },
+ {
+  "word": "News",
+  "start": 42.58,
+  "end": 43.12
+ }
+]

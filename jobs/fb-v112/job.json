@@ -1,0 +1,33 @@
+{
+ "composition": "FbV112",
+ "durationInFrames": 1296,
+ "fps": 30,
+ "height": 1280,
+ "job": "fb-v112",
+ "output": "fb-112-execution-no-22-age-80.mp4",
+ "render": {
+  "concurrency": 3,
+  "gl": "swangle",
+  "scale": 1.5
+ },
+ "stills": {
+  "frames": [
+   15,
+   90,
+   200,
+   320,
+   450,
+   560,
+   660,
+   780,
+   900,
+   1020,
+   1140,
+   1260,
+   1290
+  ],
+  "scale": 0.4
+ },
+ "video": "FB REEL #112 - Execution No. 22. Age 80. (Florida record 22nd execution 2026, Crain 80, 50th under DeSantis; FB 16:00 slot, premake 12 Dec 2026)",
+ "width": 720
+}
