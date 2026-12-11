@@ -9,6 +9,10 @@
 // 12 Dec 2026. 9:16 720x1280 30fps, 1557 frames (51.82 s).
 // CUTS = [0, 11.14, 20.22, 29.33, 37.23, 46.92, 51.82].
 // Closing NFA board big/centred, bull far left small (MW72 pattern).
+import React from "react";
+import { AbsoluteFill, Sequence, useCurrentFrame, Easing, Audio, staticFile } from "remotion";
+import { ThreeCanvas } from "@remotion/three";
+import { Box, Cyl, Ball, CanvasPlane } from "../style/toon";
 import { Lights, Grade, Sign, seg, lerp, clamp, V3 } from "../style/kit";
 import { Floor, Glow, Plant } from "../style/props";
 import { Cam, Key } from "../style/extra";
