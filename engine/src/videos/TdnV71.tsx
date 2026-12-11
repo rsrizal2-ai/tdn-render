@@ -71,11 +71,11 @@ const Bubbles = ({ t, seed = 1 }: { t: number; seed?: number }) => (<>
     const y = 0.5 + ((i * 1.37 + t * (0.55 + (i % 4) * 0.14)) % 8.5), r = 0.09 + (i % 4) * 0.05;
     return <Ball key={i} p={[x, y, z]} r={r} color="#bfe8ff" ink={0.02} />;
   })}
-  {Array.from({ length: 12 }, (_, i) => <Ball key={`c${i}`} p={[-7.5 + i * 1.35, 0.32, -3.4 - (i % 3) * 1.1]} r={0.42 + (i % 3) * 0.16} color={i % 2 ? "#ff8a6a" : "#2fae8a"} />)}
+  {Array.from({ length: 12 }, (_, i) => <Ball key={`c${i}`} p={[-7.5 + i * 1.35, 0.32, -3.4 - (i % 3) * 1.1]} r={0.3 + (i % 3) * 0.11} color={i % 2 ? "#ff8a6a" : "#2fae8a"} />)}
 </>);
 const Boat = ({ t }: { t: number }) => {
   const bob = Math.sin(t * 1.8) * 0.09;
-  return (<group position={[-4.9, 6.55 + bob, -4.6]} rotation={[0, 0, Math.sin(t * 1.8) * 0.03]}>
+  return (<group position={[-4.15, 6.55 + bob, -4.6]} rotation={[0, 0, Math.sin(t * 1.8) * 0.03]}>
     <Box p={[0, 0, 0]} s={[4.6, 0.85, 1.7]} color="#c8452c" line={1} />
     <Box p={[2.55, 0.28, 0]} s={[1.15, 0.6, 1.45]} color="#a83a24" rot={[0, 0, 0.35]} line={1} />
     <Box p={[-0.7, 0.95, 0]} s={[1.9, 1.1, 1.45]} color="#f2ead2" line={1} />
@@ -95,8 +95,8 @@ const Cast = ({ t, f, seed, small = false }: { t: number; f: number; seed: numbe
   <Shark t={t} s={small ? 0.72 : 1} />
   {small ? <Shark t={t + 2.4} x={-3.6} y={1.55} z={-7.4} s={0.5} /> : null}
   <Bubbles t={t} seed={seed} />
-  <Person p={[-6.15, 7.0, -3.55]} h={3.1} look={res1} f={f} pose={{ mood: "shock", arms: "point", lookX: 0.7 }} />
-  <Person p={[-3.55, 7.0, -3.7]} h={2.95} look={res2} f={f} pose={{ mood: "grin", arms: "chest", lookX: 0.6 }} />
+  <Person p={[-5.35, 7.0, -3.55]} h={3.1} look={res1} f={f} pose={{ mood: "shock", arms: "point", lookX: 0.7 }} />
+  <Person p={[-2.85, 7.0, -3.7]} h={2.95} look={res2} f={f} pose={{ mood: "grin", arms: "chest", lookX: 0.6 }} />
 </>);
 const B = ({ t, at, until, frame, lines }: { t: number; at: number; until: number; frame: string; lines: { t: string; s?: number; c?: string }[] }) => {
   const k = at <= 0 ? 1 : seg(t, at, at + 0.55, Easing.out(Easing.back(1.7)));
