@@ -51,9 +51,9 @@ const K = (a: number, b: number): Key[] => [{ t: a, pos: [0, 4.4, 11.6], look: [
 
 
 const Tent = ({ x, z, c }: { x: number; z: number; c: string }) => (<group position={[x, 0, z]}>
-  <group rotation={[0, 0, 0.62]}><Box p={[-1.05, 1.15, 0]} s={[2.9, 0.16, 2.4]} color={c} line={1} /></group>
-  <group rotation={[0, 0, -0.62]}><Box p={[1.05, 1.15, 0]} s={[2.9, 0.16, 2.4]} color={c} line={1} /></group>
-  <Box p={[0, 0.55, 1.15]} s={[1.1, 1.1, 0.08]} color="#10141c" line={1} />
+  <group rotation={[0, 0, 0.85]}><Box p={[-1.25, 1.55, 0]} s={[3.7, 0.2, 2.6]} color={c} line={1} /></group>
+  <group rotation={[0, 0, -0.85]}><Box p={[1.25, 1.55, 0]} s={[3.7, 0.2, 2.6]} color={c} line={1} /></group>
+  <Box p={[0, 0.85, 1.25]} s={[1.3, 1.7, 0.08]} color="#10141c" line={1} />
 </group>);
 const Back = ({ t }: { t: number }) => (<>
   <Box p={[0, 2.2, -11]} s={[32, 4.4, 0.6]} color="#1a2230" line={1} />
