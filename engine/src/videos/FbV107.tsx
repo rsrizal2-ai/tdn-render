@@ -115,7 +115,7 @@ const S2 = ({ t, f }: Ctx) => (<>
   <Floor kind="tile" a="#123a4d" b="#0d2c3b" unit={2.6} w={58} d={48} /><Island storm={1} t={t} /><Swirl t={t} cy={7.8} r={3.1} />
   <Person p={[-2.7, 0, -0.9]} h={4.4} look={crew} f={f} pose={{ mood: "worry", arms: "point", armK: 0.9, armR: [0.9, 0.5], lookX: 0.5 }} />
   <Person p={[2.7, 0, -0.9]} h={4.3} look={local} f={f} pose={{ mood: "shock", arms: "head", lookX: -0.5 }} />
-  {t < 10.0 ? <B k={pop(t, 7.3)} frame="#35c4dd" lines={[{ t: "CYCLONE KAANI", s: 128, c: "#aee9f5" }, { t: "AFTER MIDNIGHT", s: 112, c: "#f5f7fa" }]} /> : null}
+  {t < 10.0 ? <B k={pop(t, 7.3)} frame="#35c4dd" lines={[{ t: "CYCLONE KAANI", s: 102, c: "#aee9f5" }, { t: "AFTER MIDNIGHT", s: 112, c: "#f5f7fa" }]} /> : null}
   {t >= 10.0 && t < 12.78 ? <B k={pop(t, 10.05)} frame="#e0483e" lines={[{ t: "128 KM/H", s: 175, c: "#ffd36a" }, { t: "GUSTS", s: 150, c: "#f5f7fa" }]} /> : null}
   {t >= 12.78 ? <B k={pop(t, 12.83)} frame="#ffd36a" lines={[{ t: "ATOLLS FLOODED", s: 112, c: "#ffd36a" }, { t: "ROOFS RIPPED OFF", s: 104, c: "#f5f7fa" }]} /> : null}
 </>);
@@ -128,7 +128,7 @@ const S3 = ({ t, f }: Ctx) => (<>
   <Person p={[3.0, 0, -0.9]} h={4.2} look={local2} f={f} pose={{ mood: "gulp", arms: "down", lookX: -0.5 }} />
   {t < 19.4 ? <B k={pop(t, 15.79)} frame="#ffd36a" lines={[{ t: "THE PAYOFF", s: 140, c: "#ffd36a" }, { t: "BEFORE IT ARRIVED", s: 100, c: "#f5f7fa" }]} /> : null}
   {t >= 19.4 && t < 21.17 ? <B k={pop(t, 19.45)} frame="#e0483e" lines={[{ t: "NATIONAL", s: 150, c: "#ff9a8a" }, { t: "DISASTER", s: 160, c: "#f5f7fa" }]} /> : null}
-  {t >= 21.17 ? <B k={pop(t, 21.22)} frame="#2a9d8f" lines={[{ t: "5,000 EVACUATED", s: 112, c: "#8fe3d4" }, { t: "30 ISLANDS", s: 140, c: "#f5f7fa" }]} /> : null}
+  {t >= 21.17 ? <B k={pop(t, 21.22)} frame="#2a9d8f" lines={[{ t: "5,000 EVACUATED", s: 90, c: "#8fe3d4" }, { t: "30 ISLANDS", s: 140, c: "#f5f7fa" }]} /> : null}
 </>);
 const S4 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(24.35, 29.36)} impacts={[[24.45, 0.1], [26.4, 0.09], [27.97, 0.1]]} /><Lights warm="#eaf6ff" />
