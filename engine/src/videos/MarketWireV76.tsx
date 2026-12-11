@@ -145,7 +145,7 @@ const S1=({t}:Ctx)=>{const hK=seg(t,2.23,2.78,Easing.out(Easing.back(1.7)));cons
 <Cam t={t} keys={K1} impacts={[[0.15,0.1],[2.4,0.09],[5.8,0.09],[7.4,0.08]]}/><Lights warm="#ffd9c4"/>
 <Floor kind="tile" a="#2a1114" b="#1f0d10" unit={2.4} w={60} d={56}/>
 <Box p={[0,6.2,-12.5]} s={[30,12.4,0.4]} color="#33161a" line={0}/>
-<Sign p={[0,15.8,-11]} s={[13.5,1.2]} text="THE MARKET WIRE — THURSDAY CLOSE" bg="#101828" fg="#ffd36a" size={150} frame="#c9a227"/>
+<Sign p={[0,15.8,-11]} s={[13.5,1.2]} text="MARKET WIRE — THU CLOSE" bg="#101828" fg="#ffd36a" size={150} frame="#c9a227"/>
 {t<2.23?<Board p={[0,11.2,-10.6]} w={16.0} bg="#2a0f14" frame="#e5233a" lines={[{t:"-23%",s:180,c:"#ff9a8a"},{t:"GONE IN ONE DAY",s:84,c:"#f5f7fa"}]}/>:null}
 {hK>0.02&&t<7.16?<group position={[0,11.2,-10.6]} scale={[hK,hK,1]}><Board p={[0,0,0]} w={16.0} bg="#2a0f14" frame="#e5233a" lines={[{t:"BIRKENSTOCK $25.01",s:88,c:"#ff9a8a"},{t:"THURSDAY CLOSE",s:84,c:"#f5f7fa"}]}/></group>:null}
 {iK>0.02?<group position={[0,11.2,-10.6]} scale={[iK,iK,1]}><Board p={[0,0,0]} w={16.0} bg="#101828" frame="#c9a227" lines={[{t:"IPO WAS $46",s:116,c:"#ffd36a"},{t:"OCTOBER 2023",s:84,c:"#f5f7fa"}]}/></group>:null}
@@ -173,7 +173,7 @@ const S3=({t}:Ctx)=>{const aK=seg(t,17.42,17.97,Easing.out(Easing.back(1.7)));co
 <Box p={[0,6.4,-12.5]} s={[30,12.8,0.4]} color="#2e2114" line={0}/>
 {aK>0.02&&t<20.38?<group position={[0,11.6,-10.6]} scale={[aK,aK,1]}><Sign p={[0,0,0]} s={[14.0,1.4]} text="HERE IS THE PAYOFF" bg="#101828" fg="#ffd36a" size={265} frame="#c9a227"/></group>:null}
 {aK>0.02&&t<20.38?<Board p={[0,8.2,-10.6]} w={15.0} bg="#2a0f14" frame="#e5233a" lines={[{t:"FORECAST BROKE GROWTH",s:68,c:"#ff9a8a"}]}/>:null}
-{mK>0.02?<group position={[0,11.2,-10.6]} scale={[mK,mK,1]}><Board p={[0,0,0]} w={16.0} bg="#2a0f14" frame="#e5233a" lines={[{t:"FY27 GROWTH 5-6%",s:100,c:"#ff9a8a"},{t:"DOWN FROM 15%",s:92,c:"#f5f7fa"}]}/></group>:null}
+{mK>0.02?<group position={[0,11.2,-10.6]} scale={[mK,mK,1]}><Board p={[0,0,0]} w={16.0} bg="#2a0f14" frame="#e5233a" lines={[{t:"FY27 GROWTH 5-6%",s:86,c:"#ff9a8a"},{t:"DOWN FROM 15%",s:92,c:"#f5f7fa"}]}/></group>:null}
 {rK>0.02?<group position={[0,7.3,-10.5]} scale={[rK,rK,1]}><Sign p={[0,0,0]} s={[15.0,1.1]} text="AMERICAS: FLAT (WAS +14%)" bg="#101828" fg="#ffd36a" size={160} frame="#c9a227"/></group>:null}
 <Glow p={[0,11,-11]} r={7} color="#c9a227" o={0.1}/>
 <Clog x={1.2}/><Bull p={[-4.5,0,-3.4]} t={t} pose="point" s={0.8}/><Plant p={[6.6,0,-4.5]}/></>);};
@@ -197,7 +197,7 @@ const S5=({t}:Ctx)=>{const hK=seg(t,35.55,36.1,Easing.out(Easing.back(1.7)));con
 <Box p={[0,6.4,-12.5]} s={[30,12.8,0.4]} color="#2c1218" line={0}/>
 <Sign p={[0,15.8,-11]} s={[14.5,1.2]} text="AMERICA'S PROBLEM" bg="#2a0f14" fg="#ff9a8a" size={210} frame="#e5233a"/>
 {hK>0.02&&t<39.25?<group position={[0,11.2,-10.6]} scale={[hK,hK,1]}><Board p={[0,0,0]} w={16.0} bg="#2a0f14" frame="#e5233a" lines={[{t:"TOO CONCENTRATED",s:92,c:"#ff9a8a"},{t:"BOSTON CLOGS",s:104,c:"#f5f7fa"}]}/></group>:null}
-{jK>0.02?<group position={[0,11.2,-10.6]} scale={[jK,jK,1]}><Board p={[0,0,0]} w={16.0} bg="#2a0f14" frame="#e5233a" lines={[{t:"TAUPE EVERYWHERE",s:96,c:"#ffd36a"},{t:"ELEVATED INVENTORY",s:80,c:"#ff9a8a"}]}/></group>:null}
+{jK>0.02?<group position={[0,11.2,-10.6]} scale={[jK,jK,1]}><Board p={[0,0,0]} w={16.0} bg="#2a0f14" frame="#e5233a" lines={[{t:"TAUPE EVERYWHERE",s:82,c:"#ffd36a"},{t:"ELEVATED INVENTORY",s:72,c:"#ff9a8a"}]}/></group>:null}
 {jK>0.02?<Sign p={[0,7.3,-10.5]} s={[15.0,1.1]} text="SOFTER HOLIDAY START" bg="#101828" fg="#ffd36a" size={180} frame="#c9a227"/>:null}
 <Clog x={1.4} s={1.25}/><Clog x={-2.2} z={-3.6} s={0.9}/><Bull p={[-4.8,0,-3.2]} t={t} pose="shrug" s={0.75}/></>);};
 
