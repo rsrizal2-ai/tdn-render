@@ -47,7 +47,7 @@ const Board: React.FC<{ p: V3; w: number; lines: { t: string; s?: number; c?: st
   <CanvasPlane p={p} s={[w, w * 0.34]} px={[1024, 348]} frame={frame} draw={(c, W, H) => {
     c.fillStyle = bg; c.fillRect(0, 0, W, H); c.textAlign = "center"; c.textBaseline = "middle";
     const total = lines.reduce((a, l) => a + (l.s ?? 92), 0); let y = (H - total) / 2;
-    for (const l of lines) { const s = l.s ?? 92; c.fillStyle = l.c ?? "#f5f7fa"; c.font = `900 ${s}px Inter, Arial`; c.fillText(l.t, W / 2, y + s / 2); y += s; }
+    for (const l of lines) { let s = l.s ?? 92; c.fillStyle = l.c ?? "#f5f7fa"; c.font = `900 ${s}px Inter, Arial`; while (c.measureText(l.t).width > W - 48 && s > 28) { s -= 4; c.font = `900 ${s}px Inter, Arial`; } c.fillText(l.t, W / 2, y + (l.s ?? 92) / 2); y += l.s ?? 92; }
   }} />
 );
 const B = ({ k, frame, lines, y = 11.15 }: { k: number; frame: string; lines: { t: string; s?: number; c?: string }[]; y?: number }) =>
@@ -116,7 +116,7 @@ const S6 = ({ t, f }: Ctx) => (<>
   <Person p={[2.7, 0, -0.9]} h={4.2} look={woman} f={f} pose={{ mood: "gulp", arms: "down", lookX: -0.4 }} />
   {t < 36.45 ? <B k={pop(t, 33.45)} frame="#8a93a8" lines={[{ t: "LAST WORDS:", s: 124, c: "#c8cfd8" }, { t: "MAINTAINED INNOCENCE", s: 88, c: "#f5f7fa" }]} /> : null}
   {t >= 36.45 && t < 41.5 ? <B k={pop(t, 36.55)} frame="#3a6ea8" lines={[{ t: "ONLY THE 3RD", s: 140, c: "#a8c4e8" }, { t: "IN HIS 80s SINCE 1976", s: 88, c: "#f5f7fa" }]} /> : null}
-  {t >= 41.5 ? <group position={[0, 8.2, -5.2]} scale={[pop(t, 41.6), pop(t, 41.6), 1]}><Sign p={[0, 0, 0]} s={[10.6, 2.1]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={170} frame="#7a4a8c" /></group> : null}
+  {t >= 41.5 ? <group position={[0, 8.2, -5.2]} scale={[pop(t, 41.6), pop(t, 41.6), 1]}><Sign p={[0, 0, 0]} s={[9.0, 1.8]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={130} frame="#7a4a8c" /></group> : null}
 </>);
 const CUTS = [0, 6.32, 13.75, 19.99, 28.03, 33.35, 43.12];
 export const FbV112: React.FC = () => {
