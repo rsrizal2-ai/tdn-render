@@ -1,0 +1,797 @@
+[
+ {
+  "word": "Sixty-nine",
+  "start": 0.0,
+  "end": 0.84
+ },
+ {
+  "word": "billion",
+  "start": 0.84,
+  "end": 1.3
+ },
+ {
+  "word": "dollars",
+  "start": 1.3,
+  "end": 1.82
+ },
+ {
+  "word": "frozen",
+  "start": 1.82,
+  "end": 2.39
+ },
+ {
+  "word": "That",
+  "start": 2.39,
+  "end": 2.61
+ },
+ {
+  "word": "is",
+  "start": 2.61,
+  "end": 2.69
+ },
+ {
+  "word": "the",
+  "start": 2.69,
+  "end": 2.76
+ },
+ {
+  "word": "planned",
+  "start": 2.76,
+  "end": 3.17
+ },
+ {
+  "word": "investment",
+  "start": 3.17,
+  "end": 3.69
+ },
+ {
+  "word": "in",
+  "start": 3.69,
+  "end": 3.82
+ },
+ {
+  "word": "Nscale's",
+  "start": 3.82,
+  "end": 4.44
+ },
+ {
+  "word": "Monarch",
+  "start": 4.44,
+  "end": 4.94
+ },
+ {
+  "word": "Compute",
+  "start": 4.94,
+  "end": 5.4
+ },
+ {
+  "word": "Campus",
+  "start": 5.4,
+  "end": 5.75
+ },
+ {
+  "word": "in",
+  "start": 5.75,
+  "end": 5.82
+ },
+ {
+  "word": "West",
+  "start": 5.82,
+  "end": 6.04
+ },
+ {
+  "word": "Virginia",
+  "start": 6.04,
+  "end": 6.45
+ },
+ {
+  "word": "now",
+  "start": 6.59,
+  "end": 6.78
+ },
+ {
+  "word": "pausing",
+  "start": 6.78,
+  "end": 7.24
+ },
+ {
+  "word": "construction",
+  "start": 7.24,
+  "end": 7.81
+ },
+ {
+  "word": "because",
+  "start": 7.81,
+  "end": 8.1
+ },
+ {
+  "word": "the",
+  "start": 8.1,
+  "end": 8.16
+ },
+ {
+  "word": "financing",
+  "start": 8.16,
+  "end": 8.72
+ },
+ {
+  "word": "is",
+  "start": 8.72,
+  "end": 8.84
+ },
+ {
+  "word": "not",
+  "start": 8.84,
+  "end": 9.12
+ },
+ {
+  "word": "secured",
+  "start": 9.12,
+  "end": 9.73
+ },
+ {
+  "word": "The",
+  "start": 9.73,
+  "end": 9.83
+ },
+ {
+  "word": "Nvidia-backed",
+  "start": 9.83,
+  "end": 10.45
+ },
+ {
+  "word": "company",
+  "start": 10.45,
+  "end": 10.76
+ },
+ {
+  "word": "is",
+  "start": 10.76,
+  "end": 10.88
+ },
+ {
+  "word": "building",
+  "start": 10.88,
+  "end": 11.18
+ },
+ {
+  "word": "the",
+  "start": 11.18,
+  "end": 11.34
+ },
+ {
+  "word": "two-thousand-two-hundred-fifty-acre",
+  "start": 11.34,
+  "end": 12.72
+ },
+ {
+  "word": "site",
+  "start": 12.72,
+  "end": 13.11
+ },
+ {
+  "word": "to",
+  "start": 13.11,
+  "end": 13.21
+ },
+ {
+  "word": "supply",
+  "start": 13.21,
+  "end": 13.5
+ },
+ {
+  "word": "computing",
+  "start": 13.5,
+  "end": 13.92
+ },
+ {
+  "word": "power",
+  "start": 13.92,
+  "end": 14.19
+ },
+ {
+  "word": "to",
+  "start": 14.19,
+  "end": 14.44
+ },
+ {
+  "word": "Anthropic",
+  "start": 14.44,
+  "end": 15.14
+ },
+ {
+  "word": "under",
+  "start": 15.14,
+  "end": 15.34
+ },
+ {
+  "word": "a",
+  "start": 15.34,
+  "end": 15.37
+ },
+ {
+  "word": "deal",
+  "start": 15.37,
+  "end": 15.65
+ },
+ {
+  "word": "worth",
+  "start": 15.65,
+  "end": 15.85
+ },
+ {
+  "word": "about",
+  "start": 15.85,
+  "end": 16.08
+ },
+ {
+  "word": "forty-five",
+  "start": 16.08,
+  "end": 16.7
+ },
+ {
+  "word": "billion",
+  "start": 16.7,
+  "end": 17.08
+ },
+ {
+  "word": "dollars",
+  "start": 17.08,
+  "end": 17.52
+ },
+ {
+  "word": "Nscale",
+  "start": 17.65,
+  "end": 18.11
+ },
+ {
+  "word": "also",
+  "start": 18.11,
+  "end": 18.46
+ },
+ {
+  "word": "scrapped",
+  "start": 18.46,
+  "end": 18.89
+ },
+ {
+  "word": "a",
+  "start": 18.89,
+  "end": 18.99
+ },
+ {
+  "word": "one",
+  "start": 18.99,
+  "end": 19.29
+ },
+ {
+  "word": "point",
+  "start": 19.29,
+  "end": 19.55
+ },
+ {
+  "word": "six",
+  "start": 19.55,
+  "end": 19.84
+ },
+ {
+  "word": "five",
+  "start": 19.84,
+  "end": 20.16
+ },
+ {
+  "word": "billion",
+  "start": 20.16,
+  "end": 20.55
+ },
+ {
+  "word": "dollar",
+  "start": 20.55,
+  "end": 20.85
+ },
+ {
+  "word": "acquisition",
+  "start": 20.85,
+  "end": 21.43
+ },
+ {
+  "word": "and",
+  "start": 21.43,
+  "end": 21.68
+ },
+ {
+  "word": "delayed",
+  "start": 21.68,
+  "end": 22.14
+ },
+ {
+  "word": "its",
+  "start": 22.14,
+  "end": 22.27
+ },
+ {
+  "word": "public",
+  "start": 22.27,
+  "end": 22.57
+ },
+ {
+  "word": "listing",
+  "start": 22.57,
+  "end": 22.91
+ },
+ {
+  "word": "Here",
+  "start": 23.06,
+  "end": 23.23
+ },
+ {
+  "word": "is",
+  "start": 23.23,
+  "end": 23.32
+ },
+ {
+  "word": "the",
+  "start": 23.32,
+  "end": 23.39
+ },
+ {
+  "word": "payoff",
+  "start": 23.39,
+  "end": 23.77
+ },
+ {
+  "word": "the",
+  "start": 23.77,
+  "end": 23.96
+ },
+ {
+  "word": "campus",
+  "start": 23.96,
+  "end": 24.3
+ },
+ {
+  "word": "is",
+  "start": 24.3,
+  "end": 24.47
+ },
+ {
+  "word": "not",
+  "start": 24.47,
+  "end": 24.87
+ },
+ {
+  "word": "cancelled",
+  "start": 24.87,
+  "end": 25.52
+ },
+ {
+  "word": "but",
+  "start": 25.52,
+  "end": 25.76
+ },
+ {
+  "word": "work",
+  "start": 25.76,
+  "end": 26.07
+ },
+ {
+  "word": "will",
+  "start": 26.07,
+  "end": 26.23
+ },
+ {
+  "word": "ramp",
+  "start": 26.23,
+  "end": 26.54
+ },
+ {
+  "word": "down",
+  "start": 26.54,
+  "end": 26.86
+ },
+ {
+  "word": "in",
+  "start": 26.86,
+  "end": 26.95
+ },
+ {
+  "word": "stages",
+  "start": 26.95,
+  "end": 27.53
+ },
+ {
+  "word": "and",
+  "start": 27.53,
+  "end": 27.81
+ },
+ {
+  "word": "Nscale",
+  "start": 27.81,
+  "end": 28.38
+ },
+ {
+  "word": "only",
+  "start": 28.38,
+  "end": 28.68
+ },
+ {
+  "word": "expects",
+  "start": 28.68,
+  "end": 29.02
+ },
+ {
+  "word": "financing",
+  "start": 29.02,
+  "end": 29.47
+ },
+ {
+  "word": "to",
+  "start": 29.47,
+  "end": 29.54
+ },
+ {
+  "word": "close",
+  "start": 29.54,
+  "end": 29.99
+ },
+ {
+  "word": "in",
+  "start": 29.99,
+  "end": 30.08
+ },
+ {
+  "word": "the",
+  "start": 30.08,
+  "end": 30.14
+ },
+ {
+  "word": "first",
+  "start": 30.14,
+  "end": 30.52
+ },
+ {
+  "word": "quarter",
+  "start": 30.52,
+  "end": 30.86
+ },
+ {
+  "word": "of",
+  "start": 30.86,
+  "end": 30.95
+ },
+ {
+  "word": "twenty",
+  "start": 30.95,
+  "end": 31.22
+ },
+ {
+  "word": "twenty-seven",
+  "start": 31.22,
+  "end": 31.82
+ },
+ {
+  "word": "Reported",
+  "start": 31.99,
+  "end": 32.38
+ },
+ {
+  "word": "terms",
+  "start": 32.38,
+  "end": 32.68
+ },
+ {
+  "word": "let",
+  "start": 32.68,
+  "end": 32.87
+ },
+ {
+  "word": "Anthropic",
+  "start": 32.87,
+  "end": 33.38
+ },
+ {
+  "word": "walk",
+  "start": 33.38,
+  "end": 33.7
+ },
+ {
+  "word": "away",
+  "start": 33.7,
+  "end": 34.01
+ },
+ {
+  "word": "from",
+  "start": 34.01,
+  "end": 34.3
+ },
+ {
+  "word": "individual",
+  "start": 34.3,
+  "end": 34.79
+ },
+ {
+  "word": "phases",
+  "start": 34.79,
+  "end": 35.25
+ },
+ {
+  "word": "if",
+  "start": 35.25,
+  "end": 35.37
+ },
+ {
+  "word": "delivery",
+  "start": 35.37,
+  "end": 35.78
+ },
+ {
+  "word": "falls",
+  "start": 35.78,
+  "end": 36.07
+ },
+ {
+  "word": "far",
+  "start": 36.07,
+  "end": 36.42
+ },
+ {
+  "word": "behind",
+  "start": 36.42,
+  "end": 36.7
+ },
+ {
+  "word": "schedule",
+  "start": 36.7,
+  "end": 37.12
+ },
+ {
+  "word": "while",
+  "start": 37.12,
+  "end": 37.64
+ },
+ {
+  "word": "a",
+  "start": 37.64,
+  "end": 37.71
+ },
+ {
+  "word": "possible",
+  "start": 37.71,
+  "end": 38.31
+ },
+ {
+  "word": "Nvidia",
+  "start": 38.31,
+  "end": 38.77
+ },
+ {
+  "word": "financing",
+  "start": 38.77,
+  "end": 39.28
+ },
+ {
+  "word": "backstop",
+  "start": 39.28,
+  "end": 39.9
+ },
+ {
+  "word": "remains",
+  "start": 39.9,
+  "end": 40.26
+ },
+ {
+  "word": "unfinalized",
+  "start": 40.26,
+  "end": 41.1
+ },
+ {
+  "word": "according",
+  "start": 41.1,
+  "end": 41.37
+ },
+ {
+  "word": "to",
+  "start": 41.37,
+  "end": 41.45
+ },
+ {
+  "word": "reports",
+  "start": 41.45,
+  "end": 41.93
+ },
+ {
+  "word": "Elon",
+  "start": 42.11,
+  "end": 42.37
+ },
+ {
+  "word": "Musk",
+  "start": 42.37,
+  "end": 42.64
+ },
+ {
+  "word": "warned",
+  "start": 42.64,
+  "end": 42.95
+ },
+ {
+  "word": "that",
+  "start": 42.95,
+  "end": 43.21
+ },
+ {
+  "word": "if",
+  "start": 43.21,
+  "end": 43.34
+ },
+ {
+  "word": "even",
+  "start": 43.34,
+  "end": 43.61
+ },
+ {
+  "word": "Meta",
+  "start": 43.61,
+  "end": 44.19
+ },
+ {
+  "word": "with",
+  "start": 44.19,
+  "end": 44.44
+ },
+ {
+  "word": "Niagara",
+  "start": 44.44,
+  "end": 44.91
+ },
+ {
+  "word": "Falls",
+  "start": 44.91,
+  "end": 45.27
+ },
+ {
+  "word": "levels",
+  "start": 45.27,
+  "end": 45.6
+ },
+ {
+  "word": "of",
+  "start": 45.6,
+  "end": 45.76
+ },
+ {
+  "word": "advertising",
+  "start": 45.76,
+  "end": 46.38
+ },
+ {
+  "word": "cash",
+  "start": 46.38,
+  "end": 46.66
+ },
+ {
+  "word": "flow",
+  "start": 46.66,
+  "end": 46.92
+ },
+ {
+  "word": "has",
+  "start": 47.04,
+  "end": 47.19
+ },
+ {
+  "word": "trouble",
+  "start": 47.19,
+  "end": 47.5
+ },
+ {
+  "word": "raising",
+  "start": 47.5,
+  "end": 47.85
+ },
+ {
+  "word": "debt",
+  "start": 47.85,
+  "end": 48.28
+ },
+ {
+  "word": "there",
+  "start": 48.28,
+  "end": 48.44
+ },
+ {
+  "word": "is",
+  "start": 48.44,
+  "end": 48.54
+ },
+ {
+  "word": "little",
+  "start": 48.54,
+  "end": 49.02
+ },
+ {
+  "word": "hope",
+  "start": 49.02,
+  "end": 49.25
+ },
+ {
+  "word": "for",
+  "start": 49.25,
+  "end": 49.38
+ },
+ {
+  "word": "companies",
+  "start": 49.38,
+  "end": 49.79
+ },
+ {
+  "word": "without",
+  "start": 49.79,
+  "end": 50.22
+ },
+ {
+  "word": "investment-grade",
+  "start": 50.22,
+  "end": 50.95
+ },
+ {
+  "word": "ratings",
+  "start": 50.95,
+  "end": 51.41
+ },
+ {
+  "word": "or",
+  "start": 51.41,
+  "end": 51.57
+ },
+ {
+  "word": "other",
+  "start": 51.69,
+  "end": 51.86
+ },
+ {
+  "word": "major",
+  "start": 51.86,
+  "end": 52.36
+ },
+ {
+  "word": "income",
+  "start": 52.36,
+  "end": 52.75
+ },
+ {
+  "word": "Pause",
+  "start": 52.9,
+  "end": 53.47
+ },
+ {
+  "word": "or",
+  "start": 53.47,
+  "end": 53.77
+ },
+ {
+  "word": "first",
+  "start": 53.86,
+  "end": 54.15
+ },
+ {
+  "word": "crack",
+  "start": 54.15,
+  "end": 54.67
+ },
+ {
+  "word": "Not",
+  "start": 54.67,
+  "end": 55.04
+ },
+ {
+  "word": "financial",
+  "start": 55.04,
+  "end": 55.54
+ },
+ {
+  "word": "advice",
+  "start": 55.54,
+  "end": 56.08
+ }
+]

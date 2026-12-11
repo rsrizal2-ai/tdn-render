@@ -1,0 +1,36 @@
+{
+ "composition": "MarketWireV69",
+ "durationInFrames": 1683,
+ "fps": 30,
+ "height": 1280,
+ "job": "market-wire-v69",
+ "output": "market-wire-69-69-billion-ai-campus-paused.mp4",
+ "render": {
+  "concurrency": 3,
+  "gl": "swangle",
+  "scale": 1.5
+ },
+ "stills": {
+  "frames": [
+   30,
+   150,
+   300,
+   420,
+   510,
+   600,
+   660,
+   750,
+   870,
+   1020,
+   1140,
+   1350,
+   1446,
+   1560,
+   1605,
+   1675
+  ],
+  "scale": 0.4
+ },
+ "video": "MARKET WIRE #69 \u2014 $69 Billion AI Campus Paused (Nscale Monarch, 11 Dec 2026)",
+ "width": 720
+}
