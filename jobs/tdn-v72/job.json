@@ -1,0 +1,12 @@
+{
+ "composition": "TdnV72",
+ "durationInFrames": 2013,
+ "fps": 30,
+ "height": 1280,
+ "job": "tdn-v72",
+ "output": "tdn-72-cat-sized-crocodile-hunted-on-land.mp4",
+ "render": {"concurrency": 3, "gl": "swangle", "scale": 1.5},
+ "stills": {"frames": [15, 120, 240, 360, 480, 600, 720, 840, 960, 1080, 1200, 1320, 1440, 1560, 1680, 1800, 1920, 2000], "scale": 0.4},
+ "video": "TDN #72 - Cat-Sized Crocodile Hunted on Land (Florencechampsa bobsimoni, 100M years, Idaho, first N. American gobiosuchid; SHORT 16:00, premake 12 Dec 2026)",
+ "width": 720
+}
