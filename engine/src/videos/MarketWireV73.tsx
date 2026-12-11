@@ -140,8 +140,8 @@ const S1=({t}:Ctx)=>{const hK=seg(t,2.79,3.34,Easing.out(Easing.back(1.7)));cons
 <Floor kind="tile" a="#12240f" b="#0d1a0b" unit={2.4} w={60} d={56}/>
 <Box p={[0,6.2,-12.5]} s={[30,12.4,0.4]} color="#183014" line={0}/>
 <Sign p={[0,17.2,-12]} s={[11.8,0.95]} text="THE MARKET WIRE — THURSDAY CLOSE" bg="#101828" fg="#ffd36a" size={105} frame="#c9a227"/>
-{t<2.79?<Board p={[0,11.2,-10.6]} w={16.0} bg="#2a0f14" frame="#e5233a" lines={[{t:"-5.5%",s:170,c:"#ff9a8a"},{t:"NVIDIA: GONE IN A SESSION",s:72,c:"#f5f7fa"}]}/>:null}
-{hK>0.02&&t<8.8?<group position={[0,11.2,-10.6]} scale={[hK,hK,1]}><Board p={[0,0,0]} w={16.0} bg="#2a0f14" frame="#e5233a" lines={[{t:"NVDA $125.57",s:116,c:"#ff9a8a"},{t:"THURSDAY CLOSE -5.46%",s:80,c:"#f5f7fa"}]}/></group>:null}
+{t<2.79?<Board p={[0,11.2,-10.6]} w={16.0} bg="#2a0f14" frame="#e5233a" lines={[{t:"-5.5%",s:170,c:"#ff9a8a"},{t:"NVIDIA: GONE IN A SESSION",s:62,c:"#f5f7fa"}]}/>:null}
+{hK>0.02&&t<8.8?<group position={[0,11.2,-10.6]} scale={[hK,hK,1]}><Board p={[0,0,0]} w={16.0} bg="#2a0f14" frame="#e5233a" lines={[{t:"NVDA $125.57",s:116,c:"#ff9a8a"},{t:"THURSDAY CLOSE -5.46%",s:66,c:"#f5f7fa"}]}/></group>:null}
 {rK>0.02?<group position={[0,11.2,-10.6]} scale={[rK,rK,1]}><Board p={[0,0,0]} w={16.0} bg="#101828" frame="#e5233a" lines={[{t:"LOWEST CLOSE",s:112,c:"#ff9a8a"},{t:"SINCE NOVEMBER 20",s:92,c:"#f5f7fa"}]}/></group>:null}
 <Glow p={[0,11,-11]} r={7} color="#76b900" o={0.14}/>
 <Bull p={[-4.55,0,-3.6]} t={t} pose="point"/><Plant p={[6.6,0,-4.5]}/></>);};
@@ -153,7 +153,7 @@ const S2=({t}:Ctx)=>{const nK=seg(t,11.14,11.69,Easing.out(Easing.back(1.7)));co
 <Floor kind="tile" a="#131c2e" b="#0f1624" unit={2.4} w={60} d={52}/>
 <Box p={[0,6.4,-12.5]} s={[30,12.8,0.4]} color="#16233a" line={0}/>
 <Sign p={[0,15.8,-11]} s={[13.5,1.2]} text="TOWARD ITS LOW" bg="#2a0f14" fg="#ff9a8a" size={210} frame="#e5233a"/>
-{nK>0.02&&t<16.49?<group position={[0,11.2,-10.6]} scale={[nK,nK,1]}><Board p={[0,0,0]} w={16.0} bg="#101828" frame="#e5233a" lines={[{t:"JUST $1.07 ABOVE",s:104,c:"#ffd36a"},{t:"52-WEEK LOW $124.50",s:92,c:"#ff9a8a"}]}/></group>:null}
+{nK>0.02&&t<16.49?<group position={[0,11.2,-10.6]} scale={[nK,nK,1]}><Board p={[0,0,0]} w={16.0} bg="#101828" frame="#e5233a" lines={[{t:"JUST $1.07 ABOVE",s:90,c:"#ffd36a"},{t:"52-WEEK LOW $124.50",s:74,c:"#ff9a8a"}]}/></group>:null}
 {dK>0.02?<group position={[0,10.9,-10.6]} scale={[dK,dK,1]}><Tile p={[-3.9,0,0]} w={7.0} label="52W LOW" value="$124.50" pct="NOV 20" up={false}/><Tile p={[3.9,0,0]} w={7.0} label="52W HIGH" value="$243.37" pct="NEARLY HALF BELOW" up={false}/></group>:null}
 <Bull p={[4.5,0,-3.4]} t={t} pose="down" s={0.8}/><Plant p={[-6.6,0,-4.5]}/></>);};
 
@@ -165,7 +165,7 @@ const S3=({t}:Ctx)=>{const aK=seg(t,20.22,20.77,Easing.out(Easing.back(1.7)));co
 <Box p={[0,6.4,-12.5]} s={[30,12.8,0.4]} color="#2e2114" line={0}/>
 {aK>0.02&&t<24.03?<group position={[0,11.6,-10.6]} scale={[aK,aK,1]}><Sign p={[0,0,0]} s={[14.0,1.4]} text="HERE IS THE PAYOFF" bg="#101828" fg="#ffd36a" size={265} frame="#c9a227"/></group>:null}
 {aK>0.02&&t<24.03?<Board p={[0,8.2,-10.6]} w={15.0} bg="#2a0f14" frame="#e5233a" lines={[{t:"LED THE MAGNIFICENT SEVEN LOWER",s:54,c:"#ff9a8a"}]}/>:null}
-{mK>0.02?<group position={[0,11.2,-10.6]} scale={[mK,mK,1]}><Board p={[0,0,0]} w={16.0} bg="#2a0f14" frame="#e5233a" lines={[{t:"ALPHABET -3.74%  MICROSOFT -3.56%",s:58,c:"#ff9a8a"},{t:"APPLE -3.08%  AMAZON -2.97%",s:66,c:"#f5f7fa"}]}/></group>:null}
+{mK>0.02?<group position={[0,11.2,-10.6]} scale={[mK,mK,1]}><Board p={[0,0,0]} w={16.0} bg="#2a0f14" frame="#e5233a" lines={[{t:"ALPHABET -3.74%  MICROSOFT -3.56%",s:44,c:"#ff9a8a"},{t:"APPLE -3.08%  AMAZON -2.97%",s:50,c:"#f5f7fa"}]}/></group>:null}
 <Glow p={[0,11,-11]} r={7} color="#c9a227" o={0.1}/>
 <Bull p={[-4.5,0,-3.4]} t={t} pose="point" s={0.8}/><Plant p={[6.6,0,-4.5]}/></>);};
 
@@ -178,8 +178,8 @@ const S4=({t}:Ctx)=>{const hK=seg(t,29.33,29.88,Easing.out(Easing.back(1.7)));co
 {[-4.5,-1.5,1.5,4.5].map((x)=><Box key={x} p={[x,2.2,-8.6]} s={[2.2,4.4,1.2]} color="#101828" line={1}/>)}
 {[-4.5,-1.5,1.5,4.5].map((x)=><Box key={x} p={[x,3.4,-7.95]} s={[1.7,0.35,0.08]} color="#76b900" line={0}/>)}
 <Sign p={[0,15.8,-11]} s={[14.5,1.2]} text="REUTERS REPORTED" bg="#2a0f14" fg="#ff9a8a" size={210} frame="#e5233a"/>
-{hK>0.02&&t<34.33?<group position={[0,11.2,-10.6]} scale={[hK,hK,1]}><Board p={[0,0,0]} w={16.0} bg="#101828" frame="#76b900" lines={[{t:"NSCALE PAUSED",s:112,c:"#b8e986"},{t:"WV DATA-CENTER BUILD",s:84,c:"#f5f7fa"}]}/></group>:null}
-{iK>0.02?<group position={[0,11.2,-10.6]} scale={[iK,iK,1]}><Board p={[0,0,0]} w={16.0} bg="#2a0f14" frame="#e5233a" lines={[{t:"SEEKING FINANCING",s:96,c:"#ffd36a"},{t:"AI NAMES RATTLED",s:96,c:"#ff9a8a"}]}/></group>:null}
+{hK>0.02&&t<34.33?<group position={[0,11.2,-10.6]} scale={[hK,hK,1]}><Board p={[0,0,0]} w={16.0} bg="#101828" frame="#76b900" lines={[{t:"NSCALE PAUSED",s:112,c:"#b8e986"},{t:"WV DATA-CENTER BUILD",s:68,c:"#f5f7fa"}]}/></group>:null}
+{iK>0.02?<group position={[0,11.2,-10.6]} scale={[iK,iK,1]}><Board p={[0,0,0]} w={16.0} bg="#2a0f14" frame="#e5233a" lines={[{t:"SEEKING FINANCING",s:82,c:"#ffd36a"},{t:"AI NAMES RATTLED",s:96,c:"#ff9a8a"}]}/></group>:null}
 <Bull p={[4.5,0,-3.4]} t={t} pose="shrug" s={0.8}/><Plant p={[-6.6,0,-4.5]}/></>);};
 
 /* S5 37.23-46.92 semi index -4.7%, >90% S&P 500 closed lower Thursday */
@@ -189,9 +189,9 @@ const S5=({t}:Ctx)=>{const hK=seg(t,37.23,37.78,Easing.out(Easing.back(1.7)));co
 <Floor kind="tile" a="#241114" b="#1b0d0f" unit={2.4} w={60} d={52}/>
 <Box p={[0,6.4,-12.5]} s={[30,12.8,0.4]} color="#2c1218" line={0}/>
 <Sign p={[0,15.8,-11]} s={[14.5,1.2]} text="EVERY SECTOR HIT" bg="#2a0f14" fg="#ff9a8a" size={210} frame="#e5233a"/>
-{hK>0.02&&t<40.45?<group position={[0,11.2,-10.6]} scale={[hK,hK,1]}><Board p={[0,0,0]} w={16.0} bg="#2a0f14" frame="#e5233a" lines={[{t:"SEMICONDUCTORS",s:104,c:"#ff9a8a"},{t:"DOWN ABOUT 4.7%",s:104,c:"#f5f7fa"}]}/></group>:null}
+{hK>0.02&&t<40.45?<group position={[0,11.2,-10.6]} scale={[hK,hK,1]}><Board p={[0,0,0]} w={16.0} bg="#2a0f14" frame="#e5233a" lines={[{t:"SEMICONDUCTORS",s:86,c:"#ff9a8a"},{t:"DOWN ABOUT 4.7%",s:104,c:"#f5f7fa"}]}/></group>:null}
 {jK>0.02&&t<43.23?<group position={[0,11.2,-10.6]} scale={[jK,jK,1]}><Board p={[0,0,0]} w={16.0} bg="#2a0f14" frame="#e5233a" lines={[{t:"THURSDAY SELLOFF",s:104,c:"#ff9a8a"},{t:"HIT EVERY SECTOR",s:104,c:"#f5f7fa"}]}/></group>:null}
-{rK>0.02?<group position={[0,11.2,-10.6]} scale={[rK,rK,1]}><Board p={[0,0,0]} w={16.0} bg="#101828" frame="#e5233a" lines={[{t:">90% OF S&P 500",s:112,c:"#ff9a8a"},{t:"CLOSED LOWER",s:112,c:"#ffd36a"}]}/></group>:null}
+{rK>0.02?<group position={[0,11.2,-10.6]} scale={[rK,rK,1]}><Board p={[0,0,0]} w={16.0} bg="#101828" frame="#e5233a" lines={[{t:">90% OF S&P 500",s:94,c:"#ff9a8a"},{t:"CLOSED LOWER",s:112,c:"#ffd36a"}]}/></group>:null}
 <Bull p={[-4.5,0,-3.4]} t={t} pose="down" s={0.8}/><Plant p={[6.6,0,-4.5]}/></>);};
 
 /* S6 46.92-51.82 bargain or falling knife, NFA closer unobstructed */
