@@ -1,0 +1,967 @@
+[
+ {
+  "word": "Two",
+  "start": 0.0,
+  "end": 0.23
+ },
+ {
+  "word": "thousand",
+  "start": 0.23,
+  "end": 0.74
+ },
+ {
+  "word": "two",
+  "start": 0.74,
+  "end": 0.97
+ },
+ {
+  "word": "hundred",
+  "start": 0.97,
+  "end": 1.24
+ },
+ {
+  "word": "fifteen",
+  "start": 1.24,
+  "end": 1.75
+ },
+ {
+  "word": "pounds",
+  "start": 1.75,
+  "end": 2.13
+ },
+ {
+  "word": "Fifteen",
+  "start": 2.25,
+  "end": 2.77
+ },
+ {
+  "word": "feet",
+  "start": 2.77,
+  "end": 3.13
+ },
+ {
+  "word": "eleven",
+  "start": 3.13,
+  "end": 3.59
+ },
+ {
+  "word": "inches",
+  "start": 3.59,
+  "end": 3.99
+ },
+ {
+  "word": "And",
+  "start": 4.11,
+  "end": 4.42
+ },
+ {
+  "word": "this",
+  "start": 4.42,
+  "end": 4.61
+ },
+ {
+  "word": "great",
+  "start": 4.61,
+  "end": 4.94
+ },
+ {
+  "word": "white",
+  "start": 4.94,
+  "end": 5.15
+ },
+ {
+  "word": "shark",
+  "start": 5.15,
+  "end": 5.46
+ },
+ {
+  "word": "just",
+  "start": 5.46,
+  "end": 5.83
+ },
+ {
+  "word": "broke",
+  "start": 5.83,
+  "end": 6.1
+ },
+ {
+  "word": "the",
+  "start": 6.1,
+  "end": 6.21
+ },
+ {
+  "word": "Atlantic",
+  "start": 6.21,
+  "end": 6.6
+ },
+ {
+  "word": "record",
+  "start": 6.6,
+  "end": 6.96
+ },
+ {
+  "word": "Meet",
+  "start": 7.12,
+  "end": 7.36
+ },
+ {
+  "word": "Magnus",
+  "start": 7.36,
+  "end": 8.08
+ },
+ {
+  "word": "On",
+  "start": 8.22,
+  "end": 8.34
+ },
+ {
+  "word": "December",
+  "start": 8.34,
+  "end": 8.66
+ },
+ {
+  "word": "fifth",
+  "start": 8.66,
+  "end": 9.13
+ },
+ {
+  "word": "researchers",
+  "start": 9.13,
+  "end": 9.66
+ },
+ {
+  "word": "with",
+  "start": 9.66,
+  "end": 9.89
+ },
+ {
+  "word": "OCEARCH",
+  "start": 9.89,
+  "end": 10.42
+ },
+ {
+  "word": "tagged",
+  "start": 10.42,
+  "end": 10.74
+ },
+ {
+  "word": "him",
+  "start": 10.74,
+  "end": 10.91
+ },
+ {
+  "word": "about",
+  "start": 10.91,
+  "end": 11.19
+ },
+ {
+  "word": "ten",
+  "start": 11.19,
+  "end": 11.46
+ },
+ {
+  "word": "miles",
+  "start": 11.46,
+  "end": 11.84
+ },
+ {
+  "word": "off",
+  "start": 11.84,
+  "end": 11.97
+ },
+ {
+  "word": "Surf",
+  "start": 11.97,
+  "end": 12.27
+ },
+ {
+  "word": "City",
+  "start": 12.27,
+  "end": 12.55
+ },
+ {
+  "word": "North",
+  "start": 12.55,
+  "end": 12.79
+ },
+ {
+  "word": "Carolina",
+  "start": 12.79,
+  "end": 13.26
+ },
+ {
+  "word": "The",
+  "start": 13.46,
+  "end": 13.52
+ },
+ {
+  "word": "measurements",
+  "start": 13.52,
+  "end": 14.07
+ },
+ {
+  "word": "stunned",
+  "start": 14.07,
+  "end": 14.39
+ },
+ {
+  "word": "even",
+  "start": 14.39,
+  "end": 14.81
+ },
+ {
+  "word": "the",
+  "start": 14.81,
+  "end": 14.88
+ },
+ {
+  "word": "scientists",
+  "start": 14.88,
+  "end": 15.52
+ },
+ {
+  "word": "more",
+  "start": 15.64,
+  "end": 15.78
+ },
+ {
+  "word": "than",
+  "start": 15.78,
+  "end": 15.9
+ },
+ {
+  "word": "a",
+  "start": 15.9,
+  "end": 16.0
+ },
+ {
+  "word": "ton",
+  "start": 16.0,
+  "end": 16.53
+ },
+ {
+  "word": "of",
+  "start": 16.53,
+  "end": 16.7
+ },
+ {
+  "word": "male",
+  "start": 16.7,
+  "end": 17.07
+ },
+ {
+  "word": "great",
+  "start": 17.07,
+  "end": 17.32
+ },
+ {
+  "word": "white",
+  "start": 17.32,
+  "end": 17.68
+ },
+ {
+  "word": "the",
+  "start": 17.68,
+  "end": 17.77
+ },
+ {
+  "word": "largest",
+  "start": 17.77,
+  "end": 18.33
+ },
+ {
+  "word": "male",
+  "start": 18.33,
+  "end": 18.63
+ },
+ {
+  "word": "the",
+  "start": 18.63,
+  "end": 18.69
+ },
+ {
+  "word": "group",
+  "start": 18.69,
+  "end": 18.93
+ },
+ {
+  "word": "has",
+  "start": 18.93,
+  "end": 19.17
+ },
+ {
+  "word": "ever",
+  "start": 19.17,
+  "end": 19.48
+ },
+ {
+  "word": "tagged",
+  "start": 19.48,
+  "end": 19.85
+ },
+ {
+  "word": "in",
+  "start": 19.85,
+  "end": 19.94
+ },
+ {
+  "word": "the",
+  "start": 19.94,
+  "end": 20.06
+ },
+ {
+  "word": "western",
+  "start": 20.06,
+  "end": 20.47
+ },
+ {
+  "word": "North",
+  "start": 20.47,
+  "end": 20.71
+ },
+ {
+  "word": "Atlantic",
+  "start": 20.71,
+  "end": 21.2
+ },
+ {
+  "word": "The",
+  "start": 21.38,
+  "end": 21.46
+ },
+ {
+  "word": "old",
+  "start": 21.46,
+  "end": 21.61
+ },
+ {
+  "word": "record",
+  "start": 21.61,
+  "end": 21.87
+ },
+ {
+  "word": "holder",
+  "start": 21.87,
+  "end": 22.12
+ },
+ {
+  "word": "was",
+  "start": 22.12,
+  "end": 22.29
+ },
+ {
+  "word": "a",
+  "start": 22.29,
+  "end": 22.43
+ },
+ {
+  "word": "shark",
+  "start": 22.43,
+  "end": 22.75
+ },
+ {
+  "word": "named",
+  "start": 22.75,
+  "end": 22.99
+ },
+ {
+  "word": "Contender",
+  "start": 22.99,
+  "end": 23.75
+ },
+ {
+  "word": "thirteen",
+  "start": 23.75,
+  "end": 24.2
+ },
+ {
+  "word": "feet",
+  "start": 24.2,
+  "end": 24.48
+ },
+ {
+  "word": "nine",
+  "start": 24.48,
+  "end": 24.84
+ },
+ {
+  "word": "inches",
+  "start": 24.84,
+  "end": 25.25
+ },
+ {
+  "word": "and",
+  "start": 25.25,
+  "end": 25.5
+ },
+ {
+  "word": "about",
+  "start": 25.5,
+  "end": 25.7
+ },
+ {
+  "word": "one",
+  "start": 25.7,
+  "end": 26.0
+ },
+ {
+  "word": "thousand",
+  "start": 26.0,
+  "end": 26.36
+ },
+ {
+  "word": "six",
+  "start": 26.36,
+  "end": 26.6
+ },
+ {
+  "word": "hundred",
+  "start": 26.6,
+  "end": 26.81
+ },
+ {
+  "word": "fifty",
+  "start": 26.81,
+  "end": 27.18
+ },
+ {
+  "word": "pounds",
+  "start": 27.18,
+  "end": 27.6
+ },
+ {
+  "word": "Magnus",
+  "start": 27.74,
+  "end": 28.29
+ },
+ {
+  "word": "beats",
+  "start": 28.29,
+  "end": 28.61
+ },
+ {
+  "word": "him",
+  "start": 28.61,
+  "end": 28.76
+ },
+ {
+  "word": "by",
+  "start": 28.76,
+  "end": 28.86
+ },
+ {
+  "word": "more",
+  "start": 28.86,
+  "end": 29.06
+ },
+ {
+  "word": "than",
+  "start": 29.06,
+  "end": 29.21
+ },
+ {
+  "word": "two",
+  "start": 29.32,
+  "end": 29.63
+ },
+ {
+  "word": "feet",
+  "start": 29.63,
+  "end": 30.1
+ },
+ {
+  "word": "and",
+  "start": 30.1,
+  "end": 30.22
+ },
+ {
+  "word": "by",
+  "start": 30.22,
+  "end": 30.52
+ },
+ {
+  "word": "nearly",
+  "start": 30.52,
+  "end": 30.8
+ },
+ {
+  "word": "five",
+  "start": 30.8,
+  "end": 31.2
+ },
+ {
+  "word": "hundred",
+  "start": 31.2,
+  "end": 31.46
+ },
+ {
+  "word": "sixty",
+  "start": 31.46,
+  "end": 31.92
+ },
+ {
+  "word": "pounds",
+  "start": 31.92,
+  "end": 32.33
+ },
+ {
+  "word": "For",
+  "start": 32.51,
+  "end": 32.62
+ },
+ {
+  "word": "scale",
+  "start": 32.62,
+  "end": 33.03
+ },
+ {
+  "word": "a",
+  "start": 33.03,
+  "end": 33.23
+ },
+ {
+  "word": "typical",
+  "start": 33.23,
+  "end": 33.82
+ },
+ {
+  "word": "adult",
+  "start": 33.82,
+  "end": 34.16
+ },
+ {
+  "word": "male",
+  "start": 34.16,
+  "end": 34.47
+ },
+ {
+  "word": "great",
+  "start": 34.47,
+  "end": 34.67
+ },
+ {
+  "word": "white",
+  "start": 34.67,
+  "end": 34.97
+ },
+ {
+  "word": "runs",
+  "start": 34.97,
+  "end": 35.32
+ },
+ {
+  "word": "eleven",
+  "start": 35.32,
+  "end": 35.79
+ },
+ {
+  "word": "to",
+  "start": 35.79,
+  "end": 35.88
+ },
+ {
+  "word": "thirteen",
+  "start": 35.88,
+  "end": 36.36
+ },
+ {
+  "word": "feet",
+  "start": 36.36,
+  "end": 36.81
+ },
+ {
+  "word": "Magnus",
+  "start": 36.81,
+  "end": 37.33
+ },
+ {
+  "word": "is",
+  "start": 37.33,
+  "end": 37.47
+ },
+ {
+  "word": "built",
+  "start": 37.47,
+  "end": 37.71
+ },
+ {
+  "word": "like",
+  "start": 37.71,
+  "end": 37.86
+ },
+ {
+  "word": "the",
+  "start": 37.86,
+  "end": 37.92
+ },
+ {
+  "word": "females",
+  "start": 37.92,
+  "end": 38.64
+ },
+ {
+  "word": "who",
+  "start": 38.64,
+  "end": 38.73
+ },
+ {
+  "word": "normally",
+  "start": 38.73,
+  "end": 39.08
+ },
+ {
+  "word": "reach",
+  "start": 39.08,
+  "end": 39.32
+ },
+ {
+  "word": "fifteen",
+  "start": 39.32,
+  "end": 39.83
+ },
+ {
+  "word": "to",
+  "start": 39.83,
+  "end": 39.91
+ },
+ {
+  "word": "sixteen",
+  "start": 39.91,
+  "end": 40.48
+ },
+ {
+  "word": "His",
+  "start": 40.64,
+  "end": 40.77
+ },
+ {
+  "word": "name",
+  "start": 40.77,
+  "end": 41.0
+ },
+ {
+  "word": "means",
+  "start": 41.0,
+  "end": 41.28
+ },
+ {
+  "word": "great",
+  "start": 41.28,
+  "end": 42.0
+ },
+ {
+  "word": "in",
+  "start": 42.0,
+  "end": 42.12
+ },
+ {
+  "word": "Latin",
+  "start": 42.12,
+  "end": 42.57
+ },
+ {
+  "word": "Since",
+  "start": 42.72,
+  "end": 42.93
+ },
+ {
+  "word": "tagging",
+  "start": 42.93,
+  "end": 43.44
+ },
+ {
+  "word": "he",
+  "start": 43.44,
+  "end": 43.53
+ },
+ {
+  "word": "has",
+  "start": 43.53,
+  "end": 43.65
+ },
+ {
+  "word": "cruised",
+  "start": 43.65,
+  "end": 44.15
+ },
+ {
+  "word": "south",
+  "start": 44.15,
+  "end": 44.53
+ },
+ {
+  "word": "toward",
+  "start": 44.53,
+  "end": 44.75
+ },
+ {
+  "word": "Bald",
+  "start": 44.75,
+  "end": 45.07
+ },
+ {
+  "word": "Head",
+  "start": 45.07,
+  "end": 45.27
+ },
+ {
+  "word": "Island",
+  "start": 45.27,
+  "end": 45.71
+ },
+ {
+  "word": "and",
+  "start": 45.71,
+  "end": 46.0
+ },
+ {
+  "word": "his",
+  "start": 46.0,
+  "end": 46.19
+ },
+ {
+  "word": "satellite",
+  "start": 46.19,
+  "end": 46.62
+ },
+ {
+  "word": "tag",
+  "start": 46.62,
+  "end": 46.93
+ },
+ {
+  "word": "pings",
+  "start": 46.93,
+  "end": 47.32
+ },
+ {
+  "word": "whenever",
+  "start": 47.32,
+  "end": 47.79
+ },
+ {
+  "word": "he",
+  "start": 47.79,
+  "end": 47.89
+ },
+ {
+  "word": "surfaces",
+  "start": 47.89,
+  "end": 48.44
+ },
+ {
+  "word": "Anyone",
+  "start": 48.58,
+  "end": 48.95
+ },
+ {
+  "word": "can",
+  "start": 48.95,
+  "end": 49.06
+ },
+ {
+  "word": "follow",
+  "start": 49.06,
+  "end": 49.37
+ },
+ {
+  "word": "him",
+  "start": 49.37,
+  "end": 49.46
+ },
+ {
+  "word": "live",
+  "start": 49.46,
+  "end": 49.94
+ },
+ {
+  "word": "on",
+  "start": 49.94,
+  "end": 50.05
+ },
+ {
+  "word": "the",
+  "start": 50.05,
+  "end": 50.29
+ },
+ {
+  "word": "OCEARCH",
+  "start": 50.29,
+  "end": 50.73
+ },
+ {
+  "word": "tracker",
+  "start": 50.73,
+  "end": 51.19
+ },
+ {
+  "word": "Here",
+  "start": 51.31,
+  "end": 51.6
+ },
+ {
+  "word": "is",
+  "start": 51.6,
+  "end": 51.68
+ },
+ {
+  "word": "the",
+  "start": 51.68,
+  "end": 51.75
+ },
+ {
+  "word": "wild",
+  "start": 51.75,
+  "end": 52.27
+ },
+ {
+  "word": "part",
+  "start": 52.27,
+  "end": 52.72
+ },
+ {
+  "word": "Researchers",
+  "start": 52.72,
+  "end": 53.21
+ },
+ {
+  "word": "estimate",
+  "start": 53.21,
+  "end": 53.56
+ },
+ {
+  "word": "Magnus",
+  "start": 53.56,
+  "end": 54.03
+ },
+ {
+  "word": "is",
+  "start": 54.03,
+  "end": 54.24
+ },
+ {
+  "word": "thirty-five",
+  "start": 54.24,
+  "end": 54.93
+ },
+ {
+  "word": "to",
+  "start": 54.93,
+  "end": 55.03
+ },
+ {
+  "word": "forty-five",
+  "start": 55.03,
+  "end": 55.76
+ },
+ {
+  "word": "years",
+  "start": 55.76,
+  "end": 56.02
+ },
+ {
+  "word": "old",
+  "start": 56.02,
+  "end": 56.29
+ },
+ {
+  "word": "and",
+  "start": 56.29,
+  "end": 56.59
+ },
+ {
+  "word": "he",
+  "start": 56.59,
+  "end": 56.73
+ },
+ {
+  "word": "is",
+  "start": 56.73,
+  "end": 56.82
+ },
+ {
+  "word": "still",
+  "start": 56.82,
+  "end": 57.31
+ },
+ {
+  "word": "growing",
+  "start": 57.31,
+  "end": 57.71
+ },
+ {
+  "word": "The",
+  "start": 57.87,
+  "end": 57.96
+ },
+ {
+  "word": "record",
+  "start": 57.96,
+  "end": 58.37
+ },
+ {
+  "word": "shark",
+  "start": 58.37,
+  "end": 58.66
+ },
+ {
+  "word": "of",
+  "start": 58.66,
+  "end": 58.74
+ },
+ {
+  "word": "the",
+  "start": 58.74,
+  "end": 58.84
+ },
+ {
+  "word": "Atlantic",
+  "start": 58.84,
+  "end": 59.41
+ },
+ {
+  "word": "may",
+  "start": 59.41,
+  "end": 59.75
+ },
+ {
+  "word": "not",
+  "start": 59.75,
+  "end": 59.96
+ },
+ {
+  "word": "be",
+  "start": 59.96,
+  "end": 60.07
+ },
+ {
+  "word": "finished",
+  "start": 60.07,
+  "end": 60.48
+ },
+ {
+  "word": "yet",
+  "start": 60.48,
+  "end": 60.87
+ },
+ {
+  "word": "The",
+  "start": 60.87,
+  "end": 60.99
+ },
+ {
+  "word": "Daily",
+  "start": 60.99,
+  "end": 61.42
+ },
+ {
+  "word": "Toon",
+  "start": 61.42,
+  "end": 61.82
+ },
+ {
+  "word": "News",
+  "start": 61.82,
+  "end": 62.36
+ }
+]
