@@ -1,0 +1,33 @@
+{
+ "composition": "MarketWireV74",
+ "durationInFrames": 1573,
+ "fps": 30,
+ "height": 1280,
+ "job": "market-wire-v74",
+ "output": "market-wire-74-asia-crashed-korea-down-5-4.mp4",
+ "render": {
+  "concurrency": 3,
+  "gl": "swangle",
+  "scale": 1.5
+ },
+ "stills": {
+  "frames": [
+   15,
+   120,
+   300,
+   450,
+   600,
+   750,
+   900,
+   1050,
+   1200,
+   1350,
+   1500,
+   1545,
+   1568
+  ],
+  "scale": 0.4
+ },
+ "video": "MARKET WIRE #74 - Asia Crashed: Korea Down 5.4% (KOSPI -5.36% Fri close 5064.32, Taiex -5.31%, Nikkei -3.76%)",
+ "width": 720
+}
