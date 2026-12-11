@@ -43,7 +43,7 @@ const Board: React.FC<{ p: V3; w: number; lines: { t: string; s?: number; c?: st
 );
 const B = ({ t, at, until, frame, lines }: { t: number; at: number; until: number; frame: string; lines: { t: string; s?: number; c?: string }[] }) => {
   const k = at <= 0 ? 1 : seg(t, at, at + 0.55, Easing.out(Easing.back(1.7)));
-  return k > 0.02 && t < until ? <group position={[0, 12.8, -10.2]} scale={[k, k, 1]}><Board p={[0, 0, 0]} w={12.6} frame={frame} lines={lines} /></group> : null;
+  return k > 0.02 && t < until ? <group position={[0, 12.6, -5.2]} scale={[k, k, 1]}><Board p={[0, 0, 0]} w={12.6} frame={frame} lines={lines} /></group> : null;
 };
 const K = (a: number, b: number): Key[] => [{ t: a, pos: [0, 4.6, 13.8], look: [0, 4.6, -6], fov: 60 }, { t: b, pos: [0, 4.4, 12.4], look: [0, 4.6, -6], fov: 58 }];
 
@@ -58,7 +58,7 @@ const Capitol = ({ t }: { t: number }) => (<group position={[0, 0, -7.5]}>
   <Box p={[-0.28, 12.05, -0.26]} s={[0.5, 0.62, 0.05]} color="#2a3a8c" line={0} />
   {[-5,-3,-1,1,3,5].map((x) => <Box key={x} p={[x, 3.4, 1.12]} s={[1.1, 2.6, 0.06]} color="#7ab8ff" line={0} />)}
 </group>);
-const Doc = ({ t, x = 3.6, y = 3.4 }: { t: number; x?: number; y?: number }) => {
+const Doc = ({ t, x = 2.9, y = 3.4 }: { t: number; x?: number; y?: number }) => {
   const bob = Math.sin(t * 2.0) * 0.12;
   return (<group position={[x, y + bob, -3.4]} rotation={[0, -0.18, Math.sin(t * 1.4) * 0.04]}>
     <Box p={[0, 0, 0]} s={[3.1, 4.3, 0.14]} color="#fff8e6" line={1} />
@@ -80,8 +80,8 @@ const Cast = ({ t, f, seed }: { t: number; f: number; seed: number }) => (<>
   {Array.from({ length: 10 }, (_, i) => <Ball key={i} p={[-9 + i * 2, 9.5 + (i % 3), -12]} r={0.55 + (i % 3) * 0.22} color="#dfe8f5" />)}
   <Capitol t={t} />
   <Doc t={t} />
-  <Person p={[-4.6, 0, -2.8]} h={3.4} look={law1} f={f} pose={{ mood: "shock", arms: "point", lookX: 0.7 }} />
-  <Person p={[-1.6, 0, -2.5]} h={3.2} look={law2} f={f} pose={{ mood: "grin", arms: "chest", lookX: 0.6 }} />
+  <Person p={[-3.9, 0, -2.8]} h={3.4} look={law1} f={f} pose={{ mood: "shock", arms: "point", lookX: 0.7 }} />
+  <Person p={[-1.1, 0, -2.5]} h={3.2} look={law2} f={f} pose={{ mood: "grin", arms: "chest", lookX: 0.6 }} />
   {Array.from({ length: 8 }, (_, i) => <Box key={i} p={[-7.5 + i * 2.15, 0.35, -5.2]} s={[1.3, 0.7, 0.9]} color={i % 2 ? "#2a9ad8" : "#c8452c"} line={1} />)}
 </>);
 const S1 = ({ t, f }: Ctx) => (<><Cam t={t} keys={K(0, 5.62)} /><Cast t={t} f={f} seed={1} />
@@ -110,7 +110,7 @@ const S6 = ({ t, f }: Ctx) => (<><Cam t={t} keys={K(30.45, 38.6)} /><Cast t={t} 
 const S7 = ({ t, f }: Ctx) => {
   const brandK = seg(t, 38.75, 39.3, Easing.out(Easing.back(1.7)));
   return (<><Cam t={t} keys={K(38.6, 40.32)} /><Cast t={t} f={f} seed={7} />
-    {brandK > 0.02 ? <group position={[0, 8.2, -6.5]} scale={[brandK, brandK, 1]}><Sign p={[0, 0, 0]} s={[8.6, 0.95]} text="THE DAILY TOON NEWS" bg="#141824" fg="#ffd36a" size={130} frame="#e8a33a" /></group> : null}
+    {brandK > 0.02 ? <group position={[0, 8.6, -4.2]} scale={[brandK, brandK, 1]}><Sign p={[0, 0, 0]} s={[8.6, 0.95]} text="THE DAILY TOON NEWS" bg="#141824" fg="#ffd36a" size={130} frame="#e8a33a" /></group> : null}
   </>);
 };
 
