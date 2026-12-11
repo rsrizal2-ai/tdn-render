@@ -49,6 +49,7 @@ import { TdnV54 } from "./videos/TdnV54";
 import { TdnV61 } from "./videos/TdnV61";
 import { TdnV65 } from "./videos/TdnV65";
 import { TdnV68 } from "./videos/TdnV68";
+import { TdnV73 } from "./videos/TdnV73";
 import { FbV24 } from "./videos/FbV24";
 import { FbV23 } from "./videos/FbV23";
 import { MarketWireV1 } from "./videos/MarketWireV1";
@@ -143,4 +144,5 @@ export const Root: React.FC = () => <>
   <Composition id="BedahNTP2" component={BedahNTP2} width={1280} height={720} fps={30} durationInFrames={4208} />
   <Composition id="BedahNTP3" component={BedahNTP3} width={1280} height={720} fps={30} durationInFrames={3992} />
   <Composition id="BedahNTP4" component={BedahNTP4} width={1280} height={720} fps={30} durationInFrames={5546} />
+  <Composition id="TdnV73" component={TdnV73} width={720} height={1280} fps={30} durationInFrames={1897} />
 </>;

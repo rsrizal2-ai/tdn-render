@@ -1,0 +1,31 @@
+{
+ "composition": "TdnV73",
+ "durationInFrames": 1897,
+ "fps": 30,
+ "height": 1280,
+ "job": "tdn-v73",
+ "output": "tdn-73-the-bubble-that-wont-pop.mp4",
+ "render": {
+  "concurrency": 3,
+  "gl": "swangle",
+  "scale": 1.5
+ },
+ "stills": {
+  "frames": [
+   15,
+   150,
+   320,
+   560,
+   800,
+   1050,
+   1300,
+   1450,
+   1600,
+   1750,
+   1880
+  ],
+  "scale": 0.4
+ },
+ "video": "TDN #73 \u2014 The Bubble That Won't Pop (72 hours, needle)",
+ "width": 720
+}

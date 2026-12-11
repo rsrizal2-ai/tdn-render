@@ -1,0 +1,982 @@
+[
+ {
+  "word": "Seventy-two",
+  "start": 0.06,
+  "end": 0.76
+ },
+ {
+  "word": "hours",
+  "start": 0.76,
+  "end": 1.28
+ },
+ {
+  "word": "That",
+  "start": 1.28,
+  "end": 1.63
+ },
+ {
+  "word": "is",
+  "start": 1.63,
+  "end": 1.75
+ },
+ {
+  "word": "how",
+  "start": 1.75,
+  "end": 1.87
+ },
+ {
+  "word": "long",
+  "start": 1.87,
+  "end": 2.17
+ },
+ {
+  "word": "this",
+  "start": 2.17,
+  "end": 2.29
+ },
+ {
+  "word": "bubble",
+  "start": 2.29,
+  "end": 2.67
+ },
+ {
+  "word": "refused",
+  "start": 2.67,
+  "end": 3.53
+ },
+ {
+  "word": "to",
+  "start": 3.53,
+  "end": 3.62
+ },
+ {
+  "word": "pop",
+  "start": 3.62,
+  "end": 4.07
+ },
+ {
+  "word": "even",
+  "start": 4.07,
+  "end": 4.28
+ },
+ {
+  "word": "after",
+  "start": 4.28,
+  "end": 4.48
+ },
+ {
+  "word": "scientists",
+  "start": 4.48,
+  "end": 4.98
+ },
+ {
+  "word": "stabbed",
+  "start": 4.98,
+  "end": 5.32
+ },
+ {
+  "word": "it",
+  "start": 5.32,
+  "end": 5.39
+ },
+ {
+  "word": "with",
+  "start": 5.39,
+  "end": 5.51
+ },
+ {
+  "word": "a",
+  "start": 5.51,
+  "end": 5.55
+ },
+ {
+  "word": "needle",
+  "start": 5.55,
+  "end": 5.99
+ },
+ {
+  "word": "Normally",
+  "start": 6.14,
+  "end": 6.6
+ },
+ {
+  "word": "a",
+  "start": 6.6,
+  "end": 6.74
+ },
+ {
+  "word": "bubble",
+  "start": 6.74,
+  "end": 7.05
+ },
+ {
+  "word": "dies",
+  "start": 7.05,
+  "end": 7.38
+ },
+ {
+  "word": "in",
+  "start": 7.38,
+  "end": 7.49
+ },
+ {
+  "word": "seconds",
+  "start": 7.49,
+  "end": 8.05
+ },
+ {
+  "word": "Gravity",
+  "start": 8.05,
+  "end": 8.62
+ },
+ {
+  "word": "drains",
+  "start": 8.62,
+  "end": 9.13
+ },
+ {
+  "word": "its",
+  "start": 9.13,
+  "end": 9.28
+ },
+ {
+  "word": "film",
+  "start": 9.28,
+  "end": 9.53
+ },
+ {
+  "word": "downward",
+  "start": 9.53,
+  "end": 10.09
+ },
+ {
+  "word": "until",
+  "start": 10.09,
+  "end": 10.41
+ },
+ {
+  "word": "the",
+  "start": 10.41,
+  "end": 10.58
+ },
+ {
+  "word": "top",
+  "start": 10.58,
+  "end": 10.86
+ },
+ {
+  "word": "gets",
+  "start": 10.86,
+  "end": 11.08
+ },
+ {
+  "word": "too",
+  "start": 11.08,
+  "end": 11.31
+ },
+ {
+  "word": "thin",
+  "start": 11.31,
+  "end": 11.64
+ },
+ {
+  "word": "and",
+  "start": 11.64,
+  "end": 11.85
+ },
+ {
+  "word": "ruptures",
+  "start": 11.85,
+  "end": 12.35
+ },
+ {
+  "word": "These",
+  "start": 12.5,
+  "end": 12.73
+ },
+ {
+  "word": "researchers",
+  "start": 12.73,
+  "end": 13.2
+ },
+ {
+  "word": "were",
+  "start": 13.2,
+  "end": 13.46
+ },
+ {
+  "word": "not",
+  "start": 13.46,
+  "end": 13.74
+ },
+ {
+  "word": "even",
+  "start": 13.74,
+  "end": 13.94
+ },
+ {
+  "word": "trying",
+  "start": 13.94,
+  "end": 14.44
+ },
+ {
+  "word": "to",
+  "start": 14.44,
+  "end": 14.52
+ },
+ {
+  "word": "save",
+  "start": 14.52,
+  "end": 14.79
+ },
+ {
+  "word": "bubbles",
+  "start": 14.79,
+  "end": 15.19
+ },
+ {
+  "word": "They",
+  "start": 15.19,
+  "end": 15.39
+ },
+ {
+  "word": "were",
+  "start": 15.39,
+  "end": 15.5
+ },
+ {
+  "word": "using",
+  "start": 15.5,
+  "end": 15.76
+ },
+ {
+  "word": "vibrations",
+  "start": 15.76,
+  "end": 16.43
+ },
+ {
+  "word": "to",
+  "start": 16.43,
+  "end": 16.6
+ },
+ {
+  "word": "remove",
+  "start": 16.6,
+  "end": 17.01
+ },
+ {
+  "word": "air",
+  "start": 17.01,
+  "end": 17.23
+ },
+ {
+  "word": "bubbles",
+  "start": 17.23,
+  "end": 17.59
+ },
+ {
+  "word": "from",
+  "start": 17.59,
+  "end": 17.77
+ },
+ {
+  "word": "liquid",
+  "start": 17.77,
+  "end": 18.14
+ },
+ {
+  "word": "droplets",
+  "start": 18.14,
+  "end": 18.7
+ },
+ {
+  "word": "Instead",
+  "start": 18.87,
+  "end": 19.49
+ },
+ {
+  "word": "the",
+  "start": 19.49,
+  "end": 19.66
+ },
+ {
+  "word": "vibrations",
+  "start": 19.66,
+  "end": 20.17
+ },
+ {
+  "word": "did",
+  "start": 20.17,
+  "end": 20.29
+ },
+ {
+  "word": "the",
+  "start": 20.29,
+  "end": 20.4
+ },
+ {
+  "word": "opposite",
+  "start": 20.4,
+  "end": 20.9
+ },
+ {
+  "word": "They",
+  "start": 20.9,
+  "end": 21.06
+ },
+ {
+  "word": "pumped",
+  "start": 21.06,
+  "end": 21.46
+ },
+ {
+  "word": "liquid",
+  "start": 21.46,
+  "end": 21.84
+ },
+ {
+  "word": "back",
+  "start": 21.84,
+  "end": 22.18
+ },
+ {
+  "word": "upward",
+  "start": 22.18,
+  "end": 22.78
+ },
+ {
+  "word": "fighting",
+  "start": 22.78,
+  "end": 23.21
+ },
+ {
+  "word": "gravity",
+  "start": 23.21,
+  "end": 23.71
+ },
+ {
+  "word": "and",
+  "start": 23.71,
+  "end": 23.94
+ },
+ {
+  "word": "keeping",
+  "start": 23.94,
+  "end": 24.22
+ },
+ {
+  "word": "the",
+  "start": 24.22,
+  "end": 24.28
+ },
+ {
+  "word": "film",
+  "start": 24.28,
+  "end": 24.54
+ },
+ {
+  "word": "thick",
+  "start": 24.54,
+  "end": 25.09
+ },
+ {
+  "word": "about",
+  "start": 25.09,
+  "end": 25.36
+ },
+ {
+  "word": "one",
+  "start": 25.36,
+  "end": 25.62
+ },
+ {
+  "word": "hundred",
+  "start": 25.62,
+  "end": 25.89
+ },
+ {
+  "word": "to",
+  "start": 25.89,
+  "end": 26.02
+ },
+ {
+  "word": "two",
+  "start": 26.02,
+  "end": 26.25
+ },
+ {
+  "word": "hundred",
+  "start": 26.25,
+  "end": 26.49
+ },
+ {
+  "word": "microns",
+  "start": 26.49,
+  "end": 27.02
+ },
+ {
+  "word": "That",
+  "start": 27.17,
+  "end": 27.29
+ },
+ {
+  "word": "is",
+  "start": 27.29,
+  "end": 27.39
+ },
+ {
+  "word": "roughly",
+  "start": 27.39,
+  "end": 27.72
+ },
+ {
+  "word": "a",
+  "start": 27.72,
+  "end": 27.82
+ },
+ {
+  "word": "human",
+  "start": 27.82,
+  "end": 28.15
+ },
+ {
+  "word": "hair",
+  "start": 28.15,
+  "end": 28.58
+ },
+ {
+  "word": "but",
+  "start": 28.58,
+  "end": 28.87
+ },
+ {
+  "word": "about",
+  "start": 28.87,
+  "end": 29.11
+ },
+ {
+  "word": "one",
+  "start": 29.11,
+  "end": 29.43
+ },
+ {
+  "word": "thousand",
+  "start": 29.43,
+  "end": 30.0
+ },
+ {
+  "word": "times",
+  "start": 30.0,
+  "end": 30.3
+ },
+ {
+  "word": "thicker",
+  "start": 30.3,
+  "end": 30.57
+ },
+ {
+  "word": "than",
+  "start": 30.57,
+  "end": 30.78
+ },
+ {
+  "word": "a",
+  "start": 30.78,
+  "end": 30.82
+ },
+ {
+  "word": "soap",
+  "start": 30.82,
+  "end": 31.14
+ },
+ {
+  "word": "bubble",
+  "start": 31.14,
+  "end": 31.41
+ },
+ {
+  "word": "film",
+  "start": 31.41,
+  "end": 31.89
+ },
+ {
+  "word": "The",
+  "start": 31.89,
+  "end": 31.96
+ },
+ {
+  "word": "result",
+  "start": 31.96,
+  "end": 32.33
+ },
+ {
+  "word": "was",
+  "start": 32.33,
+  "end": 32.58
+ },
+ {
+  "word": "ten",
+  "start": 32.58,
+  "end": 33.02
+ },
+ {
+  "word": "times",
+  "start": 33.02,
+  "end": 33.32
+ },
+ {
+  "word": "the",
+  "start": 33.32,
+  "end": 33.39
+ },
+ {
+  "word": "volume",
+  "start": 33.39,
+  "end": 33.9
+ },
+ {
+  "word": "and",
+  "start": 33.9,
+  "end": 34.26
+ },
+ {
+  "word": "more",
+  "start": 34.26,
+  "end": 34.47
+ },
+ {
+  "word": "than",
+  "start": 34.47,
+  "end": 34.63
+ },
+ {
+  "word": "ten",
+  "start": 34.63,
+  "end": 34.97
+ },
+ {
+  "word": "thousand",
+  "start": 34.97,
+  "end": 35.59
+ },
+ {
+  "word": "times",
+  "start": 35.59,
+  "end": 35.88
+ },
+ {
+  "word": "the",
+  "start": 35.88,
+  "end": 35.95
+ },
+ {
+  "word": "lifetime",
+  "start": 35.95,
+  "end": 36.49
+ },
+ {
+  "word": "Researchers",
+  "start": 36.64,
+  "end": 37.12
+ },
+ {
+  "word": "pierced",
+  "start": 37.12,
+  "end": 37.54
+ },
+ {
+  "word": "it",
+  "start": 37.54,
+  "end": 37.66
+ },
+ {
+  "word": "with",
+  "start": 37.66,
+  "end": 37.81
+ },
+ {
+  "word": "a",
+  "start": 37.81,
+  "end": 37.94
+ },
+ {
+  "word": "hypodermic",
+  "start": 37.94,
+  "end": 38.51
+ },
+ {
+  "word": "needle",
+  "start": 38.51,
+  "end": 39.04
+ },
+ {
+  "word": "blew",
+  "start": 39.04,
+  "end": 39.3
+ },
+ {
+  "word": "in",
+  "start": 39.3,
+  "end": 39.41
+ },
+ {
+  "word": "more",
+  "start": 39.41,
+  "end": 39.72
+ },
+ {
+  "word": "air",
+  "start": 39.72,
+  "end": 40.11
+ },
+ {
+  "word": "and",
+  "start": 40.11,
+  "end": 40.38
+ },
+ {
+  "word": "even",
+  "start": 40.38,
+  "end": 40.59
+ },
+ {
+  "word": "used",
+  "start": 40.59,
+  "end": 40.83
+ },
+ {
+  "word": "tweezers",
+  "start": 40.83,
+  "end": 41.4
+ },
+ {
+  "word": "to",
+  "start": 41.4,
+  "end": 41.58
+ },
+ {
+  "word": "push",
+  "start": 41.58,
+  "end": 41.85
+ },
+ {
+  "word": "a",
+  "start": 41.85,
+  "end": 41.91
+ },
+ {
+  "word": "tiny",
+  "start": 41.91,
+  "end": 42.4
+ },
+ {
+  "word": "plastic",
+  "start": 42.4,
+  "end": 42.83
+ },
+ {
+  "word": "particle",
+  "start": 42.83,
+  "end": 43.24
+ },
+ {
+  "word": "inside",
+  "start": 43.24,
+  "end": 43.86
+ },
+ {
+  "word": "It",
+  "start": 43.86,
+  "end": 44.08
+ },
+ {
+  "word": "sealed",
+  "start": 44.08,
+  "end": 44.46
+ },
+ {
+  "word": "itself",
+  "start": 44.46,
+  "end": 44.9
+ },
+ {
+  "word": "and",
+  "start": 44.9,
+  "end": 45.13
+ },
+ {
+  "word": "survived",
+  "start": 45.13,
+  "end": 45.9
+ },
+ {
+  "word": "It",
+  "start": 45.9,
+  "end": 45.99
+ },
+ {
+  "word": "only",
+  "start": 45.99,
+  "end": 46.18
+ },
+ {
+  "word": "burst",
+  "start": 46.18,
+  "end": 46.56
+ },
+ {
+  "word": "when",
+  "start": 46.56,
+  "end": 46.69
+ },
+ {
+  "word": "they",
+  "start": 46.69,
+  "end": 46.88
+ },
+ {
+  "word": "switched",
+  "start": 46.88,
+  "end": 47.26
+ },
+ {
+  "word": "the",
+  "start": 47.26,
+  "end": 47.32
+ },
+ {
+  "word": "vibrations",
+  "start": 47.32,
+  "end": 47.91
+ },
+ {
+  "word": "off",
+  "start": 47.91,
+  "end": 48.14
+ },
+ {
+  "word": "And",
+  "start": 48.29,
+  "end": 48.42
+ },
+ {
+  "word": "it",
+  "start": 48.42,
+  "end": 48.51
+ },
+ {
+  "word": "all",
+  "start": 48.51,
+  "end": 48.79
+ },
+ {
+  "word": "started",
+  "start": 48.79,
+  "end": 49.15
+ },
+ {
+  "word": "completely",
+  "start": 49.15,
+  "end": 49.89
+ },
+ {
+  "word": "by",
+  "start": 49.89,
+  "end": 50.05
+ },
+ {
+  "word": "accident",
+  "start": 50.05,
+  "end": 50.56
+ },
+ {
+  "word": "Here",
+  "start": 50.76,
+  "end": 50.96
+ },
+ {
+  "word": "is",
+  "start": 50.96,
+  "end": 51.04
+ },
+ {
+  "word": "the",
+  "start": 51.04,
+  "end": 51.1
+ },
+ {
+  "word": "payoff",
+  "start": 51.1,
+  "end": 51.53
+ },
+ {
+  "word": "a",
+  "start": 51.66,
+  "end": 51.74
+ },
+ {
+  "word": "bubble",
+  "start": 51.74,
+  "end": 52.1
+ },
+ {
+  "word": "you",
+  "start": 52.1,
+  "end": 52.23
+ },
+ {
+  "word": "can",
+  "start": 52.23,
+  "end": 52.39
+ },
+ {
+  "word": "puncture",
+  "start": 52.39,
+  "end": 53.01
+ },
+ {
+  "word": "fill",
+  "start": 53.01,
+  "end": 53.49
+ },
+ {
+  "word": "and",
+  "start": 53.49,
+  "end": 53.72
+ },
+ {
+  "word": "switch",
+  "start": 53.72,
+  "end": 54.17
+ },
+ {
+  "word": "off",
+  "start": 54.17,
+  "end": 54.47
+ },
+ {
+  "word": "could",
+  "start": 54.47,
+  "end": 54.85
+ },
+ {
+  "word": "one",
+  "start": 54.85,
+  "end": 55.15
+ },
+ {
+  "word": "day",
+  "start": 55.15,
+  "end": 55.31
+ },
+ {
+  "word": "carry",
+  "start": 55.31,
+  "end": 55.58
+ },
+ {
+  "word": "medicine",
+  "start": 55.58,
+  "end": 56.13
+ },
+ {
+  "word": "inside",
+  "start": 56.13,
+  "end": 56.44
+ },
+ {
+  "word": "the",
+  "start": 56.44,
+  "end": 56.5
+ },
+ {
+  "word": "body",
+  "start": 56.5,
+  "end": 56.88
+ },
+ {
+  "word": "act",
+  "start": 56.88,
+  "end": 57.25
+ },
+ {
+  "word": "as",
+  "start": 57.25,
+  "end": 57.35
+ },
+ {
+  "word": "a",
+  "start": 57.35,
+  "end": 57.52
+ },
+ {
+  "word": "tiny",
+  "start": 57.52,
+  "end": 57.88
+ },
+ {
+  "word": "test",
+  "start": 57.88,
+  "end": 58.24
+ },
+ {
+  "word": "tube",
+  "start": 58.24,
+  "end": 58.61
+ },
+ {
+  "word": "or",
+  "start": 58.61,
+  "end": 59.01
+ },
+ {
+  "word": "grip",
+  "start": 59.01,
+  "end": 59.32
+ },
+ {
+  "word": "objects",
+  "start": 59.32,
+  "end": 59.87
+ },
+ {
+  "word": "as",
+  "start": 59.87,
+  "end": 59.97
+ },
+ {
+  "word": "a",
+  "start": 59.97,
+  "end": 60.08
+ },
+ {
+  "word": "soft",
+  "start": 60.08,
+  "end": 60.48
+ },
+ {
+  "word": "robot",
+  "start": 60.48,
+  "end": 61.14
+ },
+ {
+  "word": "The",
+  "start": 61.14,
+  "end": 61.38
+ },
+ {
+  "word": "Daily",
+  "start": 61.38,
+  "end": 61.8
+ },
+ {
+  "word": "Toon",
+  "start": 61.8,
+  "end": 62.16
+ },
+ {
+  "word": "News",
+  "start": 62.16,
+  "end": 62.71
+ }
+]
