@@ -83,7 +83,7 @@ const S1 = ({ t, f }: Ctx) => (<>
   <Person p={[-2.9, 0, -0.9]} h={4.5} look={suit} f={f} pose={{ mood: "grin", arms: "point", armK: 0.9, lookX: 0.4 }} />
   <Person p={[2.9, 0, -0.9]} h={4.3} look={official} f={f} pose={{ mood: "worry", arms: "chest", lookX: -0.4 }} />
   {t < 1.82 ? <B k={pop(t, 0.05)} frame="#ffd36a" lines={[{ t: "ONE WINNER", s: 150, c: "#ffd36a" }, { t: "NO SECOND AWARD", s: 104, c: "#f5f7fa" }]} /> : null}
-  {t >= 1.82 && t < 5.93 ? <B k={pop(t, 1.9)} frame="#e0483e" lines={[{ t: "REPORTEDLY: NO 2026", s: 88, c: "#ff9a8a" }, { t: "FIFA PEACE PRIZE", s: 104, c: "#f5f7fa" }]} /> : null}
+  {t >= 1.82 && t < 5.93 ? <B k={pop(t, 1.9)} frame="#e0483e" lines={[{ t: "REPORTEDLY: NO 2026", s: 78, c: "#ff9a8a" }, { t: "FIFA PEACE PRIZE", s: 104, c: "#f5f7fa" }]} /> : null}
   {t >= 5.93 ? <B k={pop(t, 6.0)} frame="#ffd36a" lines={[{ t: "TRUMP: FIRST...", s: 120, c: "#ffd36a" }, { t: "POSSIBLY ONLY", s: 124, c: "#f5f7fa" }]} /> : null}
 </>);
 const S2 = ({ t, f }: Ctx) => (<>
@@ -91,8 +91,8 @@ const S2 = ({ t, f }: Ctx) => (<>
   <Floor kind="tile" a="#1a2030" b="#141926" unit={2.6} w={58} d={48} /><Stage /><Trophy x={-1.4} /><BallProp x={-3.6} />
   <Person p={[0.6, 0, -1.2]} h={4.5} look={suit} f={f} pose={{ mood: "grin", arms: "point", armK: 0.9, lookX: -0.3 }} />
   <Person p={[3.2, 0, -0.9]} h={4.3} look={official} f={f} pose={{ mood: "gulp", arms: "down", lookX: -0.5 }} />
-  {t < 13.08 ? <B k={pop(t, 9.95)} frame="#ffd36a" lines={[{ t: "INAUGURAL PRIZE", s: 104, c: "#ffd36a" }, { t: "FROM INFANTINO", s: 116, c: "#f5f7fa" }]} /> : null}
-  {t >= 13.08 && t < 16.49 ? <B k={pop(t, 13.15)} frame="#3a6ea8" lines={[{ t: "WORLD CUP DRAW", s: 112, c: "#a8c4e8" }, { t: "WASHINGTON, DEC 2025", s: 84, c: "#f5f7fa" }]} /> : null}
+  {t < 13.08 ? <B k={pop(t, 9.95)} frame="#ffd36a" lines={[{ t: "INAUGURAL PRIZE", s: 86, c: "#ffd36a" }, { t: "FROM INFANTINO", s: 96, c: "#f5f7fa" }]} /> : null}
+  {t >= 13.08 && t < 16.49 ? <B k={pop(t, 13.15)} frame="#3a6ea8" lines={[{ t: "WORLD CUP DRAW", s: 92, c: "#a8c4e8" }, { t: "WASHINGTON, DEC 2025", s: 70, c: "#f5f7fa" }]} /> : null}
   {t >= 16.49 ? <B k={pop(t, 16.55)} frame="#ffd36a" lines={[{ t: "FIFA SAID:", s: 130, c: "#ffd36a" }, { t: "ANNUAL", s: 160, c: "#f5f7fa" }]} /> : null}
 </>);
 const S3 = ({ t, f }: Ctx) => (<>
@@ -101,9 +101,9 @@ const S3 = ({ t, f }: Ctx) => (<>
   <Person p={[-2.9, 0, -0.9]} h={4.4} look={official} f={f} pose={{ mood: "worry", arms: "chest", lookX: 0.4 }} />
   <Person p={[0, 0, -1.7]} h={4.2} look={woman} f={f} pose={{ mood: "shock", arms: "chest", lookX: 0 }} />
   <Person p={[3.1, 0, -0.9]} h={4.3} look={suit} f={f} pose={{ mood: "gulp", arms: "down", lookX: -0.4 }} />
-  {t < 20.96 ? <B k={pop(t, 18.15)} frame="#ffd36a" lines={[{ t: "HERE IS THE PAYOFF", s: 88, c: "#ffd36a" }, { t: "WIDESPREAD BACKLASH", s: 88, c: "#ff9a8a" }]} /> : null}
-  {t >= 20.96 && t < 24.75 ? <B k={pop(t, 21.05)} frame="#e0483e" lines={[{ t: "COMMITTEE: ZURICH", s: 96, c: "#ff9a8a" }, { t: "REPORTEDLY MET", s: 112, c: "#f5f7fa" }]} /> : null}
-  {t >= 24.75 ? <B k={pop(t, 24.85)} frame="#ffd36a" lines={[{ t: "HANDED BACK TO", s: 112, c: "#ffd36a" }, { t: "INFANTINO", s: 140, c: "#f5f7fa" }]} /> : null}
+  {t < 20.96 ? <B k={pop(t, 18.15)} frame="#ffd36a" lines={[{ t: "HERE IS THE PAYOFF", s: 76, c: "#ffd36a" }, { t: "WIDESPREAD BACKLASH", s: 74, c: "#ff9a8a" }]} /> : null}
+  {t >= 20.96 && t < 24.75 ? <B k={pop(t, 21.05)} frame="#e0483e" lines={[{ t: "COMMITTEE: ZURICH", s: 80, c: "#ff9a8a" }, { t: "REPORTEDLY MET", s: 96, c: "#f5f7fa" }]} /> : null}
+  {t >= 24.75 ? <B k={pop(t, 24.85)} frame="#ffd36a" lines={[{ t: "HANDED BACK TO", s: 92, c: "#ffd36a" }, { t: "INFANTINO", s: 140, c: "#f5f7fa" }]} /> : null}
 </>);
 const S4 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(28.17, 34.74)} impacts={[[28.25, 0.09], [31.3, 0.08]]} /><Lights warm="#dfe9f5" />
@@ -111,7 +111,7 @@ const S4 = ({ t, f }: Ctx) => (<>
   <Person p={[-2.9, 0, -0.9]} h={4.4} look={official} f={f} pose={{ mood: "worry", arms: "down", lookX: 0.4 }} />
   <Person p={[2.9, 0, -0.9]} h={4.3} look={woman} f={f} pose={{ mood: "gulp", arms: "chest", lookX: -0.4 }} />
   {t < 31.19 ? <B k={pop(t, 28.25)} frame="#3a6ea8" lines={[{ t: "DECISION PUSHED", s: 112, c: "#a8c4e8" }, { t: "TO 2027", s: 160, c: "#ffd36a" }]} /> : null}
-  {t >= 31.19 ? <B k={pop(t, 31.3)} frame="#e0483e" lines={[{ t: "NO RESOLUTION EXPECTED", s: 76, c: "#ff9a8a" }, { t: "DOHA COUNCIL", s: 124, c: "#f5f7fa" }]} /> : null}
+  {t >= 31.19 ? <B k={pop(t, 31.3)} frame="#e0483e" lines={[{ t: "NO RESOLUTION EXPECTED", s: 62, c: "#ff9a8a" }, { t: "DOHA COUNCIL", s: 124, c: "#f5f7fa" }]} /> : null}
 </>);
 const S5 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(34.74, 40.22)} impacts={[[34.85, 0.08], [37.45, 0.08]]} /><Lights warm="#e8eef7" />
