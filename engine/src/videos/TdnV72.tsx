@@ -152,7 +152,7 @@ const S7 = ({ t, f }: Ctx) => (<><Cam t={t} keys={K(48.3, 55.1)} /><Cast t={t} f
 </>);
 const S8 = ({ t, f }: Ctx) => (<><Cam t={t} keys={K(55.1, 63.2)} /><Cast t={t} f={f} seed={8} mode="skull" />
   <B t={t} at={55.2} until={58.45} frame="#2fd46a" lines={[{ t: "CAT-SIZED LAND HUNTER", s: 76, c: "#8ae8a8" }, { t: "IN IDAHO MEANS:", s: 96, c: "#fff4e0" }]} />
-  <B t={t} at={58.55} until={63.15} frame="#ffd36a" lines={[{ t: "CROSSED CONTINENTS", s: 92, c: "#ffd36a" }, { t: "FAR EARLIER THAN KNOWN", s: 72, c: "#fff4e0" }]} />
+  <B t={t} at={58.55} until={63.15} frame="#ffd36a" lines={[{ t: "CROSSED CONTINENTS", s: 78, c: "#ffd36a" }, { t: "FAR EARLIER THAN KNOWN", s: 72, c: "#fff4e0" }]} />
 </>);
 const S9 = ({ t, f }: Ctx) => {
   const brandK = seg(t, 65.85, 66.4, Easing.out(Easing.back(1.7)));
