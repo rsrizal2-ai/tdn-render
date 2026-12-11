@@ -40,7 +40,7 @@ const Board: React.FC<{ p: V3; w: number; lines: { t: string; s?: number; c?: st
   <CanvasPlane p={p} s={[w, w * 0.34]} px={[1024, 348]} frame={frame} draw={(c, W, H) => {
     c.fillStyle = bg; c.fillRect(0, 0, W, H); c.textAlign = "center"; c.textBaseline = "middle";
     const total = lines.reduce((a, l) => a + (l.s ?? 92), 0); let y = (H - total) / 2;
-    for (const l of lines) { const s = l.s ?? 92; c.fillStyle = l.c ?? "#f5f7fa"; c.font = `900 ${s}px Inter, Arial`; c.fillText(l.t, W / 2, y + s / 2); y += s; }
+    for (const l of lines) { const s = l.s ?? 92; c.fillStyle = l.c ?? "#f5f7fa"; let fs = s; c.font = `900 ${fs}px Inter, Arial`; const tw = c.measureText(l.t).width; if (tw > W - 48) { fs = Math.floor(fs * (W - 48) / tw); c.font = `900 ${fs}px Inter, Arial`; } c.fillText(l.t, W / 2, y + s / 2); y += s; }
   }} />
 );
 const B = ({ k, frame, lines, y = 11.15 }: { k: number; frame: string; lines: { t: string; s?: number; c?: string }[]; y?: number }) =>
@@ -52,8 +52,8 @@ const K = (a: number, b: number): Key[] => [{ t: a, pos: [0, 4.4, 11.6], look: [
 const Back = ({ t }: { t: number }) => (<>
   <Box p={[0, 1.6, -9.8]} s={[30, 3.2, 0.6]} color="#141a26" line={1} />
   {[-9,-6,-3,0,3,6,9].map((x,i)=>{ const h=6.5-i*0.75; return <Box key={x} p={[x, h/2, -8.6]} s={[2.0, h, 0.5]} color={i<3?"#2e7a4a":"#a8322a"} line={1} />; })}
-  <Glow p={[0, 7.6 + Math.sin(t*2)*0.15, -6]} r={1.1} color="#f7931a" o={0.9} />
-  <Box p={[0, 7.6 + Math.sin(t*2)*0.15, -6]} s={[1.5, 1.5, 0.25]} color="#f7931a" line={1} />
+  <Glow p={[-4.8, 6.4 + Math.sin(t*2)*0.15, -6]} r={1.3} color="#f7931a" o={0.9} />
+  <Box p={[-4.8, 6.4 + Math.sin(t*2)*0.15, -6]} s={[1.9, 1.9, 0.25]} color="#f7931a" line={1} />
   {[-9,-6,-3,0,3,6,9].map((x)=><Box key={x} p={[x, 0.06, -4.2]} s={[1.6, 0.12, 0.28]} color="#c8cfd8" line={0} />)}
 </>);
 
