@@ -1,0 +1,702 @@
+[
+ {
+  "word": "Six",
+  "start": 0.0,
+  "end": 0.45
+ },
+ {
+  "word": "hundred",
+  "start": 0.45,
+  "end": 0.83
+ },
+ {
+  "word": "million",
+  "start": 0.83,
+  "end": 1.49
+ },
+ {
+  "word": "new",
+  "start": 1.49,
+  "end": 1.73
+ },
+ {
+  "word": "shares",
+  "start": 1.73,
+  "end": 2.33
+ },
+ {
+  "word": "That",
+  "start": 2.43,
+  "end": 2.67
+ },
+ {
+  "word": "is",
+  "start": 2.67,
+  "end": 2.94
+ },
+ {
+  "word": "GameStop's",
+  "start": 2.94,
+  "end": 3.54
+ },
+ {
+  "word": "plan",
+  "start": 3.54,
+  "end": 4.02
+ },
+ {
+  "word": "and",
+  "start": 4.02,
+  "end": 4.43
+ },
+ {
+  "word": "Friday",
+  "start": 4.43,
+  "end": 4.89
+ },
+ {
+  "word": "premarket",
+  "start": 4.89,
+  "end": 5.41
+ },
+ {
+  "word": "trading",
+  "start": 5.41,
+  "end": 5.87
+ },
+ {
+  "word": "knocked",
+  "start": 6.12,
+  "end": 6.54
+ },
+ {
+  "word": "the",
+  "start": 6.54,
+  "end": 6.62
+ },
+ {
+  "word": "stock",
+  "start": 6.62,
+  "end": 6.97
+ },
+ {
+  "word": "down",
+  "start": 6.97,
+  "end": 7.27
+ },
+ {
+  "word": "about",
+  "start": 7.27,
+  "end": 7.53
+ },
+ {
+  "word": "fourteen",
+  "start": 7.53,
+  "end": 8.05
+ },
+ {
+  "word": "percent",
+  "start": 8.05,
+  "end": 8.69
+ },
+ {
+  "word": "Thursday",
+  "start": 8.69,
+  "end": 9.25
+ },
+ {
+  "word": "it",
+  "start": 9.25,
+  "end": 9.34
+ },
+ {
+  "word": "had",
+  "start": 9.34,
+  "end": 9.47
+ },
+ {
+  "word": "closed",
+  "start": 9.47,
+  "end": 9.91
+ },
+ {
+  "word": "at",
+  "start": 9.91,
+  "end": 10.15
+ },
+ {
+  "word": "twenty-five",
+  "start": 10.15,
+  "end": 10.8
+ },
+ {
+  "word": "dollars",
+  "start": 10.8,
+  "end": 11.27
+ },
+ {
+  "word": "and",
+  "start": 11.27,
+  "end": 11.43
+ },
+ {
+  "word": "twenty-three",
+  "start": 11.43,
+  "end": 11.98
+ },
+ {
+  "word": "cents",
+  "start": 11.98,
+  "end": 12.53
+ },
+ {
+  "word": "after",
+  "start": 12.53,
+  "end": 12.77
+ },
+ {
+  "word": "giving",
+  "start": 12.77,
+  "end": 13.02
+ },
+ {
+  "word": "back",
+  "start": 13.02,
+  "end": 13.26
+ },
+ {
+  "word": "all",
+  "start": 13.26,
+  "end": 13.77
+ },
+ {
+  "word": "its",
+  "start": 13.77,
+  "end": 13.96
+ },
+ {
+  "word": "post-earnings",
+  "start": 13.96,
+  "end": 14.71
+ },
+ {
+  "word": "gains",
+  "start": 14.71,
+  "end": 15.14
+ },
+ {
+  "word": "Here",
+  "start": 15.34,
+  "end": 15.59
+ },
+ {
+  "word": "is",
+  "start": 15.59,
+  "end": 15.69
+ },
+ {
+  "word": "the",
+  "start": 15.69,
+  "end": 15.77
+ },
+ {
+  "word": "payoff",
+  "start": 15.77,
+  "end": 16.24
+ },
+ {
+  "word": "GameStop",
+  "start": 16.41,
+  "end": 17.12
+ },
+ {
+  "word": "only",
+  "start": 17.12,
+  "end": 17.47
+ },
+ {
+  "word": "has",
+  "start": 17.47,
+  "end": 17.69
+ },
+ {
+  "word": "about",
+  "start": 17.69,
+  "end": 18.0
+ },
+ {
+  "word": "five",
+  "start": 18.0,
+  "end": 18.44
+ },
+ {
+  "word": "hundred",
+  "start": 18.44,
+  "end": 18.78
+ },
+ {
+  "word": "five",
+  "start": 18.78,
+  "end": 19.11
+ },
+ {
+  "word": "million",
+  "start": 19.11,
+  "end": 19.72
+ },
+ {
+  "word": "shares",
+  "start": 19.72,
+  "end": 20.16
+ },
+ {
+  "word": "outstanding",
+  "start": 20.16,
+  "end": 20.95
+ },
+ {
+  "word": "Selling",
+  "start": 20.95,
+  "end": 21.31
+ },
+ {
+  "word": "all",
+  "start": 21.31,
+  "end": 21.83
+ },
+ {
+  "word": "six",
+  "start": 21.83,
+  "end": 22.12
+ },
+ {
+  "word": "hundred",
+  "start": 22.12,
+  "end": 22.38
+ },
+ {
+  "word": "million",
+  "start": 22.38,
+  "end": 22.81
+ },
+ {
+  "word": "could",
+  "start": 22.81,
+  "end": 23.13
+ },
+ {
+  "word": "more",
+  "start": 23.13,
+  "end": 23.31
+ },
+ {
+  "word": "than",
+  "start": 23.31,
+  "end": 23.49
+ },
+ {
+  "word": "double",
+  "start": 23.49,
+  "end": 23.99
+ },
+ {
+  "word": "the",
+  "start": 23.99,
+  "end": 24.07
+ },
+ {
+  "word": "count",
+  "start": 24.07,
+  "end": 24.48
+ },
+ {
+  "word": "to",
+  "start": 24.48,
+  "end": 24.77
+ },
+ {
+  "word": "roughly",
+  "start": 24.77,
+  "end": 25.18
+ },
+ {
+  "word": "one",
+  "start": 25.18,
+  "end": 25.64
+ },
+ {
+  "word": "point",
+  "start": 25.64,
+  "end": 26.06
+ },
+ {
+  "word": "one",
+  "start": 26.06,
+  "end": 26.32
+ },
+ {
+  "word": "billion",
+  "start": 26.32,
+  "end": 27.03
+ },
+ {
+  "word": "diluting",
+  "start": 27.03,
+  "end": 27.58
+ },
+ {
+  "word": "every",
+  "start": 27.58,
+  "end": 28.05
+ },
+ {
+  "word": "existing",
+  "start": 28.05,
+  "end": 28.55
+ },
+ {
+  "word": "holder",
+  "start": 28.55,
+  "end": 28.9
+ },
+ {
+  "word": "by",
+  "start": 28.9,
+  "end": 29.2
+ },
+ {
+  "word": "design",
+  "start": 29.2,
+  "end": 29.88
+ },
+ {
+  "word": "At",
+  "start": 30.12,
+  "end": 30.23
+ },
+ {
+  "word": "Thursday's",
+  "start": 30.23,
+  "end": 30.72
+ },
+ {
+  "word": "close",
+  "start": 30.72,
+  "end": 31.21
+ },
+ {
+  "word": "that",
+  "start": 31.21,
+  "end": 31.52
+ },
+ {
+  "word": "full",
+  "start": 31.52,
+  "end": 31.86
+ },
+ {
+  "word": "sale",
+  "start": 31.86,
+  "end": 32.27
+ },
+ {
+  "word": "could",
+  "start": 32.27,
+  "end": 32.71
+ },
+ {
+  "word": "raise",
+  "start": 32.71,
+  "end": 32.97
+ },
+ {
+  "word": "about",
+  "start": 32.97,
+  "end": 33.24
+ },
+ {
+  "word": "fifteen",
+  "start": 33.24,
+  "end": 33.92
+ },
+ {
+  "word": "point",
+  "start": 33.92,
+  "end": 34.24
+ },
+ {
+  "word": "two",
+  "start": 34.24,
+  "end": 34.51
+ },
+ {
+  "word": "billion",
+  "start": 34.51,
+  "end": 35.24
+ },
+ {
+  "word": "dollars",
+  "start": 35.24,
+  "end": 35.72
+ },
+ {
+  "word": "before",
+  "start": 35.72,
+  "end": 36.05
+ },
+ {
+  "word": "fees",
+  "start": 36.05,
+  "end": 36.57
+ },
+ {
+  "word": "The",
+  "start": 36.76,
+  "end": 36.84
+ },
+ {
+  "word": "cash",
+  "start": 36.84,
+  "end": 37.27
+ },
+ {
+  "word": "could",
+  "start": 37.27,
+  "end": 37.72
+ },
+ {
+  "word": "help",
+  "start": 37.72,
+  "end": 37.96
+ },
+ {
+  "word": "fund",
+  "start": 37.96,
+  "end": 38.23
+ },
+ {
+  "word": "its",
+  "start": 38.23,
+  "end": 38.44
+ },
+ {
+  "word": "proposed",
+  "start": 38.44,
+  "end": 39.03
+ },
+ {
+  "word": "eBay",
+  "start": 39.03,
+  "end": 39.39
+ },
+ {
+  "word": "takeover",
+  "start": 39.39,
+  "end": 40.04
+ },
+ {
+  "word": "but",
+  "start": 40.04,
+  "end": 40.49
+ },
+ {
+  "word": "there",
+  "start": 40.49,
+  "end": 40.75
+ },
+ {
+  "word": "is",
+  "start": 40.75,
+  "end": 40.92
+ },
+ {
+  "word": "no",
+  "start": 40.92,
+  "end": 41.05
+ },
+ {
+  "word": "binding",
+  "start": 41.05,
+  "end": 41.64
+ },
+ {
+  "word": "deal",
+  "start": 41.64,
+  "end": 42.16
+ },
+ {
+  "word": "and",
+  "start": 42.16,
+  "end": 42.47
+ },
+ {
+  "word": "GameStop",
+  "start": 42.47,
+  "end": 43.11
+ },
+ {
+  "word": "does",
+  "start": 43.11,
+  "end": 43.25
+ },
+ {
+  "word": "not",
+  "start": 43.25,
+  "end": 43.71
+ },
+ {
+  "word": "have",
+  "start": 43.71,
+  "end": 43.91
+ },
+ {
+  "word": "to",
+  "start": 43.91,
+  "end": 44.0
+ },
+ {
+  "word": "sell",
+  "start": 44.0,
+  "end": 44.3
+ },
+ {
+  "word": "every",
+  "start": 44.3,
+  "end": 44.63
+ },
+ {
+  "word": "share",
+  "start": 44.63,
+  "end": 45.23
+ },
+ {
+  "word": "Premarket",
+  "start": 45.23,
+  "end": 45.86
+ },
+ {
+  "word": "is",
+  "start": 45.86,
+  "end": 46.04
+ },
+ {
+  "word": "not",
+  "start": 46.04,
+  "end": 46.5
+ },
+ {
+  "word": "the",
+  "start": 46.5,
+  "end": 46.57
+ },
+ {
+  "word": "close",
+  "start": 46.57,
+  "end": 47.2
+ },
+ {
+  "word": "so",
+  "start": 47.2,
+  "end": 47.55
+ },
+ {
+  "word": "Friday",
+  "start": 47.55,
+  "end": 48.02
+ },
+ {
+  "word": "could",
+  "start": 48.02,
+  "end": 48.34
+ },
+ {
+  "word": "still",
+  "start": 48.34,
+  "end": 48.65
+ },
+ {
+  "word": "change",
+  "start": 48.65,
+  "end": 48.96
+ },
+ {
+  "word": "the",
+  "start": 48.96,
+  "end": 49.05
+ },
+ {
+  "word": "story",
+  "start": 49.05,
+  "end": 49.53
+ },
+ {
+  "word": "So",
+  "start": 49.69,
+  "end": 50.1
+ },
+ {
+  "word": "is",
+  "start": 50.1,
+  "end": 50.29
+ },
+ {
+  "word": "this",
+  "start": 50.29,
+  "end": 50.45
+ },
+ {
+  "word": "a",
+  "start": 50.45,
+  "end": 50.49
+ },
+ {
+  "word": "war",
+  "start": 50.49,
+  "end": 50.88
+ },
+ {
+  "word": "chest",
+  "start": 50.88,
+  "end": 51.45
+ },
+ {
+  "word": "or",
+  "start": 51.45,
+  "end": 51.94
+ },
+ {
+  "word": "dilution",
+  "start": 51.94,
+  "end": 52.74
+ },
+ {
+  "word": "dressed",
+  "start": 52.74,
+  "end": 53.06
+ },
+ {
+  "word": "as",
+  "start": 53.06,
+  "end": 53.18
+ },
+ {
+  "word": "ambition",
+  "start": 53.18,
+  "end": 53.8
+ },
+ {
+  "word": "Not",
+  "start": 53.99,
+  "end": 54.39
+ },
+ {
+  "word": "financial",
+  "start": 54.39,
+  "end": 54.92
+ },
+ {
+  "word": "advice",
+  "start": 54.92,
+  "end": 55.45
+ }
+]
