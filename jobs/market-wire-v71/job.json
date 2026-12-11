@@ -1,0 +1,31 @@
+{
+ "composition": "MarketWireV71",
+ "durationInFrames": 1738,
+ "fps": 30,
+ "height": 1280,
+ "job": "market-wire-v71",
+ "output": "market-wire-71-dow-crashed-1587-points.mp4",
+ "render": {
+  "concurrency": 3,
+  "gl": "swangle",
+  "scale": 1.5
+ },
+ "stills": {
+  "frames": [
+   15,
+   180,
+   330,
+   500,
+   650,
+   850,
+   1050,
+   1250,
+   1450,
+   1600,
+   1725
+  ],
+  "scale": 0.4
+ },
+ "video": "MARKET WIRE #71 \u2014 Dow Crashed 1,587 Points (Thu 10 Dec close)",
+ "width": 720
+}
