@@ -53,7 +53,7 @@ const Board: React.FC<{ p: V3; w: number; lines: { t: string; s?: number; c?: st
   }} />
 );
 const B = ({ k, frame, lines, y = 11.15 }: { k: number; frame: string; lines: { t: string; s?: number; c?: string }[]; y?: number }) =>
-  k > 0.02 ? <group position={[0, y, -10.2]} scale={[k, k, 1]}><Board p={[0, 0, 0]} w={12.6} bg="#0c1424" frame={frame} lines={lines} /></group> : null;
+  k > 0.02 ? <group position={[0, y, -10.2]} scale={[k, k, 1]}><Board p={[0, 0, 0]} w={10.4} bg="#0c1424" frame={frame} lines={lines} /></group> : null;
 const pop = (t: number, a: number) => seg(t, a, a + 0.55, Easing.out(Easing.back(1.7)));
 
 
@@ -85,18 +85,18 @@ const S1 = ({ t, f }: Ctx) => (<>
   <Floor kind="tile" a="#1c222e" b="#161c26" unit={2.6} w={58} d={48} /><Street /><Car /><Candles t={t} />
   <Person p={[-2.7, 0, -0.9]} h={4.4} look={mourner} f={f} pose={{ mood: "worry", arms: "chest", lookX: 0.4 }} />
   <Person p={[2.7, 0, -0.9]} h={4.2} look={woman} f={f} pose={{ mood: "gulp", arms: "down", lookX: -0.4 }} />
-  {t < 3.15 ? <B k={pop(t, 0.02)} frame="#e0483e" lines={[{ t: "GENERAL KILLED", s: 128, c: "#ff9a8a" }, { t: "BY CAR BOMB", s: 140, c: "#f5f7fa" }]} /> : null}
+  {t < 3.15 ? <B k={pop(t, 0.02)} frame="#e0483e" lines={[{ t: "GENERAL KILLED", s: 104, c: "#ff9a8a" }, { t: "BY CAR BOMB", s: 118, c: "#f5f7fa" }]} /> : null}
   {t >= 3.15 && t < 4.55 ? <B k={pop(t, 3.2)} frame="#e0483e" lines={[{ t: "4 DEAD", s: 190, c: "#ff9a8a" }, { t: "CENTRAL KYIV", s: 120, c: "#f5f7fa" }]} /> : null}
-  {t >= 4.55 ? <B k={pop(t, 4.6)} frame="#3a6ea8" lines={[{ t: "PROSECUTORS SAY:", s: 104, c: "#a8c4e8" }, { t: "TERRORISM", s: 160, c: "#f5f7fa" }]} /> : null}
+  {t >= 4.55 ? <B k={pop(t, 4.6)} frame="#3a6ea8" lines={[{ t: "PROSECUTORS SAY:", s: 88, c: "#a8c4e8" }, { t: "TERRORISM", s: 160, c: "#f5f7fa" }]} /> : null}
 </>);
 const S2 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(6.5, 15.1)} impacts={[[6.6, 0.08], [12.3, 0.08]]} /><Lights warm="#dfe9f5" />
   <Floor kind="tile" a="#1c222e" b="#161c26" unit={2.6} w={58} d={48} /><Street /><Car x={-1.4} /><Candles t={t} />
   <Person p={[2.9, 0, -0.9]} h={4.5} look={official} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.5 }} />
   <Person p={[-3.2, 0, -0.9]} h={4.2} look={woman} f={f} pose={{ mood: "gulp", arms: "chest", lookX: 0.5 }} />
-  {t < 9.35 ? <B k={pop(t, 6.6)} frame="#ffd36a" lines={[{ t: "BRIG. GEN. SIRCHENKO", s: 84, c: "#ffd36a" }, { t: "AGE 51", s: 160, c: "#f5f7fa" }]} /> : null}
-  {t >= 9.35 && t < 12.25 ? <B k={pop(t, 9.45)} frame="#3a6ea8" lines={[{ t: "DEPUTY COMMANDER", s: 96, c: "#a8c4e8" }, { t: "OPERATIONAL COMMAND NORTH", s: 62, c: "#f5f7fa" }]} /> : null}
-  {t >= 12.25 ? <B k={pop(t, 12.35)} frame="#ffd36a" lines={[{ t: "FORMER COMMANDER", s: 96, c: "#ffd36a" }, { t: "11TH ARMY CORPS", s: 112, c: "#f5f7fa" }]} /> : null}
+  {t < 9.35 ? <B k={pop(t, 6.6)} frame="#ffd36a" lines={[{ t: "BRIG. GEN. SIRCHENKO", s: 72, c: "#ffd36a" }, { t: "AGE 51", s: 160, c: "#f5f7fa" }]} /> : null}
+  {t >= 9.35 && t < 12.25 ? <B k={pop(t, 9.45)} frame="#3a6ea8" lines={[{ t: "DEPUTY COMMANDER", s: 80, c: "#a8c4e8" }, { t: "OP. COMMAND NORTH", s: 84, c: "#f5f7fa" }]} /> : null}
+  {t >= 12.25 ? <B k={pop(t, 12.35)} frame="#ffd36a" lines={[{ t: "FORMER COMMANDER", s: 80, c: "#ffd36a" }, { t: "11TH ARMY CORPS", s: 96, c: "#f5f7fa" }]} /> : null}
 </>);
 const S3 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(15.1, 20.5)} impacts={[[15.2, 0.08], [17.7, 0.09]]} /><Lights warm="#e8eef7" />
@@ -104,17 +104,17 @@ const S3 = ({ t, f }: Ctx) => (<>
   <Person p={[-2.9, 0, -0.9]} h={4.4} look={mourner} f={f} pose={{ mood: "worry", arms: "down", lookX: 0.4 }} />
   <Person p={[0, 0, -1.7]} h={4.2} look={woman} f={f} pose={{ mood: "gulp", arms: "chest", lookX: 0 }} />
   <Person p={[2.9, 0, -0.9]} h={4.3} look={elder} f={f} pose={{ mood: "worry", arms: "chest", lookX: -0.4 }} />
-  {t < 17.65 ? <B k={pop(t, 15.2)} frame="#e0483e" lines={[{ t: "TWO OTHER OFFICERS", s: 92, c: "#ff9a8a" }, { t: "ALSO KILLED", s: 140, c: "#f5f7fa" }]} /> : null}
-  {t >= 17.65 ? <B k={pop(t, 17.75)} frame="#ffd36a" lines={[{ t: "WHY HIS NAME WAS", s: 104, c: "#ffd36a" }, { t: "ALREADY CONTROVERSIAL", s: 84, c: "#f5f7fa" }]} /> : null}
+  {t < 17.65 ? <B k={pop(t, 15.2)} frame="#e0483e" lines={[{ t: "TWO OTHER OFFICERS", s: 76, c: "#ff9a8a" }, { t: "ALSO KILLED", s: 140, c: "#f5f7fa" }]} /> : null}
+  {t >= 17.65 ? <B k={pop(t, 17.75)} frame="#ffd36a" lines={[{ t: "WHY HIS NAME WAS", s: 84, c: "#ffd36a" }, { t: "CONTROVERSIAL", s: 104, c: "#f5f7fa" }]} /> : null}
 </>);
 const S4 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(20.5, 31.1)} impacts={[[20.6, 0.08], [23.9, 0.09], [28.1, 0.12]]} /><Lights warm="#fff0d8" />
   <Floor kind="tile" a="#1c222e" b="#161c26" unit={2.6} w={58} d={48} /><Street /><Car x={-2.0} /><Candles t={t} />
   <Person p={[0.4, 0, -1.4]} h={4.5} look={official} f={f} pose={{ mood: "worry", arms: "point", armK: 0.9, armR: [0.9, 0.5], lookX: 0.2 }} />
   <Person p={[3.1, 0, -0.9]} h={4.2} look={woman} f={f} pose={{ mood: "gulp", arms: "chest", lookX: -0.5 }} />
-  {t < 23.85 ? <B k={pop(t, 20.6)} frame="#3a6ea8" lines={[{ t: "NOV 24 INVESTIGATION", s: 84, c: "#a8c4e8" }, { t: "BY HROMADSKE", s: 120, c: "#f5f7fa" }]} /> : null}
-  {t >= 23.85 && t < 28.05 ? <B k={pop(t, 23.95)} frame="#ffd36a" lines={[{ t: "NAMED HIM RESPONSIBLE", s: 80, c: "#ffd36a" }, { t: "FOR AN ASSAULT", s: 120, c: "#f5f7fa" }]} /> : null}
-  {t >= 28.05 ? <B k={pop(t, 28.15)} frame="#e0483e" lines={[{ t: "MORE THAN 100 TROOPS", s: 84, c: "#ff9a8a" }, { t: "KILLED OR MISSING", s: 112, c: "#f5f7fa" }]} /> : null}
+  {t < 23.85 ? <B k={pop(t, 20.6)} frame="#3a6ea8" lines={[{ t: "NOV 24 INVESTIGATION", s: 72, c: "#a8c4e8" }, { t: "BY HROMADSKE", s: 120, c: "#f5f7fa" }]} /> : null}
+  {t >= 23.85 && t < 28.05 ? <B k={pop(t, 23.95)} frame="#ffd36a" lines={[{ t: "NAMED HIM RESPONSIBLE", s: 68, c: "#ffd36a" }, { t: "FOR AN ASSAULT", s: 120, c: "#f5f7fa" }]} /> : null}
+  {t >= 28.05 ? <B k={pop(t, 28.15)} frame="#e0483e" lines={[{ t: ">100 TROOPS", s: 122, c: "#ff9a8a" }, { t: "KILLED OR MISSING", s: 92, c: "#f5f7fa" }]} /> : null}
 </>);
 const S5 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(31.1, 38.9)} impacts={[[31.2, 0.08], [34.1, 0.09], [36.9, 0.09]]} /><Lights warm="#dfe9f5" />
@@ -122,7 +122,7 @@ const S5 = ({ t, f }: Ctx) => (<>
   <Person p={[-2.7, 0, -0.9]} h={4.4} look={woman} f={f} pose={{ mood: "shock", arms: "chest", lookX: 0.4 }} />
   <Person p={[2.7, 0, -0.9]} h={4.3} look={mourner} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.4 }} />
   {t < 34.05 ? <B k={pop(t, 31.2)} frame="#3a6ea8" lines={[{ t: "UKRAINE'S SBU", s: 120, c: "#a8c4e8" }, { t: "ALLEGES:", s: 150, c: "#f5f7fa" }]} /> : null}
-  {t >= 34.05 && t < 36.85 ? <B k={pop(t, 34.15)} frame="#ffd36a" lines={[{ t: "ALLEGED RUSSIAN", s: 112, c: "#ffd36a" }, { t: "OPERATION", s: 150, c: "#f5f7fa" }]} /> : null}
+  {t >= 34.05 && t < 36.85 ? <B k={pop(t, 34.15)} frame="#ffd36a" lines={[{ t: "ALLEGED RUSSIAN", s: 92, c: "#ffd36a" }, { t: "OPERATION", s: 150, c: "#f5f7fa" }]} /> : null}
   {t >= 36.85 ? <B k={pop(t, 36.95)} frame="#8a93a8" lines={[{ t: "NOT YET", s: 150, c: "#c8cfd8" }, { t: "PROVEN", s: 170, c: "#f5f7fa" }]} /> : null}
 </>);
 const S6 = ({ t, f }: Ctx) => (<>
@@ -132,7 +132,7 @@ const S6 = ({ t, f }: Ctx) => (<>
   <Person p={[0, 0, -1.8]} h={4.5} look={official} f={f} pose={{ mood: "gulp", arms: "down", lookX: 0 }} />
   <Person p={[2.7, 0, -0.9]} h={4.2} look={woman} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.4 }} />
   {t < 41.65 ? <B k={pop(t, 39.0)} frame="#3a6ea8" lines={[{ t: "KYIV MAYOR:", s: 130, c: "#a8c4e8" }, { t: "NOT LINKED TO", s: 120, c: "#f5f7fa" }]} /> : null}
-  {t >= 41.65 && t < 43.45 ? <B k={pop(t, 41.75)} frame="#ffd36a" lines={[{ t: "OVERNIGHT MISSILE", s: 100, c: "#ffd36a" }, { t: "AND DRONE ATTACKS", s: 100, c: "#f5f7fa" }]} /> : null}
+  {t >= 41.65 && t < 43.45 ? <B k={pop(t, 41.75)} frame="#ffd36a" lines={[{ t: "OVERNIGHT MISSILE", s: 84, c: "#ffd36a" }, { t: "+ DRONE ATTACKS", s: 92, c: "#f5f7fa" }]} /> : null}
   {t >= 43.45 && t < 44.95 ? <B k={pop(t, 43.55)} frame="#8a93a8" lines={[{ t: "INVESTIGATION", s: 130, c: "#c8cfd8" }, { t: "CONTINUES", s: 150, c: "#f5f7fa" }]} /> : null}
   {t >= 44.95 ? <group position={[0, 8.2, -5.2]} scale={[pop(t, 45.05), pop(t, 45.05), 1]}><Sign p={[0, 0, 0]} s={[10.6, 2.1]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={170} frame="#7a4a8c" /></group> : null}
 </>);
