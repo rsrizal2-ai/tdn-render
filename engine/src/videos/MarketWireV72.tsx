@@ -162,7 +162,7 @@ const S3=({t}:Ctx)=>{const aK=seg(t,22.54,23.09,Easing.out(Easing.back(1.7)));co
 <Floor kind="tile" a="#241a12" b="#1b140c" unit={2.4} w={60} d={52}/>
 <Box p={[0,6.4,-12.5]} s={[30,12.8,0.4]} color="#2e2114" line={0}/>
 {aK>0.02&&t<25.95?<group position={[0,11.6,-10.6]} scale={[aK,aK,1]}><Sign p={[0,0,0]} s={[14.0,1.4]} text="HERE IS THE PAYOFF" bg="#101828" fg="#ffd36a" size={265} frame="#c9a227"/></group>:null}
-{aK>0.02&&t<25.95?<Board p={[0,8.2,-10.6]} w={15.0} bg="#2a0f14" frame="#e5233a" lines={[{t:"WAR PREMIUM: RIPPED OUT",s:76,c:"#ff9a8a"}]}/>:null}
+{aK>0.02&&t<25.95?<Board p={[0,8.2,-10.6]} w={15.0} bg="#2a0f14" frame="#e5233a" lines={[{t:"WAR PREMIUM: RIPPED OUT",s:60,c:"#ff9a8a"}]}/>:null}
 {mK>0.02?<group position={[0,11.2,-10.6]} scale={[mK,mK,1]}><Board p={[0,0,0]} w={16.0} bg="#2a0f14" frame="#e5233a" lines={[{t:"HOUSE 213-208",s:116,c:"#ff9a8a"},{t:"CURB THE IRAN WAR",s:84,c:"#f5f7fa"}]}/></group>:null}
 {rK>0.02?<group position={[0,7.3,-10.5]} scale={[rK,rK,1]}><Sign p={[0,0,0]} s={[15.0,1.1]} text="UNLESS CONGRESS AUTHORIZES" bg="#101828" fg="#ffd36a" size={165} frame="#c9a227"/></group>:null}
 <Glow p={[0,11,-11]} r={7} color="#c9a227" o={0.1}/>
