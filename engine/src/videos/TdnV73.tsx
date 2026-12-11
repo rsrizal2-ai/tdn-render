@@ -87,8 +87,8 @@ const Cast = ({ t, f, needle = false, tweezers = false, popped = false }: { t: n
   <Ball p={[-6.8, 5.6, -7.4]} r={0.42} color="#7ad4ff" />
   <Ball p={[7.0, 4.7, -7.4]} r={0.36} color="#ff9ad8" />
   <Bubble t={t} needle={needle} tweezers={tweezers} popped={popped} />
-  <Person p={[-4.9, 0, -3.4]} h={3.4} look={res1} f={f} pose={{ mood: "shock", arms: "point", lookX: 0.7 }} />
-  <Person p={[5.3, 0, -3.5]} h={3.25} look={res2} f={f} pose={{ mood: "grin", arms: "chest", lookX: -0.6 }} />
+  <Person p={[-4.1, 0, -3.4]} h={3.4} look={res1} f={f} pose={{ mood: "shock", arms: "point", lookX: 0.7 }} />
+  <Person p={[4.7, 0, -3.5]} h={3.25} look={res2} f={f} pose={{ mood: "grin", arms: "chest", lookX: -0.6 }} />
 </>);
 const B = ({ t, at, until, frame, lines }: { t: number; at: number; until: number; frame: string; lines: { t: string; s?: number; c?: string }[] }) => {
   const k = at <= 0 ? 1 : seg(t, at, at + 0.55, Easing.out(Easing.back(1.7)));
