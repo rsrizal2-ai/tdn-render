@@ -1,0 +1,652 @@
+[
+ {
+  "word": "A",
+  "start": 0.0,
+  "end": 0.14
+ },
+ {
+  "word": "Ukrainian",
+  "start": 0.14,
+  "end": 0.61
+ },
+ {
+  "word": "general",
+  "start": 0.61,
+  "end": 0.95
+ },
+ {
+  "word": "killed",
+  "start": 0.95,
+  "end": 1.35
+ },
+ {
+  "word": "by",
+  "start": 1.35,
+  "end": 1.5
+ },
+ {
+  "word": "a",
+  "start": 1.5,
+  "end": 1.56
+ },
+ {
+  "word": "car",
+  "start": 1.56,
+  "end": 1.89
+ },
+ {
+  "word": "bomb",
+  "start": 1.89,
+  "end": 2.2
+ },
+ {
+  "word": "in",
+  "start": 2.2,
+  "end": 2.33
+ },
+ {
+  "word": "central",
+  "start": 2.33,
+  "end": 2.67
+ },
+ {
+  "word": "Kyiv",
+  "start": 2.67,
+  "end": 3.07
+ },
+ {
+  "word": "Four",
+  "start": 3.23,
+  "end": 3.54
+ },
+ {
+  "word": "people",
+  "start": 3.54,
+  "end": 3.83
+ },
+ {
+  "word": "are",
+  "start": 3.83,
+  "end": 3.88
+ },
+ {
+  "word": "dead",
+  "start": 3.88,
+  "end": 4.31
+ },
+ {
+  "word": "and",
+  "start": 4.31,
+  "end": 4.59
+ },
+ {
+  "word": "prosecutors",
+  "start": 4.59,
+  "end": 5.16
+ },
+ {
+  "word": "are",
+  "start": 5.16,
+  "end": 5.23
+ },
+ {
+  "word": "calling",
+  "start": 5.23,
+  "end": 5.51
+ },
+ {
+  "word": "it",
+  "start": 5.51,
+  "end": 5.66
+ },
+ {
+  "word": "terrorism",
+  "start": 5.66,
+  "end": 6.33
+ },
+ {
+  "word": "Brigadier",
+  "start": 6.54,
+  "end": 6.9
+ },
+ {
+  "word": "General",
+  "start": 6.9,
+  "end": 7.28
+ },
+ {
+  "word": "Serhii",
+  "start": 7.28,
+  "end": 7.86
+ },
+ {
+  "word": "Sirchenko",
+  "start": 7.86,
+  "end": 8.61
+ },
+ {
+  "word": "fifty-one",
+  "start": 8.61,
+  "end": 9.31
+ },
+ {
+  "word": "was",
+  "start": 9.45,
+  "end": 9.76
+ },
+ {
+  "word": "deputy",
+  "start": 9.76,
+  "end": 10.1
+ },
+ {
+  "word": "commander",
+  "start": 10.1,
+  "end": 10.6
+ },
+ {
+  "word": "of",
+  "start": 10.6,
+  "end": 10.81
+ },
+ {
+  "word": "Operational",
+  "start": 10.81,
+  "end": 11.37
+ },
+ {
+  "word": "Command",
+  "start": 11.37,
+  "end": 11.76
+ },
+ {
+  "word": "North",
+  "start": 11.76,
+  "end": 12.31
+ },
+ {
+  "word": "and",
+  "start": 12.31,
+  "end": 12.68
+ },
+ {
+  "word": "former",
+  "start": 12.68,
+  "end": 13.04
+ },
+ {
+  "word": "commander",
+  "start": 13.04,
+  "end": 13.53
+ },
+ {
+  "word": "of",
+  "start": 13.53,
+  "end": 13.68
+ },
+ {
+  "word": "the",
+  "start": 13.68,
+  "end": 13.82
+ },
+ {
+  "word": "Eleventh",
+  "start": 13.82,
+  "end": 14.3
+ },
+ {
+  "word": "Army",
+  "start": 14.3,
+  "end": 14.58
+ },
+ {
+  "word": "Corps",
+  "start": 14.58,
+  "end": 14.88
+ },
+ {
+  "word": "Two",
+  "start": 15.07,
+  "end": 15.27
+ },
+ {
+  "word": "other",
+  "start": 15.27,
+  "end": 15.47
+ },
+ {
+  "word": "officers",
+  "start": 15.47,
+  "end": 15.95
+ },
+ {
+  "word": "were",
+  "start": 15.95,
+  "end": 16.19
+ },
+ {
+  "word": "also",
+  "start": 16.19,
+  "end": 16.48
+ },
+ {
+  "word": "killed",
+  "start": 16.48,
+  "end": 16.75
+ },
+ {
+  "word": "on",
+  "start": 16.75,
+  "end": 16.87
+ },
+ {
+  "word": "Friday",
+  "start": 16.87,
+  "end": 17.16
+ },
+ {
+  "word": "morning",
+  "start": 17.16,
+  "end": 17.53
+ },
+ {
+  "word": "Here",
+  "start": 17.74,
+  "end": 18.01
+ },
+ {
+  "word": "is",
+  "start": 18.01,
+  "end": 18.13
+ },
+ {
+  "word": "why",
+  "start": 18.13,
+  "end": 18.36
+ },
+ {
+  "word": "his",
+  "start": 18.36,
+  "end": 18.51
+ },
+ {
+  "word": "name",
+  "start": 18.51,
+  "end": 18.75
+ },
+ {
+  "word": "was",
+  "start": 18.75,
+  "end": 18.98
+ },
+ {
+  "word": "already",
+  "start": 18.98,
+  "end": 19.62
+ },
+ {
+  "word": "controversial",
+  "start": 19.62,
+  "end": 20.3
+ },
+ {
+  "word": "On",
+  "start": 20.48,
+  "end": 20.8
+ },
+ {
+  "word": "November",
+  "start": 20.8,
+  "end": 21.13
+ },
+ {
+  "word": "twenty-fourth",
+  "start": 21.13,
+  "end": 21.9
+ },
+ {
+  "word": "an",
+  "start": 21.9,
+  "end": 22.17
+ },
+ {
+  "word": "investigation",
+  "start": 22.17,
+  "end": 22.82
+ },
+ {
+  "word": "by",
+  "start": 22.82,
+  "end": 23.17
+ },
+ {
+  "word": "Hromadske",
+  "start": 23.17,
+  "end": 23.75
+ },
+ {
+  "word": "named",
+  "start": 23.9,
+  "end": 24.27
+ },
+ {
+  "word": "Sirchenko",
+  "start": 24.27,
+  "end": 24.9
+ },
+ {
+  "word": "as",
+  "start": 24.9,
+  "end": 25.09
+ },
+ {
+  "word": "the",
+  "start": 25.09,
+  "end": 25.24
+ },
+ {
+  "word": "senior",
+  "start": 25.24,
+  "end": 25.7
+ },
+ {
+  "word": "commander",
+  "start": 25.7,
+  "end": 26.19
+ },
+ {
+  "word": "responsible",
+  "start": 26.19,
+  "end": 26.86
+ },
+ {
+  "word": "for",
+  "start": 26.86,
+  "end": 26.98
+ },
+ {
+  "word": "an",
+  "start": 26.98,
+  "end": 27.08
+ },
+ {
+  "word": "assault",
+  "start": 27.08,
+  "end": 27.57
+ },
+ {
+  "word": "in",
+  "start": 27.57,
+  "end": 27.72
+ },
+ {
+  "word": "which",
+  "start": 27.72,
+  "end": 28.11
+ },
+ {
+  "word": "more",
+  "start": 28.11,
+  "end": 28.29
+ },
+ {
+  "word": "than",
+  "start": 28.29,
+  "end": 28.42
+ },
+ {
+  "word": "one",
+  "start": 28.42,
+  "end": 28.73
+ },
+ {
+  "word": "hundred",
+  "start": 28.73,
+  "end": 29.2
+ },
+ {
+  "word": "troops",
+  "start": 29.2,
+  "end": 29.52
+ },
+ {
+  "word": "were",
+  "start": 29.52,
+  "end": 29.64
+ },
+ {
+  "word": "killed",
+  "start": 29.64,
+  "end": 30.07
+ },
+ {
+  "word": "or",
+  "start": 30.07,
+  "end": 30.26
+ },
+ {
+  "word": "went",
+  "start": 30.26,
+  "end": 30.46
+ },
+ {
+  "word": "missing",
+  "start": 30.46,
+  "end": 30.86
+ },
+ {
+  "word": "Ukraine's",
+  "start": 31.06,
+  "end": 31.45
+ },
+ {
+  "word": "security",
+  "start": 31.45,
+  "end": 31.86
+ },
+ {
+  "word": "service",
+  "start": 31.86,
+  "end": 32.27
+ },
+ {
+  "word": "alleges",
+  "start": 32.27,
+  "end": 32.85
+ },
+ {
+  "word": "this",
+  "start": 32.85,
+  "end": 33.03
+ },
+ {
+  "word": "bombing",
+  "start": 33.03,
+  "end": 33.47
+ },
+ {
+  "word": "was",
+  "start": 33.47,
+  "end": 33.7
+ },
+ {
+  "word": "part",
+  "start": 33.7,
+  "end": 33.92
+ },
+ {
+  "word": "of",
+  "start": 33.92,
+  "end": 34.0
+ },
+ {
+  "word": "a",
+  "start": 34.0,
+  "end": 34.12
+ },
+ {
+  "word": "Russian",
+  "start": 34.12,
+  "end": 34.56
+ },
+ {
+  "word": "operation",
+  "start": 34.56,
+  "end": 35.21
+ },
+ {
+  "word": "to",
+  "start": 35.21,
+  "end": 35.55
+ },
+ {
+  "word": "destabilize",
+  "start": 35.55,
+  "end": 36.29
+ },
+ {
+  "word": "the",
+  "start": 36.29,
+  "end": 36.35
+ },
+ {
+  "word": "country",
+  "start": 36.35,
+  "end": 36.9
+ },
+ {
+  "word": "That",
+  "start": 36.9,
+  "end": 37.09
+ },
+ {
+  "word": "allegation",
+  "start": 37.09,
+  "end": 37.63
+ },
+ {
+  "word": "is",
+  "start": 37.63,
+  "end": 37.8
+ },
+ {
+  "word": "not",
+  "start": 37.8,
+  "end": 38.19
+ },
+ {
+  "word": "yet",
+  "start": 38.19,
+  "end": 38.4
+ },
+ {
+  "word": "proven",
+  "start": 38.4,
+  "end": 38.79
+ },
+ {
+  "word": "Kyiv's",
+  "start": 38.94,
+  "end": 39.25
+ },
+ {
+  "word": "mayor",
+  "start": 39.25,
+  "end": 39.68
+ },
+ {
+  "word": "said",
+  "start": 39.68,
+  "end": 39.96
+ },
+ {
+  "word": "the",
+  "start": 39.96,
+  "end": 40.14
+ },
+ {
+  "word": "blast",
+  "start": 40.14,
+  "end": 40.51
+ },
+ {
+  "word": "was",
+  "start": 40.51,
+  "end": 40.68
+ },
+ {
+  "word": "not",
+  "start": 40.68,
+  "end": 41.09
+ },
+ {
+  "word": "linked",
+  "start": 41.09,
+  "end": 41.45
+ },
+ {
+  "word": "to",
+  "start": 41.45,
+  "end": 41.68
+ },
+ {
+  "word": "overnight",
+  "start": 41.68,
+  "end": 42.15
+ },
+ {
+  "word": "missile",
+  "start": 42.15,
+  "end": 42.52
+ },
+ {
+  "word": "and",
+  "start": 42.52,
+  "end": 42.63
+ },
+ {
+  "word": "drone",
+  "start": 42.63,
+  "end": 42.88
+ },
+ {
+  "word": "attacks",
+  "start": 42.88,
+  "end": 43.3
+ },
+ {
+  "word": "The",
+  "start": 43.48,
+  "end": 43.76
+ },
+ {
+  "word": "investigation",
+  "start": 43.76,
+  "end": 44.36
+ },
+ {
+  "word": "continues",
+  "start": 44.36,
+  "end": 45.01
+ },
+ {
+  "word": "The",
+  "start": 45.01,
+  "end": 45.33
+ },
+ {
+  "word": "Daily",
+  "start": 45.33,
+  "end": 45.71
+ },
+ {
+  "word": "Toon",
+  "start": 45.71,
+  "end": 46.05
+ },
+ {
+  "word": "News",
+  "start": 46.05,
+  "end": 46.55
+ }
+]
