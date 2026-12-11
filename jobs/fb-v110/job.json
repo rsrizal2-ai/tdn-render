@@ -1,0 +1,33 @@
+{
+ "composition": "FbV110",
+ "durationInFrames": 1330,
+ "fps": 30,
+ "height": 1280,
+ "job": "fb-v110",
+ "output": "fb-110-nine-english-clubs-zero-wins.mp4",
+ "render": {
+  "concurrency": 3,
+  "gl": "swangle",
+  "scale": 1.5
+ },
+ "stills": {
+  "frames": [
+   15,
+   90,
+   200,
+   320,
+   450,
+   580,
+   700,
+   800,
+   900,
+   1020,
+   1150,
+   1250,
+   1320
+  ],
+  "scale": 0.4
+ },
+ "video": "FB REEL #110 - Nine English Clubs. Zero Wins. (Europe 0/9, 4D-5L, 12-20; Thu Sunderland 0-3 Milan, Palace 2-2, Bournemouth lost 2-1, Brighton blew 2-0; extra UCL place 96%->89%; FB 12:00 slot, premake 12 Dec 2026)",
+ "width": 720
+}

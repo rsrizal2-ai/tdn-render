@@ -1,0 +1,637 @@
+[
+ {
+  "word": "Nine",
+  "start": 0.0,
+  "end": 0.51
+ },
+ {
+  "word": "English",
+  "start": 0.51,
+  "end": 0.89
+ },
+ {
+  "word": "clubs",
+  "start": 0.89,
+  "end": 1.37
+ },
+ {
+  "word": "Zero",
+  "start": 1.37,
+  "end": 1.84
+ },
+ {
+  "word": "wins",
+  "start": 1.84,
+  "end": 2.36
+ },
+ {
+  "word": "That",
+  "start": 2.36,
+  "end": 2.6
+ },
+ {
+  "word": "was",
+  "start": 2.6,
+  "end": 2.76
+ },
+ {
+  "word": "Europe",
+  "start": 2.76,
+  "end": 3.02
+ },
+ {
+  "word": "this",
+  "start": 3.02,
+  "end": 3.19
+ },
+ {
+  "word": "week",
+  "start": 3.19,
+  "end": 3.51
+ },
+ {
+  "word": "and",
+  "start": 3.51,
+  "end": 3.78
+ },
+ {
+  "word": "it",
+  "start": 3.78,
+  "end": 3.9
+ },
+ {
+  "word": "had",
+  "start": 3.9,
+  "end": 4.03
+ },
+ {
+  "word": "never",
+  "start": 4.03,
+  "end": 4.5
+ },
+ {
+  "word": "happened",
+  "start": 4.5,
+  "end": 4.82
+ },
+ {
+  "word": "before",
+  "start": 4.82,
+  "end": 5.2
+ },
+ {
+  "word": "in",
+  "start": 5.2,
+  "end": 5.31
+ },
+ {
+  "word": "a",
+  "start": 5.31,
+  "end": 5.35
+ },
+ {
+  "word": "Premier",
+  "start": 5.35,
+  "end": 5.78
+ },
+ {
+  "word": "League",
+  "start": 5.78,
+  "end": 6.07
+ },
+ {
+  "word": "European",
+  "start": 6.07,
+  "end": 6.52
+ },
+ {
+  "word": "round",
+  "start": 6.52,
+  "end": 6.88
+ },
+ {
+  "word": "with",
+  "start": 6.88,
+  "end": 7.03
+ },
+ {
+  "word": "all",
+  "start": 7.03,
+  "end": 7.46
+ },
+ {
+  "word": "nine",
+  "start": 7.46,
+  "end": 7.87
+ },
+ {
+  "word": "failing",
+  "start": 7.87,
+  "end": 8.35
+ },
+ {
+  "word": "to",
+  "start": 8.35,
+  "end": 8.42
+ },
+ {
+  "word": "take",
+  "start": 8.42,
+  "end": 8.63
+ },
+ {
+  "word": "three",
+  "start": 8.63,
+  "end": 8.86
+ },
+ {
+  "word": "points",
+  "start": 8.86,
+  "end": 9.25
+ },
+ {
+  "word": "Four",
+  "start": 9.36,
+  "end": 9.65
+ },
+ {
+  "word": "draws",
+  "start": 9.65,
+  "end": 10.05
+ },
+ {
+  "word": "Five",
+  "start": 10.05,
+  "end": 10.48
+ },
+ {
+  "word": "defeats",
+  "start": 10.48,
+  "end": 10.95
+ },
+ {
+  "word": "Twelve",
+  "start": 10.95,
+  "end": 11.49
+ },
+ {
+  "word": "goals",
+  "start": 11.49,
+  "end": 11.77
+ },
+ {
+  "word": "scored",
+  "start": 11.77,
+  "end": 12.28
+ },
+ {
+  "word": "twenty",
+  "start": 12.28,
+  "end": 12.8
+ },
+ {
+  "word": "conceded",
+  "start": 12.8,
+  "end": 13.39
+ },
+ {
+  "word": "across",
+  "start": 13.39,
+  "end": 13.71
+ },
+ {
+  "word": "the",
+  "start": 13.71,
+  "end": 13.92
+ },
+ {
+  "word": "Champions",
+  "start": 13.92,
+  "end": 14.4
+ },
+ {
+  "word": "League",
+  "start": 14.4,
+  "end": 14.72
+ },
+ {
+  "word": "Europa",
+  "start": 14.72,
+  "end": 15.09
+ },
+ {
+  "word": "League",
+  "start": 15.09,
+  "end": 15.45
+ },
+ {
+  "word": "and",
+  "start": 15.45,
+  "end": 15.59
+ },
+ {
+  "word": "Conference",
+  "start": 15.59,
+  "end": 15.98
+ },
+ {
+  "word": "League",
+  "start": 15.98,
+  "end": 16.32
+ },
+ {
+  "word": "Thursday",
+  "start": 16.32,
+  "end": 16.72
+ },
+ {
+  "word": "sealed",
+  "start": 16.72,
+  "end": 17.13
+ },
+ {
+  "word": "it",
+  "start": 17.13,
+  "end": 17.32
+ },
+ {
+  "word": "Sunderland",
+  "start": 17.32,
+  "end": 17.78
+ },
+ {
+  "word": "lost",
+  "start": 17.78,
+  "end": 18.05
+ },
+ {
+  "word": "three-nil",
+  "start": 18.05,
+  "end": 18.69
+ },
+ {
+  "word": "to",
+  "start": 18.69,
+  "end": 18.77
+ },
+ {
+  "word": "Milan",
+  "start": 18.77,
+  "end": 19.38
+ },
+ {
+  "word": "Crystal",
+  "start": 19.38,
+  "end": 19.64
+ },
+ {
+  "word": "Palace",
+  "start": 19.64,
+  "end": 20.03
+ },
+ {
+  "word": "drew",
+  "start": 20.03,
+  "end": 20.2
+ },
+ {
+  "word": "two-two",
+  "start": 20.2,
+  "end": 20.84
+ },
+ {
+  "word": "Bournemouth",
+  "start": 20.94,
+  "end": 21.39
+ },
+ {
+  "word": "lost",
+  "start": 21.39,
+  "end": 21.69
+ },
+ {
+  "word": "two-one",
+  "start": 21.69,
+  "end": 22.3
+ },
+ {
+  "word": "and",
+  "start": 22.3,
+  "end": 22.58
+ },
+ {
+  "word": "Brighton",
+  "start": 22.58,
+  "end": 23.02
+ },
+ {
+  "word": "blew",
+  "start": 23.02,
+  "end": 23.21
+ },
+ {
+  "word": "a",
+  "start": 23.21,
+  "end": 23.27
+ },
+ {
+  "word": "two-nil",
+  "start": 23.27,
+  "end": 23.88
+ },
+ {
+  "word": "lead",
+  "start": 23.88,
+  "end": 24.15
+ },
+ {
+  "word": "against",
+  "start": 24.15,
+  "end": 24.41
+ },
+ {
+  "word": "Monaco",
+  "start": 24.41,
+  "end": 24.87
+ },
+ {
+  "word": "Here",
+  "start": 25.09,
+  "end": 25.32
+ },
+ {
+  "word": "is",
+  "start": 25.32,
+  "end": 25.41
+ },
+ {
+  "word": "the",
+  "start": 25.41,
+  "end": 25.48
+ },
+ {
+  "word": "payoff",
+  "start": 25.48,
+  "end": 25.86
+ },
+ {
+  "word": "England's",
+  "start": 26.04,
+  "end": 26.38
+ },
+ {
+  "word": "chance",
+  "start": 26.38,
+  "end": 26.72
+ },
+ {
+  "word": "of",
+  "start": 26.72,
+  "end": 26.8
+ },
+ {
+  "word": "an",
+  "start": 26.8,
+  "end": 26.89
+ },
+ {
+  "word": "extra",
+  "start": 26.89,
+  "end": 27.33
+ },
+ {
+  "word": "Champions",
+  "start": 27.33,
+  "end": 27.79
+ },
+ {
+  "word": "League",
+  "start": 27.79,
+  "end": 27.98
+ },
+ {
+  "word": "place",
+  "start": 27.98,
+  "end": 28.3
+ },
+ {
+  "word": "fell",
+  "start": 28.3,
+  "end": 28.59
+ },
+ {
+  "word": "from",
+  "start": 28.59,
+  "end": 28.88
+ },
+ {
+  "word": "ninety-six",
+  "start": 28.88,
+  "end": 29.61
+ },
+ {
+  "word": "percent",
+  "start": 29.61,
+  "end": 30.09
+ },
+ {
+  "word": "to",
+  "start": 30.09,
+  "end": 30.35
+ },
+ {
+  "word": "eighty-nine",
+  "start": 30.35,
+  "end": 31.03
+ },
+ {
+  "word": "according",
+  "start": 31.03,
+  "end": 31.37
+ },
+ {
+  "word": "to",
+  "start": 31.37,
+  "end": 31.55
+ },
+ {
+  "word": "Football",
+  "start": 31.55,
+  "end": 31.9
+ },
+ {
+  "word": "Rankings",
+  "start": 31.9,
+  "end": 32.36
+ },
+ {
+  "word": "while",
+  "start": 32.36,
+  "end": 32.65
+ },
+ {
+  "word": "Italy",
+  "start": 32.65,
+  "end": 33.04
+ },
+ {
+  "word": "jumped",
+  "start": 33.04,
+  "end": 33.33
+ },
+ {
+  "word": "from",
+  "start": 33.33,
+  "end": 33.49
+ },
+ {
+  "word": "thirty-two",
+  "start": 33.49,
+  "end": 34.14
+ },
+ {
+  "word": "to",
+  "start": 34.14,
+  "end": 34.24
+ },
+ {
+  "word": "forty-nine",
+  "start": 34.24,
+  "end": 35.15
+ },
+ {
+  "word": "The",
+  "start": 35.15,
+  "end": 35.21
+ },
+ {
+  "word": "clubs",
+  "start": 35.21,
+  "end": 35.49
+ },
+ {
+  "word": "are",
+  "start": 35.49,
+  "end": 35.72
+ },
+ {
+  "word": "still",
+  "start": 35.72,
+  "end": 36.08
+ },
+ {
+  "word": "in",
+  "start": 36.08,
+  "end": 36.19
+ },
+ {
+  "word": "qualifying",
+  "start": 36.19,
+  "end": 36.73
+ },
+ {
+  "word": "places",
+  "start": 36.73,
+  "end": 37.14
+ },
+ {
+  "word": "but",
+  "start": 37.14,
+  "end": 37.4
+ },
+ {
+  "word": "the",
+  "start": 37.4,
+  "end": 37.51
+ },
+ {
+  "word": "cushion",
+  "start": 37.51,
+  "end": 37.89
+ },
+ {
+  "word": "is",
+  "start": 37.89,
+  "end": 37.98
+ },
+ {
+  "word": "shrinking",
+  "start": 37.98,
+  "end": 38.5
+ },
+ {
+  "word": "fast",
+  "start": 38.5,
+  "end": 39.12
+ },
+ {
+  "word": "Was",
+  "start": 39.27,
+  "end": 39.38
+ },
+ {
+  "word": "this",
+  "start": 39.38,
+  "end": 39.59
+ },
+ {
+  "word": "one",
+  "start": 39.59,
+  "end": 40.04
+ },
+ {
+  "word": "bad",
+  "start": 40.04,
+  "end": 40.31
+ },
+ {
+  "word": "week",
+  "start": 40.31,
+  "end": 40.71
+ },
+ {
+  "word": "or",
+  "start": 40.71,
+  "end": 41.04
+ },
+ {
+  "word": "is",
+  "start": 41.04,
+  "end": 41.36
+ },
+ {
+  "word": "English",
+  "start": 41.36,
+  "end": 41.66
+ },
+ {
+  "word": "dominance",
+  "start": 41.66,
+  "end": 42.09
+ },
+ {
+  "word": "cracking",
+  "start": 42.09,
+  "end": 42.75
+ },
+ {
+  "word": "The",
+  "start": 42.75,
+  "end": 42.87
+ },
+ {
+  "word": "Daily",
+  "start": 42.87,
+  "end": 43.3
+ },
+ {
+  "word": "Toon",
+  "start": 43.3,
+  "end": 43.7
+ },
+ {
+  "word": "News",
+  "start": 43.7,
+  "end": 44.24
+ }
+]
