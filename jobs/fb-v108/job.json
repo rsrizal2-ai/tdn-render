@@ -1,0 +1,12 @@
+{
+ "composition": "FbV108",
+ "durationInFrames": 1301,
+ "fps": 30,
+ "height": 1280,
+ "job": "fb-v108",
+ "output": "fb-108-bitcoin-below-47000-fear-4.mp4",
+ "render": {"concurrency": 3, "gl": "swangle", "scale": 1.5},
+ "stills": {"frames": [15, 75, 150, 270, 390, 540, 660, 780, 900, 1020, 1140, 1240, 1290], "scale": 0.4},
+ "video": "FB REEL #108 - Bitcoin Below $47,000. Fear: 4. (Fri 11 Dec 10:35 ET intraday $46,392, CMC Fear 4, $404M liquidated; FB 08:00, premake 12 Dec 2026)",
+ "width": 720
+}
