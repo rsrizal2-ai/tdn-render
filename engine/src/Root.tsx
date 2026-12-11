@@ -51,6 +51,7 @@ import { TdnV65 } from "./videos/TdnV65";
 import { TdnV68 } from "./videos/TdnV68";
 import { FbV24 } from "./videos/FbV24";
 import { FbV23 } from "./videos/FbV23";
+import { FbV115 } from "./videos/FbV115";
 import { MarketWireV1 } from "./videos/MarketWireV1";
 import { MarketWireV2 } from "./videos/MarketWireV2";
 import { MarketWireV3 } from "./videos/MarketWireV3";
@@ -117,6 +118,7 @@ export const Root: React.FC = () => <>
   <Composition id="TdnV68" component={TdnV68} width={720} height={1280} fps={30} durationInFrames={1902} />
   <Composition id="FbV24" component={FbV24} width={720} height={1280} fps={30} durationInFrames={1389} />
   <Composition id="FbV23" component={FbV23} width={720} height={1280} fps={30} durationInFrames={1165} />
+  <Composition id="FbV115" component={FbV115} width={720} height={1280} fps={30} durationInFrames={1343} />
   <Composition id="MarketWireV1" component={MarketWireV1} width={720} height={1280} fps={30} durationInFrames={1635} />
   <Composition id="MarketWireV2" component={MarketWireV2} width={720} height={1280} fps={30} durationInFrames={1584} />
   <Composition id="MarketWireV3" component={MarketWireV3} width={720} height={1280} fps={30} durationInFrames={1753} />

@@ -1,0 +1,36 @@
+{
+ "composition": "FbV115",
+ "durationInFrames": 1343,
+ "fps": 30,
+ "height": 1280,
+ "job": "fb-v115",
+ "output": "fb-115-6000-dead-he-denies-it.mp4",
+ "render": {
+  "concurrency": 3,
+  "gl": "swangle",
+  "scale": 1.5
+ },
+ "stills": {
+  "frames": [
+   15,
+   90,
+   180,
+   270,
+   360,
+   450,
+   540,
+   630,
+   720,
+   810,
+   900,
+   990,
+   1080,
+   1170,
+   1260,
+   1325
+  ],
+  "scale": 0.4
+ },
+ "video": "FB REEL #115 - 6,000 Dead. He Denies It. (Hemedti el-Fasher AP interview, UN >6,000/3 days Oct 2025, 460 Saudi Hospital, survivor 250 buried; FB 22:00 slot, premake 12 Dec 2026)",
+ "width": 720
+}
