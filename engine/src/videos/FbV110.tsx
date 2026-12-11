@@ -85,7 +85,7 @@ const S1 = ({ t, f }: Ctx) => (<>
   <Person p={[2.7, 0, -0.9]} h={4.2} look={blue} f={f} pose={{ mood: "gulp", arms: "down", lookX: -0.4 }} />
   {t < 2.36 ? <B k={1} frame="#e0483e" lines={[{ t: "0 / 9", s: 190, c: "#ff9a8a" }, { t: "ZERO WINS", s: 140, c: "#f5f7fa" }]} /> : null}
   {t >= 2.36 && t < 5.35 ? <B k={pop(t, 2.45)} frame="#ffd36a" lines={[{ t: "NINE ENGLISH", s: 128, c: "#ffd36a" }, { t: "CLUBS IN EUROPE", s: 112, c: "#f5f7fa" }]} /> : null}
-  {t >= 5.35 ? <B k={pop(t, 5.45)} frame="#e0483e" lines={[{ t: "NEVER BEFORE", s: 132, c: "#ff9a8a" }, { t: "PREMIER LEAGUE ROUND", s: 84, c: "#f5f7fa" }]} /> : null}
+  {t >= 5.35 ? <B k={pop(t, 5.45)} frame="#e0483e" lines={[{ t: "NEVER BEFORE", s: 132, c: "#ff9a8a" }, { t: "PREMIER LEAGUE ROUND", s: 68, c: "#f5f7fa" }]} /> : null}
 </>);
 const S2 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(9.36, 16.32)} impacts={[[9.45, 0.1], [11.0, 0.1], [13.95, 0.08]]} /><Lights warm="#e8f2ff" />
@@ -94,7 +94,7 @@ const S2 = ({ t, f }: Ctx) => (<>
   <Person p={[-3.2, 0, -0.9]} h={4.2} look={gold} f={f} pose={{ mood: "gulp", arms: "down", lookX: 0.5 }} />
   {t < 10.95 ? <B k={pop(t, 9.45)} frame="#ffd36a" lines={[{ t: "4 DRAWS", s: 160, c: "#ffd36a" }, { t: "5 DEFEATS", s: 160, c: "#ff9a8a" }]} /> : null}
   {t >= 10.95 && t < 13.9 ? <B k={pop(t, 11.05)} frame="#e0483e" lines={[{ t: "12 SCORED", s: 140, c: "#f5f7fa" }, { t: "20 CONCEDED", s: 140, c: "#ff9a8a" }]} /> : null}
-  {t >= 13.9 ? <B k={pop(t, 14.0)} frame="#3a6ea8" lines={[{ t: "CHAMPIONS + EUROPA", s: 88, c: "#a8c4e8" }, { t: "+ CONFERENCE", s: 120, c: "#f5f7fa" }]} /> : null}
+  {t >= 13.9 ? <B k={pop(t, 14.0)} frame="#3a6ea8" lines={[{ t: "CHAMPIONS + EUROPA", s: 76, c: "#a8c4e8" }, { t: "+ CONFERENCE", s: 120, c: "#f5f7fa" }]} /> : null}
 </>);
 const S3 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(16.32, 25.09)} impacts={[[16.4, 0.09], [18.1, 0.11], [20.25, 0.09], [23.3, 0.11]]} /><Lights warm="#fff0d8" />
@@ -102,17 +102,17 @@ const S3 = ({ t, f }: Ctx) => (<>
   <Person p={[-2.9, 0, -0.9]} h={4.4} look={red} f={f} pose={{ mood: "shock", arms: "chest", lookX: 0.4 }} />
   <Person p={[0, 0, -1.7]} h={4.2} look={blue} f={f} pose={{ mood: "gulp", arms: "down", lookX: 0 }} />
   <Person p={[2.9, 0, -0.9]} h={4.3} look={white} f={f} pose={{ mood: "worry", arms: "chest", lookX: -0.4 }} />
-  {t < 19.35 ? <B k={pop(t, 16.42)} frame="#e0483e" lines={[{ t: "THURSDAY SEALED IT", s: 92, c: "#ffd36a" }, { t: "SUNDERLAND 0-3 MILAN", s: 92, c: "#ff9a8a" }]} /> : null}
-  {t >= 19.35 && t < 22.55 ? <B k={pop(t, 19.45)} frame="#ffd36a" lines={[{ t: "PALACE 2-2", s: 140, c: "#f5f7fa" }, { t: "BOURNEMOUTH LOST 1-2", s: 88, c: "#ff9a8a" }]} /> : null}
-  {t >= 22.55 ? <B k={pop(t, 22.65)} frame="#e0483e" lines={[{ t: "BRIGHTON BLEW 2-0", s: 104, c: "#ff9a8a" }, { t: "LEAD VS MONACO", s: 112, c: "#f5f7fa" }]} /> : null}
+  {t < 19.35 ? <B k={pop(t, 16.42)} frame="#e0483e" lines={[{ t: "THURSDAY SEALED IT", s: 72, c: "#ffd36a" }, { t: "SUNDERLAND 0-3 MILAN", s: 72, c: "#ff9a8a" }]} /> : null}
+  {t >= 19.35 && t < 22.55 ? <B k={pop(t, 19.45)} frame="#ffd36a" lines={[{ t: "PALACE 2-2", s: 140, c: "#f5f7fa" }, { t: "BOURNEMOUTH LOST 1-2", s: 72, c: "#ff9a8a" }]} /> : null}
+  {t >= 22.55 ? <B k={pop(t, 22.65)} frame="#e0483e" lines={[{ t: "BRIGHTON BLEW 2-0", s: 84, c: "#ff9a8a" }, { t: "LEAD VS MONACO", s: 112, c: "#f5f7fa" }]} /> : null}
 </>);
 const S4 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(25.09, 35.15)} impacts={[[25.2, 0.1], [28.95, 0.12], [32.7, 0.1]]} /><Lights warm="#ffe9c4" />
   <Floor kind="tile" a="#17572a" b="#12451f" unit={2.6} w={58} d={48} /><Stadium /><Goal /><Balls t={t} />
   <Person p={[-2.7, 0, -0.9]} h={4.4} look={white} f={f} pose={{ mood: "shock", arms: "point", armK: 0.9, armR: [0.9, 0.5], lookX: 0.4 }} />
   <Person p={[2.7, 0, -0.9]} h={4.3} look={gold} f={f} pose={{ mood: "gulp", arms: "chest", lookX: -0.4 }} />
-  {t < 28.3 ? <B k={pop(t, 25.2)} frame="#ffd36a" lines={[{ t: "HERE IS THE PAYOFF", s: 92, c: "#ffd36a" }, { t: "EXTRA UCL PLACE?", s: 112, c: "#f5f7fa" }]} /> : null}
-  {t >= 28.3 && t < 32.36 ? <B k={pop(t, 28.95)} frame="#e0483e" lines={[{ t: "ENGLAND 96% TO 89%", s: 104, c: "#ff9a8a" }, { t: "FOOTBALL RANKINGS", s: 84, c: "#f5f7fa" }]} /> : null}
+  {t < 28.3 ? <B k={pop(t, 25.2)} frame="#ffd36a" lines={[{ t: "HERE IS THE PAYOFF", s: 76, c: "#ffd36a" }, { t: "EXTRA UCL PLACE?", s: 88, c: "#f5f7fa" }]} /> : null}
+  {t >= 28.3 && t < 32.36 ? <B k={pop(t, 28.95)} frame="#e0483e" lines={[{ t: "ENGLAND 96% TO 89%", s: 80, c: "#ff9a8a" }, { t: "FOOTBALL RANKINGS", s: 84, c: "#f5f7fa" }]} /> : null}
   {t >= 32.36 ? <B k={pop(t, 32.7)} frame="#3a6ea8" lines={[{ t: "ITALY JUMPED", s: 120, c: "#a8c4e8" }, { t: "32% TO 49%", s: 150, c: "#ffd36a" }]} /> : null}
 </>);
 const S5 = ({ t, f }: Ctx) => (<>
@@ -120,8 +120,8 @@ const S5 = ({ t, f }: Ctx) => (<>
   <Floor kind="tile" a="#1e6b34" b="#17572a" unit={2.6} w={58} d={48} /><Stadium /><Goal x={-1.6} /><Balls t={t} />
   <Person p={[2.8, 0, -0.9]} h={4.4} look={blue} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.4 }} />
   <Person p={[-3.0, 0, -0.9]} h={4.2} look={red} f={f} pose={{ mood: "gulp", arms: "chest", lookX: 0.5 }} />
-  {t < 37.4 ? <B k={pop(t, 35.25)} frame="#3a6ea8" lines={[{ t: "STILL IN QUALIFYING", s: 96, c: "#a8c4e8" }, { t: "PLACES — FOR NOW", s: 104, c: "#f5f7fa" }]} /> : null}
-  {t >= 37.4 ? <B k={pop(t, 37.5)} frame="#e0483e" lines={[{ t: "THE CUSHION IS", s: 112, c: "#f5f7fa" }, { t: "SHRINKING FAST", s: 128, c: "#ff9a8a" }]} /> : null}
+  {t < 37.4 ? <B k={pop(t, 35.25)} frame="#3a6ea8" lines={[{ t: "STILL IN QUALIFYING", s: 80, c: "#a8c4e8" }, { t: "PLACES — FOR NOW", s: 104, c: "#f5f7fa" }]} /> : null}
+  {t >= 37.4 ? <B k={pop(t, 37.5)} frame="#e0483e" lines={[{ t: "THE CUSHION IS", s: 112, c: "#f5f7fa" }, { t: "SHRINKING FAST", s: 100, c: "#ff9a8a" }]} /> : null}
 </>);
 const S6 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(39.27, 44.24)} impacts={[[39.35, 0.08], [41.05, 0.09], [42.85, 0.09]]} /><Lights warm="#e8f2ff" />
@@ -130,7 +130,7 @@ const S6 = ({ t, f }: Ctx) => (<>
   <Person p={[0, 0, -1.8]} h={4.5} look={white} f={f} pose={{ mood: "gulp", arms: "down", lookX: 0 }} />
   <Person p={[2.7, 0, -0.9]} h={4.2} look={blue} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.4 }} />
   {t < 40.71 ? <B k={pop(t, 39.37)} frame="#ffd36a" lines={[{ t: "ONE BAD WEEK?", s: 132, c: "#ffd36a" }, { t: "0 WINS FROM 9", s: 120, c: "#f5f7fa" }]} /> : null}
-  {t >= 40.71 && t < 42.75 ? <B k={pop(t, 41.1)} frame="#e0483e" lines={[{ t: "OR IS ENGLISH", s: 120, c: "#f5f7fa" }, { t: "DOMINANCE CRACKING?", s: 96, c: "#ff9a8a" }]} /> : null}
+  {t >= 40.71 && t < 42.75 ? <B k={pop(t, 41.1)} frame="#e0483e" lines={[{ t: "OR IS ENGLISH", s: 120, c: "#f5f7fa" }, { t: "DOMINANCE CRACKING?", s: 74, c: "#ff9a8a" }]} /> : null}
   {t >= 42.75 ? <group position={[0, 8.2, -5.2]} scale={[pop(t, 42.85), pop(t, 42.85), 1]}><Sign p={[0, 0, 0]} s={[10.6, 2.1]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={170} frame="#7a4a8c" /></group> : null}
 </>);
 
