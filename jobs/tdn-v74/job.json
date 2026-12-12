@@ -1,0 +1,33 @@
+{
+ "composition": "TdnV74",
+ "durationInFrames": 1809,
+ "fps": 30,
+ "height": 1280,
+ "job": "tdn-v74",
+ "output": "tdn-74-74000-fans-booed-joshuas-win.mp4",
+ "render": {
+  "concurrency": 3,
+  "gl": "swangle",
+  "scale": 1.5
+ },
+ "stills": {
+  "frames": [
+   15,
+   120,
+   260,
+   420,
+   600,
+   780,
+   950,
+   1120,
+   1300,
+   1450,
+   1600,
+   1750,
+   1795
+  ],
+  "scale": 0.4
+ },
+ "video": "TDN #74 \u2014 74,000 Fans Booed Joshua's Win",
+ "width": 720
+}
