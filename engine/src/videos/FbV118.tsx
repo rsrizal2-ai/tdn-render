@@ -65,10 +65,10 @@ const Town = ({fire=0}:{fire?:number}) => (<>
     <Box p={[x,2.2+(i%3)*0.5,-11.6]} s={[2.4,4.4+(i%3),0.5]} color={i%2?"#1a2438":"#222f47"} line={1} />
     <Box p={[x,4.7+(i%3)*0.5,-11.6]} s={[2.8,0.5,0.6]} color="#3a2a2e" line={1} />
   </group>)}
-  <Box p={[0,3.4,-9.6]} s={[7.5,6.8,1.2]} color="#2c2f38" line={2} />
-  <Box p={[-2.2,8.6,-9.6]} s={[1.1,3.8,1.1]} color="#3d414c" line={1} />
-  <Box p={[2.2,8.2,-9.6]} s={[1.1,3.0,1.1]} color="#343945" line={1} />
-  {fire>0 ? <><Glow p={[0,5.2,-8.6]} r={4.6*fire} color="#ff7a2a" o={0.55} /><Glow p={[-1.8,4.0,-8.4]} r={2.8*fire} color="#ffb03a" o={0.5} /><Glow p={[2.0,6.0,-8.4]} r={2.4*fire} color="#ff5a1e" o={0.45} /></> : null}
+  <Box p={[0,2.6,-9.6]} s={[7.5,5.2,1.2]} color="#2c2f38" line={2} />
+  <Box p={[-3.1,6.4,-9.6]} s={[1.1,2.6,1.1]} color="#3d414c" line={1} />
+  <Box p={[3.1,6.1,-9.6]} s={[1.1,2.0,1.1]} color="#343945" line={1} />
+  {fire>0 ? <><Glow p={[0,4.2,-8.6]} r={4.6*fire} color="#ff7a2a" o={0.55} /><Glow p={[-1.8,4.0,-8.4]} r={2.8*fire} color="#ffb03a" o={0.5} /><Glow p={[2.0,5.0,-8.4]} r={2.4*fire} color="#ff5a1e" o={0.45} /></> : null}
 </>);
 const Seismo = ({t}:{t:number}) => (<group position={[0,1.5,-4.6]}>
   <Box p={[0,0,0]} s={[7.6,3.0,0.5]} color="#e8e2d2" line={2} />
@@ -81,34 +81,34 @@ const S1 = ({ t, f }: Ctx) => (<>
   <Floor kind="tile" a="#161a26" b="#11141f" unit={2.6} w={58} d={48} /><Town fire={t<3.9?0.6:1} />
   <Person p={[-3.1, 0, -0.9]} h={4.4} look={official} f={f} pose={{ mood: "shock", arms: "chest", lookX: 0.4 }} />
   <Person p={[3.1, 0, -0.9]} h={4.2} look={woman} f={f} pose={{ mood: "worry", arms: "chest", lookX: -0.4 }} />
-  {t < 2.12 ? <B k={pop(t, 0.05)} frame="#e0483e" lines={[{ t: "1,700+ INJURED", s: 150, c: "#ff6a4a" }, { t: "SERBIA FACTORY BLAST", s: 72, c: "#f5f7fa" }]} /> : null}
-  {t >= 2.12 && t < 3.98 ? <B k={pop(t, 2.2)} frame="#ffd36a" lines={[{ t: "IT REGISTERED AS", s: 92, c: "#f5f7fa" }, { t: "AN EARTHQUAKE", s: 118, c: "#ffd36a" }]} /> : null}
-  {t >= 3.98 && t < 8.55 ? <B k={pop(t, 4.05)} frame="#e0483e" lines={[{ t: "SATURDAY 3:30 AM", s: 92, c: "#ff9a8a" }, { t: "PRVA ISKRA EXPLOSIVES", s: 70, c: "#f5f7fa" }]} /> : null}
-  {t >= 8.55 ? <B k={pop(t, 8.62)} frame="#3a6ea8" lines={[{ t: "BARIC, NEAR BELGRADE", s: 72, c: "#a8c4e8" }, { t: "SERBIA", s: 150, c: "#f5f7fa" }]} /> : null}
+  {t < 2.12 ? <B k={pop(t, 0.05)} frame="#e0483e" lines={[{ t: "1,700+ INJURED", s: 114, c: "#ff6a4a" }, { t: "SERBIA FACTORY BLAST", s: 54, c: "#f5f7fa" }]} /> : null}
+  {t >= 2.12 && t < 3.98 ? <B k={pop(t, 2.2)} frame="#ffd36a" lines={[{ t: "IT REGISTERED AS", s: 69, c: "#f5f7fa" }, { t: "AN EARTHQUAKE", s: 89, c: "#ffd36a" }]} /> : null}
+  {t >= 3.98 && t < 8.55 ? <B k={pop(t, 4.05)} frame="#e0483e" lines={[{ t: "SATURDAY 3:30 AM", s: 69, c: "#ff9a8a" }, { t: "PRVA ISKRA EXPLOSIVES", s: 53, c: "#f5f7fa" }]} /> : null}
+  {t >= 8.55 ? <B k={pop(t, 8.62)} frame="#3a6ea8" lines={[{ t: "BARIC, NEAR BELGRADE", s: 54, c: "#a8c4e8" }, { t: "SERBIA", s: 114, c: "#f5f7fa" }]} /> : null}
 </>);
 const S2 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(10.6, 14.27)} impacts={[[10.7, 0.08]]} /><Lights warm="#e8dcc8" />
   <Floor kind="tile" a="#161a26" b="#11141f" unit={2.6} w={58} d={48} /><Town fire={0.8} />
   <Person p={[-2.9, 0, -0.9]} h={4.4} look={official} f={f} pose={{ mood: "worry", arms: "down", lookX: 0.4 }} />
   <Person p={[2.9, 0, -0.9]} h={4.2} look={woman} f={f} pose={{ mood: "gulp", arms: "chest", lookX: -0.4 }} />
-  {t < 12.98 ? <B k={pop(t, 10.68)} frame="#e0483e" lines={[{ t: "AT LEAST 11 KILLED", s: 96, c: "#ff6a4a" }, { t: "OFFICIALS SAY", s: 92, c: "#f5f7fa" }]} /> : null}
-  {t >= 12.98 ? <B k={pop(t, 13.05)} frame="#ffd36a" lines={[{ t: "INCLUDING A", s: 110, c: "#f5f7fa" }, { t: "FIREFIGHTER", s: 128, c: "#ffd36a" }]} /> : null}
+  {t < 12.98 ? <B k={pop(t, 10.68)} frame="#e0483e" lines={[{ t: "AT LEAST 11 KILLED", s: 72, c: "#ff6a4a" }, { t: "OFFICIALS SAY", s: 69, c: "#f5f7fa" }]} /> : null}
+  {t >= 12.98 ? <B k={pop(t, 13.05)} frame="#ffd36a" lines={[{ t: "INCLUDING A", s: 83, c: "#f5f7fa" }, { t: "FIREFIGHTER", s: 97, c: "#ffd36a" }]} /> : null}
 </>);
 const S3 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(14.27, 21.0)} impacts={[[14.35, 0.1], [17.25, 0.12], [20.1, 0.09]]} /><Lights warm="#dfe9f5" />
   <Floor kind="tile" a="#141a2a" b="#10141f" unit={2.6} w={58} d={48} /><Town fire={0.5} /><Seismo t={t} />
   <Person p={[-3.4, 0, -0.6]} h={4.3} look={official} f={f} pose={{ mood: "shock", arms: "point", armK: 0.8, lookX: 0.5 }} />
-  {t < 16.28 ? <B k={pop(t, 14.35)} frame="#ffd36a" lines={[{ t: "HERE IS THE PAYOFF", s: 76, c: "#ffd36a" }, { t: "SEISMOLOGISTS RECORDED", s: 64, c: "#f5f7fa" }]} /> : null}
-  {t >= 16.28 && t < 19.33 ? <B k={pop(t, 16.36)} frame="#e0483e" lines={[{ t: "10+ DETONATIONS", s: 108, c: "#ff6a4a" }, { t: "IN 15 MINUTES", s: 104, c: "#f5f7fa" }]} /> : null}
-  {t >= 19.33 ? <B k={pop(t, 19.4)} frame="#ffd36a" lines={[{ t: "TREMOR: 2.8", s: 160, c: "#ffd36a" }, { t: "ON THE RICHTER SCALE", s: 66, c: "#f5f7fa" }]} /> : null}
+  {t < 16.28 ? <B k={pop(t, 14.35)} frame="#ffd36a" lines={[{ t: "HERE IS THE PAYOFF", s: 57, c: "#ffd36a" }, { t: "SEISMOLOGISTS RECORDED", s: 48, c: "#f5f7fa" }]} /> : null}
+  {t >= 16.28 && t < 19.33 ? <B k={pop(t, 16.36)} frame="#e0483e" lines={[{ t: "10+ DETONATIONS", s: 82, c: "#ff6a4a" }, { t: "IN 15 MINUTES", s: 79, c: "#f5f7fa" }]} /> : null}
+  {t >= 19.33 ? <B k={pop(t, 19.4)} frame="#ffd36a" lines={[{ t: "TREMOR: 2.8", s: 121, c: "#ffd36a" }, { t: "ON THE RICHTER SCALE", s: 50, c: "#f5f7fa" }]} /> : null}
 </>);
 const S4 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(21.0, 24.97)} impacts={[[21.1, 0.09], [23.3, 0.08]]} /><Lights warm="#e8dcc8" />
   <Floor kind="tile" a="#161a26" b="#11141f" unit={2.6} w={58} d={48} /><Town fire={0.4} />
   <Person p={[-2.9, 0, -0.9]} h={4.3} look={woman} f={f} pose={{ mood: "worry", arms: "chest", lookX: 0.4 }} />
   <Person p={[2.9, 0, -0.9]} h={4.4} look={official} f={f} pose={{ mood: "gulp", arms: "down", lookX: -0.4 }} />
-  {t < 23.23 ? <B k={pop(t, 21.08)} frame="#e0483e" lines={[{ t: "WINDOWS. DOORS.", s: 104, c: "#ff9a8a" }, { t: "ROOF TILES: GONE", s: 96, c: "#f5f7fa" }]} /> : null}
-  {t >= 23.23 ? <B k={pop(t, 23.3)} frame="#3a6ea8" lines={[{ t: "ACROSS A TOWN OF", s: 84, c: "#a8c4e8" }, { t: "6,000 PEOPLE", s: 128, c: "#f5f7fa" }]} /> : null}
+  {t < 23.23 ? <B k={pop(t, 21.08)} frame="#e0483e" lines={[{ t: "WINDOWS. DOORS.", s: 79, c: "#ff9a8a" }, { t: "ROOF TILES: GONE", s: 72, c: "#f5f7fa" }]} /> : null}
+  {t >= 23.23 ? <B k={pop(t, 23.3)} frame="#3a6ea8" lines={[{ t: "ACROSS A TOWN OF", s: 63, c: "#a8c4e8" }, { t: "6,000 PEOPLE", s: 97, c: "#f5f7fa" }]} /> : null}
 </>);
 const S5 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(24.97, 30.05)} impacts={[[25.05, 0.09], [28.15, 0.09]]} /><Lights warm="#ffe9c4" />
@@ -116,31 +116,31 @@ const S5 = ({ t, f }: Ctx) => (<>
   <Person p={[-3.0, 0, -0.7]} h={4.3} look={official} f={f} pose={{ mood: "worry", arms: "point", armK: 0.9, lookX: 0.5 }} />
   <Person p={[0.4, 0, -1.4]} h={4.2} look={woman} f={f} pose={{ mood: "gulp", arms: "chest", lookX: 0 }} />
   <Person p={[3.2, 0, -0.7]} h={4.4} look={suit} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.4 }} />
-  {t < 28.09 ? <B k={pop(t, 25.05)} frame="#ffd36a" lines={[{ t: "ENTIRE TOWN", s: 128, c: "#ffd36a" }, { t: "EVACUATED", s: 140, c: "#f5f7fa" }]} /> : null}
-  {t >= 28.09 ? <B k={pop(t, 28.16)} frame="#e0483e" lines={[{ t: "STATE OF EMERGENCY", s: 78, c: "#ff9a8a" }, { t: "MORE BLASTS FEARED", s: 84, c: "#f5f7fa" }]} /> : null}
+  {t < 28.09 ? <B k={pop(t, 25.05)} frame="#ffd36a" lines={[{ t: "ENTIRE TOWN", s: 97, c: "#ffd36a" }, { t: "EVACUATED", s: 106, c: "#f5f7fa" }]} /> : null}
+  {t >= 28.09 ? <B k={pop(t, 28.16)} frame="#e0483e" lines={[{ t: "STATE OF EMERGENCY", s: 59, c: "#ff9a8a" }, { t: "MORE BLASTS FEARED", s: 63, c: "#f5f7fa" }]} /> : null}
 </>);
 const S6 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(30.05, 34.26)} impacts={[[30.15, 0.08], [32.3, 0.08]]} /><Lights warm="#e8dcc8" />
   <Floor kind="tile" a="#161a26" b="#11141f" unit={2.6} w={58} d={48} /><Town fire={0.55} />
   <Person p={[-2.9, 0, -0.9]} h={4.3} look={official} f={f} pose={{ mood: "worry", arms: "down", lookX: 0.4 }} />
   <Person p={[2.9, 0, -0.9]} h={4.2} look={woman} f={f} pose={{ mood: "gulp", arms: "chest", lookX: -0.4 }} />
-  {t < 32.26 ? <B k={pop(t, 30.13)} frame="#e0483e" lines={[{ t: "FACTORY COMPLEX", s: 96, c: "#ff9a8a" }, { t: "LEFT SMOLDERING", s: 100, c: "#f5f7fa" }]} /> : null}
-  {t >= 32.26 ? <B k={pop(t, 32.34)} frame="#3a6ea8" lines={[{ t: "DO NOT DRINK", s: 128, c: "#a8c4e8" }, { t: "THE WATER", s: 140, c: "#f5f7fa" }]} /> : null}
+  {t < 32.26 ? <B k={pop(t, 30.13)} frame="#e0483e" lines={[{ t: "FACTORY COMPLEX", s: 72, c: "#ff9a8a" }, { t: "LEFT SMOLDERING", s: 76, c: "#f5f7fa" }]} /> : null}
+  {t >= 32.26 ? <B k={pop(t, 32.34)} frame="#3a6ea8" lines={[{ t: "DO NOT DRINK", s: 97, c: "#a8c4e8" }, { t: "THE WATER", s: 106, c: "#f5f7fa" }]} /> : null}
 </>);
 const S7 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(34.26, 38.23)} impacts={[[34.35, 0.08], [35.85, 0.09]]} /><Lights warm="#dfe9f5" />
   <Floor kind="tile" a="#141a2a" b="#10141f" unit={2.6} w={58} d={48} /><Town fire={0.35} />
   <Person p={[-2.9, 0, -0.9]} h={4.4} look={official} f={f} pose={{ mood: "worry", arms: "chest", lookX: 0.4 }} />
   <Person p={[2.9, 0, -0.9]} h={4.3} look={suit} f={f} pose={{ mood: "gulp", arms: "down", lookX: -0.4 }} />
-  {t < 35.79 ? <B k={pop(t, 34.34)} frame="#ffd36a" lines={[{ t: "INVESTIGATORS:", s: 104, c: "#ffd36a" }, { t: "NOTHING RULED OUT", s: 88, c: "#f5f7fa" }]} /> : null}
-  {t >= 35.79 ? <B k={pop(t, 35.87)} frame="#e0483e" lines={[{ t: "SABOTAGE? ACCIDENT?", s: 76, c: "#ff9a8a" }, { t: "HUMAN ERROR?", s: 116, c: "#f5f7fa" }]} /> : null}
+  {t < 35.79 ? <B k={pop(t, 34.34)} frame="#ffd36a" lines={[{ t: "INVESTIGATORS:", s: 79, c: "#ffd36a" }, { t: "NOTHING RULED OUT", s: 66, c: "#f5f7fa" }]} /> : null}
+  {t >= 35.79 ? <B k={pop(t, 35.87)} frame="#e0483e" lines={[{ t: "SABOTAGE? ACCIDENT?", s: 57, c: "#ff9a8a" }, { t: "HUMAN ERROR?", s: 88, c: "#f5f7fa" }]} /> : null}
 </>);
 const S8 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(38.23, 42.61)} impacts={[[38.3, 0.08], [41.25, 0.08]]} /><Lights warm="#e8eef7" />
   <Floor kind="tile" a="#141824" b="#0f121c" unit={2.6} w={60} d={52} /><Town fire={0.25} /><Stars p={[0, 10.5, -12]} s={[26, 10]} t={t} />
   <Person p={[-2.9, 0, -0.9]} h={4.4} look={official} f={f} pose={{ mood: "worry", arms: "down", lookX: 0.4 }} />
   <Person p={[2.9, 0, -0.9]} h={4.2} look={woman} f={f} pose={{ mood: "gulp", arms: "chest", lookX: -0.4 }} />
-  {t < 41.17 ? <B k={pop(t, 38.31)} frame="#3a6ea8" lines={[{ t: "SERBIA: 3 DAYS OF", s: 88, c: "#a8c4e8" }, { t: "NATIONAL MOURNING", s: 84, c: "#f5f7fa" }]} /> : null}
+  {t < 41.17 ? <B k={pop(t, 38.31)} frame="#3a6ea8" lines={[{ t: "SERBIA: 3 DAYS OF", s: 66, c: "#a8c4e8" }, { t: "NATIONAL MOURNING", s: 63, c: "#f5f7fa" }]} /> : null}
   {t >= 41.17 ? <group position={[0, 8.2, -5.2]} scale={[pop(t, 41.27), pop(t, 41.27), 1]}><Sign p={[0, 0, 0]} s={[10.6, 2.1]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={170} frame="#7a4a8c" /></group> : null}
 </>);
 
