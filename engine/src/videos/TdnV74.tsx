@@ -39,7 +39,7 @@ const Board: React.FC<{ p: V3; w: number; lines: { t: string; s?: number; c?: st
   <CanvasPlane p={p} s={[w, w * 0.34]} px={[1024, 348]} frame={frame} draw={(c, W, H) => {
     c.fillStyle = bg; c.fillRect(0, 0, W, H); c.textAlign = "center"; c.textBaseline = "middle";
     const total = lines.reduce((a, l) => a + (l.s ?? 92), 0); let y = (H - total) / 2;
-    for (const l of lines) { const s = l.s ?? 92; c.fillStyle = l.c ?? "#eaf7ff"; c.font = `900 ${s}px Inter, Arial`; c.fillText(l.t, W / 2, y + s / 2); y += s; }
+    for (const l of lines) { const s = l.s ?? 92; c.fillStyle = l.c ?? "#eaf7ff"; c.font = `900 ${s}px Inter, Arial`; const tw = c.measureText(l.t).width; const fs = tw > W - 56 ? Math.floor(s * (W - 56) / tw) : s; c.font = `900 ${fs}px Inter, Arial`; c.fillText(l.t, W / 2, y + s / 2); y += s; }
   }} />
 );
 
@@ -55,14 +55,14 @@ const Crowd = ({ t }: { t: number }) => (<>
   })}
 </>);
 const Ring = () => (<>
-  <Box p={[0, 0.45, -5.2]} s={[11.6, 0.9, 6.4]} color="#2a4a8a" line={1} />
-  <Box p={[0, 0.95, -5.2]} s={[10.8, 0.18, 5.8]} color="#dfe8f2" line={1} />
-  {[-5.2, 5.2].map((x) => [-7.9, -2.5].map((z) => <Cyl key={x+"-"+z} p={[x, 2.6, z]} rt={0.16} h={3.4} color={x < 0 ? "#e23b3b" : "#2a7ad8"} line={1} />))}
+  <Box p={[0, 0.45, -5.6]} s={[11.6, 0.9, 5.2]} color="#2a4a8a" line={1} />
+  <Box p={[0, 0.95, -5.6]} s={[10.8, 0.18, 4.8]} color="#dfe8f2" line={1} />
+  {[-5.2, 5.2].map((x) => [-8.0, -3.2].map((z) => <Cyl key={x+"-"+z} p={[x, 2.6, z]} rt={0.16} h={3.4} color={x < 0 ? "#e23b3b" : "#2a7ad8"} line={1} />))}
   {[1.9, 2.75, 3.6].map((y, i) => (<group key={y}>
-    <Box p={[0, y, -7.9]} s={[10.4, 0.11, 0.11]} color={i === 1 ? "#ffffff" : "#e23b3b"} line={0} />
-    <Box p={[0, y, -2.5]} s={[10.4, 0.11, 0.11]} color={i === 1 ? "#ffffff" : "#2a7ad8"} line={0} />
-    <Box p={[-5.2, y, -5.2]} s={[0.11, 0.11, 5.4]} color="#ffd36a" line={0} />
-    <Box p={[5.2, y, -5.2]} s={[0.11, 0.11, 5.4]} color="#ffd36a" line={0} />
+    <Box p={[0, y, -8.0]} s={[10.4, 0.11, 0.11]} color={i === 1 ? "#ffffff" : "#e23b3b"} line={0} />
+    <Box p={[0, y, -3.2]} s={[10.4, 0.11, 0.11]} color={i === 1 ? "#ffffff" : "#2a7ad8"} line={0} />
+    <Box p={[-5.2, y, -5.6]} s={[0.11, 0.11, 4.8]} color="#ffd36a" line={0} />
+    <Box p={[5.2, y, -5.6]} s={[0.11, 0.11, 4.8]} color="#ffd36a" line={0} />
   </group>))}
 </>);
 const Belt = ({ p, s = 1 }: { p: V3; s?: number }) => (<group position={p} scale={[s, s, s]}>
@@ -77,7 +77,7 @@ const ref: Look = { skin: "#c98a5e", body: "#eef2f5", outfit: "shirt", shirt: "#
 type Mode = "apart" | "clinch" | "bodyshot" | "ref" | "belt" | "scores";
 const Cast = ({ t, f, mode = "apart" }: { t: number; f: number; mode?: Mode }) => {
   const clinch = mode === "clinch" || mode === "ref";
-  const jx = clinch ? -1.05 : -2.5, fx = clinch ? 1.05 : 2.5;
+  const jx = clinch ? -1.3 : -2.7, fx = clinch ? 1.3 : 2.7;
   const bounce = Math.abs(Math.sin(t * 4.2)) * 0.14;
   return (<>
     <Lights warm="#ffe8c8" />
@@ -87,20 +87,20 @@ const Cast = ({ t, f, mode = "apart" }: { t: number; f: number; mode?: Mode }) =
     <Ball p={[-6.4, 6.1, -8]} r={0.4} color="#ffd36a" />
     <Ball p={[6.4, 6.1, -8]} r={0.4} color="#8ae8ff" />
     <Ring />
-    <Person p={[jx, 1.05 + bounce, -5.0]} h={3.55} look={joshua} f={f} pose={mode === "belt" ? { mood: "grin", arms: "up", lookX: 0.4 } : mode === "bodyshot" ? { mood: "angry", arms: "point", lookX: 0.8, hunch: 0.5 } : clinch ? { mood: "worry", arms: "chest", lookX: 0.7, hunch: 0.7 } : { mood: "angry", arms: "box", lookX: 0.7 }} />
-    <Person p={[fx, 1.05 + bounce * 0.7, -5.0]} h={3.85} look={fury} f={f} pose={mode === "bodyshot" ? { mood: "shock", arms: "chest", lookX: -0.7, hunch: 0.9, sweat: 0.8 } : clinch ? { mood: "worry", arms: "chest", lookX: -0.7, hunch: 0.7 } : mode === "belt" ? { mood: "deadpan", arms: "shrug", lookX: -0.5 } : { mood: "grin", arms: "box", lookX: -0.7 }} />
-    <Ball p={[jx + 1.05, 3.15 + bounce, -4.2]} r={0.42} color="#e23b3b" />
-    <Ball p={[fx - 1.05, 3.35 + bounce * 0.7, -4.2]} r={0.42} color="#2a7ad8" />
-    {mode === "ref" ? <Person p={[0, 1.05, -3.55]} h={3.0} look={ref} f={f} pose={{ mood: "angry", arms: "shrug", lookX: 0 }} /> : null}
-    {mode === "belt" ? <Belt p={[jx, 5.35 + bounce, -4.4]} s={1.15} /> : null}
-    {mode === "scores" ? <Belt p={[0, 1.55, -3.1]} s={1.3} /> : null}
+    <Person p={[jx, 1.05 + bounce, -4.7]} h={4.35} look={joshua} f={f} pose={mode === "belt" ? { mood: "grin", arms: "up", lookX: 0.4 } : mode === "bodyshot" ? { mood: "angry", arms: "point", lookX: 0.8, hunch: 0.5 } : clinch ? { mood: "worry", arms: "chest", lookX: 0.7, hunch: 0.7 } : { mood: "angry", arms: "box", lookX: 0.7 }} />
+    <Person p={[fx, 1.05 + bounce * 0.7, -4.7]} h={4.65} look={fury} f={f} pose={mode === "bodyshot" ? { mood: "shock", arms: "chest", lookX: -0.7, hunch: 0.9, sweat: 0.8 } : clinch ? { mood: "worry", arms: "chest", lookX: -0.7, hunch: 0.7 } : mode === "belt" ? { mood: "deadpan", arms: "shrug", lookX: -0.5 } : { mood: "grin", arms: "box", lookX: -0.7 }} />
+    <Ball p={[jx + 0.98, 3.75 + bounce, -3.95]} r={0.34} color="#e23b3b" />
+    <Ball p={[fx - 0.98, 3.95 + bounce * 0.7, -3.95]} r={0.34} color="#2a7ad8" />
+    {mode === "ref" ? <Person p={[0, 1.05, -3.8]} h={3.7} look={ref} f={f} pose={{ mood: "angry", arms: "shrug", lookX: 0 }} /> : null}
+    {mode === "belt" ? <Belt p={[jx, 5.95 + bounce, -4.1]} s={1.05} /> : null}
+    {mode === "scores" ? <Belt p={[0, 1.6, -3.0]} s={1.25} /> : null}
   </>);
 };
 const B = ({ t, at, until, frame, lines }: { t: number; at: number; until: number; frame: string; lines: { t: string; s?: number; c?: string }[] }) => {
   const k = at <= 0 ? 1 : seg(t, at, at + 0.55, Easing.out(Easing.back(1.7)));
   return k > 0.02 && t < until ? <group position={[0, 12.4, -10.2]} scale={[k, k, 1]}><Board p={[0, 0, 0]} w={12.6} frame={frame} lines={lines} /></group> : null;
 };
-const K = (a: number, b: number): Key[] => [{ t: a, pos: [0, 4.6, 13.8], look: [0, 4.6, -6], fov: 60 }, { t: b, pos: [0, 4.4, 12.4], look: [0, 4.6, -6], fov: 58 }];
+const K = (a: number, b: number): Key[] => [{ t: a, pos: [0, 4.9, 11.4], look: [0, 5.0, -6], fov: 60 }, { t: b, pos: [0, 4.7, 10.3], look: [0, 5.0, -6], fov: 58 }];
 
 const S1 = ({ t, f }: Ctx) => (<><Cam t={t} keys={K(0, 5.41)} /><Cast t={t} f={f} mode="clinch" />
   <B t={t} at={0} until={2.75} frame="#ffd36a" lines={[{ t: "74,000 FANS BOOED", s: 104, c: "#ffd36a" }, { t: "JOSHUA'S WIN", s: 104, c: "#eaf7ff" }]} />
