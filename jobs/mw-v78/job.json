@@ -1,0 +1,12 @@
+{
+ "composition": "MwV78",
+ "durationInFrames": 1624,
+ "fps": 30,
+ "height": 1280,
+ "job": "mw-v78",
+ "output": "market-wire-78-ai-sales-up-245-stock-up-8-7.mp4",
+ "render": {"concurrency": 3, "gl": "swangle", "scale": 1.5},
+ "stills": {"frames": [15,90,180,300,450,600,700,810,900,1050,1200,1350,1470,1530,1585,1620], "scale": 0.4},
+ "video": "MARKET WIRE #78 — AI Sales Up 245%. Stock Up 8.7%. (Broadcom Fri close $350.80)",
+ "width": 720
+}
