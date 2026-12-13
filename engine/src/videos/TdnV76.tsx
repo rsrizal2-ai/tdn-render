@@ -135,7 +135,7 @@ const S1 = ({ t, f }: Ctx) => (<><Cam t={t} keys={K(0, 8.6)} /><Space t={t} />
 </>);
 const S2 = ({ t, f }: Ctx) => (<><Cam t={t} keys={K(8.6, 16.6)} /><Space t={t} />
   <Asteroid t={t} p={[-2.4, 3.9, -7]} s={0.95} />
-  <Spacecraft t={t} p={[2.1, 6.4, -5.2]} />
+  <Spacecraft t={t} p={[1.55, 6.4, -5.2]} />
   {t > 13.1 ? <><Floor kind="sand" a="#d8a860" b="#c2944e" unit={2.6} w={58} d={30} />
     <Cyl p={[0.6, 1.15 + Math.max(0, 14.6 - t) * 1.5, -3.4]} rt={0.85} rb={1.05} h={1.5} color="#e8ecf2" line={1} />
     <Ball p={[0.6, 2.15 + Math.max(0, 14.6 - t) * 1.5, -3.4]} r={0.5} color="#e23b3b" s={[1.6, 0.55, 1.6]} />
