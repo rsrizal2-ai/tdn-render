@@ -1,0 +1,34 @@
+{
+ "composition": "TdnV75",
+ "durationInFrames": 1843,
+ "fps": 30,
+ "height": 1280,
+ "job": "tdn-v75",
+ "output": "tdn-75-bakole-wilder-83-pounds.mp4",
+ "render": {
+  "concurrency": 3,
+  "gl": "swangle",
+  "scale": 1.5
+ },
+ "stills": {
+  "frames": [
+   15,
+   150,
+   260,
+   400,
+   560,
+   760,
+   900,
+   1030,
+   1180,
+   1330,
+   1480,
+   1620,
+   1760,
+   1830
+  ],
+  "scale": 0.4
+ },
+ "video": "TDN #75 — 83 Pounds Heavier. Wilder Face-Planted.",
+ "width": 720
+}
