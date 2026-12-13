@@ -1,0 +1,677 @@
+[
+ {
+  "word": "This",
+  "start": 0.0,
+  "end": 0.26
+ },
+ {
+  "word": "farmer",
+  "start": 0.26,
+  "end": 0.58
+ },
+ {
+  "word": "put",
+  "start": 0.58,
+  "end": 0.85
+ },
+ {
+  "word": "snow",
+  "start": 0.85,
+  "end": 1.29
+ },
+ {
+  "word": "in",
+  "start": 1.29,
+  "end": 1.39
+ },
+ {
+  "word": "his",
+  "start": 1.39,
+  "end": 1.55
+ },
+ {
+  "word": "mouth",
+  "start": 1.55,
+  "end": 1.96
+ },
+ {
+  "word": "so",
+  "start": 1.96,
+  "end": 2.34
+ },
+ {
+  "word": "the",
+  "start": 2.34,
+  "end": 2.46
+ },
+ {
+  "word": "enemy",
+  "start": 2.46,
+  "end": 2.71
+ },
+ {
+  "word": "could",
+  "start": 2.71,
+  "end": 2.88
+ },
+ {
+  "word": "not",
+  "start": 2.88,
+  "end": 3.17
+ },
+ {
+  "word": "see",
+  "start": 3.17,
+  "end": 3.38
+ },
+ {
+  "word": "him",
+  "start": 3.38,
+  "end": 3.52
+ },
+ {
+  "word": "breathe",
+  "start": 3.52,
+  "end": 3.94
+ },
+ {
+  "word": "Finland",
+  "start": 3.94,
+  "end": 4.41
+ },
+ {
+  "word": "1939",
+  "start": 4.41,
+  "end": 5.49
+ },
+ {
+  "word": "The",
+  "start": 5.49,
+  "end": 5.74
+ },
+ {
+  "word": "Soviet",
+  "start": 5.74,
+  "end": 6.12
+ },
+ {
+  "word": "Union",
+  "start": 6.12,
+  "end": 6.42
+ },
+ {
+  "word": "invaded",
+  "start": 6.42,
+  "end": 7.01
+ },
+ {
+  "word": "and",
+  "start": 7.01,
+  "end": 7.15
+ },
+ {
+  "word": "Simo",
+  "start": 7.15,
+  "end": 7.45
+ },
+ {
+  "word": "went",
+  "start": 7.45,
+  "end": 7.61
+ },
+ {
+  "word": "to",
+  "start": 7.61,
+  "end": 7.67
+ },
+ {
+  "word": "the",
+  "start": 7.67,
+  "end": 7.73
+ },
+ {
+  "word": "forest",
+  "start": 7.73,
+  "end": 8.32
+ },
+ {
+  "word": "He",
+  "start": 8.32,
+  "end": 8.4
+ },
+ {
+  "word": "wore",
+  "start": 8.4,
+  "end": 8.59
+ },
+ {
+  "word": "white",
+  "start": 8.59,
+  "end": 9.16
+ },
+ {
+  "word": "lay",
+  "start": 9.16,
+  "end": 9.36
+ },
+ {
+  "word": "in",
+  "start": 9.36,
+  "end": 9.45
+ },
+ {
+  "word": "a",
+  "start": 9.45,
+  "end": 9.48
+ },
+ {
+  "word": "snowbank",
+  "start": 9.48,
+  "end": 10.13
+ },
+ {
+  "word": "and",
+  "start": 10.13,
+  "end": 10.47
+ },
+ {
+  "word": "waited",
+  "start": 10.47,
+  "end": 10.72
+ },
+ {
+  "word": "in",
+  "start": 10.72,
+  "end": 10.83
+ },
+ {
+  "word": "minus",
+  "start": 10.83,
+  "end": 11.39
+ },
+ {
+  "word": "forty",
+  "start": 11.39,
+  "end": 11.7
+ },
+ {
+  "word": "cold",
+  "start": 11.7,
+  "end": 12.22
+ },
+ {
+  "word": "No",
+  "start": 12.22,
+  "end": 12.34
+ },
+ {
+  "word": "telescope",
+  "start": 12.34,
+  "end": 12.97
+ },
+ {
+  "word": "Iron",
+  "start": 12.97,
+  "end": 13.24
+ },
+ {
+  "word": "sights",
+  "start": 13.24,
+  "end": 13.53
+ },
+ {
+  "word": "only",
+  "start": 13.53,
+  "end": 13.95
+ },
+ {
+  "word": "so",
+  "start": 13.95,
+  "end": 14.3
+ },
+ {
+  "word": "his",
+  "start": 14.3,
+  "end": 14.45
+ },
+ {
+  "word": "head",
+  "start": 14.45,
+  "end": 14.64
+ },
+ {
+  "word": "stayed",
+  "start": 14.64,
+  "end": 14.91
+ },
+ {
+  "word": "low",
+  "start": 14.91,
+  "end": 15.31
+ },
+ {
+  "word": "and",
+  "start": 15.31,
+  "end": 15.54
+ },
+ {
+  "word": "no",
+  "start": 15.54,
+  "end": 15.68
+ },
+ {
+  "word": "glass",
+  "start": 15.68,
+  "end": 16.09
+ },
+ {
+  "word": "could",
+  "start": 16.09,
+  "end": 16.25
+ },
+ {
+  "word": "glint",
+  "start": 16.25,
+  "end": 16.75
+ },
+ {
+  "word": "He",
+  "start": 16.75,
+  "end": 16.86
+ },
+ {
+  "word": "packed",
+  "start": 16.86,
+  "end": 17.21
+ },
+ {
+  "word": "the",
+  "start": 17.21,
+  "end": 17.3
+ },
+ {
+  "word": "snow",
+  "start": 17.3,
+  "end": 17.64
+ },
+ {
+  "word": "in",
+  "start": 17.64,
+  "end": 17.73
+ },
+ {
+  "word": "front",
+  "start": 17.73,
+  "end": 17.96
+ },
+ {
+  "word": "of",
+  "start": 17.96,
+  "end": 18.02
+ },
+ {
+  "word": "his",
+  "start": 18.02,
+  "end": 18.12
+ },
+ {
+  "word": "rifle",
+  "start": 18.12,
+  "end": 18.6
+ },
+ {
+  "word": "so",
+  "start": 18.6,
+  "end": 18.91
+ },
+ {
+  "word": "the",
+  "start": 18.91,
+  "end": 18.99
+ },
+ {
+  "word": "shot",
+  "start": 18.99,
+  "end": 19.34
+ },
+ {
+  "word": "threw",
+  "start": 19.34,
+  "end": 19.54
+ },
+ {
+  "word": "up",
+  "start": 19.54,
+  "end": 19.64
+ },
+ {
+  "word": "no",
+  "start": 19.64,
+  "end": 19.96
+ },
+ {
+  "word": "cloud",
+  "start": 19.96,
+  "end": 20.5
+ },
+ {
+  "word": "Then",
+  "start": 20.5,
+  "end": 20.83
+ },
+ {
+  "word": "he",
+  "start": 20.83,
+  "end": 20.99
+ },
+ {
+  "word": "fired",
+  "start": 20.99,
+  "end": 21.57
+ },
+ {
+  "word": "And",
+  "start": 21.57,
+  "end": 21.67
+ },
+ {
+  "word": "fired",
+  "start": 21.67,
+  "end": 22.22
+ },
+ {
+  "word": "Five",
+  "start": 22.22,
+  "end": 22.57
+ },
+ {
+  "word": "a",
+  "start": 22.57,
+  "end": 22.63
+ },
+ {
+  "word": "day",
+  "start": 22.63,
+  "end": 23.02
+ },
+ {
+  "word": "for",
+  "start": 23.02,
+  "end": 23.15
+ },
+ {
+  "word": "a",
+  "start": 23.15,
+  "end": 23.18
+ },
+ {
+  "word": "hundred",
+  "start": 23.18,
+  "end": 23.69
+ },
+ {
+  "word": "days",
+  "start": 23.69,
+  "end": 24.21
+ },
+ {
+  "word": "The",
+  "start": 24.21,
+  "end": 24.31
+ },
+ {
+  "word": "Red",
+  "start": 24.31,
+  "end": 24.53
+ },
+ {
+  "word": "Army",
+  "start": 24.53,
+  "end": 24.87
+ },
+ {
+  "word": "named",
+  "start": 24.87,
+  "end": 25.31
+ },
+ {
+  "word": "the",
+  "start": 25.31,
+  "end": 25.39
+ },
+ {
+  "word": "ghost",
+  "start": 25.39,
+  "end": 25.84
+ },
+ {
+  "word": "they",
+  "start": 25.84,
+  "end": 25.95
+ },
+ {
+  "word": "could",
+  "start": 25.95,
+  "end": 26.22
+ },
+ {
+  "word": "not",
+  "start": 26.22,
+  "end": 26.41
+ },
+ {
+  "word": "find",
+  "start": 26.41,
+  "end": 26.88
+ },
+ {
+  "word": "the",
+  "start": 26.88,
+  "end": 26.96
+ },
+ {
+  "word": "White",
+  "start": 26.96,
+  "end": 27.31
+ },
+ {
+  "word": "Death",
+  "start": 27.31,
+  "end": 27.8
+ },
+ {
+  "word": "505",
+  "start": 27.8,
+  "end": 28.76
+ },
+ {
+  "word": "confirmed",
+  "start": 28.76,
+  "end": 29.39
+ },
+ {
+  "word": "kills",
+  "start": 29.39,
+  "end": 29.77
+ },
+ {
+  "word": "The",
+  "start": 29.77,
+  "end": 29.95
+ },
+ {
+  "word": "deadliest",
+  "start": 29.95,
+  "end": 30.61
+ },
+ {
+  "word": "sniper",
+  "start": 30.61,
+  "end": 31.01
+ },
+ {
+  "word": "in",
+  "start": 31.01,
+  "end": 31.09
+ },
+ {
+  "word": "history",
+  "start": 31.09,
+  "end": 31.66
+ },
+ {
+  "word": "On",
+  "start": 31.84,
+  "end": 31.95
+ },
+ {
+  "word": "March",
+  "start": 31.95,
+  "end": 32.19
+ },
+ {
+  "word": "6",
+  "start": 32.19,
+  "end": 32.63
+ },
+ {
+  "word": "a",
+  "start": 32.63,
+  "end": 32.86
+ },
+ {
+  "word": "bullet",
+  "start": 32.86,
+  "end": 33.21
+ },
+ {
+  "word": "tore",
+  "start": 33.21,
+  "end": 33.47
+ },
+ {
+  "word": "his",
+  "start": 33.47,
+  "end": 33.63
+ },
+ {
+  "word": "jaw",
+  "start": 33.63,
+  "end": 33.98
+ },
+ {
+  "word": "He",
+  "start": 34.14,
+  "end": 34.23
+ },
+ {
+  "word": "woke",
+  "start": 34.23,
+  "end": 34.49
+ },
+ {
+  "word": "from",
+  "start": 34.49,
+  "end": 34.63
+ },
+ {
+  "word": "a",
+  "start": 34.63,
+  "end": 34.67
+ },
+ {
+  "word": "coma",
+  "start": 34.67,
+  "end": 35.05
+ },
+ {
+  "word": "the",
+  "start": 35.05,
+  "end": 35.15
+ },
+ {
+  "word": "day",
+  "start": 35.15,
+  "end": 35.5
+ },
+ {
+  "word": "the",
+  "start": 35.5,
+  "end": 35.58
+ },
+ {
+  "word": "war",
+  "start": 35.58,
+  "end": 35.88
+ },
+ {
+  "word": "ended",
+  "start": 35.88,
+  "end": 36.3
+ },
+ {
+  "word": "He",
+  "start": 36.3,
+  "end": 36.39
+ },
+ {
+  "word": "lived",
+  "start": 36.39,
+  "end": 36.56
+ },
+ {
+  "word": "to",
+  "start": 36.56,
+  "end": 36.64
+ },
+ {
+  "word": "ninety-six",
+  "start": 36.64,
+  "end": 37.5
+ },
+ {
+  "word": "He",
+  "start": 37.67,
+  "end": 37.75
+ },
+ {
+  "word": "said",
+  "start": 37.75,
+  "end": 37.94
+ },
+ {
+  "word": "he",
+  "start": 37.94,
+  "end": 38.12
+ },
+ {
+  "word": "only",
+  "start": 38.12,
+  "end": 38.46
+ },
+ {
+  "word": "did",
+  "start": 38.46,
+  "end": 38.67
+ },
+ {
+  "word": "what",
+  "start": 38.67,
+  "end": 38.8
+ },
+ {
+  "word": "he",
+  "start": 38.8,
+  "end": 38.88
+ },
+ {
+  "word": "was",
+  "start": 38.88,
+  "end": 39.03
+ },
+ {
+  "word": "told",
+  "start": 39.03,
+  "end": 39.42
+ }
+]
