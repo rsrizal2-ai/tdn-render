@@ -157,7 +157,7 @@ const S2=({t}:Ctx)=>{const nK=seg(t,7.2,7.75,Easing.out(Easing.back(1.7)));const
 <Cam t={t} keys={K2} impacts={[[7.4,0.09],[10.3,0.09],[15.2,0.1]]}/><Lights warm="#ffd9c4"/>
 <Floor kind="tile" a="#2a1114" b="#1f0d10" unit={2.4} w={60} d={52}/>
 <Box p={[0,6.4,-12.5]} s={[30,12.8,0.4]} color="#33161a" line={0}/>
-<Sign p={[0,15.8,-11]} s={[14.5,1.2]} text="DELL (DELL) — FRIDAY" bg="#101828" fg="#ff9a8a" size={180} frame="#e5233a"/>
+<Sign p={[0,15.8,-11]} s={[14.5,1.2]} text="DELL STOCK — FRIDAY" bg="#101828" fg="#ff9a8a" size={180} frame="#e5233a"/>
 {nK>0.02&&t<10.15?<group position={[0,11.2,-10.6]} scale={[nK,nK,1]}><Board p={[0,0,0]} w={16.0} bg="#101828" frame="#e5233a" lines={[{t:"CLOSED $300.80",s:100,c:"#ff9a8a"},{t:"FRIDAY CLOSE",s:80,c:"#f5f7fa"}]}/></group>:null}
 {dK>0.02&&t<15.08?<group position={[0,11.2,-10.6]} scale={[dK,dK,1]}><Board p={[0,0,0]} w={16.0} bg="#2a0f14" frame="#e5233a" lines={[{t:"-8.85% FRIDAY",s:104,c:"#ff9a8a"},{t:"DOWN HARD ▼",s:84,c:"#f5f7fa"}]}/></group>:null}
 {uK>0.02&&t<15.08?<group position={[0,7.4,-10.5]} scale={[uK,uK,1]}><Sign p={[0,0,0]} s={[13.5,1.25]} text="-6.79% THURSDAY ▼" bg="#101828" fg="#ff9a8a" size={170} frame="#e5233a"/></group>:null}
