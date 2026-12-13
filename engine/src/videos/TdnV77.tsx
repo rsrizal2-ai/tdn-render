@@ -142,7 +142,7 @@ const S7 = ({ t, f }: Ctx) => (<><Cam t={t} keys={K(35.48, 40.38)} /><Sea t={t} 
   <B t={t} at={38.3} until={40.31} frame="#ff5a5a" lines={[{ t: "A DAY AFTER CONTACT", s: 76, c: "#eaf7ff" }, { t: "STOPPED", s: 104, c: "#ff9a9a" }]} />
 </>);
 const S8 = ({ t, f }: Ctx) => (<><Cam t={t} keys={K(40.38, 45.66)} /><Sea t={t} /><Raft t={t} f={f} mood="smile" />
-  <group position={[4.9, 1.1, -4.6]} scale={[0.72, 0.72, 0.72]}><Boat t={t} f={f} crew={false} /></group>
+  <group position={[3.6, 2.0, -5.2]} scale={[0.62, 0.62, 0.62]}><Boat t={t} f={f} crew={false} /></group>
   <B t={t} at={40.48} until={42.8} frame="#2fd46a" lines={[{ t: "THURSDAY AFTERNOON:", s: 76, c: "#8ae8a8" }, { t: "ANOTHER BOAT SPOTTED THEM", s: 60, c: "#eaf7ff" }]} />
   <B t={t} at={42.9} until={45.59} frame="#ffd36a" lines={[{ t: "10 MEN CLINGING TO", s: 84, c: "#ffd36a" }, { t: "THE MAKESHIFT RAFT", s: 80, c: "#eaf7ff" }]} />
 </>);
@@ -150,14 +150,14 @@ const S9 = ({ t, f }: Ctx) => (<><Cam t={t} keys={K(45.66, 50.37)} /><Lights war
   <Box p={[0, 7.5, -13]} s={[32, 15, 0.4]} color="#dfeef5" line={0} />
   <Floor kind="tile" a="#bcd8e2" b="#a8c8d8" unit={2.4} w={56} d={44} />
   <Sign p={[0, 9.7, -12.4]} s={[3.2, 3.2]} text="+" bg="#ffffff" fg="#e23b3b" size={300} frame="#e23b3b" />
-  {[-3.4, 3.4].map((x) => <group key={x} position={[x, 0.5, -4.8]} scale={[1.15, 1.15, 1.15]}>
+  {[-3.4, 3.4].map((x) => <group key={x} position={[x, 0.95, -4.8]} scale={[1.15, 1.15, 1.15]}>
     <Box p={[0, 1.05, 0]} s={[4.6, 0.5, 2.0]} color="#ffffff" line={1} />
     <Box p={[0, 1.42, 0]} s={[4.6, 0.28, 2.0]} color="#8ae8ff" line={1} />
     <Box p={[-1.9, 1.75, 0]} s={[0.9, 0.45, 1.5]} color="#ffffff" line={1} />
   </group>)}
   <Person p={[0, 0.1, -3.7]} h={4.5} look={medic} f={f} pose={{ mood: "smile", arms: "shrug", lookX: 0 }} />
-  <Person p={[-3.4, 2.25, -4.8]} h={3.1} look={fisher1} f={f} pose={{ mood: "worry", arms: "chest", hunch: 0.5 }} />
-  <Person p={[3.4, 2.25, -4.8]} h={3.1} look={fisher2} f={f} pose={{ mood: "worry", arms: "chest", hunch: 0.5 }} />
+  <Person p={[-3.4, 2.7, -4.8]} h={3.1} look={fisher1} f={f} pose={{ mood: "worry", arms: "chest", hunch: 0.5 }} />
+  <Person p={[3.4, 2.7, -4.8]} h={3.1} look={fisher2} f={f} pose={{ mood: "worry", arms: "chest", hunch: 0.5 }} />
   <B t={t} at={45.76} until={48.3} frame="#38b6d9" lines={[{ t: "HOSPITAL: FRACTURES,", s: 76, c: "#8ae8ff" }, { t: "HYPOTHERMIA + SHOCK", s: 76, c: "#eaf7ff" }]} />
   <B t={t} at={48.4} until={50.3} frame="#2fd46a" lines={[{ t: "OFFICIALS SAID", s: 88, c: "#eaf7ff" }, { t: "THEY WERE STABLE", s: 88, c: "#8ae8a8" }]} />
 </>);
