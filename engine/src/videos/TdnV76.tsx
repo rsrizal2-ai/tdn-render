@@ -85,8 +85,8 @@ const Spacecraft = ({ t, p }: { t: number; p: V3 }) => {
   return (<group position={[p[0], p[1] + bob, p[2]]} rotation={[0, -0.25, 0.08]}>
     <Box p={[0, 0, 0]} s={[1.7, 1.5, 1.7]} color="#c8d4e2" line={1} />
     <Cyl p={[0, -1.25, 0]} rt={0.55} rb={0.95} h={1.1} color="#8a9ab2" line={1} />
-    <Box p={[-2.5, 0.35, 0]} s={[3.2, 1.5, 0.14]} color="#2a5aa8" line={1} />
-    <Box p={[2.5, 0.35, 0]} s={[3.2, 1.5, 0.14]} color="#2a5aa8" line={1} />
+    <Box p={[-2.0, 0.35, 0]} s={[2.3, 1.5, 0.14]} color="#2a5aa8" line={1} />
+    <Box p={[2.0, 0.35, 0]} s={[2.3, 1.5, 0.14]} color="#2a5aa8" line={1} />
     <Ball p={[0, 0.95, 0]} r={0.42} color="#ffd36a" />
     <Cyl p={[0.9, 0.9, 0]} rt={0.07} h={1.6} color="#eaf7ff" line={0} rot={[0, 0, -0.5]} />
   </group>);
@@ -97,17 +97,19 @@ const Lab = ({ t, f, mode }: { t: number; f: number; mode: "grains" | "chain" | 
   <Lights warm="#ffe8c8" />
   <Floor kind="tile" a="#1a2c4a" b="#142238" unit={2.6} w={58} d={48} />
   <Box p={[0, 6.6, -14.5]} s={[32, 13.2, 0.4]} color="#122540" line={0} />
-  {[-6.5, 0, 6.5].map((x) => <Box key={x} p={[x, 8.6, -14.1]} s={[4.6, 3.4, 0.2]} color="#1d3d66" line={0} />)}
-  <Box p={[0, 1.55, -4.6]} s={[9.6, 0.32, 2.2]} color="#dfe8f2" line={1} />
-  <Box p={[-4.3, 0.7, -4.6]} s={[0.4, 1.4, 1.8]} color="#8a9ab2" line={0} />
-  <Box p={[4.3, 0.7, -4.6]} s={[0.4, 1.4, 1.8]} color="#8a9ab2" line={0} />
-  {[-3.4, -1.7, 1.7, 3.4].map((x, i) => <Cyl key={x} p={[x, 2.25, -4.9]} rt={0.3} h={1.1} color={["#38b6d9", "#2fd46a", "#ffd36a", "#ff8a8a"][i]} line={1} />)}
-  <Person p={[-2.7, 0, -3.2]} h={4.1} look={sciA} f={f} pose={{ mood: mode === "payoff" ? "grin" : "shock", arms: mode === "payoff" ? "up" : "point", lookX: 0.7 }} />
-  <Person p={[2.7, 0, -3.2]} h={4.1} look={sciB} f={f} pose={{ mood: mode === "payoff" ? "grin" : "shock", arms: mode === "payoff" ? "up" : "point", lookX: -0.7 }} />
-  {mode === "grains" ? <>{[-0.9, -0.3, 0.35, 0.95].map((x, i) => <Ball key={x} p={[x, 2.05 + Math.sin(t * 3 + i * 2) * 0.1, -4.1]} r={0.34} color="#5a4632" />)}</> : null}
-  {mode === "chain" || mode === "payoff" ? <Chain t={t} p={[0, 3.6, -4.3]} s={mode === "payoff" ? 0.95 : 1.05} labels /> : null}
+  {[-6.5, 0, 6.5].map((x) => <Box key={x} p={[x, 9.3, -14.1]} s={[4.6, 2.4, 0.2]} color="#1d3d66" line={0} />)}
+  <Box p={[0, 7.55, -13.9]} s={[17, 0.28, 0.5]} color="#2a4a72" line={0} />
+  {[-7,-5.4,-3.8,3.8,5.4,7].map((x,i) => <Cyl key={'sh'+x} p={[x, 8.25, -13.9]} rt={0.42} h={1.15} color={["#38b6d9","#2fd46a","#ffd36a","#ff8a8a","#b8f0c0","#8ae8ff"][i]} line={1} />)}
+  <Box p={[0, 2.35, -4.6]} s={[9.6, 0.32, 2.2]} color="#dfe8f2" line={1} />
+  <Box p={[-4.3, 1.15, -4.6]} s={[0.4, 2.3, 1.8]} color="#8a9ab2" line={0} />
+  <Box p={[4.3, 1.15, -4.6]} s={[0.4, 2.3, 1.8]} color="#8a9ab2" line={0} />
+  {[-3.4, -1.7, 1.7, 3.4].map((x, i) => <Cyl key={x} p={[x, 3.05, -4.9]} rt={0.3} h={1.1} color={["#38b6d9", "#2fd46a", "#ffd36a", "#ff8a8a"][i]} line={1} />)}
+  <Person p={[-2.9, 0.85, -3.0]} h={4.5} look={sciA} f={f} pose={{ mood: mode === "payoff" ? "grin" : "shock", arms: mode === "payoff" ? "up" : "point", lookX: 0.7 }} />
+  <Person p={[2.9, 0.85, -3.0]} h={4.5} look={sciB} f={f} pose={{ mood: mode === "payoff" ? "grin" : "shock", arms: mode === "payoff" ? "up" : "point", lookX: -0.7 }} />
+  {mode === "grains" ? <>{[-0.9, -0.3, 0.35, 0.95].map((x, i) => <Ball key={x} p={[x, 2.9 + Math.sin(t * 3 + i * 2) * 0.1, -4.1]} r={0.34} color="#5a4632" />)}</> : null}
+  {mode === "chain" || mode === "payoff" ? <Chain t={t} p={[0, 4.55, -4.3]} s={mode === "payoff" ? 0.95 : 1.05} labels /> : null}
   {mode === "helix" ? <>{Array.from({ length: 9 }, (_, i) => {
-    const y = 1.9 + i * 0.42, ph = t * 1.8 + i * 0.75;
+    const y = 2.75 + i * 0.42, ph = t * 1.8 + i * 0.75;
     return (<group key={i}>
       <Ball p={[Math.sin(ph) * 0.95, y, -4.3 + Math.cos(ph) * 0.3]} r={0.3} color="#38b6d9" />
       <Ball p={[-Math.sin(ph) * 0.95, y, -4.3 - Math.cos(ph) * 0.3]} r={0.3} color="#ff9a3d" />
@@ -117,6 +119,8 @@ const Lab = ({ t, f, mode }: { t: number; f: number; mode: "grains" | "chain" | 
 </>);
 const Space = ({ t, children }: { t: number; children?: React.ReactNode }) => (<>
   <Lights warm="#ffe8c8" />
+  <Box p={[0, 0.42, -4.2]} s={[17, 0.85, 5.5]} color="#1a2c4a" line={1} />
+  <Box p={[0, 0.88, -4.2]} s={[17, 0.14, 5.5]} color="#2a4a72" line={0} />
   <Box p={[0, 6.6, -14.8]} s={[34, 14, 0.4]} color="#070d24" line={0} />
   <Stars t={t} />
   {children}
@@ -124,18 +128,18 @@ const Space = ({ t, children }: { t: number; children?: React.ReactNode }) => (<
 
 const S1 = ({ t, f }: Ctx) => (<><Cam t={t} keys={K(0, 8.6)} /><Space t={t} />
   <Asteroid t={t} p={[0, 4.3, -6.5]} s={1.12} />
-  <Chain t={t} p={[0, 1.65, -3.6]} s={0.9} />
-  <Person p={[-3.1, 0, -2.6]} h={3.7} look={sciA} f={f} pose={{ mood: "shock", arms: "point", lookX: 0.7 }} />
+  <Chain t={t} p={[0.7, 2.55, -3.6]} s={0.9} />
+  <Person p={[-3.1, 0.95, -2.6]} h={4.2} look={sciA} f={f} pose={{ mood: "shock", arms: "point", lookX: 0.7 }} />
   <B t={t} at={0} until={5.55} frame="#ffd36a" lines={[{ t: "4.5 BILLION YEARS", s: 96, c: "#ffd36a" }, { t: "LIFE'S ENERGY CHAIN FOUND", s: 66, c: "#eaf7ff" }]} />
   <B t={t} at={5.65} until={8.53} frame="#ff9a3d" lines={[{ t: "WAIT FOR WHAT SCIENTISTS", s: 62, c: "#eaf7ff" }, { t: "FOUND HIDING INSIDE", s: 76, c: "#ffb27a" }]} />
 </>);
 const S2 = ({ t, f }: Ctx) => (<><Cam t={t} keys={K(8.6, 16.6)} /><Space t={t} />
   <Asteroid t={t} p={[-2.4, 3.9, -7]} s={0.95} />
-  <Spacecraft t={t} p={[2.5, 6.4, -5.2]} />
+  <Spacecraft t={t} p={[2.1, 6.4, -5.2]} />
   {t > 13.1 ? <><Floor kind="sand" a="#d8a860" b="#c2944e" unit={2.6} w={58} d={30} />
     <Cyl p={[0.6, 1.15 + Math.max(0, 14.6 - t) * 1.5, -3.4]} rt={0.85} rb={1.05} h={1.5} color="#e8ecf2" line={1} />
     <Ball p={[0.6, 2.15 + Math.max(0, 14.6 - t) * 1.5, -3.4]} r={0.5} color="#e23b3b" s={[1.6, 0.55, 1.6]} />
-    <Person p={[-2.7, 0, -2.8]} h={3.9} look={sciA} f={f} pose={{ mood: "grin", arms: "up", lookX: 0.6 }} /></> : null}
+    <Person p={[-2.7, 0.95, -2.8]} h={4.2} look={sciA} f={f} pose={{ mood: "grin", arms: "up", lookX: 0.6 }} /></> : null}
   <B t={t} at={8.7} until={12.9} frame="#38b6d9" lines={[{ t: "THE ROCK IS BENNU", s: 88, c: "#8ae8ff" }, { t: "NASA'S OSIRIS-REX GRABBED IT", s: 60, c: "#eaf7ff" }]} />
   <B t={t} at={13.0} until={16.53} frame="#ffd36a" lines={[{ t: "DROPPED INTO UTAH'S DESERT", s: 62, c: "#eaf7ff" }, { t: "2023", s: 118, c: "#ffd36a" }]} />
 </>);
@@ -153,22 +157,22 @@ const S4 = ({ t, f }: Ctx) => (<><Cam t={t} keys={K(29.1, 40.5)} />
 </>);
 const S5 = ({ t, f }: Ctx) => (<><Cam t={t} keys={K(40.5, 51.6)} />
   <Lab t={t} f={f} mode="payoff" />
-  {t > 45.7 ? <><Sign p={[-2.9, 6.3, -4.6]} s={[2.5, 0.85]} text="ADENINE" bg="#0a2436" fg="#8ae8ff" size={110} frame="#38b6d9" />
-    <Sign p={[2.9, 6.3, -4.6]} s={[2.5, 0.85]} text="RIBOSE" bg="#0a2436" fg="#ffb27a" size={110} frame="#ff9a3d" /></> : null}
+  {t > 45.7 ? <><Sign p={[-2.9, 6.9, -4.6]} s={[2.5, 0.85]} text="ADENINE" bg="#0a2436" fg="#8ae8ff" size={110} frame="#38b6d9" />
+    <Sign p={[2.9, 6.9, -4.6]} s={[2.5, 0.85]} text="RIBOSE" bg="#0a2436" fg="#ffb27a" size={110} frame="#ff9a3d" /></> : null}
   <B t={t} at={40.6} until={45.6} frame="#38b6d9" lines={[{ t: "EARLIER GRAINS GAVE UP", s: 72, c: "#eaf7ff" }, { t: "ADENINE + RIBOSE", s: 92, c: "#8ae8ff" }]} />
   <B t={t} at={45.7} until={51.53} frame="#ffd36a" lines={[{ t: "EVERY INGREDIENT OF ATP", s: 70, c: "#ffd36a" }, { t: "IN ONE ANCIENT ASTEROID", s: 72, c: "#eaf7ff" }]} />
 </>);
 const S6 = ({ t, f }: Ctx) => (<><Cam t={t} keys={K(51.6, 59.0)} /><Space t={t} />
   <Asteroid t={t} p={[0, 4.5, -6.8]} s={1.05} />
-  <Cyl p={[0, 1.5, -4.2]} rt={2.5} h={0.5} color="#38b6d9" line={1} />
-  <Person p={[-3.0, 0, -2.7]} h={3.8} look={sciB} f={f} pose={{ mood: "worry", arms: "shrug", lookX: 0.6 }} />
+  <Cyl p={[0.7, 2.2, -4.2]} rt={2.3} h={0.5} color="#38b6d9" line={1} />
+  <Person p={[-3.0, 0.95, -2.7]} h={4.2} look={sciB} f={f} pose={{ mood: "worry", arms: "shrug", lookX: 0.6 }} />
   <B t={t} at={51.7} until={56.7} frame="#ff5a5a" lines={[{ t: "BUT HERE'S THE TWIST", s: 80, c: "#ff9a9a" }, { t: "NOT PROOF OF LIFE ON BENNU", s: 60, c: "#eaf7ff" }]} />
   <B t={t} at={56.8} until={58.93} frame="#38b6d9" lines={[{ t: "ITS SALTY WATER", s: 84, c: "#8ae8ff" }, { t: "DRIED UP TOO FAST", s: 84, c: "#eaf7ff" }]} />
 </>);
 const S7 = ({ t, f }: Ctx) => (<><Cam t={t} keys={K(59.0, 63.9)} /><Space t={t} />
   <Asteroid t={t} p={[-2.6, 4.4, -7]} s={0.9} />
   <Chain t={t} p={[2.2, 4.6, -4.6]} s={0.85} />
-  <Person p={[0, 0, -2.7]} h={3.9} look={sciA} f={f} pose={{ mood: "grin", arms: "point", lookX: 0.7 }} />
+  <Person p={[0, 0.95, -2.7]} h={4.2} look={sciA} f={f} pose={{ mood: "grin", arms: "point", lookX: 0.7 }} />
   <B t={t} at={59.1} until={63.83} frame="#2fd46a" lines={[{ t: "ORDINARY CHEMISTRY MADE", s: 68, c: "#eaf7ff" }, { t: "LIFE'S FUEL INGREDIENTS IN SPACE", s: 54, c: "#8ae8a8" }]} />
 </>);
 const S8 = ({ t, f }: Ctx) => {
@@ -178,9 +182,9 @@ const S8 = ({ t, f }: Ctx) => {
     <Globe p={[0, 3.1, -6.2]} r={2.5} rotY={t * 0.25} />
     <Asteroid t={t} p={[lerp(-4.2, -1.6, drop), lerp(8.6, 6.4, drop), -5]} s={0.42} />
     <Chain t={t} p={[2.6, 6.9, -4.4]} s={0.6} />
-    <Person p={[-2.9, 0, -2.7]} h={3.8} look={sciB} f={f} pose={{ mood: "grin", arms: "up", lookX: 0.5 }} />
+    <Person p={[-2.9, 0.95, -2.7]} h={4.2} look={sciB} f={f} pose={{ mood: "grin", arms: "up", lookX: 0.5 }} />
     <B t={t} at={64.0} until={66.28} frame="#ffd36a" lines={[{ t: "MAY HAVE DELIVERED THEM", s: 70, c: "#ffd36a" }, { t: "TO A YOUNG EARTH", s: 88, c: "#eaf7ff" }]} />
-    {brandK > 0.02 ? <group position={[0, 8.7, -6.5]} scale={[brandK, brandK, 1]}><Sign p={[0, 0, 0]} s={[8.6, 0.95]} text="THE DAILY TOON NEWS" bg="#0a2a42" fg="#ffd36a" size={130} frame="#2a9ad8" /></group> : null}
+    {brandK > 0.02 ? <group position={[0, 8.15, -6.5]} scale={[brandK, brandK, 1]}><Sign p={[0, 0, 0]} s={[8.6, 0.95]} text="THE DAILY TOON NEWS" bg="#0a2a42" fg="#ffd36a" size={130} frame="#2a9ad8" /></group> : null}
   </>);
 };
 const CUTS = [0, 8.6, 16.6, 29.1, 40.5, 51.6, 59.0, 63.9, 66.35];
