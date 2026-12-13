@@ -1,0 +1,12 @@
+{
+ "composition": "TdnV76",
+ "durationInFrames": 1991,
+ "fps": 30,
+ "height": 1280,
+ "job": "tdn-v76",
+ "output": "tdn-76-lifes-energy-chemical-found-on-an-asteroid.mp4",
+ "render": {"concurrency": 3, "gl": "swangle", "scale": 1.5},
+ "stills": {"frames": [15, 180, 330, 540, 760, 1000, 1220, 1450, 1600, 1760, 1900, 1975], "scale": 0.4},
+ "video": "TDN #76 — Life's Energy Chemical Found on an Asteroid",
+ "width": 720
+}
