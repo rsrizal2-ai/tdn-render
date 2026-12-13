@@ -71,7 +71,7 @@ type Mode = "apart" | "faceoff" | "walk" | "rocked" | "chase" | "down" | "win";
 const Cast = ({ t, f, mode = "apart" }: { t: number; f: number; mode?: Mode }) => {
   const close = mode === "faceoff" || mode === "walk" || mode === "rocked" || mode === "chase";
   const bx = mode === "down" || mode === "win" ? -2.9 : close ? -1.55 : -2.8;
-  const wx = mode === "down" ? 1.5 : close ? 1.75 : 2.8;
+  const wx = mode === "down" ? 1.95 : close ? 1.75 : 2.8;
   const bounce = Math.abs(Math.sin(t * 4.2)) * 0.13;
   const wobble = mode === "rocked" ? Math.sin(t * 9) * 0.16 : 0;
   return (<>
@@ -82,15 +82,15 @@ const Cast = ({ t, f, mode = "apart" }: { t: number; f: number; mode?: Mode }) =
     <Ball p={[-6.4, 6.1, -8]} r={0.4} color="#ffd36a" />
     <Ball p={[6.4, 6.1, -8]} r={0.4} color="#8ae8ff" />
     <Ring />
-    <group position={[bx, 0, 0]} scale={[1.42, 1, 1]}>
+    <group position={[bx, 0, 0]} scale={[1.28, 1, 1]}>
       <Person p={[0, 1.05 + bounce, -4.7]} h={4.3} look={bakole} f={f} pose={mode === "win" || mode === "down" ? { mood: "grin", arms: "up", lookX: 0.4 } : mode === "walk" || mode === "chase" ? { mood: "angry", arms: "point", lookX: 0.8, hunch: 0.45 } : { mood: "angry", arms: "box", lookX: 0.7 }} />
     </group>
     {mode === "down" ? (
-      <group position={[wx, 1.75, -4.55]} rotation={[0, 0, -1.42]}>
+      <group position={[wx, 1.95, -4.35]} rotation={[0, 0, -1.42]}>
         <Person p={[0, -2.35, 0]} h={4.75} look={wilder} f={f} shadow={false} pose={{ mood: "shock", arms: "shrug", lookX: 0 }} />
       </group>
     ) : (
-      <group position={[wx + wobble, 0, 0]} scale={[0.86, 1, 1]}>
+      <group position={[wx + wobble, 0, 0]} scale={[0.9, 1, 1]}>
         <Person p={[0, 1.05 + bounce * 0.7, -4.7]} h={4.75} look={wilder} f={f} pose={mode === "rocked" ? { mood: "shock", arms: "chest", lookX: -0.7, hunch: 0.9, sweat: 0.9 } : mode === "chase" ? { mood: "worry", arms: "chest", lookX: -0.7, hunch: 0.6, sweat: 0.6 } : mode === "win" ? { mood: "deadpan", arms: "shrug", lookX: -0.5 } : { mood: "angry", arms: "point", lookX: -0.8 }} />
       </group>
     )}
@@ -101,9 +101,9 @@ const Cast = ({ t, f, mode = "apart" }: { t: number; f: number; mode?: Mode }) =
 };
 const B = ({ t, at, until, frame, lines }: { t: number; at: number; until: number; frame: string; lines: { t: string; s?: number; c?: string }[] }) => {
   const k = at <= 0 ? 1 : seg(t, at, at + 0.55, Easing.out(Easing.back(1.7)));
-  return k > 0.02 && t < until ? <group position={[0, 12.4, -10.2]} scale={[k, k, 1]}><Board p={[0, 0, 0]} w={12.6} frame={frame} lines={lines} /></group> : null;
+  return k > 0.02 && t < until ? <group position={[0, 11.55, -10.2]} scale={[k, k, 1]}><Board p={[0, 0, 0]} w={12.6} frame={frame} lines={lines} /></group> : null;
 };
-const K = (a: number, b: number): Key[] => [{ t: a, pos: [0, 4.9, 11.4], look: [0, 5.0, -6], fov: 60 }, { t: b, pos: [0, 4.7, 10.3], look: [0, 5.0, -6], fov: 58 }];
+const K = (a: number, b: number): Key[] => [{ t: a, pos: [0, 4.35, 9.2], look: [0, 4.75, -6], fov: 60 }, { t: b, pos: [0, 4.2, 8.4], look: [0, 4.75, -6], fov: 58 }];
 
 const S1 = ({ t, f }: Ctx) => (<><Cam t={t} keys={K(0, 7.42)} /><Cast t={t} f={f} mode="down" />
   <B t={t} at={0} until={3.55} frame="#ffd36a" lines={[{ t: "83 POUNDS HEAVIER", s: 100, c: "#ffd36a" }, { t: "WILDER FACE-PLANTED", s: 92, c: "#eaf7ff" }]} />
