@@ -101,9 +101,9 @@ const Cast = ({ t, f, mode = "apart" }: { t: number; f: number; mode?: Mode }) =
 };
 const B = ({ t, at, until, frame, lines }: { t: number; at: number; until: number; frame: string; lines: { t: string; s?: number; c?: string }[] }) => {
   const k = at <= 0 ? 1 : seg(t, at, at + 0.55, Easing.out(Easing.back(1.7)));
-  return k > 0.02 && t < until ? <group position={[0, 11.55, -10.2]} scale={[k, k, 1]}><Board p={[0, 0, 0]} w={12.6} frame={frame} lines={lines} /></group> : null;
+  return k > 0.02 && t < until ? <group position={[0, 12.0, -10.2]} scale={[k, k, 1]}><Board p={[0, 0, 0]} w={11.8} frame={frame} lines={lines} /></group> : null;
 };
-const K = (a: number, b: number): Key[] => [{ t: a, pos: [0, 4.35, 9.2], look: [0, 4.75, -6], fov: 60 }, { t: b, pos: [0, 4.2, 8.4], look: [0, 4.75, -6], fov: 58 }];
+const K = (a: number, b: number): Key[] => [{ t: a, pos: [0, 4.5, 10.6], look: [0, 4.75, -6], fov: 60 }, { t: b, pos: [0, 4.35, 9.9], look: [0, 4.75, -6], fov: 58 }];
 
 const S1 = ({ t, f }: Ctx) => (<><Cam t={t} keys={K(0, 7.42)} /><Cast t={t} f={f} mode="down" />
   <B t={t} at={0} until={3.55} frame="#ffd36a" lines={[{ t: "83 POUNDS HEAVIER", s: 100, c: "#ffd36a" }, { t: "WILDER FACE-PLANTED", s: 92, c: "#eaf7ff" }]} />
