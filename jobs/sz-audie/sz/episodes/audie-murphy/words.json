@@ -1,0 +1,557 @@
+[
+ {
+  "word": "One",
+  "start": 0.0,
+  "end": 0.31
+ },
+ {
+  "word": "man",
+  "start": 0.31,
+  "end": 0.57
+ },
+ {
+  "word": "climbed",
+  "start": 0.57,
+  "end": 1.01
+ },
+ {
+  "word": "onto",
+  "start": 1.01,
+  "end": 1.23
+ },
+ {
+  "word": "a",
+  "start": 1.23,
+  "end": 1.27
+ },
+ {
+  "word": "burning",
+  "start": 1.27,
+  "end": 1.75
+ },
+ {
+  "word": "tank",
+  "start": 1.75,
+  "end": 2.14
+ },
+ {
+  "word": "and",
+  "start": 2.14,
+  "end": 2.47
+ },
+ {
+  "word": "stopped",
+  "start": 2.47,
+  "end": 2.79
+ },
+ {
+  "word": "six",
+  "start": 2.79,
+  "end": 3.23
+ },
+ {
+  "word": "tanks",
+  "start": 3.23,
+  "end": 3.54
+ },
+ {
+  "word": "alone",
+  "start": 3.54,
+  "end": 3.85
+ },
+ {
+  "word": "France",
+  "start": 4.03,
+  "end": 4.66
+ },
+ {
+  "word": "January",
+  "start": 4.66,
+  "end": 5.12
+ },
+ {
+  "word": "1945",
+  "start": 5.12,
+  "end": 5.99
+ },
+ {
+  "word": "Audie",
+  "start": 6.16,
+  "end": 6.38
+ },
+ {
+  "word": "Murphy's",
+  "start": 6.38,
+  "end": 6.69
+ },
+ {
+  "word": "company",
+  "start": 6.69,
+  "end": 6.99
+ },
+ {
+  "word": "faced",
+  "start": 6.99,
+  "end": 7.26
+ },
+ {
+  "word": "six",
+  "start": 7.26,
+  "end": 7.68
+ },
+ {
+  "word": "tanks",
+  "start": 7.68,
+  "end": 8.04
+ },
+ {
+  "word": "and",
+  "start": 8.04,
+  "end": 8.24
+ },
+ {
+  "word": "two",
+  "start": 8.24,
+  "end": 8.49
+ },
+ {
+  "word": "hundred",
+  "start": 8.49,
+  "end": 8.73
+ },
+ {
+  "word": "fifty",
+  "start": 8.73,
+  "end": 9.07
+ },
+ {
+  "word": "Germans",
+  "start": 9.07,
+  "end": 9.54
+ },
+ {
+  "word": "He",
+  "start": 9.69,
+  "end": 9.82
+ },
+ {
+  "word": "ordered",
+  "start": 9.82,
+  "end": 10.08
+ },
+ {
+  "word": "his",
+  "start": 10.08,
+  "end": 10.2
+ },
+ {
+  "word": "men",
+  "start": 10.2,
+  "end": 10.38
+ },
+ {
+  "word": "back",
+  "start": 10.38,
+  "end": 10.64
+ },
+ {
+  "word": "into",
+  "start": 10.64,
+  "end": 10.78
+ },
+ {
+  "word": "the",
+  "start": 10.78,
+  "end": 10.85
+ },
+ {
+  "word": "woods",
+  "start": 10.85,
+  "end": 11.36
+ },
+ {
+  "word": "He",
+  "start": 11.36,
+  "end": 11.54
+ },
+ {
+  "word": "stayed",
+  "start": 11.54,
+  "end": 12.1
+ },
+ {
+  "word": "Behind",
+  "start": 12.1,
+  "end": 12.43
+ },
+ {
+  "word": "him",
+  "start": 12.43,
+  "end": 12.72
+ },
+ {
+  "word": "an",
+  "start": 12.72,
+  "end": 12.82
+ },
+ {
+  "word": "American",
+  "start": 12.82,
+  "end": 13.27
+ },
+ {
+  "word": "tank",
+  "start": 13.27,
+  "end": 13.55
+ },
+ {
+  "word": "destroyer",
+  "start": 13.55,
+  "end": 13.97
+ },
+ {
+  "word": "burned",
+  "start": 13.97,
+  "end": 14.53
+ },
+ {
+  "word": "ready",
+  "start": 14.53,
+  "end": 14.88
+ },
+ {
+  "word": "to",
+  "start": 14.88,
+  "end": 15.02
+ },
+ {
+  "word": "explode",
+  "start": 15.02,
+  "end": 15.67
+ },
+ {
+  "word": "Murphy",
+  "start": 15.67,
+  "end": 15.94
+ },
+ {
+  "word": "climbed",
+  "start": 15.94,
+  "end": 16.35
+ },
+ {
+  "word": "on",
+  "start": 16.35,
+  "end": 16.49
+ },
+ {
+  "word": "top",
+  "start": 16.49,
+  "end": 16.88
+ },
+ {
+  "word": "and",
+  "start": 16.88,
+  "end": 17.03
+ },
+ {
+  "word": "grabbed",
+  "start": 17.03,
+  "end": 17.31
+ },
+ {
+  "word": "its",
+  "start": 17.31,
+  "end": 17.44
+ },
+ {
+  "word": "fifty-caliber",
+  "start": 17.44,
+  "end": 18.18
+ },
+ {
+  "word": "machine",
+  "start": 18.18,
+  "end": 18.53
+ },
+ {
+  "word": "gun",
+  "start": 18.53,
+  "end": 18.77
+ },
+ {
+  "word": "Fire",
+  "start": 18.89,
+  "end": 19.22
+ },
+ {
+  "word": "came",
+  "start": 19.22,
+  "end": 19.45
+ },
+ {
+  "word": "from",
+  "start": 19.45,
+  "end": 19.59
+ },
+ {
+  "word": "three",
+  "start": 19.59,
+  "end": 20.01
+ },
+ {
+  "word": "sides",
+  "start": 20.01,
+  "end": 20.6
+ },
+ {
+  "word": "He",
+  "start": 20.6,
+  "end": 20.69
+ },
+ {
+  "word": "fired",
+  "start": 20.69,
+  "end": 21.0
+ },
+ {
+  "word": "back",
+  "start": 21.0,
+  "end": 21.45
+ },
+ {
+  "word": "and",
+  "start": 21.45,
+  "end": 21.55
+ },
+ {
+  "word": "the",
+  "start": 21.55,
+  "end": 21.65
+ },
+ {
+  "word": "infantry",
+  "start": 21.65,
+  "end": 22.02
+ },
+ {
+  "word": "wavered",
+  "start": 22.02,
+  "end": 22.66
+ },
+ {
+  "word": "For",
+  "start": 22.66,
+  "end": 22.75
+ },
+ {
+  "word": "one",
+  "start": 22.75,
+  "end": 23.12
+ },
+ {
+  "word": "hour",
+  "start": 23.12,
+  "end": 23.64
+ },
+ {
+  "word": "wounded",
+  "start": 23.64,
+  "end": 24.07
+ },
+ {
+  "word": "in",
+  "start": 24.07,
+  "end": 24.15
+ },
+ {
+  "word": "the",
+  "start": 24.15,
+  "end": 24.22
+ },
+ {
+  "word": "leg",
+  "start": 24.22,
+  "end": 24.66
+ },
+ {
+  "word": "he",
+  "start": 24.66,
+  "end": 24.81
+ },
+ {
+  "word": "would",
+  "start": 24.81,
+  "end": 25.17
+ },
+ {
+  "word": "not",
+  "start": 25.17,
+  "end": 25.38
+ },
+ {
+  "word": "move",
+  "start": 25.38,
+  "end": 25.7
+ },
+ {
+  "word": "Germans",
+  "start": 25.88,
+  "end": 26.19
+ },
+ {
+  "word": "crept",
+  "start": 26.19,
+  "end": 26.45
+ },
+ {
+  "word": "within",
+  "start": 26.45,
+  "end": 26.68
+ },
+ {
+  "word": "ten",
+  "start": 26.68,
+  "end": 27.06
+ },
+ {
+  "word": "yards",
+  "start": 27.06,
+  "end": 27.47
+ },
+ {
+  "word": "He",
+  "start": 27.47,
+  "end": 27.54
+ },
+ {
+  "word": "mowed",
+  "start": 27.54,
+  "end": 28.08
+ },
+ {
+  "word": "them",
+  "start": 28.08,
+  "end": 28.25
+ },
+ {
+  "word": "down",
+  "start": 28.25,
+  "end": 28.7
+ },
+ {
+  "word": "When",
+  "start": 28.7,
+  "end": 28.87
+ },
+ {
+  "word": "the",
+  "start": 28.87,
+  "end": 28.93
+ },
+ {
+  "word": "ammunition",
+  "start": 28.93,
+  "end": 29.38
+ },
+ {
+  "word": "ran",
+  "start": 29.38,
+  "end": 29.58
+ },
+ {
+  "word": "out",
+  "start": 29.58,
+  "end": 29.87
+ },
+ {
+  "word": "he",
+  "start": 29.87,
+  "end": 30.0
+ },
+ {
+  "word": "walked",
+  "start": 30.0,
+  "end": 30.39
+ },
+ {
+  "word": "back",
+  "start": 30.39,
+  "end": 30.79
+ },
+ {
+  "word": "and",
+  "start": 30.79,
+  "end": 30.97
+ },
+ {
+  "word": "led",
+  "start": 30.97,
+  "end": 31.29
+ },
+ {
+  "word": "the",
+  "start": 31.29,
+  "end": 31.35
+ },
+ {
+  "word": "counterattack",
+  "start": 31.35,
+  "end": 32.24
+ },
+ {
+  "word": "About",
+  "start": 32.24,
+  "end": 32.41
+ },
+ {
+  "word": "fifty",
+  "start": 32.41,
+  "end": 32.88
+ },
+ {
+  "word": "killed",
+  "start": 32.88,
+  "end": 33.28
+ },
+ {
+  "word": "or",
+  "start": 33.28,
+  "end": 33.34
+ },
+ {
+  "word": "wounded",
+  "start": 33.34,
+  "end": 33.79
+ },
+ {
+  "word": "One",
+  "start": 33.99,
+  "end": 34.27
+ },
+ {
+  "word": "man",
+  "start": 34.27,
+  "end": 34.6
+ },
+ {
+  "word": "The",
+  "start": 34.73,
+  "end": 34.8
+ },
+ {
+  "word": "Medal",
+  "start": 34.8,
+  "end": 35.14
+ },
+ {
+  "word": "of",
+  "start": 35.14,
+  "end": 35.22
+ },
+ {
+  "word": "Honor",
+  "start": 35.22,
+  "end": 35.58
+ }
+]
