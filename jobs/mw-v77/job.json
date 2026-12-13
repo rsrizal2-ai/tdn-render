@@ -1,0 +1,12 @@
+{
+ "composition": "MwV77",
+ "durationInFrames": 1602,
+ "fps": 30,
+ "height": 1280,
+ "job": "mw-v77",
+ "output": "market-wire-77-130-million-bitcoin-shorts-wiped-out.mp4",
+ "render": {"concurrency": 3, "gl": "swangle", "scale": 1.5},
+ "stills": {"frames": [15,90,150,240,330,420,480,540,600,690,780,870,960,1050,1140,1230,1320,1410,1500,1560,1595], "scale": 0.4},
+ "video": "MARKET WIRE #77 — $130 Million in Bitcoin Shorts Wiped Out (24h into Sat 12 Dec)",
+ "width": 720
+}

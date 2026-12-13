@@ -1,0 +1,797 @@
+[
+ {
+  "word": "One",
+  "start": 0.0,
+  "end": 0.28
+ },
+ {
+  "word": "hundred",
+  "start": 0.28,
+  "end": 0.53
+ },
+ {
+  "word": "thirty",
+  "start": 0.53,
+  "end": 0.88
+ },
+ {
+  "word": "million",
+  "start": 0.88,
+  "end": 1.35
+ },
+ {
+  "word": "dollars",
+  "start": 1.35,
+  "end": 1.73
+ },
+ {
+  "word": "in",
+  "start": 1.73,
+  "end": 1.83
+ },
+ {
+  "word": "Bitcoin",
+  "start": 1.83,
+  "end": 2.24
+ },
+ {
+  "word": "shorts",
+  "start": 2.24,
+  "end": 2.57
+ },
+ {
+  "word": "just",
+  "start": 2.57,
+  "end": 2.75
+ },
+ {
+  "word": "got",
+  "start": 2.75,
+  "end": 2.92
+ },
+ {
+  "word": "wiped",
+  "start": 2.92,
+  "end": 3.39
+ },
+ {
+  "word": "out",
+  "start": 3.39,
+  "end": 3.7
+ },
+ {
+  "word": "and",
+  "start": 3.7,
+  "end": 3.96
+ },
+ {
+  "word": "the",
+  "start": 3.96,
+  "end": 4.03
+ },
+ {
+  "word": "twist",
+  "start": 4.03,
+  "end": 4.5
+ },
+ {
+  "word": "is",
+  "start": 4.5,
+  "end": 4.74
+ },
+ {
+  "word": "who",
+  "start": 4.74,
+  "end": 4.85
+ },
+ {
+  "word": "paid",
+  "start": 4.85,
+  "end": 5.15
+ },
+ {
+  "word": "this",
+  "start": 5.15,
+  "end": 5.32
+ },
+ {
+  "word": "time",
+  "start": 5.32,
+  "end": 5.6
+ },
+ {
+  "word": "Over",
+  "start": 5.8,
+  "end": 5.99
+ },
+ {
+  "word": "the",
+  "start": 5.99,
+  "end": 6.17
+ },
+ {
+  "word": "twenty-four",
+  "start": 6.17,
+  "end": 6.67
+ },
+ {
+  "word": "hours",
+  "start": 6.67,
+  "end": 6.93
+ },
+ {
+  "word": "into",
+  "start": 6.93,
+  "end": 7.1
+ },
+ {
+  "word": "Saturday",
+  "start": 7.1,
+  "end": 7.64
+ },
+ {
+  "word": "crypto",
+  "start": 7.64,
+  "end": 8.1
+ },
+ {
+  "word": "futures",
+  "start": 8.1,
+  "end": 8.48
+ },
+ {
+  "word": "liquidations",
+  "start": 8.48,
+  "end": 9.12
+ },
+ {
+  "word": "hit",
+  "start": 9.12,
+  "end": 9.23
+ },
+ {
+  "word": "about",
+  "start": 9.23,
+  "end": 9.52
+ },
+ {
+  "word": "one",
+  "start": 9.52,
+  "end": 9.81
+ },
+ {
+  "word": "hundred",
+  "start": 9.81,
+  "end": 10.04
+ },
+ {
+  "word": "fifty-nine",
+  "start": 10.04,
+  "end": 10.6
+ },
+ {
+  "word": "million",
+  "start": 10.6,
+  "end": 11.11
+ },
+ {
+  "word": "dollars",
+  "start": 11.11,
+  "end": 11.69
+ },
+ {
+  "word": "Long",
+  "start": 11.69,
+  "end": 11.94
+ },
+ {
+  "word": "traders",
+  "start": 11.94,
+  "end": 12.33
+ },
+ {
+  "word": "lost",
+  "start": 12.33,
+  "end": 12.63
+ },
+ {
+  "word": "only",
+  "start": 12.63,
+  "end": 12.81
+ },
+ {
+  "word": "about",
+  "start": 12.81,
+  "end": 13.02
+ },
+ {
+  "word": "twenty-nine",
+  "start": 13.02,
+  "end": 13.64
+ },
+ {
+  "word": "million",
+  "start": 13.64,
+  "end": 14.06
+ },
+ {
+  "word": "Short",
+  "start": 14.06,
+  "end": 14.39
+ },
+ {
+  "word": "traders",
+  "start": 14.39,
+  "end": 14.77
+ },
+ {
+  "word": "lost",
+  "start": 14.77,
+  "end": 15.04
+ },
+ {
+  "word": "one",
+  "start": 15.04,
+  "end": 15.33
+ },
+ {
+  "word": "hundred",
+  "start": 15.33,
+  "end": 15.62
+ },
+ {
+  "word": "thirty",
+  "start": 15.62,
+  "end": 16.06
+ },
+ {
+  "word": "million",
+  "start": 16.06,
+  "end": 16.41
+ },
+ {
+  "word": "Here",
+  "start": 16.58,
+  "end": 16.8
+ },
+ {
+  "word": "is",
+  "start": 16.8,
+  "end": 16.89
+ },
+ {
+  "word": "the",
+  "start": 16.89,
+  "end": 16.96
+ },
+ {
+  "word": "payoff",
+  "start": 16.96,
+  "end": 17.49
+ },
+ {
+  "word": "roughly",
+  "start": 17.49,
+  "end": 17.73
+ },
+ {
+  "word": "eighty-two",
+  "start": 17.73,
+  "end": 18.47
+ },
+ {
+  "word": "percent",
+  "start": 18.47,
+  "end": 18.93
+ },
+ {
+  "word": "of",
+  "start": 18.93,
+  "end": 19.0
+ },
+ {
+  "word": "the",
+  "start": 19.0,
+  "end": 19.07
+ },
+ {
+  "word": "damage",
+  "start": 19.07,
+  "end": 19.54
+ },
+ {
+  "word": "hit",
+  "start": 19.54,
+  "end": 19.73
+ },
+ {
+  "word": "traders",
+  "start": 19.73,
+  "end": 20.16
+ },
+ {
+  "word": "betting",
+  "start": 20.16,
+  "end": 20.54
+ },
+ {
+  "word": "on",
+  "start": 20.54,
+  "end": 20.64
+ },
+ {
+  "word": "another",
+  "start": 20.64,
+  "end": 20.89
+ },
+ {
+  "word": "fall",
+  "start": 20.89,
+  "end": 21.34
+ },
+ {
+  "word": "Bitcoin",
+  "start": 21.5,
+  "end": 21.87
+ },
+ {
+  "word": "liquidations",
+  "start": 21.87,
+  "end": 22.4
+ },
+ {
+  "word": "alone",
+  "start": 22.4,
+  "end": 22.93
+ },
+ {
+  "word": "reached",
+  "start": 22.93,
+  "end": 23.26
+ },
+ {
+  "word": "about",
+  "start": 23.26,
+  "end": 23.51
+ },
+ {
+  "word": "ninety-one",
+  "start": 23.51,
+  "end": 24.26
+ },
+ {
+  "word": "million",
+  "start": 24.26,
+  "end": 24.8
+ },
+ {
+  "word": "dollars",
+  "start": 24.8,
+  "end": 25.22
+ },
+ {
+  "word": "while",
+  "start": 25.22,
+  "end": 25.48
+ },
+ {
+  "word": "Ether",
+  "start": 25.48,
+  "end": 25.91
+ },
+ {
+  "word": "added",
+  "start": 25.91,
+  "end": 26.22
+ },
+ {
+  "word": "nearly",
+  "start": 26.22,
+  "end": 26.63
+ },
+ {
+  "word": "eighteen",
+  "start": 26.63,
+  "end": 27.12
+ },
+ {
+  "word": "million",
+  "start": 27.12,
+  "end": 27.6
+ },
+ {
+  "word": "Bitcoin",
+  "start": 27.6,
+  "end": 27.99
+ },
+ {
+  "word": "pushed",
+  "start": 27.99,
+  "end": 28.21
+ },
+ {
+  "word": "back",
+  "start": 28.21,
+  "end": 28.46
+ },
+ {
+  "word": "toward",
+  "start": 28.46,
+  "end": 28.75
+ },
+ {
+  "word": "forty-eight",
+  "start": 28.75,
+  "end": 29.27
+ },
+ {
+  "word": "thousand",
+  "start": 29.27,
+  "end": 29.71
+ },
+ {
+  "word": "dollars",
+  "start": 29.71,
+  "end": 30.24
+ },
+ {
+  "word": "up",
+  "start": 30.24,
+  "end": 30.39
+ },
+ {
+  "word": "roughly",
+  "start": 30.39,
+  "end": 30.67
+ },
+ {
+  "word": "three",
+  "start": 30.67,
+  "end": 31.01
+ },
+ {
+  "word": "percent",
+  "start": 31.01,
+  "end": 31.46
+ },
+ {
+  "word": "in",
+  "start": 31.46,
+  "end": 31.54
+ },
+ {
+  "word": "a",
+  "start": 31.54,
+  "end": 31.58
+ },
+ {
+  "word": "day",
+  "start": 31.58,
+  "end": 31.97
+ },
+ {
+  "word": "and",
+  "start": 31.97,
+  "end": 32.35
+ },
+ {
+  "word": "Ether",
+  "start": 32.35,
+  "end": 32.71
+ },
+ {
+  "word": "rose",
+  "start": 32.71,
+  "end": 32.98
+ },
+ {
+  "word": "more",
+  "start": 32.98,
+  "end": 33.13
+ },
+ {
+  "word": "than",
+  "start": 33.13,
+  "end": 33.23
+ },
+ {
+  "word": "two",
+  "start": 33.23,
+  "end": 33.51
+ },
+ {
+  "word": "percent",
+  "start": 33.51,
+  "end": 34.09
+ },
+ {
+  "word": "After",
+  "start": 34.09,
+  "end": 34.31
+ },
+ {
+  "word": "weeks",
+  "start": 34.31,
+  "end": 34.8
+ },
+ {
+  "word": "of",
+  "start": 34.8,
+  "end": 34.96
+ },
+ {
+  "word": "long",
+  "start": 34.96,
+  "end": 35.29
+ },
+ {
+  "word": "traders",
+  "start": 35.29,
+  "end": 35.63
+ },
+ {
+  "word": "getting",
+  "start": 35.63,
+  "end": 35.81
+ },
+ {
+  "word": "flushed",
+  "start": 35.81,
+  "end": 36.21
+ },
+ {
+  "word": "out",
+  "start": 36.21,
+  "end": 36.49
+ },
+ {
+  "word": "the",
+  "start": 36.49,
+  "end": 36.6
+ },
+ {
+  "word": "squeeze",
+  "start": 36.6,
+  "end": 37.05
+ },
+ {
+  "word": "suddenly",
+  "start": 37.05,
+  "end": 37.39
+ },
+ {
+  "word": "flipped",
+  "start": 37.39,
+  "end": 37.76
+ },
+ {
+  "word": "sides",
+  "start": 37.76,
+  "end": 38.31
+ },
+ {
+  "word": "One",
+  "start": 38.31,
+  "end": 38.57
+ },
+ {
+  "word": "single",
+  "start": 38.57,
+  "end": 39.05
+ },
+ {
+  "word": "liquidation",
+  "start": 39.05,
+  "end": 39.59
+ },
+ {
+  "word": "topped",
+  "start": 39.59,
+  "end": 39.85
+ },
+ {
+  "word": "nine",
+  "start": 39.85,
+  "end": 40.31
+ },
+ {
+  "word": "point",
+  "start": 40.31,
+  "end": 40.56
+ },
+ {
+  "word": "five",
+  "start": 40.56,
+  "end": 40.82
+ },
+ {
+  "word": "million",
+  "start": 40.82,
+  "end": 41.4
+ },
+ {
+  "word": "dollars",
+  "start": 41.4,
+  "end": 41.86
+ },
+ {
+  "word": "That",
+  "start": 41.98,
+  "end": 42.13
+ },
+ {
+  "word": "flip",
+  "start": 42.13,
+  "end": 42.39
+ },
+ {
+  "word": "matters",
+  "start": 42.39,
+  "end": 42.85
+ },
+ {
+  "word": "because",
+  "start": 42.85,
+  "end": 43.23
+ },
+ {
+  "word": "crowded",
+  "start": 43.23,
+  "end": 43.69
+ },
+ {
+  "word": "shorts",
+  "start": 43.69,
+  "end": 44.07
+ },
+ {
+  "word": "can",
+  "start": 44.07,
+  "end": 44.27
+ },
+ {
+  "word": "fuel",
+  "start": 44.27,
+  "end": 44.55
+ },
+ {
+  "word": "a",
+  "start": 44.55,
+  "end": 44.58
+ },
+ {
+  "word": "fast",
+  "start": 44.58,
+  "end": 45.09
+ },
+ {
+  "word": "bounce",
+  "start": 45.09,
+  "end": 45.47
+ },
+ {
+  "word": "when",
+  "start": 45.47,
+  "end": 45.65
+ },
+ {
+  "word": "price",
+  "start": 45.65,
+  "end": 46.0
+ },
+ {
+  "word": "refuses",
+  "start": 46.0,
+  "end": 46.65
+ },
+ {
+  "word": "to",
+  "start": 46.65,
+  "end": 46.73
+ },
+ {
+  "word": "break",
+  "start": 46.73,
+  "end": 46.99
+ },
+ {
+  "word": "down",
+  "start": 46.99,
+  "end": 47.24
+ },
+ {
+  "word": "again",
+  "start": 47.24,
+  "end": 47.51
+ },
+ {
+  "word": "So",
+  "start": 47.69,
+  "end": 47.99
+ },
+ {
+  "word": "is",
+  "start": 48.08,
+  "end": 48.18
+ },
+ {
+  "word": "this",
+  "start": 48.18,
+  "end": 48.31
+ },
+ {
+  "word": "a",
+  "start": 48.31,
+  "end": 48.35
+ },
+ {
+  "word": "real",
+  "start": 48.35,
+  "end": 48.72
+ },
+ {
+  "word": "reversal",
+  "start": 48.72,
+  "end": 49.36
+ },
+ {
+  "word": "or",
+  "start": 49.36,
+  "end": 49.6
+ },
+ {
+  "word": "just",
+  "start": 49.6,
+  "end": 49.94
+ },
+ {
+  "word": "shorts",
+  "start": 49.94,
+  "end": 50.29
+ },
+ {
+  "word": "getting",
+  "start": 50.29,
+  "end": 50.5
+ },
+ {
+  "word": "trapped",
+  "start": 50.5,
+  "end": 50.98
+ },
+ {
+  "word": "before",
+  "start": 50.98,
+  "end": 51.21
+ },
+ {
+  "word": "the",
+  "start": 51.21,
+  "end": 51.27
+ },
+ {
+  "word": "next",
+  "start": 51.27,
+  "end": 51.47
+ },
+ {
+  "word": "drop",
+  "start": 51.47,
+  "end": 52.0
+ },
+ {
+  "word": "Not",
+  "start": 52.0,
+  "end": 52.38
+ },
+ {
+  "word": "financial",
+  "start": 52.38,
+  "end": 52.84
+ },
+ {
+  "word": "advice",
+  "start": 52.84,
+  "end": 53.29
+ }
+]
