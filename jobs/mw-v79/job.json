@@ -1,0 +1,12 @@
+{
+ "composition": "MwV79",
+ "durationInFrames": 1701,
+ "fps": 30,
+ "height": 1280,
+ "job": "mw-v79",
+ "output": "market-wire-79-dell-crashed-15-percent.mp4",
+ "render": {"concurrency": 3, "gl": "swangle", "scale": 1.5},
+ "stills": {"frames": [15,90,150,270,360,480,600,720,840,960,1080,1200,1320,1440,1560,1650,1695], "scale": 0.4},
+ "video": "MARKET WIRE #79 — Dell Crashed 15% in Two Days (Fri close $300.80 -8.85%)",
+ "width": 720
+}

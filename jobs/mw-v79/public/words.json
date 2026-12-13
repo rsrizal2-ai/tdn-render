@@ -1,0 +1,827 @@
+[
+ {
+  "word": "Dell",
+  "start": 0.0,
+  "end": 0.31
+ },
+ {
+  "word": "crashed",
+  "start": 0.31,
+  "end": 0.68
+ },
+ {
+  "word": "fifteen",
+  "start": 0.68,
+  "end": 1.26
+ },
+ {
+  "word": "percent",
+  "start": 1.26,
+  "end": 1.64
+ },
+ {
+  "word": "in",
+  "start": 1.64,
+  "end": 1.73
+ },
+ {
+  "word": "two",
+  "start": 1.73,
+  "end": 1.91
+ },
+ {
+  "word": "days",
+  "start": 1.91,
+  "end": 2.32
+ },
+ {
+  "word": "and",
+  "start": 2.32,
+  "end": 2.59
+ },
+ {
+  "word": "the",
+  "start": 2.59,
+  "end": 2.65
+ },
+ {
+  "word": "reason",
+  "start": 2.65,
+  "end": 3.17
+ },
+ {
+  "word": "is",
+  "start": 3.17,
+  "end": 3.37
+ },
+ {
+  "word": "a",
+  "start": 3.37,
+  "end": 3.43
+ },
+ {
+  "word": "sixty-nine",
+  "start": 3.43,
+  "end": 4.2
+ },
+ {
+  "word": "billion",
+  "start": 4.2,
+  "end": 4.81
+ },
+ {
+  "word": "dollar",
+  "start": 4.81,
+  "end": 5.16
+ },
+ {
+  "word": "AI",
+  "start": 5.16,
+  "end": 5.5
+ },
+ {
+  "word": "data",
+  "start": 5.5,
+  "end": 5.79
+ },
+ {
+  "word": "center",
+  "start": 5.79,
+  "end": 6.11
+ },
+ {
+  "word": "that",
+  "start": 6.11,
+  "end": 6.33
+ },
+ {
+  "word": "just",
+  "start": 6.33,
+  "end": 6.58
+ },
+ {
+  "word": "froze",
+  "start": 6.58,
+  "end": 7.05
+ },
+ {
+  "word": "Friday",
+  "start": 7.2,
+  "end": 7.72
+ },
+ {
+  "word": "Dell",
+  "start": 7.72,
+  "end": 8.02
+ },
+ {
+  "word": "closed",
+  "start": 8.02,
+  "end": 8.37
+ },
+ {
+  "word": "at",
+  "start": 8.37,
+  "end": 8.5
+ },
+ {
+  "word": "three",
+  "start": 8.5,
+  "end": 8.8
+ },
+ {
+  "word": "hundred",
+  "start": 8.8,
+  "end": 9.03
+ },
+ {
+  "word": "dollars",
+  "start": 9.03,
+  "end": 9.36
+ },
+ {
+  "word": "and",
+  "start": 9.36,
+  "end": 9.54
+ },
+ {
+  "word": "eighty",
+  "start": 9.54,
+  "end": 9.78
+ },
+ {
+  "word": "cents",
+  "start": 9.78,
+  "end": 10.15
+ },
+ {
+  "word": "down",
+  "start": 10.15,
+  "end": 10.58
+ },
+ {
+  "word": "eight",
+  "start": 10.69,
+  "end": 10.89
+ },
+ {
+  "word": "point",
+  "start": 10.89,
+  "end": 11.23
+ },
+ {
+  "word": "eight",
+  "start": 11.23,
+  "end": 11.4
+ },
+ {
+  "word": "five",
+  "start": 11.4,
+  "end": 11.69
+ },
+ {
+  "word": "percent",
+  "start": 11.69,
+  "end": 12.16
+ },
+ {
+  "word": "after",
+  "start": 12.16,
+  "end": 12.39
+ },
+ {
+  "word": "falling",
+  "start": 12.39,
+  "end": 12.66
+ },
+ {
+  "word": "six",
+  "start": 12.66,
+  "end": 12.99
+ },
+ {
+  "word": "point",
+  "start": 12.99,
+  "end": 13.22
+ },
+ {
+  "word": "seven",
+  "start": 13.22,
+  "end": 13.52
+ },
+ {
+  "word": "nine",
+  "start": 13.52,
+  "end": 13.85
+ },
+ {
+  "word": "percent",
+  "start": 13.85,
+  "end": 14.16
+ },
+ {
+  "word": "on",
+  "start": 14.16,
+  "end": 14.27
+ },
+ {
+  "word": "Thursday",
+  "start": 14.27,
+  "end": 14.69
+ },
+ {
+  "word": "That",
+  "start": 14.69,
+  "end": 14.93
+ },
+ {
+  "word": "is",
+  "start": 14.93,
+  "end": 15.08
+ },
+ {
+  "word": "fifteen",
+  "start": 15.08,
+  "end": 15.77
+ },
+ {
+  "word": "percent",
+  "start": 15.77,
+  "end": 16.14
+ },
+ {
+  "word": "gone",
+  "start": 16.14,
+  "end": 16.49
+ },
+ {
+  "word": "in",
+  "start": 16.49,
+  "end": 16.71
+ },
+ {
+  "word": "two",
+  "start": 16.71,
+  "end": 17.06
+ },
+ {
+  "word": "sessions",
+  "start": 17.06,
+  "end": 17.59
+ },
+ {
+  "word": "The",
+  "start": 17.71,
+  "end": 17.79
+ },
+ {
+  "word": "trigger",
+  "start": 17.79,
+  "end": 18.13
+ },
+ {
+  "word": "Nvidia-backed",
+  "start": 18.3,
+  "end": 19.13
+ },
+ {
+  "word": "Nscale",
+  "start": 19.13,
+  "end": 19.78
+ },
+ {
+  "word": "paused",
+  "start": 19.78,
+  "end": 20.28
+ },
+ {
+  "word": "construction",
+  "start": 20.28,
+  "end": 20.88
+ },
+ {
+  "word": "at",
+  "start": 20.88,
+  "end": 20.97
+ },
+ {
+  "word": "its",
+  "start": 20.97,
+  "end": 21.1
+ },
+ {
+  "word": "West",
+  "start": 21.1,
+  "end": 21.39
+ },
+ {
+  "word": "Virginia",
+  "start": 21.39,
+  "end": 21.75
+ },
+ {
+  "word": "campus",
+  "start": 21.75,
+  "end": 22.17
+ },
+ {
+  "word": "while",
+  "start": 22.17,
+  "end": 22.39
+ },
+ {
+  "word": "it",
+  "start": 22.39,
+  "end": 22.51
+ },
+ {
+  "word": "hunts",
+  "start": 22.51,
+  "end": 22.77
+ },
+ {
+  "word": "for",
+  "start": 22.77,
+  "end": 22.89
+ },
+ {
+  "word": "full",
+  "start": 22.89,
+  "end": 23.23
+ },
+ {
+  "word": "project",
+  "start": 23.23,
+  "end": 23.64
+ },
+ {
+  "word": "financing",
+  "start": 23.64,
+  "end": 24.16
+ },
+ {
+  "word": "Dell",
+  "start": 24.37,
+  "end": 24.66
+ },
+ {
+  "word": "is",
+  "start": 24.66,
+  "end": 24.8
+ },
+ {
+  "word": "not",
+  "start": 24.8,
+  "end": 25.24
+ },
+ {
+  "word": "just",
+  "start": 25.24,
+  "end": 25.45
+ },
+ {
+  "word": "watching",
+  "start": 25.45,
+  "end": 25.79
+ },
+ {
+  "word": "from",
+  "start": 25.79,
+  "end": 25.92
+ },
+ {
+  "word": "the",
+  "start": 25.92,
+  "end": 25.98
+ },
+ {
+  "word": "sidelines",
+  "start": 25.98,
+  "end": 26.52
+ },
+ {
+  "word": "It",
+  "start": 26.66,
+  "end": 26.77
+ },
+ {
+  "word": "invested",
+  "start": 26.77,
+  "end": 27.32
+ },
+ {
+  "word": "in",
+  "start": 27.32,
+  "end": 27.42
+ },
+ {
+  "word": "Nscale",
+  "start": 27.42,
+  "end": 28.13
+ },
+ {
+  "word": "supplies",
+  "start": 28.13,
+  "end": 28.57
+ },
+ {
+  "word": "its",
+  "start": 28.57,
+  "end": 28.75
+ },
+ {
+  "word": "servers",
+  "start": 28.75,
+  "end": 29.25
+ },
+ {
+  "word": "and",
+  "start": 29.25,
+  "end": 29.58
+ },
+ {
+  "word": "its",
+  "start": 29.58,
+  "end": 29.71
+ },
+ {
+  "word": "finance",
+  "start": 29.71,
+  "end": 30.16
+ },
+ {
+  "word": "arm",
+  "start": 30.16,
+  "end": 30.37
+ },
+ {
+  "word": "holds",
+  "start": 30.37,
+  "end": 30.58
+ },
+ {
+  "word": "about",
+  "start": 30.58,
+  "end": 30.89
+ },
+ {
+  "word": "two",
+  "start": 30.89,
+  "end": 31.17
+ },
+ {
+  "word": "point",
+  "start": 31.17,
+  "end": 31.46
+ },
+ {
+  "word": "five",
+  "start": 31.46,
+  "end": 31.85
+ },
+ {
+  "word": "four",
+  "start": 31.85,
+  "end": 32.11
+ },
+ {
+  "word": "billion",
+  "start": 32.11,
+  "end": 32.74
+ },
+ {
+  "word": "dollars",
+  "start": 32.74,
+  "end": 33.15
+ },
+ {
+  "word": "in",
+  "start": 33.15,
+  "end": 33.25
+ },
+ {
+  "word": "lease",
+  "start": 33.25,
+  "end": 33.59
+ },
+ {
+  "word": "commitments",
+  "start": 33.59,
+  "end": 34.08
+ },
+ {
+  "word": "for",
+  "start": 34.21,
+  "end": 34.29
+ },
+ {
+  "word": "projects",
+  "start": 34.29,
+  "end": 34.72
+ },
+ {
+  "word": "in",
+  "start": 34.72,
+  "end": 34.88
+ },
+ {
+  "word": "Texas",
+  "start": 34.88,
+  "end": 35.42
+ },
+ {
+  "word": "and",
+  "start": 35.42,
+  "end": 35.55
+ },
+ {
+  "word": "North",
+  "start": 35.55,
+  "end": 35.74
+ },
+ {
+  "word": "Carolina",
+  "start": 35.74,
+  "end": 36.31
+ },
+ {
+  "word": "Nscale",
+  "start": 36.52,
+  "end": 36.93
+ },
+ {
+  "word": "says",
+  "start": 36.93,
+  "end": 37.2
+ },
+ {
+  "word": "work",
+  "start": 37.2,
+  "end": 37.44
+ },
+ {
+  "word": "resumes",
+  "start": 37.44,
+  "end": 37.86
+ },
+ {
+  "word": "once",
+  "start": 37.86,
+  "end": 38.24
+ },
+ {
+  "word": "financing",
+  "start": 38.24,
+  "end": 38.75
+ },
+ {
+  "word": "closes",
+  "start": 38.75,
+  "end": 39.35
+ },
+ {
+  "word": "expected",
+  "start": 39.35,
+  "end": 39.81
+ },
+ {
+  "word": "in",
+  "start": 39.81,
+  "end": 40.13
+ },
+ {
+  "word": "early",
+  "start": 40.13,
+  "end": 40.42
+ },
+ {
+  "word": "twenty",
+  "start": 40.42,
+  "end": 40.68
+ },
+ {
+  "word": "twenty-seven",
+  "start": 40.68,
+  "end": 41.26
+ },
+ {
+  "word": "and",
+  "start": 41.26,
+  "end": 41.64
+ },
+ {
+  "word": "denies",
+  "start": 41.64,
+  "end": 42.17
+ },
+ {
+  "word": "it",
+  "start": 42.17,
+  "end": 42.25
+ },
+ {
+  "word": "is",
+  "start": 42.25,
+  "end": 42.35
+ },
+ {
+  "word": "selling",
+  "start": 42.35,
+  "end": 42.79
+ },
+ {
+  "word": "the",
+  "start": 42.79,
+  "end": 42.85
+ },
+ {
+  "word": "site",
+  "start": 42.85,
+  "end": 43.27
+ },
+ {
+  "word": "But",
+  "start": 43.27,
+  "end": 43.61
+ },
+ {
+  "word": "Nvidia",
+  "start": 43.61,
+  "end": 44.19
+ },
+ {
+  "word": "also",
+  "start": 44.19,
+  "end": 44.55
+ },
+ {
+  "word": "plans",
+  "start": 44.55,
+  "end": 44.87
+ },
+ {
+  "word": "to",
+  "start": 44.87,
+  "end": 44.93
+ },
+ {
+  "word": "keep",
+  "start": 44.93,
+  "end": 45.25
+ },
+ {
+  "word": "ownership",
+  "start": 45.25,
+  "end": 45.77
+ },
+ {
+  "word": "of",
+  "start": 45.77,
+  "end": 45.92
+ },
+ {
+  "word": "AI",
+  "start": 45.92,
+  "end": 46.28
+ },
+ {
+  "word": "systems",
+  "start": 46.28,
+  "end": 46.77
+ },
+ {
+  "word": "for",
+  "start": 46.77,
+  "end": 46.94
+ },
+ {
+  "word": "some",
+  "start": 46.94,
+  "end": 47.16
+ },
+ {
+  "word": "cloud",
+  "start": 47.16,
+  "end": 47.46
+ },
+ {
+  "word": "providers",
+  "start": 47.46,
+  "end": 48.07
+ },
+ {
+  "word": "squeezing",
+  "start": 48.07,
+  "end": 48.68
+ },
+ {
+  "word": "server",
+  "start": 48.68,
+  "end": 48.99
+ },
+ {
+  "word": "makers",
+  "start": 48.99,
+  "end": 49.33
+ },
+ {
+  "word": "like",
+  "start": 49.33,
+  "end": 49.47
+ },
+ {
+  "word": "Dell",
+  "start": 49.47,
+  "end": 49.87
+ },
+ {
+  "word": "Even",
+  "start": 50.0,
+  "end": 50.16
+ },
+ {
+  "word": "a",
+  "start": 50.16,
+  "end": 50.19
+ },
+ {
+  "word": "record",
+  "start": 50.19,
+  "end": 50.68
+ },
+ {
+  "word": "one",
+  "start": 50.68,
+  "end": 51.03
+ },
+ {
+  "word": "hundred",
+  "start": 51.03,
+  "end": 51.34
+ },
+ {
+  "word": "thirty-two",
+  "start": 51.34,
+  "end": 51.89
+ },
+ {
+  "word": "billion",
+  "start": 51.89,
+  "end": 52.43
+ },
+ {
+  "word": "dollar",
+  "start": 52.43,
+  "end": 52.76
+ },
+ {
+  "word": "AI",
+  "start": 52.76,
+  "end": 53.07
+ },
+ {
+  "word": "backlog",
+  "start": 53.07,
+  "end": 53.64
+ },
+ {
+  "word": "could",
+  "start": 53.64,
+  "end": 53.91
+ },
+ {
+  "word": "not",
+  "start": 53.91,
+  "end": 54.3
+ },
+ {
+  "word": "stop",
+  "start": 54.3,
+  "end": 54.62
+ },
+ {
+  "word": "this",
+  "start": 54.62,
+  "end": 54.81
+ },
+ {
+  "word": "selloff",
+  "start": 54.81,
+  "end": 55.24
+ },
+ {
+  "word": "Not",
+  "start": 55.41,
+  "end": 55.7
+ },
+ {
+  "word": "financial",
+  "start": 55.7,
+  "end": 56.16
+ },
+ {
+  "word": "advice",
+  "start": 56.16,
+  "end": 56.62
+ }
+]
