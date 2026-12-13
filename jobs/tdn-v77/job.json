@@ -1,0 +1,33 @@
+{
+ "composition": "TdnV77",
+ "durationInFrames": 1823,
+ "fps": 30,
+ "height": 1280,
+ "job": "tdn-v77",
+ "output": "tdn-77-36-hours-on-gas-canisters.mp4",
+ "render": {
+  "concurrency": 3,
+  "gl": "swangle",
+  "scale": 1.5
+ },
+ "stills": {
+  "frames": [
+   15,
+   180,
+   330,
+   480,
+   660,
+   840,
+   1020,
+   1200,
+   1320,
+   1470,
+   1620,
+   1740,
+   1810
+  ],
+  "scale": 0.4
+ },
+ "video": "TDN #77 \u2014 36 Hours on Gas Canisters",
+ "width": 720
+}

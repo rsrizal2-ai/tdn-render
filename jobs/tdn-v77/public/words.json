@@ -1,0 +1,967 @@
+[
+ {
+  "word": "Thirty-six",
+  "start": 0.0,
+  "end": 0.47
+ },
+ {
+  "word": "hours",
+  "start": 0.47,
+  "end": 0.74
+ },
+ {
+  "word": "adrift",
+  "start": 0.74,
+  "end": 1.13
+ },
+ {
+  "word": "on",
+  "start": 1.13,
+  "end": 1.38
+ },
+ {
+  "word": "gas",
+  "start": 1.38,
+  "end": 1.68
+ },
+ {
+  "word": "canisters",
+  "start": 1.68,
+  "end": 2.3
+ },
+ {
+  "word": "and",
+  "start": 2.3,
+  "end": 2.42
+ },
+ {
+  "word": "planks",
+  "start": 2.42,
+  "end": 2.92
+ },
+ {
+  "word": "that",
+  "start": 2.92,
+  "end": 3.22
+ },
+ {
+  "word": "is",
+  "start": 3.22,
+  "end": 3.31
+ },
+ {
+  "word": "how",
+  "start": 3.31,
+  "end": 3.44
+ },
+ {
+  "word": "ten",
+  "start": 3.44,
+  "end": 3.85
+ },
+ {
+  "word": "fishermen",
+  "start": 3.85,
+  "end": 4.26
+ },
+ {
+  "word": "survived",
+  "start": 4.26,
+  "end": 4.76
+ },
+ {
+  "word": "after",
+  "start": 4.76,
+  "end": 4.96
+ },
+ {
+  "word": "their",
+  "start": 4.96,
+  "end": 5.07
+ },
+ {
+  "word": "boat",
+  "start": 5.07,
+  "end": 5.36
+ },
+ {
+  "word": "sank",
+  "start": 5.36,
+  "end": 5.66
+ },
+ {
+  "word": "off",
+  "start": 5.66,
+  "end": 5.81
+ },
+ {
+  "word": "Brazil",
+  "start": 5.81,
+  "end": 6.38
+ },
+ {
+  "word": "But",
+  "start": 6.38,
+  "end": 6.61
+ },
+ {
+  "word": "fifteen",
+  "start": 6.61,
+  "end": 7.27
+ },
+ {
+  "word": "crewmates",
+  "start": 7.27,
+  "end": 7.7
+ },
+ {
+  "word": "are",
+  "start": 7.7,
+  "end": 7.77
+ },
+ {
+  "word": "still",
+  "start": 7.77,
+  "end": 8.19
+ },
+ {
+  "word": "missing",
+  "start": 8.19,
+  "end": 8.61
+ },
+ {
+  "word": "and",
+  "start": 8.61,
+  "end": 8.96
+ },
+ {
+  "word": "what",
+  "start": 8.96,
+  "end": 9.09
+ },
+ {
+  "word": "happened",
+  "start": 9.09,
+  "end": 9.33
+ },
+ {
+  "word": "in",
+  "start": 9.33,
+  "end": 9.39
+ },
+ {
+  "word": "the",
+  "start": 9.39,
+  "end": 9.46
+ },
+ {
+  "word": "first",
+  "start": 9.46,
+  "end": 9.81
+ },
+ {
+  "word": "minute",
+  "start": 9.81,
+  "end": 10.32
+ },
+ {
+  "word": "explains",
+  "start": 10.32,
+  "end": 10.73
+ },
+ {
+  "word": "why",
+  "start": 10.73,
+  "end": 11.02
+ },
+ {
+  "word": "The",
+  "start": 11.19,
+  "end": 11.38
+ },
+ {
+  "word": "tuna",
+  "start": 11.38,
+  "end": 11.64
+ },
+ {
+  "word": "boat",
+  "start": 11.64,
+  "end": 11.94
+ },
+ {
+  "word": "Alalunga",
+  "start": 11.94,
+  "end": 12.44
+ },
+ {
+  "word": "V",
+  "start": 12.44,
+  "end": 12.78
+ },
+ {
+  "word": "had",
+  "start": 12.78,
+  "end": 13.13
+ },
+ {
+  "word": "twenty-five",
+  "start": 13.13,
+  "end": 13.73
+ },
+ {
+  "word": "people",
+  "start": 13.73,
+  "end": 14.01
+ },
+ {
+  "word": "aboard",
+  "start": 14.01,
+  "end": 14.47
+ },
+ {
+  "word": "It",
+  "start": 14.47,
+  "end": 14.53
+ },
+ {
+  "word": "had",
+  "start": 14.53,
+  "end": 14.63
+ },
+ {
+  "word": "left",
+  "start": 14.63,
+  "end": 14.9
+ },
+ {
+  "word": "Itaja",
+  "start": 14.9,
+  "end": 15.45
+ },
+ {
+  "word": "about",
+  "start": 15.45,
+  "end": 15.64
+ },
+ {
+  "word": "a",
+  "start": 15.64,
+  "end": 15.67
+ },
+ {
+  "word": "month",
+  "start": 15.67,
+  "end": 15.96
+ },
+ {
+  "word": "earlier",
+  "start": 15.96,
+  "end": 16.42
+ },
+ {
+  "word": "and",
+  "start": 16.42,
+  "end": 16.62
+ },
+ {
+  "word": "was",
+  "start": 16.62,
+  "end": 16.75
+ },
+ {
+  "word": "heading",
+  "start": 16.75,
+  "end": 17.02
+ },
+ {
+  "word": "back",
+  "start": 17.02,
+  "end": 17.28
+ },
+ {
+  "word": "to",
+  "start": 17.28,
+  "end": 17.42
+ },
+ {
+  "word": "unload",
+  "start": 17.42,
+  "end": 17.72
+ },
+ {
+  "word": "its",
+  "start": 17.72,
+  "end": 17.84
+ },
+ {
+  "word": "catch",
+  "start": 17.84,
+  "end": 18.19
+ },
+ {
+  "word": "when",
+  "start": 18.19,
+  "end": 18.52
+ },
+ {
+  "word": "a",
+  "start": 18.52,
+  "end": 18.57
+ },
+ {
+  "word": "storm",
+  "start": 18.57,
+  "end": 19.0
+ },
+ {
+  "word": "hit",
+  "start": 19.0,
+  "end": 19.2
+ },
+ {
+  "word": "off",
+  "start": 19.2,
+  "end": 19.37
+ },
+ {
+  "word": "Rio",
+  "start": 19.37,
+  "end": 19.61
+ },
+ {
+  "word": "Grande",
+  "start": 19.61,
+  "end": 19.93
+ },
+ {
+  "word": "do",
+  "start": 19.93,
+  "end": 20.02
+ },
+ {
+  "word": "Sul",
+  "start": 20.02,
+  "end": 20.47
+ },
+ {
+  "word": "roughly",
+  "start": 20.47,
+  "end": 20.86
+ },
+ {
+  "word": "seventy",
+  "start": 20.86,
+  "end": 21.35
+ },
+ {
+  "word": "kilometres",
+  "start": 21.35,
+  "end": 21.82
+ },
+ {
+  "word": "from",
+  "start": 21.82,
+  "end": 21.94
+ },
+ {
+  "word": "shore",
+  "start": 21.94,
+  "end": 22.29
+ },
+ {
+  "word": "on",
+  "start": 22.29,
+  "end": 22.41
+ },
+ {
+  "word": "Wednesday",
+  "start": 22.41,
+  "end": 22.93
+ },
+ {
+  "word": "One",
+  "start": 22.93,
+  "end": 23.18
+ },
+ {
+  "word": "survivor",
+  "start": 23.18,
+  "end": 23.7
+ },
+ {
+  "word": "aged",
+  "start": 23.7,
+  "end": 24.01
+ },
+ {
+  "word": "twenty-six",
+  "start": 24.01,
+  "end": 24.82
+ },
+ {
+  "word": "said",
+  "start": 24.82,
+  "end": 24.97
+ },
+ {
+  "word": "it",
+  "start": 24.97,
+  "end": 25.09
+ },
+ {
+  "word": "capsized",
+  "start": 25.09,
+  "end": 25.67
+ },
+ {
+  "word": "in",
+  "start": 25.67,
+  "end": 25.74
+ },
+ {
+  "word": "about",
+  "start": 25.74,
+  "end": 25.92
+ },
+ {
+  "word": "a",
+  "start": 25.92,
+  "end": 25.96
+ },
+ {
+  "word": "minute",
+  "start": 25.96,
+  "end": 26.64
+ },
+ {
+  "word": "He",
+  "start": 26.64,
+  "end": 26.72
+ },
+ {
+  "word": "was",
+  "start": 26.72,
+  "end": 26.84
+ },
+ {
+  "word": "asleep",
+  "start": 26.84,
+  "end": 27.44
+ },
+ {
+  "word": "woke",
+  "start": 27.44,
+  "end": 27.73
+ },
+ {
+  "word": "suddenly",
+  "start": 27.73,
+  "end": 28.17
+ },
+ {
+  "word": "and",
+  "start": 28.17,
+  "end": 28.4
+ },
+ {
+  "word": "ran",
+  "start": 28.4,
+  "end": 28.92
+ },
+ {
+  "word": "as",
+  "start": 28.92,
+  "end": 29.04
+ },
+ {
+  "word": "seawater",
+  "start": 29.04,
+  "end": 29.63
+ },
+ {
+  "word": "poured",
+  "start": 29.63,
+  "end": 30.02
+ },
+ {
+  "word": "into",
+  "start": 30.02,
+  "end": 30.19
+ },
+ {
+  "word": "the",
+  "start": 30.19,
+  "end": 30.26
+ },
+ {
+  "word": "galley",
+  "start": 30.26,
+  "end": 30.66
+ },
+ {
+  "word": "Life",
+  "start": 30.81,
+  "end": 31.0
+ },
+ {
+  "word": "jackets",
+  "start": 31.0,
+  "end": 31.41
+ },
+ {
+  "word": "and",
+  "start": 31.41,
+  "end": 31.53
+ },
+ {
+  "word": "lifeboats",
+  "start": 31.53,
+  "end": 32.04
+ },
+ {
+  "word": "were",
+  "start": 32.04,
+  "end": 32.19
+ },
+ {
+  "word": "aboard",
+  "start": 32.19,
+  "end": 32.53
+ },
+ {
+  "word": "he",
+  "start": 32.53,
+  "end": 32.63
+ },
+ {
+  "word": "said",
+  "start": 32.63,
+  "end": 32.9
+ },
+ {
+  "word": "but",
+  "start": 32.9,
+  "end": 33.12
+ },
+ {
+  "word": "the",
+  "start": 33.12,
+  "end": 33.27
+ },
+ {
+  "word": "storm",
+  "start": 33.27,
+  "end": 33.7
+ },
+ {
+  "word": "made",
+  "start": 33.7,
+  "end": 33.86
+ },
+ {
+  "word": "them",
+  "start": 33.86,
+  "end": 33.99
+ },
+ {
+  "word": "impossible",
+  "start": 33.99,
+  "end": 34.82
+ },
+ {
+  "word": "to",
+  "start": 34.82,
+  "end": 34.91
+ },
+ {
+  "word": "use",
+  "start": 34.91,
+  "end": 35.32
+ },
+ {
+  "word": "The",
+  "start": 35.48,
+  "end": 35.61
+ },
+ {
+  "word": "owner",
+  "start": 35.61,
+  "end": 36.0
+ },
+ {
+  "word": "only",
+  "start": 36.0,
+  "end": 36.35
+ },
+ {
+  "word": "alerted",
+  "start": 36.35,
+  "end": 36.7
+ },
+ {
+  "word": "Brazil's",
+  "start": 36.7,
+  "end": 37.05
+ },
+ {
+  "word": "navy",
+  "start": 37.05,
+  "end": 37.44
+ },
+ {
+  "word": "on",
+  "start": 37.44,
+  "end": 37.59
+ },
+ {
+  "word": "Thursday",
+  "start": 37.59,
+  "end": 38.1
+ },
+ {
+  "word": "morning",
+  "start": 38.1,
+  "end": 38.59
+ },
+ {
+  "word": "a",
+  "start": 38.59,
+  "end": 38.74
+ },
+ {
+  "word": "day",
+  "start": 38.74,
+  "end": 39.12
+ },
+ {
+  "word": "after",
+  "start": 39.12,
+  "end": 39.37
+ },
+ {
+  "word": "contact",
+  "start": 39.37,
+  "end": 39.84
+ },
+ {
+  "word": "stopped",
+  "start": 39.84,
+  "end": 40.38
+ },
+ {
+  "word": "That",
+  "start": 40.38,
+  "end": 40.54
+ },
+ {
+  "word": "afternoon",
+  "start": 40.54,
+  "end": 41.1
+ },
+ {
+  "word": "another",
+  "start": 41.1,
+  "end": 41.53
+ },
+ {
+  "word": "fishing",
+  "start": 41.53,
+  "end": 41.86
+ },
+ {
+  "word": "vessel",
+  "start": 41.86,
+  "end": 42.15
+ },
+ {
+  "word": "spotted",
+  "start": 42.15,
+  "end": 42.57
+ },
+ {
+  "word": "ten",
+  "start": 42.57,
+  "end": 42.92
+ },
+ {
+  "word": "men",
+  "start": 42.92,
+  "end": 43.22
+ },
+ {
+  "word": "clinging",
+  "start": 43.22,
+  "end": 43.75
+ },
+ {
+  "word": "to",
+  "start": 43.75,
+  "end": 43.84
+ },
+ {
+  "word": "their",
+  "start": 43.84,
+  "end": 43.95
+ },
+ {
+  "word": "makeshift",
+  "start": 43.95,
+  "end": 44.43
+ },
+ {
+  "word": "raft",
+  "start": 44.43,
+  "end": 44.83
+ },
+ {
+  "word": "near",
+  "start": 44.83,
+  "end": 44.95
+ },
+ {
+  "word": "the",
+  "start": 44.95,
+  "end": 45.04
+ },
+ {
+  "word": "wreckage",
+  "start": 45.04,
+  "end": 45.5
+ },
+ {
+  "word": "They",
+  "start": 45.66,
+  "end": 45.77
+ },
+ {
+  "word": "reached",
+  "start": 45.77,
+  "end": 45.99
+ },
+ {
+  "word": "hospital",
+  "start": 45.99,
+  "end": 46.43
+ },
+ {
+  "word": "with",
+  "start": 46.43,
+  "end": 46.57
+ },
+ {
+  "word": "fractures",
+  "start": 46.57,
+  "end": 47.37
+ },
+ {
+  "word": "hypothermia",
+  "start": 47.37,
+  "end": 48.15
+ },
+ {
+  "word": "and",
+  "start": 48.15,
+  "end": 48.28
+ },
+ {
+  "word": "shock",
+  "start": 48.28,
+  "end": 48.8
+ },
+ {
+  "word": "and",
+  "start": 48.8,
+  "end": 49.04
+ },
+ {
+  "word": "officials",
+  "start": 49.04,
+  "end": 49.38
+ },
+ {
+  "word": "said",
+  "start": 49.38,
+  "end": 49.53
+ },
+ {
+  "word": "they",
+  "start": 49.53,
+  "end": 49.6
+ },
+ {
+  "word": "were",
+  "start": 49.6,
+  "end": 49.71
+ },
+ {
+  "word": "stable",
+  "start": 49.71,
+  "end": 50.21
+ },
+ {
+  "word": "Navy",
+  "start": 50.37,
+  "end": 50.79
+ },
+ {
+  "word": "and",
+  "start": 50.79,
+  "end": 50.97
+ },
+ {
+  "word": "air",
+  "start": 50.97,
+  "end": 51.14
+ },
+ {
+  "word": "force",
+  "start": 51.14,
+  "end": 51.38
+ },
+ {
+  "word": "crews",
+  "start": 51.38,
+  "end": 51.67
+ },
+ {
+  "word": "are",
+  "start": 51.67,
+  "end": 51.76
+ },
+ {
+  "word": "still",
+  "start": 51.76,
+  "end": 52.16
+ },
+ {
+  "word": "searching",
+  "start": 52.16,
+  "end": 52.53
+ },
+ {
+  "word": "for",
+  "start": 52.53,
+  "end": 52.62
+ },
+ {
+  "word": "the",
+  "start": 52.62,
+  "end": 52.72
+ },
+ {
+  "word": "other",
+  "start": 52.72,
+  "end": 52.86
+ },
+ {
+  "word": "fifteen",
+  "start": 52.86,
+  "end": 53.45
+ },
+ {
+  "word": "as",
+  "start": 53.45,
+  "end": 53.72
+ },
+ {
+  "word": "wind",
+  "start": 53.72,
+  "end": 54.1
+ },
+ {
+  "word": "and",
+  "start": 54.1,
+  "end": 54.22
+ },
+ {
+  "word": "currents",
+  "start": 54.22,
+  "end": 54.73
+ },
+ {
+  "word": "scatter",
+  "start": 54.73,
+  "end": 55.13
+ },
+ {
+  "word": "the",
+  "start": 55.13,
+  "end": 55.21
+ },
+ {
+  "word": "wreckage",
+  "start": 55.21,
+  "end": 55.67
+ },
+ {
+  "word": "The",
+  "start": 55.81,
+  "end": 55.88
+ },
+ {
+  "word": "navy",
+  "start": 55.88,
+  "end": 56.15
+ },
+ {
+  "word": "says",
+  "start": 56.15,
+  "end": 56.45
+ },
+ {
+  "word": "it",
+  "start": 56.45,
+  "end": 56.54
+ },
+ {
+  "word": "will",
+  "start": 56.54,
+  "end": 56.7
+ },
+ {
+  "word": "investigate",
+  "start": 56.7,
+  "end": 57.28
+ },
+ {
+  "word": "why",
+  "start": 57.28,
+  "end": 57.74
+ },
+ {
+  "word": "the",
+  "start": 57.74,
+  "end": 57.89
+ },
+ {
+  "word": "Alalunga",
+  "start": 57.89,
+  "end": 58.35
+ },
+ {
+  "word": "V",
+  "start": 58.35,
+  "end": 58.61
+ },
+ {
+  "word": "went",
+  "start": 58.61,
+  "end": 58.84
+ },
+ {
+  "word": "down",
+  "start": 58.84,
+  "end": 59.04
+ },
+ {
+  "word": "so",
+  "start": 59.04,
+  "end": 59.41
+ },
+ {
+  "word": "fast",
+  "start": 59.41,
+  "end": 59.97
+ }
+]
