@@ -23,9 +23,9 @@ const FPS = 30, LEAD = 6, TAIL = 8;
 type Ctx = { t: number; f: number };
 type Trans = "ghost" | "zoom" | "flash" | "whip";
 
-const suit: Look = { skin: "#e8b88a", body: "#1a2340", outfit: "shirt", shirt: "#24304f", hair: "short", hairColor: "#2a2a2a", shoe: "#0c0c12" };
-const man: Look = { skin: "#c98f5f", body: "#26262e", outfit: "shirt", shirt: "#33333d", hair: "short", hairColor: "#1c1c22", shoe: "#0c0c12" };
-const woman: Look = { skin: "#d9a06a", body: "#4a2436", outfit: "shirt", shirt: "#5c2c42", hair: "bob", hairColor: "#1c1c22", shoe: "#0c0c12" };
+const suit: Look = { skin: "#e8b88a", body: "#1a2340", outfit: "shirt", shirt: "#33477a", hair: "short", hairColor: "#2a2a2a", shoe: "#0c0c12" };
+const man: Look = { skin: "#c98f5f", body: "#3a3a46", outfit: "shirt", shirt: "#4c4c5c", hair: "short", hairColor: "#1c1c22", shoe: "#0c0c12" };
+const woman: Look = { skin: "#d9a06a", body: "#63304a", outfit: "shirt", shirt: "#7a3a58", hair: "bob", hairColor: "#1c1c22", shoe: "#0c0c12" };
 const player: Look = { skin: "#b97f4e", body: "#7a2a1e", outfit: "shirt", shirt: "#93392a", hair: "short", hairColor: "#14100c", shoe: "#e8e2d2" };
 
 const Scene: React.FC<{ start: number; end: number; first?: boolean; trans?: Trans; bg: string; children: (c: Ctx) => React.ReactNode }> = ({ start, end, first, trans = "ghost", bg, children }) => {
@@ -54,16 +54,16 @@ const Board: React.FC<{ p: V3; w: number; lines: { t: string; s?: number; c?: st
     for (const l of lines) { const s = l.s ?? 92; c.fillStyle = l.c ?? "#f5f7fa"; c.font = `900 ${s}px Inter, Arial`; c.fillText(l.t, W / 2, y + s / 2); y += s; }
   }} />
 );
-const B = ({ k, frame, lines, y = 11.15 }: { k: number; frame: string; lines: { t: string; s?: number; c?: string }[]; y?: number }) =>
-  k > 0.02 ? <group position={[0, y, -10.2]} scale={[k, k, 1]}><Board p={[0, 0, 0]} w={12.6} bg="#0c1424" frame={frame} lines={lines} /></group> : null;
+const B = ({ k, frame, lines, y = 10.9 }: { k: number; frame: string; lines: { t: string; s?: number; c?: string }[]; y?: number }) =>
+  k > 0.02 ? <group position={[0, y, -10.2]} scale={[k, k, 1]}><Board p={[0, 0, 0]} w={13.9} bg="#0c1424" frame={frame} lines={lines} /></group> : null;
 const pop = (t: number, a: number) => seg(t, a, a + 0.55, Easing.out(Easing.back(1.7)));
 const K = (a: number, b: number): Key[] => [{ t: a, pos: [0, 4.4, 11.6], look: [0, 4.5, -6], fov: 60 }, { t: b, pos: [0, 4.2, 10.2], look: [0, 4.5, -6], fov: 58 }];
 
 // Dusk skyline + displacement tents, muted and still. No fire, no blasts.
 const Skyline = () => (<>
-  <Box p={[0, 1.0, -11.2]} s={[32, 2.0, 0.6]} color="#14161f" line={1} />
+  <Box p={[0, 1.0, -11.2]} s={[32, 2.0, 0.6]} color="#232636" line={1} />
   {[-12, -8.6, -5.4, 5.4, 8.6, 12].map((x, i) => <group key={x}>
-    <Box p={[x, 2.4 + (i % 3) * 0.7, -11.8]} s={[2.6, 4.8 + (i % 3) * 1.4, 0.5]} color={i % 2 ? "#1d2130" : "#252a3c"} line={1} />
+    <Box p={[x, 2.4 + (i % 3) * 0.7, -11.8]} s={[2.6, 4.8 + (i % 3) * 1.4, 0.5]} color={i % 2 ? "#2e3448" : "#3a415c"} line={1} />
     {[-0.6, 0.6].map((dx) => [2.2, 3.6, 5.0].map((y) => <Box key={`${dx}-${y}`} p={[x + dx, y + (i % 3) * 0.7, -11.5]} s={[0.42, 0.55, 0.06]} color={(i + Math.round(y)) % 3 ? "#3a3f52" : "#c9a86a"} line={0} />))}
   </group>)}
   <Glow p={[0, 7.6, -11.4]} r={5.2} color="#b06a3a" o={0.28} />
@@ -74,7 +74,7 @@ const Tent = ({ p, c = "#8a7a5c" }: { p: V3; c?: string }) => (<group position={
   <Box p={[0, 0.62, 1.16]} s={[1.15, 1.24, 0.08]} color="#241d14" line={1} />
 </group>);
 const Tents = () => (<>
-  <Tent p={[-4.6, 0, -4.4]} /><Tent p={[4.6, 0, -4.4]} c="#7a6c52" /><Tent p={[0, 0, -6.4]} c="#94835f" />
+  <Tent p={[-4.8, 0, -5.0]} c="#a8906a" /><Tent p={[4.8, 0, -5.0]} c="#97835f" /><Tent p={[0, 0, -7.0]} c="#b09a70" />
 </>);
 const Candles = ({ t, n = 10 }: { t: number; n?: number }) => (<>
   {Array.from({ length: n }, (_, i) => {
@@ -94,13 +94,13 @@ const Hospital = () => (<group position={[0, 0, -7.6]}>
 
 const S1 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(0, 4.28)} impacts={[[2.28, 0.1]]} /><Lights warm="#e8c9a8" />
-  <Floor kind="tile" a="#191722" b="#12101a" unit={2.6} w={58} d={48} /><Skyline /><Tents /><Candles t={t} />
+  <Floor kind="tile" a="#2c2638" b="#201b2c" unit={2.6} w={58} d={48} /><Skyline /><Tents /><Candles t={t} />
   {t < 2.28 ? <B k={1} frame="#e0483e" lines={[{ t: "DAY ONE.", s: 128, c: "#f5f7fa" }, { t: "NEW LEADER: EISENKOT", s: 56, c: "#ffd36a" }]} /> : null}
   {t >= 2.28 ? <B k={pop(t, 2.28)} frame="#e0483e" lines={[{ t: "10 DEAD", s: 128, c: "#ff6a4a" }, { t: "IN GAZA", s: 92, c: "#f5f7fa" }]} /> : null}
 </>);
 const S2 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(4.28, 10.63)} impacts={[[6.41, 0.08]]} /><Lights warm="#e8c9a8" />
-  <Floor kind="tile" a="#191722" b="#12101a" unit={2.6} w={58} d={48} /><Skyline /><Tents />
+  <Floor kind="tile" a="#2c2638" b="#201b2c" unit={2.6} w={58} d={48} /><Skyline /><Tents />
   <Person p={[-3.1, 0, -0.9]} h={4.4} look={man} f={f} pose={{ mood: "worry", arms: "chest", lookX: 0.4 }} />
   <Person p={[3.1, 0, -0.9]} h={4.2} look={woman} f={f} pose={{ mood: "gulp", arms: "chest", lookX: -0.4 }} />
   {t < 6.41 ? <B k={pop(t, 4.36)} frame="#ffd36a" lines={[{ t: "FRIDAY: STRIKES", s: 78, c: "#f5f7fa" }, { t: "ACROSS GAZA", s: 88, c: "#ffd36a" }]} /> : null}
@@ -109,7 +109,7 @@ const S2 = ({ t, f }: Ctx) => (<>
 </>);
 const S3 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(10.63, 15.67)} /><Lights warm="#e2d4c2" />
-  <Floor kind="tile" a="#1a1722" b="#12101a" unit={2.6} w={58} d={48} /><Skyline /><Tents />
+  <Floor kind="tile" a="#2c2638" b="#201b2c" unit={2.6} w={58} d={48} /><Skyline /><Tents />
   <Person p={[-3.0, 0, -0.9]} h={4.3} look={woman} f={f} pose={{ mood: "worry", arms: "chest", lookX: 0.4 }} />
   <Person p={[3.0, 0, -0.9]} h={4.4} look={man} f={f} pose={{ mood: "gulp", arms: "down", lookX: -0.4 }} />
   {t < 13.48 ? <B k={pop(t, 10.71)} frame="#e0483e" lines={[{ t: "A SIX-YEAR-OLD GIRL", s: 62, c: "#ff9a8a" }, { t: "IN AL-MAWASI", s: 84, c: "#f5f7fa" }]} /> : null}
@@ -117,7 +117,7 @@ const S3 = ({ t, f }: Ctx) => (<>
 </>);
 const S4 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(15.67, 19.6)} /><Lights warm="#e8dcc8" />
-  <Floor kind="tile" a="#1a1722" b="#12101a" unit={2.6} w={58} d={48} /><Skyline /><Tents />
+  <Floor kind="tile" a="#2c2638" b="#201b2c" unit={2.6} w={58} d={48} /><Skyline /><Tents />
   <Person p={[-1.6, 0, -0.9]} h={4.7} look={player} f={f} pose={{ mood: "worry", arms: "down", lookX: 0.3 }} />
   <Ball p={[0.6, 1.05, -0.6]} r={0.72} color="#c96a2e" />
   <Box p={[0.6, 1.05, 0.14]} s={[1.46, 0.07, 0.04]} color="#3a2415" line={0} />
@@ -128,7 +128,7 @@ const S4 = ({ t, f }: Ctx) => (<>
 </>);
 const S5 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(19.6, 27.73)} impacts={[[21.89, 0.1], [25.58, 0.08]]} /><Lights warm="#dfe9f5" />
-  <Floor kind="tile" a="#141a2a" b="#10141f" unit={2.6} w={58} d={48} /><Skyline /><Hospital />
+  <Floor kind="tile" a="#26304a" b="#1a2238" unit={2.6} w={58} d={48} /><Skyline /><Hospital />
   <Person p={[-3.3, 0, -0.7]} h={4.4} look={suit} f={f} pose={{ mood: "worry", arms: "point", armK: 0.85, lookX: 0.5 }} />
   <Person p={[3.3, 0, -0.7]} h={4.2} look={woman} f={f} pose={{ mood: "gulp", arms: "chest", lookX: -0.4 }} />
   {t < 20.49 ? <B k={pop(t, 19.68)} frame="#ffd36a" lines={[{ t: "HERE IS", s: 84, c: "#f5f7fa" }, { t: "THE PAYOFF", s: 96, c: "#ffd36a" }]} /> : null}
@@ -138,8 +138,8 @@ const S5 = ({ t, f }: Ctx) => (<>
 </>);
 const S6 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(27.73, 33.13)} /><Lights warm="#ffe9c4" />
-  <Floor kind="tile" a="#181a26" b="#11141f" unit={2.6} w={58} d={48} /><Skyline />
-  <Box p={[0, 1.6, -7.2]} s={[7.6, 3.2, 0.8]} color="#2c3247" line={2} />
+  <Floor kind="tile" a="#2a2e42" b="#1e2234" unit={2.6} w={58} d={48} /><Skyline />
+  <Box p={[0, 1.6, -7.2]} s={[7.6, 3.2, 0.8]} color="#3d4666" line={2} />
   {[-2.8, -1.4, 0, 1.4, 2.8].map((x) => <Box key={x} p={[x, 1.6, -6.75]} s={[0.55, 2.6, 0.08]} color="#c9ccd8" line={1} />)}
   <Person p={[0, 0, -1.2]} h={4.6} look={suit} f={f} pose={{ mood: "worry", arms: "down", lookX: 0 }} />
   {t < 29.53 ? <B k={pop(t, 27.81)} frame="#ffd36a" lines={[{ t: "GADI EISENKOT", s: 88, c: "#ffd36a" }, { t: "ISRAEL'S NEW LEADER", s: 58, c: "#f5f7fa" }]} /> : null}
@@ -147,8 +147,8 @@ const S6 = ({ t, f }: Ctx) => (<>
 </>);
 const S7 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(33.13, 36.09)} impacts={[[33.21, 0.09]]} /><Lights warm="#e8dcc8" />
-  <Floor kind="tile" a="#181a26" b="#11141f" unit={2.6} w={58} d={48} /><Skyline />
-  <Box p={[0, 1.6, -7.2]} s={[7.6, 3.2, 0.8]} color="#2c3247" line={2} />
+  <Floor kind="tile" a="#2a2e42" b="#1e2234" unit={2.6} w={58} d={48} /><Skyline />
+  <Box p={[0, 1.6, -7.2]} s={[7.6, 3.2, 0.8]} color="#3d4666" line={2} />
   {[-2.8, -1.4, 0, 1.4, 2.8].map((x) => <Box key={x} p={[x, 1.6, -6.75]} s={[0.55, 2.6, 0.08]} color="#c9ccd8" line={1} />)}
   <Person p={[-2.9, 0, -0.9]} h={4.5} look={suit} f={f} pose={{ mood: "worry", arms: "down", lookX: 0.4 }} />
   <Person p={[2.9, 0, -0.9]} h={4.4} look={man} f={f} pose={{ mood: "gulp", arms: "down", lookX: -0.4 }} />
@@ -157,7 +157,7 @@ const S7 = ({ t, f }: Ctx) => (<>
 </>);
 const S8 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(36.09, 42.68)} /><Lights warm="#e8eef7" />
-  <Floor kind="tile" a="#141824" b="#0f121c" unit={2.6} w={60} d={52} /><Skyline /><Tents /><Candles t={t} />
+  <Floor kind="tile" a="#262a3e" b="#1a1e2e" unit={2.6} w={60} d={52} /><Skyline /><Tents /><Candles t={t} />
   <Stars p={[0, 10.5, -12]} s={[26, 10]} t={t} />
   {t < 38.94 ? <B k={pop(t, 36.17)} frame="#3a6ea8" lines={[{ t: "A NEW LEADER", s: 84, c: "#f5f7fa" }, { t: "PROMISED CHANGE", s: 76, c: "#a8c4e8" }]} /> : null}
   {t >= 38.94 && t < 41.13 ? <B k={pop(t, 39.02)} frame="#e0483e" lines={[{ t: "DAY ONE IN GAZA:", s: 70, c: "#ff9a8a" }, { t: "PAINFULLY FAMILIAR", s: 62, c: "#f5f7fa" }]} /> : null}
@@ -170,14 +170,14 @@ export const FbV127: React.FC = () => {
   return (
     <AbsoluteFill style={{ background: "#000" }}>
       <Audio src={staticFile("mix.wav")} />
-      <Scene first start={CUTS[0]} end={CUTS[1]} bg="#171320">{(c) => <S1 {...c} />}</Scene>
-      <Scene start={CUTS[1]} end={CUTS[2]} bg="#171320">{(c) => <S2 {...c} />}</Scene>
-      <Scene start={CUTS[2]} end={CUTS[3]} bg="#16121e">{(c) => <S3 {...c} />}</Scene>
-      <Scene start={CUTS[3]} end={CUTS[4]} bg="#16121e">{(c) => <S4 {...c} />}</Scene>
-      <Scene start={CUTS[4]} end={CUTS[5]} bg="#0d1424" trans="zoom">{(c) => <S5 {...c} />}</Scene>
-      <Scene start={CUTS[5]} end={CUTS[6]} bg="#141824">{(c) => <S6 {...c} />}</Scene>
-      <Scene start={CUTS[6]} end={CUTS[7]} bg="#141824">{(c) => <S7 {...c} />}</Scene>
-      <Scene start={CUTS[7]} end={CUTS[8]} bg="#0d1018">{(c) => <S8 {...c} />}</Scene>
+      <Scene first start={CUTS[0]} end={CUTS[1]} bg="#2a2133">{(c) => <S1 {...c} />}</Scene>
+      <Scene start={CUTS[1]} end={CUTS[2]} bg="#2a2133">{(c) => <S2 {...c} />}</Scene>
+      <Scene start={CUTS[2]} end={CUTS[3]} bg="#281f31">{(c) => <S3 {...c} />}</Scene>
+      <Scene start={CUTS[3]} end={CUTS[4]} bg="#281f31">{(c) => <S4 {...c} />}</Scene>
+      <Scene start={CUTS[4]} end={CUTS[5]} bg="#16203a" trans="zoom">{(c) => <S5 {...c} />}</Scene>
+      <Scene start={CUTS[5]} end={CUTS[6]} bg="#20263a">{(c) => <S6 {...c} />}</Scene>
+      <Scene start={CUTS[6]} end={CUTS[7]} bg="#20263a">{(c) => <S7 {...c} />}</Scene>
+      <Scene start={CUTS[7]} end={CUTS[8]} bg="#181c2c">{(c) => <S8 {...c} />}</Scene>
       <Grade t={t} shaft={false} tint="rgba(255,180,110,.04)" />
       <Captions />
     </AbsoluteFill>
