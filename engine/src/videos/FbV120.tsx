@@ -97,8 +97,8 @@ const S1 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(0, 5.18)} impacts={[[0.1, 0.12], [2.8, 0.1]]} /><Lights warm="#ffd9b0" />
   <Floor kind="tile" a="#161a26" b="#11141f" unit={2.6} w={58} d={48} /><Exchange glow={0.8} /><Stacks n={4} />
   <Coin p={[0, 3.4, -4.6]} s={3.6} t={t} />
-  <Person p={[-3.1, 0, -0.9]} h={4.4} look={whale} f={f} pose={{ mood: "shock", arms: "point", armK: 0.9, lookX: 0.5 }} />
-  <Person p={[3.1, 0, -0.9]} h={4.2} look={small} f={f} pose={{ mood: "shock", arms: "chest", lookX: -0.5 }} />
+  <Person p={[-2.75, 0, -0.9]} h={4.4} look={whale} f={f} pose={{ mood: "shock", arms: "point", armK: 0.9, lookX: 0.5 }} />
+  <Person p={[2.75, 0, -0.9]} h={4.2} look={small} f={f} pose={{ mood: "shock", arms: "chest", lookX: -0.5 }} />
   {t < 2.71 ? <B k={pop(t, 0.02)} frame="#f7931a" lines={[{ t: "99,000 BITCOIN", s: 108, c: "#ffb03a" }, { t: "JUST HIT EXCHANGES", s: 66, c: "#f5f7fa" }]} /> : null}
   {t >= 2.71 ? <B k={pop(t, 2.78)} frame="#e0483e" lines={[{ t: "BIGGEST 3-DAY RUSH", s: 72, c: "#ff6a4a" }, { t: "SINCE 2011", s: 104, c: "#f5f7fa" }]} /> : null}
 </>);
@@ -106,8 +106,8 @@ const S2 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(5.18, 13.03)} impacts={[[5.28, 0.09], [9.0, 0.12]]} /><Lights warm="#e8dcc8" />
   <Floor kind="tile" a="#161a26" b="#11141f" unit={2.6} w={58} d={48} /><Exchange glow={0.45} />
   {t >= 8.55 ? <Steps up={false} /> : <><Coin p={[-1.9, 3.1, -4.6]} s={2.7} t={t} /><Coin p={[1.9, 3.5, -4.9]} s={2.2} t={t + 1.3} /></>}
-  <Person p={[-3.1, 0, -0.9]} h={4.4} look={whale} f={f} pose={{ mood: "worry", arms: "point", armK: 0.9, lookX: 0.5 }} />
-  <Person p={[3.1, 0, -0.9]} h={4.2} look={pro} f={f} pose={{ mood: "gulp", arms: "chest", lookX: -0.4 }} />
+  <Person p={[-2.75, 0, -0.9]} h={4.4} look={whale} f={f} pose={{ mood: "worry", arms: "point", armK: 0.9, lookX: 0.5 }} />
+  <Person p={[2.75, 0, -0.9]} h={4.2} look={pro} f={f} pose={{ mood: "gulp", arms: "chest", lookX: -0.4 }} />
   {t < 7.01 ? <B k={pop(t, 5.25)} frame="#f7931a" lines={[{ t: "LONG-TERM HOLDERS", s: 72, c: "#ffb03a" }, { t: "MOVED THEM", s: 104, c: "#f5f7fa" }]} /> : null}
   {t >= 7.01 && t < 8.55 ? <B k={pop(t, 7.08)} frame="#3a6ea8" lines={[{ t: "MOVED BETWEEN", s: 72, c: "#a8c4e8" }, { t: "DECEMBER 3 TO 5", s: 82, c: "#f5f7fa" }]} /> : null}
   {t >= 8.55 ? <B k={pop(t, 8.62)} frame="#e0483e" lines={[{ t: "BTC CRASHED: $59,000", s: 66, c: "#ff6a4a" }, { t: "DOWN TO $43,000", s: 76, c: "#f5f7fa" }]} /> : null}
@@ -116,8 +116,8 @@ const S3 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(13.03, 19.41)} impacts={[[13.13, 0.1], [15.35, 0.08]]} /><Lights warm="#dfe9f5" />
   <Floor kind="tile" a="#141a2a" b="#10141f" unit={2.6} w={58} d={48} /><Exchange glow={0.3} /><Stacks n={3} />
   <Coin p={[0, 3.3, -4.6]} s={3.1} t={t} />
-  <Person p={[-3.1, 0, -0.9]} h={4.4} look={pro} f={f} pose={{ mood: "worry", arms: "point", armK: 0.85, lookX: 0.5 }} />
-  <Person p={[3.1, 0, -0.9]} h={4.2} look={small} f={f} pose={{ mood: "gulp", arms: "chest", lookX: -0.4 }} />
+  <Person p={[-2.75, 0, -0.9]} h={4.4} look={pro} f={f} pose={{ mood: "worry", arms: "point", armK: 0.85, lookX: 0.5 }} />
+  <Person p={[2.75, 0, -0.9]} h={4.2} look={small} f={f} pose={{ mood: "gulp", arms: "chest", lookX: -0.4 }} />
   {t < 15.24 ? <B k={pop(t, 13.1)} frame="#ffd36a" lines={[{ t: "NOT PROOF", s: 106, c: "#ffd36a" }, { t: "EVERY COIN WAS SOLD", s: 62, c: "#f5f7fa" }]} /> : null}
   {t >= 15.24 && t < 17.51 ? <B k={pop(t, 15.31)} frame="#2ea86a" lines={[{ t: "DEPOSITS = READY", s: 76, c: "#7ce8b0" }, { t: "TO TRADE", s: 104, c: "#f5f7fa" }]} /> : null}
   {t >= 17.51 ? <B k={pop(t, 17.58)} frame="#3a6ea8" lines={[{ t: "OR COLLATERAL", s: 84, c: "#a8c4e8" }, { t: "OR HEDGE", s: 104, c: "#f5f7fa" }]} /> : null}
@@ -126,9 +126,9 @@ const S4 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(19.41, 28.76)} impacts={[[19.51, 0.1], [22.75, 0.1], [25.1, 0.1]]} /><Lights warm="#ffe9c4" />
   <Floor kind="tile" a="#161a26" b="#11141f" unit={2.6} w={58} d={48} /><Exchange glow={0.55} />
   {t >= 22.65 ? <Steps up /> : <Coin p={[0, 3.4, -4.6]} s={3.3} t={t} />}
-  <Person p={[-3.2, 0, -0.9]} h={4.4} look={whale} f={f} pose={{ mood: t < 22.65 ? "worry" : "shock", arms: "down", lookX: 0.4 }} />
+  <Person p={[-2.75, 0, -0.9]} h={4.4} look={whale} f={f} pose={{ mood: t < 22.65 ? "worry" : "shock", arms: "down", lookX: 0.4 }} />
   <Person p={[0.2, 0, -1.5]} h={3.9} look={small} f={f} pose={{ mood: "grin", arms: "point", armK: 0.9, lookX: 0.3 }} />
-  <Person p={[3.3, 0, -0.9]} h={3.9} look={small} f={f} pose={{ mood: "grin", arms: "chest", lookX: -0.4 }} />
+  <Person p={[2.75, 0, -0.9]} h={3.9} look={small} f={f} pose={{ mood: "grin", arms: "chest", lookX: -0.4 }} />
   {t < 20.24 ? <B k={pop(t, 19.48)} frame="#ffd36a" lines={[{ t: "HERE IS", s: 92, c: "#f5f7fa" }, { t: "THE TWIST", s: 104, c: "#ffd36a" }]} /> : null}
   {t >= 20.24 && t < 22.65 ? <B k={pop(t, 20.31)} frame="#e0483e" lines={[{ t: "OLDER HOLDERS", s: 86, c: "#ff9a8a" }, { t: "RUSHED TO EXITS", s: 76, c: "#f5f7fa" }]} /> : null}
   {t >= 22.65 && t < 25.01 ? <B k={pop(t, 22.72)} frame="#2ea86a" lines={[{ t: "SMALLEST HOLDERS", s: 76, c: "#7ce8b0" }, { t: "WERE BUYING", s: 100, c: "#f5f7fa" }]} /> : null}
@@ -138,8 +138,8 @@ const S5 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(28.76, 32.06)} impacts={[[28.86, 0.09]]} /><Lights warm="#dfe9f5" />
   <Floor kind="tile" a="#141a2a" b="#10141f" unit={2.6} w={58} d={48} /><Exchange glow={0.4} /><Stacks n={3} />
   <Coin p={[0, 3.3, -4.6]} s={3.0} t={t} />
-  <Person p={[-3.1, 0, -0.9]} h={4.4} look={pro} f={f} pose={{ mood: "grin", arms: "point", armK: 0.9, lookX: 0.5 }} />
-  <Person p={[3.1, 0, -0.9]} h={4.2} look={small} f={f} pose={{ mood: "grin", arms: "chest", lookX: -0.4 }} />
+  <Person p={[-2.75, 0, -0.9]} h={4.4} look={pro} f={f} pose={{ mood: "grin", arms: "point", armK: 0.9, lookX: 0.5 }} />
+  <Person p={[2.75, 0, -0.9]} h={4.2} look={small} f={f} pose={{ mood: "grin", arms: "chest", lookX: -0.4 }} />
   {t < 30.26 ? <B k={pop(t, 28.83)} frame="#2ea86a" lines={[{ t: "PRO INVESTORS", s: 92, c: "#7ce8b0" }, { t: "ALSO BUYING", s: 100, c: "#f5f7fa" }]} /> : null}
   {t >= 30.26 ? <B k={pop(t, 30.33)} frame="#3a6ea8" lines={[{ t: "OUTSIDE", s: 100, c: "#f5f7fa" }, { t: "THE ETFs", s: 100, c: "#a8c4e8" }]} /> : null}
 </>);
@@ -147,8 +147,8 @@ const S6 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(32.06, 38.02)} impacts={[[32.16, 0.09], [34.53, 0.11]]} /><Lights warm="#e8dcc8" />
   <Floor kind="tile" a="#161a26" b="#11141f" unit={2.6} w={58} d={48} /><Exchange glow={0.25} />
   <Steps up={false} />
-  <Person p={[-3.1, 0, -0.9]} h={4.4} look={pro} f={f} pose={{ mood: "shock", arms: "chest", lookX: 0.4 }} />
-  <Person p={[3.1, 0, -0.9]} h={4.2} look={small} f={f} pose={{ mood: "gulp", arms: "down", lookX: -0.4 }} />
+  <Person p={[-2.75, 0, -0.9]} h={4.4} look={pro} f={f} pose={{ mood: "shock", arms: "chest", lookX: 0.4 }} />
+  <Person p={[2.75, 0, -0.9]} h={4.2} look={small} f={f} pose={{ mood: "gulp", arms: "down", lookX: -0.4 }} />
   {t < 34.43 ? <B k={pop(t, 32.13)} frame="#3a6ea8" lines={[{ t: "US SPOT", s: 100, c: "#a8c4e8" }, { t: "BTC ETFs", s: 104, c: "#f5f7fa" }]} /> : null}
   {t >= 34.43 ? <B k={pop(t, 34.5)} frame="#e0483e" lines={[{ t: "LOST $1.25 BILLION", s: 72, c: "#ff6a4a" }, { t: "IN TWO SESSIONS", s: 80, c: "#f5f7fa" }]} /> : null}
 </>);
@@ -156,8 +156,8 @@ const S7 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(38.02, 41.72)} impacts={[[38.12, 0.09], [39.08, 0.09], [40.47, 0.08]]} /><Lights warm="#ffe9c4" />
   <Floor kind="tile" a="#141824" b="#0f121c" unit={2.6} w={60} d={52} /><Exchange glow={0.6} /><Stars p={[0, 10.5, -12]} s={[26, 10]} t={t} />
   <Coin p={[0, 3.4, -4.6]} s={3.4} t={t} />
-  <Person p={[-3.1, 0, -0.9]} h={4.4} look={whale} f={f} pose={{ mood: "worry", arms: "down", lookX: 0.4 }} />
-  <Person p={[3.1, 0, -0.9]} h={4.0} look={small} f={f} pose={{ mood: "grin", arms: "point", armK: 0.9, lookX: -0.4 }} />
+  <Person p={[-2.75, 0, -0.9]} h={4.4} look={whale} f={f} pose={{ mood: "worry", arms: "down", lookX: 0.4 }} />
+  <Person p={[2.75, 0, -0.9]} h={4.0} look={small} f={f} pose={{ mood: "grin", arms: "point", armK: 0.9, lookX: -0.4 }} />
   {t < 38.98 ? <B k={pop(t, 38.09)} frame="#f7931a" lines={[{ t: "OLD MONEY", s: 100, c: "#ffb03a" }, { t: "MOVED.", s: 110, c: "#f5f7fa" }]} /> : null}
   {t >= 38.98 && t < 40.37 ? <B k={pop(t, 39.05)} frame="#2ea86a" lines={[{ t: "SMALL WALLETS", s: 92, c: "#7ce8b0" }, { t: "ANSWERED.", s: 104, c: "#f5f7fa" }]} /> : null}
   {t >= 40.37 ? <group position={[0, 8.2, -5.2]} scale={[pop(t, 40.47), pop(t, 40.47), 1]}><Sign p={[0, 0, 0]} s={[10.6, 2.1]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={170} frame="#7a4a8c" /></group> : null}
