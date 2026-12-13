@@ -1,0 +1,12 @@
+{
+ "composition": "MwV80",
+ "durationInFrames": 1699,
+ "fps": 30,
+ "height": 1280,
+ "job": "mw-v80",
+ "output": "market-wire-80-tesla-lost-15-percent.mp4",
+ "render": {"concurrency": 3, "gl": "swangle", "scale": 1.5},
+ "stills": {"frames": [15,90,165,240,360,450,540,630,720,840,960,1080,1200,1320,1440,1560,1650,1690], "scale": 0.4},
+ "video": "MARKET WIRE #80 — Tesla Lost 15% in One Week (Fri close $349.17, -14.97%)",
+ "width": 720
+}

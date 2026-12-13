@@ -1,0 +1,827 @@
+[
+ {
+  "word": "Tesla",
+  "start": 0.0,
+  "end": 0.34
+ },
+ {
+  "word": "lost",
+  "start": 0.34,
+  "end": 0.64
+ },
+ {
+  "word": "fifteen",
+  "start": 0.64,
+  "end": 1.17
+ },
+ {
+  "word": "percent",
+  "start": 1.17,
+  "end": 1.55
+ },
+ {
+  "word": "in",
+  "start": 1.55,
+  "end": 1.68
+ },
+ {
+  "word": "one",
+  "start": 1.68,
+  "end": 2.06
+ },
+ {
+  "word": "week",
+  "start": 2.06,
+  "end": 2.36
+ },
+ {
+  "word": "and",
+  "start": 2.36,
+  "end": 2.82
+ },
+ {
+  "word": "the",
+  "start": 2.82,
+  "end": 2.89
+ },
+ {
+  "word": "SpaceX",
+  "start": 2.89,
+  "end": 3.35
+ },
+ {
+  "word": "merger",
+  "start": 3.35,
+  "end": 3.7
+ },
+ {
+  "word": "that",
+  "start": 3.7,
+  "end": 3.84
+ },
+ {
+  "word": "investors",
+  "start": 3.84,
+  "end": 4.26
+ },
+ {
+  "word": "were",
+  "start": 4.26,
+  "end": 4.34
+ },
+ {
+  "word": "betting",
+  "start": 4.34,
+  "end": 4.62
+ },
+ {
+  "word": "on",
+  "start": 4.62,
+  "end": 4.84
+ },
+ {
+  "word": "just",
+  "start": 4.84,
+  "end": 5.17
+ },
+ {
+  "word": "died",
+  "start": 5.17,
+  "end": 5.94
+ },
+ {
+  "word": "Friday",
+  "start": 5.94,
+  "end": 6.34
+ },
+ {
+  "word": "Tesla",
+  "start": 6.34,
+  "end": 6.65
+ },
+ {
+  "word": "closed",
+  "start": 6.65,
+  "end": 7.02
+ },
+ {
+  "word": "at",
+  "start": 7.02,
+  "end": 7.21
+ },
+ {
+  "word": "three",
+  "start": 7.21,
+  "end": 7.45
+ },
+ {
+  "word": "hundred",
+  "start": 7.45,
+  "end": 7.68
+ },
+ {
+  "word": "forty-nine",
+  "start": 7.68,
+  "end": 8.18
+ },
+ {
+  "word": "dollars",
+  "start": 8.18,
+  "end": 8.51
+ },
+ {
+  "word": "and",
+  "start": 8.51,
+  "end": 8.6
+ },
+ {
+  "word": "seventeen",
+  "start": 8.6,
+  "end": 9.04
+ },
+ {
+  "word": "cents",
+  "start": 9.04,
+  "end": 9.38
+ },
+ {
+  "word": "down",
+  "start": 9.52,
+  "end": 9.85
+ },
+ {
+  "word": "from",
+  "start": 9.85,
+  "end": 10.21
+ },
+ {
+  "word": "four",
+  "start": 10.21,
+  "end": 10.47
+ },
+ {
+  "word": "hundred",
+  "start": 10.47,
+  "end": 10.73
+ },
+ {
+  "word": "ten",
+  "start": 10.73,
+  "end": 10.97
+ },
+ {
+  "word": "dollars",
+  "start": 10.97,
+  "end": 11.32
+ },
+ {
+  "word": "and",
+  "start": 11.32,
+  "end": 11.41
+ },
+ {
+  "word": "sixty-five",
+  "start": 11.41,
+  "end": 11.99
+ },
+ {
+  "word": "cents",
+  "start": 11.99,
+  "end": 12.27
+ },
+ {
+  "word": "a",
+  "start": 12.27,
+  "end": 12.3
+ },
+ {
+  "word": "week",
+  "start": 12.3,
+  "end": 12.59
+ },
+ {
+  "word": "earlier",
+  "start": 12.59,
+  "end": 13.09
+ },
+ {
+  "word": "That",
+  "start": 13.09,
+  "end": 13.24
+ },
+ {
+  "word": "is",
+  "start": 13.24,
+  "end": 13.36
+ },
+ {
+  "word": "a",
+  "start": 13.36,
+  "end": 13.49
+ },
+ {
+  "word": "fourteen",
+  "start": 13.49,
+  "end": 14.18
+ },
+ {
+  "word": "point",
+  "start": 14.18,
+  "end": 14.43
+ },
+ {
+  "word": "nine",
+  "start": 14.43,
+  "end": 14.79
+ },
+ {
+  "word": "seven",
+  "start": 14.79,
+  "end": 15.11
+ },
+ {
+  "word": "percent",
+  "start": 15.11,
+  "end": 15.43
+ },
+ {
+  "word": "drop",
+  "start": 15.43,
+  "end": 15.74
+ },
+ {
+  "word": "in",
+  "start": 15.74,
+  "end": 15.85
+ },
+ {
+  "word": "five",
+  "start": 15.85,
+  "end": 16.26
+ },
+ {
+  "word": "sessions",
+  "start": 16.26,
+  "end": 16.73
+ },
+ {
+  "word": "even",
+  "start": 16.86,
+  "end": 17.13
+ },
+ {
+  "word": "after",
+  "start": 17.13,
+  "end": 17.38
+ },
+ {
+  "word": "a",
+  "start": 17.38,
+  "end": 17.41
+ },
+ {
+  "word": "small",
+  "start": 17.41,
+  "end": 17.75
+ },
+ {
+  "word": "Friday",
+  "start": 17.75,
+  "end": 18.12
+ },
+ {
+  "word": "bounce",
+  "start": 18.12,
+  "end": 18.5
+ },
+ {
+  "word": "Here",
+  "start": 18.71,
+  "end": 18.88
+ },
+ {
+  "word": "is",
+  "start": 18.88,
+  "end": 18.95
+ },
+ {
+  "word": "the",
+  "start": 18.95,
+  "end": 19.03
+ },
+ {
+  "word": "twist",
+  "start": 19.03,
+  "end": 19.53
+ },
+ {
+  "word": "SpaceX",
+  "start": 19.53,
+  "end": 20.1
+ },
+ {
+  "word": "rose",
+  "start": 20.1,
+  "end": 20.46
+ },
+ {
+  "word": "nearly",
+  "start": 20.46,
+  "end": 20.76
+ },
+ {
+  "word": "ten",
+  "start": 20.76,
+  "end": 21.18
+ },
+ {
+  "word": "percent",
+  "start": 21.18,
+  "end": 21.58
+ },
+ {
+  "word": "that",
+  "start": 21.58,
+  "end": 21.73
+ },
+ {
+  "word": "same",
+  "start": 21.73,
+  "end": 22.0
+ },
+ {
+  "word": "week",
+  "start": 22.0,
+  "end": 22.34
+ },
+ {
+  "word": "closing",
+  "start": 22.34,
+  "end": 22.66
+ },
+ {
+  "word": "at",
+  "start": 22.66,
+  "end": 22.76
+ },
+ {
+  "word": "one",
+  "start": 22.76,
+  "end": 23.03
+ },
+ {
+  "word": "hundred",
+  "start": 23.03,
+  "end": 23.24
+ },
+ {
+  "word": "forty-four",
+  "start": 23.24,
+  "end": 23.68
+ },
+ {
+  "word": "dollars",
+  "start": 23.68,
+  "end": 24.04
+ },
+ {
+  "word": "and",
+  "start": 24.04,
+  "end": 24.14
+ },
+ {
+  "word": "seventy-six",
+  "start": 24.14,
+  "end": 24.77
+ },
+ {
+  "word": "cents",
+  "start": 24.77,
+  "end": 25.1
+ },
+ {
+  "word": "On",
+  "start": 25.23,
+  "end": 25.4
+ },
+ {
+  "word": "Monday",
+  "start": 25.4,
+  "end": 25.93
+ },
+ {
+  "word": "Tesla",
+  "start": 25.93,
+  "end": 26.25
+ },
+ {
+  "word": "told",
+  "start": 26.25,
+  "end": 26.46
+ },
+ {
+  "word": "regulators",
+  "start": 26.46,
+  "end": 27.02
+ },
+ {
+  "word": "both",
+  "start": 27.02,
+  "end": 27.37
+ },
+ {
+  "word": "companies",
+  "start": 27.37,
+  "end": 27.82
+ },
+ {
+  "word": "ended",
+  "start": 27.94,
+  "end": 28.25
+ },
+ {
+  "word": "merger",
+  "start": 28.25,
+  "end": 28.59
+ },
+ {
+  "word": "talks",
+  "start": 28.59,
+  "end": 28.97
+ },
+ {
+  "word": "Their",
+  "start": 29.11,
+  "end": 29.36
+ },
+ {
+  "word": "special",
+  "start": 29.36,
+  "end": 29.72
+ },
+ {
+  "word": "committees",
+  "start": 29.72,
+  "end": 30.17
+ },
+ {
+  "word": "could",
+  "start": 30.17,
+  "end": 30.32
+ },
+ {
+  "word": "not",
+  "start": 30.32,
+  "end": 30.57
+ },
+ {
+  "word": "agree",
+  "start": 30.57,
+  "end": 30.82
+ },
+ {
+  "word": "on",
+  "start": 30.82,
+  "end": 30.95
+ },
+ {
+  "word": "terms",
+  "start": 30.95,
+  "end": 31.4
+ },
+ {
+  "word": "including",
+  "start": 31.4,
+  "end": 31.83
+ },
+ {
+  "word": "valuation",
+  "start": 31.83,
+  "end": 32.46
+ },
+ {
+  "word": "and",
+  "start": 32.46,
+  "end": 32.98
+ },
+ {
+  "word": "Tesla",
+  "start": 32.98,
+  "end": 33.3
+ },
+ {
+  "word": "dissolved",
+  "start": 33.3,
+  "end": 33.86
+ },
+ {
+  "word": "its",
+  "start": 33.86,
+  "end": 34.0
+ },
+ {
+  "word": "committee",
+  "start": 34.0,
+  "end": 34.32
+ },
+ {
+  "word": "A",
+  "start": 34.54,
+  "end": 34.61
+ },
+ {
+  "word": "combined",
+  "start": 34.61,
+  "end": 35.1
+ },
+ {
+  "word": "company",
+  "start": 35.1,
+  "end": 35.5
+ },
+ {
+  "word": "could",
+  "start": 35.5,
+  "end": 35.65
+ },
+ {
+  "word": "have",
+  "start": 35.65,
+  "end": 35.74
+ },
+ {
+  "word": "topped",
+  "start": 35.74,
+  "end": 36.04
+ },
+ {
+  "word": "three",
+  "start": 36.04,
+  "end": 36.46
+ },
+ {
+  "word": "trillion",
+  "start": 36.46,
+  "end": 37.18
+ },
+ {
+  "word": "dollars",
+  "start": 37.18,
+  "end": 37.59
+ },
+ {
+  "word": "the",
+  "start": 37.59,
+  "end": 37.67
+ },
+ {
+  "word": "largest",
+  "start": 37.67,
+  "end": 38.26
+ },
+ {
+  "word": "merger",
+  "start": 38.26,
+  "end": 38.74
+ },
+ {
+  "word": "ever",
+  "start": 38.74,
+  "end": 39.02
+ },
+ {
+  "word": "attempted",
+  "start": 39.02,
+  "end": 39.65
+ },
+ {
+  "word": "Monday",
+  "start": 39.65,
+  "end": 39.94
+ },
+ {
+  "word": "alone",
+  "start": 39.94,
+  "end": 40.38
+ },
+ {
+  "word": "wiped",
+  "start": 40.38,
+  "end": 40.67
+ },
+ {
+  "word": "more",
+  "start": 40.67,
+  "end": 40.83
+ },
+ {
+  "word": "than",
+  "start": 40.83,
+  "end": 40.99
+ },
+ {
+  "word": "ten",
+  "start": 40.99,
+  "end": 41.37
+ },
+ {
+  "word": "percent",
+  "start": 41.37,
+  "end": 41.8
+ },
+ {
+  "word": "off",
+  "start": 41.8,
+  "end": 41.92
+ },
+ {
+  "word": "Tesla",
+  "start": 41.92,
+  "end": 42.46
+ },
+ {
+  "word": "and",
+  "start": 42.46,
+  "end": 42.73
+ },
+ {
+  "word": "Friday's",
+  "start": 42.73,
+  "end": 43.17
+ },
+ {
+  "word": "intraday",
+  "start": 43.17,
+  "end": 43.62
+ },
+ {
+  "word": "low",
+  "start": 43.62,
+  "end": 43.92
+ },
+ {
+  "word": "touched",
+  "start": 43.92,
+  "end": 44.26
+ },
+ {
+  "word": "three",
+  "start": 44.26,
+  "end": 44.61
+ },
+ {
+  "word": "hundred",
+  "start": 44.61,
+  "end": 44.87
+ },
+ {
+  "word": "forty-three",
+  "start": 44.87,
+  "end": 45.36
+ },
+ {
+  "word": "dollars",
+  "start": 45.36,
+  "end": 45.7
+ },
+ {
+  "word": "and",
+  "start": 45.7,
+  "end": 45.79
+ },
+ {
+  "word": "sixty",
+  "start": 45.79,
+  "end": 46.23
+ },
+ {
+  "word": "cents",
+  "start": 46.23,
+  "end": 46.59
+ },
+ {
+  "word": "Tesla's",
+  "start": 46.78,
+  "end": 47.07
+ },
+ {
+  "word": "filing",
+  "start": 47.07,
+  "end": 47.48
+ },
+ {
+  "word": "names",
+  "start": 47.48,
+  "end": 47.77
+ },
+ {
+  "word": "no",
+  "start": 47.77,
+  "end": 48.2
+ },
+ {
+  "word": "plan",
+  "start": 48.2,
+  "end": 48.53
+ },
+ {
+  "word": "to",
+  "start": 48.53,
+  "end": 48.61
+ },
+ {
+  "word": "reopen",
+  "start": 48.61,
+  "end": 49.05
+ },
+ {
+  "word": "talks",
+  "start": 49.05,
+  "end": 49.43
+ },
+ {
+  "word": "Now",
+  "start": 49.62,
+  "end": 49.95
+ },
+ {
+  "word": "Tesla",
+  "start": 49.95,
+  "end": 50.27
+ },
+ {
+  "word": "must",
+  "start": 50.27,
+  "end": 50.5
+ },
+ {
+  "word": "stand",
+  "start": 50.5,
+  "end": 50.8
+ },
+ {
+  "word": "alone",
+  "start": 50.8,
+  "end": 51.13
+ },
+ {
+  "word": "on",
+  "start": 51.13,
+  "end": 51.35
+ },
+ {
+  "word": "robotaxis",
+  "start": 51.35,
+  "end": 52.25
+ },
+ {
+  "word": "robots",
+  "start": 52.25,
+  "end": 52.8
+ },
+ {
+  "word": "and",
+  "start": 52.8,
+  "end": 52.91
+ },
+ {
+  "word": "cars",
+  "start": 52.91,
+  "end": 53.42
+ },
+ {
+  "word": "with",
+  "start": 53.42,
+  "end": 53.61
+ },
+ {
+  "word": "no",
+  "start": 53.61,
+  "end": 54.01
+ },
+ {
+  "word": "SpaceX",
+  "start": 54.01,
+  "end": 54.49
+ },
+ {
+  "word": "lifeline",
+  "start": 54.49,
+  "end": 54.97
+ },
+ {
+  "word": "Not",
+  "start": 55.14,
+  "end": 55.54
+ },
+ {
+  "word": "financial",
+  "start": 55.54,
+  "end": 56.02
+ },
+ {
+  "word": "advice",
+  "start": 56.02,
+  "end": 56.52
+ }
+]
