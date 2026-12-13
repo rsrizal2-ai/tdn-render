@@ -81,9 +81,9 @@ const World = ({t,lights=1}:{t:number;lights?:number}) => (<>
   <Box p={[0,1.0,-12.5]} s={[34,2.0,0.6]} color="#8fa8c8" line={1} />
   <Box p={[-9,2.4,-12.2]} s={[13,2.8,0.6]} color="#a8bed8" line={1} />
   <Box p={[9.5,2.2,-12.2]} s={[12,2.4,0.6]} color="#9db4d4" line={1} />
-  {[-12.5,-9.8,9.8,12.5].map((x,i)=><Pine key={x} x={x} z={-10.5} s={1.15+(i%2)*0.25} />)}
-  {[-7.2,7.2].map((x)=><Pine key={x} x={x} z={-9.2} s={0.95} />)}
-  <Gate x={-4.6} color="#2456a8" /><Gate x={4.6} color="#8c2e2e" />
+  {[-6.3,-5.3,5.3,6.3].map((x,i)=><Pine key={x} x={x} z={-10.5} s={1.0+(i%2)*0.2} />)}
+  {[-6.9,6.9].map((x)=><Pine key={x} x={x} z={-9.2} s={0.85} />)}
+  <Gate x={-3.9} color="#2456a8" /><Gate x={3.9} color="#8c2e2e" />
   <Box p={[0,0.14,-3.4]} s={[13.5,0.28,2.6]} color="#7a5a38" line={2} />
   {[-6,-4,-2,0,2,4,6].map((x)=><Box key={x} p={[x,0.32,-3.4]} s={[0.18,0.1,2.6]} color="#5c4228" line={0} />)}
   <Box p={[0,0.75,-4.85]} s={[13.5,0.14,0.14]} color="#4a3a28" line={1} />
@@ -91,7 +91,7 @@ const World = ({t,lights=1}:{t:number;lights?:number}) => (<>
   {lights>0 ? [-5.4,-3.6,-1.8,0,1.8,3.6,5.4].map((x,i)=><Ball key={x} p={[x,6.15-Math.abs(x)*0.09+Math.sin(t*2+i)*0.04,-6.1]} r={0.17} color={["#ffd36a","#ff8a6a","#7ec8ff","#a8e88a"][i%4]} />) : null}
   <Dust t={t} n={26} area={[16,9,-4]} color="rgba(255,255,255,.95)" fall />
 </>);
-const Dove = ({t,x=0,y=7.6}:{t:number;x?:number;y?:number}) => (<group position={[x+Math.sin(t*0.9)*0.5,y+Math.sin(t*2.2)*0.18,-5.4]}>
+const Dove = ({t,x=0,y=7.6}:{t:number;x?:number;y?:number}) => (<group position={[x+Math.sin(t*0.9)*0.5,y+Math.sin(t*2.2)*0.18,-8.2]}>
   <Ball p={[0,0,0]} r={0.52} color="#ffffff" s={[1.35,0.85,0.8]} />
   <Ball p={[0.62,0.28,0]} r={0.3} color="#ffffff" />
   <Box p={[0.98,0.22,0]} s={[0.34,0.13,0.13]} color="#e8a83a" line={1} />
@@ -104,7 +104,7 @@ const walkX = (t:number,a:number,b:number,x0:number,x1:number)=>lerp(x0,x1,clamp
 
 const S1 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(0, 4.12)} impacts={[[0.08, 0.12], [1.9, 0.09]]} /><Lights warm="#ffe9c4" />
-  <Floor kind="tile" a="#c8d8ec" b="#b4c8e2" unit={2.6} w={58} d={48} /><World t={t} /><Dove t={t} />
+  <Floor kind="marble" a="#d6e4f4" b="#bccfe8" unit={2.6} w={58} d={48} /><World t={t} /><Dove t={t} />
   <Person p={[walkX(t,0,4.12,-3.6,-1.2), 0.28, -3.2]} h={4.1} look={prisA} f={f} pose={{ mood: "smile", arms: "down", walk: t*7, speed: 0.8, lookX: 0.5 }} />
   <Person p={[walkX(t,0,4.12,3.6,1.2), 0.28, -3.7]} h={4.1} look={prisB} f={f} pose={{ mood: "smile", arms: "down", walk: t*7+2, speed: 0.8, flip: true, lookX: -0.5 }} />
   {t < 1.85 ? <B k={pop(t, 0.03)} frame="#ffd36a" lines={[{ t: "3,404 PRISONERS", s: 104, c: "#ffd36a" }, { t: "COULD GO HOME", s: 72, c: "#f5f7fa" }]} /> : null}
@@ -113,67 +113,66 @@ const S1 = ({ t, f }: Ctx) => (<>
 </>);
 const S2 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(4.12, 8.58)} impacts={[[4.2, 0.09], [6.45, 0.09]]} /><Lights warm="#ffe9c4" />
-  <Floor kind="tile" a="#c8d8ec" b="#b4c8e2" unit={2.6} w={58} d={48} /><World t={t} />
-  <Person p={[-3.0, 0, -0.9]} h={4.4} look={trump} f={f} pose={{ mood: "grin", arms: "point", armK: 0.9, lookX: 0.5 }} />
-  <Person p={[3.0, 0, -0.9]} h={4.2} look={woman} f={f} pose={{ mood: "smile", arms: "chest", lookX: -0.4 }} />
-  {t < 6.4 ? <B k={pop(t, 4.18)} frame="#ffd36a" lines={[{ t: "HOLIDAY CEASEFIRES", s: 70, c: "#ffd36a" }, { t: "IN UKRAINE", s: 88, c: "#f5f7fa" }]} /> : null}
+  <Floor kind="marble" a="#d6e4f4" b="#bccfe8" unit={2.6} w={58} d={48} /><World t={t} />
+  <Person p={[-2.55, 0, -0.9]} h={4.4} look={trump} f={f} pose={{ mood: "grin", arms: "point", armK: 0.9, lookX: 0.5 }} />
+  <Person p={[2.55, 0, -0.9]} h={4.2} look={woman} f={f} pose={{ mood: "smile", arms: "chest", lookX: -0.4 }} />
+  {t < 6.4 ? <B k={pop(t, 4.18)} frame="#ffd36a" lines={[{ t: "HOLIDAY CEASEFIRES", s: 80, c: "#ffd36a" }, { t: "IN UKRAINE", s: 88, c: "#f5f7fa" }]} /> : null}
   {t >= 6.4 ? <B k={pop(t, 6.46)} frame="#3a6ea8" lines={[{ t: "DEC 31 to JAN 2", s: 96, c: "#a8c8f0" }, { t: "FIRST PAUSE", s: 66, c: "#f5f7fa" }]} /> : null}
 </>);
 const S3 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(8.58, 11.72)} impacts={[[8.65, 0.09], [10.42, 0.08]]} /><Lights warm="#e8dcc8" />
-  <Floor kind="tile" a="#bccfe8" b="#a8c0de" unit={2.6} w={58} d={48} /><World t={t} /><Dove t={t} x={2.4} y={8.0} />
-  <Person p={[-3.0, 0, -0.9]} h={4.3} look={prisA} f={f} pose={{ mood: "smile", arms: "chest", lookX: 0.4 }} />
-  <Person p={[3.0, 0, -0.9]} h={4.3} look={prisB} f={f} pose={{ mood: "smile", arms: "chest", lookX: -0.4 }} />
+  <Floor kind="marble" a="#d6e4f4" b="#bccfe8" unit={2.6} w={58} d={48} /><World t={t} /><Dove t={t} x={2.4} y={8.0} />
+  <Person p={[-2.55, 0, -0.9]} h={4.3} look={prisA} f={f} pose={{ mood: "smile", arms: "chest", lookX: 0.4 }} />
+  <Person p={[2.55, 0, -0.9]} h={4.3} look={prisB} f={f} pose={{ mood: "smile", arms: "chest", lookX: -0.4 }} />
   {t < 10.36 ? <B k={pop(t, 8.64)} frame="#3a6ea8" lines={[{ t: "JAN 6 to JAN 8", s: 100, c: "#a8c8f0" }, { t: "SECOND PAUSE", s: 66, c: "#f5f7fa" }]} /> : null}
   {t >= 10.36 ? <B k={pop(t, 10.42)} frame="#ffd36a" lines={[{ t: "FOR ORTHODOX", s: 84, c: "#f5f7fa" }, { t: "CHRISTMAS", s: 104, c: "#ffd36a" }]} /> : null}
 </>);
 const S4 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(11.72, 17.52)} impacts={[[11.8, 0.11], [13.42, 0.09], [14.88, 0.11]]} /><Lights warm="#dfe9f5" />
-  <Floor kind="tile" a="#b4c6e0" b="#9fb4d2" unit={2.6} w={58} d={48} /><World t={t} lights={0} />
-  <Person p={[-3.1, 0, -0.9]} h={4.4} look={putin} f={f} pose={{ mood: "deadpan", arms: "down", lookX: 0.4 }} />
-  <Person p={[3.1, 0, -0.9]} h={4.3} look={zel} f={f} pose={{ mood: "worry", arms: "point", armK: 0.8, lookX: -0.4 }} />
-  {t < 13.37 ? <B k={pop(t, 11.78)} frame="#e0483e" lines={[{ t: "HERE IS THE CATCH", s: 78, c: "#ff9a8a" }, { t: "RIGHT IN THE MIDDLE", s: 62, c: "#f5f7fa" }]} /> : null}
-  {t >= 13.37 && t < 14.82 ? <B k={pop(t, 13.43)} frame="#3a9e6a" lines={[{ t: "MOSCOW CONFIRMED", s: 76, c: "#a8e88a" }, { t: "THE IDEA", s: 96, c: "#f5f7fa" }]} /> : null}
-  {t >= 14.82 ? <B k={pop(t, 14.88)} frame="#ffd36a" lines={[{ t: "BUT KYIV SAYS: DATES", s: 62, c: "#ffd36a" }, { t: "STILL UNDER DISCUSSION", s: 58, c: "#f5f7fa" }]} /> : null}
+  <Floor kind="marble" a="#d6e4f4" b="#bccfe8" unit={2.6} w={58} d={48} /><World t={t} lights={0} />
+  <Person p={[-2.6, 0, -0.9]} h={4.4} look={putin} f={f} pose={{ mood: "deadpan", arms: "down", lookX: 0.4 }} />
+  <Person p={[2.6, 0, -0.9]} h={4.3} look={zel} f={f} pose={{ mood: "worry", arms: "point", armK: 0.8, lookX: -0.4 }} />
+  {t < 13.37 ? <B k={pop(t, 11.78)} frame="#e0483e" lines={[{ t: "HERE IS THE CATCH", s: 88, c: "#ff9a8a" }, { t: "RIGHT IN THE MIDDLE", s: 70, c: "#f5f7fa" }]} /> : null}
+  {t >= 13.37 && t < 14.82 ? <B k={pop(t, 13.43)} frame="#3a9e6a" lines={[{ t: "MOSCOW CONFIRMED", s: 84, c: "#a8e88a" }, { t: "THE IDEA", s: 96, c: "#f5f7fa" }]} /> : null}
+  {t >= 14.82 ? <B k={pop(t, 14.88)} frame="#ffd36a" lines={[{ t: "BUT KYIV SAYS: DATES", s: 72, c: "#ffd36a" }, { t: "STILL UNDER DISCUSSION", s: 66, c: "#f5f7fa" }]} /> : null}
 </>);
 const S5 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(17.52, 24.25)} impacts={[[17.6, 0.08], [19.22, 0.09], [22.72, 0.09]]} /><Lights warm="#ffe9c4" />
-  <Floor kind="tile" a="#c8d8ec" b="#b4c8e2" unit={2.6} w={58} d={48} /><World t={t} />
-  <Person p={[-3.2, 0, -0.9]} h={4.3} look={aide} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.85, lookX: 0.5 }} />
+  <Floor kind="marble" a="#d6e4f4" b="#bccfe8" unit={2.6} w={58} d={48} /><World t={t} />
+  <Person p={[-2.75, 0, -0.9]} h={4.3} look={aide} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.85, lookX: 0.5 }} />
   <Person p={[0.2, 0, -1.3]} h={4.4} look={putin} f={f} pose={{ mood: "deadpan", arms: "chest", lookX: 0 }} />
-  <Person p={[3.3, 0, -0.9]} h={4.4} look={trump} f={f} pose={{ mood: "grin", arms: "point", armK: 0.9, lookX: -0.4 }} />
+  <Person p={[2.75, 0, -0.9]} h={4.4} look={trump} f={f} pose={{ mood: "grin", arms: "point", armK: 0.9, lookX: -0.4 }} />
   {t < 19.17 ? <B k={pop(t, 17.58)} frame="#8c9ab8" lines={[{ t: "KREMLIN AIDE", s: 84, c: "#f5f7fa" }, { t: "YURI USHAKOV", s: 88, c: "#c8d4ea" }]} /> : null}
-  {t >= 19.17 && t < 22.44 ? <B k={pop(t, 19.23)} frame="#e0483e" lines={[{ t: "PUTIN PROPOSED A PAUSE", s: 60, c: "#ff9a8a" }, { t: "ENTIRE FRONT LINE", s: 76, c: "#f5f7fa" }]} /> : null}
-  {t >= 22.44 ? <B k={pop(t, 22.5)} frame="#3a9e6a" lines={[{ t: "TRUMP IMMEDIATELY", s: 72, c: "#f5f7fa" }, { t: "SUPPORTED IT", s: 92, c: "#a8e88a" }]} /> : null}
+  {t >= 19.17 && t < 22.44 ? <B k={pop(t, 19.23)} frame="#e0483e" lines={[{ t: "PUTIN PROPOSED A PAUSE", s: 68, c: "#ff9a8a" }, { t: "ENTIRE FRONT LINE", s: 86, c: "#f5f7fa" }]} /> : null}
+  {t >= 22.44 ? <B k={pop(t, 22.5)} frame="#3a9e6a" lines={[{ t: "TRUMP IMMEDIATELY", s: 80, c: "#f5f7fa" }, { t: "SUPPORTED IT", s: 92, c: "#a8e88a" }]} /> : null}
 </>);
 const S6 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(24.25, 28.91)} impacts={[[24.32, 0.09], [25.5, 0.09]]} /><Lights warm="#ffe9c4" />
-  <Floor kind="tile" a="#c8d8ec" b="#b4c8e2" unit={2.6} w={58} d={48} /><World t={t} /><Dove t={t} x={-2.4} y={8.0} />
-  <Person p={[-3.0, 0, -0.9]} h={4.4} look={zel} f={f} pose={{ mood: "smile", arms: "point", armK: 0.9, lookX: 0.5 }} />
-  <Person p={[3.0, 0, -0.9]} h={4.2} look={woman} f={f} pose={{ mood: "grin", arms: "chest", lookX: -0.4 }} />
+  <Floor kind="marble" a="#d6e4f4" b="#bccfe8" unit={2.6} w={58} d={48} /><World t={t} /><Dove t={t} x={-2.4} y={8.0} />
+  <Person p={[-2.55, 0, -0.9]} h={4.4} look={zel} f={f} pose={{ mood: "smile", arms: "point", armK: 0.9, lookX: 0.5 }} />
+  <Person p={[2.55, 0, -0.9]} h={4.2} look={woman} f={f} pose={{ mood: "grin", arms: "chest", lookX: -0.4 }} />
   {t < 25.45 ? <B k={pop(t, 24.31)} frame="#3a6ea8" lines={[{ t: "ZELENSKYY", s: 104, c: "#a8c8f0" }, { t: "ALSO WANTS", s: 80, c: "#f5f7fa" }]} /> : null}
   {t >= 25.45 && t < 27.38 ? <B k={pop(t, 25.51)} frame="#ffd36a" lines={[{ t: "DEC 24 to DEC 26", s: 88, c: "#ffd36a" }, { t: "ONE MORE PAUSE", s: 66, c: "#f5f7fa" }]} /> : null}
-  {t >= 27.38 ? <B k={pop(t, 27.44)} frame="#3a9e6a" lines={[{ t: "UKRAINE CELEBRATES", s: 68, c: "#f5f7fa" }, { t: "CHRISTMAS", s: 104, c: "#a8e88a" }]} /> : null}
+  {t >= 27.38 ? <B k={pop(t, 27.44)} frame="#3a9e6a" lines={[{ t: "UKRAINE CELEBRATES", s: 78, c: "#f5f7fa" }, { t: "CHRISTMAS", s: 104, c: "#a8e88a" }]} /> : null}
 </>);
 const S7 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(28.91, 36.63)} impacts={[[28.98, 0.1], [30.0, 0.1], [33.0, 0.09], [35.16, 0.1]]} /><Lights warm="#ffe9c4" />
-  <Floor kind="tile" a="#d0e0f2" b="#bccfe8" unit={2.6} w={58} d={48} /><World t={t} /><Dove t={t} y={8.1} />
+  <Floor kind="marble" a="#d6e4f4" b="#bccfe8" unit={2.6} w={58} d={48} /><World t={t} /><Dove t={t} y={8.1} />
   <Person p={[walkX(t,28.91,36.63,3.8,-2.6), 0.28, -3.1]} h={4.1} look={prisA} f={f} pose={{ mood: "grin", arms: "down", walk: t*7, speed: 0.85, flip: true, lookX: -0.5 }} />
   <Person p={[walkX(t,28.91,36.63,-3.8,2.6), 0.28, -3.8]} h={4.1} look={prisB} f={f} pose={{ mood: "grin", arms: "down", walk: t*7+2, speed: 0.85, lookX: 0.5 }} />
-  <Person p={[-3.4, 0, -0.7]} h={4.2} look={woman} f={f} pose={{ mood: "grin", arms: "chest", lookX: 0.5 }} />
   {t < 29.96 ? <B k={pop(t, 28.97)} frame="#ffd36a" lines={[{ t: "THE PRISONER", s: 88, c: "#f5f7fa" }, { t: "SWAP", s: 128, c: "#ffd36a" }]} /> : null}
   {t >= 29.96 && t < 32.46 ? <B k={pop(t, 30.02)} frame="#3a6ea8" lines={[{ t: "1,702 PEOPLE", s: 104, c: "#a8c8f0" }, { t: "FROM EACH SIDE", s: 76, c: "#f5f7fa" }]} /> : null}
-  {t >= 32.46 && t < 34.95 ? <B k={pop(t, 32.52)} frame="#3a9e6a" lines={[{ t: "COULD HAPPEN AROUND", s: 66, c: "#f5f7fa" }, { t: "DEC 15 and 16", s: 100, c: "#a8e88a" }]} /> : null}
-  {t >= 34.95 ? <B k={pop(t, 35.01)} frame="#e0483e" lines={[{ t: "LARGEST EXCHANGE", s: 78, c: "#ff9a8a" }, { t: "OF THE WAR", s: 96, c: "#f5f7fa" }]} /> : null}
+  {t >= 32.46 && t < 34.95 ? <B k={pop(t, 32.52)} frame="#3a9e6a" lines={[{ t: "COULD HAPPEN AROUND", s: 76, c: "#f5f7fa" }, { t: "DEC 15 and 16", s: 100, c: "#a8e88a" }]} /> : null}
+  {t >= 34.95 ? <B k={pop(t, 35.01)} frame="#e0483e" lines={[{ t: "LARGEST EXCHANGE", s: 86, c: "#ff9a8a" }, { t: "OF THE WAR", s: 96, c: "#f5f7fa" }]} /> : null}
 </>);
 const S8 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(36.63, 40.83)} impacts={[[36.7, 0.1], [38.0, 0.09]]} /><Lights warm="#e8eef7" />
-  <Floor kind="tile" a="#bccfe8" b="#a8c0de" unit={2.6} w={60} d={52} /><World t={t} /><Stars p={[0, 10.5, -12]} s={[26, 10]} t={t} /><Dove t={t} y={8.2} />
-  <Person p={[-3.0, 0, -0.9]} h={4.3} look={zel} f={f} pose={{ mood: "worry", arms: "chest", lookX: 0.4 }} />
-  <Person p={[3.0, 0, -0.9]} h={4.4} look={trump} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.4 }} />
-  {t < 37.78 ? <B k={pop(t, 36.69)} frame="#ffd36a" lines={[{ t: "NINE QUIET DAYS?", s: 88, c: "#ffd36a" }, { t: "IF EVERY DATE HOLDS", s: 56, c: "#f5f7fa" }]} /> : null}
+  <Floor kind="marble" a="#d6e4f4" b="#bccfe8" unit={2.6} w={60} d={52} /><World t={t} /><Dove t={t} x={-4.3} y={7.4} />
+  <Person p={[-2.55, 0, -0.9]} h={4.3} look={zel} f={f} pose={{ mood: "worry", arms: "chest", lookX: 0.4 }} />
+  <Person p={[2.55, 0, -0.9]} h={4.4} look={trump} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.4 }} />
+  {t < 37.78 ? <B k={pop(t, 36.69)} frame="#ffd36a" lines={[{ t: "NINE QUIET DAYS?", s: 88, c: "#ffd36a" }, { t: "IF EVERY DATE HOLDS", s: 64, c: "#f5f7fa" }]} /> : null}
   {t >= 37.78 && t < 39.52 ? <B k={pop(t, 37.84)} frame="#e0483e" lines={[{ t: "OR ANOTHER", s: 88, c: "#f5f7fa" }, { t: "BROKEN PROMISE?", s: 82, c: "#ff9a8a" }]} /> : null}
-  {t >= 39.52 ? <group position={[0, 8.2, -5.2]} scale={[pop(t, 39.6), pop(t, 39.6), 1]}><Sign p={[0, 0, 0]} s={[10.6, 2.1]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={170} frame="#7a4a8c" /></group> : null}
+  {t >= 39.52 ? <group position={[0, 8.2, -5.2]} scale={[pop(t, 39.6), pop(t, 39.6), 1]}><Sign p={[0, 0, 0]} s={[9.2, 1.9]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={148} frame="#7a4a8c" /></group> : null}
 </>);
 
 const CUTS = [0, 4.12, 8.58, 11.72, 17.52, 24.25, 28.91, 36.63, 40.83];
