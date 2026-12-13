@@ -63,7 +63,7 @@ const Sea = ({ t, storm = false, night = false }: { t: number; storm?: boolean; 
   </group>)}
   <Floor kind="tile" a={night ? "#0d3a5c" : "#14719e"} b={night ? "#0a2e4a" : "#0f5f8a"} unit={2.4} w={60} d={48} />
   {Array.from({ length: 16 }, (_, i) => {
-    const x = -13 + (i % 8) * 3.7, z = -2.5 - Math.floor(i / 8) * 4.2;
+    const x = -13 + (i % 8) * 3.7, z = -3.6 - Math.floor(i / 8) * 4.2;
     const bob = Math.sin(t * (storm ? 3.4 : 2.0) + i * 1.9) * (storm ? 0.34 : 0.16);
     return <Box key={i} p={[x, 0.28 + bob, z]} s={[2.6, 0.5, 0.9]} color={i % 2 ? "#1d8ab8" : "#38b6d9"} line={0} rot={[0, 0, Math.sin(t * 2 + i) * 0.08]} />;
   })}
@@ -74,7 +74,7 @@ const Sea = ({ t, storm = false, night = false }: { t: number; storm?: boolean; 
 
 const Raft = ({ t, f, mood = "worry" }: { t: number; f: number; mood?: "worry" | "shock" | "smile" }) => {
   const bob = Math.sin(t * 2.1) * 0.18, tilt = Math.sin(t * 1.7) * 0.045;
-  return <group position={[0, bob, -5.2]} rotation={[0, 0, tilt]}>
+  return <group position={[0, bob, -4.0]} rotation={[0, 0, tilt]} scale={[1.18, 1.18, 1.18]}>
     {[-2.9, -1.45, 0, 1.45, 2.9].map((x, i) => <Cyl key={x} p={[x, 0.55, 0]} rt={0.62} h={3.4} color={i % 2 ? "#e23b3b" : "#f2b63a"} line={1} rot={[Math.PI / 2, 0, 0]} />)}
     {[-1.15, 0, 1.15].map((z) => <Box key={z} p={[0, 1.22, z]} s={[7.6, 0.22, 0.95]} color="#a9713d" line={1} />)}
     <Person p={[-2.4, 1.33, -0.2]} h={3.5} look={fisher1} f={f} pose={{ mood, arms: "chest", hunch: 0.55, lookX: 0.4 }} />
@@ -85,7 +85,7 @@ const Raft = ({ t, f, mood = "worry" }: { t: number; f: number; mood?: "worry" |
 
 const Boat = ({ t, f, tilt = 0, sink = 0, crew = true }: { t: number; f: number; tilt?: number; sink?: number; crew?: boolean }) => {
   const bob = Math.sin(t * 1.8) * 0.14;
-  return <group position={[0, bob - sink, -6.2]} rotation={[0, 0, tilt]}>
+  return <group position={[0, bob - sink, -5.0]} rotation={[0, 0, tilt]} scale={[1.12, 1.12, 1.12]}>
     <Box p={[0, 1.5, 0]} s={[10.5, 1.7, 3.2]} color="#1d4a6b" line={1} />
     <Box p={[0, 2.45, 0]} s={[10.9, 0.35, 3.5]} color="#e23b3b" line={1} />
     <Box p={[-2.6, 4.0, -0.4]} s={[3.6, 2.9, 2.7]} color="#eef2f5" line={1} />
@@ -125,7 +125,7 @@ const S5 = ({ t, f }: Ctx) => {
   </>);
 };
 const S6 = ({ t, f }: Ctx) => (<><Cam t={t} keys={K(30.81, 35.48)} /><Sea t={t} storm /><Boat t={t} f={f} tilt={0.42} sink={1.7} crew={false} />
-  {[-3.2, 0, 3.2].map((x, i) => <group key={x} position={[x, 1.15 + Math.sin(t * 2.6 + i * 2) * 0.22, -3.4]}>
+  {[-3.2, 0, 3.2].map((x, i) => <group key={x} position={[x, 1.35 + Math.sin(t * 2.6 + i * 2) * 0.22, -2.9]} scale={[1.25, 1.25, 1.25]}>
     <Box p={[0, 0, 0]} s={[1.15, 1.35, 0.4]} color="#ff7a2a" line={1} rot={[0, 0, Math.sin(t * 2 + i) * 0.25]} />
     <Box p={[0, 0.1, 0.24]} s={[0.22, 1.1, 0.08]} color="#eaf7ff" line={0} />
   </group>)}
@@ -133,16 +133,16 @@ const S6 = ({ t, f }: Ctx) => (<><Cam t={t} keys={K(30.81, 35.48)} /><Sea t={t} 
   <B t={t} at={33.1} until={35.41} frame="#ff5a5a" lines={[{ t: "THE STORM MADE THEM", s: 76, c: "#eaf7ff" }, { t: "IMPOSSIBLE TO USE", s: 84, c: "#ff9a9a" }]} />
 </>);
 const S7 = ({ t, f }: Ctx) => (<><Cam t={t} keys={K(35.48, 40.38)} /><Sea t={t} />
-  <Box p={[-4.6, 3.4, -8.5]} s={[6.5, 6.8, 2.6]} color="#dfe8f2" line={1} />
-  <Box p={[-4.6, 7.1, -8.5]} s={[7.1, 0.6, 3.0]} color="#16294d" line={1} />
-  <Sign p={[-4.6, 5.6, -7.1]} s={[5.4, 1.0]} text="NAVY" bg="#16294d" fg="#ffd36a" size={150} frame="#ffd36a" />
-  <Person p={[1.8, 0.55, -4.6]} h={3.9} look={navy} f={f} pose={{ mood: "worry", arms: "point", lookX: 0.8 }} />
-  <Person p={[4.6, 0.55, -4.9]} h={3.6} look={fisher1} f={f} pose={{ mood: "shock", arms: "chest", lookX: -0.6, hunch: 0.4 }} />
+  <Box p={[-3.4, 3.4, -8.5]} s={[5.6, 6.8, 2.6]} color="#dfe8f2" line={1} />
+  <Box p={[-3.4, 7.1, -8.5]} s={[6.2, 0.6, 3.0]} color="#16294d" line={1} />
+  <Sign p={[-3.4, 5.6, -7.1]} s={[4.8, 1.0]} text="NAVY" bg="#16294d" fg="#ffd36a" size={150} frame="#ffd36a" />
+  <Person p={[1.1, 0.55, -4.2]} h={4.4} look={navy} f={f} pose={{ mood: "worry", arms: "point", lookX: 0.8 }} />
+  <Person p={[3.9, 0.55, -4.5]} h={4.0} look={fisher1} f={f} pose={{ mood: "shock", arms: "chest", lookX: -0.6, hunch: 0.4 }} />
   <B t={t} at={35.58} until={38.2} frame="#ffd36a" lines={[{ t: "OWNER ALERTED THE NAVY", s: 68, c: "#ffd36a" }, { t: "THURSDAY MORNING", s: 84, c: "#eaf7ff" }]} />
   <B t={t} at={38.3} until={40.31} frame="#ff5a5a" lines={[{ t: "A DAY AFTER CONTACT", s: 76, c: "#eaf7ff" }, { t: "STOPPED", s: 104, c: "#ff9a9a" }]} />
 </>);
 const S8 = ({ t, f }: Ctx) => (<><Cam t={t} keys={K(40.38, 45.66)} /><Sea t={t} /><Raft t={t} f={f} mood="smile" />
-  <group position={[5.6, 0.4, -9.5]}><Boat t={t} f={f} crew={false} /></group>
+  <group position={[4.9, 1.1, -4.6]} scale={[0.72, 0.72, 0.72]}><Boat t={t} f={f} crew={false} /></group>
   <B t={t} at={40.48} until={42.8} frame="#2fd46a" lines={[{ t: "THURSDAY AFTERNOON:", s: 76, c: "#8ae8a8" }, { t: "ANOTHER BOAT SPOTTED THEM", s: 60, c: "#eaf7ff" }]} />
   <B t={t} at={42.9} until={45.59} frame="#ffd36a" lines={[{ t: "10 MEN CLINGING TO", s: 84, c: "#ffd36a" }, { t: "THE MAKESHIFT RAFT", s: 80, c: "#eaf7ff" }]} />
 </>);
@@ -150,26 +150,26 @@ const S9 = ({ t, f }: Ctx) => (<><Cam t={t} keys={K(45.66, 50.37)} /><Lights war
   <Box p={[0, 7.5, -13]} s={[32, 15, 0.4]} color="#dfeef5" line={0} />
   <Floor kind="tile" a="#bcd8e2" b="#a8c8d8" unit={2.4} w={56} d={44} />
   <Sign p={[0, 9.7, -12.4]} s={[3.2, 3.2]} text="+" bg="#ffffff" fg="#e23b3b" size={300} frame="#e23b3b" />
-  {[-3.4, 3.4].map((x) => <group key={x} position={[x, 0, -5.4]}>
+  {[-3.4, 3.4].map((x) => <group key={x} position={[x, 0.5, -4.8]} scale={[1.15, 1.15, 1.15]}>
     <Box p={[0, 1.05, 0]} s={[4.6, 0.5, 2.0]} color="#ffffff" line={1} />
     <Box p={[0, 1.42, 0]} s={[4.6, 0.28, 2.0]} color="#8ae8ff" line={1} />
     <Box p={[-1.9, 1.75, 0]} s={[0.9, 0.45, 1.5]} color="#ffffff" line={1} />
   </group>)}
-  <Person p={[0, 0.1, -4.4]} h={3.9} look={medic} f={f} pose={{ mood: "smile", arms: "shrug", lookX: 0 }} />
-  <Person p={[-3.4, 1.56, -5.4]} h={2.6} look={fisher1} f={f} pose={{ mood: "worry", arms: "chest", hunch: 0.5 }} />
-  <Person p={[3.4, 1.56, -5.4]} h={2.6} look={fisher2} f={f} pose={{ mood: "worry", arms: "chest", hunch: 0.5 }} />
+  <Person p={[0, 0.1, -3.7]} h={4.5} look={medic} f={f} pose={{ mood: "smile", arms: "shrug", lookX: 0 }} />
+  <Person p={[-3.4, 2.25, -4.8]} h={3.1} look={fisher1} f={f} pose={{ mood: "worry", arms: "chest", hunch: 0.5 }} />
+  <Person p={[3.4, 2.25, -4.8]} h={3.1} look={fisher2} f={f} pose={{ mood: "worry", arms: "chest", hunch: 0.5 }} />
   <B t={t} at={45.76} until={48.3} frame="#38b6d9" lines={[{ t: "HOSPITAL: FRACTURES,", s: 76, c: "#8ae8ff" }, { t: "HYPOTHERMIA + SHOCK", s: 76, c: "#eaf7ff" }]} />
   <B t={t} at={48.4} until={50.3} frame="#2fd46a" lines={[{ t: "OFFICIALS SAID", s: 88, c: "#eaf7ff" }, { t: "THEY WERE STABLE", s: 88, c: "#8ae8a8" }]} />
 </>);
 const S10 = ({ t, f }: Ctx) => (<><Cam t={t} keys={K(50.37, 55.81)} /><Sea t={t} />
-  <group position={[-4.8, 0.3, -9.8]} scale={[0.82, 0.82, 0.82]}><Boat t={t} f={f} crew={false} /></group>
+  <group position={[-4.3, 0.9, -4.4]} scale={[0.78, 0.78, 0.78]}><Boat t={t} f={f} crew={false} /></group>
   <group position={[3.8 + Math.sin(t * 0.9) * 1.4, 8.3, -10.5]}>
     <Box p={[0, 0, 0]} s={[3.4, 1.5, 1.7]} color="#e8a13a" line={1} />
     <Box p={[-2.6, 0.35, 0]} s={[2.2, 0.5, 0.6]} color="#16294d" line={1} />
     <Box p={[0, 1.05, 0]} s={[4.8, 0.12, 0.5]} color="#16294d" line={0} rot={[0, t * 9, 0]} />
     <Ball p={[1.25, 0.1, 0.9]} r={0.62} color="#38b6d9" s={[1, 0.85, 0.35]} />
   </group>
-  <Person p={[0, 0.55, -4.6]} h={3.8} look={navy} f={f} pose={{ mood: "worry", arms: "point", lookX: 0.7 }} />
+  <Person p={[0.4, 0.55, -4.0]} h={4.5} look={navy} f={f} pose={{ mood: "worry", arms: "point", lookX: 0.7 }} />
   <B t={t} at={50.47} until={53.2} frame="#38b6d9" lines={[{ t: "NAVY + AIR FORCE", s: 88, c: "#8ae8ff" }, { t: "STILL SEARCHING", s: 88, c: "#eaf7ff" }]} />
   <B t={t} at={53.3} until={55.74} frame="#ff5a5a" lines={[{ t: "FOR THE OTHER 15", s: 92, c: "#ff9a9a" }, { t: "WIND SCATTERS WRECKAGE", s: 64, c: "#eaf7ff" }]} />
 </>);
