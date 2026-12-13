@@ -1,0 +1,807 @@
+[
+ {
+  "word": "This",
+  "start": 0.0,
+  "end": 0.24
+ },
+ {
+  "word": "stock",
+  "start": 0.24,
+  "end": 0.5
+ },
+ {
+  "word": "jumped",
+  "start": 0.5,
+  "end": 0.8
+ },
+ {
+  "word": "fifty-five",
+  "start": 0.8,
+  "end": 1.5
+ },
+ {
+  "word": "percent",
+  "start": 1.5,
+  "end": 1.9
+ },
+ {
+  "word": "in",
+  "start": 1.9,
+  "end": 2.13
+ },
+ {
+  "word": "one",
+  "start": 2.13,
+  "end": 2.45
+ },
+ {
+  "word": "day",
+  "start": 2.45,
+  "end": 2.84
+ },
+ {
+  "word": "even",
+  "start": 2.84,
+  "end": 3.05
+ },
+ {
+  "word": "though",
+  "start": 3.05,
+  "end": 3.27
+ },
+ {
+  "word": "its",
+  "start": 3.27,
+  "end": 3.44
+ },
+ {
+  "word": "sales",
+  "start": 3.44,
+  "end": 3.77
+ },
+ {
+  "word": "still",
+  "start": 3.77,
+  "end": 4.07
+ },
+ {
+  "word": "fell",
+  "start": 4.07,
+  "end": 4.41
+ },
+ {
+  "word": "Stitch",
+  "start": 4.57,
+  "end": 4.85
+ },
+ {
+  "word": "Fix",
+  "start": 4.85,
+  "end": 5.09
+ },
+ {
+  "word": "closed",
+  "start": 5.09,
+  "end": 5.38
+ },
+ {
+  "word": "Friday",
+  "start": 5.38,
+  "end": 5.77
+ },
+ {
+  "word": "at",
+  "start": 5.77,
+  "end": 5.97
+ },
+ {
+  "word": "three",
+  "start": 5.97,
+  "end": 6.18
+ },
+ {
+  "word": "dollars",
+  "start": 6.18,
+  "end": 6.5
+ },
+ {
+  "word": "forty-five",
+  "start": 6.5,
+  "end": 6.93
+ },
+ {
+  "word": "cents",
+  "start": 6.93,
+  "end": 7.4
+ },
+ {
+  "word": "up",
+  "start": 7.4,
+  "end": 7.57
+ },
+ {
+  "word": "fifty-five",
+  "start": 7.57,
+  "end": 8.26
+ },
+ {
+  "word": "point",
+  "start": 8.26,
+  "end": 8.48
+ },
+ {
+  "word": "four",
+  "start": 8.48,
+  "end": 8.73
+ },
+ {
+  "word": "percent",
+  "start": 8.73,
+  "end": 9.16
+ },
+ {
+  "word": "the",
+  "start": 9.16,
+  "end": 9.24
+ },
+ {
+  "word": "biggest",
+  "start": 9.24,
+  "end": 9.68
+ },
+ {
+  "word": "gainer",
+  "start": 9.68,
+  "end": 10.0
+ },
+ {
+  "word": "on",
+  "start": 10.0,
+  "end": 10.1
+ },
+ {
+  "word": "Wall",
+  "start": 10.1,
+  "end": 10.28
+ },
+ {
+  "word": "Street",
+  "start": 10.28,
+  "end": 10.52
+ },
+ {
+  "word": "that",
+  "start": 10.52,
+  "end": 10.69
+ },
+ {
+  "word": "day",
+  "start": 10.69,
+  "end": 10.92
+ },
+ {
+  "word": "So",
+  "start": 11.07,
+  "end": 11.24
+ },
+ {
+  "word": "why",
+  "start": 11.24,
+  "end": 11.75
+ },
+ {
+  "word": "did",
+  "start": 11.75,
+  "end": 11.88
+ },
+ {
+  "word": "investors",
+  "start": 11.88,
+  "end": 12.31
+ },
+ {
+  "word": "pile",
+  "start": 12.31,
+  "end": 12.61
+ },
+ {
+  "word": "in",
+  "start": 12.61,
+  "end": 12.77
+ },
+ {
+  "word": "Here",
+  "start": 12.96,
+  "end": 13.18
+ },
+ {
+  "word": "is",
+  "start": 13.18,
+  "end": 13.27
+ },
+ {
+  "word": "the",
+  "start": 13.27,
+  "end": 13.34
+ },
+ {
+  "word": "twist",
+  "start": 13.34,
+  "end": 13.76
+ },
+ {
+  "word": "the",
+  "start": 13.76,
+  "end": 13.91
+ },
+ {
+  "word": "online",
+  "start": 13.91,
+  "end": 14.3
+ },
+ {
+  "word": "stylist",
+  "start": 14.3,
+  "end": 14.74
+ },
+ {
+  "word": "beat",
+  "start": 14.74,
+  "end": 15.11
+ },
+ {
+  "word": "Wall",
+  "start": 15.11,
+  "end": 15.36
+ },
+ {
+  "word": "Street",
+  "start": 15.36,
+  "end": 15.75
+ },
+ {
+  "word": "Revenue",
+  "start": 15.75,
+  "end": 16.08
+ },
+ {
+  "word": "fell",
+  "start": 16.08,
+  "end": 16.32
+ },
+ {
+  "word": "three",
+  "start": 16.32,
+  "end": 16.64
+ },
+ {
+  "word": "point",
+  "start": 16.64,
+  "end": 16.9
+ },
+ {
+  "word": "seven",
+  "start": 16.9,
+  "end": 17.17
+ },
+ {
+  "word": "percent",
+  "start": 17.17,
+  "end": 17.57
+ },
+ {
+  "word": "to",
+  "start": 17.57,
+  "end": 17.8
+ },
+ {
+  "word": "three",
+  "start": 17.8,
+  "end": 18.14
+ },
+ {
+  "word": "hundred",
+  "start": 18.14,
+  "end": 18.37
+ },
+ {
+  "word": "twenty-nine",
+  "start": 18.37,
+  "end": 18.83
+ },
+ {
+  "word": "point",
+  "start": 18.83,
+  "end": 19.05
+ },
+ {
+  "word": "four",
+  "start": 19.05,
+  "end": 19.29
+ },
+ {
+  "word": "million",
+  "start": 19.29,
+  "end": 19.68
+ },
+ {
+  "word": "dollars",
+  "start": 19.68,
+  "end": 20.07
+ },
+ {
+  "word": "but",
+  "start": 20.07,
+  "end": 20.32
+ },
+ {
+  "word": "analysts",
+  "start": 20.32,
+  "end": 20.92
+ },
+ {
+  "word": "expected",
+  "start": 20.92,
+  "end": 21.36
+ },
+ {
+  "word": "even",
+  "start": 21.36,
+  "end": 21.74
+ },
+ {
+  "word": "less",
+  "start": 21.74,
+  "end": 22.21
+ },
+ {
+  "word": "Its",
+  "start": 22.36,
+  "end": 22.5
+ },
+ {
+  "word": "loss",
+  "start": 22.5,
+  "end": 22.8
+ },
+ {
+  "word": "narrowed",
+  "start": 22.8,
+  "end": 23.26
+ },
+ {
+  "word": "to",
+  "start": 23.26,
+  "end": 23.41
+ },
+ {
+  "word": "three",
+  "start": 23.41,
+  "end": 23.72
+ },
+ {
+  "word": "cents",
+  "start": 23.72,
+  "end": 23.98
+ },
+ {
+  "word": "a",
+  "start": 23.98,
+  "end": 24.02
+ },
+ {
+  "word": "share",
+  "start": 24.02,
+  "end": 24.45
+ },
+ {
+  "word": "half",
+  "start": 24.45,
+  "end": 24.83
+ },
+ {
+  "word": "the",
+  "start": 24.83,
+  "end": 24.93
+ },
+ {
+  "word": "six-cent",
+  "start": 24.93,
+  "end": 25.44
+ },
+ {
+  "word": "loss",
+  "start": 25.44,
+  "end": 25.67
+ },
+ {
+  "word": "forecast",
+  "start": 25.67,
+  "end": 26.27
+ },
+ {
+  "word": "And",
+  "start": 26.27,
+  "end": 26.53
+ },
+ {
+  "word": "each",
+  "start": 26.53,
+  "end": 26.78
+ },
+ {
+  "word": "active",
+  "start": 26.78,
+  "end": 27.1
+ },
+ {
+  "word": "client",
+  "start": 27.1,
+  "end": 27.47
+ },
+ {
+  "word": "spent",
+  "start": 27.47,
+  "end": 27.73
+ },
+ {
+  "word": "five",
+  "start": 27.73,
+  "end": 28.13
+ },
+ {
+  "word": "point",
+  "start": 28.13,
+  "end": 28.39
+ },
+ {
+  "word": "two",
+  "start": 28.39,
+  "end": 28.67
+ },
+ {
+  "word": "percent",
+  "start": 28.67,
+  "end": 29.03
+ },
+ {
+  "word": "more",
+  "start": 29.03,
+  "end": 29.46
+ },
+ {
+  "word": "than",
+  "start": 29.46,
+  "end": 29.62
+ },
+ {
+  "word": "a",
+  "start": 29.62,
+  "end": 29.65
+ },
+ {
+  "word": "year",
+  "start": 29.65,
+  "end": 29.89
+ },
+ {
+  "word": "ago",
+  "start": 29.89,
+  "end": 30.11
+ },
+ {
+  "word": "Then",
+  "start": 30.33,
+  "end": 30.55
+ },
+ {
+  "word": "came",
+  "start": 30.55,
+  "end": 30.73
+ },
+ {
+  "word": "the",
+  "start": 30.73,
+  "end": 30.79
+ },
+ {
+  "word": "guidance",
+  "start": 30.79,
+  "end": 31.29
+ },
+ {
+  "word": "next",
+  "start": 31.42,
+  "end": 31.66
+ },
+ {
+  "word": "quarter's",
+  "start": 31.66,
+  "end": 31.94
+ },
+ {
+  "word": "revenue",
+  "start": 31.94,
+  "end": 32.3
+ },
+ {
+  "word": "could",
+  "start": 32.3,
+  "end": 32.53
+ },
+ {
+  "word": "reach",
+  "start": 32.53,
+  "end": 32.78
+ },
+ {
+  "word": "three",
+  "start": 32.78,
+  "end": 33.09
+ },
+ {
+  "word": "hundred",
+  "start": 33.09,
+  "end": 33.36
+ },
+ {
+  "word": "forty-five",
+  "start": 33.36,
+  "end": 34.0
+ },
+ {
+  "word": "million",
+  "start": 34.0,
+  "end": 34.51
+ },
+ {
+  "word": "dollars",
+  "start": 34.51,
+  "end": 35.04
+ },
+ {
+  "word": "above",
+  "start": 35.04,
+  "end": 35.45
+ },
+ {
+  "word": "what",
+  "start": 35.45,
+  "end": 35.6
+ },
+ {
+  "word": "analysts",
+  "start": 35.6,
+  "end": 35.99
+ },
+ {
+  "word": "expected",
+  "start": 35.99,
+  "end": 36.57
+ },
+ {
+  "word": "But",
+  "start": 36.57,
+  "end": 36.92
+ },
+ {
+  "word": "do",
+  "start": 36.92,
+  "end": 37.08
+ },
+ {
+  "word": "not",
+  "start": 37.08,
+  "end": 37.49
+ },
+ {
+  "word": "mistake",
+  "start": 37.49,
+  "end": 37.84
+ },
+ {
+  "word": "one",
+  "start": 37.84,
+  "end": 38.25
+ },
+ {
+  "word": "explosive",
+  "start": 38.25,
+  "end": 38.92
+ },
+ {
+  "word": "day",
+  "start": 38.92,
+  "end": 39.1
+ },
+ {
+  "word": "for",
+  "start": 39.1,
+  "end": 39.26
+ },
+ {
+  "word": "a",
+  "start": 39.26,
+  "end": 39.29
+ },
+ {
+  "word": "comeback",
+  "start": 39.29,
+  "end": 39.78
+ },
+ {
+  "word": "Active",
+  "start": 39.78,
+  "end": 40.22
+ },
+ {
+  "word": "clients",
+  "start": 40.22,
+  "end": 40.62
+ },
+ {
+  "word": "still",
+  "start": 40.62,
+  "end": 40.9
+ },
+ {
+  "word": "fell",
+  "start": 40.9,
+  "end": 41.18
+ },
+ {
+  "word": "to",
+  "start": 41.18,
+  "end": 41.37
+ },
+ {
+  "word": "two",
+  "start": 41.37,
+  "end": 41.61
+ },
+ {
+  "word": "point",
+  "start": 41.61,
+  "end": 41.86
+ },
+ {
+  "word": "twenty-seven",
+  "start": 41.86,
+  "end": 42.36
+ },
+ {
+  "word": "million",
+  "start": 42.36,
+  "end": 42.79
+ },
+ {
+  "word": "and",
+  "start": 42.79,
+  "end": 43.16
+ },
+ {
+  "word": "adjusted",
+  "start": 43.16,
+  "end": 43.57
+ },
+ {
+  "word": "earnings",
+  "start": 43.57,
+  "end": 43.91
+ },
+ {
+  "word": "dropped",
+  "start": 43.91,
+  "end": 44.44
+ },
+ {
+  "word": "from",
+  "start": 44.44,
+  "end": 44.58
+ },
+ {
+  "word": "a",
+  "start": 44.58,
+  "end": 44.61
+ },
+ {
+  "word": "year",
+  "start": 44.61,
+  "end": 44.8
+ },
+ {
+  "word": "earlier",
+  "start": 44.8,
+  "end": 45.38
+ },
+ {
+  "word": "So",
+  "start": 45.38,
+  "end": 45.73
+ },
+ {
+  "word": "is",
+  "start": 45.73,
+  "end": 45.91
+ },
+ {
+  "word": "this",
+  "start": 45.91,
+  "end": 46.07
+ },
+ {
+  "word": "the",
+  "start": 46.07,
+  "end": 46.27
+ },
+ {
+  "word": "start",
+  "start": 46.27,
+  "end": 46.56
+ },
+ {
+  "word": "of",
+  "start": 46.56,
+  "end": 46.62
+ },
+ {
+  "word": "a",
+  "start": 46.62,
+  "end": 46.67
+ },
+ {
+  "word": "turnaround",
+  "start": 46.67,
+  "end": 47.26
+ },
+ {
+  "word": "or",
+  "start": 47.26,
+  "end": 47.46
+ },
+ {
+  "word": "just",
+  "start": 47.58,
+  "end": 47.73
+ },
+ {
+  "word": "a",
+  "start": 47.73,
+  "end": 47.78
+ },
+ {
+  "word": "beaten-down",
+  "start": 47.78,
+  "end": 48.4
+ },
+ {
+  "word": "stock",
+  "start": 48.4,
+  "end": 48.72
+ },
+ {
+  "word": "bouncing",
+  "start": 48.72,
+  "end": 49.18
+ },
+ {
+  "word": "hard",
+  "start": 49.18,
+  "end": 49.58
+ },
+ {
+  "word": "Not",
+  "start": 49.73,
+  "end": 50.1
+ },
+ {
+  "word": "financial",
+  "start": 50.1,
+  "end": 50.57
+ },
+ {
+  "word": "advice",
+  "start": 50.57,
+  "end": 51.09
+ }
+]

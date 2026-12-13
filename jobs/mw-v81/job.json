@@ -1,0 +1,12 @@
+{
+ "composition": "MwV81",
+ "durationInFrames": 1536,
+ "fps": 30,
+ "height": 1280,
+ "job": "mw-v81",
+ "output": "market-wire-81-stitch-fix-55-percent.mp4",
+ "render": {"concurrency": 3, "gl": "swangle", "scale": 1.5},
+ "stills": {"frames": [15,60,105,180,260,360,420,540,630,720,840,960,1080,1170,1290,1410,1470,1500,1530], "scale": 0.4},
+ "video": "MARKET WIRE #81 — This Stock Jumped 55% in One Day (Stitch Fix Fri close $3.45)",
+ "width": 720
+}
