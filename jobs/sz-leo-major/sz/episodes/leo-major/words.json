@@ -1,0 +1,587 @@
+[
+ {
+  "word": "One",
+  "start": 0.0,
+  "end": 0.42
+ },
+ {
+  "word": "Canadian",
+  "start": 0.42,
+  "end": 0.83
+ },
+ {
+  "word": "soldier",
+  "start": 0.83,
+  "end": 1.2
+ },
+ {
+  "word": "captured",
+  "start": 1.2,
+  "end": 1.59
+ },
+ {
+  "word": "ninety",
+  "start": 1.59,
+  "end": 2.15
+ },
+ {
+  "word": "three",
+  "start": 2.15,
+  "end": 2.45
+ },
+ {
+  "word": "German",
+  "start": 2.45,
+  "end": 2.75
+ },
+ {
+  "word": "prisoners",
+  "start": 2.75,
+  "end": 3.1
+ },
+ {
+  "word": "alone",
+  "start": 3.1,
+  "end": 3.47
+ },
+ {
+  "word": "Holland",
+  "start": 3.63,
+  "end": 4.07
+ },
+ {
+  "word": "1944",
+  "start": 4.07,
+  "end": 4.97
+ },
+ {
+  "word": "Leo",
+  "start": 5.12,
+  "end": 5.43
+ },
+ {
+  "word": "Major",
+  "start": 5.43,
+  "end": 5.83
+ },
+ {
+  "word": "was",
+  "start": 5.83,
+  "end": 6.0
+ },
+ {
+  "word": "a",
+  "start": 6.0,
+  "end": 6.15
+ },
+ {
+  "word": "one",
+  "start": 6.15,
+  "end": 6.47
+ },
+ {
+  "word": "eyed",
+  "start": 6.47,
+  "end": 6.7
+ },
+ {
+  "word": "scout",
+  "start": 6.7,
+  "end": 7.12
+ },
+ {
+  "word": "and",
+  "start": 7.12,
+  "end": 7.23
+ },
+ {
+  "word": "sniper",
+  "start": 7.23,
+  "end": 7.8
+ },
+ {
+  "word": "Sent",
+  "start": 7.8,
+  "end": 7.99
+ },
+ {
+  "word": "to",
+  "start": 7.99,
+  "end": 8.05
+ },
+ {
+  "word": "find",
+  "start": 8.05,
+  "end": 8.27
+ },
+ {
+  "word": "a",
+  "start": 8.27,
+  "end": 8.3
+ },
+ {
+  "word": "missing",
+  "start": 8.3,
+  "end": 8.63
+ },
+ {
+  "word": "patrol",
+  "start": 8.63,
+  "end": 9.15
+ },
+ {
+  "word": "he",
+  "start": 9.25,
+  "end": 9.33
+ },
+ {
+  "word": "went",
+  "start": 9.33,
+  "end": 9.52
+ },
+ {
+  "word": "alone",
+  "start": 9.52,
+  "end": 9.91
+ },
+ {
+  "word": "In",
+  "start": 10.06,
+  "end": 10.15
+ },
+ {
+  "word": "the",
+  "start": 10.15,
+  "end": 10.21
+ },
+ {
+  "word": "dark",
+  "start": 10.21,
+  "end": 10.56
+ },
+ {
+  "word": "he",
+  "start": 10.56,
+  "end": 10.73
+ },
+ {
+  "word": "captured",
+  "start": 10.73,
+  "end": 11.14
+ },
+ {
+  "word": "two",
+  "start": 11.14,
+  "end": 11.37
+ },
+ {
+  "word": "Germans",
+  "start": 11.37,
+  "end": 11.73
+ },
+ {
+  "word": "on",
+  "start": 11.73,
+  "end": 11.82
+ },
+ {
+  "word": "a",
+  "start": 11.82,
+  "end": 11.87
+ },
+ {
+  "word": "dike",
+  "start": 11.87,
+  "end": 12.35
+ },
+ {
+  "word": "He",
+  "start": 12.35,
+  "end": 12.44
+ },
+ {
+  "word": "marched",
+  "start": 12.44,
+  "end": 12.9
+ },
+ {
+  "word": "them",
+  "start": 12.9,
+  "end": 13.07
+ },
+ {
+  "word": "to",
+  "start": 13.07,
+  "end": 13.15
+ },
+ {
+  "word": "their",
+  "start": 13.15,
+  "end": 13.27
+ },
+ {
+  "word": "commander",
+  "start": 13.27,
+  "end": 13.73
+ },
+ {
+  "word": "At",
+  "start": 13.73,
+  "end": 13.98
+ },
+ {
+  "word": "gunpoint",
+  "start": 13.98,
+  "end": 14.52
+ },
+ {
+  "word": "the",
+  "start": 14.52,
+  "end": 14.66
+ },
+ {
+  "word": "whole",
+  "start": 14.66,
+  "end": 15.04
+ },
+ {
+  "word": "company",
+  "start": 15.04,
+  "end": 15.41
+ },
+ {
+  "word": "surrendered",
+  "start": 15.41,
+  "end": 15.99
+ },
+ {
+  "word": "Ninety",
+  "start": 15.99,
+  "end": 16.53
+ },
+ {
+  "word": "three",
+  "start": 16.53,
+  "end": 16.75
+ },
+ {
+  "word": "prisoners",
+  "start": 16.75,
+  "end": 17.2
+ },
+ {
+  "word": "followed",
+  "start": 17.2,
+  "end": 17.48
+ },
+ {
+  "word": "one",
+  "start": 17.48,
+  "end": 17.86
+ },
+ {
+  "word": "man",
+  "start": 17.86,
+  "end": 18.16
+ },
+ {
+  "word": "home",
+  "start": 18.16,
+  "end": 18.42
+ },
+ {
+  "word": "Months",
+  "start": 18.62,
+  "end": 18.91
+ },
+ {
+  "word": "later",
+  "start": 18.91,
+  "end": 19.22
+ },
+ {
+  "word": "he",
+  "start": 19.22,
+  "end": 19.36
+ },
+ {
+  "word": "entered",
+  "start": 19.36,
+  "end": 19.67
+ },
+ {
+  "word": "Zwolle",
+  "start": 19.67,
+  "end": 20.15
+ },
+ {
+  "word": "alone",
+  "start": 20.15,
+  "end": 20.54
+ },
+ {
+  "word": "at",
+  "start": 20.54,
+  "end": 20.61
+ },
+ {
+  "word": "night",
+  "start": 20.61,
+  "end": 21.06
+ },
+ {
+  "word": "His",
+  "start": 21.06,
+  "end": 21.21
+ },
+ {
+  "word": "friend",
+  "start": 21.21,
+  "end": 21.47
+ },
+ {
+  "word": "had",
+  "start": 21.47,
+  "end": 21.61
+ },
+ {
+  "word": "just",
+  "start": 21.61,
+  "end": 21.85
+ },
+ {
+  "word": "been",
+  "start": 21.85,
+  "end": 21.99
+ },
+ {
+  "word": "killed",
+  "start": 21.99,
+  "end": 22.35
+ },
+ {
+  "word": "beside",
+  "start": 22.35,
+  "end": 22.72
+ },
+ {
+  "word": "him",
+  "start": 22.72,
+  "end": 22.86
+ },
+ {
+  "word": "For",
+  "start": 23.01,
+  "end": 23.11
+ },
+ {
+  "word": "six",
+  "start": 23.11,
+  "end": 23.51
+ },
+ {
+  "word": "hours",
+  "start": 23.51,
+  "end": 23.88
+ },
+ {
+  "word": "he",
+  "start": 23.88,
+  "end": 23.97
+ },
+ {
+  "word": "fired",
+  "start": 23.97,
+  "end": 24.54
+ },
+ {
+  "word": "and",
+  "start": 24.54,
+  "end": 24.66
+ },
+ {
+  "word": "threw",
+  "start": 24.66,
+  "end": 24.86
+ },
+ {
+  "word": "grenades",
+  "start": 24.86,
+  "end": 25.31
+ },
+ {
+  "word": "through",
+  "start": 25.31,
+  "end": 25.42
+ },
+ {
+  "word": "the",
+  "start": 25.42,
+  "end": 25.49
+ },
+ {
+  "word": "streets",
+  "start": 25.49,
+  "end": 25.88
+ },
+ {
+  "word": "The",
+  "start": 25.88,
+  "end": 26.11
+ },
+ {
+  "word": "Germans",
+  "start": 26.11,
+  "end": 26.43
+ },
+ {
+  "word": "thought",
+  "start": 26.43,
+  "end": 26.66
+ },
+ {
+  "word": "an",
+  "start": 26.66,
+  "end": 26.74
+ },
+ {
+  "word": "entire",
+  "start": 26.74,
+  "end": 27.32
+ },
+ {
+  "word": "army",
+  "start": 27.32,
+  "end": 27.68
+ },
+ {
+  "word": "was",
+  "start": 27.68,
+  "end": 27.85
+ },
+ {
+  "word": "attacking",
+  "start": 27.85,
+  "end": 28.26
+ },
+ {
+  "word": "By",
+  "start": 28.4,
+  "end": 28.5
+ },
+ {
+  "word": "morning",
+  "start": 28.5,
+  "end": 28.95
+ },
+ {
+  "word": "the",
+  "start": 28.95,
+  "end": 29.11
+ },
+ {
+  "word": "garrison",
+  "start": 29.11,
+  "end": 29.52
+ },
+ {
+  "word": "had",
+  "start": 29.52,
+  "end": 29.63
+ },
+ {
+  "word": "fled",
+  "start": 29.63,
+  "end": 29.99
+ },
+ {
+  "word": "the",
+  "start": 29.99,
+  "end": 30.08
+ },
+ {
+  "word": "city",
+  "start": 30.08,
+  "end": 30.51
+ },
+ {
+  "word": "Zwolle",
+  "start": 30.51,
+  "end": 30.83
+ },
+ {
+  "word": "was",
+  "start": 30.83,
+  "end": 30.99
+ },
+ {
+  "word": "free",
+  "start": 30.99,
+  "end": 31.41
+ },
+ {
+  "word": "and",
+  "start": 31.41,
+  "end": 31.6
+ },
+ {
+  "word": "its",
+  "start": 31.6,
+  "end": 31.7
+ },
+ {
+  "word": "planned",
+  "start": 31.7,
+  "end": 32.07
+ },
+ {
+  "word": "bombardment",
+  "start": 32.07,
+  "end": 32.6
+ },
+ {
+  "word": "was",
+  "start": 32.6,
+  "end": 32.7
+ },
+ {
+  "word": "cancelled",
+  "start": 32.7,
+  "end": 33.24
+ },
+ {
+  "word": "Ninety",
+  "start": 33.37,
+  "end": 33.86
+ },
+ {
+  "word": "three",
+  "start": 33.86,
+  "end": 34.07
+ },
+ {
+  "word": "prisoners",
+  "start": 34.07,
+  "end": 34.56
+ },
+ {
+  "word": "One",
+  "start": 34.56,
+  "end": 34.98
+ },
+ {
+  "word": "man",
+  "start": 34.98,
+  "end": 35.34
+ },
+ {
+  "word": "One",
+  "start": 35.48,
+  "end": 35.79
+ },
+ {
+  "word": "city",
+  "start": 35.79,
+  "end": 36.15
+ }
+]
