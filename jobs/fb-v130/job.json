@@ -1,0 +1,12 @@
+{
+ "composition": "FbV130",
+ "durationInFrames": 930,
+ "fps": 30,
+ "height": 1280,
+ "job": "fb-v130",
+ "output": "fb-130-50-minutes-trump-zelensky.mp4",
+ "render": {"concurrency": 3, "gl": "swangle", "scale": 1.5},
+ "stills": {"frames": [5, 60, 115, 180, 280, 340, 450, 570, 650, 750, 850, 925], "scale": 0.4},
+ "video": "FB REEL #130 - 50 Minutes: Trump Reportedly Shouted at Zelensky (FB 06:00 slot, batch 14 Dec 2026)",
+ "width": 720
+}
