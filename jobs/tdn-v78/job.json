@@ -1,0 +1,33 @@
+{
+ "composition": "TdnV78",
+ "durationInFrames": 1947,
+ "fps": 30,
+ "height": 1280,
+ "job": "tdn-v78",
+ "output": "tdn-78-58-seconds-lopes-knocked-out-oliveira.mp4",
+ "render": {
+  "concurrency": 3,
+  "gl": "swangle",
+  "scale": 1.5
+ },
+ "stills": {
+  "frames": [
+   15,
+   140,
+   260,
+   420,
+   600,
+   800,
+   1000,
+   1150,
+   1300,
+   1450,
+   1650,
+   1830,
+   1935
+  ],
+  "scale": 0.4
+ },
+ "video": "TDN #78 \u2014 58 Seconds! Lopes Knocked Out Oliveira",
+ "width": 720
+}
