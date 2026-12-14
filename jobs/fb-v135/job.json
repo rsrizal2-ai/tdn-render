@@ -1,0 +1,32 @@
+{
+ "composition": "FbV135",
+ "durationInFrames": 865,
+ "fps": 30,
+ "height": 1280,
+ "job": "fb-v135",
+ "output": "fb-135-putin-in-zelensky-out-trumps-g20.mp4",
+ "render": {
+  "concurrency": 3,
+  "gl": "swangle",
+  "scale": 1.5
+ },
+ "stills": {
+  "frames": [
+   10,
+   80,
+   150,
+   220,
+   300,
+   380,
+   450,
+   540,
+   620,
+   700,
+   780,
+   850
+  ],
+  "scale": 0.4
+ },
+ "video": "FB REEL #135 - Putin IN. Zelensky OUT. Trump's G20 (FB 12:00 slot, premake 15 Dec 2026)",
+ "width": 720
+}
