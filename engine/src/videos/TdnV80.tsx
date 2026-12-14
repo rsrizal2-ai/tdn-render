@@ -132,7 +132,7 @@ const Cast = ({ t, f, mode = "hospital" }: { t: number; f: number; mode?: Mode }
     </> : <>
       {mode !== "children" ? <Incubator t={t} /> : null}
       {mode === "children" ? <>
-        {childCols.map((c, i) => <Person key={i} p={[[-4.4,-2.65,-0.9,0.9,2.65,4.4][i], 0.1, -5.4]} h={3.9 + (i % 3) * 0.25} look={{ skin: "#c98a5e", body: c, outfit: "hoodie", hair: i % 2 ? "bob" : "short", hairColor: "#181008" }} f={f} pose={{ mood: "worry", arms: i % 2 ? "chest" : "down", lookX: i < 3 ? 0.5 : -0.5 }} />)}
+        {childCols.map((c, i) => <Person key={i} p={[[-3.85,-2.3,-0.78,0.78,2.3,3.85][i], 0.1, -5.4]} h={3.9 + (i % 3) * 0.25} look={{ skin: "#c98a5e", body: c, outfit: "hoodie", hair: i % 2 ? "bob" : "short", hairColor: "#181008" }} f={f} pose={{ mood: "worry", arms: i % 2 ? "chest" : "down", lookX: i < 3 ? 0.5 : -0.5 }} />)}
       </> : mode === "sister" ? <>
         <Person p={[2.95, 0.1, -4.2]} h={4.3} look={sister} f={f} pose={{ mood: "worry", arms: "chest", lookX: -0.8, hunch: 0.35 }} />
         <Person p={[-3.2, 0.1, -5.4]} h={4.6} look={nurse} f={f} pose={{ mood: "worry", arms: "down", lookX: 0.6 }} />
