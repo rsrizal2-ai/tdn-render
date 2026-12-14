@@ -144,7 +144,7 @@ const S1=({t}:Ctx)=>{const rK=seg(t,3.51,3.96,Easing.out(Easing.back(1.7)));retu
 <Floor kind="tile" a="#2a1114" b="#1f0d10" unit={2.4} w={60} d={56}/>
 <Box p={[0,6.2,-12.5]} s={[30,12.4,0.4]} color="#33161a" line={0}/>
 <Sign p={[0,15.8,-11]} s={[14.5,1.2]} text="MARKET WIRE — ANTHROPIC" bg="#101828" fg="#ffd36a" size={170} frame="#c9a227"/>
-{t<3.51?<Board p={[0,11.2,-10.6]} w={16.0} bg="#2a0f14" frame="#e5233a" lines={[{t:"303 MILLION",s:132,c:"#ffd36a"},{t:"ANTHROPIC SHARES UNLOCK",s:72,c:"#f5f7fa"}]}/>:null}
+{t<3.51?<Board p={[0,11.2,-10.6]} w={16.0} bg="#2a0f14" frame="#e5233a" lines={[{t:"303 MILLION",s:132,c:"#ffd36a"},{t:"ANTHROPIC SHARES",s:84,c:"#f5f7fa"}]}/>:null}
 {rK>0.02?<group position={[0,11.2,-10.6]} scale={[rK,rK,1]}><Board p={[0,0,0]} w={16.0} bg="#2a0f14" frame="#e5233a" lines={[{t:"$36.9 BILLION",s:120,c:"#ff9a8a"},{t:"UNLOCK TUESDAY",s:86,c:"#f5f7fa"}]}/></group>:null}
 <Glow p={[0,11,-11]} r={7} color="#e5233a" o={0.12}/>
 <Shares x={1.4}/><Bull p={[-4.55,0,-3.6]} t={t} pose="point" headTilt={0.1}/><Plant p={[6.6,0,-4.5]}/></>);};
