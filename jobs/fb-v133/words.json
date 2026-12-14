@@ -1,0 +1,407 @@
+[
+ {
+  "word": "989",
+  "start": 0.06,
+  "end": 1.29
+ },
+ {
+  "word": "goals",
+  "start": 1.29,
+  "end": 1.66
+ },
+ {
+  "word": "Cristiano",
+  "start": 1.66,
+  "end": 2.22
+ },
+ {
+  "word": "Ronaldo",
+  "start": 2.22,
+  "end": 2.65
+ },
+ {
+  "word": "is",
+  "start": 2.65,
+  "end": 2.77
+ },
+ {
+  "word": "now",
+  "start": 2.77,
+  "end": 2.97
+ },
+ {
+  "word": "just",
+  "start": 2.97,
+  "end": 3.22
+ },
+ {
+  "word": "eleven",
+  "start": 3.22,
+  "end": 3.83
+ },
+ {
+  "word": "from",
+  "start": 3.83,
+  "end": 4.03
+ },
+ {
+  "word": "one",
+  "start": 4.03,
+  "end": 4.38
+ },
+ {
+  "word": "thousand",
+  "start": 4.38,
+  "end": 5.02
+ },
+ {
+  "word": "a",
+  "start": 5.02,
+  "end": 5.1
+ },
+ {
+  "word": "mark",
+  "start": 5.1,
+  "end": 5.41
+ },
+ {
+  "word": "no",
+  "start": 5.41,
+  "end": 5.77
+ },
+ {
+  "word": "player",
+  "start": 5.77,
+  "end": 6.09
+ },
+ {
+  "word": "has",
+  "start": 6.09,
+  "end": 6.22
+ },
+ {
+  "word": "officially",
+  "start": 6.22,
+  "end": 6.71
+ },
+ {
+  "word": "reached",
+  "start": 6.71,
+  "end": 7.08
+ },
+ {
+  "word": "Pele",
+  "start": 7.08,
+  "end": 7.72
+ },
+ {
+  "word": "and",
+  "start": 7.72,
+  "end": 7.95
+ },
+ {
+  "word": "Romario",
+  "start": 7.95,
+  "end": 8.49
+ },
+ {
+  "word": "claimed",
+  "start": 8.49,
+  "end": 8.8
+ },
+ {
+  "word": "one",
+  "start": 8.8,
+  "end": 9.01
+ },
+ {
+  "word": "thousand",
+  "start": 9.01,
+  "end": 9.41
+ },
+ {
+  "word": "only",
+  "start": 9.56,
+  "end": 9.87
+ },
+ {
+  "word": "by",
+  "start": 9.87,
+  "end": 10.0
+ },
+ {
+  "word": "counting",
+  "start": 10.0,
+  "end": 10.37
+ },
+ {
+  "word": "unofficial",
+  "start": 10.37,
+  "end": 10.93
+ },
+ {
+  "word": "games",
+  "start": 10.93,
+  "end": 11.29
+ },
+ {
+  "word": "so",
+  "start": 11.29,
+  "end": 11.65
+ },
+ {
+  "word": "Ronaldo",
+  "start": 11.65,
+  "end": 12.0
+ },
+ {
+  "word": "would",
+  "start": 12.0,
+  "end": 12.1
+ },
+ {
+  "word": "be",
+  "start": 12.1,
+  "end": 12.22
+ },
+ {
+  "word": "the",
+  "start": 12.22,
+  "end": 12.3
+ },
+ {
+  "word": "first",
+  "start": 12.3,
+  "end": 12.77
+ },
+ {
+  "word": "officially",
+  "start": 12.77,
+  "end": 13.42
+ },
+ {
+  "word": "recognised",
+  "start": 13.42,
+  "end": 14.19
+ },
+ {
+  "word": "At",
+  "start": 14.19,
+  "end": 14.3
+ },
+ {
+  "word": "forty-one",
+  "start": 14.3,
+  "end": 14.96
+ },
+ {
+  "word": "he",
+  "start": 14.96,
+  "end": 15.22
+ },
+ {
+  "word": "equalised",
+  "start": 15.22,
+  "end": 15.77
+ },
+ {
+  "word": "for",
+  "start": 15.77,
+  "end": 15.92
+ },
+ {
+  "word": "Al",
+  "start": 15.92,
+  "end": 16.09
+ },
+ {
+  "word": "Nassr",
+  "start": 16.09,
+  "end": 16.51
+ },
+ {
+  "word": "against",
+  "start": 16.51,
+  "end": 16.84
+ },
+ {
+  "word": "Al",
+  "start": 16.84,
+  "end": 16.97
+ },
+ {
+  "word": "Shabab",
+  "start": 16.97,
+  "end": 17.44
+ },
+ {
+  "word": "on",
+  "start": 17.44,
+  "end": 17.56
+ },
+ {
+  "word": "Saturday",
+  "start": 17.56,
+  "end": 18.07
+ },
+ {
+  "word": "finishing",
+  "start": 18.22,
+  "end": 18.63
+ },
+ {
+  "word": "Joao",
+  "start": 18.63,
+  "end": 18.89
+ },
+ {
+  "word": "Felix's",
+  "start": 18.89,
+  "end": 19.36
+ },
+ {
+  "word": "counterattack",
+  "start": 19.36,
+  "end": 20.07
+ },
+ {
+  "word": "just",
+  "start": 20.07,
+  "end": 20.37
+ },
+ {
+  "word": "before",
+  "start": 20.37,
+  "end": 20.62
+ },
+ {
+  "word": "the",
+  "start": 20.62,
+  "end": 20.75
+ },
+ {
+  "word": "hour",
+  "start": 20.75,
+  "end": 21.06
+ },
+ {
+  "word": "Then",
+  "start": 21.24,
+  "end": 21.57
+ },
+ {
+  "word": "he",
+  "start": 21.57,
+  "end": 21.72
+ },
+ {
+  "word": "assisted",
+  "start": 21.72,
+  "end": 22.15
+ },
+ {
+  "word": "Samu",
+  "start": 22.15,
+  "end": 22.49
+ },
+ {
+  "word": "Costa's",
+  "start": 22.49,
+  "end": 22.85
+ },
+ {
+  "word": "eighty-fourth-minute",
+  "start": 22.85,
+  "end": 23.98
+ },
+ {
+  "word": "winner",
+  "start": 23.98,
+  "end": 24.44
+ },
+ {
+  "word": "in",
+  "start": 24.44,
+  "end": 24.54
+ },
+ {
+  "word": "a",
+  "start": 24.54,
+  "end": 24.6
+ },
+ {
+  "word": "two-one",
+  "start": 24.6,
+  "end": 25.17
+ },
+ {
+  "word": "Riyadh",
+  "start": 25.17,
+  "end": 25.56
+ },
+ {
+  "word": "derby",
+  "start": 25.56,
+  "end": 25.85
+ },
+ {
+  "word": "comeback",
+  "start": 25.85,
+  "end": 26.49
+ },
+ {
+  "word": "Will",
+  "start": 26.49,
+  "end": 26.74
+ },
+ {
+  "word": "Ronaldo",
+  "start": 26.74,
+  "end": 27.09
+ },
+ {
+  "word": "reach",
+  "start": 27.09,
+  "end": 27.32
+ },
+ {
+  "word": "one",
+  "start": 27.32,
+  "end": 27.52
+ },
+ {
+  "word": "thousand",
+  "start": 27.52,
+  "end": 28.09
+ },
+ {
+  "word": "or",
+  "start": 28.09,
+  "end": 28.39
+ },
+ {
+  "word": "will",
+  "start": 28.39,
+  "end": 28.67
+ },
+ {
+  "word": "time",
+  "start": 28.67,
+  "end": 29.03
+ },
+ {
+  "word": "finally",
+  "start": 29.03,
+  "end": 29.55
+ },
+ {
+  "word": "catch",
+  "start": 29.55,
+  "end": 29.85
+ },
+ {
+  "word": "him",
+  "start": 29.85,
+  "end": 30.05
+ }
+]
