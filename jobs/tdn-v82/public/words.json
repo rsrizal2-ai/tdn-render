@@ -1,0 +1,927 @@
+[
+ {
+  "word": "Down",
+  "start": 0.0,
+  "end": 0.35
+ },
+ {
+  "word": "seventeen",
+  "start": 0.35,
+  "end": 1.09
+ },
+ {
+  "word": "Josh",
+  "start": 1.09,
+  "end": 1.4
+ },
+ {
+  "word": "Allen",
+  "start": 1.4,
+  "end": 1.7
+ },
+ {
+  "word": "scored",
+  "start": 1.7,
+  "end": 2.03
+ },
+ {
+  "word": "five",
+  "start": 2.03,
+  "end": 2.55
+ },
+ {
+  "word": "touchdowns",
+  "start": 2.55,
+  "end": 3.22
+ },
+ {
+  "word": "and",
+  "start": 3.22,
+  "end": 3.5
+ },
+ {
+  "word": "Green",
+  "start": 3.5,
+  "end": 3.78
+ },
+ {
+  "word": "Bay",
+  "start": 3.78,
+  "end": 3.97
+ },
+ {
+  "word": "still",
+  "start": 3.97,
+  "end": 4.5
+ },
+ {
+  "word": "could",
+  "start": 4.5,
+  "end": 4.68
+ },
+ {
+  "word": "not",
+  "start": 4.68,
+  "end": 5.01
+ },
+ {
+  "word": "stop",
+  "start": 5.01,
+  "end": 5.27
+ },
+ {
+  "word": "the",
+  "start": 5.27,
+  "end": 5.36
+ },
+ {
+  "word": "comeback",
+  "start": 5.36,
+  "end": 5.98
+ },
+ {
+  "word": "Sunday",
+  "start": 5.98,
+  "end": 6.26
+ },
+ {
+  "word": "night",
+  "start": 6.26,
+  "end": 6.56
+ },
+ {
+  "word": "at",
+  "start": 6.56,
+  "end": 6.71
+ },
+ {
+  "word": "Lambeau",
+  "start": 6.71,
+  "end": 7.06
+ },
+ {
+  "word": "Field",
+  "start": 7.06,
+  "end": 7.42
+ },
+ {
+  "word": "the",
+  "start": 7.67,
+  "end": 7.73
+ },
+ {
+  "word": "Buffalo",
+  "start": 7.73,
+  "end": 8.06
+ },
+ {
+  "word": "Bills",
+  "start": 8.06,
+  "end": 8.39
+ },
+ {
+  "word": "trailed",
+  "start": 8.39,
+  "end": 8.74
+ },
+ {
+  "word": "the",
+  "start": 8.74,
+  "end": 8.8
+ },
+ {
+  "word": "Packers",
+  "start": 8.8,
+  "end": 9.25
+ },
+ {
+  "word": "thirty",
+  "start": 9.25,
+  "end": 9.67
+ },
+ {
+  "word": "to",
+  "start": 9.67,
+  "end": 9.75
+ },
+ {
+  "word": "thirteen",
+  "start": 9.75,
+  "end": 10.46
+ },
+ {
+  "word": "early",
+  "start": 10.46,
+  "end": 10.81
+ },
+ {
+  "word": "in",
+  "start": 10.81,
+  "end": 10.91
+ },
+ {
+  "word": "the",
+  "start": 10.91,
+  "end": 10.98
+ },
+ {
+  "word": "third",
+  "start": 10.98,
+  "end": 11.27
+ },
+ {
+  "word": "quarter",
+  "start": 11.27,
+  "end": 11.61
+ },
+ {
+  "word": "Green",
+  "start": 11.77,
+  "end": 11.98
+ },
+ {
+  "word": "Bay",
+  "start": 11.98,
+  "end": 12.14
+ },
+ {
+  "word": "had",
+  "start": 12.14,
+  "end": 12.29
+ },
+ {
+  "word": "not",
+  "start": 12.29,
+  "end": 12.72
+ },
+ {
+  "word": "blown",
+  "start": 12.72,
+  "end": 13.08
+ },
+ {
+  "word": "a",
+  "start": 13.08,
+  "end": 13.14
+ },
+ {
+  "word": "seventeen-point",
+  "start": 13.14,
+  "end": 14.03
+ },
+ {
+  "word": "home",
+  "start": 14.03,
+  "end": 14.25
+ },
+ {
+  "word": "lead",
+  "start": 14.25,
+  "end": 14.49
+ },
+ {
+  "word": "since",
+  "start": 14.49,
+  "end": 14.8
+ },
+ {
+  "word": "two",
+  "start": 14.8,
+  "end": 15.09
+ },
+ {
+  "word": "thousand",
+  "start": 15.09,
+  "end": 15.49
+ },
+ {
+  "word": "three",
+  "start": 15.49,
+  "end": 16.01
+ },
+ {
+  "word": "and",
+  "start": 16.01,
+  "end": 16.28
+ },
+ {
+  "word": "Buffalo",
+  "start": 16.28,
+  "end": 16.59
+ },
+ {
+  "word": "looked",
+  "start": 16.59,
+  "end": 16.85
+ },
+ {
+  "word": "finished",
+  "start": 16.85,
+  "end": 17.45
+ },
+ {
+  "word": "But",
+  "start": 17.45,
+  "end": 17.87
+ },
+ {
+  "word": "Buffalo",
+  "start": 17.87,
+  "end": 18.39
+ },
+ {
+  "word": "scored",
+  "start": 18.39,
+  "end": 18.7
+ },
+ {
+  "word": "touchdowns",
+  "start": 18.7,
+  "end": 19.23
+ },
+ {
+  "word": "on",
+  "start": 19.23,
+  "end": 19.36
+ },
+ {
+  "word": "its",
+  "start": 19.36,
+  "end": 19.49
+ },
+ {
+  "word": "final",
+  "start": 19.49,
+  "end": 19.84
+ },
+ {
+  "word": "five",
+  "start": 19.84,
+  "end": 20.48
+ },
+ {
+  "word": "drives",
+  "start": 20.48,
+  "end": 21.09
+ },
+ {
+  "word": "the",
+  "start": 21.09,
+  "end": 21.34
+ },
+ {
+  "word": "only",
+  "start": 21.34,
+  "end": 21.73
+ },
+ {
+  "word": "NFL",
+  "start": 21.73,
+  "end": 22.12
+ },
+ {
+  "word": "team",
+  "start": 22.12,
+  "end": 22.35
+ },
+ {
+  "word": "in",
+  "start": 22.35,
+  "end": 22.51
+ },
+ {
+  "word": "thirty",
+  "start": 22.51,
+  "end": 22.95
+ },
+ {
+  "word": "years",
+  "start": 22.95,
+  "end": 23.49
+ },
+ {
+  "word": "to",
+  "start": 23.49,
+  "end": 23.6
+ },
+ {
+  "word": "do",
+  "start": 23.6,
+  "end": 23.77
+ },
+ {
+  "word": "that",
+  "start": 23.77,
+  "end": 23.98
+ },
+ {
+  "word": "on",
+  "start": 23.98,
+  "end": 24.08
+ },
+ {
+  "word": "the",
+  "start": 24.08,
+  "end": 24.14
+ },
+ {
+  "word": "road",
+  "start": 24.14,
+  "end": 24.64
+ },
+ {
+  "word": "Allen",
+  "start": 24.64,
+  "end": 24.93
+ },
+ {
+  "word": "threw",
+  "start": 24.93,
+  "end": 25.12
+ },
+ {
+  "word": "four",
+  "start": 25.12,
+  "end": 25.58
+ },
+ {
+  "word": "touchdown",
+  "start": 25.58,
+  "end": 26.06
+ },
+ {
+  "word": "passes",
+  "start": 26.06,
+  "end": 26.64
+ },
+ {
+  "word": "spreading",
+  "start": 26.64,
+  "end": 26.97
+ },
+ {
+  "word": "the",
+  "start": 26.97,
+  "end": 27.03
+ },
+ {
+  "word": "ball",
+  "start": 27.03,
+  "end": 27.27
+ },
+ {
+  "word": "to",
+  "start": 27.27,
+  "end": 27.48
+ },
+ {
+  "word": "James",
+  "start": 27.48,
+  "end": 27.8
+ },
+ {
+  "word": "Cook",
+  "start": 27.8,
+  "end": 28.26
+ },
+ {
+  "word": "Khalil",
+  "start": 28.26,
+  "end": 28.55
+ },
+ {
+  "word": "Shakir",
+  "start": 28.55,
+  "end": 29.13
+ },
+ {
+  "word": "DJ",
+  "start": 29.13,
+  "end": 29.5
+ },
+ {
+  "word": "Moore",
+  "start": 29.5,
+  "end": 29.93
+ },
+ {
+  "word": "and",
+  "start": 29.93,
+  "end": 30.13
+ },
+ {
+  "word": "Tyrell",
+  "start": 30.13,
+  "end": 30.47
+ },
+ {
+  "word": "Shavers",
+  "start": 30.47,
+  "end": 30.98
+ },
+ {
+  "word": "Cook",
+  "start": 30.98,
+  "end": 31.37
+ },
+ {
+  "word": "also",
+  "start": 31.37,
+  "end": 31.74
+ },
+ {
+  "word": "ran",
+  "start": 31.74,
+  "end": 32.18
+ },
+ {
+  "word": "for",
+  "start": 32.18,
+  "end": 32.36
+ },
+ {
+  "word": "a",
+  "start": 32.36,
+  "end": 32.39
+ },
+ {
+  "word": "touchdown",
+  "start": 32.39,
+  "end": 32.92
+ },
+ {
+  "word": "in",
+  "start": 32.92,
+  "end": 33.04
+ },
+ {
+  "word": "his",
+  "start": 33.04,
+  "end": 33.2
+ },
+ {
+  "word": "twelfth",
+  "start": 33.2,
+  "end": 33.71
+ },
+ {
+  "word": "straight",
+  "start": 33.71,
+  "end": 34.07
+ },
+ {
+  "word": "game",
+  "start": 34.07,
+  "end": 34.47
+ },
+ {
+  "word": "tying",
+  "start": 34.47,
+  "end": 34.84
+ },
+ {
+  "word": "an",
+  "start": 34.84,
+  "end": 34.91
+ },
+ {
+  "word": "NFL",
+  "start": 34.91,
+  "end": 35.51
+ },
+ {
+  "word": "record",
+  "start": 35.51,
+  "end": 35.97
+ },
+ {
+  "word": "With",
+  "start": 36.13,
+  "end": 36.25
+ },
+ {
+  "word": "twenty-one",
+  "start": 36.25,
+  "end": 36.8
+ },
+ {
+  "word": "seconds",
+  "start": 36.8,
+  "end": 37.15
+ },
+ {
+  "word": "left",
+  "start": 37.15,
+  "end": 37.44
+ },
+ {
+  "word": "Allen",
+  "start": 37.44,
+  "end": 37.83
+ },
+ {
+  "word": "ran",
+  "start": 37.83,
+  "end": 38.15
+ },
+ {
+  "word": "one",
+  "start": 38.15,
+  "end": 38.49
+ },
+ {
+  "word": "yard",
+  "start": 38.49,
+  "end": 38.74
+ },
+ {
+  "word": "himself",
+  "start": 38.74,
+  "end": 39.34
+ },
+ {
+  "word": "for",
+  "start": 39.34,
+  "end": 39.47
+ },
+ {
+  "word": "the",
+  "start": 39.47,
+  "end": 39.55
+ },
+ {
+  "word": "winning",
+  "start": 39.55,
+  "end": 39.98
+ },
+ {
+  "word": "touchdown",
+  "start": 39.98,
+  "end": 40.6
+ },
+ {
+  "word": "sealing",
+  "start": 40.6,
+  "end": 40.92
+ },
+ {
+  "word": "a",
+  "start": 40.92,
+  "end": 40.98
+ },
+ {
+  "word": "forty",
+  "start": 40.98,
+  "end": 41.49
+ },
+ {
+  "word": "to",
+  "start": 41.49,
+  "end": 41.6
+ },
+ {
+  "word": "thirty-seven",
+  "start": 41.6,
+  "end": 42.37
+ },
+ {
+  "word": "victory",
+  "start": 42.37,
+  "end": 42.77
+ },
+ {
+  "word": "That",
+  "start": 42.91,
+  "end": 43.06
+ },
+ {
+  "word": "was",
+  "start": 43.06,
+  "end": 43.19
+ },
+ {
+  "word": "his",
+  "start": 43.19,
+  "end": 43.34
+ },
+ {
+  "word": "ninety-ninth",
+  "start": 43.34,
+  "end": 44.41
+ },
+ {
+  "word": "regular-season",
+  "start": 44.41,
+  "end": 45.27
+ },
+ {
+  "word": "win",
+  "start": 45.27,
+  "end": 45.63
+ },
+ {
+  "word": "the",
+  "start": 45.63,
+  "end": 45.7
+ },
+ {
+  "word": "most",
+  "start": 45.7,
+  "end": 46.15
+ },
+ {
+  "word": "by",
+  "start": 46.15,
+  "end": 46.28
+ },
+ {
+  "word": "any",
+  "start": 46.43,
+  "end": 46.71
+ },
+ {
+  "word": "quarterback",
+  "start": 46.71,
+  "end": 47.26
+ },
+ {
+  "word": "in",
+  "start": 47.26,
+  "end": 47.33
+ },
+ {
+  "word": "his",
+  "start": 47.33,
+  "end": 47.5
+ },
+ {
+  "word": "first",
+  "start": 47.5,
+  "end": 47.77
+ },
+ {
+  "word": "nine",
+  "start": 47.77,
+  "end": 48.15
+ },
+ {
+  "word": "seasons",
+  "start": 48.15,
+  "end": 48.61
+ },
+ {
+  "word": "passing",
+  "start": 48.61,
+  "end": 49.06
+ },
+ {
+  "word": "Russell",
+  "start": 49.06,
+  "end": 49.4
+ },
+ {
+  "word": "Wilson",
+  "start": 49.4,
+  "end": 49.94
+ },
+ {
+  "word": "And",
+  "start": 49.94,
+  "end": 50.2
+ },
+ {
+  "word": "here",
+  "start": 50.2,
+  "end": 50.52
+ },
+ {
+  "word": "is",
+  "start": 50.52,
+  "end": 50.62
+ },
+ {
+  "word": "the",
+  "start": 50.62,
+  "end": 50.68
+ },
+ {
+  "word": "payoff",
+  "start": 50.68,
+  "end": 51.13
+ },
+ {
+  "word": "those",
+  "start": 51.13,
+  "end": 51.46
+ },
+ {
+  "word": "four",
+  "start": 51.46,
+  "end": 51.84
+ },
+ {
+  "word": "touchdown",
+  "start": 51.84,
+  "end": 52.31
+ },
+ {
+  "word": "passes",
+  "start": 52.31,
+  "end": 52.75
+ },
+ {
+  "word": "took",
+  "start": 52.75,
+  "end": 52.95
+ },
+ {
+  "word": "Allen",
+  "start": 52.95,
+  "end": 53.27
+ },
+ {
+  "word": "to",
+  "start": 53.27,
+  "end": 53.39
+ },
+ {
+  "word": "two",
+  "start": 53.39,
+  "end": 53.82
+ },
+ {
+  "word": "hundred",
+  "start": 53.82,
+  "end": 54.21
+ },
+ {
+  "word": "forty",
+  "start": 54.21,
+  "end": 54.77
+ },
+ {
+  "word": "breaking",
+  "start": 54.77,
+  "end": 55.17
+ },
+ {
+  "word": "Jim",
+  "start": 55.17,
+  "end": 55.49
+ },
+ {
+  "word": "Kelly's",
+  "start": 55.49,
+  "end": 55.93
+ },
+ {
+  "word": "franchise",
+  "start": 55.93,
+  "end": 56.44
+ },
+ {
+  "word": "record",
+  "start": 56.44,
+  "end": 56.79
+ },
+ {
+  "word": "of",
+  "start": 56.79,
+  "end": 56.94
+ },
+ {
+  "word": "two",
+  "start": 56.94,
+  "end": 57.21
+ },
+ {
+  "word": "hundred",
+  "start": 57.21,
+  "end": 57.44
+ },
+ {
+  "word": "thirty-seven",
+  "start": 57.44,
+  "end": 58.24
+ },
+ {
+  "word": "Down",
+  "start": 58.41,
+  "end": 58.64
+ },
+ {
+  "word": "seventeen",
+  "start": 58.64,
+  "end": 59.37
+ },
+ {
+  "word": "at",
+  "start": 59.37,
+  "end": 59.44
+ },
+ {
+  "word": "Lambeau",
+  "start": 59.44,
+  "end": 60.0
+ },
+ {
+  "word": "five",
+  "start": 60.0,
+  "end": 60.45
+ },
+ {
+  "word": "touchdowns",
+  "start": 60.45,
+  "end": 60.94
+ },
+ {
+  "word": "later",
+  "start": 60.94,
+  "end": 61.41
+ },
+ {
+  "word": "Josh",
+  "start": 61.41,
+  "end": 61.7
+ },
+ {
+  "word": "Allen",
+  "start": 61.7,
+  "end": 61.97
+ },
+ {
+  "word": "owned",
+  "start": 62.13,
+  "end": 62.45
+ },
+ {
+  "word": "the",
+  "start": 62.45,
+  "end": 62.54
+ },
+ {
+  "word": "night",
+  "start": 62.54,
+  "end": 62.95
+ },
+ {
+  "word": "and",
+  "start": 62.95,
+  "end": 63.27
+ },
+ {
+  "word": "the",
+  "start": 63.27,
+  "end": 63.35
+ },
+ {
+  "word": "record",
+  "start": 63.35,
+  "end": 63.71
+ },
+ {
+  "word": "book",
+  "start": 63.71,
+  "end": 64.07
+ }
+]

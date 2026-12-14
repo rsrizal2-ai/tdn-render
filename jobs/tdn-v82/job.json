@@ -1,0 +1,12 @@
+{
+ "composition": "TdnV82",
+ "durationInFrames": 1946,
+ "fps": 30,
+ "height": 1280,
+ "job": "tdn-v82",
+ "output": "tdn-82-josh-allen-five-touchdowns.mp4",
+ "render": {"concurrency": 3, "gl": "swangle", "scale": 1.5},
+ "stills": {"frames": [15,260,430,620,830,1000,1180,1380,1620,1830,1935], "scale": 0.4},
+ "video": "TDN #82 — Down 17. Josh Allen Scored 5 Touchdowns",
+ "width": 720
+}
