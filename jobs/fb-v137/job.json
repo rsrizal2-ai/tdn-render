@@ -1,0 +1,12 @@
+{
+ "composition": "FbV137",
+ "durationInFrames": 898,
+ "fps": 30,
+ "height": 1280,
+ "job": "fb-v137",
+ "output": "fb-137-46-points-wembanyama-erases-24.mp4",
+ "render": {"concurrency": 3, "gl": "swangle", "scale": 1.5},
+ "stills": {"frames": [10, 150, 220, 320, 410, 480, 550, 620, 700, 780, 850, 890], "scale": 0.4},
+ "video": "FB REEL #137 - 46 Points - Wembanyama Erases 24 (FB 22:00 slot, premake 15 Dec 2026)",
+ "width": 720
+}

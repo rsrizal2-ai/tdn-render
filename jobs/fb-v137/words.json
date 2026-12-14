@@ -1,0 +1,447 @@
+[
+ {
+  "word": "46",
+  "start": 0.0,
+  "end": 0.54
+ },
+ {
+  "word": "points",
+  "start": 0.54,
+  "end": 0.9
+ },
+ {
+  "word": "Victor",
+  "start": 1.02,
+  "end": 1.25
+ },
+ {
+  "word": "Wembanyama",
+  "start": 1.25,
+  "end": 1.79
+ },
+ {
+  "word": "erased",
+  "start": 1.79,
+  "end": 2.13
+ },
+ {
+  "word": "a",
+  "start": 2.13,
+  "end": 2.26
+ },
+ {
+  "word": "twenty-four",
+  "start": 2.26,
+  "end": 3.07
+ },
+ {
+  "word": "point",
+  "start": 3.07,
+  "end": 3.39
+ },
+ {
+  "word": "hole",
+  "start": 3.39,
+  "end": 3.71
+ },
+ {
+  "word": "and",
+  "start": 3.71,
+  "end": 3.86
+ },
+ {
+  "word": "dragged",
+  "start": 3.86,
+  "end": 4.29
+ },
+ {
+  "word": "San",
+  "start": 4.29,
+  "end": 4.5
+ },
+ {
+  "word": "Antonio",
+  "start": 4.5,
+  "end": 4.93
+ },
+ {
+  "word": "past",
+  "start": 4.93,
+  "end": 5.17
+ },
+ {
+  "word": "the",
+  "start": 5.17,
+  "end": 5.23
+ },
+ {
+  "word": "Clippers",
+  "start": 5.23,
+  "end": 5.6
+ },
+ {
+  "word": "in",
+  "start": 5.6,
+  "end": 5.69
+ },
+ {
+  "word": "overtime",
+  "start": 5.69,
+  "end": 6.24
+ },
+ {
+  "word": "Down",
+  "start": 6.24,
+  "end": 6.48
+ },
+ {
+  "word": "twenty-four",
+  "start": 6.48,
+  "end": 7.3
+ },
+ {
+  "word": "in",
+  "start": 7.3,
+  "end": 7.37
+ },
+ {
+  "word": "the",
+  "start": 7.37,
+  "end": 7.43
+ },
+ {
+  "word": "first",
+  "start": 7.43,
+  "end": 7.69
+ },
+ {
+  "word": "half",
+  "start": 7.69,
+  "end": 7.93
+ },
+ {
+  "word": "the",
+  "start": 7.93,
+  "end": 8.01
+ },
+ {
+  "word": "Spurs",
+  "start": 8.01,
+  "end": 8.32
+ },
+ {
+  "word": "looked",
+  "start": 8.32,
+  "end": 8.5
+ },
+ {
+  "word": "finished",
+  "start": 8.5,
+  "end": 9.04
+ },
+ {
+  "word": "Then",
+  "start": 9.04,
+  "end": 9.19
+ },
+ {
+  "word": "he",
+  "start": 9.19,
+  "end": 9.27
+ },
+ {
+  "word": "took",
+  "start": 9.27,
+  "end": 9.53
+ },
+ {
+  "word": "over",
+  "start": 9.53,
+  "end": 9.91
+ },
+ {
+  "word": "forty-six",
+  "start": 9.91,
+  "end": 10.48
+ },
+ {
+  "word": "points",
+  "start": 10.48,
+  "end": 10.91
+ },
+ {
+  "word": "fifteen",
+  "start": 10.91,
+  "end": 11.42
+ },
+ {
+  "word": "rebounds",
+  "start": 11.42,
+  "end": 11.9
+ },
+ {
+  "word": "eight",
+  "start": 12.03,
+  "end": 12.21
+ },
+ {
+  "word": "assists",
+  "start": 12.21,
+  "end": 12.71
+ },
+ {
+  "word": "three",
+  "start": 12.71,
+  "end": 13.12
+ },
+ {
+  "word": "steals",
+  "start": 13.12,
+  "end": 13.57
+ },
+ {
+  "word": "three",
+  "start": 13.57,
+  "end": 13.84
+ },
+ {
+  "word": "blocks",
+  "start": 13.84,
+  "end": 14.25
+ },
+ {
+  "word": "becoming",
+  "start": 14.25,
+  "end": 14.64
+ },
+ {
+  "word": "the",
+  "start": 14.64,
+  "end": 14.71
+ },
+ {
+  "word": "twentieth",
+  "start": 14.71,
+  "end": 15.38
+ },
+ {
+  "word": "fastest",
+  "start": 15.38,
+  "end": 15.83
+ },
+ {
+  "word": "player",
+  "start": 15.83,
+  "end": 16.19
+ },
+ {
+  "word": "ever",
+  "start": 16.19,
+  "end": 16.54
+ },
+ {
+  "word": "to",
+  "start": 16.54,
+  "end": 16.65
+ },
+ {
+  "word": "five",
+  "start": 16.65,
+  "end": 17.02
+ },
+ {
+  "word": "thousand",
+  "start": 17.02,
+  "end": 17.38
+ },
+ {
+  "word": "career",
+  "start": 17.38,
+  "end": 17.66
+ },
+ {
+  "word": "points",
+  "start": 17.66,
+  "end": 18.04
+ },
+ {
+  "word": "His",
+  "start": 18.21,
+  "end": 18.34
+ },
+ {
+  "word": "layup",
+  "start": 18.34,
+  "end": 18.71
+ },
+ {
+  "word": "with",
+  "start": 18.71,
+  "end": 18.84
+ },
+ {
+  "word": "eighty-five",
+  "start": 18.84,
+  "end": 19.49
+ },
+ {
+  "word": "seconds",
+  "start": 19.49,
+  "end": 19.82
+ },
+ {
+  "word": "left",
+  "start": 19.82,
+  "end": 20.14
+ },
+ {
+  "word": "gave",
+  "start": 20.14,
+  "end": 20.34
+ },
+ {
+  "word": "San",
+  "start": 20.34,
+  "end": 20.54
+ },
+ {
+  "word": "Antonio",
+  "start": 20.54,
+  "end": 20.95
+ },
+ {
+  "word": "its",
+  "start": 20.95,
+  "end": 21.11
+ },
+ {
+  "word": "first",
+  "start": 21.11,
+  "end": 21.51
+ },
+ {
+  "word": "lead",
+  "start": 21.51,
+  "end": 21.91
+ },
+ {
+  "word": "ninety-six",
+  "start": 21.91,
+  "end": 22.63
+ },
+ {
+  "word": "to",
+  "start": 22.63,
+  "end": 22.72
+ },
+ {
+  "word": "ninety-five",
+  "start": 22.72,
+  "end": 23.37
+ },
+ {
+  "word": "The",
+  "start": 23.51,
+  "end": 23.58
+ },
+ {
+  "word": "Spurs",
+  "start": 23.58,
+  "end": 23.86
+ },
+ {
+  "word": "won",
+  "start": 23.86,
+  "end": 24.05
+ },
+ {
+  "word": "one",
+  "start": 24.05,
+  "end": 24.34
+ },
+ {
+  "word": "hundred",
+  "start": 24.34,
+  "end": 24.58
+ },
+ {
+  "word": "eleven",
+  "start": 24.58,
+  "end": 24.91
+ },
+ {
+  "word": "to",
+  "start": 24.91,
+  "end": 25.0
+ },
+ {
+  "word": "one",
+  "start": 25.0,
+  "end": 25.24
+ },
+ {
+  "word": "hundred",
+  "start": 25.24,
+  "end": 25.47
+ },
+ {
+  "word": "six",
+  "start": 25.47,
+  "end": 25.9
+ },
+ {
+  "word": "their",
+  "start": 25.9,
+  "end": 26.08
+ },
+ {
+  "word": "largest",
+  "start": 26.08,
+  "end": 26.62
+ },
+ {
+  "word": "comeback",
+  "start": 26.62,
+  "end": 27.01
+ },
+ {
+  "word": "of",
+  "start": 27.01,
+  "end": 27.09
+ },
+ {
+  "word": "twenty",
+  "start": 27.09,
+  "end": 27.35
+ },
+ {
+  "word": "twenty-six",
+  "start": 27.35,
+  "end": 27.92
+ },
+ {
+  "word": "Is",
+  "start": 28.09,
+  "end": 28.18
+ },
+ {
+  "word": "anyone",
+  "start": 28.29,
+  "end": 28.69
+ },
+ {
+  "word": "stopping",
+  "start": 28.69,
+  "end": 29.03
+ },
+ {
+  "word": "Wembanyama",
+  "start": 29.03,
+  "end": 29.49
+ },
+ {
+  "word": "now",
+  "start": 29.49,
+  "end": 29.86
+ }
+]
