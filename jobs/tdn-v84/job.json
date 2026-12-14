@@ -1,0 +1,32 @@
+{
+ "composition": "TdnV84",
+ "durationInFrames": 2149,
+ "fps": 30,
+ "height": 1280,
+ "job": "tdn-v84",
+ "output": "tdn-84-62-dead-china-quake-while-they-slept.mp4",
+ "render": {
+  "concurrency": 3,
+  "gl": "swangle",
+  "scale": 1.5
+ },
+ "stills": {
+  "frames": [
+   15,
+   240,
+   480,
+   660,
+   840,
+   1020,
+   1260,
+   1500,
+   1650,
+   1830,
+   2020,
+   2135
+  ],
+  "scale": 0.4
+ },
+ "video": "TDN #84 \u2014 62 Dead \u2014 China Quake While They Slept",
+ "width": 720
+}

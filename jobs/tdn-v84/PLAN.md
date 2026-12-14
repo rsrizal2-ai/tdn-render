@@ -1,0 +1,2 @@
+# TDN #84 PLAN — 62 Dead — China Quake While They Slept
+Cuts (s): [0, 5.92, 14.44, 19.95, 26.26, 31.23, 38.32, 46.99, 52.73, 57.78, 64.36, 71.633]; 2149 frames. VO Helio avocado_v2:MAI_03 speed 115 regenerated 15 Dec (raw 75.215s, trimmed 70.833s + 0.8s tail), 203 words aligned, 4 quiet sober SFX, mix -15.4 LUFS. Freshness rechecked 15 Dec: toll still at least 62 (AP/CNN/Reuters/USA TODAY), no change. SOBER night village, rescuers, tents, snow; no victims, no rubble, no comedy. Hook board frame 0: 62 DEAD / CHINA QUAKE / WHILE THEY SLEPT.

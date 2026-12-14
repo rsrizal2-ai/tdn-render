@@ -1,0 +1,1017 @@
+[
+ {
+  "word": "At",
+  "start": 0.0,
+  "end": 0.18
+ },
+ {
+  "word": "least",
+  "start": 0.18,
+  "end": 0.48
+ },
+ {
+  "word": "sixty-two",
+  "start": 0.48,
+  "end": 1.09
+ },
+ {
+  "word": "people",
+  "start": 1.09,
+  "end": 1.38
+ },
+ {
+  "word": "are",
+  "start": 1.38,
+  "end": 1.45
+ },
+ {
+  "word": "dead",
+  "start": 1.45,
+  "end": 1.82
+ },
+ {
+  "word": "after",
+  "start": 1.82,
+  "end": 2.15
+ },
+ {
+  "word": "an",
+  "start": 2.15,
+  "end": 2.28
+ },
+ {
+  "word": "earthquake",
+  "start": 2.28,
+  "end": 2.78
+ },
+ {
+  "word": "struck",
+  "start": 2.78,
+  "end": 3.11
+ },
+ {
+  "word": "northwest",
+  "start": 3.11,
+  "end": 3.64
+ },
+ {
+  "word": "China",
+  "start": 3.64,
+  "end": 4.05
+ },
+ {
+  "word": "while",
+  "start": 4.05,
+  "end": 4.37
+ },
+ {
+  "word": "most",
+  "start": 4.37,
+  "end": 4.64
+ },
+ {
+  "word": "residents",
+  "start": 4.64,
+  "end": 5.01
+ },
+ {
+  "word": "were",
+  "start": 5.01,
+  "end": 5.15
+ },
+ {
+  "word": "still",
+  "start": 5.15,
+  "end": 5.43
+ },
+ {
+  "word": "asleep",
+  "start": 5.43,
+  "end": 5.92
+ },
+ {
+  "word": "The",
+  "start": 5.92,
+  "end": 6.11
+ },
+ {
+  "word": "quake",
+  "start": 6.11,
+  "end": 6.43
+ },
+ {
+  "word": "hit",
+  "start": 6.43,
+  "end": 6.76
+ },
+ {
+  "word": "Huining",
+  "start": 6.76,
+  "end": 7.23
+ },
+ {
+  "word": "County",
+  "start": 7.23,
+  "end": 7.73
+ },
+ {
+  "word": "in",
+  "start": 7.73,
+  "end": 7.99
+ },
+ {
+  "word": "Gansu",
+  "start": 7.99,
+  "end": 8.44
+ },
+ {
+  "word": "province",
+  "start": 8.44,
+  "end": 8.92
+ },
+ {
+  "word": "at",
+  "start": 8.92,
+  "end": 9.05
+ },
+ {
+  "word": "five",
+  "start": 9.05,
+  "end": 9.41
+ },
+ {
+  "word": "thirteen",
+  "start": 9.41,
+  "end": 9.86
+ },
+ {
+  "word": "on",
+  "start": 9.86,
+  "end": 9.99
+ },
+ {
+  "word": "Monday",
+  "start": 9.99,
+  "end": 10.22
+ },
+ {
+  "word": "morning",
+  "start": 10.22,
+  "end": 10.61
+ },
+ {
+  "word": "near",
+  "start": 10.77,
+  "end": 10.92
+ },
+ {
+  "word": "the",
+  "start": 10.92,
+  "end": 11.02
+ },
+ {
+  "word": "border",
+  "start": 11.02,
+  "end": 11.38
+ },
+ {
+  "word": "with",
+  "start": 11.38,
+  "end": 11.67
+ },
+ {
+  "word": "Ningxia",
+  "start": 11.67,
+  "end": 12.18
+ },
+ {
+  "word": "at",
+  "start": 12.18,
+  "end": 12.42
+ },
+ {
+  "word": "a",
+  "start": 12.42,
+  "end": 12.62
+ },
+ {
+  "word": "depth",
+  "start": 12.62,
+  "end": 12.93
+ },
+ {
+  "word": "of",
+  "start": 12.93,
+  "end": 13.07
+ },
+ {
+  "word": "just",
+  "start": 13.07,
+  "end": 13.4
+ },
+ {
+  "word": "ten",
+  "start": 13.4,
+  "end": 13.71
+ },
+ {
+  "word": "kilometers",
+  "start": 13.71,
+  "end": 14.29
+ },
+ {
+  "word": "China",
+  "start": 14.44,
+  "end": 14.75
+ },
+ {
+  "word": "measured",
+  "start": 14.75,
+  "end": 15.07
+ },
+ {
+  "word": "it",
+  "start": 15.07,
+  "end": 15.23
+ },
+ {
+  "word": "at",
+  "start": 15.23,
+  "end": 15.49
+ },
+ {
+  "word": "magnitude",
+  "start": 15.49,
+  "end": 16.0
+ },
+ {
+  "word": "five",
+  "start": 16.0,
+  "end": 16.34
+ },
+ {
+  "word": "point",
+  "start": 16.34,
+  "end": 16.67
+ },
+ {
+  "word": "eight",
+  "start": 16.67,
+  "end": 17.11
+ },
+ {
+  "word": "The",
+  "start": 17.11,
+  "end": 17.2
+ },
+ {
+  "word": "U.S",
+  "start": 17.2,
+  "end": 17.59
+ },
+ {
+  "word": "Geological",
+  "start": 17.59,
+  "end": 18.13
+ },
+ {
+  "word": "Survey",
+  "start": 18.13,
+  "end": 18.47
+ },
+ {
+  "word": "put",
+  "start": 18.47,
+  "end": 18.64
+ },
+ {
+  "word": "it",
+  "start": 18.64,
+  "end": 18.72
+ },
+ {
+  "word": "at",
+  "start": 18.72,
+  "end": 18.84
+ },
+ {
+  "word": "five",
+  "start": 18.84,
+  "end": 19.11
+ },
+ {
+  "word": "point",
+  "start": 19.11,
+  "end": 19.34
+ },
+ {
+  "word": "four",
+  "start": 19.34,
+  "end": 19.95
+ },
+ {
+  "word": "Officials",
+  "start": 19.95,
+  "end": 20.39
+ },
+ {
+  "word": "said",
+  "start": 20.39,
+  "end": 20.72
+ },
+ {
+  "word": "sixty",
+  "start": 20.72,
+  "end": 21.23
+ },
+ {
+  "word": "people",
+  "start": 21.23,
+  "end": 21.53
+ },
+ {
+  "word": "died",
+  "start": 21.53,
+  "end": 21.81
+ },
+ {
+  "word": "in",
+  "start": 21.81,
+  "end": 21.93
+ },
+ {
+  "word": "Gansu",
+  "start": 21.93,
+  "end": 22.53
+ },
+ {
+  "word": "and",
+  "start": 22.53,
+  "end": 22.76
+ },
+ {
+  "word": "two",
+  "start": 22.76,
+  "end": 23.15
+ },
+ {
+  "word": "in",
+  "start": 23.15,
+  "end": 23.36
+ },
+ {
+  "word": "Ningxia",
+  "start": 23.36,
+  "end": 23.88
+ },
+ {
+  "word": "with",
+  "start": 24.02,
+  "end": 24.2
+ },
+ {
+  "word": "more",
+  "start": 24.2,
+  "end": 24.43
+ },
+ {
+  "word": "than",
+  "start": 24.43,
+  "end": 24.59
+ },
+ {
+  "word": "one",
+  "start": 24.59,
+  "end": 24.82
+ },
+ {
+  "word": "hundred",
+  "start": 24.82,
+  "end": 25.18
+ },
+ {
+  "word": "twenty",
+  "start": 25.18,
+  "end": 25.72
+ },
+ {
+  "word": "injured",
+  "start": 25.72,
+  "end": 26.26
+ },
+ {
+  "word": "A",
+  "start": 26.26,
+  "end": 26.35
+ },
+ {
+  "word": "Gansu",
+  "start": 26.35,
+  "end": 26.79
+ },
+ {
+  "word": "earthquake",
+  "start": 26.79,
+  "end": 27.17
+ },
+ {
+  "word": "official",
+  "start": 27.17,
+  "end": 27.56
+ },
+ {
+  "word": "said",
+  "start": 27.56,
+  "end": 27.87
+ },
+ {
+  "word": "the",
+  "start": 27.87,
+  "end": 28.07
+ },
+ {
+  "word": "timing",
+  "start": 28.07,
+  "end": 28.49
+ },
+ {
+  "word": "left",
+  "start": 28.49,
+  "end": 28.73
+ },
+ {
+  "word": "people",
+  "start": 28.73,
+  "end": 29.18
+ },
+ {
+  "word": "unable",
+  "start": 29.18,
+  "end": 29.64
+ },
+ {
+  "word": "to",
+  "start": 29.64,
+  "end": 29.91
+ },
+ {
+  "word": "seek",
+  "start": 29.91,
+  "end": 30.18
+ },
+ {
+  "word": "safety",
+  "start": 30.18,
+  "end": 30.62
+ },
+ {
+  "word": "in",
+  "start": 30.62,
+  "end": 30.74
+ },
+ {
+  "word": "time",
+  "start": 30.74,
+  "end": 31.04
+ },
+ {
+  "word": "More",
+  "start": 31.23,
+  "end": 31.36
+ },
+ {
+  "word": "than",
+  "start": 31.36,
+  "end": 31.53
+ },
+ {
+  "word": "six",
+  "start": 31.62,
+  "end": 32.05
+ },
+ {
+  "word": "thousand",
+  "start": 32.05,
+  "end": 32.53
+ },
+ {
+  "word": "three",
+  "start": 32.53,
+  "end": 32.89
+ },
+ {
+  "word": "hundred",
+  "start": 32.89,
+  "end": 33.2
+ },
+ {
+  "word": "houses",
+  "start": 33.2,
+  "end": 33.68
+ },
+ {
+  "word": "were",
+  "start": 33.68,
+  "end": 33.81
+ },
+ {
+  "word": "damaged",
+  "start": 33.81,
+  "end": 34.39
+ },
+ {
+  "word": "or",
+  "start": 34.39,
+  "end": 34.45
+ },
+ {
+  "word": "destroyed",
+  "start": 34.45,
+  "end": 35.13
+ },
+ {
+  "word": "and",
+  "start": 35.13,
+  "end": 35.24
+ },
+ {
+  "word": "over",
+  "start": 35.24,
+  "end": 35.39
+ },
+ {
+  "word": "seven",
+  "start": 35.39,
+  "end": 35.87
+ },
+ {
+  "word": "thousand",
+  "start": 35.87,
+  "end": 36.32
+ },
+ {
+  "word": "five",
+  "start": 36.32,
+  "end": 36.69
+ },
+ {
+  "word": "hundred",
+  "start": 36.69,
+  "end": 37.0
+ },
+ {
+  "word": "people",
+  "start": 37.0,
+  "end": 37.3
+ },
+ {
+  "word": "were",
+  "start": 37.3,
+  "end": 37.5
+ },
+ {
+  "word": "resettled",
+  "start": 37.5,
+  "end": 38.32
+ },
+ {
+  "word": "Rescue",
+  "start": 38.32,
+  "end": 38.61
+ },
+ {
+  "word": "teams",
+  "start": 38.61,
+  "end": 38.94
+ },
+ {
+  "word": "worked",
+  "start": 38.94,
+  "end": 39.24
+ },
+ {
+  "word": "through",
+  "start": 39.24,
+  "end": 39.41
+ },
+ {
+  "word": "snow",
+  "start": 39.41,
+  "end": 40.18
+ },
+ {
+  "word": "icy",
+  "start": 40.18,
+  "end": 40.5
+ },
+ {
+  "word": "roads",
+  "start": 40.5,
+  "end": 40.94
+ },
+ {
+  "word": "and",
+  "start": 40.94,
+  "end": 41.05
+ },
+ {
+  "word": "freezing",
+  "start": 41.05,
+  "end": 41.69
+ },
+ {
+  "word": "temperatures",
+  "start": 41.69,
+  "end": 42.32
+ },
+ {
+  "word": "with",
+  "start": 42.32,
+  "end": 42.61
+ },
+ {
+  "word": "lows",
+  "start": 42.61,
+  "end": 43.0
+ },
+ {
+  "word": "forecast",
+  "start": 43.0,
+  "end": 43.41
+ },
+ {
+  "word": "between",
+  "start": 43.41,
+  "end": 43.84
+ },
+ {
+  "word": "minus",
+  "start": 43.84,
+  "end": 44.29
+ },
+ {
+  "word": "fifteen",
+  "start": 44.29,
+  "end": 44.93
+ },
+ {
+  "word": "and",
+  "start": 44.93,
+  "end": 45.13
+ },
+ {
+  "word": "minus",
+  "start": 45.13,
+  "end": 45.6
+ },
+ {
+  "word": "seven",
+  "start": 45.6,
+  "end": 45.95
+ },
+ {
+  "word": "degrees",
+  "start": 45.95,
+  "end": 46.27
+ },
+ {
+  "word": "Celsius",
+  "start": 46.27,
+  "end": 46.82
+ },
+ {
+  "word": "By",
+  "start": 46.99,
+  "end": 47.1
+ },
+ {
+  "word": "Monday",
+  "start": 47.1,
+  "end": 47.35
+ },
+ {
+  "word": "night",
+  "start": 47.35,
+  "end": 47.9
+ },
+ {
+  "word": "officials",
+  "start": 47.9,
+  "end": 48.32
+ },
+ {
+  "word": "said",
+  "start": 48.32,
+  "end": 48.6
+ },
+ {
+  "word": "search",
+  "start": 48.6,
+  "end": 48.92
+ },
+ {
+  "word": "and",
+  "start": 48.92,
+  "end": 49.02
+ },
+ {
+  "word": "rescue",
+  "start": 49.02,
+  "end": 49.42
+ },
+ {
+  "word": "in",
+  "start": 49.42,
+  "end": 49.54
+ },
+ {
+  "word": "Gansu",
+  "start": 49.54,
+  "end": 50.09
+ },
+ {
+  "word": "had",
+  "start": 50.09,
+  "end": 50.41
+ },
+ {
+  "word": "largely",
+  "start": 50.41,
+  "end": 50.99
+ },
+ {
+  "word": "concluded",
+  "start": 50.99,
+  "end": 51.56
+ },
+ {
+  "word": "after",
+  "start": 51.56,
+  "end": 51.81
+ },
+ {
+  "word": "two",
+  "start": 51.81,
+  "end": 52.14
+ },
+ {
+  "word": "rounds",
+  "start": 52.14,
+  "end": 52.6
+ },
+ {
+  "word": "President",
+  "start": 52.73,
+  "end": 53.18
+ },
+ {
+  "word": "Xi",
+  "start": 53.18,
+  "end": 53.41
+ },
+ {
+  "word": "Jinping",
+  "start": 53.41,
+  "end": 54.07
+ },
+ {
+  "word": "in",
+  "start": 54.07,
+  "end": 54.26
+ },
+ {
+  "word": "Miami",
+  "start": 54.26,
+  "end": 54.75
+ },
+ {
+  "word": "for",
+  "start": 54.75,
+  "end": 54.87
+ },
+ {
+  "word": "the",
+  "start": 54.87,
+  "end": 55.03
+ },
+ {
+  "word": "G20",
+  "start": 55.03,
+  "end": 55.51
+ },
+ {
+  "word": "summit",
+  "start": 55.51,
+  "end": 55.91
+ },
+ {
+  "word": "ordered",
+  "start": 55.91,
+  "end": 56.26
+ },
+ {
+  "word": "all-out",
+  "start": 56.39,
+  "end": 56.88
+ },
+ {
+  "word": "rescue",
+  "start": 56.88,
+  "end": 57.27
+ },
+ {
+  "word": "efforts",
+  "start": 57.27,
+  "end": 57.65
+ },
+ {
+  "word": "China",
+  "start": 57.78,
+  "end": 58.16
+ },
+ {
+  "word": "raised",
+  "start": 58.16,
+  "end": 58.54
+ },
+ {
+  "word": "its",
+  "start": 58.54,
+  "end": 58.66
+ },
+ {
+  "word": "response",
+  "start": 58.66,
+  "end": 59.09
+ },
+ {
+  "word": "to",
+  "start": 59.09,
+  "end": 59.28
+ },
+ {
+  "word": "Level",
+  "start": 59.28,
+  "end": 59.58
+ },
+ {
+  "word": "Two",
+  "start": 59.58,
+  "end": 60.13
+ },
+ {
+  "word": "its",
+  "start": 60.13,
+  "end": 60.45
+ },
+ {
+  "word": "second-highest",
+  "start": 60.45,
+  "end": 61.33
+ },
+ {
+  "word": "and",
+  "start": 61.33,
+  "end": 61.55
+ },
+ {
+  "word": "released",
+  "start": 61.55,
+  "end": 61.84
+ },
+ {
+  "word": "tens",
+  "start": 61.84,
+  "end": 62.37
+ },
+ {
+  "word": "of",
+  "start": 62.37,
+  "end": 62.45
+ },
+ {
+  "word": "millions",
+  "start": 62.45,
+  "end": 63.02
+ },
+ {
+  "word": "of",
+  "start": 63.02,
+  "end": 63.08
+ },
+ {
+  "word": "dollars",
+  "start": 63.08,
+  "end": 63.48
+ },
+ {
+  "word": "in",
+  "start": 63.48,
+  "end": 63.57
+ },
+ {
+  "word": "relief",
+  "start": 63.57,
+  "end": 63.89
+ },
+ {
+  "word": "funds",
+  "start": 63.89,
+  "end": 64.36
+ },
+ {
+  "word": "But",
+  "start": 64.36,
+  "end": 64.63
+ },
+ {
+  "word": "the",
+  "start": 64.63,
+  "end": 64.76
+ },
+ {
+  "word": "danger",
+  "start": 64.76,
+  "end": 65.19
+ },
+ {
+  "word": "is",
+  "start": 65.19,
+  "end": 65.32
+ },
+ {
+  "word": "not",
+  "start": 65.32,
+  "end": 65.74
+ },
+ {
+  "word": "over",
+  "start": 65.74,
+  "end": 66.25
+ },
+ {
+  "word": "officials",
+  "start": 66.25,
+  "end": 66.67
+ },
+ {
+  "word": "warned",
+  "start": 66.67,
+  "end": 67.05
+ },
+ {
+  "word": "magnitude",
+  "start": 67.05,
+  "end": 67.55
+ },
+ {
+  "word": "four",
+  "start": 67.55,
+  "end": 67.93
+ },
+ {
+  "word": "to",
+  "start": 67.93,
+  "end": 68.04
+ },
+ {
+  "word": "five",
+  "start": 68.04,
+  "end": 68.45
+ },
+ {
+  "word": "aftershocks",
+  "start": 68.45,
+  "end": 69.13
+ },
+ {
+  "word": "could",
+  "start": 69.13,
+  "end": 69.27
+ },
+ {
+  "word": "follow",
+  "start": 69.27,
+  "end": 69.72
+ },
+ {
+  "word": "in",
+  "start": 69.72,
+  "end": 69.83
+ },
+ {
+  "word": "the",
+  "start": 69.83,
+  "end": 69.98
+ },
+ {
+  "word": "coming",
+  "start": 69.98,
+  "end": 70.33
+ },
+ {
+  "word": "days",
+  "start": 70.33,
+  "end": 70.83
+ }
+]
