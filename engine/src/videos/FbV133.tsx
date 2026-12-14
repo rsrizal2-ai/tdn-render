@@ -84,20 +84,20 @@ const S1 = ({ t, f }: Ctx) => (<>
 const S2 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(7.08, 14.19)} impacts={[[10.37, 0.09]]} /><Lights warm="#e8dcc8" />
   <Pitch /><Stadium />
-  <Person p={[-3.2, 0, -0.9]} h={4.4} look={legend} f={f} pose={{ mood: "smile", arms: "chest", lookX: 0.4 }} />
+  <Person p={[-2.4, 0, -0.9]} h={4.4} look={legend} f={f} pose={{ mood: "smile", arms: "chest", lookX: 0.4 }} />
   <Person p={[0, 0, -1.3]} h={4.4} look={legend} f={f} pose={{ mood: "smile", arms: "down", lookX: 0 }} />
-  <Person p={[3.2, 0, -0.9]} h={4.7} look={star} f={f} pose={{ mood: "grin", arms: "point", armK: 0.9, lookX: -0.4 }} />
+  <Person p={[2.4, 0, -0.9]} h={4.7} look={star} f={f} pose={{ mood: "grin", arms: "point", armK: 0.9, lookX: -0.4 }} />
   {t < 9.56 ? <B k={pop(t, 7.16)} frame="#2e9a52" lines={[{ t: "PELE + ROMARIO", s: 76, c: "#f5f7fa" }, { t: "CLAIMED 1,000", s: 80, c: "#ffd36a" }]} /> : null}
   {t >= 9.56 && t < 11.65 ? <B k={pop(t, 9.64)} frame="#e0483e" lines={[{ t: "ONLY COUNTING", s: 72, c: "#f5f7fa" }, { t: "UNOFFICIAL GAMES", s: 72, c: "#ff6a4a" }]} /> : null}
   {t >= 11.65 ? <B k={pop(t, 11.73)} frame="#ffd36a" lines={[{ t: "RONALDO: THE FIRST", s: 68, c: "#ffd36a" }, { t: "OFFICIALLY RECOGNISED", s: 54, c: "#f5f7fa" }]} /> : null}
 </>);
 const S3 = ({ t, f }: Ctx) => {
-  const bx = lerp(-3.4, 2.6, seg(t, 18.22, 20.07));
+  const bx = lerp(-1.4, 1.4, seg(t, 18.22, 20.07));
   return (<>
   <Cam t={t} keys={K(14.19, 21.24)} impacts={[[15.22, 0.1]]} /><Lights warm="#ffe9c4" />
   <Pitch /><Stadium />
-  <Person p={[-3.0, 0, -0.9]} h={4.5} look={mate} f={f} pose={{ mood: "grin", arms: "point", armK: 0.9, lookX: 0.5 }} />
-  <Person p={[2.8, 0, -0.9]} h={4.8} look={star} f={f} pose={{ mood: "grin", arms: "up", lookX: -0.3 }} />
+  <Person p={[-2.2, 0, -0.9]} h={4.5} look={mate} f={f} pose={{ mood: "grin", arms: "point", armK: 0.9, lookX: 0.5 }} />
+  <Person p={[2.2, 0, -0.9]} h={4.8} look={star} f={f} pose={{ mood: "grin", arms: "up", lookX: -0.3 }} />
   <Football p={[bx, 0.55 + Math.sin(seg(t, 18.22, 20.07) * Math.PI) * 1.1, -0.4]} />
   {t < 16.09 ? <B k={pop(t, 14.27)} frame="#ffd36a" lines={[{ t: "AT 41", s: 118, c: "#ffd36a" }, { t: "HE EQUALISED", s: 72, c: "#f5f7fa" }]} /> : null}
   {t >= 16.09 && t < 18.22 ? <B k={pop(t, 16.17)} frame="#2e5aa8" lines={[{ t: "AL NASSR", s: 92, c: "#f5f7fa" }, { t: "vs AL SHABAB, SATURDAY", s: 54, c: "#a8c4e8" }]} /> : null}
@@ -107,8 +107,8 @@ const S3 = ({ t, f }: Ctx) => {
 const S4 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(21.24, 26.49)} impacts={[[24.6, 0.1]]} /><Lights warm="#ffe9c4" />
   <Pitch /><Stadium />
-  <Person p={[-2.9, 0, -0.9]} h={4.8} look={star} f={f} pose={{ mood: "grin", arms: "point", armK: 0.9, lookX: 0.5 }} />
-  <Person p={[2.9, 0, -0.9]} h={4.5} look={mate} f={f} pose={{ mood: "laugh", arms: "up", lookX: -0.3 }} />
+  <Person p={[-2.2, 0, -0.9]} h={4.8} look={star} f={f} pose={{ mood: "grin", arms: "point", armK: 0.9, lookX: 0.5 }} />
+  <Person p={[2.2, 0, -0.9]} h={4.5} look={mate} f={f} pose={{ mood: "laugh", arms: "up", lookX: -0.3 }} />
   <Football p={[0.4, 0.55, -0.4]} />
   {t < 23.98 ? <B k={pop(t, 21.32)} frame="#ffd36a" lines={[{ t: "THEN THE ASSIST", s: 72, c: "#f5f7fa" }, { t: "SAMU COSTA", s: 88, c: "#ffd36a" }]} /> : null}
   {t >= 23.98 && t < 24.6 ? <B k={pop(t, 23.98)} frame="#e0483e" lines={[{ t: "84TH-MINUTE", s: 84, c: "#ff6a4a" }, { t: "WINNER", s: 96, c: "#f5f7fa" }]} /> : null}
