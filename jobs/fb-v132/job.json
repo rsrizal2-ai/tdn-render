@@ -1,0 +1,33 @@
+{
+ "composition": "FbV132",
+ "durationInFrames": 909,
+ "fps": 30,
+ "height": 1280,
+ "job": "fb-v132",
+ "output": "fb-132-jensen-huang-apologises.mp4",
+ "render": {
+  "concurrency": 3,
+  "gl": "swangle",
+  "scale": 1.5
+ },
+ "stills": {
+  "frames": [
+   15,
+   120,
+   175,
+   240,
+   340,
+   430,
+   520,
+   580,
+   680,
+   730,
+   780,
+   840,
+   895
+  ],
+  "scale": 0.4
+ },
+ "video": "FB REEL #132 - Nvidia's Jensen Huang Apologises, Poor Judgment (FB 18:00 slot, premake 14 Dec 2026)",
+ "width": 720
+}
