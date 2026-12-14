@@ -119,8 +119,8 @@ const Route = ({ t }: { t: number }) => (<>
 const S1 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(0, 4.59)} impacts={[[0.05, 0.1], [3.37, 0.1]]} /><Lights warm="#ffe0c0" />
   <Floor kind="tile" a="#26304a" b="#1a2238" unit={2.6} w={58} d={48} /><Skyline /><Flags /><Phone t={t} />
-  <Person p={[-3.2, 0, -1.0]} h={4.6} look={trump} f={f} pose={{ mood: "angry", arms: "point", armK: 1, lookX: 0.6 }} />
-  <Person p={[3.2, 0, -1.0]} h={4.4} look={zel} f={f} pose={{ mood: "worry", arms: "chest", lookX: -0.5 }} />
+  <Person p={[-2.35, 0, -1.2]} h={4.6} look={trump} f={f} pose={{ mood: "angry", arms: "point", armK: 1, lookX: 0.6 }} />
+  <Person p={[2.35, 0, -1.2]} h={4.4} look={zel} f={f} pose={{ mood: "worry", arms: "chest", lookX: -0.5 }} />
   {t < 3.37 ? <B k={1} frame="#e0483e" lines={[{ t: "50 MINUTES", s: 126, c: "#ffd36a" }, { t: "TRUMP vs ZELENSKY", s: 66, c: "#f5f7fa" }, { t: "REPORTEDLY SHOUTED", s: 48, c: "#ff9a8a" }]} /> : null}
   {t >= 3.37 ? <B k={pop(t, 3.37)} frame="#e0483e" lines={[{ t: "\"GO TO MOSCOW.\"", s: 88, c: "#ff6a4a" }, { t: "REPORTEDLY", s: 56, c: "#f5f7fa" }]} /> : null}
 </>);
@@ -138,8 +138,8 @@ const S3 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(8.31, 12.57)} impacts={[[10.56, 0.08]]} /><Lights warm="#ffe9c4" />
   <Floor kind="tile" a="#26304a" b="#1a2238" unit={2.6} w={58} d={48} /><Skyline />
   {t < 10.18 ? <><Flags /><Phone t={t} /></> : <Route t={t} />}
-  <Person p={[-3.4, 0, -0.9]} h={4.6} look={trump} f={f} pose={{ mood: "angry", arms: "point", armK: 1, lookX: 0.6 }} />
-  <Person p={[3.4, 0, -0.9]} h={4.4} look={zel} f={f} pose={{ mood: "worry", arms: "shrug", lookX: -0.5 }} />
+  <Person p={[-2.45, 0, -1.1]} h={4.6} look={trump} f={f} pose={{ mood: "angry", arms: "point", armK: 1, lookX: 0.6 }} />
+  <Person p={[2.45, 0, -1.1]} h={4.4} look={zel} f={f} pose={{ mood: "worry", arms: "shrug", lookX: -0.5 }} />
   {t < 10.18 ? <B k={pop(t, 8.39)} frame="#e0483e" lines={[{ t: "\"BLOCKING PEACE\"", s: 80, c: "#ff9a8a" }, { t: "OFFICIALS SAY", s: 60, c: "#f5f7fa" }]} /> : null}
   {t >= 10.18 ? <B k={pop(t, 10.26)} frame="#ffd36a" lines={[{ t: "DEAL DIRECTLY", s: 84, c: "#f5f7fa" }, { t: "WITH PUTIN?", s: 96, c: "#ffd36a" }]} /> : null}
 </>);
@@ -147,8 +147,8 @@ const S4 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(12.57, 19.33)} impacts={[[15.6, 0.09], [18.43, 0.12]]} /><Lights warm="#dfe9f5" />
   <Floor kind="tile" a="#232c3a" b="#171f2c" unit={2.6} w={58} d={48} /><Skyline /><Launcher />
   <RedX k={pop(t, 18.43)} />
-  <Person p={[-3.6, 0, -0.8]} h={4.4} look={zel} f={f} pose={{ mood: "worry", arms: "point", armK: 0.9, lookX: 0.5 }} />
-  <Person p={[3.6, 0, -0.8]} h={4.6} look={trump} f={f} pose={{ mood: t < 18.43 ? "deadpan" : "angry", arms: "chest", lookX: -0.5 }} />
+  <Person p={[-2.55, 0, -1.0]} h={4.4} look={zel} f={f} pose={{ mood: "worry", arms: "point", armK: 0.9, lookX: 0.5 }} />
+  <Person p={[2.55, 0, -1.0]} h={4.6} look={trump} f={f} pose={{ mood: t < 18.43 ? "deadpan" : "angry", arms: "chest", lookX: -0.5 }} />
   {t < 13.41 ? <B k={pop(t, 12.65)} frame="#ffd36a" lines={[{ t: "HERE IS", s: 84, c: "#f5f7fa" }, { t: "THE PAYOFF", s: 96, c: "#ffd36a" }]} /> : null}
   {t >= 13.41 && t < 16.87 ? <B k={pop(t, 13.49)} frame="#3a6ea8" lines={[{ t: "ZELENSKY REPORTEDLY", s: 60, c: "#a8c4e8" }, { t: "ASKED: MORE PATRIOTS", s: 64, c: "#f5f7fa" }]} /> : null}
   {t >= 16.87 && t < 18.43 ? <B k={pop(t, 16.95)} frame="#ffd36a" lines={[{ t: "OFFICIALS SAY TRUMP", s: 64, c: "#f5f7fa" }, { t: "MADE IT CLEAR...", s: 76, c: "#ffd36a" }]} /> : null}
@@ -157,8 +157,8 @@ const S4 = ({ t, f }: Ctx) => (<>
 const S5 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(19.33, 25.93)} /><Lights warm="#e8eef7" />
   <Floor kind="tile" a="#2a2e42" b="#1e2234" unit={2.6} w={58} d={48} /><Skyline /><Flags />
-  <Person p={[-3.2, 0, -1.0]} h={4.3} look={official} f={f} pose={{ mood: "deadpan", arms: "hold", lookX: 0.4 }} />
-  <Person p={[3.2, 0, -1.0]} h={4.4} look={zel} f={f} pose={{ mood: "worry", arms: "point", armK: 0.85, lookX: -0.4 }} />
+  <Person p={[-2.35, 0, -1.2]} h={4.3} look={official} f={f} pose={{ mood: "deadpan", arms: "hold", lookX: 0.4 }} />
+  <Person p={[2.35, 0, -1.2]} h={4.4} look={zel} f={f} pose={{ mood: "worry", arms: "point", armK: 0.85, lookX: -0.4 }} />
   {t < 22.03 ? <B k={pop(t, 19.41)} frame="#3a6ea8" lines={[{ t: "REUTERS: NOT", s: 88, c: "#a8c4e8" }, { t: "INDEPENDENTLY VERIFIED", s: 54, c: "#f5f7fa" }]} /> : null}
   {t >= 22.03 ? <B k={pop(t, 22.11)} frame="#ffd36a" lines={[{ t: "ZELENSKY: CEASEFIRE", s: 64, c: "#ffd36a" }, { t: "+ PRISONER EXCHANGE", s: 62, c: "#f5f7fa" }]} /> : null}
 </>);
@@ -166,8 +166,8 @@ const S6 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(25.93, 30.92)} /><Lights warm="#ffe0c0" />
   <Floor kind="tile" a="#262a3e" b="#1a1e2e" unit={2.6} w={60} d={52} /><Skyline /><Flags /><Phone t={t} />
   <Stars p={[0, 10.5, -12]} s={[26, 10]} t={t} />
-  <Person p={[-3.2, 0, -1.0]} h={4.6} look={trump} f={f} pose={{ mood: "angry", arms: "chest", lookX: 0.5 }} />
-  <Person p={[3.2, 0, -1.0]} h={4.4} look={zel} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.5 }} />
+  <Person p={[-2.35, 0, -1.2]} h={4.6} look={trump} f={f} pose={{ mood: "angry", arms: "chest", lookX: 0.5 }} />
+  <Person p={[2.35, 0, -1.2]} h={4.4} look={zel} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.5 }} />
   {t < 27.61 ? <B k={pop(t, 26.01)} frame="#3a6ea8" lines={[{ t: "PRESSURE", s: 100, c: "#f5f7fa" }, { t: "FOR PEACE?", s: 92, c: "#a8c4e8" }]} /> : null}
   {t >= 27.61 && t < 29.6 ? <B k={pop(t, 27.69)} frame="#e0483e" lines={[{ t: "OR PRESSURE ON", s: 72, c: "#f5f7fa" }, { t: "UKRAINE ALONE?", s: 82, c: "#ff6a4a" }]} /> : null}
   {t >= 29.6 ? <group position={[0, 8.2, -5.2]} scale={[pop(t, 29.7), pop(t, 29.7), 1]}><Sign p={[0, 0, 0]} s={[10.6, 2.1]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={170} frame="#7a4a8c" /></group> : null}
