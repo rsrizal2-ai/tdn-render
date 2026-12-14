@@ -1,0 +1,967 @@
+[
+ {
+  "word": "Fifty-fifty",
+  "start": 0.0,
+  "end": 0.75
+ },
+ {
+  "word": "That",
+  "start": 0.91,
+  "end": 1.19
+ },
+ {
+  "word": "is",
+  "start": 1.19,
+  "end": 1.43
+ },
+ {
+  "word": "the",
+  "start": 1.43,
+  "end": 1.54
+ },
+ {
+  "word": "chance",
+  "start": 1.54,
+  "end": 2.02
+ },
+ {
+  "word": "doctors",
+  "start": 2.02,
+  "end": 2.48
+ },
+ {
+  "word": "give",
+  "start": 2.48,
+  "end": 2.72
+ },
+ {
+  "word": "a",
+  "start": 2.72,
+  "end": 2.77
+ },
+ {
+  "word": "newborn",
+  "start": 2.77,
+  "end": 3.38
+ },
+ {
+  "word": "baby",
+  "start": 3.38,
+  "end": 3.68
+ },
+ {
+  "word": "in",
+  "start": 3.68,
+  "end": 3.82
+ },
+ {
+  "word": "Gaza",
+  "start": 3.82,
+  "end": 4.34
+ },
+ {
+  "word": "delivered",
+  "start": 4.58,
+  "end": 4.9
+ },
+ {
+  "word": "alive",
+  "start": 4.9,
+  "end": 5.57
+ },
+ {
+  "word": "after",
+  "start": 5.57,
+  "end": 5.92
+ },
+ {
+  "word": "an",
+  "start": 5.92,
+  "end": 6.03
+ },
+ {
+  "word": "Israeli",
+  "start": 6.03,
+  "end": 6.46
+ },
+ {
+  "word": "strike",
+  "start": 6.46,
+  "end": 6.91
+ },
+ {
+  "word": "killed",
+  "start": 6.91,
+  "end": 7.23
+ },
+ {
+  "word": "both",
+  "start": 7.23,
+  "end": 7.58
+ },
+ {
+  "word": "his",
+  "start": 7.58,
+  "end": 7.73
+ },
+ {
+  "word": "parents",
+  "start": 7.73,
+  "end": 8.26
+ },
+ {
+  "word": "Stay",
+  "start": 8.43,
+  "end": 8.79
+ },
+ {
+  "word": "for",
+  "start": 8.79,
+  "end": 9.07
+ },
+ {
+  "word": "what",
+  "start": 9.07,
+  "end": 9.27
+ },
+ {
+  "word": "his",
+  "start": 9.27,
+  "end": 9.41
+ },
+ {
+  "word": "family",
+  "start": 9.41,
+  "end": 9.72
+ },
+ {
+  "word": "had",
+  "start": 9.72,
+  "end": 9.85
+ },
+ {
+  "word": "hoped",
+  "start": 9.85,
+  "end": 10.25
+ },
+ {
+  "word": "Early",
+  "start": 10.39,
+  "end": 10.68
+ },
+ {
+  "word": "on",
+  "start": 10.68,
+  "end": 10.81
+ },
+ {
+  "word": "Saturday",
+  "start": 10.81,
+  "end": 11.45
+ },
+ {
+  "word": "a",
+  "start": 11.45,
+  "end": 11.61
+ },
+ {
+  "word": "strike",
+  "start": 11.61,
+  "end": 12.01
+ },
+ {
+  "word": "hit",
+  "start": 12.01,
+  "end": 12.15
+ },
+ {
+  "word": "a",
+  "start": 12.15,
+  "end": 12.21
+ },
+ {
+  "word": "tent",
+  "start": 12.21,
+  "end": 12.77
+ },
+ {
+  "word": "in",
+  "start": 12.77,
+  "end": 12.93
+ },
+ {
+  "word": "Muwasi",
+  "start": 12.93,
+  "end": 13.76
+ },
+ {
+  "word": "near",
+  "start": 13.76,
+  "end": 14.02
+ },
+ {
+  "word": "Khan",
+  "start": 14.02,
+  "end": 14.32
+ },
+ {
+  "word": "Younis",
+  "start": 14.32,
+  "end": 14.75
+ },
+ {
+  "word": "where",
+  "start": 14.75,
+  "end": 15.02
+ },
+ {
+  "word": "displaced",
+  "start": 15.26,
+  "end": 15.76
+ },
+ {
+  "word": "families",
+  "start": 15.76,
+  "end": 16.15
+ },
+ {
+  "word": "sheltered",
+  "start": 16.15,
+  "end": 16.79
+ },
+ {
+  "word": "Palestinian",
+  "start": 16.79,
+  "end": 17.38
+ },
+ {
+  "word": "medics",
+  "start": 17.38,
+  "end": 17.72
+ },
+ {
+  "word": "said",
+  "start": 17.72,
+  "end": 18.19
+ },
+ {
+  "word": "Tawfiq",
+  "start": 18.19,
+  "end": 18.7
+ },
+ {
+  "word": "Abu",
+  "start": 18.7,
+  "end": 18.99
+ },
+ {
+  "word": "Mousa",
+  "start": 18.99,
+  "end": 19.5
+ },
+ {
+  "word": "thirty-eight",
+  "start": 19.5,
+  "end": 20.33
+ },
+ {
+  "word": "and",
+  "start": 20.33,
+  "end": 20.59
+ },
+ {
+  "word": "his",
+  "start": 20.59,
+  "end": 20.74
+ },
+ {
+  "word": "wife",
+  "start": 20.74,
+  "end": 21.01
+ },
+ {
+  "word": "Rawia",
+  "start": 21.01,
+  "end": 21.72
+ },
+ {
+  "word": "thirty-five",
+  "start": 21.72,
+  "end": 22.48
+ },
+ {
+  "word": "and",
+  "start": 22.48,
+  "end": 22.67
+ },
+ {
+  "word": "in",
+  "start": 22.93,
+  "end": 23.02
+ },
+ {
+  "word": "the",
+  "start": 23.02,
+  "end": 23.08
+ },
+ {
+  "word": "final",
+  "start": 23.08,
+  "end": 23.53
+ },
+ {
+  "word": "month",
+  "start": 23.53,
+  "end": 23.78
+ },
+ {
+  "word": "of",
+  "start": 23.78,
+  "end": 23.85
+ },
+ {
+  "word": "pregnancy",
+  "start": 23.85,
+  "end": 24.47
+ },
+ {
+  "word": "were",
+  "start": 24.6,
+  "end": 24.67
+ },
+ {
+  "word": "killed",
+  "start": 24.67,
+  "end": 25.38
+ },
+ {
+  "word": "health",
+  "start": 25.38,
+  "end": 25.57
+ },
+ {
+  "word": "officials",
+  "start": 25.57,
+  "end": 25.98
+ },
+ {
+  "word": "said",
+  "start": 25.98,
+  "end": 26.52
+ },
+ {
+  "word": "At",
+  "start": 26.52,
+  "end": 26.73
+ },
+ {
+  "word": "Nasser",
+  "start": 26.73,
+  "end": 27.18
+ },
+ {
+  "word": "Hospital",
+  "start": 27.18,
+  "end": 27.87
+ },
+ {
+  "word": "doctors",
+  "start": 27.87,
+  "end": 28.31
+ },
+ {
+  "word": "detected",
+  "start": 28.31,
+  "end": 28.76
+ },
+ {
+  "word": "signs",
+  "start": 28.76,
+  "end": 29.06
+ },
+ {
+  "word": "of",
+  "start": 29.06,
+  "end": 29.15
+ },
+ {
+  "word": "life",
+  "start": 29.15,
+  "end": 29.65
+ },
+ {
+  "word": "and",
+  "start": 29.65,
+  "end": 29.92
+ },
+ {
+  "word": "carried",
+  "start": 29.92,
+  "end": 30.36
+ },
+ {
+  "word": "out",
+  "start": 30.36,
+  "end": 30.52
+ },
+ {
+  "word": "an",
+  "start": 30.52,
+  "end": 30.61
+ },
+ {
+  "word": "emergency",
+  "start": 30.61,
+  "end": 31.24
+ },
+ {
+  "word": "delivery",
+  "start": 31.24,
+  "end": 31.73
+ },
+ {
+  "word": "The",
+  "start": 31.89,
+  "end": 31.96
+ },
+ {
+  "word": "baby",
+  "start": 31.96,
+  "end": 32.22
+ },
+ {
+  "word": "boy",
+  "start": 32.22,
+  "end": 32.64
+ },
+ {
+  "word": "who",
+  "start": 32.64,
+  "end": 33.05
+ },
+ {
+  "word": "has",
+  "start": 33.05,
+  "end": 33.26
+ },
+ {
+  "word": "not",
+  "start": 33.26,
+  "end": 33.5
+ },
+ {
+  "word": "yet",
+  "start": 33.5,
+  "end": 33.72
+ },
+ {
+  "word": "been",
+  "start": 33.72,
+  "end": 33.88
+ },
+ {
+  "word": "named",
+  "start": 33.88,
+  "end": 34.41
+ },
+ {
+  "word": "was",
+  "start": 34.41,
+  "end": 34.59
+ },
+ {
+  "word": "placed",
+  "start": 34.59,
+  "end": 34.94
+ },
+ {
+  "word": "on",
+  "start": 34.94,
+  "end": 35.13
+ },
+ {
+  "word": "a",
+  "start": 35.13,
+  "end": 35.2
+ },
+ {
+  "word": "ventilator",
+  "start": 35.2,
+  "end": 35.95
+ },
+ {
+  "word": "in",
+  "start": 35.95,
+  "end": 36.05
+ },
+ {
+  "word": "an",
+  "start": 36.05,
+  "end": 36.16
+ },
+ {
+  "word": "incubator",
+  "start": 36.16,
+  "end": 36.84
+ },
+ {
+  "word": "Nursing",
+  "start": 37.02,
+  "end": 37.38
+ },
+ {
+  "word": "head",
+  "start": 37.38,
+  "end": 37.65
+ },
+ {
+  "word": "Mohammad",
+  "start": 37.65,
+  "end": 38.07
+ },
+ {
+  "word": "Saar",
+  "start": 38.07,
+  "end": 38.63
+ },
+ {
+  "word": "told",
+  "start": 38.63,
+  "end": 38.96
+ },
+ {
+  "word": "the",
+  "start": 38.96,
+  "end": 39.18
+ },
+ {
+  "word": "Associated",
+  "start": 39.18,
+  "end": 39.74
+ },
+ {
+  "word": "Press",
+  "start": 39.74,
+  "end": 40.11
+ },
+ {
+  "word": "he",
+  "start": 40.11,
+  "end": 40.29
+ },
+ {
+  "word": "is",
+  "start": 40.29,
+  "end": 40.55
+ },
+ {
+  "word": "very",
+  "start": 40.55,
+  "end": 41.2
+ },
+ {
+  "word": "critical",
+  "start": 41.2,
+  "end": 41.83
+ },
+ {
+  "word": "with",
+  "start": 41.83,
+  "end": 42.16
+ },
+ {
+  "word": "fifty-fifty",
+  "start": 42.16,
+  "end": 43.04
+ },
+ {
+  "word": "survival",
+  "start": 43.04,
+  "end": 43.57
+ },
+ {
+  "word": "odds",
+  "start": 43.57,
+  "end": 43.91
+ },
+ {
+  "word": "The",
+  "start": 44.12,
+  "end": 44.4
+ },
+ {
+  "word": "Israeli",
+  "start": 44.4,
+  "end": 44.75
+ },
+ {
+  "word": "military",
+  "start": 44.75,
+  "end": 45.28
+ },
+ {
+  "word": "confirmed",
+  "start": 45.28,
+  "end": 45.93
+ },
+ {
+  "word": "the",
+  "start": 45.93,
+  "end": 46.01
+ },
+ {
+  "word": "strike",
+  "start": 46.01,
+  "end": 46.44
+ },
+ {
+  "word": "and",
+  "start": 46.44,
+  "end": 46.83
+ },
+ {
+  "word": "said",
+  "start": 46.83,
+  "end": 47.01
+ },
+ {
+  "word": "it",
+  "start": 47.01,
+  "end": 47.12
+ },
+ {
+  "word": "targeted",
+  "start": 47.12,
+  "end": 47.59
+ },
+ {
+  "word": "a",
+  "start": 47.59,
+  "end": 47.71
+ },
+ {
+  "word": "militant",
+  "start": 47.71,
+  "end": 48.39
+ },
+ {
+  "word": "in",
+  "start": 48.39,
+  "end": 48.48
+ },
+ {
+  "word": "the",
+  "start": 48.48,
+  "end": 48.63
+ },
+ {
+  "word": "area",
+  "start": 48.63,
+  "end": 49.15
+ },
+ {
+  "word": "without",
+  "start": 49.15,
+  "end": 49.68
+ },
+ {
+  "word": "providing",
+  "start": 49.68,
+  "end": 50.12
+ },
+ {
+  "word": "further",
+  "start": 50.12,
+  "end": 50.42
+ },
+ {
+  "word": "details",
+  "start": 50.42,
+  "end": 51.0
+ },
+ {
+  "word": "The",
+  "start": 51.0,
+  "end": 51.24
+ },
+ {
+  "word": "couple",
+  "start": 51.24,
+  "end": 51.52
+ },
+ {
+  "word": "had",
+  "start": 51.52,
+  "end": 51.68
+ },
+ {
+  "word": "six",
+  "start": 51.68,
+  "end": 52.16
+ },
+ {
+  "word": "other",
+  "start": 52.16,
+  "end": 52.41
+ },
+ {
+  "word": "children",
+  "start": 52.41,
+  "end": 53.03
+ },
+ {
+  "word": "One",
+  "start": 53.03,
+  "end": 53.22
+ },
+ {
+  "word": "son",
+  "start": 53.22,
+  "end": 53.51
+ },
+ {
+  "word": "was",
+  "start": 53.51,
+  "end": 53.8
+ },
+ {
+  "word": "also",
+  "start": 53.8,
+  "end": 54.17
+ },
+ {
+  "word": "wounded",
+  "start": 54.17,
+  "end": 54.72
+ },
+ {
+  "word": "relatives",
+  "start": 54.72,
+  "end": 55.14
+ },
+ {
+  "word": "said",
+  "start": 55.14,
+  "end": 55.68
+ },
+ {
+  "word": "This",
+  "start": 55.68,
+  "end": 55.81
+ },
+ {
+  "word": "happened",
+  "start": 55.81,
+  "end": 56.22
+ },
+ {
+  "word": "during",
+  "start": 56.22,
+  "end": 56.5
+ },
+ {
+  "word": "a",
+  "start": 56.5,
+  "end": 56.55
+ },
+ {
+  "word": "ceasefire",
+  "start": 56.55,
+  "end": 57.28
+ },
+ {
+  "word": "begun",
+  "start": 57.28,
+  "end": 57.66
+ },
+ {
+  "word": "in",
+  "start": 57.66,
+  "end": 57.9
+ },
+ {
+  "word": "October",
+  "start": 57.9,
+  "end": 58.38
+ },
+ {
+  "word": "twenty",
+  "start": 58.38,
+  "end": 58.68
+ },
+ {
+  "word": "twenty-five",
+  "start": 58.68,
+  "end": 59.42
+ },
+ {
+  "word": "with",
+  "start": 59.42,
+  "end": 59.67
+ },
+ {
+  "word": "major",
+  "start": 59.67,
+  "end": 60.22
+ },
+ {
+  "word": "fighting",
+  "start": 60.22,
+  "end": 60.6
+ },
+ {
+  "word": "subsided",
+  "start": 60.6,
+  "end": 61.36
+ },
+ {
+  "word": "but",
+  "start": 61.36,
+  "end": 61.71
+ },
+ {
+  "word": "strikes",
+  "start": 61.71,
+  "end": 62.12
+ },
+ {
+  "word": "continuing",
+  "start": 62.12,
+  "end": 62.77
+ },
+ {
+  "word": "A",
+  "start": 62.97,
+  "end": 63.0
+ },
+ {
+  "word": "relative",
+  "start": 63.0,
+  "end": 63.52
+ },
+ {
+  "word": "said",
+  "start": 63.52,
+  "end": 63.75
+ },
+ {
+  "word": "the",
+  "start": 63.75,
+  "end": 63.81
+ },
+ {
+  "word": "family",
+  "start": 63.81,
+  "end": 64.19
+ },
+ {
+  "word": "had",
+  "start": 64.19,
+  "end": 64.34
+ },
+ {
+  "word": "hoped",
+  "start": 64.34,
+  "end": 64.82
+ },
+ {
+  "word": "the",
+  "start": 64.82,
+  "end": 64.9
+ },
+ {
+  "word": "killing",
+  "start": 64.9,
+  "end": 65.31
+ },
+ {
+  "word": "would",
+  "start": 65.31,
+  "end": 65.43
+ },
+ {
+  "word": "stop",
+  "start": 65.43,
+  "end": 66.15
+ },
+ {
+  "word": "Instead",
+  "start": 66.15,
+  "end": 66.88
+ },
+ {
+  "word": "a",
+  "start": 66.88,
+  "end": 66.96
+ },
+ {
+  "word": "sister",
+  "start": 66.96,
+  "end": 67.5
+ },
+ {
+  "word": "stood",
+  "start": 67.5,
+  "end": 67.82
+ },
+ {
+  "word": "beside",
+  "start": 67.82,
+  "end": 68.33
+ },
+ {
+  "word": "the",
+  "start": 68.33,
+  "end": 68.45
+ },
+ {
+  "word": "incubator",
+  "start": 68.45,
+  "end": 69.05
+ },
+ {
+  "word": "asking",
+  "start": 69.05,
+  "end": 69.54
+ },
+ {
+  "word": "whether",
+  "start": 69.54,
+  "end": 69.75
+ },
+ {
+  "word": "her",
+  "start": 69.75,
+  "end": 69.86
+ },
+ {
+  "word": "baby",
+  "start": 69.86,
+  "end": 70.28
+ },
+ {
+  "word": "brother",
+  "start": 70.28,
+  "end": 70.71
+ },
+ {
+  "word": "would",
+  "start": 70.71,
+  "end": 71.07
+ },
+ {
+  "word": "open",
+  "start": 71.07,
+  "end": 71.37
+ },
+ {
+  "word": "his",
+  "start": 71.37,
+  "end": 71.54
+ },
+ {
+  "word": "eyes",
+  "start": 71.54,
+  "end": 72.07
+ }
+]

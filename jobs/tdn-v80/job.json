@@ -1,0 +1,34 @@
+{
+ "composition": "TdnV80",
+ "durationInFrames": 2190,
+ "fps": 30,
+ "height": 1280,
+ "job": "tdn-v80",
+ "output": "tdn-80-50-50-gaza-baby.mp4",
+ "render": {
+  "concurrency": 3,
+  "gl": "swangle",
+  "scale": 1.5
+ },
+ "stills": {
+  "frames": [
+   15,
+   180,
+   270,
+   420,
+   650,
+   880,
+   1020,
+   1220,
+   1420,
+   1600,
+   1780,
+   1940,
+   2080,
+   2180
+  ],
+  "scale": 0.4
+ },
+ "video": "TDN #80 \u2014 50-50: Gaza Baby Delivered Alive After Strike Kills Both Parents",
+ "width": 720
+}
