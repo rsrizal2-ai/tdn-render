@@ -89,9 +89,9 @@ const Money = ({ t, x = 0, z = -5.6, s = 1, crossed = false }: { t: number; x?: 
   </group>
 );
 
-const S1 = ({ t, f }: Ctx) => (<><Cam t={t} keys={K(0, 7.96)} /><Arena t={t} /><Money t={t} x={3.7} z={-5.8} s={1.05} />
+const S1 = ({ t, f }: Ctx) => (<><Cam t={t} keys={K(0, 7.96)} /><Arena t={t} /><Money t={t} x={3.3} z={-5.8} s={1.05} />
   <Person p={[-1.4, 0, -4.2]} h={5.4} look={fighter} f={f} pose={{ mood: "gulp", arms: "shrug", nerv: 0.7 }} />
-  <Person p={[-4.6, 0, -5.6]} h={4.4} look={opponent} f={f} pose={{ mood: "shock", arms: "up", lookX: 0.8 }} />
+  <Person p={[-4.2, 0, -5.6]} h={4.4} look={opponent} f={f} pose={{ mood: "shock", arms: "up", lookX: 0.8 }} />
   <B t={t} at={0} until={4.4} frame="#ffd36a" lines={[{ t: "$200,000", s: 150, c: "#ffd36a" }, { t: "TO LOSE?", s: 110, c: "#ffffff" }, { t: "ALLEGED — NOT PROVEN", s: 54, c: "#ff9a9a" }]} />
   <B t={t} at={4.5} until={7.89} frame="#e23b3b" lines={[{ t: "ISAAC DULGARIAN", s: 84, c: "#ffffff" }, { t: "BACKED OUT. LOST ANYWAY.", s: 62, c: "#ff9a9a" }]} />
 </>);
@@ -117,9 +117,9 @@ const S4 = ({ t, f }: Ctx) => (<><Cam t={t} keys={K(25.28, 31.26)} /><Arena t={t
   <B t={t} at={25.38} until={28.4} frame="#ffd36a" lines={[{ t: "PROSECUTORS ALLEGE:", s: 72, c: "#ffd36a" }, { t: "PRIVATE FIGHT INFO + BRIBES", s: 58, c: "#ffffff" }]} />
   <B t={t} at={28.5} until={31.19} frame="#2fd46a" lines={[{ t: "TO PROFIT FROM", s: 88, c: "#ffffff" }, { t: "FRAUDULENT BETS", s: 92, c: "#8ae8a8" }]} />
 </>);
-const S5 = ({ t, f }: Ctx) => (<><Cam t={t} keys={K(31.26, 38.08)} /><Arena t={t} /><Money t={t} x={3.9} z={-5.8} s={0.95} />
+const S5 = ({ t, f }: Ctx) => (<><Cam t={t} keys={K(31.26, 38.08)} /><Arena t={t} /><Money t={t} x={3.4} z={-5.8} s={0.95} />
   <Person p={[-1.6, 0, -4.2]} h={5.2} look={fighter} f={f} pose={{ mood: "gulp", arms: "down", hunch: 0.55, nerv: 0.6 }} />
-  <Person p={[-4.7, 0, -5.4]} h={4.4} look={opponent} f={f} pose={{ mood: "shock", arms: "up", lookX: 0.8 }} />
+  <Person p={[-4.2, 0, -5.4]} h={4.4} look={opponent} f={f} pose={{ mood: "shock", arms: "up", lookX: 0.8 }} />
   <B t={t} at={31.36} until={34.6} frame="#ffd36a" lines={[{ t: "NOVEMBER 2022: MINNER", s: 70, c: "#ffd36a" }, { t: "ALLEGEDLY AGREED TO LOSE", s: 62, c: "#ffffff" }]} />
   <B t={t} at={34.7} until={38.01} frame="#e23b3b" lines={[{ t: "ROUND ONE", s: 104, c: "#ffffff" }, { t: "FOR ABOUT $150,000", s: 80, c: "#ff9a9a" }]} />
 </>);
@@ -158,9 +158,9 @@ const S11 = ({ t, f }: Ctx) => (<><Cam t={t} keys={K(62.0, 66.9)} /><Arena t={t}
 </>);
 const S12 = ({ t, f }: Ctx) => {
   const brandK = seg(t, 71.45, 71.95, Easing.out(Easing.back(1.7)));
-  return (<><Cam t={t} keys={K(66.9, 72.35)} /><Arena t={t} /><Money t={t} x={4.1} z={-6.0} crossed />
+  return (<><Cam t={t} keys={K(66.9, 72.35)} /><Arena t={t} /><Money t={t} x={3.6} z={-6.0} crossed />
     <Person p={[-1.8, 0, -4.2]} h={5.4} look={fighter} f={f} pose={{ mood: "gulp", arms: "shrug", nerv: 0.6 }} />
-    <Person p={[-4.8, 0, -5.4]} h={4.4} look={dana} f={f} pose={{ mood: "angry", arms: "point", lookX: 0.8 }} />
+    <Person p={[-4.3, 0, -5.4]} h={4.4} look={dana} f={f} pose={{ mood: "angry", arms: "point", lookX: 0.8 }} />
     <B t={t} at={67.0} until={71.35} frame="#ffd36a" lines={[{ t: "DUMBEST BET IN UFC HISTORY?", s: 60, c: "#ffd36a" }, { t: "OR FAIL TO PROVE IT?", s: 78, c: "#ffffff" }]} />
     {brandK > 0.02 ? <group position={[0, 8.6, -6.5]} scale={[brandK, brandK, 1]}><Sign p={[0, 0, 0]} s={[8.6, 0.95]} text="THE DAILY TOON NEWS" bg="#141422" fg="#ffd36a" size={130} frame="#e23b3b" /></group> : null}
   </>);
