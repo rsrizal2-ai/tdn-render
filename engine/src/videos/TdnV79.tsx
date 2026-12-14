@@ -118,9 +118,9 @@ const City = ({ t }: { t: number }) => (<>
 
 const S1 = ({ t, f }: Ctx) => (<><Cam t={t} keys={K(0, 8.52)} /><Court t={t} f={f} />
   <Scales t={t} p={[0, 1.5, -3.2]} lean={Math.sin(t*0.8)*0.6} s={1.08} />
-  <Person p={[-3.5, 0, -2.4]} h={4.3} look={prosL} f={f} pose={{ mood: "angry", arms: "point", lookX: 0.7 }} />
-  <Person p={[3.5, 0, -2.4]} h={4.3} look={defL} f={f} pose={{ mood: "worry", arms: "shrug", lookX: -0.7 }} />
-  <B t={t} at={0} until={6.9} frame="#ffd36a" lines={[{ t: "LIFE vs 25 YEARS", s: 104, c: "#ffd36a" }, { t: "PROSECUTORS: TERRORISM", s: 68, c: "#ff9a9a" }]} />
+  <Person p={[-2.9, 0, -2.2]} h={4.3} look={prosL} f={f} pose={{ mood: "angry", arms: "point", lookX: 0.7 }} />
+  <Person p={[2.9, 0, -2.2]} h={4.3} look={defL} f={f} pose={{ mood: "worry", arms: "shrug", lookX: -0.7 }} />
+  <B t={t} at={0} until={7.02} frame="#ffd36a" lines={[{ t: "LIFE vs 25 YEARS", s: 104, c: "#ffd36a" }, { t: "PROSECUTORS: TERRORISM", s: 68, c: "#ff9a9a" }]} />
   <B t={t} at={7.0} until={8.45} frame="#ff9a3d" lines={[{ t: "WAIT FOR THE DATE", s: 84, c: "#f2ead8" }, { t: "THAT DECIDES IT", s: 88, c: "#ffb27a" }]} />
 </>);
 const S2 = ({ t, f }: Ctx) => (<><Cam t={t} keys={K(8.52, 23.96)} />
@@ -132,41 +132,39 @@ const S2 = ({ t, f }: Ctx) => (<><Cam t={t} keys={K(8.52, 23.96)} />
     <Calendar p={[-2.7, 3.6, -4.6]} top="DEC 2024" big="4" />
     <Sign p={[2.2, 5.2, -6.2]} s={[4.6, 1.0]} text="MANHATTAN" bg="#141a2a" fg="#8ae8ff" size={110} frame="#38b6d9" />
     <Person p={[2.4, 0, -3.0]} h={4.3} look={prosL} f={f} pose={{ mood: "deadpan", arms: "point", lookX: -0.6 }} /></>}
-  <B t={t} at={8.62} until={13.2} frame="#38b6d9" lines={[{ t: "MANGIONE, 28", s: 96, c: "#8ae8ff" }, { t: "PLEADED GUILTY IN AUGUST", s: 64, c: "#f2ead8" }]} />
-  <B t={t} at={13.3} until={19.9} frame="#ff5a5a" lines={[{ t: "ADMITTED SHOOTING CEO", s: 70, c: "#f2ead8" }, { t: "BRIAN THOMPSON, DEC 4 2024", s: 60, c: "#ff9a9a" }]} />
+  <B t={t} at={8.62} until={13.32} frame="#38b6d9" lines={[{ t: "MANGIONE, 28", s: 96, c: "#8ae8ff" }, { t: "PLEADED GUILTY IN AUGUST", s: 64, c: "#f2ead8" }]} />
+  <B t={t} at={13.3} until={20.02} frame="#ff5a5a" lines={[{ t: "ADMITTED SHOOTING CEO", s: 70, c: "#f2ead8" }, { t: "BRIAN THOMPSON, DEC 4 2024", s: 60, c: "#ff9a9a" }]} />
   <B t={t} at={20.0} until={23.89} frame="#8a9ab2" lines={[{ t: "THOMPSON, 50", s: 96, c: "#f2ead8" }, { t: "WALKING INTO A CONFERENCE", s: 62, c: "#b8c6dc" }]} />
 </>);
 const S3 = ({ t, f }: Ctx) => (<><Cam t={t} keys={K(23.96, 38.58)} /><Court t={t} f={f} tint="#38160f" />
   <Person p={[-2.6, 0, -2.5]} h={4.5} look={prosL} f={f} pose={{ mood: "angry", arms: "point", lookX: 0.6 }} />
   <Paper p={[1.7, 3.6, -4.8]} lines={["PROSECUTORS", "LIFE BEHIND", "BARS", "SATURDAY"]} col="#c22a2a" rotY={0.1} />
-  <Scales t={t} p={[3.6, 0.7, -2.2]} lean={-1} s={0.62} />
-  <B t={t} at={24.06} until={29.7} frame="#ff5a5a" lines={[{ t: "PROSECUTORS' DEMAND", s: 76, c: "#f2ead8" }, { t: "LIFE BEHIND BARS", s: 96, c: "#ff9a9a" }]} />
-  <B t={t} at={29.8} until={33.3} frame="#ffd36a" lines={[{ t: "\"A HEINOUS ACT OF VIOLENCE\"", s: 60, c: "#ffd36a" }, { t: "TO MAKE A POLITICAL POINT", s: 62, c: "#f2ead8" }]} />
+  <B t={t} at={24.06} until={29.82} frame="#ff5a5a" lines={[{ t: "PROSECUTORS' DEMAND", s: 76, c: "#f2ead8" }, { t: "LIFE BEHIND BARS", s: 96, c: "#ff9a9a" }]} />
+  <B t={t} at={29.8} until={33.42} frame="#ffd36a" lines={[{ t: "\"A HEINOUS ACT OF VIOLENCE\"", s: 60, c: "#ffd36a" }, { t: "TO MAKE A POLITICAL POINT", s: 62, c: "#f2ead8" }]} />
   <B t={t} at={33.4} until={38.51} frame="#ff5a5a" lines={[{ t: "\"MORE AKIN TO A CRIME", s: 72, c: "#f2ead8" }, { t: "OF TERRORISM\"", s: 92, c: "#ff9a9a" }]} />
 </>);
 const S4 = ({ t, f }: Ctx) => (<><Cam t={t} keys={K(38.58, 47.53)} /><Court t={t} f={f} tint="#14241a" />
   <Person p={[2.6, 0, -2.5]} h={4.5} look={defL} f={f} pose={{ mood: "worry", arms: "shrug", lookX: -0.5 }} />
   <Person p={[4.4, 0, -3.6]} h={4.3} look={manL} f={f} pose={{ mood: "deadpan", arms: "down", hunch: 0.6 }} />
   <Paper p={[-1.9, 3.6, -4.8]} lines={["DEFENSE", "NO MORE", "THAN", "25 YEARS"]} col="#1f5a38" rotY={-0.1} />
-  <Scales t={t} p={[-3.8, 0.7, -2.2]} lean={1} s={0.62} />
-  <B t={t} at={38.68} until={42.6} frame="#2fd46a" lines={[{ t: "HIS LAWYERS ANSWERED", s: 72, c: "#f2ead8" }, { t: "NO MORE THAN 25 YEARS", s: 76, c: "#8ae8a8" }]} />
+  <B t={t} at={38.68} until={42.72} frame="#2fd46a" lines={[{ t: "HIS LAWYERS ANSWERED", s: 72, c: "#f2ead8" }, { t: "NO MORE THAN 25 YEARS", s: 76, c: "#8ae8a8" }]} />
   <B t={t} at={42.7} until={47.46} frame="#38b6d9" lines={[{ t: "\"REHABILITATION NEED NOT BE", s: 58, c: "#8ae8ff" }, { t: "EXTINGUISHED FOREVER\"", s: 74, c: "#f2ead8" }]} />
 </>);
 const S5 = ({ t, f }: Ctx) => (<><Cam t={t} keys={K(47.53, 60.91)} /><Court t={t} f={f} tint="#1a1430" />
   <Calendar p={[-2.9, 3.7, -4.4]} top="FEBRUARY" big="9" col="#4a2a8a" />
   <Paper p={[2.2, 3.6, -5.0]} lines={["STATE CASE", "MURDER", "TRIAL", "2ND LIFE?"]} col="#4a2a8a" rotY={0.12} />
-  <Person p={[0, 0, -2.4]} h={4.3} look={prosL} f={f} pose={{ mood: "shock", arms: "point", lookX: -0.6 }} />
-  <B t={t} at={47.63} until={52.3} frame="#b88aff" lines={[{ t: "HERE'S THE TWIST", s: 92, c: "#cdb0ff" }, { t: "THIS SENTENCE IS NOT THE END", s: 60, c: "#f2ead8" }]} />
-  <B t={t} at={52.4} until={56.6} frame="#ffd36a" lines={[{ t: "STATE MURDER TRIAL", s: 82, c: "#f2ead8" }, { t: "SET FOR FEBRUARY 9", s: 80, c: "#ffd36a" }]} />
+  <Person p={[3.4, 0, -2.2]} h={4.3} look={prosL} f={f} pose={{ mood: "shock", arms: "point", lookX: -0.6 }} />
+  <B t={t} at={47.63} until={52.42} frame="#b88aff" lines={[{ t: "HERE'S THE TWIST", s: 92, c: "#cdb0ff" }, { t: "THIS SENTENCE IS NOT THE END", s: 60, c: "#f2ead8" }]} />
+  <B t={t} at={52.4} until={56.72} frame="#ffd36a" lines={[{ t: "STATE MURDER TRIAL", s: 82, c: "#f2ead8" }, { t: "SET FOR FEBRUARY 9", s: 80, c: "#ffd36a" }]} />
   <B t={t} at={56.7} until={60.84} frame="#ff5a5a" lines={[{ t: "COULD BRING A SECOND LIFE", s: 68, c: "#ff9a9a" }, { t: "TERRORISM CHARGE THROWN OUT", s: 58, c: "#f2ead8" }]} />
 </>);
 const S6 = ({ t, f }: Ctx) => {
   const brandK = seg(t, 65.5, 66.05, Easing.out(Easing.back(1.7)));
   return (<><Cam t={t} keys={K(60.91, 67.73)} /><Court t={t} f={f} />
     <Calendar p={[-3.3, 3.8, -4.2]} top="DECEMBER" big="18" />
-    <Scales t={t} p={[1.4, 1.3, -3.0]} lean={Math.sin(t*0.9)*0.7} s={1.0} />
-    <Person p={[4.2, 0, -2.4]} h={4.3} look={defL} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.6 }} />
-    <B t={t} at={61.01} until={65.3} frame="#ffd36a" lines={[{ t: "DECEMBER 18: ONE JUDGE", s: 72, c: "#f2ead8" }, { t: "LIFE, OR 25 YEARS", s: 96, c: "#ffd36a" }]} />
+    <Scales t={t} p={[0.9, 1.4, -3.4]} lean={Math.sin(t*0.9)*0.7} s={0.82} />
+    <Person p={[3.3, 0, -2.2]} h={4.3} look={defL} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.6 }} />
+    <B t={t} at={61.01} until={65.42} frame="#ffd36a" lines={[{ t: "DECEMBER 18: ONE JUDGE", s: 72, c: "#f2ead8" }, { t: "LIFE, OR 25 YEARS", s: 96, c: "#ffd36a" }]} />
     <B t={t} at={65.4} until={67.66} frame="#b88aff" lines={[{ t: "AND A SECOND COURTROOM", s: 70, c: "#cdb0ff" }, { t: "IS WAITING", s: 100, c: "#f2ead8" }]} />
     {brandK > 0.02 ? <group position={[0, 8.35, -6.5]} scale={[brandK, brandK, 1]}><Sign p={[0, 0, 0]} s={[8.6, 0.95]} text="THE DAILY TOON NEWS" bg="#1a1208" fg="#ffd36a" size={100} frame="#d9a838" /></group> : null}
   </>);
