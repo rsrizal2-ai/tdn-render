@@ -1,0 +1,1072 @@
+[
+ {
+  "word": "Fifty",
+  "start": 0.0,
+  "end": 0.35
+ },
+ {
+  "word": "seven",
+  "start": 0.35,
+  "end": 0.63
+ },
+ {
+  "word": "straight",
+  "start": 0.63,
+  "end": 0.91
+ },
+ {
+  "word": "wins",
+  "start": 0.91,
+  "end": 1.33
+ },
+ {
+  "word": "and",
+  "start": 1.33,
+  "end": 1.62
+ },
+ {
+  "word": "An",
+  "start": 1.62,
+  "end": 1.82
+ },
+ {
+  "word": "Se-young",
+  "start": 1.82,
+  "end": 2.25
+ },
+ {
+  "word": "stopped",
+  "start": 2.25,
+  "end": 2.65
+ },
+ {
+  "word": "just",
+  "start": 2.65,
+  "end": 2.9
+ },
+ {
+  "word": "two",
+  "start": 2.9,
+  "end": 3.22
+ },
+ {
+  "word": "short",
+  "start": 3.22,
+  "end": 3.58
+ },
+ {
+  "word": "of",
+  "start": 3.58,
+  "end": 3.82
+ },
+ {
+  "word": "Susi",
+  "start": 3.82,
+  "end": 4.14
+ },
+ {
+  "word": "Susanti's",
+  "start": 4.14,
+  "end": 4.7
+ },
+ {
+  "word": "all",
+  "start": 4.7,
+  "end": 4.99
+ },
+ {
+  "word": "time",
+  "start": 4.99,
+  "end": 5.22
+ },
+ {
+  "word": "record",
+  "start": 5.22,
+  "end": 5.72
+ },
+ {
+  "word": "The",
+  "start": 5.72,
+  "end": 5.78
+ },
+ {
+  "word": "world",
+  "start": 5.78,
+  "end": 5.99
+ },
+ {
+  "word": "number",
+  "start": 5.99,
+  "end": 6.18
+ },
+ {
+  "word": "one",
+  "start": 6.18,
+  "end": 6.4
+ },
+ {
+  "word": "lost",
+  "start": 6.4,
+  "end": 6.81
+ },
+ {
+  "word": "twenty",
+  "start": 6.81,
+  "end": 7.1
+ },
+ {
+  "word": "one",
+  "start": 7.1,
+  "end": 7.25
+ },
+ {
+  "word": "eleven",
+  "start": 7.25,
+  "end": 7.79
+ },
+ {
+  "word": "twenty",
+  "start": 7.79,
+  "end": 8.05
+ },
+ {
+  "word": "one",
+  "start": 8.05,
+  "end": 8.2
+ },
+ {
+  "word": "fifteen",
+  "start": 8.2,
+  "end": 8.71
+ },
+ {
+  "word": "to",
+  "start": 8.71,
+  "end": 8.98
+ },
+ {
+  "word": "China's",
+  "start": 8.98,
+  "end": 9.35
+ },
+ {
+  "word": "Wang",
+  "start": 9.35,
+  "end": 9.64
+ },
+ {
+  "word": "Zhiyi",
+  "start": 9.64,
+  "end": 10.12
+ },
+ {
+  "word": "in",
+  "start": 10.28,
+  "end": 10.35
+ },
+ {
+  "word": "her",
+  "start": 10.35,
+  "end": 10.43
+ },
+ {
+  "word": "final",
+  "start": 10.43,
+  "end": 10.87
+ },
+ {
+  "word": "group",
+  "start": 10.87,
+  "end": 11.1
+ },
+ {
+  "word": "match",
+  "start": 11.1,
+  "end": 11.42
+ },
+ {
+  "word": "at",
+  "start": 11.42,
+  "end": 11.54
+ },
+ {
+  "word": "the",
+  "start": 11.54,
+  "end": 11.75
+ },
+ {
+  "word": "BWF",
+  "start": 11.75,
+  "end": 12.41
+ },
+ {
+  "word": "World",
+  "start": 12.41,
+  "end": 12.68
+ },
+ {
+  "word": "Tour",
+  "start": 12.68,
+  "end": 12.85
+ },
+ {
+  "word": "Finals",
+  "start": 12.85,
+  "end": 13.26
+ },
+ {
+  "word": "in",
+  "start": 13.26,
+  "end": 13.4
+ },
+ {
+  "word": "Hangzhou",
+  "start": 13.4,
+  "end": 13.94
+ },
+ {
+  "word": "on",
+  "start": 13.94,
+  "end": 14.17
+ },
+ {
+  "word": "December",
+  "start": 14.17,
+  "end": 14.52
+ },
+ {
+  "word": "eleventh",
+  "start": 14.52,
+  "end": 14.91
+ },
+ {
+  "word": "It",
+  "start": 15.08,
+  "end": 15.16
+ },
+ {
+  "word": "was",
+  "start": 15.16,
+  "end": 15.29
+ },
+ {
+  "word": "An's",
+  "start": 15.29,
+  "end": 15.51
+ },
+ {
+  "word": "first",
+  "start": 15.51,
+  "end": 15.89
+ },
+ {
+  "word": "defeat",
+  "start": 15.89,
+  "end": 16.23
+ },
+ {
+  "word": "in",
+  "start": 16.23,
+  "end": 16.41
+ },
+ {
+  "word": "nine",
+  "start": 16.41,
+  "end": 16.79
+ },
+ {
+  "word": "months",
+  "start": 16.79,
+  "end": 17.17
+ },
+ {
+  "word": "and",
+  "start": 17.17,
+  "end": 17.38
+ },
+ {
+  "word": "it",
+  "start": 17.38,
+  "end": 17.46
+ },
+ {
+  "word": "knocked",
+  "start": 17.46,
+  "end": 17.69
+ },
+ {
+  "word": "her",
+  "start": 17.69,
+  "end": 17.81
+ },
+ {
+  "word": "out",
+  "start": 17.81,
+  "end": 17.98
+ },
+ {
+  "word": "before",
+  "start": 17.98,
+  "end": 18.43
+ },
+ {
+  "word": "the",
+  "start": 18.43,
+  "end": 18.51
+ },
+ {
+  "word": "semifinals",
+  "start": 18.51,
+  "end": 19.16
+ },
+ {
+  "word": "Wang",
+  "start": 19.16,
+  "end": 19.58
+ },
+ {
+  "word": "scored",
+  "start": 19.58,
+  "end": 19.88
+ },
+ {
+  "word": "the",
+  "start": 19.88,
+  "end": 20.01
+ },
+ {
+  "word": "first",
+  "start": 20.01,
+  "end": 20.33
+ },
+ {
+  "word": "five",
+  "start": 20.33,
+  "end": 20.56
+ },
+ {
+  "word": "points",
+  "start": 20.56,
+  "end": 21.08
+ },
+ {
+  "word": "led",
+  "start": 21.08,
+  "end": 21.37
+ },
+ {
+  "word": "eleven",
+  "start": 21.37,
+  "end": 21.71
+ },
+ {
+  "word": "four",
+  "start": 21.71,
+  "end": 22.09
+ },
+ {
+  "word": "and",
+  "start": 22.09,
+  "end": 22.31
+ },
+ {
+  "word": "An",
+  "start": 22.31,
+  "end": 22.51
+ },
+ {
+  "word": "never",
+  "start": 22.51,
+  "end": 22.95
+ },
+ {
+  "word": "led",
+  "start": 22.95,
+  "end": 23.18
+ },
+ {
+  "word": "in",
+  "start": 23.18,
+  "end": 23.25
+ },
+ {
+  "word": "the",
+  "start": 23.25,
+  "end": 23.36
+ },
+ {
+  "word": "opening",
+  "start": 23.36,
+  "end": 23.62
+ },
+ {
+  "word": "game",
+  "start": 23.62,
+  "end": 23.9
+ },
+ {
+  "word": "An",
+  "start": 24.02,
+  "end": 24.22
+ },
+ {
+  "word": "fought",
+  "start": 24.22,
+  "end": 24.5
+ },
+ {
+  "word": "back",
+  "start": 24.5,
+  "end": 24.85
+ },
+ {
+  "word": "to",
+  "start": 24.85,
+  "end": 25.08
+ },
+ {
+  "word": "lead",
+  "start": 25.08,
+  "end": 25.33
+ },
+ {
+  "word": "thirteen",
+  "start": 25.33,
+  "end": 25.79
+ },
+ {
+  "word": "nine",
+  "start": 25.79,
+  "end": 26.07
+ },
+ {
+  "word": "in",
+  "start": 26.07,
+  "end": 26.14
+ },
+ {
+  "word": "the",
+  "start": 26.14,
+  "end": 26.2
+ },
+ {
+  "word": "second",
+  "start": 26.2,
+  "end": 26.68
+ },
+ {
+  "word": "but",
+  "start": 26.68,
+  "end": 26.92
+ },
+ {
+  "word": "Wang",
+  "start": 26.92,
+  "end": 27.21
+ },
+ {
+  "word": "reeled",
+  "start": 27.21,
+  "end": 27.46
+ },
+ {
+  "word": "off",
+  "start": 27.46,
+  "end": 27.59
+ },
+ {
+  "word": "seven",
+  "start": 27.59,
+  "end": 28.04
+ },
+ {
+  "word": "straight",
+  "start": 28.04,
+  "end": 28.33
+ },
+ {
+  "word": "points",
+  "start": 28.33,
+  "end": 28.69
+ },
+ {
+  "word": "then",
+  "start": 28.69,
+  "end": 28.95
+ },
+ {
+  "word": "closed",
+  "start": 28.95,
+  "end": 29.28
+ },
+ {
+  "word": "with",
+  "start": 29.28,
+  "end": 29.43
+ },
+ {
+  "word": "five",
+  "start": 29.43,
+  "end": 29.81
+ },
+ {
+  "word": "unanswered",
+  "start": 29.81,
+  "end": 30.48
+ },
+ {
+  "word": "The",
+  "start": 30.48,
+  "end": 30.55
+ },
+ {
+  "word": "loss",
+  "start": 30.55,
+  "end": 30.86
+ },
+ {
+  "word": "ended",
+  "start": 30.86,
+  "end": 31.14
+ },
+ {
+  "word": "An's",
+  "start": 31.14,
+  "end": 31.37
+ },
+ {
+  "word": "season",
+  "start": 31.37,
+  "end": 31.74
+ },
+ {
+  "word": "at",
+  "start": 31.74,
+  "end": 31.9
+ },
+ {
+  "word": "seventy",
+  "start": 31.9,
+  "end": 32.39
+ },
+ {
+  "word": "three",
+  "start": 32.39,
+  "end": 32.61
+ },
+ {
+  "word": "wins",
+  "start": 32.61,
+  "end": 33.02
+ },
+ {
+  "word": "and",
+  "start": 33.02,
+  "end": 33.27
+ },
+ {
+  "word": "only",
+  "start": 33.27,
+  "end": 33.46
+ },
+ {
+  "word": "two",
+  "start": 33.46,
+  "end": 33.79
+ },
+ {
+  "word": "defeats",
+  "start": 33.79,
+  "end": 34.23
+ },
+ {
+  "word": "both",
+  "start": 34.32,
+  "end": 34.67
+ },
+ {
+  "word": "against",
+  "start": 34.67,
+  "end": 34.94
+ },
+ {
+  "word": "Wang",
+  "start": 34.94,
+  "end": 35.27
+ },
+ {
+  "word": "who",
+  "start": 35.39,
+  "end": 35.59
+ },
+ {
+  "word": "also",
+  "start": 35.59,
+  "end": 35.88
+ },
+ {
+  "word": "beat",
+  "start": 35.88,
+  "end": 36.07
+ },
+ {
+  "word": "her",
+  "start": 36.07,
+  "end": 36.24
+ },
+ {
+  "word": "in",
+  "start": 36.24,
+  "end": 36.32
+ },
+ {
+  "word": "the",
+  "start": 36.32,
+  "end": 36.51
+ },
+ {
+  "word": "All",
+  "start": 36.51,
+  "end": 36.76
+ },
+ {
+  "word": "England",
+  "start": 36.76,
+  "end": 37.1
+ },
+ {
+  "word": "final",
+  "start": 37.1,
+  "end": 37.45
+ },
+ {
+  "word": "in",
+  "start": 37.45,
+  "end": 37.53
+ },
+ {
+  "word": "March",
+  "start": 37.53,
+  "end": 37.93
+ },
+ {
+  "word": "An",
+  "start": 38.08,
+  "end": 38.3
+ },
+ {
+  "word": "finished",
+  "start": 38.3,
+  "end": 38.59
+ },
+ {
+  "word": "with",
+  "start": 38.59,
+  "end": 38.79
+ },
+ {
+  "word": "eleven",
+  "start": 38.79,
+  "end": 39.29
+ },
+ {
+  "word": "titles",
+  "start": 39.29,
+  "end": 39.78
+ },
+ {
+  "word": "tying",
+  "start": 39.78,
+  "end": 40.06
+ },
+ {
+  "word": "her",
+  "start": 40.06,
+  "end": 40.3
+ },
+ {
+  "word": "own",
+  "start": 40.3,
+  "end": 40.56
+ },
+ {
+  "word": "season",
+  "start": 40.56,
+  "end": 40.89
+ },
+ {
+  "word": "record",
+  "start": 40.89,
+  "end": 41.36
+ },
+ {
+  "word": "but",
+  "start": 41.36,
+  "end": 41.57
+ },
+ {
+  "word": "missed",
+  "start": 41.57,
+  "end": 41.95
+ },
+ {
+  "word": "becoming",
+  "start": 41.95,
+  "end": 42.29
+ },
+ {
+  "word": "the",
+  "start": 42.29,
+  "end": 42.35
+ },
+ {
+  "word": "first",
+  "start": 42.35,
+  "end": 42.74
+ },
+ {
+  "word": "singles",
+  "start": 42.74,
+  "end": 43.06
+ },
+ {
+  "word": "player",
+  "start": 43.06,
+  "end": 43.44
+ },
+ {
+  "word": "ever",
+  "start": 43.44,
+  "end": 43.75
+ },
+ {
+  "word": "to",
+  "start": 43.75,
+  "end": 43.85
+ },
+ {
+  "word": "win",
+  "start": 43.85,
+  "end": 44.04
+ },
+ {
+  "word": "twelve",
+  "start": 44.04,
+  "end": 44.54
+ },
+ {
+  "word": "in",
+  "start": 44.54,
+  "end": 44.63
+ },
+ {
+  "word": "one",
+  "start": 44.63,
+  "end": 44.92
+ },
+ {
+  "word": "season",
+  "start": 44.92,
+  "end": 45.45
+ },
+ {
+  "word": "Two",
+  "start": 45.45,
+  "end": 45.58
+ },
+ {
+  "word": "days",
+  "start": 45.58,
+  "end": 45.75
+ },
+ {
+  "word": "later",
+  "start": 45.75,
+  "end": 46.13
+ },
+ {
+  "word": "Wang",
+  "start": 46.26,
+  "end": 46.53
+ },
+ {
+  "word": "beat",
+  "start": 46.53,
+  "end": 46.78
+ },
+ {
+  "word": "Chen",
+  "start": 46.78,
+  "end": 47.02
+ },
+ {
+  "word": "Yufei",
+  "start": 47.02,
+  "end": 47.42
+ },
+ {
+  "word": "in",
+  "start": 47.42,
+  "end": 47.5
+ },
+ {
+  "word": "the",
+  "start": 47.5,
+  "end": 47.56
+ },
+ {
+  "word": "final",
+  "start": 47.56,
+  "end": 47.97
+ },
+ {
+  "word": "to",
+  "start": 47.97,
+  "end": 48.18
+ },
+ {
+  "word": "take",
+  "start": 48.18,
+  "end": 48.38
+ },
+ {
+  "word": "the",
+  "start": 48.38,
+  "end": 48.45
+ },
+ {
+  "word": "title",
+  "start": 48.45,
+  "end": 48.8
+ },
+ {
+  "word": "having",
+  "start": 48.8,
+  "end": 49.13
+ },
+ {
+  "word": "beaten",
+  "start": 49.13,
+  "end": 49.41
+ },
+ {
+  "word": "the",
+  "start": 49.41,
+  "end": 49.47
+ },
+ {
+  "word": "world",
+  "start": 49.47,
+  "end": 49.84
+ },
+ {
+  "word": "numbers",
+  "start": 49.84,
+  "end": 50.13
+ },
+ {
+  "word": "one",
+  "start": 50.13,
+  "end": 50.54
+ },
+ {
+  "word": "two",
+  "start": 50.54,
+  "end": 50.95
+ },
+ {
+  "word": "and",
+  "start": 50.95,
+  "end": 51.3
+ },
+ {
+  "word": "four",
+  "start": 51.3,
+  "end": 51.7
+ },
+ {
+  "word": "An",
+  "start": 51.86,
+  "end": 52.04
+ },
+ {
+  "word": "said",
+  "start": 52.04,
+  "end": 52.23
+ },
+ {
+  "word": "the",
+  "start": 52.23,
+  "end": 52.39
+ },
+ {
+  "word": "pressure",
+  "start": 52.39,
+  "end": 52.68
+ },
+ {
+  "word": "got",
+  "start": 52.68,
+  "end": 52.94
+ },
+ {
+  "word": "to",
+  "start": 52.94,
+  "end": 53.1
+ },
+ {
+  "word": "her",
+  "start": 53.1,
+  "end": 53.28
+ },
+ {
+  "word": "and",
+  "start": 53.28,
+  "end": 53.55
+ },
+ {
+  "word": "promised",
+  "start": 53.55,
+  "end": 54.0
+ },
+ {
+  "word": "she",
+  "start": 54.0,
+  "end": 54.12
+ },
+ {
+  "word": "will",
+  "start": 54.12,
+  "end": 54.42
+ },
+ {
+  "word": "be",
+  "start": 54.42,
+  "end": 54.52
+ },
+ {
+  "word": "back",
+  "start": 54.52,
+  "end": 54.89
+ },
+ {
+  "word": "But",
+  "start": 54.89,
+  "end": 55.21
+ },
+ {
+  "word": "Susi",
+  "start": 55.21,
+  "end": 55.49
+ },
+ {
+  "word": "Susanti's",
+  "start": 55.49,
+  "end": 56.01
+ },
+ {
+  "word": "fifty",
+  "start": 56.01,
+  "end": 56.39
+ },
+ {
+  "word": "nine",
+  "start": 56.39,
+  "end": 56.69
+ },
+ {
+  "word": "straight",
+  "start": 56.69,
+  "end": 56.98
+ },
+ {
+  "word": "wins",
+  "start": 56.98,
+  "end": 57.31
+ },
+ {
+  "word": "from",
+  "start": 57.31,
+  "end": 57.58
+ },
+ {
+  "word": "nineteen",
+  "start": 57.58,
+  "end": 57.93
+ },
+ {
+  "word": "ninety",
+  "start": 57.93,
+  "end": 58.18
+ },
+ {
+  "word": "three",
+  "start": 58.18,
+  "end": 58.38
+ },
+ {
+  "word": "to",
+  "start": 58.38,
+  "end": 58.44
+ },
+ {
+  "word": "ninety",
+  "start": 58.44,
+  "end": 58.7
+ },
+ {
+  "word": "four",
+  "start": 58.7,
+  "end": 59.11
+ },
+ {
+  "word": "still",
+  "start": 59.11,
+  "end": 59.52
+ },
+ {
+  "word": "stand",
+  "start": 59.52,
+  "end": 60.06
+ },
+ {
+  "word": "two",
+  "start": 60.06,
+  "end": 60.31
+ },
+ {
+  "word": "wins",
+  "start": 60.31,
+  "end": 60.65
+ },
+ {
+  "word": "beyond",
+  "start": 60.65,
+  "end": 60.96
+ },
+ {
+  "word": "the",
+  "start": 60.96,
+  "end": 61.05
+ },
+ {
+  "word": "best",
+  "start": 61.05,
+  "end": 61.47
+ },
+ {
+  "word": "player",
+  "start": 61.47,
+  "end": 61.78
+ },
+ {
+  "word": "on",
+  "start": 61.78,
+  "end": 61.95
+ },
+ {
+  "word": "Earth",
+  "start": 61.95,
+  "end": 62.15
+ }
+]

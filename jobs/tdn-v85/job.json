@@ -1,0 +1,32 @@
+{
+ "composition": "TdnV85",
+ "durationInFrames": 1889,
+ "fps": 30,
+ "height": 1280,
+ "job": "tdn-v85",
+ "output": "tdn-85-57-wins-an-se-young-susi-susanti.mp4",
+ "render": {
+  "concurrency": 3,
+  "gl": "swangle",
+  "scale": 1.5
+ },
+ "stills": {
+  "frames": [
+   15,
+   180,
+   330,
+   520,
+   700,
+   850,
+   1000,
+   1200,
+   1400,
+   1600,
+   1750,
+   1880
+  ],
+  "scale": 0.4
+ },
+ "video": "TDN #85 \u2014 57 Wins, An Se-young Stopped 2 Short of Susi Susanti",
+ "width": 720
+}

@@ -1,0 +1,2 @@
+# TDN #85
+57 Wins — An Se-young Stopped 2 Short of Susi Susanti. SHORT 22:00 YouTube only, 15 Dec 2026 catch-up (Rizal approved 06:34 WITA). Helio avocado_v2:MAI_03 speed 115 regenerated (raw 66.45s, trimmed 62.151s +0.8 = 62.951s), 214 words aligned, mix -15.6 LUFS. Cuts [0,5.72,15.08,19.16,24.02,30.48,38.08,45.45,51.86,54.89,62.95]. Sources BWF + Korea JoongAng Daily + Star News Korea (kit story.md).
