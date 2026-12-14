@@ -98,14 +98,14 @@ const Catch = ({ t, f }: Ctx) => {
   return (<>
     <Person p={[0, jump, -4.2]} h={5.0} look={smith} f={f} pose={{ mood: "smile", arms: "up", lookX: 0 }} />
     <Football p={[0.9, 5.9 + jump, -3.8]} t={t} />
-    <Person p={[-4.4, 0, -5.2]} h={4.2} look={fan1} f={f} pose={{ mood: "shock", arms: "up", lookX: 0.7 }} />
-    <Person p={[4.4, 0, -5.2]} h={4.2} look={fan2} f={f} pose={{ mood: "smile", arms: "up", lookX: -0.7 }} />
+    <Person p={[-3.9, 0, -5.2]} h={4.2} look={fan1} f={f} pose={{ mood: "shock", arms: "up", lookX: 0.7 }} />
+    <Person p={[3.9, 0, -5.2]} h={4.2} look={fan2} f={f} pose={{ mood: "smile", arms: "up", lookX: -0.7 }} />
   </>);
 };
 
 const Ballots = ({ t, f, red = 9 }: { t: number; f: number; red?: number }) => (<>
   {Array.from({ length: 10 }, (_, i) => {
-    const x = -5.4 + (i % 5) * 2.7, y = 1.4 + Math.floor(i / 5) * 2.6 + Math.sin(t * 2.4 + i) * 0.08;
+    const x = -4.8 + (i % 5) * 2.4, y = 1.4 + Math.floor(i / 5) * 2.6 + Math.sin(t * 2.4 + i) * 0.08;
     return <group key={i} position={[x, y, -6.4]}>
       <Box p={[0, 0, 0]} s={[1.9, 2.3, 0.18]} color={i < red ? "#ffffff" : "#444455"} line={1} />
       {i < red ? <><Box p={[0, 0.55, 0.16]} s={[1.3, 0.28, 0.08]} color="#bb0000" line={0} /><Box p={[0, -0.25, 0.16]} s={[0.9, 0.2, 0.08]} color="#222222" line={0} rot={[0, 0, 0.6]} /><Box p={[0.25, -0.35, 0.16]} s={[0.7, 0.2, 0.08]} color="#222222" line={0} rot={[0, 0, -0.7]} /></> : null}
@@ -117,7 +117,7 @@ const Ballots = ({ t, f, red = 9 }: { t: number; f: number; red?: number }) => (
 const S1 = ({ t, f }: Ctx) => (<><Cam t={t} keys={K(0, 7.66)} /><Stadium t={t} night /><Trophy t={t} x={3.4} z={-5.6} />
   <Person p={[-1.2, 0, -4.0]} h={5.4} look={smith} f={f} pose={{ mood: "smile", arms: "up" }} />
   <Football p={[-0.2, 6.2, -3.6]} t={t} />
-  <Person p={[-5.0, 0, -5.4]} h={4.0} look={burrow} f={f} pose={{ mood: "shock", arms: "shrug", lookX: 0.8, hunch: 0.35 }} />
+  <Person p={[-4.3, 0, -5.4]} h={4.0} look={burrow} f={f} pose={{ mood: "shock", arms: "shrug", lookX: 0.8, hunch: 0.35 }} />
   <B t={t} at={0} until={4.6} frame="#ffd36a" lines={[{ t: "96.35%", s: 150, c: "#ffd36a" }, { t: "JEREMIAH SMITH", s: 88, c: "#ffffff" }, { t: "BROKE BURROW'S RECORD", s: 62, c: "#ff9a9a" }]} />
   <B t={t} at={4.7} until={7.59} frame="#ff5a5a" lines={[{ t: "AND HIS TEAM DID NOT", s: 72, c: "#ffffff" }, { t: "EVEN MAKE THE PLAYOFFS", s: 66, c: "#ff9a9a" }]} />
 </>);
