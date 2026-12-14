@@ -1,0 +1,33 @@
+{
+ "composition": "TdnV81",
+ "durationInFrames": 2257,
+ "fps": 30,
+ "height": 1280,
+ "job": "tdn-v81",
+ "output": "tdn-81-jeremiah-smith-heisman-record.mp4",
+ "render": {
+  "concurrency": 3,
+  "gl": "swangle",
+  "scale": 1.5
+ },
+ "stills": {
+  "frames": [
+   15,
+   180,
+   330,
+   560,
+   800,
+   1050,
+   1250,
+   1420,
+   1600,
+   1780,
+   1950,
+   2120,
+   2240
+  ],
+  "scale": 0.4
+ },
+ "video": "TDN #81 \u2014 96.35%! Jeremiah Smith Broke Burrow's Heisman Record",
+ "width": 720
+}
