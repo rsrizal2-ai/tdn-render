@@ -1,0 +1,447 @@
+[
+ {
+  "word": "Bristol",
+  "start": 0.0,
+  "end": 0.39
+ },
+ {
+  "word": "Myers",
+  "start": 0.39,
+  "end": 0.83
+ },
+ {
+  "word": "crashed",
+  "start": 0.83,
+  "end": 1.29
+ },
+ {
+  "word": "eight",
+  "start": 1.29,
+  "end": 1.53
+ },
+ {
+  "word": "point",
+  "start": 1.53,
+  "end": 1.78
+ },
+ {
+  "word": "five",
+  "start": 1.78,
+  "end": 2.04
+ },
+ {
+  "word": "percent",
+  "start": 2.04,
+  "end": 2.43
+ },
+ {
+  "word": "Monday",
+  "start": 2.43,
+  "end": 2.78
+ },
+ {
+  "word": "on",
+  "start": 2.89,
+  "end": 3.04
+ },
+ {
+  "word": "track",
+  "start": 3.04,
+  "end": 3.29
+ },
+ {
+  "word": "for",
+  "start": 3.29,
+  "end": 3.43
+ },
+ {
+  "word": "its",
+  "start": 3.43,
+  "end": 3.55
+ },
+ {
+  "word": "worst",
+  "start": 3.55,
+  "end": 3.98
+ },
+ {
+  "word": "day",
+  "start": 3.98,
+  "end": 4.25
+ },
+ {
+  "word": "since",
+  "start": 4.25,
+  "end": 4.49
+ },
+ {
+  "word": "twenty",
+  "start": 4.49,
+  "end": 4.73
+ },
+ {
+  "word": "nineteen",
+  "start": 4.73,
+  "end": 5.21
+ },
+ {
+  "word": "Why",
+  "start": 5.41,
+  "end": 5.76
+ },
+ {
+  "word": "Its",
+  "start": 5.96,
+  "end": 6.18
+ },
+ {
+  "word": "experimental",
+  "start": 6.18,
+  "end": 6.73
+ },
+ {
+  "word": "blood",
+  "start": 6.73,
+  "end": 7.02
+ },
+ {
+  "word": "thinner",
+  "start": 7.02,
+  "end": 7.47
+ },
+ {
+  "word": "milvexian",
+  "start": 7.47,
+  "end": 8.21
+ },
+ {
+  "word": "failed",
+  "start": 8.33,
+  "end": 8.64
+ },
+ {
+  "word": "a",
+  "start": 8.64,
+  "end": 8.74
+ },
+ {
+  "word": "huge",
+  "start": 8.74,
+  "end": 9.32
+ },
+ {
+  "word": "Phase",
+  "start": 9.32,
+  "end": 9.61
+ },
+ {
+  "word": "Three",
+  "start": 9.61,
+  "end": 9.79
+ },
+ {
+  "word": "stroke",
+  "start": 9.79,
+  "end": 10.1
+ },
+ {
+  "word": "trial",
+  "start": 10.1,
+  "end": 10.45
+ },
+ {
+  "word": "with",
+  "start": 10.45,
+  "end": 10.57
+ },
+ {
+  "word": "Johnson",
+  "start": 10.57,
+  "end": 10.89
+ },
+ {
+  "word": "and",
+  "start": 10.89,
+  "end": 10.98
+ },
+ {
+  "word": "Johnson",
+  "start": 10.98,
+  "end": 11.37
+ },
+ {
+  "word": "More",
+  "start": 11.52,
+  "end": 11.65
+ },
+ {
+  "word": "than",
+  "start": 11.65,
+  "end": 11.78
+ },
+ {
+  "word": "twelve",
+  "start": 11.78,
+  "end": 12.24
+ },
+ {
+  "word": "thousand",
+  "start": 12.24,
+  "end": 12.68
+ },
+ {
+  "word": "five",
+  "start": 12.68,
+  "end": 12.97
+ },
+ {
+  "word": "hundred",
+  "start": 12.97,
+  "end": 13.22
+ },
+ {
+  "word": "patients",
+  "start": 13.22,
+  "end": 13.75
+ },
+ {
+  "word": "and",
+  "start": 13.75,
+  "end": 14.03
+ },
+ {
+  "word": "the",
+  "start": 14.03,
+  "end": 14.12
+ },
+ {
+  "word": "drug",
+  "start": 14.12,
+  "end": 14.39
+ },
+ {
+  "word": "still",
+  "start": 14.39,
+  "end": 14.83
+ },
+ {
+  "word": "did",
+  "start": 14.83,
+  "end": 15.03
+ },
+ {
+  "word": "not",
+  "start": 15.03,
+  "end": 15.4
+ },
+ {
+  "word": "beat",
+  "start": 15.4,
+  "end": 15.65
+ },
+ {
+  "word": "placebo",
+  "start": 15.65,
+  "end": 16.26
+ },
+ {
+  "word": "at",
+  "start": 16.26,
+  "end": 16.34
+ },
+ {
+  "word": "preventing",
+  "start": 16.34,
+  "end": 16.76
+ },
+ {
+  "word": "another",
+  "start": 16.76,
+  "end": 17.0
+ },
+ {
+  "word": "stroke",
+  "start": 17.0,
+  "end": 17.58
+ },
+ {
+  "word": "That",
+  "start": 17.58,
+  "end": 17.74
+ },
+ {
+  "word": "hurts",
+  "start": 17.74,
+  "end": 18.07
+ },
+ {
+  "word": "because",
+  "start": 18.07,
+  "end": 18.46
+ },
+ {
+  "word": "milvexian",
+  "start": 18.46,
+  "end": 19.07
+ },
+ {
+  "word": "was",
+  "start": 19.07,
+  "end": 19.27
+ },
+ {
+  "word": "meant",
+  "start": 19.27,
+  "end": 19.54
+ },
+ {
+  "word": "to",
+  "start": 19.54,
+  "end": 19.62
+ },
+ {
+  "word": "help",
+  "start": 19.62,
+  "end": 19.83
+ },
+ {
+  "word": "replace",
+  "start": 19.83,
+  "end": 20.31
+ },
+ {
+  "word": "Eliquis",
+  "start": 20.31,
+  "end": 20.87
+ },
+ {
+  "word": "and",
+  "start": 20.87,
+  "end": 21.09
+ },
+ {
+  "word": "Opdivo",
+  "start": 21.09,
+  "end": 21.78
+ },
+ {
+  "word": "as",
+  "start": 21.78,
+  "end": 21.93
+ },
+ {
+  "word": "patents",
+  "start": 21.93,
+  "end": 22.37
+ },
+ {
+  "word": "fade",
+  "start": 22.37,
+  "end": 22.7
+ },
+ {
+  "word": "One",
+  "start": 22.9,
+  "end": 23.16
+ },
+ {
+  "word": "last",
+  "start": 23.16,
+  "end": 23.52
+ },
+ {
+  "word": "Phase",
+  "start": 23.52,
+  "end": 23.81
+ },
+ {
+  "word": "Three",
+  "start": 23.81,
+  "end": 24.0
+ },
+ {
+  "word": "test",
+  "start": 24.0,
+  "end": 24.45
+ },
+ {
+  "word": "in",
+  "start": 24.45,
+  "end": 24.75
+ },
+ {
+  "word": "atrial",
+  "start": 24.75,
+  "end": 25.13
+ },
+ {
+  "word": "fibrillation",
+  "start": 25.13,
+  "end": 25.75
+ },
+ {
+  "word": "reports",
+  "start": 25.89,
+  "end": 26.21
+ },
+ {
+  "word": "in",
+  "start": 26.21,
+  "end": 26.32
+ },
+ {
+  "word": "early",
+  "start": 26.32,
+  "end": 26.66
+ },
+ {
+  "word": "twenty",
+  "start": 26.66,
+  "end": 26.91
+ },
+ {
+  "word": "twenty-seven",
+  "start": 26.91,
+  "end": 27.52
+ },
+ {
+  "word": "Comeback",
+  "start": 27.65,
+  "end": 27.98
+ },
+ {
+  "word": "chance",
+  "start": 27.98,
+  "end": 28.43
+ },
+ {
+  "word": "or",
+  "start": 28.43,
+  "end": 28.72
+ },
+ {
+  "word": "dead",
+  "start": 28.72,
+  "end": 29.08
+ },
+ {
+  "word": "pipeline",
+  "start": 29.08,
+  "end": 29.58
+ },
+ {
+  "word": "Not",
+  "start": 29.71,
+  "end": 30.0
+ },
+ {
+  "word": "financial",
+  "start": 30.0,
+  "end": 30.44
+ },
+ {
+  "word": "advice",
+  "start": 30.44,
+  "end": 30.95
+ }
+]

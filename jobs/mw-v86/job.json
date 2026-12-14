@@ -1,0 +1,12 @@
+{
+ "composition": "MwV86",
+ "durationInFrames": 932,
+ "fps": 30,
+ "height": 1280,
+ "job": "mw-v86",
+ "output": "market-wire-86-bristol-myers-crashes-8-5.mp4",
+ "render": {"concurrency": 3, "gl": "swangle", "scale": 1.5},
+ "stills": {"frames": [15,120,210,300,400,480,560,640,730,810,870,920,931], "scale": 0.4},
+ "video": "MARKET WIRE #86 — Bristol Myers Crashes 8.5%, Worst Since 2019 (milvexian Phase 3 miss)",
+ "width": 720
+}
