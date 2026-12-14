@@ -128,8 +128,8 @@ const S2 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(6.42, 13.10)} impacts={[[10.08, 0.09]]} /><Lights warm="#d8f0c8" />
   <Floor kind="tile" a="#1c2e24" b="#14221a" unit={2.6} w={58} d={48} /><Capitol />
   <Chip t={t} p={[0, 4.6, -8.2]} />
-  <Person p={[-3.2, 0, -1.6]} h={4.6} look={jensen} f={f} pose={{ mood: "gulp", arms: "down", hunch: 0.4, lookX: 0.5 }} />
-  <Person p={[3.2, 0, -1.6]} h={4.4} look={woman} f={f} pose={{ mood: "deadpan", arms: "chest", lookX: -0.5 }} />
+  <Person p={[-2.7, 0, -2.4]} h={4.6} look={jensen} f={f} pose={{ mood: "gulp", arms: "down", hunch: 0.4, lookX: 0.5 }} />
+  <Person p={[2.7, 0, -2.4]} h={4.4} look={woman} f={f} pose={{ mood: "deadpan", arms: "chest", lookX: -0.5 }} />
   {t < 8.66 ? <B k={pop(t, 6.5)} frame="#ffd36a" lines={[{ t: "HE ADMITTED AN AFFAIR", s: 58, c: "#f5f7fa" }, { t: "ALICE HUANG", s: 104, c: "#ffd36a" }]} /> : null}
   {t >= 8.66 && t < 10.08 ? <B k={pop(t, 8.74)} frame="#76b900" lines={[{ t: "FORMER MEGASPEED", s: 68, c: "#f5f7fa" }, { t: "EXECUTIVE", s: 96, c: "#9ae04a" }]} /> : null}
   {t >= 10.08 ? <B k={pop(t, 10.16)} frame="#e0483e" lines={[{ t: "SUSPECTED SPYING", s: 70, c: "#ff9a8a" }, { t: "NOT PROVEN", s: 118, c: "#f5f7fa" }, { t: "ALLEGATION ONLY", s: 50, c: "#ffd36a" }]} /> : null}
@@ -138,8 +138,8 @@ const S3 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(13.10, 20.44)} impacts={[[16.4, 0.1]]} /><Lights warm="#dfe9f5" />
   <Floor kind="tile" a="#26304a" b="#1a2238" unit={2.6} w={58} d={48} /><Capitol /><Desk z={-6.4} />
   <Folder p={[0, 3.6, -4.6]} />
-  <Person p={[-3.5, 0, -1.4]} h={4.4} look={suit} f={f} pose={{ mood: "worry", arms: "point", armK: 0.85, lookX: 0.5 }} />
-  <Person p={[3.5, 0, -1.4]} h={4.4} look={suit2} f={f} pose={{ mood: "gulp", arms: "shrug", lookX: -0.4 }} />
+  <Person p={[-2.9, 0, -2.4]} h={4.4} look={suit} f={f} pose={{ mood: "worry", arms: "point", armK: 0.85, lookX: 0.5 }} />
+  <Person p={[2.9, 0, -2.4]} h={4.4} look={suit2} f={f} pose={{ mood: "gulp", arms: "shrug", lookX: -0.4 }} />
   {t < 14.08 ? <B k={pop(t, 13.18)} frame="#ffd36a" lines={[{ t: "HERE IS", s: 84, c: "#f5f7fa" }, { t: "THE PAYOFF", s: 104, c: "#ffd36a" }]} /> : null}
   {t >= 14.08 && t < 16.4 ? <B k={pop(t, 14.16)} frame="#3a6ea8" lines={[{ t: "BLOOMBERG REPORTS:", s: 62, c: "#a8c4e8" }, { t: "US INTELLIGENCE", s: 80, c: "#f5f7fa" }]} /> : null}
   {t >= 16.4 && t < 18.71 ? <B k={pop(t, 16.48)} frame="#e0483e" lines={[{ t: "STILL LACKS", s: 88, c: "#f5f7fa" }, { t: "EVIDENCE", s: 128, c: "#ff6a4a" }]} /> : null}
@@ -151,7 +151,7 @@ const S4 = ({ t, f }: Ctx) => (<>
   <Box p={[0, 1.05, -4.4]} s={[7.6, 0.28, 2.6]} color="#5a3d24" line={2} />
   {[-3.4, 3.4].map((x) => <Box key={x} p={[x, 0.5, -4.4]} s={[0.35, 1.0, 2.2]} color="#3d2a18" line={1} />)}
   <Phone p={[-1.9, 2.5, -4.0]} /><Laptop p={[1.7, 1.2, -4.2]} />
-  <Person p={[-3.8, 0, -1.2]} h={4.5} look={jensen} f={f} pose={{ mood: "gulp", arms: "head", hunch: 0.5, lookX: 0.5 }} />
+  <Person p={[-3.1, 0, -2.6]} h={4.5} look={jensen} f={f} pose={{ mood: "gulp", arms: "head", hunch: 0.5, lookX: 0.5 }} />
   {t < 21.83 ? <B k={pop(t, 20.52)} frame="#ffd36a" lines={[{ t: "HE ALSO", s: 84, c: "#f5f7fa" }, { t: "ADMITTED", s: 112, c: "#ffd36a" }]} /> : null}
   {t >= 21.83 && t < 23.32 ? <B k={pop(t, 21.91)} frame="#76b900" lines={[{ t: "HIS PHONE AND", s: 76, c: "#f5f7fa" }, { t: "LAPTOP", s: 128, c: "#9ae04a" }]} /> : null}
   {t >= 23.32 ? <B k={pop(t, 23.4)} frame="#e0483e" lines={[{ t: "LEFT WITH HER", s: 72, c: "#f5f7fa" }, { t: "UNATTENDED", s: 104, c: "#ff6a4a" }, { t: "IN CHINA", s: 62, c: "#ffd36a" }]} /> : null}
@@ -159,9 +159,9 @@ const S4 = ({ t, f }: Ctx) => (<>
 const S5 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(24.73, 30.23)} impacts={[[26.9, 0.08]]} /><Lights warm="#e8eef7" />
   <Floor kind="tile" a="#26304a" b="#1a2238" unit={2.6} w={60} d={52} /><Capitol /><Desk />
-  <Person p={[-3.3, 0, -2.0]} h={4.5} look={suit} f={f} pose={{ mood: "angry", arms: "point", armK: 0.9, lookX: 0.5 }} />
+  <Person p={[-2.9, 0, -2.4]} h={4.5} look={suit} f={f} pose={{ mood: "angry", arms: "point", armK: 0.9, lookX: 0.5 }} />
   <Person p={[0, 0, -1.6]} h={4.6} look={jensen} f={f} pose={{ mood: "worry", arms: "chest", hunch: 0.5, lookX: 0 }} />
-  <Person p={[3.3, 0, -2.0]} h={4.5} look={suit2} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.85, lookX: -0.5 }} />
+  <Person p={[2.9, 0, -2.4]} h={4.5} look={suit2} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.85, lookX: -0.5 }} />
   {t < 26.9 ? <B k={pop(t, 24.81)} frame="#e0483e" lines={[{ t: "BEIJING DENIES", s: 88, c: "#ff9a8a" }, { t: "THE ALLEGATIONS", s: 72, c: "#f5f7fa" }]} /> : null}
   {t >= 26.9 && t < 28.65 ? <B k={pop(t, 26.98)} frame="#ffd36a" lines={[{ t: "LAWMAKERS STILL", s: 72, c: "#f5f7fa" }, { t: "WANT ANSWERS", s: 96, c: "#ffd36a" }]} /> : null}
   {t >= 28.65 ? <group position={[0, 8.6, -5.2]} scale={[pop(t, 28.75), pop(t, 28.75), 1]}><Sign p={[0, 0, 0]} s={[10.6, 2.1]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={170} frame="#7a4a8c" /></group> : null}
