@@ -1,0 +1,31 @@
+{
+ "composition": "MwV87",
+ "durationInFrames": 834,
+ "fps": 30,
+ "height": 1280,
+ "job": "mw-v87",
+ "output": "market-wire-87-bitcoin-9-week-streak.mp4",
+ "render": {
+  "concurrency": 3,
+  "gl": "swangle",
+  "scale": 1.5
+ },
+ "stills": {
+  "frames": [
+   15,
+   105,
+   180,
+   300,
+   380,
+   460,
+   535,
+   600,
+   690,
+   760,
+   833
+  ],
+  "scale": 0.4
+ },
+ "video": "MARKET WIRE #87 - Bitcoin Snapped a 9-Week, 46% Losing Streak",
+ "width": 720
+}
