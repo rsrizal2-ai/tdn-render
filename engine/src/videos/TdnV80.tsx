@@ -85,7 +85,6 @@ const Hospital = ({ t }: { t: number }) => (<>
   <Box p={[0, 8.15, -10.1]} s={[1.7, 1.7, 0.18]} color="#f4f8fa" line={1} />
   <Box p={[0, 8.15, -9.95]} s={[0.42, 1.25, 0.1]} color="#c84a4a" line={0} />
   <Box p={[0, 8.15, -9.93]} s={[1.25, 0.42, 0.1]} color="#c84a4a" line={0} />
-  {[-4.6, 4.6].map((x) => <Box key={"lamp"+x} p={[x, 9.3, -7]} s={[3.0, 0.22, 0.7]} color="#f6fbff" line={1} />)}
   <Monitor t={t} />
   <Box p={[-5.2, 1.5, -6.6]} s={[2.2, 2.2, 1.0]} color="#c8d8e0" line={1} />
   <Box p={[-5.2, 2.75, -6.6]} s={[2.4, 0.22, 1.15]} color="#8aa8b8" line={1} />
@@ -104,8 +103,8 @@ const Cast = ({ t, f, mode = "hospital" }: { t: number; f: number; mode?: Mode }
       <Box p={[0, 1.15, 1.25]} s={[1.25, 2.3, 0.14]} color="#2c261e" />
       <Cyl p={[0, 3.35, 0]} rt={0.07} h={2.9} color="#6a5a44" rot={[Math.PI / 2, 0, 0]} />
     </group>)}
-    <Person p={[-3.5, 0.15, -3.7]} h={4.0} look={nurse} f={f} pose={{ mood: "worry", arms: "chest", lookX: 0.5 }} />
-    <Person p={[3.6, 0.15, -3.7]} h={4.1} look={doctor} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.5 }} />
+    <Person p={[-2.9, 0.15, -3.2]} h={4.0} look={nurse} f={f} pose={{ mood: "worry", arms: "chest", lookX: 0.5 }} />
+    <Person p={[2.9, 0.15, -3.2]} h={4.1} look={doctor} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.5 }} />
   </>);
   if (mode === "statement") return (<>
     <Lights warm="#e8ecf4" />
@@ -131,15 +130,15 @@ const Cast = ({ t, f, mode = "hospital" }: { t: number; f: number; mode?: Mode }
       </group>)}
       <Person p={[0, 0.1, -3.6]} h={3.2} look={doctor} f={f} pose={{ mood: "worry", arms: "chest", lookX: 0 }} />
     </> : <>
-      <Incubator t={t} />
+      {mode !== "children" ? <Incubator t={t} /> : null}
       {mode === "children" ? <>
-        {childCols.map((c, i) => <Person key={i} p={[[-6.2,-4.2,-2.4,2.4,4.2,6.2][i], 0.1, -6.9]} h={4.0 + (i % 3) * 0.22} look={{ skin: "#c98a5e", body: c, outfit: "hoodie", hair: i % 2 ? "bob" : "short", hairColor: "#181008" }} f={f} pose={{ mood: "worry", arms: i % 2 ? "chest" : "down", lookX: i < 3 ? 0.5 : -0.5 }} />)}
+        {childCols.map((c, i) => <Person key={i} p={[[-4.4,-2.65,-0.9,0.9,2.65,4.4][i], 0.1, -5.4]} h={3.9 + (i % 3) * 0.25} look={{ skin: "#c98a5e", body: c, outfit: "hoodie", hair: i % 2 ? "bob" : "short", hairColor: "#181008" }} f={f} pose={{ mood: "worry", arms: i % 2 ? "chest" : "down", lookX: i < 3 ? 0.5 : -0.5 }} />)}
       </> : mode === "sister" ? <>
-        <Person p={[3.35, 0.1, -4.2]} h={4.3} look={sister} f={f} pose={{ mood: "worry", arms: "chest", lookX: -0.8, hunch: 0.35 }} />
-        <Person p={[-4.1, 0.1, -5.4]} h={4.6} look={nurse} f={f} pose={{ mood: "worry", arms: "down", lookX: 0.6 }} />
+        <Person p={[2.95, 0.1, -4.2]} h={4.3} look={sister} f={f} pose={{ mood: "worry", arms: "chest", lookX: -0.8, hunch: 0.35 }} />
+        <Person p={[-3.2, 0.1, -5.4]} h={4.6} look={nurse} f={f} pose={{ mood: "worry", arms: "down", lookX: 0.6 }} />
       </> : <>
-        <Person p={[-3.7, 0.1, -4.6]} h={4.9} look={doctor} f={f} pose={{ mood: "worry", arms: "hold", lookX: 0.7 }} />
-        <Person p={[3.8, 0.1, -5.2]} h={4.7} look={nurse} f={f} pose={{ mood: "worry", arms: "chest", lookX: -0.7 }} />
+        <Person p={[-3.05, 0.1, -4.6]} h={4.9} look={doctor} f={f} pose={{ mood: "worry", arms: "hold", lookX: 0.7 }} />
+        <Person p={[3.15, 0.1, -5.2]} h={4.7} look={nurse} f={f} pose={{ mood: "worry", arms: "chest", lookX: -0.7 }} />
       </>}
       {mode === "ceasefire" ? <group position={[4.6, 6.9, -8.6]}><Box p={[0, 0, 0]} s={[3.2, 3.6, 0.2]} color="#f2f5f7" /><Box p={[0, 1.35, 0.14]} s={[3.2, 0.85, 0.08]} color="#5a7a8a" line={0} />{Array.from({ length: 12 }, (_, i) => <Box key={i} p={[-1.1 + (i % 4) * 0.72, 0.55 - Math.floor(i / 4) * 0.72, 0.16]} s={[0.5, 0.5, 0.05]} color={i === 5 ? "#c84a4a" : "#c8d6de"} line={0} />)}</group> : null}
     </>}
@@ -147,9 +146,9 @@ const Cast = ({ t, f, mode = "hospital" }: { t: number; f: number; mode?: Mode }
 };
 const B = ({ t, at, until, frame, lines }: { t: number; at: number; until: number; frame: string; lines: { t: string; s?: number; c?: string }[] }) => {
   const k = at <= 0 ? 1 : seg(t, at, at + 0.55, Easing.out(Easing.cubic));
-  return k > 0.02 && t < until ? <group position={[0, 10.9, -10.2]} scale={[k, k, 1]}><Board p={[0, 0, 0]} w={10.6} frame={frame} lines={lines} /></group> : null;
+  return k > 0.02 && t < until ? <group position={[0, 10.9, -9.4]} scale={[k, k, 1]}><Board p={[0, 0, 0]} w={10.6} frame={frame} lines={lines} /></group> : null;
 };
-const K = (a: number, b: number): Key[] => [{ t: a, pos: [0, 4.3, 8.4], look: [0, 4.7, -6], fov: 60 }, { t: b, pos: [0, 4.1, 7.6], look: [0, 4.7, -6], fov: 58 }];
+const K = (a: number, b: number): Key[] => [{ t: a, pos: [0, 4.3, 9.2], look: [0, 4.7, -6], fov: 60 }, { t: b, pos: [0, 4.1, 8.4], look: [0, 4.7, -6], fov: 58 }];
 
 const S1 = ({ t, f }: Ctx) => (<><Cam t={t} keys={K(0, 10.39)} /><Cast t={t} f={f} />
   <B t={t} at={0} until={4.45} frame="#9fc2d4" lines={[{ t: "50-50", s: 150, c: "#eaf7ff" }, { t: "BABY DELIVERED ALIVE", s: 76, c: "#9fd8e8" }]} />
