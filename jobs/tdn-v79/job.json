@@ -1,0 +1,32 @@
+{
+ "composition": "TdnV79",
+ "durationInFrames": 2032,
+ "fps": 30,
+ "height": 1280,
+ "job": "tdn-v79",
+ "output": "tdn-79-life-vs-25-years-mangione.mp4",
+ "render": {
+  "concurrency": 3,
+  "gl": "swangle",
+  "scale": 1.5
+ },
+ "stills": {
+  "frames": [
+   15,
+   180,
+   330,
+   540,
+   760,
+   1000,
+   1220,
+   1400,
+   1580,
+   1780,
+   1920,
+   2015
+  ],
+  "scale": 0.4
+ },
+ "video": "TDN #79 \u2014 Life vs 25 Years: Prosecutors Call Mangione Killing Terrorism",
+ "width": 720
+}
