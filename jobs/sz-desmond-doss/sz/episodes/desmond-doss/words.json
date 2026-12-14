@@ -1,0 +1,587 @@
+[
+ {
+  "word": "One",
+  "start": 0.0,
+  "end": 0.44
+ },
+ {
+  "word": "unarmed",
+  "start": 0.44,
+  "end": 0.9
+ },
+ {
+  "word": "medic",
+  "start": 0.9,
+  "end": 1.36
+ },
+ {
+  "word": "lowered",
+  "start": 1.36,
+  "end": 1.68
+ },
+ {
+  "word": "about",
+  "start": 1.68,
+  "end": 1.92
+ },
+ {
+  "word": "seventy",
+  "start": 1.92,
+  "end": 2.43
+ },
+ {
+  "word": "five",
+  "start": 2.43,
+  "end": 2.8
+ },
+ {
+  "word": "wounded",
+  "start": 2.8,
+  "end": 3.16
+ },
+ {
+  "word": "men",
+  "start": 3.16,
+  "end": 3.4
+ },
+ {
+  "word": "down",
+  "start": 3.4,
+  "end": 3.59
+ },
+ {
+  "word": "a",
+  "start": 3.59,
+  "end": 3.62
+ },
+ {
+  "word": "cliff",
+  "start": 3.62,
+  "end": 4.0
+ },
+ {
+  "word": "Okinawa",
+  "start": 4.14,
+  "end": 4.6
+ },
+ {
+  "word": "1945",
+  "start": 4.6,
+  "end": 5.46
+ },
+ {
+  "word": "Desmond",
+  "start": 5.64,
+  "end": 6.02
+ },
+ {
+  "word": "Doss",
+  "start": 6.02,
+  "end": 6.31
+ },
+ {
+  "word": "refused",
+  "start": 6.31,
+  "end": 7.09
+ },
+ {
+  "word": "to",
+  "start": 7.09,
+  "end": 7.17
+ },
+ {
+  "word": "carry",
+  "start": 7.17,
+  "end": 7.41
+ },
+ {
+  "word": "a",
+  "start": 7.41,
+  "end": 7.45
+ },
+ {
+  "word": "weapon",
+  "start": 7.45,
+  "end": 7.8
+ },
+ {
+  "word": "His",
+  "start": 7.93,
+  "end": 8.07
+ },
+ {
+  "word": "battalion",
+  "start": 8.07,
+  "end": 8.55
+ },
+ {
+  "word": "climbed",
+  "start": 8.55,
+  "end": 8.97
+ },
+ {
+  "word": "the",
+  "start": 8.97,
+  "end": 9.18
+ },
+ {
+  "word": "jagged",
+  "start": 9.18,
+  "end": 9.8
+ },
+ {
+  "word": "Maeda",
+  "start": 9.8,
+  "end": 10.33
+ },
+ {
+  "word": "Escarpment",
+  "start": 10.33,
+  "end": 11.02
+ },
+ {
+  "word": "Artillery",
+  "start": 11.02,
+  "end": 11.78
+ },
+ {
+  "word": "mortars",
+  "start": 11.78,
+  "end": 12.37
+ },
+ {
+  "word": "and",
+  "start": 12.37,
+  "end": 12.48
+ },
+ {
+  "word": "machine",
+  "start": 12.48,
+  "end": 12.87
+ },
+ {
+  "word": "guns",
+  "start": 12.87,
+  "end": 13.14
+ },
+ {
+  "word": "crashed",
+  "start": 13.14,
+  "end": 13.74
+ },
+ {
+  "word": "into",
+  "start": 13.74,
+  "end": 13.92
+ },
+ {
+  "word": "them",
+  "start": 13.92,
+  "end": 14.12
+ },
+ {
+  "word": "About",
+  "start": 14.3,
+  "end": 14.47
+ },
+ {
+  "word": "seventy",
+  "start": 14.47,
+  "end": 14.88
+ },
+ {
+  "word": "five",
+  "start": 14.88,
+  "end": 15.17
+ },
+ {
+  "word": "fell",
+  "start": 15.17,
+  "end": 15.65
+ },
+ {
+  "word": "and",
+  "start": 15.65,
+  "end": 15.94
+ },
+ {
+  "word": "the",
+  "start": 15.94,
+  "end": 16.05
+ },
+ {
+  "word": "others",
+  "start": 16.05,
+  "end": 16.3
+ },
+ {
+  "word": "were",
+  "start": 16.3,
+  "end": 16.39
+ },
+ {
+  "word": "driven",
+  "start": 16.39,
+  "end": 16.71
+ },
+ {
+  "word": "back",
+  "start": 16.71,
+  "end": 17.21
+ },
+ {
+  "word": "Doss",
+  "start": 17.21,
+  "end": 17.61
+ },
+ {
+  "word": "stayed",
+  "start": 17.61,
+  "end": 17.89
+ },
+ {
+  "word": "on",
+  "start": 17.89,
+  "end": 18.03
+ },
+ {
+  "word": "top",
+  "start": 18.03,
+  "end": 18.35
+ },
+ {
+  "word": "Under",
+  "start": 18.54,
+  "end": 18.73
+ },
+ {
+  "word": "fire",
+  "start": 18.73,
+  "end": 19.19
+ },
+ {
+  "word": "he",
+  "start": 19.19,
+  "end": 19.31
+ },
+ {
+  "word": "found",
+  "start": 19.31,
+  "end": 19.61
+ },
+ {
+  "word": "the",
+  "start": 19.61,
+  "end": 19.67
+ },
+ {
+  "word": "wounded",
+  "start": 19.67,
+  "end": 20.05
+ },
+ {
+  "word": "one",
+  "start": 20.05,
+  "end": 20.53
+ },
+ {
+  "word": "by",
+  "start": 20.53,
+  "end": 20.68
+ },
+ {
+  "word": "one",
+  "start": 20.68,
+  "end": 21.01
+ },
+ {
+  "word": "He",
+  "start": 21.17,
+  "end": 21.24
+ },
+ {
+  "word": "carried",
+  "start": 21.24,
+  "end": 21.58
+ },
+ {
+  "word": "each",
+  "start": 21.58,
+  "end": 21.99
+ },
+ {
+  "word": "man",
+  "start": 21.99,
+  "end": 22.28
+ },
+ {
+  "word": "to",
+  "start": 22.28,
+  "end": 22.36
+ },
+ {
+  "word": "the",
+  "start": 22.36,
+  "end": 22.5
+ },
+ {
+  "word": "edge",
+  "start": 22.5,
+  "end": 22.9
+ },
+ {
+  "word": "He",
+  "start": 22.9,
+  "end": 23.04
+ },
+ {
+  "word": "tied",
+  "start": 23.04,
+  "end": 23.46
+ },
+ {
+  "word": "him",
+  "start": 23.46,
+  "end": 23.57
+ },
+ {
+  "word": "into",
+  "start": 23.57,
+  "end": 23.79
+ },
+ {
+  "word": "a",
+  "start": 23.79,
+  "end": 23.82
+ },
+ {
+  "word": "rope",
+  "start": 23.82,
+  "end": 24.19
+ },
+ {
+  "word": "litter",
+  "start": 24.19,
+  "end": 24.58
+ },
+ {
+  "word": "and",
+  "start": 24.58,
+  "end": 24.81
+ },
+ {
+  "word": "lowered",
+  "start": 24.81,
+  "end": 25.19
+ },
+ {
+  "word": "him",
+  "start": 25.19,
+  "end": 25.31
+ },
+ {
+  "word": "down",
+  "start": 25.31,
+  "end": 25.62
+ },
+ {
+  "word": "Then",
+  "start": 25.8,
+  "end": 26.06
+ },
+ {
+  "word": "he",
+  "start": 26.06,
+  "end": 26.18
+ },
+ {
+  "word": "went",
+  "start": 26.18,
+  "end": 26.35
+ },
+ {
+  "word": "back",
+  "start": 26.35,
+  "end": 26.55
+ },
+ {
+  "word": "for",
+  "start": 26.55,
+  "end": 26.69
+ },
+ {
+  "word": "another",
+  "start": 26.69,
+  "end": 26.97
+ },
+ {
+  "word": "Lord",
+  "start": 27.19,
+  "end": 27.53
+ },
+ {
+  "word": "please",
+  "start": 27.53,
+  "end": 28.12
+ },
+ {
+  "word": "help",
+  "start": 28.12,
+  "end": 28.3
+ },
+ {
+  "word": "me",
+  "start": 28.3,
+  "end": 28.41
+ },
+ {
+  "word": "get",
+  "start": 28.41,
+  "end": 28.55
+ },
+ {
+  "word": "one",
+  "start": 28.55,
+  "end": 28.9
+ },
+ {
+  "word": "more",
+  "start": 28.9,
+  "end": 29.25
+ },
+ {
+  "word": "Again",
+  "start": 29.42,
+  "end": 29.97
+ },
+ {
+  "word": "and",
+  "start": 29.97,
+  "end": 30.09
+ },
+ {
+  "word": "again",
+  "start": 30.09,
+  "end": 30.72
+ },
+ {
+  "word": "until",
+  "start": 30.72,
+  "end": 30.94
+ },
+ {
+  "word": "about",
+  "start": 30.94,
+  "end": 31.15
+ },
+ {
+  "word": "seventy",
+  "start": 31.15,
+  "end": 31.66
+ },
+ {
+  "word": "five",
+  "start": 31.66,
+  "end": 32.01
+ },
+ {
+  "word": "were",
+  "start": 32.01,
+  "end": 32.13
+ },
+ {
+  "word": "safe",
+  "start": 32.13,
+  "end": 32.43
+ },
+ {
+  "word": "below",
+  "start": 32.43,
+  "end": 32.82
+ },
+ {
+  "word": "Weeks",
+  "start": 32.98,
+  "end": 33.27
+ },
+ {
+  "word": "later",
+  "start": 33.27,
+  "end": 33.61
+ },
+ {
+  "word": "wounded",
+  "start": 33.76,
+  "end": 34.1
+ },
+ {
+  "word": "himself",
+  "start": 34.1,
+  "end": 34.69
+ },
+ {
+  "word": "he",
+  "start": 34.83,
+  "end": 34.91
+ },
+ {
+  "word": "gave",
+  "start": 34.91,
+  "end": 35.22
+ },
+ {
+  "word": "his",
+  "start": 35.22,
+  "end": 35.37
+ },
+ {
+  "word": "litter",
+  "start": 35.37,
+  "end": 35.64
+ },
+ {
+  "word": "to",
+  "start": 35.64,
+  "end": 35.78
+ },
+ {
+  "word": "another",
+  "start": 35.78,
+  "end": 36.11
+ },
+ {
+  "word": "man",
+  "start": 36.11,
+  "end": 36.58
+ },
+ {
+  "word": "No",
+  "start": 36.58,
+  "end": 36.84
+ },
+ {
+  "word": "weapon",
+  "start": 36.84,
+  "end": 37.22
+ },
+ {
+  "word": "The",
+  "start": 37.38,
+  "end": 37.45
+ },
+ {
+  "word": "Medal",
+  "start": 37.45,
+  "end": 37.86
+ },
+ {
+  "word": "of",
+  "start": 37.86,
+  "end": 37.97
+ },
+ {
+  "word": "Honor",
+  "start": 37.97,
+  "end": 38.34
+ }
+]
