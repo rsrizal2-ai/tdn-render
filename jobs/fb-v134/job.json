@@ -1,0 +1,32 @@
+{
+ "composition": "FbV134",
+ "durationInFrames": 938,
+ "fps": 30,
+ "height": 1280,
+ "job": "fb-v134",
+ "output": "fb-134-459-goals-mbappe-just-passed-messi.mp4",
+ "render": {
+  "concurrency": 3,
+  "gl": "swangle",
+  "scale": 1.5
+ },
+ "stills": {
+  "frames": [
+   10,
+   90,
+   150,
+   210,
+   300,
+   380,
+   480,
+   570,
+   680,
+   760,
+   850,
+   920
+  ],
+  "scale": 0.4
+ },
+ "video": "FB REEL #134 - 459 Goals. Mbappe Just Passed Messi (FB 06:00 slot, premake 15 Dec 2026)",
+ "width": 720
+}
