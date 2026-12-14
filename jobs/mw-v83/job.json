@@ -1,0 +1,34 @@
+{
+ "composition": "MwV83",
+ "durationInFrames": 911,
+ "fps": 30,
+ "height": 1280,
+ "job": "mw-v83",
+ "output": "market-wire-83-600-million-new-gamestop-shares.mp4",
+ "render": {
+  "concurrency": 3,
+  "gl": "swangle",
+  "scale": 1.5
+ },
+ "stills": {
+  "frames": [
+   15,
+   105,
+   180,
+   270,
+   345,
+   400,
+   480,
+   555,
+   615,
+   690,
+   765,
+   825,
+   900,
+   908
+  ],
+  "scale": 0.4
+ },
+ "video": "MARKET WIRE #83 — 600 Million New GameStop Shares, Stock Crashes 18% (Fri 11 Dec close $20.80 -17.56%)",
+ "width": 720
+}
