@@ -1,0 +1,12 @@
+{
+ "composition": "TdnV88",
+ "durationInFrames": 1966,
+ "fps": 30,
+ "height": 1280,
+ "job": "tdn-v88",
+ "output": "tdn-88-3404-going-home-biggest-swap.mp4",
+ "render": { "concurrency": 3, "gl": "swangle", "scale": 1.5 },
+ "stills": { "frames": [15, 240, 480, 660, 840, 1020, 1200, 1380, 1560, 1740, 1900, 1955], "scale": 0.4 },
+ "video": "TDN #88 — 3,404 Going Home — Biggest Swap of the War",
+ "width": 720
+}

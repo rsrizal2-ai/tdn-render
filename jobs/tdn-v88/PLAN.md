@@ -1,0 +1,2 @@
+# TDN #88
+3,404 Going Home — Biggest Swap of the War. SHORT 16:00, premake 16 Dec 2026 catch-up (Rizal approved flagged batch 01:42 WITA). Helio avocado_v2:MAI_03 speed 115 regenerated (raw 69.48s, trimmed 64.72s +0.8 = 65.52s), 218 words aligned, mix -15.6 LUFS. Cuts [0,4.69,12.75,19.38,23.34,30.12,35.69,43.76,47.83,55.15,65.52]. Stage 2 still planned as of ~06:05 WITA 16 Dec (CNN updated ~1h prior + EIB: expected Wednesday, 501/side). Sources CNN + Meduza + AP (kit story.md).
