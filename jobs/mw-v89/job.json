@@ -1,0 +1,12 @@
+{
+ "composition": "MwV89",
+ "durationInFrames": 939,
+ "fps": 30,
+ "height": 1280,
+ "job": "mw-v89",
+ "output": "market-wire-89-bitcoin-728m-liquidated.mp4",
+ "render": {"concurrency": 3, "gl": "swangle", "scale": 1.5},
+ "stills": {"frames": [15, 150, 210, 300, 390, 480, 570, 660, 720, 800, 855, 905, 933], "scale": 0.4},
+ "video": "MARKET WIRE #89 - $728M Liquidated, Bitcoin Fear Hits 5/100",
+ "width": 720
+}

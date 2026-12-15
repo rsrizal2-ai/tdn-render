@@ -1,0 +1,447 @@
+[
+ {
+  "word": "Seven",
+  "start": 0.0,
+  "end": 0.35
+ },
+ {
+  "word": "hundred",
+  "start": 0.35,
+  "end": 0.61
+ },
+ {
+  "word": "twenty-eight",
+  "start": 0.61,
+  "end": 1.07
+ },
+ {
+  "word": "million",
+  "start": 1.07,
+  "end": 1.56
+ },
+ {
+  "word": "dollars",
+  "start": 1.56,
+  "end": 1.98
+ },
+ {
+  "word": "in",
+  "start": 1.98,
+  "end": 2.09
+ },
+ {
+  "word": "crypto",
+  "start": 2.09,
+  "end": 2.41
+ },
+ {
+  "word": "positions",
+  "start": 2.41,
+  "end": 2.87
+ },
+ {
+  "word": "were",
+  "start": 2.87,
+  "end": 3.05
+ },
+ {
+  "word": "liquidated",
+  "start": 3.05,
+  "end": 3.63
+ },
+ {
+  "word": "in",
+  "start": 3.63,
+  "end": 3.73
+ },
+ {
+  "word": "twenty-four",
+  "start": 3.73,
+  "end": 4.25
+ },
+ {
+  "word": "hours",
+  "start": 4.25,
+  "end": 4.6
+ },
+ {
+  "word": "eighty-nine",
+  "start": 4.73,
+  "end": 5.21
+ },
+ {
+  "word": "percent",
+  "start": 5.21,
+  "end": 5.5
+ },
+ {
+  "word": "of",
+  "start": 5.5,
+  "end": 5.56
+ },
+ {
+  "word": "them",
+  "start": 5.56,
+  "end": 5.66
+ },
+ {
+  "word": "longs",
+  "start": 5.66,
+  "end": 6.19
+ },
+ {
+  "word": "Bitcoin",
+  "start": 6.19,
+  "end": 6.62
+ },
+ {
+  "word": "crashed",
+  "start": 6.62,
+  "end": 7.12
+ },
+ {
+  "word": "below",
+  "start": 7.12,
+  "end": 7.36
+ },
+ {
+  "word": "forty-four",
+  "start": 7.36,
+  "end": 7.93
+ },
+ {
+  "word": "thousand",
+  "start": 7.93,
+  "end": 8.28
+ },
+ {
+  "word": "dollars",
+  "start": 8.28,
+  "end": 8.64
+ },
+ {
+  "word": "Tuesday",
+  "start": 8.64,
+  "end": 9.08
+ },
+ {
+  "word": "hitting",
+  "start": 9.18,
+  "end": 9.33
+ },
+ {
+  "word": "about",
+  "start": 9.33,
+  "end": 9.61
+ },
+ {
+  "word": "forty-three",
+  "start": 9.61,
+  "end": 10.24
+ },
+ {
+  "word": "thousand",
+  "start": 10.24,
+  "end": 10.62
+ },
+ {
+  "word": "six",
+  "start": 10.62,
+  "end": 10.82
+ },
+ {
+  "word": "hundred",
+  "start": 10.82,
+  "end": 11.05
+ },
+ {
+  "word": "thirty",
+  "start": 11.05,
+  "end": 11.48
+ },
+ {
+  "word": "as",
+  "start": 11.48,
+  "end": 11.77
+ },
+ {
+  "word": "one",
+  "start": 11.77,
+  "end": 12.05
+ },
+ {
+  "word": "hundred",
+  "start": 12.05,
+  "end": 12.28
+ },
+ {
+  "word": "forty",
+  "start": 12.28,
+  "end": 12.65
+ },
+ {
+  "word": "thousand",
+  "start": 12.65,
+  "end": 13.04
+ },
+ {
+  "word": "thirty-five",
+  "start": 13.04,
+  "end": 13.67
+ },
+ {
+  "word": "traders",
+  "start": 13.67,
+  "end": 14.03
+ },
+ {
+  "word": "got",
+  "start": 14.03,
+  "end": 14.18
+ },
+ {
+  "word": "wiped",
+  "start": 14.18,
+  "end": 14.67
+ },
+ {
+  "word": "out",
+  "start": 14.67,
+  "end": 15.03
+ },
+ {
+  "word": "Bitcoin",
+  "start": 15.03,
+  "end": 15.44
+ },
+ {
+  "word": "longs",
+  "start": 15.44,
+  "end": 15.68
+ },
+ {
+  "word": "alone",
+  "start": 15.68,
+  "end": 16.16
+ },
+ {
+  "word": "were",
+  "start": 16.16,
+  "end": 16.29
+ },
+ {
+  "word": "about",
+  "start": 16.29,
+  "end": 16.58
+ },
+ {
+  "word": "three",
+  "start": 16.58,
+  "end": 16.86
+ },
+ {
+  "word": "hundred",
+  "start": 16.86,
+  "end": 17.07
+ },
+ {
+  "word": "seventy-one",
+  "start": 17.07,
+  "end": 17.66
+ },
+ {
+  "word": "million",
+  "start": 17.66,
+  "end": 18.08
+ },
+ {
+  "word": "dollars",
+  "start": 18.08,
+  "end": 18.51
+ },
+ {
+  "word": "The",
+  "start": 18.68,
+  "end": 18.76
+ },
+ {
+  "word": "Fear",
+  "start": 18.76,
+  "end": 18.98
+ },
+ {
+  "word": "and",
+  "start": 18.98,
+  "end": 19.09
+ },
+ {
+  "word": "Greed",
+  "start": 19.09,
+  "end": 19.31
+ },
+ {
+  "word": "Index",
+  "start": 19.31,
+  "end": 19.72
+ },
+ {
+  "word": "fell",
+  "start": 19.72,
+  "end": 19.95
+ },
+ {
+  "word": "to",
+  "start": 19.95,
+  "end": 20.05
+ },
+ {
+  "word": "five",
+  "start": 20.05,
+  "end": 20.66
+ },
+ {
+  "word": "out",
+  "start": 20.66,
+  "end": 20.75
+ },
+ {
+  "word": "of",
+  "start": 20.75,
+  "end": 20.84
+ },
+ {
+  "word": "one",
+  "start": 20.84,
+  "end": 21.05
+ },
+ {
+  "word": "hundred",
+  "start": 21.05,
+  "end": 21.5
+ },
+ {
+  "word": "extreme",
+  "start": 21.5,
+  "end": 22.26
+ },
+ {
+  "word": "fear",
+  "start": 22.26,
+  "end": 22.6
+ },
+ {
+  "word": "tying",
+  "start": 22.6,
+  "end": 22.96
+ },
+ {
+  "word": "its",
+  "start": 22.96,
+  "end": 23.08
+ },
+ {
+  "word": "lowest",
+  "start": 23.08,
+  "end": 23.58
+ },
+ {
+  "word": "reading",
+  "start": 23.58,
+  "end": 23.86
+ },
+ {
+  "word": "since",
+  "start": 23.86,
+  "end": 24.09
+ },
+ {
+  "word": "twenty",
+  "start": 24.09,
+  "end": 24.47
+ },
+ {
+  "word": "eighteen",
+  "start": 24.47,
+  "end": 24.96
+ },
+ {
+  "word": "Bitcoin",
+  "start": 25.18,
+  "end": 25.54
+ },
+ {
+  "word": "later",
+  "start": 25.54,
+  "end": 25.85
+ },
+ {
+  "word": "rebounded",
+  "start": 25.85,
+  "end": 26.36
+ },
+ {
+  "word": "above",
+  "start": 26.36,
+  "end": 26.59
+ },
+ {
+  "word": "forty-five",
+  "start": 26.59,
+  "end": 27.1
+ },
+ {
+  "word": "thousand",
+  "start": 27.1,
+  "end": 27.4
+ },
+ {
+  "word": "dollars",
+  "start": 27.4,
+  "end": 27.82
+ },
+ {
+  "word": "Panic",
+  "start": 27.82,
+  "end": 28.22
+ },
+ {
+  "word": "flush",
+  "start": 28.22,
+  "end": 28.66
+ },
+ {
+  "word": "or",
+  "start": 28.66,
+  "end": 29.02
+ },
+ {
+  "word": "more",
+  "start": 29.02,
+  "end": 29.28
+ },
+ {
+  "word": "pain",
+  "start": 29.28,
+  "end": 29.52
+ },
+ {
+  "word": "ahead",
+  "start": 29.52,
+  "end": 29.83
+ },
+ {
+  "word": "Not",
+  "start": 29.98,
+  "end": 30.3
+ },
+ {
+  "word": "financial",
+  "start": 30.3,
+  "end": 30.73
+ },
+ {
+  "word": "advice",
+  "start": 30.73,
+  "end": 31.2
+ }
+]
