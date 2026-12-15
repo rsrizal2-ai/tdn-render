@@ -1,0 +1,12 @@
+{
+ "composition": "MwV91",
+ "durationInFrames": 938,
+ "fps": 30,
+ "height": 1280,
+ "job": "mw-v91",
+ "output": "market-wire-91-nvidia-35-billion-china.mp4",
+ "render": {"concurrency": 3, "gl": "swangle", "scale": 1.5},
+ "stills": {"frames": [15,90,150,240,330,420,510,600,690,780,855,900,930], "scale": 0.4},
+ "video": "MARKET WIRE #91 - $35 Billion Nvidia China Orders Reportedly Frozen",
+ "width": 720
+}

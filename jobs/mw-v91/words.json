@@ -1,0 +1,472 @@
+[
+ {
+  "word": "Thirty-five",
+  "start": 0.0,
+  "end": 0.61
+ },
+ {
+  "word": "billion",
+  "start": 0.61,
+  "end": 0.98
+ },
+ {
+  "word": "dollars",
+  "start": 0.98,
+  "end": 1.36
+ },
+ {
+  "word": "in",
+  "start": 1.36,
+  "end": 1.51
+ },
+ {
+  "word": "Nvidia",
+  "start": 1.51,
+  "end": 1.89
+ },
+ {
+  "word": "China",
+  "start": 1.89,
+  "end": 2.15
+ },
+ {
+  "word": "orders",
+  "start": 2.15,
+  "end": 2.53
+ },
+ {
+  "word": "reportedly",
+  "start": 2.53,
+  "end": 3.02
+ },
+ {
+  "word": "just",
+  "start": 3.02,
+  "end": 3.29
+ },
+ {
+  "word": "lost",
+  "start": 3.29,
+  "end": 3.53
+ },
+ {
+  "word": "their",
+  "start": 3.53,
+  "end": 3.62
+ },
+ {
+  "word": "ship",
+  "start": 3.62,
+  "end": 3.83
+ },
+ {
+  "word": "date",
+  "start": 3.83,
+  "end": 4.16
+ },
+ {
+  "word": "Reuters",
+  "start": 4.16,
+  "end": 4.49
+ },
+ {
+  "word": "says",
+  "start": 4.49,
+  "end": 4.84
+ },
+ {
+  "word": "Nvidia",
+  "start": 4.84,
+  "end": 5.17
+ },
+ {
+  "word": "told",
+  "start": 5.17,
+  "end": 5.4
+ },
+ {
+  "word": "Chinese",
+  "start": 5.4,
+  "end": 5.73
+ },
+ {
+  "word": "customers",
+  "start": 5.73,
+  "end": 6.17
+ },
+ {
+  "word": "it",
+  "start": 6.17,
+  "end": 6.26
+ },
+ {
+  "word": "is",
+  "start": 6.26,
+  "end": 6.37
+ },
+ {
+  "word": "suspending",
+  "start": 6.37,
+  "end": 6.98
+ },
+ {
+  "word": "shipments",
+  "start": 6.98,
+  "end": 7.36
+ },
+ {
+  "word": "of",
+  "start": 7.36,
+  "end": 7.49
+ },
+ {
+  "word": "legal",
+  "start": 7.49,
+  "end": 7.93
+ },
+ {
+  "word": "export-compliant",
+  "start": 8.04,
+  "end": 8.75
+ },
+ {
+  "word": "AI",
+  "start": 8.75,
+  "end": 9.01
+ },
+ {
+  "word": "chips",
+  "start": 9.01,
+  "end": 9.43
+ },
+ {
+  "word": "including",
+  "start": 9.43,
+  "end": 9.75
+ },
+ {
+  "word": "the",
+  "start": 9.75,
+  "end": 9.99
+ },
+ {
+  "word": "L20",
+  "start": 9.99,
+  "end": 10.58
+ },
+ {
+  "word": "and",
+  "start": 10.58,
+  "end": 10.78
+ },
+ {
+  "word": "RTX",
+  "start": 10.78,
+  "end": 11.17
+ },
+ {
+  "word": "Pro",
+  "start": 11.17,
+  "end": 11.36
+ },
+ {
+  "word": "models",
+  "start": 11.36,
+  "end": 11.7
+ },
+ {
+  "word": "It",
+  "start": 11.86,
+  "end": 11.95
+ },
+ {
+  "word": "also",
+  "start": 11.95,
+  "end": 12.2
+ },
+ {
+  "word": "reportedly",
+  "start": 12.2,
+  "end": 12.65
+ },
+ {
+  "word": "cancelled",
+  "start": 12.65,
+  "end": 12.96
+ },
+ {
+  "word": "small",
+  "start": 12.96,
+  "end": 13.3
+ },
+ {
+  "word": "December",
+  "start": 13.3,
+  "end": 13.66
+ },
+ {
+  "word": "shipments",
+  "start": 13.66,
+  "end": 13.98
+ },
+ {
+  "word": "of",
+  "start": 13.98,
+  "end": 14.04
+ },
+ {
+  "word": "the",
+  "start": 14.04,
+  "end": 14.1
+ },
+ {
+  "word": "new",
+  "start": 14.1,
+  "end": 14.28
+ },
+ {
+  "word": "RTX",
+  "start": 14.28,
+  "end": 14.64
+ },
+ {
+  "word": "Pro",
+  "start": 14.64,
+  "end": 14.84
+ },
+ {
+  "word": "5500",
+  "start": 14.84,
+  "end": 15.69
+ },
+ {
+  "word": "ByteDance",
+  "start": 15.69,
+  "end": 16.32
+ },
+ {
+  "word": "Alibaba",
+  "start": 16.32,
+  "end": 16.88
+ },
+ {
+  "word": "and",
+  "start": 16.88,
+  "end": 17.02
+ },
+ {
+  "word": "Tencent",
+  "start": 17.02,
+  "end": 17.57
+ },
+ {
+  "word": "ordered",
+  "start": 17.57,
+  "end": 17.81
+ },
+ {
+  "word": "over",
+  "start": 17.81,
+  "end": 17.94
+ },
+ {
+  "word": "three",
+  "start": 17.94,
+  "end": 18.29
+ },
+ {
+  "word": "million",
+  "start": 18.29,
+  "end": 18.76
+ },
+ {
+  "word": "of",
+  "start": 18.76,
+  "end": 18.83
+ },
+ {
+  "word": "those",
+  "start": 18.83,
+  "end": 19.01
+ },
+ {
+  "word": "cards",
+  "start": 19.01,
+  "end": 19.35
+ },
+ {
+  "word": "over",
+  "start": 19.35,
+  "end": 19.53
+ },
+ {
+  "word": "thirty-five",
+  "start": 19.53,
+  "end": 20.15
+ },
+ {
+  "word": "billion",
+  "start": 20.15,
+  "end": 20.56
+ },
+ {
+  "word": "at",
+  "start": 20.56,
+  "end": 20.64
+ },
+ {
+  "word": "list",
+  "start": 20.64,
+  "end": 20.85
+ },
+ {
+  "word": "price",
+  "start": 20.85,
+  "end": 21.16
+ },
+ {
+  "word": "Nvidia",
+  "start": 21.33,
+  "end": 21.62
+ },
+ {
+  "word": "has",
+  "start": 21.62,
+  "end": 21.75
+ },
+ {
+  "word": "not",
+  "start": 21.75,
+  "end": 22.03
+ },
+ {
+  "word": "confirmed",
+  "start": 22.03,
+  "end": 22.42
+ },
+ {
+  "word": "it",
+  "start": 22.42,
+  "end": 22.63
+ },
+ {
+  "word": "Monday",
+  "start": 22.63,
+  "end": 23.06
+ },
+ {
+  "word": "shares",
+  "start": 23.06,
+  "end": 23.34
+ },
+ {
+  "word": "closed",
+  "start": 23.34,
+  "end": 23.62
+ },
+ {
+  "word": "at",
+  "start": 23.62,
+  "end": 23.73
+ },
+ {
+  "word": "one",
+  "start": 23.73,
+  "end": 23.99
+ },
+ {
+  "word": "twenty-three",
+  "start": 23.99,
+  "end": 24.4
+ },
+ {
+  "word": "sixty-two",
+  "start": 24.4,
+  "end": 24.93
+ },
+ {
+  "word": "down",
+  "start": 24.93,
+  "end": 25.29
+ },
+ {
+  "word": "three",
+  "start": 25.29,
+  "end": 25.6
+ },
+ {
+  "word": "percent",
+  "start": 25.6,
+  "end": 26.08
+ },
+ {
+  "word": "weakest",
+  "start": 26.08,
+  "end": 26.52
+ },
+ {
+  "word": "since",
+  "start": 26.52,
+  "end": 26.74
+ },
+ {
+  "word": "May",
+  "start": 26.74,
+  "end": 27.01
+ },
+ {
+  "word": "twenty",
+  "start": 27.01,
+  "end": 27.24
+ },
+ {
+  "word": "twenty-five",
+  "start": 27.24,
+  "end": 27.71
+ },
+ {
+  "word": "Temporary",
+  "start": 27.86,
+  "end": 28.24
+ },
+ {
+  "word": "pause",
+  "start": 28.24,
+  "end": 28.73
+ },
+ {
+  "word": "or",
+  "start": 28.73,
+  "end": 29.11
+ },
+ {
+  "word": "China",
+  "start": 29.11,
+  "end": 29.39
+ },
+ {
+  "word": "door",
+  "start": 29.39,
+  "end": 29.63
+ },
+ {
+  "word": "closing",
+  "start": 29.63,
+  "end": 29.99
+ },
+ {
+  "word": "Not",
+  "start": 30.14,
+  "end": 30.44
+ },
+ {
+  "word": "financial",
+  "start": 30.44,
+  "end": 30.81
+ },
+ {
+  "word": "advice",
+  "start": 30.81,
+  "end": 31.17
+ }
+]
