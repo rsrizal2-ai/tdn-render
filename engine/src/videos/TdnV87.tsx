@@ -52,15 +52,14 @@ const official: Look = { skin: "#fbe3c8", body: "#3a3f4a", outfit: "suit", shirt
 const ServerRoom = ({ t, alert = false }: { t: number; alert?: boolean }) => (<>
   <Lights warm="#cfe8ff" />
   <Box p={[0, 7.5, -15]} s={[34, 15, 0.4]} color="#06121f" line={0} />
-  {Array.from({ length: 40 }, (_, i) => <Ball key={i} p={[-14 + (i * 37 % 28), 9 + (i * 13 % 5), -14.6]} r={0.09} color="#bfe3ff" />)}
   {/* server racks */}
   {[-8.6, -5.6, 5.6, 8.6].map((x, r) => <group key={x} position={[x, 0, -11]}>
     <Box p={[0, 4.2, 0]} s={[2.5, 8.4, 1.4]} color="#12283d" line={1} />
-    {Array.from({ length: 7 }, (_, i) => <group key={i}>
-      <Box p={[0, 1.1 + i * 1.05, 0.75]} s={[2.1, 0.78, 0.08]} color="#0a1a2c" line={0} />
-      {[-0.7, -0.25, 0.2, 0.65].map((lx, j) => {
+    {Array.from({ length: 5 }, (_, i) => <group key={i}>
+      <Box p={[0, 1.4 + i * 1.35, 0.75]} s={[2.1, 0.78, 0.08]} color="#0a1a2c" line={0} />
+      {[-0.6, 0, 0.6].map((lx, j) => {
         const on = Math.sin(t * 4 + r * 3 + i * 1.7 + j * 2.3) > -0.2;
-        return <Ball key={j} p={[lx, 1.1 + i * 1.05, 0.84]} r={0.11} color={alert && j === 0 ? "#ff4444" : on ? "#39e07a" : "#175c34"} />;
+        return <Box key={j} p={[lx, 1.4 + i * 1.35, 0.84]} s={[0.2,0.2,0.06]} color={alert && j === 0 ? "#ff4444" : on ? "#39e07a" : "#175c34"} />;
       })}
     </group>)}
   </group>)}
