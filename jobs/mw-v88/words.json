@@ -1,0 +1,452 @@
+[
+ {
+  "word": "Tesla",
+  "start": 0.0,
+  "end": 0.32
+ },
+ {
+  "word": "closed",
+  "start": 0.32,
+  "end": 0.61
+ },
+ {
+  "word": "up",
+  "start": 0.61,
+  "end": 0.77
+ },
+ {
+  "word": "three",
+  "start": 0.77,
+  "end": 1.07
+ },
+ {
+  "word": "point",
+  "start": 1.07,
+  "end": 1.42
+ },
+ {
+  "word": "eight",
+  "start": 1.42,
+  "end": 1.61
+ },
+ {
+  "word": "four",
+  "start": 1.61,
+  "end": 1.85
+ },
+ {
+  "word": "percent",
+  "start": 1.85,
+  "end": 2.22
+ },
+ {
+  "word": "Monday",
+  "start": 2.22,
+  "end": 2.76
+ },
+ {
+  "word": "at",
+  "start": 2.76,
+  "end": 3.01
+ },
+ {
+  "word": "three",
+  "start": 3.01,
+  "end": 3.26
+ },
+ {
+  "word": "hundred",
+  "start": 3.26,
+  "end": 3.48
+ },
+ {
+  "word": "sixty-two",
+  "start": 3.48,
+  "end": 3.97
+ },
+ {
+  "word": "dollars",
+  "start": 3.97,
+  "end": 4.35
+ },
+ {
+  "word": "fifty-seven",
+  "start": 4.35,
+  "end": 4.95
+ },
+ {
+  "word": "after",
+  "start": 4.95,
+  "end": 5.39
+ },
+ {
+  "word": "reportedly",
+  "start": 5.39,
+  "end": 5.85
+ },
+ {
+  "word": "shedding",
+  "start": 5.85,
+  "end": 6.19
+ },
+ {
+  "word": "two",
+  "start": 6.19,
+  "end": 6.41
+ },
+ {
+  "word": "hundred",
+  "start": 6.41,
+  "end": 6.64
+ },
+ {
+  "word": "seventy-three",
+  "start": 6.64,
+  "end": 7.29
+ },
+ {
+  "word": "billion",
+  "start": 7.29,
+  "end": 7.76
+ },
+ {
+  "word": "dollars",
+  "start": 7.76,
+  "end": 8.18
+ },
+ {
+  "word": "Why",
+  "start": 8.32,
+  "end": 8.48
+ },
+ {
+  "word": "the",
+  "start": 8.48,
+  "end": 8.56
+ },
+ {
+  "word": "hole",
+  "start": 8.56,
+  "end": 8.79
+ },
+ {
+  "word": "Tesla",
+  "start": 8.79,
+  "end": 9.39
+ },
+ {
+  "word": "and",
+  "start": 9.39,
+  "end": 9.61
+ },
+ {
+  "word": "SpaceX",
+  "start": 9.61,
+  "end": 10.17
+ },
+ {
+  "word": "ended",
+  "start": 10.17,
+  "end": 10.5
+ },
+ {
+  "word": "merger",
+  "start": 10.5,
+  "end": 10.81
+ },
+ {
+  "word": "talks",
+  "start": 10.81,
+  "end": 11.12
+ },
+ {
+  "word": "December",
+  "start": 11.12,
+  "end": 11.45
+ },
+ {
+  "word": "seventh",
+  "start": 11.45,
+  "end": 12.1
+ },
+ {
+  "word": "unable",
+  "start": 12.1,
+  "end": 12.4
+ },
+ {
+  "word": "to",
+  "start": 12.4,
+  "end": 12.54
+ },
+ {
+  "word": "agree",
+  "start": 12.54,
+  "end": 12.8
+ },
+ {
+  "word": "on",
+  "start": 12.8,
+  "end": 12.94
+ },
+ {
+  "word": "valuation",
+  "start": 12.94,
+  "end": 13.62
+ },
+ {
+  "word": "and",
+  "start": 13.62,
+  "end": 13.93
+ },
+ {
+  "word": "shares",
+  "start": 13.93,
+  "end": 14.19
+ },
+ {
+  "word": "had",
+  "start": 14.19,
+  "end": 14.29
+ },
+ {
+  "word": "fallen",
+  "start": 14.29,
+  "end": 14.53
+ },
+ {
+  "word": "fifteen",
+  "start": 14.53,
+  "end": 15.05
+ },
+ {
+  "word": "percent",
+  "start": 15.05,
+  "end": 15.47
+ },
+ {
+  "word": "Monday",
+  "start": 15.67,
+  "end": 16.01
+ },
+ {
+  "word": "brought",
+  "start": 16.01,
+  "end": 16.26
+ },
+ {
+  "word": "no",
+  "start": 16.26,
+  "end": 16.58
+ },
+ {
+  "word": "single",
+  "start": 16.58,
+  "end": 17.05
+ },
+ {
+  "word": "confirmed",
+  "start": 17.05,
+  "end": 17.53
+ },
+ {
+  "word": "trigger",
+  "start": 17.53,
+  "end": 17.89
+ },
+ {
+  "word": "China",
+  "start": 18.03,
+  "end": 18.42
+ },
+ {
+  "word": "appeared",
+  "start": 18.42,
+  "end": 18.71
+ },
+ {
+  "word": "on",
+  "start": 18.71,
+  "end": 18.86
+ },
+ {
+  "word": "Tesla's",
+  "start": 18.86,
+  "end": 19.19
+ },
+ {
+  "word": "English-language",
+  "start": 19.19,
+  "end": 19.97
+ },
+ {
+  "word": "self-driving",
+  "start": 19.97,
+  "end": 20.59
+ },
+ {
+  "word": "subscription",
+  "start": 20.59,
+  "end": 21.08
+ },
+ {
+  "word": "list",
+  "start": 21.08,
+  "end": 21.51
+ },
+ {
+  "word": "but",
+  "start": 21.51,
+  "end": 21.78
+ },
+ {
+  "word": "its",
+  "start": 21.78,
+  "end": 21.97
+ },
+ {
+  "word": "China",
+  "start": 21.97,
+  "end": 22.29
+ },
+ {
+  "word": "site",
+  "start": 22.29,
+  "end": 22.57
+ },
+ {
+  "word": "had",
+  "start": 22.57,
+  "end": 22.72
+ },
+ {
+  "word": "not",
+  "start": 22.72,
+  "end": 23.0
+ },
+ {
+  "word": "confirmed",
+  "start": 23.0,
+  "end": 23.39
+ },
+ {
+  "word": "a",
+  "start": 23.39,
+  "end": 23.42
+ },
+ {
+  "word": "launch",
+  "start": 23.42,
+  "end": 23.83
+ },
+ {
+  "word": "An",
+  "start": 23.83,
+  "end": 24.11
+ },
+ {
+  "word": "EU",
+  "start": 24.11,
+  "end": 24.46
+ },
+ {
+  "word": "committee",
+  "start": 24.46,
+  "end": 24.79
+ },
+ {
+  "word": "was",
+  "start": 24.79,
+  "end": 25.0
+ },
+ {
+  "word": "due",
+  "start": 25.0,
+  "end": 25.19
+ },
+ {
+  "word": "Tuesday",
+  "start": 25.19,
+  "end": 25.71
+ },
+ {
+  "word": "to",
+  "start": 25.71,
+  "end": 25.78
+ },
+ {
+  "word": "consider",
+  "start": 25.78,
+  "end": 26.17
+ },
+ {
+  "word": "wider",
+  "start": 26.17,
+  "end": 26.62
+ },
+ {
+  "word": "approval",
+  "start": 26.62,
+  "end": 27.17
+ },
+ {
+  "word": "with",
+  "start": 27.17,
+  "end": 27.3
+ },
+ {
+  "word": "a",
+  "start": 27.3,
+  "end": 27.41
+ },
+ {
+  "word": "possible",
+  "start": 27.41,
+  "end": 27.81
+ },
+ {
+  "word": "vote",
+  "start": 27.81,
+  "end": 28.15
+ },
+ {
+  "word": "Real",
+  "start": 28.3,
+  "end": 28.56
+ },
+ {
+  "word": "rebound",
+  "start": 28.56,
+  "end": 29.11
+ },
+ {
+  "word": "or",
+  "start": 29.11,
+  "end": 29.42
+ },
+ {
+  "word": "website",
+  "start": 29.42,
+  "end": 29.93
+ },
+ {
+  "word": "headline",
+  "start": 29.93,
+  "end": 30.33
+ },
+ {
+  "word": "Not",
+  "start": 30.45,
+  "end": 30.77
+ },
+ {
+  "word": "financial",
+  "start": 30.77,
+  "end": 31.22
+ },
+ {
+  "word": "advice",
+  "start": 31.22,
+  "end": 31.67
+ }
+]

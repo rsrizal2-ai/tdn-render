@@ -1,0 +1,33 @@
+{
+ "composition": "MwV88",
+ "durationInFrames": 953,
+ "fps": 30,
+ "height": 1280,
+ "job": "mw-v88",
+ "output": "market-wire-88-tesla-273-billion-hole.mp4",
+ "render": {
+  "concurrency": 3,
+  "gl": "swangle",
+  "scale": 1.5
+ },
+ "stills": {
+  "frames": [
+   15,
+   120,
+   200,
+   300,
+   390,
+   450,
+   510,
+   590,
+   680,
+   750,
+   820,
+   880,
+   945
+  ],
+  "scale": 0.4
+ },
+ "video": "MARKET WIRE #88 - Tesla +3.84% After $273 Billion Hole",
+ "width": 720
+}
