@@ -1,0 +1,12 @@
+{
+ "composition": "FbV140",
+ "durationInFrames": 839,
+ "fps": 30,
+ "height": 1280,
+ "job": "fb-v140",
+ "output": "fb-140-iran-says-8-us-says-zero-hormuz.mp4",
+ "render": {"concurrency": 3, "gl": "swangle", "scale": 1.5},
+ "stills": {"frames": [10, 120, 200, 300, 420, 500, 580, 680, 760, 830], "scale": 0.4},
+ "video": "FB REEL #140 - Iran Says 8, US Says Zero (FB 18:00 slot, premake 16 Dec 2026)",
+ "width": 720
+}
