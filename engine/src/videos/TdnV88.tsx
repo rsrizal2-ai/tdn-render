@@ -152,7 +152,7 @@ const S10 = ({ t, f }: Ctx) => {
     <Bus x={-4.4} z={-6.4} color="#33506e" t={t} /><Walkers t={t} f={f} />
     <B t={t} at={55.25} until={60.9} frame="#ffd36a" lines={[{ t: "IF ALL 3,404 MAKE IT HOME", s: 66, c: "#ffffff" }, { t: "BIGGEST HOMECOMING", s: 84, c: "#ffd36a" }]} />
     <B t={t} at={61.0} until={64.2} frame="#38b6d9" lines={[{ t: "2,404 STILL WAITING", s: 96, c: "#8ae8ff" }, { t: "TO CROSS", s: 88, c: "#ffffff" }]} />
-    {brandK > 0.02 ? <group position={[0, 8.6, -6.5]} scale={[brandK, brandK, 1]}><Sign p={[0, 0, 0]} s={[8.6, 0.95]} text="THE DAILY TOON NEWS" bg="#16233a" fg="#ffd36a" size={130} frame="#38b6d9" /></group> : null}
+    {brandK > 0.02 ? <group position={[0, 7.55, -6.5]} scale={[brandK, brandK, 1]}><Sign p={[0, 0, 0]} s={[8.6, 0.95]} text="THE DAILY TOON NEWS" bg="#16233a" fg="#ffd36a" size={130} frame="#38b6d9" /></group> : null}
   </>);
 };
 const CUTS = [0, 4.69, 12.75, 19.38, 23.34, 30.12, 35.69, 43.76, 47.83, 55.15, 65.52];
