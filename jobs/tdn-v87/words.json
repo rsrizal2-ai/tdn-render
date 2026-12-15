@@ -1,0 +1,962 @@
+[
+ {
+  "word": "80",
+  "start": 0.06,
+  "end": 0.36
+ },
+ {
+  "word": "agencies",
+  "start": 0.36,
+  "end": 0.85
+ },
+ {
+  "word": "NASA",
+  "start": 0.94,
+  "end": 1.43
+ },
+ {
+  "word": "reportedly",
+  "start": 1.43,
+  "end": 1.99
+ },
+ {
+  "word": "hacked",
+  "start": 1.99,
+  "end": 2.31
+ },
+ {
+  "word": "by",
+  "start": 2.31,
+  "end": 2.44
+ },
+ {
+  "word": "AI",
+  "start": 2.44,
+  "end": 2.87
+ },
+ {
+  "word": "and",
+  "start": 2.87,
+  "end": 3.19
+ },
+ {
+  "word": "the",
+  "start": 3.19,
+  "end": 3.25
+ },
+ {
+  "word": "hackers",
+  "start": 3.25,
+  "end": 3.68
+ },
+ {
+  "word": "exposed",
+  "start": 3.68,
+  "end": 4.09
+ },
+ {
+  "word": "themselves",
+  "start": 4.09,
+  "end": 4.54
+ },
+ {
+  "word": "Reuters",
+  "start": 4.71,
+  "end": 5.07
+ },
+ {
+  "word": "reviewed",
+  "start": 5.07,
+  "end": 5.39
+ },
+ {
+  "word": "data",
+  "start": 5.39,
+  "end": 5.71
+ },
+ {
+  "word": "the",
+  "start": 5.71,
+  "end": 5.84
+ },
+ {
+  "word": "intruders",
+  "start": 5.84,
+  "end": 6.32
+ },
+ {
+  "word": "accidentally",
+  "start": 6.32,
+  "end": 7.05
+ },
+ {
+  "word": "left",
+  "start": 7.05,
+  "end": 7.31
+ },
+ {
+  "word": "online",
+  "start": 7.31,
+  "end": 7.78
+ },
+ {
+  "word": "listing",
+  "start": 7.92,
+  "end": 8.21
+ },
+ {
+  "word": "NASA",
+  "start": 8.21,
+  "end": 8.82
+ },
+ {
+  "word": "the",
+  "start": 8.82,
+  "end": 8.96
+ },
+ {
+  "word": "Energy",
+  "start": 8.96,
+  "end": 9.24
+ },
+ {
+  "word": "Department",
+  "start": 9.24,
+  "end": 9.88
+ },
+ {
+  "word": "the",
+  "start": 9.88,
+  "end": 10.0
+ },
+ {
+  "word": "Patent",
+  "start": 10.0,
+  "end": 10.38
+ },
+ {
+  "word": "Office",
+  "start": 10.38,
+  "end": 10.79
+ },
+ {
+  "word": "and",
+  "start": 10.79,
+  "end": 11.1
+ },
+ {
+  "word": "nearly",
+  "start": 11.1,
+  "end": 11.55
+ },
+ {
+  "word": "80",
+  "start": 11.55,
+  "end": 11.95
+ },
+ {
+  "word": "other",
+  "start": 11.95,
+  "end": 12.26
+ },
+ {
+  "word": "federal",
+  "start": 12.26,
+  "end": 12.76
+ },
+ {
+  "word": "state",
+  "start": 12.76,
+  "end": 13.18
+ },
+ {
+  "word": "and",
+  "start": 13.18,
+  "end": 13.39
+ },
+ {
+  "word": "local",
+  "start": 13.39,
+  "end": 13.67
+ },
+ {
+  "word": "bodies",
+  "start": 13.67,
+  "end": 14.2
+ },
+ {
+  "word": "The",
+  "start": 14.2,
+  "end": 14.29
+ },
+ {
+  "word": "list",
+  "start": 14.29,
+  "end": 14.57
+ },
+ {
+  "word": "reportedly",
+  "start": 14.57,
+  "end": 15.03
+ },
+ {
+  "word": "includes",
+  "start": 15.03,
+  "end": 15.47
+ },
+ {
+  "word": "federal",
+  "start": 15.47,
+  "end": 15.75
+ },
+ {
+  "word": "courts",
+  "start": 15.75,
+  "end": 16.39
+ },
+ {
+  "word": "the",
+  "start": 16.39,
+  "end": 16.6
+ },
+ {
+  "word": "National",
+  "start": 16.6,
+  "end": 16.98
+ },
+ {
+  "word": "Park",
+  "start": 16.98,
+  "end": 17.25
+ },
+ {
+  "word": "Service",
+  "start": 17.25,
+  "end": 17.71
+ },
+ {
+  "word": "Oak",
+  "start": 17.84,
+  "end": 18.03
+ },
+ {
+  "word": "Ridge",
+  "start": 18.03,
+  "end": 18.27
+ },
+ {
+  "word": "National",
+  "start": 18.27,
+  "end": 18.63
+ },
+ {
+  "word": "Laboratory",
+  "start": 18.63,
+  "end": 19.24
+ },
+ {
+  "word": "and",
+  "start": 19.24,
+  "end": 19.73
+ },
+ {
+  "word": "a",
+  "start": 19.73,
+  "end": 19.76
+ },
+ {
+  "word": "former",
+  "start": 19.76,
+  "end": 20.08
+ },
+ {
+  "word": "nuclear",
+  "start": 20.08,
+  "end": 20.49
+ },
+ {
+  "word": "weapons",
+  "start": 20.49,
+  "end": 20.89
+ },
+ {
+  "word": "test",
+  "start": 20.89,
+  "end": 21.12
+ },
+ {
+  "word": "site",
+  "start": 21.12,
+  "end": 21.35
+ },
+ {
+  "word": "in",
+  "start": 21.35,
+  "end": 21.44
+ },
+ {
+  "word": "Nevada",
+  "start": 21.44,
+  "end": 21.87
+ },
+ {
+  "word": "How",
+  "start": 22.11,
+  "end": 22.24
+ },
+ {
+  "word": "did",
+  "start": 22.24,
+  "end": 22.33
+ },
+ {
+  "word": "they",
+  "start": 22.33,
+  "end": 22.42
+ },
+ {
+  "word": "get",
+  "start": 22.42,
+  "end": 22.57
+ },
+ {
+  "word": "in",
+  "start": 22.57,
+  "end": 22.96
+ },
+ {
+  "word": "Researchers",
+  "start": 22.96,
+  "end": 23.46
+ },
+ {
+  "word": "say",
+  "start": 23.46,
+  "end": 23.7
+ },
+ {
+  "word": "the",
+  "start": 23.7,
+  "end": 23.82
+ },
+ {
+  "word": "attackers",
+  "start": 23.82,
+  "end": 24.31
+ },
+ {
+  "word": "exploited",
+  "start": 24.31,
+  "end": 24.94
+ },
+ {
+  "word": "NemesIIS",
+  "start": 24.94,
+  "end": 25.49
+ },
+ {
+  "word": "a",
+  "start": 26.11,
+  "end": 26.43
+ },
+ {
+  "word": "critical",
+  "start": 26.43,
+  "end": 26.91
+ },
+ {
+  "word": "flaw",
+  "start": 26.91,
+  "end": 27.21
+ },
+ {
+  "word": "in",
+  "start": 27.21,
+  "end": 27.32
+ },
+ {
+  "word": "Microsoft's",
+  "start": 27.32,
+  "end": 27.95
+ },
+ {
+  "word": "IIS",
+  "start": 27.95,
+  "end": 28.48
+ },
+ {
+  "word": "web",
+  "start": 28.48,
+  "end": 28.76
+ },
+ {
+  "word": "server",
+  "start": 28.76,
+  "end": 29.08
+ },
+ {
+  "word": "software",
+  "start": 29.08,
+  "end": 29.55
+ },
+ {
+  "word": "just",
+  "start": 29.8,
+  "end": 29.98
+ },
+ {
+  "word": "one",
+  "start": 29.98,
+  "end": 30.45
+ },
+ {
+  "word": "day",
+  "start": 30.45,
+  "end": 30.8
+ },
+ {
+  "word": "after",
+  "start": 30.8,
+  "end": 31.06
+ },
+ {
+  "word": "Microsoft",
+  "start": 31.06,
+  "end": 31.55
+ },
+ {
+  "word": "released",
+  "start": 31.55,
+  "end": 31.87
+ },
+ {
+  "word": "its",
+  "start": 31.87,
+  "end": 31.98
+ },
+ {
+  "word": "patch",
+  "start": 31.98,
+  "end": 32.39
+ },
+ {
+  "word": "on",
+  "start": 32.39,
+  "end": 32.59
+ },
+ {
+  "word": "December",
+  "start": 32.59,
+  "end": 33.01
+ },
+ {
+  "word": "8",
+  "start": 33.01,
+  "end": 33.43
+ },
+ {
+  "word": "Security",
+  "start": 33.43,
+  "end": 33.78
+ },
+ {
+  "word": "firm",
+  "start": 33.78,
+  "end": 34.05
+ },
+ {
+  "word": "Infrawatch",
+  "start": 34.05,
+  "end": 34.87
+ },
+ {
+  "word": "says",
+  "start": 34.87,
+  "end": 35.25
+ },
+ {
+  "word": "one",
+  "start": 35.25,
+  "end": 35.61
+ },
+ {
+  "word": "operator",
+  "start": 35.61,
+  "end": 36.11
+ },
+ {
+  "word": "planted",
+  "start": 36.11,
+  "end": 36.5
+ },
+ {
+  "word": "working",
+  "start": 36.5,
+  "end": 37.05
+ },
+ {
+  "word": "backdoors",
+  "start": 37.05,
+  "end": 37.66
+ },
+ {
+  "word": "on",
+  "start": 37.66,
+  "end": 37.79
+ },
+ {
+  "word": "81",
+  "start": 37.79,
+  "end": 38.56
+ },
+ {
+  "word": "government",
+  "start": 38.56,
+  "end": 38.91
+ },
+ {
+  "word": "servers",
+  "start": 38.91,
+  "end": 39.31
+ },
+ {
+  "word": "in",
+  "start": 39.31,
+  "end": 39.6
+ },
+ {
+  "word": "under",
+  "start": 39.6,
+  "end": 39.79
+ },
+ {
+  "word": "13",
+  "start": 39.79,
+  "end": 40.45
+ },
+ {
+  "word": "hours",
+  "start": 40.45,
+  "end": 40.85
+ },
+ {
+  "word": "reportedly",
+  "start": 41.01,
+  "end": 41.54
+ },
+ {
+  "word": "using",
+  "start": 41.54,
+  "end": 41.87
+ },
+ {
+  "word": "ARTEX",
+  "start": 41.98,
+  "end": 42.54
+ },
+ {
+  "word": "an",
+  "start": 42.54,
+  "end": 42.74
+ },
+ {
+  "word": "AI",
+  "start": 42.86,
+  "end": 43.19
+ },
+ {
+  "word": "hacking",
+  "start": 43.19,
+  "end": 43.62
+ },
+ {
+  "word": "framework",
+  "start": 43.62,
+  "end": 44.12
+ },
+ {
+  "word": "In",
+  "start": 44.3,
+  "end": 44.5
+ },
+ {
+  "word": "NASA's",
+  "start": 44.5,
+  "end": 44.97
+ },
+ {
+  "word": "case",
+  "start": 44.97,
+  "end": 45.28
+ },
+ {
+  "word": "the",
+  "start": 45.28,
+  "end": 45.45
+ },
+ {
+  "word": "hackers'",
+  "start": 45.45,
+  "end": 45.87
+ },
+ {
+  "word": "own",
+  "start": 45.87,
+  "end": 46.13
+ },
+ {
+  "word": "records",
+  "start": 46.13,
+  "end": 46.59
+ },
+ {
+  "word": "indicate",
+  "start": 46.59,
+  "end": 47.0
+ },
+ {
+  "word": "stolen",
+  "start": 47.0,
+  "end": 47.47
+ },
+ {
+  "word": "credentials",
+  "start": 47.47,
+  "end": 48.22
+ },
+ {
+  "word": "and",
+  "start": 48.22,
+  "end": 48.33
+ },
+ {
+  "word": "mailbox",
+  "start": 48.33,
+  "end": 48.83
+ },
+ {
+  "word": "files",
+  "start": 48.83,
+  "end": 49.22
+ },
+ {
+  "word": "but",
+  "start": 49.22,
+  "end": 49.57
+ },
+ {
+  "word": "NASA",
+  "start": 49.57,
+  "end": 49.92
+ },
+ {
+  "word": "has",
+  "start": 49.92,
+  "end": 50.05
+ },
+ {
+  "word": "not",
+  "start": 50.05,
+  "end": 50.37
+ },
+ {
+  "word": "confirmed",
+  "start": 50.37,
+  "end": 50.81
+ },
+ {
+  "word": "that",
+  "start": 50.81,
+  "end": 51.09
+ },
+ {
+  "word": "and",
+  "start": 51.09,
+  "end": 51.41
+ },
+ {
+  "word": "Reuters",
+  "start": 51.41,
+  "end": 51.79
+ },
+ {
+  "word": "could",
+  "start": 51.79,
+  "end": 52.0
+ },
+ {
+  "word": "not",
+  "start": 52.0,
+  "end": 52.24
+ },
+ {
+  "word": "determine",
+  "start": 52.24,
+  "end": 52.6
+ },
+ {
+  "word": "how",
+  "start": 52.6,
+  "end": 52.79
+ },
+ {
+  "word": "severe",
+  "start": 52.79,
+  "end": 53.32
+ },
+ {
+  "word": "the",
+  "start": 53.32,
+  "end": 53.44
+ },
+ {
+  "word": "intrusions",
+  "start": 53.44,
+  "end": 53.93
+ },
+ {
+  "word": "were",
+  "start": 53.93,
+  "end": 54.21
+ },
+ {
+  "word": "The",
+  "start": 54.38,
+  "end": 54.45
+ },
+ {
+  "word": "Patent",
+  "start": 54.45,
+  "end": 54.78
+ },
+ {
+  "word": "Office",
+  "start": 54.78,
+  "end": 55.1
+ },
+ {
+  "word": "confirmed",
+  "start": 55.1,
+  "end": 55.52
+ },
+ {
+  "word": "only",
+  "start": 55.52,
+  "end": 55.81
+ },
+ {
+  "word": "a",
+  "start": 55.81,
+  "end": 55.89
+ },
+ {
+  "word": "very",
+  "start": 55.89,
+  "end": 56.47
+ },
+ {
+  "word": "limited",
+  "start": 56.47,
+  "end": 56.98
+ },
+ {
+  "word": "breach",
+  "start": 56.98,
+  "end": 57.4
+ },
+ {
+  "word": "Here",
+  "start": 57.63,
+  "end": 57.8
+ },
+ {
+  "word": "is",
+  "start": 57.8,
+  "end": 57.9
+ },
+ {
+  "word": "the",
+  "start": 57.9,
+  "end": 57.97
+ },
+ {
+  "word": "twist",
+  "start": 57.97,
+  "end": 58.38
+ },
+ {
+  "word": "AI",
+  "start": 58.53,
+  "end": 58.89
+ },
+ {
+  "word": "reportedly",
+  "start": 58.89,
+  "end": 59.47
+ },
+ {
+  "word": "helped",
+  "start": 59.47,
+  "end": 59.84
+ },
+ {
+  "word": "defenders",
+  "start": 59.84,
+  "end": 60.42
+ },
+ {
+  "word": "find",
+  "start": 60.42,
+  "end": 60.74
+ },
+ {
+  "word": "the",
+  "start": 60.74,
+  "end": 60.82
+ },
+ {
+  "word": "flaw",
+  "start": 60.82,
+  "end": 61.1
+ },
+ {
+  "word": "first",
+  "start": 61.1,
+  "end": 61.76
+ },
+ {
+  "word": "then",
+  "start": 61.76,
+  "end": 62.12
+ },
+ {
+  "word": "helped",
+  "start": 62.12,
+  "end": 62.37
+ },
+ {
+  "word": "attackers",
+  "start": 62.37,
+  "end": 62.96
+ },
+ {
+  "word": "exploit",
+  "start": 62.96,
+  "end": 63.42
+ },
+ {
+  "word": "it",
+  "start": 63.42,
+  "end": 63.54
+ },
+ {
+  "word": "a",
+  "start": 63.54,
+  "end": 63.59
+ },
+ {
+  "word": "week",
+  "start": 63.59,
+  "end": 63.96
+ },
+ {
+  "word": "later",
+  "start": 63.96,
+  "end": 64.33
+ },
+ {
+  "word": "up",
+  "start": 64.46,
+  "end": 64.54
+ },
+ {
+  "word": "to",
+  "start": 64.54,
+  "end": 64.63
+ },
+ {
+  "word": "100",
+  "start": 64.63,
+  "end": 65.42
+ },
+ {
+  "word": "times",
+  "start": 65.42,
+  "end": 65.74
+ },
+ {
+  "word": "faster",
+  "start": 65.74,
+  "end": 66.17
+ },
+ {
+  "word": "one",
+  "start": 66.3,
+  "end": 66.42
+ },
+ {
+  "word": "security",
+  "start": 66.42,
+  "end": 66.81
+ },
+ {
+  "word": "chief",
+  "start": 66.81,
+  "end": 67.07
+ },
+ {
+  "word": "told",
+  "start": 67.07,
+  "end": 67.27
+ },
+ {
+  "word": "Reuters",
+  "start": 67.27,
+  "end": 67.67
+ },
+ {
+  "word": "So",
+  "start": 67.81,
+  "end": 68.2
+ },
+ {
+  "word": "who",
+  "start": 68.2,
+  "end": 68.35
+ },
+ {
+  "word": "wins",
+  "start": 68.35,
+  "end": 68.82
+ },
+ {
+  "word": "the",
+  "start": 68.82,
+  "end": 68.98
+ },
+ {
+  "word": "AI",
+  "start": 68.98,
+  "end": 69.27
+ },
+ {
+  "word": "race",
+  "start": 69.27,
+  "end": 69.66
+ },
+ {
+  "word": "defenders",
+  "start": 69.66,
+  "end": 70.39
+ },
+ {
+  "word": "or",
+  "start": 70.39,
+  "end": 70.64
+ },
+ {
+  "word": "hackers",
+  "start": 70.64,
+  "end": 71.31
+ }
+]

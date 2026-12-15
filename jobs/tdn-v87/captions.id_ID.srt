@@ -1,0 +1,43 @@
+1
+00:00:00,000 --> 00:00:00,960
+80 lembaga.
+
+2
+00:00:01,100 --> 00:00:04,490
+NASA dilaporkan diretas AI, dan peretasnya membocorkan diri sendiri.
+
+3
+00:00:04,670 --> 00:00:13,470
+Reuters meninjau data yang tanpa sengaja ditinggalkan peretas secara online, mencantumkan NASA, Departemen Energi, Kantor Paten, dan hampir 80 badan federal, negara bagian, dan lokal lainnya.
+
+4
+00:00:13,670 --> 00:00:21,110
+Daftar itu dilaporkan mencakup pengadilan federal, National Park Service, Oak Ridge National Laboratory, dan bekas situs uji senjata nuklir di Nevada.
+
+5
+00:00:21,300 --> 00:00:22,300
+Bagaimana mereka masuk?
+
+6
+00:00:22,300 --> 00:00:32,570
+Peneliti mengatakan penyerang mengeksploitasi NemesIIS, celah kritis di perangkat lunak server web IIS Microsoft, hanya sehari setelah Microsoft merilis patch-nya pada 8 Desember.
+
+7
+00:00:32,570 --> 00:00:43,300
+Firma keamanan Infrawatch mengatakan satu operator menanam backdoor aktif di 81 server pemerintah dalam waktu kurang dari 13 jam, dilaporkan memakai ARTEX, kerangka peretasan AI.
+
+8
+00:00:43,300 --> 00:00:53,230
+Untuk NASA, catatan peretas sendiri mengindikasikan kredensial dan berkas mailbox dicuri, tetapi NASA belum mengonfirmasi itu, dan Reuters tidak bisa menentukan seberapa parah intrusinya.
+
+9
+00:00:53,230 --> 00:00:56,220
+Kantor Paten hanya mengonfirmasi pelanggaran yang sangat terbatas.
+
+10
+00:00:56,400 --> 00:01:06,680
+Ini twist-nya: AI dilaporkan membantu pembela menemukan celah itu lebih dulu, lalu membantu penyerang mengeksploitasinya seminggu kemudian, hingga 100 kali lebih cepat, kata seorang kepala keamanan kepada Reuters.
+
+11
+00:01:06,680 --> 00:01:10,010
+Jadi siapa yang menang lomba AI, pembela atau peretas?

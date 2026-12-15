@@ -1,0 +1,127 @@
+1
+00:00:00,000 --> 00:00:02,240
+80 agencies NASA reportedly hacked by
+
+2
+00:00:02,240 --> 00:00:04,490
+AI and the hackers exposed themselves
+
+3
+00:00:04,670 --> 00:00:07,000
+Reuters reviewed data the intruders accidentally
+
+4
+00:00:07,000 --> 00:00:09,080
+left online listing NASA the Energy
+
+5
+00:00:09,080 --> 00:00:11,030
+Department the Patent Office and nearly
+
+6
+00:00:11,030 --> 00:00:13,030
+80 other federal state and local
+
+7
+00:00:13,030 --> 00:00:15,300
+bodies The list reportedly includes federal
+
+8
+00:00:15,300 --> 00:00:17,330
+courts the National Park Service Oak
+
+9
+00:00:17,330 --> 00:00:19,140
+Ridge National Laboratory and a former
+
+10
+00:00:19,140 --> 00:00:21,110
+nuclear weapons test site in Nevada
+
+11
+00:00:21,300 --> 00:00:22,780
+How did they get in Researchers
+
+12
+00:00:22,780 --> 00:00:25,680
+say the attackers exploited NemesIIS a
+
+13
+00:00:25,680 --> 00:00:28,020
+critical flaw in Microsoft's IIS web
+
+14
+00:00:28,020 --> 00:00:30,110
+server software just one day after
+
+15
+00:00:30,110 --> 00:00:32,080
+Microsoft released its patch on December
+
+16
+00:00:32,080 --> 00:00:34,730
+8 Security firm Infrawatch says one
+
+17
+00:00:34,730 --> 00:00:37,560
+operator planted working backdoors on 81
+
+18
+00:00:37,560 --> 00:00:39,970
+government servers in under 13 hours
+
+19
+00:00:40,090 --> 00:00:42,630
+reportedly using ARTEX an AI hacking
+
+20
+00:00:42,630 --> 00:00:44,780
+framework In NASA's case the hackers'
+
+21
+00:00:44,780 --> 00:00:47,240
+own records indicate stolen credentials and
+
+22
+00:00:47,240 --> 00:00:49,190
+mailbox files but NASA has not
+
+23
+00:00:49,190 --> 00:00:51,030
+confirmed that and Reuters could not
+
+24
+00:00:51,030 --> 00:00:53,230
+determine how severe the intrusions were
+
+25
+00:00:53,230 --> 00:00:54,710
+The Patent Office confirmed only a
+
+26
+00:00:54,710 --> 00:00:56,760
+very limited breach Here is the
+
+27
+00:00:56,760 --> 00:00:59,580
+twist AI reportedly helped defenders find
+
+28
+00:00:59,580 --> 00:01:01,790
+the flaw first then helped attackers
+
+29
+00:01:01,790 --> 00:01:03,300
+exploit it a week later up
+
+30
+00:01:03,300 --> 00:01:05,680
+to 100 times faster one security
+
+31
+00:01:05,680 --> 00:01:07,650
+chief told Reuters So who wins
+
+32
+00:01:07,650 --> 00:01:10,010
+the AI race defenders or hackers
