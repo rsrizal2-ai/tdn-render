@@ -1,0 +1,422 @@
+[
+ {
+  "word": "19",
+  "start": 0.06,
+  "end": 0.47
+ },
+ {
+  "word": "years",
+  "start": 0.47,
+  "end": 0.67
+ },
+ {
+  "word": "old",
+  "start": 0.67,
+  "end": 0.99
+ },
+ {
+  "word": "Cooper",
+  "start": 0.99,
+  "end": 1.25
+ },
+ {
+  "word": "Flagg",
+  "start": 1.25,
+  "end": 1.57
+ },
+ {
+  "word": "just",
+  "start": 1.57,
+  "end": 1.99
+ },
+ {
+  "word": "passed",
+  "start": 1.99,
+  "end": 2.32
+ },
+ {
+  "word": "LeBron",
+  "start": 2.32,
+  "end": 2.73
+ },
+ {
+  "word": "James",
+  "start": 2.73,
+  "end": 3.33
+ },
+ {
+  "word": "Against",
+  "start": 3.33,
+  "end": 3.66
+ },
+ {
+  "word": "Milwaukee",
+  "start": 3.66,
+  "end": 4.23
+ },
+ {
+  "word": "Flagg",
+  "start": 4.23,
+  "end": 4.52
+ },
+ {
+  "word": "exploded",
+  "start": 4.52,
+  "end": 5.17
+ },
+ {
+  "word": "for",
+  "start": 5.17,
+  "end": 5.31
+ },
+ {
+  "word": "thirty-five",
+  "start": 5.31,
+  "end": 5.81
+ },
+ {
+  "word": "points",
+  "start": 5.81,
+  "end": 6.27
+ },
+ {
+  "word": "eleven",
+  "start": 6.27,
+  "end": 6.65
+ },
+ {
+  "word": "assists",
+  "start": 6.65,
+  "end": 7.14
+ },
+ {
+  "word": "and",
+  "start": 7.14,
+  "end": 7.32
+ },
+ {
+  "word": "seven",
+  "start": 7.32,
+  "end": 7.67
+ },
+ {
+  "word": "rebounds",
+  "start": 7.67,
+  "end": 8.23
+ },
+ {
+  "word": "as",
+  "start": 8.23,
+  "end": 8.43
+ },
+ {
+  "word": "Dallas",
+  "start": 8.43,
+  "end": 8.77
+ },
+ {
+  "word": "won",
+  "start": 8.77,
+  "end": 9.09
+ },
+ {
+  "word": "one",
+  "start": 9.09,
+  "end": 9.36
+ },
+ {
+  "word": "nineteen",
+  "start": 9.36,
+  "end": 9.87
+ },
+ {
+  "word": "to",
+  "start": 9.87,
+  "end": 10.07
+ },
+ {
+  "word": "one",
+  "start": 10.07,
+  "end": 10.32
+ },
+ {
+  "word": "oh",
+  "start": 10.32,
+  "end": 10.39
+ },
+ {
+  "word": "four",
+  "start": 10.39,
+  "end": 10.75
+ },
+ {
+  "word": "That",
+  "start": 10.93,
+  "end": 11.06
+ },
+ {
+  "word": "was",
+  "start": 11.06,
+  "end": 11.18
+ },
+ {
+  "word": "his",
+  "start": 11.18,
+  "end": 11.34
+ },
+ {
+  "word": "twenty-third",
+  "start": 11.34,
+  "end": 12.25
+ },
+ {
+  "word": "game",
+  "start": 12.25,
+  "end": 12.57
+ },
+ {
+  "word": "with",
+  "start": 12.57,
+  "end": 12.68
+ },
+ {
+  "word": "at",
+  "start": 12.68,
+  "end": 12.77
+ },
+ {
+  "word": "least",
+  "start": 12.77,
+  "end": 13.04
+ },
+ {
+  "word": "twenty-five",
+  "start": 13.04,
+  "end": 13.68
+ },
+ {
+  "word": "points",
+  "start": 13.68,
+  "end": 14.12
+ },
+ {
+  "word": "five",
+  "start": 14.12,
+  "end": 14.49
+ },
+ {
+  "word": "rebounds",
+  "start": 14.49,
+  "end": 14.98
+ },
+ {
+  "word": "and",
+  "start": 14.98,
+  "end": 15.11
+ },
+ {
+  "word": "five",
+  "start": 15.11,
+  "end": 15.47
+ },
+ {
+  "word": "assists",
+  "start": 15.47,
+  "end": 15.94
+ },
+ {
+  "word": "as",
+  "start": 15.94,
+  "end": 16.04
+ },
+ {
+  "word": "a",
+  "start": 16.04,
+  "end": 16.08
+ },
+ {
+  "word": "teenager",
+  "start": 16.08,
+  "end": 16.68
+ },
+ {
+  "word": "LeBron",
+  "start": 16.88,
+  "end": 17.29
+ },
+ {
+  "word": "managed",
+  "start": 17.29,
+  "end": 17.7
+ },
+ {
+  "word": "twenty-two",
+  "start": 17.7,
+  "end": 18.3
+ },
+ {
+  "word": "Flagg",
+  "start": 18.48,
+  "end": 18.8
+ },
+ {
+  "word": "also",
+  "start": 18.8,
+  "end": 19.24
+ },
+ {
+  "word": "owns",
+  "start": 19.24,
+  "end": 19.59
+ },
+ {
+  "word": "twelve",
+  "start": 19.59,
+  "end": 20.12
+ },
+ {
+  "word": "thirty",
+  "start": 20.12,
+  "end": 20.61
+ },
+ {
+  "word": "five",
+  "start": 20.61,
+  "end": 21.02
+ },
+ {
+  "word": "and",
+  "start": 21.02,
+  "end": 21.14
+ },
+ {
+  "word": "five",
+  "start": 21.14,
+  "end": 21.49
+ },
+ {
+  "word": "games",
+  "start": 21.49,
+  "end": 21.82
+ },
+ {
+  "word": "as",
+  "start": 21.82,
+  "end": 21.92
+ },
+ {
+  "word": "a",
+  "start": 21.92,
+  "end": 21.96
+ },
+ {
+  "word": "teen",
+  "start": 21.96,
+  "end": 22.33
+ },
+ {
+  "word": "one",
+  "start": 22.48,
+  "end": 22.77
+ },
+ {
+  "word": "more",
+  "start": 22.77,
+  "end": 23.08
+ },
+ {
+  "word": "than",
+  "start": 23.08,
+  "end": 23.39
+ },
+ {
+  "word": "LeBron's",
+  "start": 23.39,
+  "end": 23.79
+ },
+ {
+  "word": "eleven",
+  "start": 23.79,
+  "end": 24.42
+ },
+ {
+  "word": "He",
+  "start": 24.42,
+  "end": 24.51
+ },
+ {
+  "word": "turns",
+  "start": 24.51,
+  "end": 24.75
+ },
+ {
+  "word": "twenty",
+  "start": 24.75,
+  "end": 25.27
+ },
+ {
+  "word": "on",
+  "start": 25.27,
+  "end": 25.42
+ },
+ {
+  "word": "December",
+  "start": 25.42,
+  "end": 25.84
+ },
+ {
+  "word": "twenty-first",
+  "start": 25.84,
+  "end": 26.53
+ },
+ {
+  "word": "So",
+  "start": 26.53,
+  "end": 26.8
+ },
+ {
+  "word": "how",
+  "start": 26.98,
+  "end": 27.08
+ },
+ {
+  "word": "many",
+  "start": 27.08,
+  "end": 27.22
+ },
+ {
+  "word": "more",
+  "start": 27.22,
+  "end": 27.42
+ },
+ {
+  "word": "teenage",
+  "start": 27.42,
+  "end": 27.96
+ },
+ {
+  "word": "records",
+  "start": 27.96,
+  "end": 28.43
+ },
+ {
+  "word": "fall",
+  "start": 28.43,
+  "end": 28.81
+ },
+ {
+  "word": "before",
+  "start": 28.81,
+  "end": 29.09
+ },
+ {
+  "word": "his",
+  "start": 29.09,
+  "end": 29.21
+ },
+ {
+  "word": "birthday",
+  "start": 29.21,
+  "end": 29.81
+ }
+]
