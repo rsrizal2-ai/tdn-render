@@ -80,7 +80,7 @@ const Senate = ({ t }: { t: number }) => (<>
 
 const CopRow = ({ t, f, n = 5 }: { t: number; f: number; n?: number }) => (<>
   {Array.from({ length: n }, (_, i) => {
-    const x = (i - (n - 1) / 2) * 2.5;
+    const x = (i - (n - 1) / 2) * 2.2;
     return <Person key={i} p={[x, 0, -6.2 - (i % 2) * 0.5]} h={4.3} look={cop} f={f} pose={{ mood: "worry", arms: "down" }} />;
   })}
 </>);
