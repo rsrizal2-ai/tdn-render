@@ -1,0 +1,12 @@
+{
+ "composition": "TdnV89",
+ "durationInFrames": 2166,
+ "fps": 30,
+ "height": 1280,
+ "job": "tdn-v89",
+ "output": "tdn-89-3535-cops-one-verdict-sara-duterte.mp4",
+ "render": { "concurrency": 3, "gl": "swangle", "scale": 1.5 },
+ "stills": { "frames": [15, 300, 600, 900, 1200, 1500, 1800, 2000, 2145], "scale": 0.4 },
+ "video": "TDN #89 — 3,535 Cops. One Verdict: Sara Duterte",
+ "width": 720
+}
