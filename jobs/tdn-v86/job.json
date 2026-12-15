@@ -1,0 +1,32 @@
+{
+ "composition": "TdnV86",
+ "durationInFrames": 1997,
+ "fps": 30,
+ "height": 1280,
+ "job": "tdn-v86",
+ "output": "tdn-86-39-messi-first-ever-3x-mvp.mp4",
+ "render": {
+  "concurrency": 3,
+  "gl": "swangle",
+  "scale": 1.5
+ },
+ "stills": {
+  "frames": [
+   15,
+   180,
+   330,
+   540,
+   700,
+   900,
+   1100,
+   1300,
+   1500,
+   1700,
+   1850,
+   1985
+  ],
+  "scale": 0.4
+ },
+ "video": "TDN #86 \u2014 39. Messi. First Ever 3x MLS MVP",
+ "width": 720
+}

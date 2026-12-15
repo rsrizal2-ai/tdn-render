@@ -1,0 +1,962 @@
+[
+ {
+  "word": "39",
+  "start": 0.0,
+  "end": 0.45
+ },
+ {
+  "word": "years",
+  "start": 0.45,
+  "end": 0.64
+ },
+ {
+  "word": "old",
+  "start": 0.64,
+  "end": 1.09
+ },
+ {
+  "word": "3",
+  "start": 1.09,
+  "end": 1.43
+ },
+ {
+  "word": "straight",
+  "start": 1.43,
+  "end": 1.76
+ },
+ {
+  "word": "MVP",
+  "start": 1.76,
+  "end": 2.2
+ },
+ {
+  "word": "awards",
+  "start": 2.2,
+  "end": 2.65
+ },
+ {
+  "word": "Lionel",
+  "start": 2.78,
+  "end": 3.12
+ },
+ {
+  "word": "Messi",
+  "start": 3.12,
+  "end": 3.45
+ },
+ {
+  "word": "just",
+  "start": 3.45,
+  "end": 3.81
+ },
+ {
+  "word": "did",
+  "start": 3.81,
+  "end": 4.0
+ },
+ {
+  "word": "what",
+  "start": 4.0,
+  "end": 4.18
+ },
+ {
+  "word": "no",
+  "start": 4.18,
+  "end": 4.6
+ },
+ {
+  "word": "MLS",
+  "start": 4.6,
+  "end": 5.0
+ },
+ {
+  "word": "player",
+  "start": 5.0,
+  "end": 5.28
+ },
+ {
+  "word": "has",
+  "start": 5.28,
+  "end": 5.47
+ },
+ {
+  "word": "ever",
+  "start": 5.59,
+  "end": 5.87
+ },
+ {
+  "word": "done",
+  "start": 5.87,
+  "end": 6.15
+ },
+ {
+  "word": "and",
+  "start": 6.15,
+  "end": 6.39
+ },
+ {
+  "word": "the",
+  "start": 6.39,
+  "end": 6.45
+ },
+ {
+  "word": "vote",
+  "start": 6.45,
+  "end": 6.68
+ },
+ {
+  "word": "was",
+  "start": 6.68,
+  "end": 6.93
+ },
+ {
+  "word": "not",
+  "start": 6.93,
+  "end": 7.22
+ },
+ {
+  "word": "even",
+  "start": 7.22,
+  "end": 7.41
+ },
+ {
+  "word": "close",
+  "start": 7.41,
+  "end": 8.08
+ },
+ {
+  "word": "MLS",
+  "start": 8.24,
+  "end": 8.62
+ },
+ {
+  "word": "announced",
+  "start": 8.62,
+  "end": 8.98
+ },
+ {
+  "word": "on",
+  "start": 8.98,
+  "end": 9.28
+ },
+ {
+  "word": "Tuesday",
+  "start": 9.28,
+  "end": 9.7
+ },
+ {
+  "word": "December",
+  "start": 9.7,
+  "end": 10.0
+ },
+ {
+  "word": "15",
+  "start": 10.0,
+  "end": 10.42
+ },
+ {
+  "word": "that",
+  "start": 10.42,
+  "end": 10.84
+ },
+ {
+  "word": "Messi",
+  "start": 10.84,
+  "end": 11.25
+ },
+ {
+  "word": "is",
+  "start": 11.25,
+  "end": 11.38
+ },
+ {
+  "word": "its",
+  "start": 11.38,
+  "end": 11.51
+ },
+ {
+  "word": "Most",
+  "start": 11.51,
+  "end": 11.9
+ },
+ {
+  "word": "Valuable",
+  "start": 11.9,
+  "end": 12.29
+ },
+ {
+  "word": "Player",
+  "start": 12.29,
+  "end": 12.59
+ },
+ {
+  "word": "for",
+  "start": 12.59,
+  "end": 12.69
+ },
+ {
+  "word": "the",
+  "start": 12.69,
+  "end": 12.79
+ },
+ {
+  "word": "third",
+  "start": 12.79,
+  "end": 13.25
+ },
+ {
+  "word": "season",
+  "start": 13.25,
+  "end": 13.61
+ },
+ {
+  "word": "in",
+  "start": 13.61,
+  "end": 13.7
+ },
+ {
+  "word": "a",
+  "start": 13.7,
+  "end": 13.73
+ },
+ {
+  "word": "row",
+  "start": 13.73,
+  "end": 14.01
+ },
+ {
+  "word": "the",
+  "start": 14.14,
+  "end": 14.21
+ },
+ {
+  "word": "first",
+  "start": 14.21,
+  "end": 14.54
+ },
+ {
+  "word": "three-time",
+  "start": 14.54,
+  "end": 15.29
+ },
+ {
+  "word": "winner",
+  "start": 15.29,
+  "end": 15.56
+ },
+ {
+  "word": "in",
+  "start": 15.56,
+  "end": 15.69
+ },
+ {
+  "word": "league",
+  "start": 15.69,
+  "end": 15.99
+ },
+ {
+  "word": "history",
+  "start": 15.99,
+  "end": 16.59
+ },
+ {
+  "word": "Nobody",
+  "start": 16.74,
+  "end": 17.17
+ },
+ {
+  "word": "in",
+  "start": 17.17,
+  "end": 17.28
+ },
+ {
+  "word": "three",
+  "start": 17.28,
+  "end": 17.68
+ },
+ {
+  "word": "decades",
+  "start": 17.68,
+  "end": 18.09
+ },
+ {
+  "word": "of",
+  "start": 18.09,
+  "end": 18.18
+ },
+ {
+  "word": "MLS",
+  "start": 18.18,
+  "end": 18.52
+ },
+ {
+  "word": "history",
+  "start": 18.52,
+  "end": 18.85
+ },
+ {
+  "word": "had",
+  "start": 18.85,
+  "end": 19.03
+ },
+ {
+  "word": "ever",
+  "start": 19.17,
+  "end": 19.49
+ },
+ {
+  "word": "won",
+  "start": 19.49,
+  "end": 19.68
+ },
+ {
+  "word": "it",
+  "start": 19.68,
+  "end": 19.78
+ },
+ {
+  "word": "three",
+  "start": 19.78,
+  "end": 19.99
+ },
+ {
+  "word": "times",
+  "start": 19.99,
+  "end": 20.39
+ },
+ {
+  "word": "He",
+  "start": 20.54,
+  "end": 20.64
+ },
+ {
+  "word": "took",
+  "start": 20.64,
+  "end": 20.78
+ },
+ {
+  "word": "79.11",
+  "start": 20.78,
+  "end": 22.35
+ },
+ {
+  "word": "percent",
+  "start": 22.35,
+  "end": 22.65
+ },
+ {
+  "word": "of",
+  "start": 22.65,
+  "end": 22.71
+ },
+ {
+  "word": "the",
+  "start": 22.71,
+  "end": 22.77
+ },
+ {
+  "word": "vote",
+  "start": 22.77,
+  "end": 23.14
+ },
+ {
+  "word": "Second",
+  "start": 23.14,
+  "end": 23.44
+ },
+ {
+  "word": "place",
+  "start": 23.44,
+  "end": 23.77
+ },
+ {
+  "word": "Hany",
+  "start": 23.94,
+  "end": 24.24
+ },
+ {
+  "word": "Mukhtar",
+  "start": 24.24,
+  "end": 24.85
+ },
+ {
+  "word": "on",
+  "start": 24.85,
+  "end": 25.01
+ },
+ {
+  "word": "just",
+  "start": 25.01,
+  "end": 25.2
+ },
+ {
+  "word": "10.93",
+  "start": 25.2,
+  "end": 26.48
+ },
+ {
+  "word": "percent",
+  "start": 26.48,
+  "end": 27.09
+ },
+ {
+  "word": "It",
+  "start": 27.09,
+  "end": 27.2
+ },
+ {
+  "word": "was",
+  "start": 27.2,
+  "end": 27.31
+ },
+ {
+  "word": "the",
+  "start": 27.31,
+  "end": 27.37
+ },
+ {
+  "word": "most",
+  "start": 27.37,
+  "end": 27.57
+ },
+ {
+  "word": "one-sided",
+  "start": 27.57,
+  "end": 28.39
+ },
+ {
+  "word": "MVP",
+  "start": 28.39,
+  "end": 28.82
+ },
+ {
+  "word": "win",
+  "start": 28.82,
+  "end": 29.1
+ },
+ {
+  "word": "since",
+  "start": 29.1,
+  "end": 29.54
+ },
+ {
+  "word": "Sebastian",
+  "start": 29.54,
+  "end": 30.06
+ },
+ {
+  "word": "Giovinco",
+  "start": 30.06,
+  "end": 30.63
+ },
+ {
+  "word": "topped",
+  "start": 30.63,
+  "end": 30.89
+ },
+ {
+  "word": "80",
+  "start": 30.89,
+  "end": 31.31
+ },
+ {
+  "word": "percent",
+  "start": 31.31,
+  "end": 31.77
+ },
+ {
+  "word": "in",
+  "start": 31.77,
+  "end": 31.87
+ },
+ {
+  "word": "2015",
+  "start": 31.87,
+  "end": 32.58
+ },
+ {
+  "word": "The",
+  "start": 32.76,
+  "end": 32.83
+ },
+ {
+  "word": "numbers",
+  "start": 32.83,
+  "end": 33.19
+ },
+ {
+  "word": "behind",
+  "start": 33.19,
+  "end": 33.47
+ },
+ {
+  "word": "it",
+  "start": 33.47,
+  "end": 33.6
+ },
+ {
+  "word": "are",
+  "start": 33.6,
+  "end": 33.88
+ },
+ {
+  "word": "absurd",
+  "start": 33.97,
+  "end": 34.68
+ },
+ {
+  "word": "a",
+  "start": 34.68,
+  "end": 34.73
+ },
+ {
+  "word": "league-best",
+  "start": 34.73,
+  "end": 35.35
+ },
+ {
+  "word": "26",
+  "start": 35.35,
+  "end": 36.05
+ },
+ {
+  "word": "goals",
+  "start": 36.05,
+  "end": 36.39
+ },
+ {
+  "word": "in",
+  "start": 36.39,
+  "end": 36.48
+ },
+ {
+  "word": "31",
+  "start": 36.48,
+  "end": 37.0
+ },
+ {
+  "word": "matches",
+  "start": 37.0,
+  "end": 37.45
+ },
+ {
+  "word": "plus",
+  "start": 37.45,
+  "end": 37.86
+ },
+ {
+  "word": "17",
+  "start": 37.86,
+  "end": 38.33
+ },
+ {
+  "word": "assists",
+  "start": 38.33,
+  "end": 39.02
+ },
+ {
+  "word": "second-best",
+  "start": 39.02,
+  "end": 39.67
+ },
+ {
+  "word": "in",
+  "start": 39.67,
+  "end": 39.75
+ },
+ {
+  "word": "MLS",
+  "start": 39.75,
+  "end": 40.27
+ },
+ {
+  "word": "That",
+  "start": 40.42,
+  "end": 40.54
+ },
+ {
+  "word": "is",
+  "start": 40.54,
+  "end": 40.68
+ },
+ {
+  "word": "43",
+  "start": 40.68,
+  "end": 41.6
+ },
+ {
+  "word": "goal",
+  "start": 41.6,
+  "end": 41.84
+ },
+ {
+  "word": "contributions",
+  "start": 41.84,
+  "end": 42.59
+ },
+ {
+  "word": "12",
+  "start": 42.59,
+  "end": 43.05
+ },
+ {
+  "word": "more",
+  "start": 43.05,
+  "end": 43.24
+ },
+ {
+  "word": "than",
+  "start": 43.24,
+  "end": 43.36
+ },
+ {
+  "word": "anyone",
+  "start": 43.53,
+  "end": 43.9
+ },
+ {
+  "word": "else",
+  "start": 43.9,
+  "end": 44.19
+ },
+ {
+  "word": "and",
+  "start": 44.19,
+  "end": 44.42
+ },
+ {
+  "word": "the",
+  "start": 44.42,
+  "end": 44.49
+ },
+ {
+  "word": "third-most",
+  "start": 44.49,
+  "end": 45.26
+ },
+ {
+  "word": "in",
+  "start": 45.26,
+  "end": 45.36
+ },
+ {
+  "word": "a",
+  "start": 45.36,
+  "end": 45.41
+ },
+ {
+  "word": "single",
+  "start": 45.41,
+  "end": 45.91
+ },
+ {
+  "word": "MLS",
+  "start": 45.91,
+  "end": 46.35
+ },
+ {
+  "word": "season",
+  "start": 46.35,
+  "end": 46.65
+ },
+ {
+  "word": "ever",
+  "start": 46.79,
+  "end": 47.31
+ },
+ {
+  "word": "His",
+  "start": 47.31,
+  "end": 47.45
+ },
+ {
+  "word": "26",
+  "start": 47.45,
+  "end": 47.95
+ },
+ {
+  "word": "goals",
+  "start": 47.95,
+  "end": 48.25
+ },
+ {
+  "word": "also",
+  "start": 48.25,
+  "end": 48.72
+ },
+ {
+  "word": "won",
+  "start": 48.72,
+  "end": 48.93
+ },
+ {
+  "word": "the",
+  "start": 48.93,
+  "end": 48.99
+ },
+ {
+  "word": "Golden",
+  "start": 48.99,
+  "end": 49.4
+ },
+ {
+  "word": "Boot",
+  "start": 49.4,
+  "end": 49.68
+ },
+ {
+  "word": "again",
+  "start": 49.68,
+  "end": 50.16
+ },
+ {
+  "word": "making",
+  "start": 50.16,
+  "end": 50.43
+ },
+ {
+  "word": "him",
+  "start": 50.43,
+  "end": 50.52
+ },
+ {
+  "word": "the",
+  "start": 50.52,
+  "end": 50.59
+ },
+ {
+  "word": "first",
+  "start": 50.59,
+  "end": 51.04
+ },
+ {
+  "word": "player",
+  "start": 51.04,
+  "end": 51.35
+ },
+ {
+  "word": "to",
+  "start": 51.35,
+  "end": 51.45
+ },
+ {
+  "word": "win",
+  "start": 51.45,
+  "end": 51.64
+ },
+ {
+  "word": "it",
+  "start": 51.64,
+  "end": 51.74
+ },
+ {
+  "word": "in",
+  "start": 51.74,
+  "end": 51.89
+ },
+ {
+  "word": "back-to-back",
+  "start": 51.89,
+  "end": 52.56
+ },
+ {
+  "word": "seasons",
+  "start": 52.56,
+  "end": 53.02
+ },
+ {
+  "word": "But",
+  "start": 53.18,
+  "end": 53.54
+ },
+ {
+  "word": "here",
+  "start": 53.54,
+  "end": 53.77
+ },
+ {
+  "word": "is",
+  "start": 53.77,
+  "end": 53.86
+ },
+ {
+  "word": "the",
+  "start": 53.86,
+  "end": 53.93
+ },
+ {
+  "word": "twist",
+  "start": 53.93,
+  "end": 54.47
+ },
+ {
+  "word": "Inter",
+  "start": 54.47,
+  "end": 54.69
+ },
+ {
+  "word": "Miami",
+  "start": 54.69,
+  "end": 55.1
+ },
+ {
+  "word": "won",
+  "start": 55.1,
+  "end": 55.48
+ },
+ {
+  "word": "the",
+  "start": 55.48,
+  "end": 55.54
+ },
+ {
+  "word": "league",
+  "start": 55.54,
+  "end": 55.82
+ },
+ {
+  "word": "title",
+  "start": 55.82,
+  "end": 56.16
+ },
+ {
+  "word": "in",
+  "start": 56.16,
+  "end": 56.24
+ },
+ {
+  "word": "2025",
+  "start": 56.24,
+  "end": 57.15
+ },
+ {
+  "word": "then",
+  "start": 57.29,
+  "end": 57.58
+ },
+ {
+  "word": "flamed",
+  "start": 57.58,
+  "end": 58.15
+ },
+ {
+  "word": "out",
+  "start": 58.15,
+  "end": 58.38
+ },
+ {
+  "word": "in",
+  "start": 58.38,
+  "end": 58.48
+ },
+ {
+  "word": "Round",
+  "start": 58.48,
+  "end": 58.84
+ },
+ {
+  "word": "1",
+  "start": 58.84,
+  "end": 59.22
+ },
+ {
+  "word": "of",
+  "start": 59.22,
+  "end": 59.32
+ },
+ {
+  "word": "this",
+  "start": 59.32,
+  "end": 59.51
+ },
+ {
+  "word": "season's",
+  "start": 59.51,
+  "end": 59.81
+ },
+ {
+  "word": "playoffs",
+  "start": 59.81,
+  "end": 60.32
+ },
+ {
+  "word": "So",
+  "start": 60.48,
+  "end": 60.8
+ },
+ {
+  "word": "is",
+  "start": 60.92,
+  "end": 61.08
+ },
+ {
+  "word": "Messi",
+  "start": 61.08,
+  "end": 61.46
+ },
+ {
+  "word": "at",
+  "start": 61.46,
+  "end": 61.57
+ },
+ {
+  "word": "39",
+  "start": 61.57,
+  "end": 62.23
+ },
+ {
+  "word": "still",
+  "start": 62.23,
+  "end": 62.68
+ },
+ {
+  "word": "the",
+  "start": 62.68,
+  "end": 62.76
+ },
+ {
+  "word": "GOAT",
+  "start": 62.76,
+  "end": 63.27
+ },
+ {
+  "word": "or",
+  "start": 63.27,
+  "end": 63.74
+ },
+ {
+  "word": "is",
+  "start": 63.74,
+  "end": 63.91
+ },
+ {
+  "word": "MLS",
+  "start": 63.91,
+  "end": 64.32
+ },
+ {
+  "word": "just",
+  "start": 64.32,
+  "end": 64.56
+ },
+ {
+  "word": "too",
+  "start": 64.56,
+  "end": 64.92
+ },
+ {
+  "word": "easy",
+  "start": 64.92,
+  "end": 65.24
+ },
+ {
+  "word": "for",
+  "start": 65.24,
+  "end": 65.49
+ },
+ {
+  "word": "him",
+  "start": 65.49,
+  "end": 65.65
+ }
+]
