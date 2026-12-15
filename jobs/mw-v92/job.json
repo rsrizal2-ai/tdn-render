@@ -1,0 +1,32 @@
+{
+ "composition": "MwV92",
+ "durationInFrames": 880,
+ "fps": 30,
+ "height": 1280,
+ "job": "mw-v92",
+ "output": "market-wire-92-cloudflare-8-6-billion-deal.mp4",
+ "render": {
+  "concurrency": 3,
+  "gl": "swangle",
+  "scale": 1.5
+ },
+ "stills": {
+  "frames": [
+   15,
+   90,
+   150,
+   240,
+   330,
+   420,
+   510,
+   600,
+   690,
+   780,
+   840,
+   875
+  ],
+  "scale": 0.4
+ },
+ "video": "MARKET WIRE #92 - $8.6 Billion Cloudflare Deal Buyer Still Secret",
+ "width": 720
+}
