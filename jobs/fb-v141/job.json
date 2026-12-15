@@ -1,0 +1,12 @@
+{
+ "composition": "FbV141",
+ "durationInFrames": 856,
+ "fps": 30,
+ "height": 1280,
+ "job": "fb-v141",
+ "output": "fb-141-310-passengers-2-planes-collide-jfk.mp4",
+ "render": {"concurrency": 3, "gl": "swangle", "scale": 1.5},
+ "stills": {"frames": [10, 150, 260, 380, 470, 560, 650, 760, 840], "scale": 0.4},
+ "video": "FB REEL #141 - 310 Passengers - 2 Planes Collide at JFK (FB 22:00 slot, premake 16 Dec 2026)",
+ "width": 720
+}

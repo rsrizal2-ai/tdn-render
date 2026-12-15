@@ -1,0 +1,457 @@
+[
+ {
+  "word": "Three",
+  "start": 0.0,
+  "end": 0.24
+ },
+ {
+  "word": "hundred",
+  "start": 0.24,
+  "end": 0.51
+ },
+ {
+  "word": "ten",
+  "start": 0.51,
+  "end": 0.72
+ },
+ {
+  "word": "passengers",
+  "start": 0.72,
+  "end": 1.3
+ },
+ {
+  "word": "Two",
+  "start": 1.3,
+  "end": 1.62
+ },
+ {
+  "word": "planes",
+  "start": 1.62,
+  "end": 2.04
+ },
+ {
+  "word": "collided",
+  "start": 2.04,
+  "end": 2.58
+ },
+ {
+  "word": "on",
+  "start": 2.58,
+  "end": 2.73
+ },
+ {
+  "word": "the",
+  "start": 2.73,
+  "end": 2.79
+ },
+ {
+  "word": "ground",
+  "start": 2.79,
+  "end": 3.29
+ },
+ {
+  "word": "at",
+  "start": 3.29,
+  "end": 3.38
+ },
+ {
+  "word": "J",
+  "start": 3.38,
+  "end": 3.58
+ },
+ {
+  "word": "F",
+  "start": 3.58,
+  "end": 3.7
+ },
+ {
+  "word": "K",
+  "start": 3.7,
+  "end": 3.83
+ },
+ {
+  "word": "and",
+  "start": 3.83,
+  "end": 4.42
+ },
+ {
+  "word": "no",
+  "start": 4.42,
+  "end": 4.62
+ },
+ {
+  "word": "one",
+  "start": 4.62,
+  "end": 4.75
+ },
+ {
+  "word": "was",
+  "start": 4.75,
+  "end": 4.89
+ },
+ {
+  "word": "seriously",
+  "start": 4.89,
+  "end": 5.34
+ },
+ {
+  "word": "hurt",
+  "start": 5.34,
+  "end": 5.83
+ },
+ {
+  "word": "Just",
+  "start": 5.83,
+  "end": 6.01
+ },
+ {
+  "word": "after",
+  "start": 6.01,
+  "end": 6.2
+ },
+ {
+  "word": "midnight",
+  "start": 6.2,
+  "end": 6.71
+ },
+ {
+  "word": "an",
+  "start": 6.71,
+  "end": 6.99
+ },
+ {
+  "word": "El",
+  "start": 7.12,
+  "end": 7.35
+ },
+ {
+  "word": "Al",
+  "start": 7.35,
+  "end": 7.61
+ },
+ {
+  "word": "Boeing",
+  "start": 7.61,
+  "end": 8.07
+ },
+ {
+  "word": "seven",
+  "start": 8.07,
+  "end": 8.41
+ },
+ {
+  "word": "eighty-seven",
+  "start": 8.41,
+  "end": 9.06
+ },
+ {
+  "word": "bound",
+  "start": 9.06,
+  "end": 9.35
+ },
+ {
+  "word": "for",
+  "start": 9.35,
+  "end": 9.48
+ },
+ {
+  "word": "Tel",
+  "start": 9.48,
+  "end": 9.72
+ },
+ {
+  "word": "Aviv",
+  "start": 9.72,
+  "end": 10.08
+ },
+ {
+  "word": "was",
+  "start": 10.33,
+  "end": 10.5
+ },
+ {
+  "word": "being",
+  "start": 10.5,
+  "end": 10.7
+ },
+ {
+  "word": "pushed",
+  "start": 10.7,
+  "end": 10.99
+ },
+ {
+  "word": "back",
+  "start": 10.99,
+  "end": 11.36
+ },
+ {
+  "word": "when",
+  "start": 11.36,
+  "end": 11.63
+ },
+ {
+  "word": "its",
+  "start": 11.63,
+  "end": 11.84
+ },
+ {
+  "word": "tail",
+  "start": 11.84,
+  "end": 12.22
+ },
+ {
+  "word": "struck",
+  "start": 12.22,
+  "end": 12.53
+ },
+ {
+  "word": "a",
+  "start": 12.53,
+  "end": 12.68
+ },
+ {
+  "word": "Delta",
+  "start": 12.68,
+  "end": 13.03
+ },
+ {
+  "word": "Connection",
+  "start": 13.03,
+  "end": 13.51
+ },
+ {
+  "word": "jet",
+  "start": 13.51,
+  "end": 13.75
+ },
+ {
+  "word": "heading",
+  "start": 13.75,
+  "end": 13.96
+ },
+ {
+  "word": "to",
+  "start": 13.96,
+  "end": 14.04
+ },
+ {
+  "word": "Buffalo",
+  "start": 14.04,
+  "end": 14.6
+ },
+ {
+  "word": "Three",
+  "start": 14.72,
+  "end": 15.05
+ },
+ {
+  "word": "people",
+  "start": 15.05,
+  "end": 15.36
+ },
+ {
+  "word": "had",
+  "start": 15.36,
+  "end": 15.66
+ },
+ {
+  "word": "minor",
+  "start": 15.66,
+  "end": 16.06
+ },
+ {
+  "word": "injuries",
+  "start": 16.06,
+  "end": 16.57
+ },
+ {
+  "word": "and",
+  "start": 16.57,
+  "end": 16.79
+ },
+ {
+  "word": "refused",
+  "start": 16.79,
+  "end": 17.18
+ },
+ {
+  "word": "treatment",
+  "start": 17.18,
+  "end": 17.71
+ },
+ {
+  "word": "Both",
+  "start": 17.71,
+  "end": 18.02
+ },
+ {
+  "word": "flights",
+  "start": 18.02,
+  "end": 18.28
+ },
+ {
+  "word": "were",
+  "start": 18.28,
+  "end": 18.37
+ },
+ {
+  "word": "cancelled",
+  "start": 18.37,
+  "end": 18.99
+ },
+ {
+  "word": "passengers",
+  "start": 18.99,
+  "end": 19.51
+ },
+ {
+  "word": "were",
+  "start": 19.51,
+  "end": 19.6
+ },
+ {
+  "word": "bused",
+  "start": 19.6,
+  "end": 19.92
+ },
+ {
+  "word": "back",
+  "start": 19.92,
+  "end": 20.18
+ },
+ {
+  "word": "to",
+  "start": 20.18,
+  "end": 20.26
+ },
+ {
+  "word": "the",
+  "start": 20.26,
+  "end": 20.33
+ },
+ {
+  "word": "terminal",
+  "start": 20.33,
+  "end": 20.89
+ },
+ {
+  "word": "and",
+  "start": 21.14,
+  "end": 21.46
+ },
+ {
+  "word": "J",
+  "start": 21.46,
+  "end": 21.64
+ },
+ {
+  "word": "F",
+  "start": 21.64,
+  "end": 21.73
+ },
+ {
+  "word": "K",
+  "start": 21.73,
+  "end": 21.92
+ },
+ {
+  "word": "kept",
+  "start": 21.92,
+  "end": 22.26
+ },
+ {
+  "word": "operating",
+  "start": 22.26,
+  "end": 22.72
+ },
+ {
+  "word": "normally",
+  "start": 22.72,
+  "end": 23.15
+ },
+ {
+  "word": "The",
+  "start": 23.29,
+  "end": 23.42
+ },
+ {
+  "word": "F",
+  "start": 23.42,
+  "end": 23.56
+ },
+ {
+  "word": "A",
+  "start": 23.56,
+  "end": 23.68
+ },
+ {
+  "word": "A",
+  "start": 23.68,
+  "end": 23.89
+ },
+ {
+  "word": "is",
+  "start": 23.89,
+  "end": 24.02
+ },
+ {
+  "word": "now",
+  "start": 24.02,
+  "end": 24.3
+ },
+ {
+  "word": "investigating",
+  "start": 24.3,
+  "end": 25.04
+ },
+ {
+  "word": "How",
+  "start": 25.2,
+  "end": 25.4
+ },
+ {
+  "word": "do",
+  "start": 25.4,
+  "end": 25.53
+ },
+ {
+  "word": "two",
+  "start": 25.53,
+  "end": 25.92
+ },
+ {
+  "word": "jets",
+  "start": 25.92,
+  "end": 26.23
+ },
+ {
+  "word": "collide",
+  "start": 26.23,
+  "end": 26.83
+ },
+ {
+  "word": "before",
+  "start": 26.83,
+  "end": 27.1
+ },
+ {
+  "word": "even",
+  "start": 27.1,
+  "end": 27.31
+ },
+ {
+  "word": "leaving",
+  "start": 27.31,
+  "end": 27.73
+ },
+ {
+  "word": "the",
+  "start": 27.73,
+  "end": 27.8
+ },
+ {
+  "word": "ground",
+  "start": 27.8,
+  "end": 28.46
+ }
+]
