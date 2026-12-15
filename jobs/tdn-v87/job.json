@@ -5,8 +5,27 @@
  "height": 1280,
  "job": "tdn-v87",
  "output": "tdn-87-80-agencies-nasa-reportedly-hacked-by-ai.mp4",
- "render": {"concurrency": 3, "gl": "swangle", "scale": 1.5},
- "stills": {"frames": [15, 90, 300, 540, 800, 1100, 1400, 1650, 1900, 2050, 2130], "scale": 0.4},
- "video": "TDN #87 — 80 Agencies, NASA Reportedly Hacked by AI (SHORT 10:00, premake 16 Dec 2026)",
+ "render": {
+  "concurrency": 2,
+  "gl": "swangle",
+  "scale": 1.5
+ },
+ "stills": {
+  "frames": [
+   15,
+   90,
+   300,
+   540,
+   800,
+   1100,
+   1400,
+   1650,
+   1900,
+   2050,
+   2130
+  ],
+  "scale": 0.4
+ },
+ "video": "TDN #87 \u2014 80 Agencies, NASA Reportedly Hacked by AI (SHORT 10:00, premake 16 Dec 2026)",
  "width": 720
 }

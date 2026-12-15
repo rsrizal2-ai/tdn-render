@@ -76,7 +76,7 @@ jobs:
           mkdir -p ../out
           npx remotion render "${{ steps.job.outputs.comp }}" "../out/${{ steps.job.outputs.output }}" \
             --scale="${{ steps.job.outputs.scale }}" --gl="${{ steps.job.outputs.gl }}" \
-            --concurrency="${{ steps.job.outputs.concurrency }}" --codec=h264
+            --concurrency="${{ steps.job.outputs.concurrency }}" --codec=h264 --timeout=120000
           ls -la ../out
 
       - name: Upload artifact
