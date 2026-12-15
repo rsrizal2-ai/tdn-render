@@ -1,0 +1,767 @@
+[
+ {
+  "word": "Two",
+  "start": 0.0,
+  "end": 0.15
+ },
+ {
+  "word": "men",
+  "start": 0.15,
+  "end": 0.33
+ },
+ {
+  "word": "captured",
+  "start": 0.33,
+  "end": 0.68
+ },
+ {
+  "word": "forty",
+  "start": 0.68,
+  "end": 1.04
+ },
+ {
+  "word": "two",
+  "start": 1.04,
+  "end": 1.23
+ },
+ {
+  "word": "prisoners",
+  "start": 1.23,
+  "end": 1.74
+ },
+ {
+  "word": "One",
+  "start": 1.74,
+  "end": 1.94
+ },
+ {
+  "word": "of",
+  "start": 1.94,
+  "end": 2.0
+ },
+ {
+  "word": "them",
+  "start": 2.0,
+  "end": 2.19
+ },
+ {
+  "word": "carried",
+  "start": 2.19,
+  "end": 2.43
+ },
+ {
+  "word": "a",
+  "start": 2.43,
+  "end": 2.46
+ },
+ {
+  "word": "sword",
+  "start": 2.46,
+  "end": 2.94
+ },
+ {
+  "word": "His",
+  "start": 2.94,
+  "end": 3.05
+ },
+ {
+  "word": "name",
+  "start": 3.05,
+  "end": 3.21
+ },
+ {
+  "word": "was",
+  "start": 3.21,
+  "end": 3.34
+ },
+ {
+  "word": "Jack",
+  "start": 3.34,
+  "end": 3.66
+ },
+ {
+  "word": "Churchill",
+  "start": 3.66,
+  "end": 4.2
+ },
+ {
+  "word": "His",
+  "start": 4.2,
+  "end": 4.31
+ },
+ {
+  "word": "men",
+  "start": 4.31,
+  "end": 4.49
+ },
+ {
+  "word": "called",
+  "start": 4.49,
+  "end": 4.7
+ },
+ {
+  "word": "him",
+  "start": 4.7,
+  "end": 4.98
+ },
+ {
+  "word": "Mad",
+  "start": 4.98,
+  "end": 5.39
+ },
+ {
+  "word": "Jack",
+  "start": 5.39,
+  "end": 5.88
+ },
+ {
+  "word": "In",
+  "start": 5.88,
+  "end": 5.99
+ },
+ {
+  "word": "World",
+  "start": 5.99,
+  "end": 6.13
+ },
+ {
+  "word": "War",
+  "start": 6.13,
+  "end": 6.26
+ },
+ {
+  "word": "Two",
+  "start": 6.26,
+  "end": 6.53
+ },
+ {
+  "word": "he",
+  "start": 6.53,
+  "end": 6.69
+ },
+ {
+  "word": "went",
+  "start": 6.69,
+  "end": 6.9
+ },
+ {
+  "word": "into",
+  "start": 6.9,
+  "end": 7.02
+ },
+ {
+  "word": "action",
+  "start": 7.02,
+  "end": 7.2
+ },
+ {
+  "word": "with",
+  "start": 7.2,
+  "end": 7.29
+ },
+ {
+  "word": "a",
+  "start": 7.29,
+  "end": 7.32
+ },
+ {
+  "word": "broadsword",
+  "start": 7.32,
+  "end": 8.06
+ },
+ {
+  "word": "a",
+  "start": 8.06,
+  "end": 8.09
+ },
+ {
+  "word": "longbow",
+  "start": 8.09,
+  "end": 8.7
+ },
+ {
+  "word": "and",
+  "start": 8.7,
+  "end": 8.9
+ },
+ {
+  "word": "bagpipes",
+  "start": 8.9,
+  "end": 9.57
+ },
+ {
+  "word": "In",
+  "start": 9.7,
+  "end": 9.8
+ },
+ {
+  "word": "Norway",
+  "start": 9.8,
+  "end": 10.23
+ },
+ {
+  "word": "in",
+  "start": 10.23,
+  "end": 10.35
+ },
+ {
+  "word": "nineteen",
+  "start": 10.35,
+  "end": 10.66
+ },
+ {
+  "word": "forty",
+  "start": 10.66,
+  "end": 10.87
+ },
+ {
+  "word": "one",
+  "start": 10.87,
+  "end": 11.11
+ },
+ {
+  "word": "he",
+  "start": 11.23,
+  "end": 11.31
+ },
+ {
+  "word": "led",
+  "start": 11.31,
+  "end": 11.46
+ },
+ {
+  "word": "a",
+  "start": 11.46,
+  "end": 11.49
+ },
+ {
+  "word": "landing",
+  "start": 11.49,
+  "end": 11.95
+ },
+ {
+  "word": "playing",
+  "start": 11.95,
+  "end": 12.16
+ },
+ {
+  "word": "the",
+  "start": 12.16,
+  "end": 12.22
+ },
+ {
+  "word": "pipes",
+  "start": 12.22,
+  "end": 12.62
+ },
+ {
+  "word": "then",
+  "start": 12.62,
+  "end": 12.88
+ },
+ {
+  "word": "drew",
+  "start": 12.88,
+  "end": 13.09
+ },
+ {
+  "word": "his",
+  "start": 13.09,
+  "end": 13.18
+ },
+ {
+  "word": "sword",
+  "start": 13.18,
+  "end": 13.62
+ },
+ {
+  "word": "Asked",
+  "start": 13.62,
+  "end": 13.84
+ },
+ {
+  "word": "why",
+  "start": 13.84,
+  "end": 14.21
+ },
+ {
+  "word": "he",
+  "start": 14.21,
+  "end": 14.42
+ },
+ {
+  "word": "said",
+  "start": 14.42,
+  "end": 14.71
+ },
+ {
+  "word": "an",
+  "start": 14.71,
+  "end": 14.82
+ },
+ {
+  "word": "officer",
+  "start": 14.82,
+  "end": 15.18
+ },
+ {
+  "word": "without",
+  "start": 15.18,
+  "end": 15.37
+ },
+ {
+  "word": "his",
+  "start": 15.37,
+  "end": 15.49
+ },
+ {
+  "word": "sword",
+  "start": 15.49,
+  "end": 15.75
+ },
+ {
+  "word": "was",
+  "start": 15.75,
+  "end": 15.9
+ },
+ {
+  "word": "improperly",
+  "start": 15.99,
+  "end": 16.55
+ },
+ {
+  "word": "dressed",
+  "start": 16.55,
+  "end": 17.15
+ },
+ {
+  "word": "Italy",
+  "start": 17.15,
+  "end": 17.44
+ },
+ {
+  "word": "nineteen",
+  "start": 17.44,
+  "end": 17.73
+ },
+ {
+  "word": "forty",
+  "start": 17.73,
+  "end": 17.94
+ },
+ {
+  "word": "three",
+  "start": 17.94,
+  "end": 18.18
+ },
+ {
+  "word": "Churchill",
+  "start": 18.18,
+  "end": 18.71
+ },
+ {
+  "word": "and",
+  "start": 18.71,
+  "end": 18.88
+ },
+ {
+  "word": "one",
+  "start": 18.88,
+  "end": 19.02
+ },
+ {
+  "word": "corporal",
+  "start": 19.02,
+  "end": 19.41
+ },
+ {
+  "word": "slipped",
+  "start": 19.41,
+  "end": 19.73
+ },
+ {
+  "word": "into",
+  "start": 19.73,
+  "end": 19.9
+ },
+ {
+  "word": "a",
+  "start": 19.9,
+  "end": 19.95
+ },
+ {
+  "word": "German",
+  "start": 19.95,
+  "end": 20.28
+ },
+ {
+  "word": "held",
+  "start": 20.28,
+  "end": 20.51
+ },
+ {
+  "word": "town",
+  "start": 20.51,
+  "end": 20.75
+ },
+ {
+  "word": "at",
+  "start": 20.75,
+  "end": 20.81
+ },
+ {
+  "word": "night",
+  "start": 20.81,
+  "end": 21.21
+ },
+ {
+  "word": "Post",
+  "start": 21.21,
+  "end": 21.54
+ },
+ {
+  "word": "by",
+  "start": 21.54,
+  "end": 21.66
+ },
+ {
+  "word": "post",
+  "start": 21.66,
+  "end": 22.17
+ },
+ {
+  "word": "hands",
+  "start": 22.17,
+  "end": 22.51
+ },
+ {
+  "word": "went",
+  "start": 22.51,
+  "end": 22.69
+ },
+ {
+  "word": "up",
+  "start": 22.69,
+  "end": 22.93
+ },
+ {
+  "word": "They",
+  "start": 22.93,
+  "end": 23.05
+ },
+ {
+  "word": "marched",
+  "start": 23.05,
+  "end": 23.41
+ },
+ {
+  "word": "out",
+  "start": 23.41,
+  "end": 23.55
+ },
+ {
+  "word": "with",
+  "start": 23.55,
+  "end": 23.66
+ },
+ {
+  "word": "forty",
+  "start": 23.66,
+  "end": 24.07
+ },
+ {
+  "word": "two",
+  "start": 24.07,
+  "end": 24.29
+ },
+ {
+  "word": "prisoners",
+  "start": 24.29,
+  "end": 24.87
+ },
+ {
+  "word": "including",
+  "start": 24.87,
+  "end": 25.13
+ },
+ {
+  "word": "a",
+  "start": 25.13,
+  "end": 25.17
+ },
+ {
+  "word": "mortar",
+  "start": 25.17,
+  "end": 25.56
+ },
+ {
+  "word": "squad",
+  "start": 25.56,
+  "end": 26.04
+ },
+ {
+  "word": "Then",
+  "start": 26.04,
+  "end": 26.37
+ },
+ {
+  "word": "Churchill",
+  "start": 26.37,
+  "end": 26.66
+ },
+ {
+  "word": "went",
+  "start": 26.66,
+  "end": 26.86
+ },
+ {
+  "word": "back",
+  "start": 26.86,
+  "end": 27.14
+ },
+ {
+  "word": "for",
+  "start": 27.14,
+  "end": 27.21
+ },
+ {
+  "word": "the",
+  "start": 27.21,
+  "end": 27.28
+ },
+ {
+  "word": "sword",
+  "start": 27.28,
+  "end": 27.63
+ },
+ {
+  "word": "he",
+  "start": 27.63,
+  "end": 27.69
+ },
+ {
+  "word": "had",
+  "start": 27.69,
+  "end": 27.79
+ },
+ {
+  "word": "lost",
+  "start": 27.79,
+  "end": 28.03
+ },
+ {
+  "word": "in",
+  "start": 28.03,
+  "end": 28.09
+ },
+ {
+  "word": "the",
+  "start": 28.09,
+  "end": 28.15
+ },
+ {
+  "word": "fighting",
+  "start": 28.15,
+  "end": 28.6
+ },
+ {
+  "word": "A",
+  "start": 28.6,
+  "end": 28.69
+ },
+ {
+  "word": "year",
+  "start": 28.69,
+  "end": 28.85
+ },
+ {
+  "word": "later",
+  "start": 28.85,
+  "end": 29.14
+ },
+ {
+  "word": "grenades",
+  "start": 29.14,
+  "end": 29.69
+ },
+ {
+  "word": "knocked",
+  "start": 29.69,
+  "end": 29.98
+ },
+ {
+  "word": "him",
+  "start": 29.98,
+  "end": 30.08
+ },
+ {
+  "word": "unconscious",
+  "start": 30.08,
+  "end": 30.61
+ },
+ {
+  "word": "and",
+  "start": 30.61,
+  "end": 30.78
+ },
+ {
+  "word": "he",
+  "start": 30.78,
+  "end": 30.85
+ },
+ {
+  "word": "was",
+  "start": 30.85,
+  "end": 30.97
+ },
+ {
+  "word": "captured",
+  "start": 30.97,
+  "end": 31.54
+ },
+ {
+  "word": "In",
+  "start": 31.54,
+  "end": 31.63
+ },
+ {
+  "word": "Sachsenhausen",
+  "start": 31.63,
+  "end": 32.28
+ },
+ {
+  "word": "he",
+  "start": 32.28,
+  "end": 32.45
+ },
+ {
+  "word": "tunnelled",
+  "start": 32.45,
+  "end": 32.9
+ },
+ {
+  "word": "out",
+  "start": 32.9,
+  "end": 33.09
+ },
+ {
+  "word": "but",
+  "start": 33.09,
+  "end": 33.35
+ },
+ {
+  "word": "was",
+  "start": 33.35,
+  "end": 33.53
+ },
+ {
+  "word": "recaptured",
+  "start": 33.53,
+  "end": 34.24
+ },
+ {
+  "word": "In",
+  "start": 34.24,
+  "end": 34.3
+ },
+ {
+  "word": "nineteen",
+  "start": 34.3,
+  "end": 34.57
+ },
+ {
+  "word": "forty",
+  "start": 34.57,
+  "end": 34.75
+ },
+ {
+  "word": "five",
+  "start": 34.75,
+  "end": 35.11
+ },
+ {
+  "word": "he",
+  "start": 35.11,
+  "end": 35.27
+ },
+ {
+  "word": "escaped",
+  "start": 35.27,
+  "end": 35.64
+ },
+ {
+  "word": "again",
+  "start": 35.64,
+  "end": 35.96
+ },
+ {
+  "word": "crossed",
+  "start": 35.96,
+  "end": 36.37
+ },
+ {
+  "word": "the",
+  "start": 36.37,
+  "end": 36.48
+ },
+ {
+  "word": "Alps",
+  "start": 36.48,
+  "end": 36.76
+ },
+ {
+  "word": "and",
+  "start": 36.76,
+  "end": 36.95
+ },
+ {
+  "word": "reached",
+  "start": 36.95,
+  "end": 37.17
+ },
+ {
+  "word": "American",
+  "start": 37.17,
+  "end": 37.59
+ },
+ {
+  "word": "troops",
+  "start": 37.59,
+  "end": 37.94
+ },
+ {
+  "word": "Forty",
+  "start": 38.07,
+  "end": 38.43
+ },
+ {
+  "word": "two",
+  "start": 38.43,
+  "end": 38.64
+ },
+ {
+  "word": "prisoners",
+  "start": 38.64,
+  "end": 39.09
+ },
+ {
+  "word": "One",
+  "start": 39.2,
+  "end": 39.54
+ },
+ {
+  "word": "sword",
+  "start": 39.54,
+  "end": 40.0
+ },
+ {
+  "word": "Mad",
+  "start": 40.0,
+  "end": 40.46
+ },
+ {
+  "word": "Jack",
+  "start": 40.46,
+  "end": 40.93
+ }
+]
