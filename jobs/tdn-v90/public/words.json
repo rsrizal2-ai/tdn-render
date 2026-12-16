@@ -1,0 +1,922 @@
+[
+ {
+  "word": "Nikola",
+  "start": 0.06,
+  "end": 0.42
+ },
+ {
+  "word": "Jokic",
+  "start": 0.42,
+  "end": 0.85
+ },
+ {
+  "word": "kicked",
+  "start": 0.85,
+  "end": 1.31
+ },
+ {
+  "word": "Ja",
+  "start": 1.31,
+  "end": 1.57
+ },
+ {
+  "word": "Morant",
+  "start": 1.57,
+  "end": 1.98
+ },
+ {
+  "word": "below",
+  "start": 1.98,
+  "end": 2.48
+ },
+ {
+  "word": "the",
+  "start": 2.48,
+  "end": 2.55
+ },
+ {
+  "word": "waist",
+  "start": 2.55,
+  "end": 3.0
+ },
+ {
+  "word": "and",
+  "start": 3.0,
+  "end": 3.37
+ },
+ {
+  "word": "somehow",
+  "start": 3.37,
+  "end": 3.73
+ },
+ {
+  "word": "both",
+  "start": 3.73,
+  "end": 4.15
+ },
+ {
+  "word": "superstars",
+  "start": 4.15,
+  "end": 4.78
+ },
+ {
+  "word": "got",
+  "start": 4.78,
+  "end": 4.96
+ },
+ {
+  "word": "thrown",
+  "start": 4.96,
+  "end": 5.41
+ },
+ {
+  "word": "out",
+  "start": 5.41,
+  "end": 5.82
+ },
+ {
+  "word": "It",
+  "start": 5.82,
+  "end": 5.95
+ },
+ {
+  "word": "happened",
+  "start": 5.95,
+  "end": 6.31
+ },
+ {
+  "word": "Tuesday",
+  "start": 6.31,
+  "end": 6.64
+ },
+ {
+  "word": "night",
+  "start": 6.64,
+  "end": 6.9
+ },
+ {
+  "word": "in",
+  "start": 6.9,
+  "end": 7.02
+ },
+ {
+  "word": "Portland",
+  "start": 7.02,
+  "end": 7.53
+ },
+ {
+  "word": "with",
+  "start": 7.53,
+  "end": 7.79
+ },
+ {
+  "word": "Denver",
+  "start": 7.79,
+  "end": 8.28
+ },
+ {
+  "word": "beating",
+  "start": 8.28,
+  "end": 8.69
+ },
+ {
+  "word": "the",
+  "start": 8.69,
+  "end": 8.75
+ },
+ {
+  "word": "Trail",
+  "start": 8.75,
+  "end": 9.01
+ },
+ {
+  "word": "Blazers",
+  "start": 9.01,
+  "end": 9.4
+ },
+ {
+  "word": "120",
+  "start": 9.4,
+  "end": 10.32
+ },
+ {
+  "word": "to",
+  "start": 10.32,
+  "end": 10.44
+ },
+ {
+  "word": "111",
+  "start": 10.44,
+  "end": 11.29
+ },
+ {
+  "word": "and",
+  "start": 11.29,
+  "end": 11.52
+ },
+ {
+  "word": "just",
+  "start": 11.52,
+  "end": 11.71
+ },
+ {
+  "word": "two",
+  "start": 11.71,
+  "end": 11.96
+ },
+ {
+  "word": "minutes",
+  "start": 11.96,
+  "end": 12.29
+ },
+ {
+  "word": "forty-five",
+  "start": 12.29,
+  "end": 12.82
+ },
+ {
+  "word": "seconds",
+  "start": 12.82,
+  "end": 13.19
+ },
+ {
+  "word": "left",
+  "start": 13.19,
+  "end": 13.63
+ },
+ {
+  "word": "Minutes",
+  "start": 13.63,
+  "end": 14.07
+ },
+ {
+  "word": "earlier",
+  "start": 14.07,
+  "end": 14.56
+ },
+ {
+  "word": "Morant",
+  "start": 14.56,
+  "end": 15.0
+ },
+ {
+  "word": "reportedly",
+  "start": 15.0,
+  "end": 15.6
+ },
+ {
+  "word": "shoved",
+  "start": 15.6,
+  "end": 16.05
+ },
+ {
+  "word": "Jokic",
+  "start": 16.05,
+  "end": 16.44
+ },
+ {
+  "word": "in",
+  "start": 16.44,
+  "end": 16.52
+ },
+ {
+  "word": "the",
+  "start": 16.52,
+  "end": 16.6
+ },
+ {
+  "word": "back",
+  "start": 16.6,
+  "end": 17.17
+ },
+ {
+  "word": "Jokic",
+  "start": 17.17,
+  "end": 17.51
+ },
+ {
+  "word": "fell",
+  "start": 17.51,
+  "end": 17.93
+ },
+ {
+  "word": "and",
+  "start": 17.93,
+  "end": 18.16
+ },
+ {
+  "word": "his",
+  "start": 18.16,
+  "end": 18.3
+ },
+ {
+  "word": "leg",
+  "start": 18.3,
+  "end": 18.58
+ },
+ {
+  "word": "swung",
+  "start": 18.58,
+  "end": 19.13
+ },
+ {
+  "word": "back",
+  "start": 19.13,
+  "end": 19.47
+ },
+ {
+  "word": "into",
+  "start": 19.47,
+  "end": 19.66
+ },
+ {
+  "word": "Morant's",
+  "start": 19.66,
+  "end": 20.03
+ },
+ {
+  "word": "groin",
+  "start": 20.03,
+  "end": 20.51
+ },
+ {
+  "word": "Was",
+  "start": 20.7,
+  "end": 20.82
+ },
+ {
+  "word": "it",
+  "start": 20.82,
+  "end": 20.88
+ },
+ {
+  "word": "intentional",
+  "start": 20.88,
+  "end": 21.68
+ },
+ {
+  "word": "Nobody",
+  "start": 21.68,
+  "end": 22.16
+ },
+ {
+  "word": "can",
+  "start": 22.16,
+  "end": 22.3
+ },
+ {
+  "word": "prove",
+  "start": 22.3,
+  "end": 22.65
+ },
+ {
+  "word": "that",
+  "start": 22.65,
+  "end": 22.94
+ },
+ {
+  "word": "and",
+  "start": 22.94,
+  "end": 23.25
+ },
+ {
+  "word": "officials",
+  "start": 23.25,
+  "end": 23.61
+ },
+ {
+  "word": "said",
+  "start": 23.61,
+  "end": 23.78
+ },
+ {
+  "word": "the",
+  "start": 23.78,
+  "end": 23.84
+ },
+ {
+  "word": "kick",
+  "start": 23.84,
+  "end": 24.14
+ },
+ {
+  "word": "could",
+  "start": 24.14,
+  "end": 24.34
+ },
+ {
+  "word": "not",
+  "start": 24.34,
+  "end": 24.73
+ },
+ {
+  "word": "even",
+  "start": 24.73,
+  "end": 24.97
+ },
+ {
+  "word": "be",
+  "start": 24.97,
+  "end": 25.11
+ },
+ {
+  "word": "reviewed",
+  "start": 25.11,
+  "end": 25.8
+ },
+ {
+  "word": "Then",
+  "start": 25.8,
+  "end": 26.12
+ },
+ {
+  "word": "on",
+  "start": 26.12,
+  "end": 26.36
+ },
+ {
+  "word": "an",
+  "start": 26.36,
+  "end": 26.56
+ },
+ {
+  "word": "inbound",
+  "start": 26.56,
+  "end": 27.02
+ },
+ {
+  "word": "play",
+  "start": 27.02,
+  "end": 27.28
+ },
+ {
+  "word": "near",
+  "start": 27.28,
+  "end": 27.41
+ },
+ {
+  "word": "the",
+  "start": 27.41,
+  "end": 27.51
+ },
+ {
+  "word": "bench",
+  "start": 27.51,
+  "end": 28.06
+ },
+ {
+  "word": "they",
+  "start": 28.06,
+  "end": 28.16
+ },
+ {
+  "word": "tangled",
+  "start": 28.16,
+  "end": 28.57
+ },
+ {
+  "word": "again",
+  "start": 28.57,
+  "end": 29.16
+ },
+ {
+  "word": "Morant",
+  "start": 29.16,
+  "end": 29.55
+ },
+ {
+  "word": "reportedly",
+  "start": 29.55,
+  "end": 30.01
+ },
+ {
+  "word": "slapped",
+  "start": 30.01,
+  "end": 30.69
+ },
+ {
+  "word": "and",
+  "start": 30.69,
+  "end": 30.86
+ },
+ {
+  "word": "pushed",
+  "start": 30.86,
+  "end": 31.36
+ },
+ {
+  "word": "at",
+  "start": 31.36,
+  "end": 31.44
+ },
+ {
+  "word": "Jokic's",
+  "start": 31.44,
+  "end": 31.91
+ },
+ {
+  "word": "face",
+  "start": 31.91,
+  "end": 32.26
+ },
+ {
+  "word": "teammates",
+  "start": 32.41,
+  "end": 32.96
+ },
+ {
+  "word": "and",
+  "start": 32.96,
+  "end": 33.1
+ },
+ {
+  "word": "coaches",
+  "start": 33.1,
+  "end": 33.53
+ },
+ {
+  "word": "rushed",
+  "start": 33.53,
+  "end": 33.86
+ },
+ {
+  "word": "in",
+  "start": 33.86,
+  "end": 34.08
+ },
+ {
+  "word": "and",
+  "start": 34.08,
+  "end": 34.39
+ },
+ {
+  "word": "both",
+  "start": 34.39,
+  "end": 34.71
+ },
+ {
+  "word": "men",
+  "start": 34.71,
+  "end": 35.0
+ },
+ {
+  "word": "got",
+  "start": 35.0,
+  "end": 35.25
+ },
+ {
+  "word": "technical",
+  "start": 35.25,
+  "end": 35.72
+ },
+ {
+  "word": "fouls",
+  "start": 35.72,
+  "end": 36.21
+ },
+ {
+  "word": "and",
+  "start": 36.21,
+  "end": 36.58
+ },
+ {
+  "word": "ejections",
+  "start": 36.58,
+  "end": 37.2
+ },
+ {
+  "word": "Jokic",
+  "start": 37.38,
+  "end": 37.69
+ },
+ {
+  "word": "had",
+  "start": 37.69,
+  "end": 37.92
+ },
+ {
+  "word": "30",
+  "start": 37.92,
+  "end": 38.28
+ },
+ {
+  "word": "points",
+  "start": 38.28,
+  "end": 38.72
+ },
+ {
+  "word": "five",
+  "start": 38.72,
+  "end": 39.05
+ },
+ {
+  "word": "rebounds",
+  "start": 39.05,
+  "end": 39.55
+ },
+ {
+  "word": "and",
+  "start": 39.55,
+  "end": 39.66
+ },
+ {
+  "word": "six",
+  "start": 39.66,
+  "end": 39.97
+ },
+ {
+  "word": "assists",
+  "start": 39.97,
+  "end": 40.47
+ },
+ {
+  "word": "Morant",
+  "start": 40.61,
+  "end": 40.97
+ },
+ {
+  "word": "had",
+  "start": 40.97,
+  "end": 41.2
+ },
+ {
+  "word": "21",
+  "start": 41.2,
+  "end": 41.89
+ },
+ {
+  "word": "seven",
+  "start": 41.89,
+  "end": 42.33
+ },
+ {
+  "word": "and",
+  "start": 42.33,
+  "end": 42.45
+ },
+ {
+  "word": "four",
+  "start": 42.45,
+  "end": 43.05
+ },
+ {
+  "word": "It",
+  "start": 43.05,
+  "end": 43.14
+ },
+ {
+  "word": "was",
+  "start": 43.14,
+  "end": 43.29
+ },
+ {
+  "word": "Jokic's",
+  "start": 43.29,
+  "end": 43.74
+ },
+ {
+  "word": "tenth",
+  "start": 43.74,
+  "end": 44.27
+ },
+ {
+  "word": "career",
+  "start": 44.27,
+  "end": 44.66
+ },
+ {
+  "word": "ejection",
+  "start": 44.66,
+  "end": 45.26
+ },
+ {
+  "word": "his",
+  "start": 45.26,
+  "end": 45.42
+ },
+ {
+  "word": "first",
+  "start": 45.42,
+  "end": 45.88
+ },
+ {
+  "word": "since",
+  "start": 45.88,
+  "end": 46.17
+ },
+ {
+  "word": "the",
+  "start": 46.17,
+  "end": 46.36
+ },
+ {
+  "word": "2023-24",
+  "start": 46.36,
+  "end": 47.64
+ },
+ {
+  "word": "season",
+  "start": 47.64,
+  "end": 48.02
+ },
+ {
+  "word": "and",
+  "start": 48.02,
+  "end": 48.27
+ },
+ {
+  "word": "Morant's",
+  "start": 48.27,
+  "end": 48.69
+ },
+ {
+  "word": "sixth",
+  "start": 48.69,
+  "end": 49.26
+ },
+ {
+  "word": "Afterward",
+  "start": 49.42,
+  "end": 50.12
+ },
+ {
+  "word": "Jokic",
+  "start": 50.12,
+  "end": 50.49
+ },
+ {
+  "word": "said",
+  "start": 50.49,
+  "end": 50.72
+ },
+ {
+  "word": "quote",
+  "start": 50.72,
+  "end": 51.21
+ },
+ {
+  "word": "I",
+  "start": 51.21,
+  "end": 51.3
+ },
+ {
+  "word": "just",
+  "start": 51.3,
+  "end": 51.5
+ },
+ {
+  "word": "want",
+  "start": 51.5,
+  "end": 51.74
+ },
+ {
+  "word": "to",
+  "start": 51.74,
+  "end": 51.8
+ },
+ {
+  "word": "know",
+  "start": 51.8,
+  "end": 51.89
+ },
+ {
+  "word": "why",
+  "start": 51.89,
+  "end": 52.59
+ },
+ {
+  "word": "I",
+  "start": 52.59,
+  "end": 52.69
+ },
+ {
+  "word": "was",
+  "start": 52.69,
+  "end": 52.89
+ },
+ {
+  "word": "ejected",
+  "start": 52.89,
+  "end": 53.4
+ },
+ {
+  "word": "Morant",
+  "start": 53.58,
+  "end": 53.91
+ },
+ {
+  "word": "claimed",
+  "start": 53.91,
+  "end": 54.21
+ },
+ {
+  "word": "Jokic",
+  "start": 54.21,
+  "end": 54.59
+ },
+ {
+  "word": "grabbed",
+  "start": 54.59,
+  "end": 55.03
+ },
+ {
+  "word": "the",
+  "start": 55.03,
+  "end": 55.1
+ },
+ {
+  "word": "back",
+  "start": 55.1,
+  "end": 55.46
+ },
+ {
+  "word": "of",
+  "start": 55.46,
+  "end": 55.52
+ },
+ {
+  "word": "his",
+  "start": 55.52,
+  "end": 55.66
+ },
+ {
+  "word": "head",
+  "start": 55.66,
+  "end": 55.95
+ },
+ {
+  "word": "like",
+  "start": 55.95,
+  "end": 56.12
+ },
+ {
+  "word": "he",
+  "start": 56.12,
+  "end": 56.21
+ },
+ {
+  "word": "was",
+  "start": 56.21,
+  "end": 56.37
+ },
+ {
+  "word": "his",
+  "start": 56.37,
+  "end": 56.49
+ },
+ {
+  "word": "son",
+  "start": 56.49,
+  "end": 56.99
+ },
+ {
+  "word": "Now",
+  "start": 57.17,
+  "end": 57.41
+ },
+ {
+  "word": "the",
+  "start": 57.41,
+  "end": 57.55
+ },
+ {
+  "word": "league",
+  "start": 57.55,
+  "end": 57.84
+ },
+ {
+  "word": "office",
+  "start": 57.84,
+  "end": 58.16
+ },
+ {
+  "word": "reviews",
+  "start": 58.16,
+  "end": 58.51
+ },
+ {
+  "word": "it",
+  "start": 58.51,
+  "end": 58.59
+ },
+ {
+  "word": "all",
+  "start": 58.59,
+  "end": 58.84
+ },
+ {
+  "word": "So",
+  "start": 58.84,
+  "end": 59.17
+ },
+ {
+  "word": "who",
+  "start": 59.3,
+  "end": 59.41
+ },
+ {
+  "word": "started",
+  "start": 59.41,
+  "end": 59.81
+ },
+ {
+  "word": "this",
+  "start": 59.81,
+  "end": 60.12
+ },
+ {
+  "word": "Morant",
+  "start": 60.22,
+  "end": 60.65
+ },
+ {
+  "word": "with",
+  "start": 60.65,
+  "end": 60.79
+ },
+ {
+  "word": "the",
+  "start": 60.79,
+  "end": 60.96
+ },
+ {
+  "word": "shove",
+  "start": 60.96,
+  "end": 61.29
+ },
+ {
+  "word": "and",
+  "start": 61.29,
+  "end": 61.41
+ },
+ {
+  "word": "slap",
+  "start": 61.41,
+  "end": 61.82
+ },
+ {
+  "word": "or",
+  "start": 61.82,
+  "end": 62.06
+ },
+ {
+  "word": "Jokic",
+  "start": 62.18,
+  "end": 62.55
+ },
+ {
+  "word": "with",
+  "start": 62.55,
+  "end": 62.65
+ },
+ {
+  "word": "that",
+  "start": 62.65,
+  "end": 62.83
+ },
+ {
+  "word": "kick",
+  "start": 62.83,
+  "end": 63.29
+ }
+]

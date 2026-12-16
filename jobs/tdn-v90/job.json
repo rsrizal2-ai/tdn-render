@@ -1,0 +1,12 @@
+{
+ "composition": "TdnV90",
+ "durationInFrames": 1925,
+ "fps": 30,
+ "height": 1280,
+ "job": "tdn-v90",
+ "output": "tdn-90-jokic-kicked-morant-both-ejected.mp4",
+ "render": { "concurrency": 3, "gl": "swangle", "scale": 1.5 },
+ "stills": { "frames": [15, 150, 300, 520, 700, 900, 1060, 1200, 1400, 1580, 1800, 1910], "scale": 0.4 },
+ "video": "TDN #90 — 2:45 Left. Jokic Kicked Morant. Both Ejected.",
+ "width": 720
+}

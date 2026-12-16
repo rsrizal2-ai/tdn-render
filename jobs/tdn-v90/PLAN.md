@@ -1,0 +1,2 @@
+# TDN #90
+2:45 Left. Jokic Kicked Morant. Both Ejected. SHORT 04:00 batch 17 Dec 2026. Helio avocado_v2:MAI_03 speed 110 (raw 68.78s, trimmed 63.359s +0.8 pad = 64.159s), 184 words aligned, mix -15.7 LUFS. Cuts [0,5.82,13.63,20.7,25.8,34.08,37.38,43.05,49.42,57.17,64.16]. Sources AP via TSN + Bleacher Report + SI + USA Today Dec 15-16 2026 (kit story.md). Kick intent unproven — reportedly/intentional-or-not framing. Predicted viral 89/100.
