@@ -1,0 +1,702 @@
+[
+ {
+  "word": "Thirty",
+  "start": 0.0,
+  "end": 0.28
+ },
+ {
+  "word": "three",
+  "start": 0.28,
+  "end": 0.47
+ },
+ {
+  "word": "men",
+  "start": 0.47,
+  "end": 0.82
+ },
+ {
+  "word": "Sixty",
+  "start": 0.82,
+  "end": 1.2
+ },
+ {
+  "word": "nine",
+  "start": 1.2,
+  "end": 1.44
+ },
+ {
+  "word": "days",
+  "start": 1.44,
+  "end": 1.67
+ },
+ {
+  "word": "underground",
+  "start": 1.67,
+  "end": 2.31
+ },
+ {
+  "word": "On",
+  "start": 2.31,
+  "end": 2.45
+ },
+ {
+  "word": "August",
+  "start": 2.45,
+  "end": 2.77
+ },
+ {
+  "word": "fifth",
+  "start": 2.77,
+  "end": 3.01
+ },
+ {
+  "word": "twenty",
+  "start": 3.01,
+  "end": 3.27
+ },
+ {
+  "word": "ten",
+  "start": 3.27,
+  "end": 3.59
+ },
+ {
+  "word": "the",
+  "start": 3.59,
+  "end": 3.79
+ },
+ {
+  "word": "San",
+  "start": 3.79,
+  "end": 4.04
+ },
+ {
+  "word": "Jose",
+  "start": 4.04,
+  "end": 4.3
+ },
+ {
+  "word": "mine",
+  "start": 4.3,
+  "end": 4.59
+ },
+ {
+  "word": "collapsed",
+  "start": 4.59,
+  "end": 5.27
+ },
+ {
+  "word": "Luis",
+  "start": 5.27,
+  "end": 5.54
+ },
+ {
+  "word": "Urzua",
+  "start": 5.54,
+  "end": 5.98
+ },
+ {
+  "word": "and",
+  "start": 5.98,
+  "end": 6.18
+ },
+ {
+  "word": "thirty",
+  "start": 6.18,
+  "end": 6.47
+ },
+ {
+  "word": "two",
+  "start": 6.47,
+  "end": 6.61
+ },
+ {
+  "word": "miners",
+  "start": 6.61,
+  "end": 6.93
+ },
+ {
+  "word": "were",
+  "start": 6.93,
+  "end": 7.02
+ },
+ {
+  "word": "trapped",
+  "start": 7.02,
+  "end": 7.37
+ },
+ {
+  "word": "seven",
+  "start": 7.37,
+  "end": 7.72
+ },
+ {
+  "word": "hundred",
+  "start": 7.72,
+  "end": 8.03
+ },
+ {
+  "word": "metres",
+  "start": 8.03,
+  "end": 8.3
+ },
+ {
+  "word": "down",
+  "start": 8.3,
+  "end": 8.58
+ },
+ {
+  "word": "Their",
+  "start": 8.76,
+  "end": 8.85
+ },
+ {
+  "word": "emergency",
+  "start": 8.85,
+  "end": 9.23
+ },
+ {
+  "word": "food",
+  "start": 9.23,
+  "end": 9.45
+ },
+ {
+  "word": "was",
+  "start": 9.45,
+  "end": 9.6
+ },
+ {
+  "word": "meant",
+  "start": 9.6,
+  "end": 9.8
+ },
+ {
+  "word": "for",
+  "start": 9.8,
+  "end": 9.93
+ },
+ {
+  "word": "two",
+  "start": 9.93,
+  "end": 10.21
+ },
+ {
+  "word": "days",
+  "start": 10.21,
+  "end": 10.59
+ },
+ {
+  "word": "They",
+  "start": 10.59,
+  "end": 10.79
+ },
+ {
+  "word": "rationed",
+  "start": 10.79,
+  "end": 11.26
+ },
+ {
+  "word": "it",
+  "start": 11.26,
+  "end": 11.37
+ },
+ {
+  "word": "eating",
+  "start": 11.37,
+  "end": 11.67
+ },
+ {
+  "word": "only",
+  "start": 11.67,
+  "end": 12.01
+ },
+ {
+  "word": "every",
+  "start": 12.01,
+  "end": 12.34
+ },
+ {
+  "word": "other",
+  "start": 12.34,
+  "end": 12.51
+ },
+ {
+  "word": "day",
+  "start": 12.51,
+  "end": 12.9
+ },
+ {
+  "word": "Above",
+  "start": 12.9,
+  "end": 13.15
+ },
+ {
+  "word": "them",
+  "start": 13.15,
+  "end": 13.41
+ },
+ {
+  "word": "drills",
+  "start": 13.41,
+  "end": 13.77
+ },
+ {
+  "word": "searched",
+  "start": 13.77,
+  "end": 14.13
+ },
+ {
+  "word": "through",
+  "start": 14.13,
+  "end": 14.25
+ },
+ {
+  "word": "the",
+  "start": 14.25,
+  "end": 14.31
+ },
+ {
+  "word": "mountain",
+  "start": 14.31,
+  "end": 14.65
+ },
+ {
+  "word": "For",
+  "start": 14.78,
+  "end": 14.86
+ },
+ {
+  "word": "seventeen",
+  "start": 14.86,
+  "end": 15.45
+ },
+ {
+  "word": "days",
+  "start": 15.45,
+  "end": 15.76
+ },
+ {
+  "word": "nobody",
+  "start": 15.76,
+  "end": 16.32
+ },
+ {
+  "word": "knew",
+  "start": 16.32,
+  "end": 16.49
+ },
+ {
+  "word": "they",
+  "start": 16.49,
+  "end": 16.58
+ },
+ {
+  "word": "were",
+  "start": 16.58,
+  "end": 16.72
+ },
+ {
+  "word": "alive",
+  "start": 16.72,
+  "end": 17.07
+ },
+ {
+  "word": "Then",
+  "start": 17.22,
+  "end": 17.57
+ },
+ {
+  "word": "a",
+  "start": 17.57,
+  "end": 17.67
+ },
+ {
+  "word": "drill",
+  "start": 17.67,
+  "end": 17.98
+ },
+ {
+  "word": "broke",
+  "start": 17.98,
+  "end": 18.21
+ },
+ {
+  "word": "through",
+  "start": 18.21,
+  "end": 18.37
+ },
+ {
+  "word": "near",
+  "start": 18.37,
+  "end": 18.5
+ },
+ {
+  "word": "the",
+  "start": 18.5,
+  "end": 18.59
+ },
+ {
+  "word": "shelter",
+  "start": 18.59,
+  "end": 18.99
+ },
+ {
+  "word": "The",
+  "start": 18.99,
+  "end": 19.15
+ },
+ {
+  "word": "men",
+  "start": 19.15,
+  "end": 19.4
+ },
+ {
+  "word": "hammered",
+  "start": 19.4,
+  "end": 19.78
+ },
+ {
+  "word": "the",
+  "start": 19.78,
+  "end": 19.84
+ },
+ {
+  "word": "pipe",
+  "start": 19.84,
+  "end": 20.16
+ },
+ {
+  "word": "and",
+  "start": 20.16,
+  "end": 20.33
+ },
+ {
+  "word": "taped",
+  "start": 20.33,
+  "end": 20.59
+ },
+ {
+  "word": "on",
+  "start": 20.59,
+  "end": 20.69
+ },
+ {
+  "word": "a",
+  "start": 20.69,
+  "end": 20.73
+ },
+ {
+  "word": "note",
+  "start": 20.73,
+  "end": 21.13
+ },
+ {
+  "word": "It",
+  "start": 21.13,
+  "end": 21.25
+ },
+ {
+  "word": "rose",
+  "start": 21.25,
+  "end": 21.63
+ },
+ {
+  "word": "saying",
+  "start": 21.63,
+  "end": 21.91
+ },
+ {
+  "word": "all",
+  "start": 22.03,
+  "end": 22.25
+ },
+ {
+  "word": "thirty",
+  "start": 22.25,
+  "end": 22.51
+ },
+ {
+  "word": "three",
+  "start": 22.51,
+  "end": 22.71
+ },
+ {
+  "word": "were",
+  "start": 22.71,
+  "end": 22.87
+ },
+ {
+  "word": "all",
+  "start": 22.87,
+  "end": 22.96
+ },
+ {
+  "word": "right",
+  "start": 22.96,
+  "end": 23.43
+ },
+ {
+  "word": "Now",
+  "start": 23.43,
+  "end": 23.64
+ },
+ {
+  "word": "food",
+  "start": 23.64,
+  "end": 23.96
+ },
+ {
+  "word": "and",
+  "start": 23.96,
+  "end": 24.05
+ },
+ {
+  "word": "medicine",
+  "start": 24.05,
+  "end": 24.39
+ },
+ {
+  "word": "came",
+  "start": 24.39,
+  "end": 24.57
+ },
+ {
+  "word": "through",
+  "start": 24.57,
+  "end": 24.71
+ },
+ {
+  "word": "narrow",
+  "start": 24.71,
+  "end": 25.13
+ },
+ {
+  "word": "tubes",
+  "start": 25.13,
+  "end": 25.65
+ },
+ {
+  "word": "But",
+  "start": 25.65,
+  "end": 25.92
+ },
+ {
+  "word": "rescue",
+  "start": 25.92,
+  "end": 26.36
+ },
+ {
+  "word": "meant",
+  "start": 26.36,
+  "end": 26.56
+ },
+ {
+  "word": "drilling",
+  "start": 26.56,
+  "end": 26.88
+ },
+ {
+  "word": "a",
+  "start": 26.88,
+  "end": 26.91
+ },
+ {
+  "word": "shaft",
+  "start": 26.91,
+  "end": 27.31
+ },
+ {
+  "word": "through",
+  "start": 27.31,
+  "end": 27.48
+ },
+ {
+  "word": "hard",
+  "start": 27.48,
+  "end": 27.81
+ },
+ {
+  "word": "rock",
+  "start": 27.81,
+  "end": 28.26
+ },
+ {
+  "word": "A",
+  "start": 28.26,
+  "end": 28.31
+ },
+ {
+  "word": "steel",
+  "start": 28.31,
+  "end": 28.57
+ },
+ {
+  "word": "capsule",
+  "start": 28.57,
+  "end": 28.99
+ },
+ {
+  "word": "Fenix",
+  "start": 28.99,
+  "end": 29.45
+ },
+ {
+  "word": "could",
+  "start": 29.45,
+  "end": 29.69
+ },
+ {
+  "word": "carry",
+  "start": 29.69,
+  "end": 29.93
+ },
+ {
+  "word": "only",
+  "start": 29.93,
+  "end": 30.11
+ },
+ {
+  "word": "one",
+  "start": 30.11,
+  "end": 30.45
+ },
+ {
+  "word": "man",
+  "start": 30.45,
+  "end": 30.92
+ },
+ {
+  "word": "Again",
+  "start": 30.92,
+  "end": 31.31
+ },
+ {
+  "word": "and",
+  "start": 31.31,
+  "end": 31.4
+ },
+ {
+  "word": "again",
+  "start": 31.4,
+  "end": 31.73
+ },
+ {
+  "word": "it",
+  "start": 31.73,
+  "end": 31.81
+ },
+ {
+  "word": "climbed",
+  "start": 31.81,
+  "end": 32.19
+ },
+ {
+  "word": "toward",
+  "start": 32.19,
+  "end": 32.41
+ },
+ {
+  "word": "daylight",
+  "start": 32.41,
+  "end": 32.78
+ },
+ {
+  "word": "One",
+  "start": 32.78,
+  "end": 33.22
+ },
+ {
+  "word": "by",
+  "start": 33.22,
+  "end": 33.35
+ },
+ {
+  "word": "one",
+  "start": 33.35,
+  "end": 33.64
+ },
+ {
+  "word": "all",
+  "start": 33.64,
+  "end": 34.04
+ },
+ {
+  "word": "thirty",
+  "start": 34.04,
+  "end": 34.32
+ },
+ {
+  "word": "three",
+  "start": 34.32,
+  "end": 34.52
+ },
+ {
+  "word": "came",
+  "start": 34.52,
+  "end": 34.72
+ },
+ {
+  "word": "home",
+  "start": 34.72,
+  "end": 34.97
+ },
+ {
+  "word": "Luis",
+  "start": 35.12,
+  "end": 35.37
+ },
+ {
+  "word": "came",
+  "start": 35.37,
+  "end": 35.53
+ },
+ {
+  "word": "last",
+  "start": 35.53,
+  "end": 35.95
+ },
+ {
+  "word": "after",
+  "start": 35.95,
+  "end": 36.28
+ },
+ {
+  "word": "sixty",
+  "start": 36.28,
+  "end": 36.68
+ },
+ {
+  "word": "nine",
+  "start": 36.68,
+  "end": 36.91
+ },
+ {
+  "word": "days",
+  "start": 36.91,
+  "end": 37.24
+ },
+ {
+  "word": "The",
+  "start": 37.37,
+  "end": 37.44
+ },
+ {
+  "word": "mountain",
+  "start": 37.44,
+  "end": 37.78
+ },
+ {
+  "word": "returned",
+  "start": 37.78,
+  "end": 38.24
+ },
+ {
+  "word": "every",
+  "start": 38.24,
+  "end": 38.54
+ },
+ {
+  "word": "one",
+  "start": 38.54,
+  "end": 38.84
+ }
+]
