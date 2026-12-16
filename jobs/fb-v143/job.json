@@ -1,0 +1,29 @@
+{
+ "composition": "FbV143",
+ "durationInFrames": 869,
+ "fps": 30,
+ "height": 1280,
+ "job": "fb-v143",
+ "output": "fb-143-20-countries-ai-lured-them-to-war.mp4",
+ "render": {
+  "concurrency": 3,
+  "gl": "swangle",
+  "scale": 1.5
+ },
+ "stills": {
+  "frames": [
+   10,
+   150,
+   260,
+   380,
+   470,
+   560,
+   650,
+   760,
+   840
+  ],
+  "scale": 0.4
+ },
+ "video": "FB REEL #143 - 20 Countries - AI Lured Them to War (FB 12:00 slot, premake 17 Dec 2026)",
+ "width": 720
+}
