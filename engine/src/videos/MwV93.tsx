@@ -143,7 +143,7 @@ const S1=({t}:Ctx)=>{const aK=seg(t,3.03,3.48,Easing.out(Easing.back(1.7)));retu
 <Box p={[0,6.2,-12.5]} s={[30,12.4,0.4]} color="#33161a" line={0}/>
 <Sign p={[0,15.8,-11]} s={[14.5,1.2]} text="MARKET WIRE — BITCOIN" bg="#101828" fg="#ffd36a" size={160} frame="#c9a227"/>
 {t<3.03?<Board p={[0,11.2,-10.6]} w={16.0} bg="#2a0f14" frame="#f7931a" lines={[{t:"23,100 BITCOIN",s:118,c:"#f7931a"},{t:"SLEPT 15 YEARS",s:96,c:"#ffd36a"},{t:"— THEN MOVED",s:84,c:"#f5f7fa"}]}/>:null}
-{aK>0.02?<group position={[0,11.2,-10.6]} scale={[aK,aK,1]}><Board p={[0,0,0]} w={16.0} bg="#2a0f14" frame="#e5233a" lines={[{t:"10x THE RECORD",s:122,c:"#ff5a4c"},{t:"IN 30 DAYS",s:92,c:"#f5f7fa"}]}/></group>:null}
+{aK>0.02?<group position={[0,11.2,-10.6]} scale={[aK,aK,1]}><Board p={[0,0,0]} w={16.0} bg="#2a0f14" frame="#e5233a" lines={[{t:"10x THE RECORD",s:104,c:"#ff5a4c"},{t:"IN 30 DAYS",s:92,c:"#f5f7fa"}]}/></group>:null}
 <Glow p={[0,11,-11]} r={7} color="#f7931a" o={0.12}/>
 <Coins x={1.4}/><Bull p={[-4.55,0,-3.6]} t={t} pose="point" headTilt={0.1}/><Plant p={[6.6,0,-4.5]}/></>);};
 
@@ -165,7 +165,7 @@ const S3=({t}:Ctx)=>{const aK=seg(t,13.20,13.65,Easing.out(Easing.back(1.7)));co
 <Floor kind="tile" a="#241a12" b="#1b140c" unit={2.4} w={60} d={52}/>
 <Box p={[0,6.4,-12.5]} s={[30,12.8,0.4]} color="#2e2114" line={0}/>
 <Sign p={[0,15.8,-11]} s={[14.5,1.2]} text="THE TWIST" bg="#101828" fg="#ffd36a" size={250} frame="#c9a227"/>
-{aK>0.02&&t<15.90?<group position={[0,11.2,-10.6]} scale={[aK,aK,1]}><Board p={[0,0,0]} w={16.0} bg="#101828" frame="#c9a227" lines={[{t:"REPORTEDLY:",s:72,c:"#8ae8ff"},{t:"SAFER ADDRESSES",s:104,c:"#ffd36a"}]}/></group>:null}
+{aK>0.02&&t<15.90?<group position={[0,11.2,-10.6]} scale={[aK,aK,1]}><Board p={[0,0,0]} w={16.0} bg="#101828" frame="#c9a227" lines={[{t:"REPORTEDLY:",s:72,c:"#8ae8ff"},{t:"SAFER ADDRESSES",s:92,c:"#ffd36a"}]}/></group>:null}
 {bK>0.02?<group position={[0,11.2,-10.6]} scale={[bK,bK,1]}><Board p={[0,0,0]} w={16.0} bg="#2a0f14" frame="#e5233a" lines={[{t:"NSA ALERT",s:130,c:"#ff5a4c"},{t:"DECEMBER 2",s:92,c:"#f5f7fa"}]}/></group>:null}
 <Glow p={[0,11,-11]} r={7} color="#c9a227" o={0.1}/>
 <Coins x={1.4} s={1.15}/><Bull p={[-4.5,0,-3.4]} t={t} pose="shrug" s={0.8}/><Plant p={[6.6,0,-4.5]}/></>);};
@@ -177,7 +177,7 @@ const S4=({t}:Ctx)=>{const aK=seg(t,18.10,18.55,Easing.out(Easing.back(1.7)));co
 <Floor kind="tile" a="#1d2a44" b="#182338" unit={2.4} w={60} d={52}/>
 <Box p={[0,6.4,-12.5]} s={[30,12.8,0.4]} color="#26334d" line={0}/>
 <Sign p={[0,15.8,-11]} s={[14.5,1.2]} text="MEANWHILE" bg="#101828" fg="#8ae8ff" size={230} frame="#38b6d9"/>
-{aK>0.02&&t<23.01?<group position={[0,11.2,-10.6]} scale={[aK,aK,1]}><Board p={[0,0,0]} w={16.0} bg="#2a0f14" frame="#e5233a" lines={[{t:"60.7% UNDERWATER",s:104,c:"#ff5a4c"},{t:"HIGHEST SINCE 2015",s:84,c:"#f5f7fa"}]}/></group>:null}
+{aK>0.02&&t<23.01?<group position={[0,11.2,-10.6]} scale={[aK,aK,1]}><Board p={[0,0,0]} w={16.0} bg="#2a0f14" frame="#e5233a" lines={[{t:"60.7% UNDERWATER",s:86,c:"#ff5a4c"},{t:"HIGHEST SINCE 2015",s:84,c:"#f5f7fa"}]}/></group>:null}
 {bK>0.02?<group position={[0,11.2,-10.6]} scale={[bK,bK,1]}><Board p={[0,0,0]} w={16.0} bg="#101828" frame="#f7931a" lines={[{t:"NEAR $43,000",s:122,c:"#f7931a"},{t:"EARLY THURSDAY",s:92,c:"#f5f7fa"}]}/></group>:null}
 <Coins x={1.4}/><Bull p={[-4.8,0,-3.2]} t={t} pose="down" s={0.75}/></>);};
 
@@ -187,7 +187,7 @@ const S5=({t}:Ctx)=>{const qK=seg(t,25.46,25.91,Easing.out(Easing.back(1.7)));co
 <Cam t={t} keys={K5} impacts={[[25.7,0.08],[27.8,0.09]]}/><Lights warm="#ffe9c4"/>
 <Floor kind="tile" a="#131c2e" b="#0f1624" unit={2.4} w={60} d={52}/>
 <Box p={[0,6.4,-12.5]} s={[30,12.8,0.4]} color="#16233a" line={0}/>
-{qK>0.02&&t<27.64?<group position={[0.8,11.2,-10.6]} scale={[qK,qK,1]}><Board p={[0,0,0]} w={14.5} bg="#2a0f14" frame="#e5233a" lines={[{t:"QUIET EXIT, OR",s:92,c:"#ff5a4c"},{t:"SECURITY MIGRATION?",s:80,c:"#2fd46a"}]}/></group>:null}
+{qK>0.02&&t<27.64?<group position={[0,11.2,-10.6]} scale={[qK,qK,1]}><Board p={[0,0,0]} w={16.0} bg="#2a0f14" frame="#e5233a" lines={[{t:"QUIET EXIT, OR",s:100,c:"#ff5a4c"},{t:"SECURITY MIGRATION?",s:82,c:"#2fd46a"}]}/></group>:null}
 {(qK>0.02&&t<27.64)?<Sign p={[0.8,15.6,-11]} s={[11.0,1.2]} text="THE MARKET WIRE" bg="#12081f" fg="#ffd36a" size={235} frame="#c9a227"/>:null}
 {nK>0.02?<group position={[0.3,9.4,-9.2]} scale={[nK,nK,1]}><Board p={[0,0,0]} w={15.4} bg="#2a0f14" frame="#e5233a" lines={[{t:"NOT FINANCIAL",s:104,c:"#ff9a8a"},{t:"ADVICE",s:104,c:"#ff9a8a"}]}/></group>:null}
 <Bull p={[-4.55,0,-3.5]} t={t} pose="shrug" s={0.7}/></>);};
