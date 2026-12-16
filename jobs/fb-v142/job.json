@@ -1,0 +1,29 @@
+{
+ "composition": "FbV142",
+ "durationInFrames": 867,
+ "fps": 30,
+ "height": 1280,
+ "job": "fb-v142",
+ "output": "fb-142-wembanyama-39-15-of-final-16-spurs-117-113.mp4",
+ "render": {
+  "concurrency": 3,
+  "gl": "swangle",
+  "scale": 1.5
+ },
+ "stills": {
+  "frames": [
+   10,
+   150,
+   260,
+   380,
+   470,
+   560,
+   650,
+   760,
+   845
+  ],
+  "scale": 0.4
+ },
+ "video": "FB REEL #142 - Wembanyama 39 - 15 of Final 16 (FB 06:00 slot, premake 17 Dec 2026)",
+ "width": 720
+}

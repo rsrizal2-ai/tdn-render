@@ -1,0 +1,387 @@
+[
+ {
+  "word": "39",
+  "start": 0.0,
+  "end": 0.56
+ },
+ {
+  "word": "points",
+  "start": 0.56,
+  "end": 1.03
+ },
+ {
+  "word": "19",
+  "start": 1.03,
+  "end": 1.76
+ },
+ {
+  "word": "in",
+  "start": 1.76,
+  "end": 1.87
+ },
+ {
+  "word": "the",
+  "start": 1.87,
+  "end": 1.93
+ },
+ {
+  "word": "fourth",
+  "start": 1.93,
+  "end": 2.19
+ },
+ {
+  "word": "quarter",
+  "start": 2.19,
+  "end": 2.72
+ },
+ {
+  "word": "Victor",
+  "start": 2.72,
+  "end": 2.97
+ },
+ {
+  "word": "Wembanyama",
+  "start": 2.97,
+  "end": 3.48
+ },
+ {
+  "word": "just",
+  "start": 3.48,
+  "end": 3.7
+ },
+ {
+  "word": "took",
+  "start": 3.7,
+  "end": 4.05
+ },
+ {
+  "word": "over",
+  "start": 4.05,
+  "end": 4.3
+ },
+ {
+  "word": "Cleveland",
+  "start": 4.3,
+  "end": 4.89
+ },
+ {
+  "word": "The",
+  "start": 4.89,
+  "end": 4.95
+ },
+ {
+  "word": "Spurs",
+  "start": 4.95,
+  "end": 5.29
+ },
+ {
+  "word": "trailed",
+  "start": 5.29,
+  "end": 5.72
+ },
+ {
+  "word": "111",
+  "start": 5.72,
+  "end": 6.51
+ },
+ {
+  "word": "to",
+  "start": 6.51,
+  "end": 6.6
+ },
+ {
+  "word": "107",
+  "start": 6.6,
+  "end": 7.29
+ },
+ {
+  "word": "with",
+  "start": 7.29,
+  "end": 7.45
+ },
+ {
+  "word": "3",
+  "start": 7.45,
+  "end": 7.8
+ },
+ {
+  "word": "28",
+  "start": 7.8,
+  "end": 8.21
+ },
+ {
+  "word": "left",
+  "start": 8.21,
+  "end": 8.52
+ },
+ {
+  "word": "and",
+  "start": 8.52,
+  "end": 8.72
+ },
+ {
+  "word": "Wemby",
+  "start": 8.72,
+  "end": 9.19
+ },
+ {
+  "word": "answered",
+  "start": 9.19,
+  "end": 9.51
+ },
+ {
+  "word": "with",
+  "start": 9.51,
+  "end": 9.66
+ },
+ {
+  "word": "nine",
+  "start": 9.66,
+  "end": 10.19
+ },
+ {
+  "word": "straight",
+  "start": 10.19,
+  "end": 10.52
+ },
+ {
+  "word": "points",
+  "start": 10.52,
+  "end": 10.9
+ },
+ {
+  "word": "He",
+  "start": 11.04,
+  "end": 11.11
+ },
+ {
+  "word": "scored",
+  "start": 11.11,
+  "end": 11.32
+ },
+ {
+  "word": "15",
+  "start": 11.32,
+  "end": 12.04
+ },
+ {
+  "word": "of",
+  "start": 12.04,
+  "end": 12.12
+ },
+ {
+  "word": "San",
+  "start": 12.12,
+  "end": 12.35
+ },
+ {
+  "word": "Antonio's",
+  "start": 12.35,
+  "end": 12.84
+ },
+ {
+  "word": "final",
+  "start": 12.84,
+  "end": 13.08
+ },
+ {
+  "word": "16",
+  "start": 13.08,
+  "end": 13.78
+ },
+ {
+  "word": "outscoring",
+  "start": 13.92,
+  "end": 14.38
+ },
+ {
+  "word": "the",
+  "start": 14.38,
+  "end": 14.46
+ },
+ {
+  "word": "entire",
+  "start": 14.46,
+  "end": 15.06
+ },
+ {
+  "word": "Cavaliers",
+  "start": 15.06,
+  "end": 15.61
+ },
+ {
+  "word": "team",
+  "start": 15.61,
+  "end": 15.89
+ },
+ {
+  "word": "15",
+  "start": 15.89,
+  "end": 16.48
+ },
+ {
+  "word": "to",
+  "start": 16.48,
+  "end": 16.56
+ },
+ {
+  "word": "14",
+  "start": 16.56,
+  "end": 17.17
+ },
+ {
+  "word": "over",
+  "start": 17.17,
+  "end": 17.29
+ },
+ {
+  "word": "the",
+  "start": 17.29,
+  "end": 17.36
+ },
+ {
+  "word": "final",
+  "start": 17.36,
+  "end": 17.64
+ },
+ {
+  "word": "seven",
+  "start": 17.64,
+  "end": 18.06
+ },
+ {
+  "word": "minutes",
+  "start": 18.06,
+  "end": 18.41
+ },
+ {
+  "word": "He",
+  "start": 18.59,
+  "end": 18.66
+ },
+ {
+  "word": "finished",
+  "start": 18.66,
+  "end": 18.93
+ },
+ {
+  "word": "with",
+  "start": 18.93,
+  "end": 19.05
+ },
+ {
+  "word": "30",
+  "start": 19.05,
+  "end": 19.52
+ },
+ {
+  "word": "after",
+  "start": 19.52,
+  "end": 19.77
+ },
+ {
+  "word": "halftime",
+  "start": 19.77,
+  "end": 20.28
+ },
+ {
+  "word": "and",
+  "start": 20.28,
+  "end": 20.45
+ },
+ {
+  "word": "12",
+  "start": 20.45,
+  "end": 20.87
+ },
+ {
+  "word": "rebounds",
+  "start": 20.87,
+  "end": 21.51
+ },
+ {
+  "word": "Spurs",
+  "start": 21.51,
+  "end": 21.84
+ },
+ {
+  "word": "win",
+  "start": 21.84,
+  "end": 22.11
+ },
+ {
+  "word": "117",
+  "start": 22.11,
+  "end": 22.9
+ },
+ {
+  "word": "to",
+  "start": 22.9,
+  "end": 22.97
+ },
+ {
+  "word": "113",
+  "start": 22.97,
+  "end": 23.83
+ },
+ {
+  "word": "fifth",
+  "start": 23.95,
+  "end": 24.26
+ },
+ {
+  "word": "straight",
+  "start": 24.26,
+  "end": 24.74
+ },
+ {
+  "word": "NBA-best",
+  "start": 24.74,
+  "end": 25.44
+ },
+ {
+  "word": "22",
+  "start": 25.44,
+  "end": 26.02
+ },
+ {
+  "word": "and",
+  "start": 26.02,
+  "end": 26.13
+ },
+ {
+  "word": "5",
+  "start": 26.13,
+  "end": 26.44
+ },
+ {
+  "word": "Is",
+  "start": 26.62,
+  "end": 26.76
+ },
+ {
+  "word": "Wembanyama",
+  "start": 26.76,
+  "end": 27.27
+ },
+ {
+  "word": "already",
+  "start": 27.27,
+  "end": 27.94
+ },
+ {
+  "word": "the",
+  "start": 27.94,
+  "end": 28.06
+ },
+ {
+  "word": "MVP",
+  "start": 28.06,
+  "end": 28.51
+ },
+ {
+  "word": "favorite",
+  "start": 28.51,
+  "end": 28.9
+ }
+]
