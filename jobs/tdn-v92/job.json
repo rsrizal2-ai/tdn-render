@@ -1,0 +1,12 @@
+{
+ "composition": "TdnV92",
+ "durationInFrames": 1931,
+ "fps": 30,
+ "height": 1280,
+ "job": "tdn-v92",
+ "output": "tdn-92-8-of-10-shots-ochoa-charged-with-murder.mp4",
+ "render": { "concurrency": 3, "gl": "swangle", "scale": 1.5 },
+ "stills": { "frames": [15, 120, 300, 480, 660, 840, 1020, 1200, 1380, 1560, 1740, 1860, 1920], "scale": 0.4 },
+ "video": "TDN #92 — 8 of 10 Shots. Ochoa Charged With Murder",
+ "width": 720
+}

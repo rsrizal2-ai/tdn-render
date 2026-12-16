@@ -1,0 +1,957 @@
+[
+ {
+  "word": "8",
+  "start": 0.08,
+  "end": 0.3
+ },
+ {
+  "word": "of",
+  "start": 0.3,
+  "end": 0.42
+ },
+ {
+  "word": "10",
+  "start": 0.42,
+  "end": 0.65
+ },
+ {
+  "word": "shots",
+  "start": 0.65,
+  "end": 1.12
+ },
+ {
+  "word": "11",
+  "start": 1.25,
+  "end": 1.62
+ },
+ {
+  "word": "months",
+  "start": 1.62,
+  "end": 1.89
+ },
+ {
+  "word": "later",
+  "start": 1.89,
+  "end": 2.34
+ },
+ {
+  "word": "a",
+  "start": 2.34,
+  "end": 2.41
+ },
+ {
+  "word": "Border",
+  "start": 2.41,
+  "end": 2.7
+ },
+ {
+  "word": "Patrol",
+  "start": 2.7,
+  "end": 3.02
+ },
+ {
+  "word": "agent",
+  "start": 3.02,
+  "end": 3.3
+ },
+ {
+  "word": "has",
+  "start": 3.3,
+  "end": 3.42
+ },
+ {
+  "word": "been",
+  "start": 3.42,
+  "end": 3.55
+ },
+ {
+  "word": "charged",
+  "start": 3.55,
+  "end": 3.9
+ },
+ {
+  "word": "with",
+  "start": 3.9,
+  "end": 4.04
+ },
+ {
+  "word": "murder",
+  "start": 4.04,
+  "end": 4.62
+ },
+ {
+  "word": "the",
+  "start": 4.62,
+  "end": 4.71
+ },
+ {
+  "word": "first",
+  "start": 4.71,
+  "end": 5.05
+ },
+ {
+  "word": "such",
+  "start": 5.05,
+  "end": 5.32
+ },
+ {
+  "word": "charge",
+  "start": 5.32,
+  "end": 5.63
+ },
+ {
+  "word": "from",
+  "start": 5.63,
+  "end": 5.77
+ },
+ {
+  "word": "the",
+  "start": 5.77,
+  "end": 5.88
+ },
+ {
+  "word": "Minneapolis",
+  "start": 5.88,
+  "end": 6.44
+ },
+ {
+  "word": "immigration",
+  "start": 6.44,
+  "end": 6.89
+ },
+ {
+  "word": "operation",
+  "start": 6.89,
+  "end": 7.4
+ },
+ {
+  "word": "Minnesota",
+  "start": 7.61,
+  "end": 7.93
+ },
+ {
+  "word": "prosecutors",
+  "start": 7.93,
+  "end": 8.5
+ },
+ {
+  "word": "announced",
+  "start": 8.5,
+  "end": 8.84
+ },
+ {
+  "word": "on",
+  "start": 8.84,
+  "end": 9.03
+ },
+ {
+  "word": "December",
+  "start": 9.03,
+  "end": 9.34
+ },
+ {
+  "word": "15",
+  "start": 9.34,
+  "end": 9.8
+ },
+ {
+  "word": "that",
+  "start": 9.8,
+  "end": 10.2
+ },
+ {
+  "word": "Jesus",
+  "start": 10.2,
+  "end": 10.57
+ },
+ {
+  "word": "Ochoa",
+  "start": 10.57,
+  "end": 11.04
+ },
+ {
+  "word": "44",
+  "start": 11.04,
+  "end": 11.7
+ },
+ {
+  "word": "faces",
+  "start": 11.82,
+  "end": 12.12
+ },
+ {
+  "word": "two",
+  "start": 12.12,
+  "end": 12.43
+ },
+ {
+  "word": "counts",
+  "start": 12.43,
+  "end": 12.77
+ },
+ {
+  "word": "of",
+  "start": 12.77,
+  "end": 12.84
+ },
+ {
+  "word": "second-degree",
+  "start": 12.84,
+  "end": 13.44
+ },
+ {
+  "word": "murder",
+  "start": 13.44,
+  "end": 13.89
+ },
+ {
+  "word": "over",
+  "start": 13.89,
+  "end": 14.04
+ },
+ {
+  "word": "the",
+  "start": 14.04,
+  "end": 14.12
+ },
+ {
+  "word": "death",
+  "start": 14.12,
+  "end": 14.39
+ },
+ {
+  "word": "of",
+  "start": 14.39,
+  "end": 14.59
+ },
+ {
+  "word": "Alex",
+  "start": 14.59,
+  "end": 14.92
+ },
+ {
+  "word": "Pretti",
+  "start": 14.92,
+  "end": 15.45
+ },
+ {
+  "word": "a",
+  "start": 15.45,
+  "end": 15.62
+ },
+ {
+  "word": "37-year-old",
+  "start": 15.62,
+  "end": 16.51
+ },
+ {
+  "word": "intensive",
+  "start": 16.51,
+  "end": 17.0
+ },
+ {
+  "word": "care",
+  "start": 17.0,
+  "end": 17.28
+ },
+ {
+  "word": "nurse",
+  "start": 17.28,
+  "end": 17.59
+ },
+ {
+  "word": "who",
+  "start": 17.59,
+  "end": 17.74
+ },
+ {
+  "word": "worked",
+  "start": 17.74,
+  "end": 17.98
+ },
+ {
+  "word": "with",
+  "start": 17.98,
+  "end": 18.08
+ },
+ {
+  "word": "veterans",
+  "start": 18.08,
+  "end": 18.55
+ },
+ {
+  "word": "Pretti",
+  "start": 18.55,
+  "end": 18.97
+ },
+ {
+  "word": "was",
+  "start": 18.97,
+  "end": 19.14
+ },
+ {
+  "word": "killed",
+  "start": 19.14,
+  "end": 19.45
+ },
+ {
+  "word": "on",
+  "start": 19.45,
+  "end": 19.71
+ },
+ {
+  "word": "January",
+  "start": 19.71,
+  "end": 20.15
+ },
+ {
+  "word": "24",
+  "start": 20.15,
+  "end": 20.84
+ },
+ {
+  "word": "during",
+  "start": 20.84,
+  "end": 21.19
+ },
+ {
+  "word": "Operation",
+  "start": 21.19,
+  "end": 21.71
+ },
+ {
+  "word": "Metro",
+  "start": 21.71,
+  "end": 22.17
+ },
+ {
+  "word": "Surge",
+  "start": 22.17,
+  "end": 22.62
+ },
+ {
+  "word": "while",
+  "start": 22.62,
+  "end": 22.9
+ },
+ {
+  "word": "residents",
+  "start": 22.9,
+  "end": 23.34
+ },
+ {
+  "word": "were",
+  "start": 23.34,
+  "end": 23.51
+ },
+ {
+  "word": "recording",
+  "start": 23.51,
+  "end": 23.99
+ },
+ {
+  "word": "federal",
+  "start": 23.99,
+  "end": 24.35
+ },
+ {
+  "word": "agents",
+  "start": 24.35,
+  "end": 24.74
+ },
+ {
+  "word": "on",
+  "start": 24.74,
+  "end": 24.87
+ },
+ {
+  "word": "a",
+  "start": 24.87,
+  "end": 24.97
+ },
+ {
+  "word": "south",
+  "start": 24.97,
+  "end": 25.29
+ },
+ {
+  "word": "Minneapolis",
+  "start": 25.29,
+  "end": 25.83
+ },
+ {
+  "word": "street",
+  "start": 25.83,
+  "end": 26.11
+ },
+ {
+  "word": "that",
+  "start": 26.11,
+  "end": 26.25
+ },
+ {
+  "word": "morning",
+  "start": 26.25,
+  "end": 26.62
+ },
+ {
+  "word": "Prosecutors",
+  "start": 26.76,
+  "end": 27.27
+ },
+ {
+  "word": "allege",
+  "start": 27.27,
+  "end": 27.61
+ },
+ {
+  "word": "Ochoa",
+  "start": 27.61,
+  "end": 28.02
+ },
+ {
+  "word": "fired",
+  "start": 28.02,
+  "end": 28.53
+ },
+ {
+  "word": "eight",
+  "start": 28.53,
+  "end": 28.83
+ },
+ {
+  "word": "of",
+  "start": 28.83,
+  "end": 28.96
+ },
+ {
+  "word": "the",
+  "start": 28.96,
+  "end": 29.05
+ },
+ {
+  "word": "ten",
+  "start": 29.05,
+  "end": 29.43
+ },
+ {
+  "word": "shots",
+  "start": 29.43,
+  "end": 29.85
+ },
+ {
+  "word": "that",
+  "start": 29.85,
+  "end": 29.99
+ },
+ {
+  "word": "struck",
+  "start": 29.99,
+  "end": 30.29
+ },
+ {
+  "word": "Pretti",
+  "start": 30.29,
+  "end": 30.75
+ },
+ {
+  "word": "in",
+  "start": 30.75,
+  "end": 31.0
+ },
+ {
+  "word": "about",
+  "start": 31.0,
+  "end": 31.23
+ },
+ {
+  "word": "five",
+  "start": 31.23,
+  "end": 31.57
+ },
+ {
+  "word": "seconds",
+  "start": 31.57,
+  "end": 32.06
+ },
+ {
+  "word": "Each",
+  "start": 32.23,
+  "end": 32.49
+ },
+ {
+  "word": "count",
+  "start": 32.49,
+  "end": 32.77
+ },
+ {
+  "word": "carries",
+  "start": 32.77,
+  "end": 33.05
+ },
+ {
+  "word": "a",
+  "start": 33.05,
+  "end": 33.08
+ },
+ {
+  "word": "maximum",
+  "start": 33.08,
+  "end": 33.65
+ },
+ {
+  "word": "of",
+  "start": 33.65,
+  "end": 33.73
+ },
+ {
+  "word": "40",
+  "start": 33.73,
+  "end": 34.14
+ },
+ {
+  "word": "years",
+  "start": 34.14,
+  "end": 34.49
+ },
+ {
+  "word": "in",
+  "start": 34.49,
+  "end": 34.58
+ },
+ {
+  "word": "prison",
+  "start": 34.58,
+  "end": 34.96
+ },
+ {
+  "word": "A",
+  "start": 35.13,
+  "end": 35.2
+ },
+ {
+  "word": "judge",
+  "start": 35.2,
+  "end": 35.48
+ },
+ {
+  "word": "issued",
+  "start": 35.48,
+  "end": 35.79
+ },
+ {
+  "word": "a",
+  "start": 35.79,
+  "end": 35.92
+ },
+ {
+  "word": "nationwide",
+  "start": 35.92,
+  "end": 36.6
+ },
+ {
+  "word": "arrest",
+  "start": 36.6,
+  "end": 36.9
+ },
+ {
+  "word": "warrant",
+  "start": 36.9,
+  "end": 37.4
+ },
+ {
+  "word": "Prosecutors",
+  "start": 37.4,
+  "end": 37.95
+ },
+ {
+  "word": "believe",
+  "start": 37.95,
+  "end": 38.3
+ },
+ {
+  "word": "Ochoa",
+  "start": 38.3,
+  "end": 38.71
+ },
+ {
+  "word": "is",
+  "start": 38.71,
+  "end": 38.91
+ },
+ {
+  "word": "in",
+  "start": 38.91,
+  "end": 39.06
+ },
+ {
+  "word": "Texas",
+  "start": 39.06,
+  "end": 39.67
+ },
+ {
+  "word": "and",
+  "start": 39.67,
+  "end": 39.99
+ },
+ {
+  "word": "as",
+  "start": 39.99,
+  "end": 40.2
+ },
+ {
+  "word": "of",
+  "start": 40.2,
+  "end": 40.32
+ },
+ {
+  "word": "December",
+  "start": 40.32,
+  "end": 40.69
+ },
+ {
+  "word": "16",
+  "start": 40.69,
+  "end": 41.35
+ },
+ {
+  "word": "there",
+  "start": 41.35,
+  "end": 41.49
+ },
+ {
+  "word": "was",
+  "start": 41.49,
+  "end": 41.7
+ },
+ {
+  "word": "no",
+  "start": 41.7,
+  "end": 42.08
+ },
+ {
+  "word": "update",
+  "start": 42.08,
+  "end": 42.41
+ },
+ {
+  "word": "on",
+  "start": 42.41,
+  "end": 42.49
+ },
+ {
+  "word": "his",
+  "start": 42.49,
+  "end": 42.59
+ },
+ {
+  "word": "status",
+  "start": 42.59,
+  "end": 43.08
+ },
+ {
+  "word": "The",
+  "start": 43.27,
+  "end": 43.45
+ },
+ {
+  "word": "Border",
+  "start": 43.45,
+  "end": 43.71
+ },
+ {
+  "word": "Patrol",
+  "start": 43.71,
+  "end": 43.99
+ },
+ {
+  "word": "union",
+  "start": 43.99,
+  "end": 44.44
+ },
+ {
+  "word": "says",
+  "start": 44.44,
+  "end": 44.7
+ },
+ {
+  "word": "it",
+  "start": 44.7,
+  "end": 44.76
+ },
+ {
+  "word": "will",
+  "start": 44.76,
+  "end": 44.97
+ },
+ {
+  "word": "continue",
+  "start": 44.97,
+  "end": 45.46
+ },
+ {
+  "word": "to",
+  "start": 45.46,
+  "end": 45.54
+ },
+ {
+  "word": "defend",
+  "start": 45.54,
+  "end": 45.9
+ },
+ {
+  "word": "him",
+  "start": 45.9,
+  "end": 46.28
+ },
+ {
+  "word": "The",
+  "start": 46.28,
+  "end": 46.44
+ },
+ {
+  "word": "Justice",
+  "start": 46.44,
+  "end": 46.79
+ },
+ {
+  "word": "Department",
+  "start": 46.79,
+  "end": 47.18
+ },
+ {
+  "word": "says",
+  "start": 47.18,
+  "end": 47.42
+ },
+ {
+  "word": "its",
+  "start": 47.42,
+  "end": 47.57
+ },
+ {
+  "word": "own",
+  "start": 47.57,
+  "end": 47.82
+ },
+ {
+  "word": "investigation",
+  "start": 47.82,
+  "end": 48.45
+ },
+ {
+  "word": "continues",
+  "start": 48.45,
+  "end": 49.2
+ },
+ {
+  "word": "These",
+  "start": 49.2,
+  "end": 49.35
+ },
+ {
+  "word": "are",
+  "start": 49.35,
+  "end": 49.47
+ },
+ {
+  "word": "charges",
+  "start": 49.47,
+  "end": 50.17
+ },
+ {
+  "word": "not",
+  "start": 50.17,
+  "end": 50.35
+ },
+ {
+  "word": "a",
+  "start": 50.35,
+  "end": 50.44
+ },
+ {
+  "word": "conviction",
+  "start": 50.44,
+  "end": 51.18
+ },
+ {
+  "word": "Ochoa",
+  "start": 51.18,
+  "end": 51.57
+ },
+ {
+  "word": "is",
+  "start": 51.57,
+  "end": 51.86
+ },
+ {
+  "word": "presumed",
+  "start": 51.86,
+  "end": 52.39
+ },
+ {
+  "word": "innocent",
+  "start": 52.39,
+  "end": 52.88
+ },
+ {
+  "word": "unless",
+  "start": 52.88,
+  "end": 53.15
+ },
+ {
+  "word": "a",
+  "start": 53.15,
+  "end": 53.31
+ },
+ {
+  "word": "court",
+  "start": 53.31,
+  "end": 53.6
+ },
+ {
+  "word": "proves",
+  "start": 53.6,
+  "end": 53.88
+ },
+ {
+  "word": "otherwise",
+  "start": 53.88,
+  "end": 54.38
+ },
+ {
+  "word": "But",
+  "start": 54.38,
+  "end": 54.77
+ },
+ {
+  "word": "nearly",
+  "start": 54.77,
+  "end": 55.09
+ },
+ {
+  "word": "11",
+  "start": 55.09,
+  "end": 55.63
+ },
+ {
+  "word": "months",
+  "start": 55.63,
+  "end": 55.95
+ },
+ {
+  "word": "after",
+  "start": 55.95,
+  "end": 56.17
+ },
+ {
+  "word": "Pretti",
+  "start": 56.17,
+  "end": 56.44
+ },
+ {
+  "word": "died",
+  "start": 56.44,
+  "end": 56.97
+ },
+ {
+  "word": "a",
+  "start": 56.97,
+  "end": 57.01
+ },
+ {
+  "word": "state",
+  "start": 57.01,
+  "end": 57.39
+ },
+ {
+  "word": "court",
+  "start": 57.39,
+  "end": 57.68
+ },
+ {
+  "word": "will",
+  "start": 57.68,
+  "end": 57.78
+ },
+ {
+  "word": "now",
+  "start": 57.78,
+  "end": 57.96
+ },
+ {
+  "word": "decide",
+  "start": 57.96,
+  "end": 58.41
+ },
+ {
+  "word": "was",
+  "start": 58.55,
+  "end": 58.69
+ },
+ {
+  "word": "this",
+  "start": 58.69,
+  "end": 59.04
+ },
+ {
+  "word": "accountability",
+  "start": 59.04,
+  "end": 59.77
+ },
+ {
+  "word": "at",
+  "start": 59.77,
+  "end": 59.83
+ },
+ {
+  "word": "last",
+  "start": 59.83,
+  "end": 60.34
+ },
+ {
+  "word": "or",
+  "start": 60.34,
+  "end": 60.78
+ },
+ {
+  "word": "an",
+  "start": 60.78,
+  "end": 60.89
+ },
+ {
+  "word": "agent",
+  "start": 60.89,
+  "end": 61.32
+ },
+ {
+  "word": "being",
+  "start": 61.32,
+  "end": 61.55
+ },
+ {
+  "word": "punished",
+  "start": 61.55,
+  "end": 61.99
+ },
+ {
+  "word": "for",
+  "start": 61.99,
+  "end": 62.16
+ },
+ {
+  "word": "a",
+  "start": 62.16,
+  "end": 62.24
+ },
+ {
+  "word": "split-second",
+  "start": 62.24,
+  "end": 63.05
+ },
+ {
+  "word": "decision",
+  "start": 63.05,
+  "end": 63.56
+ }
+]

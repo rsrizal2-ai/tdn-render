@@ -1,0 +1,2 @@
+# TDN #92
+8 of 10 Shots. Ochoa Charged With Murder. SHORT 16:00 batch 17 Dec 2026. Helio avocado_v2:MAI_03 speed 115 (raw 68.189s, trimmed 63.563s +0.8 pad = 64.363s), 191 words aligned, mix -15.6 LUFS. Cuts [0,7.61,18.55,26.76,35.13,43.27,49.2,54.38,64.36]. Sober legal-process framing: alleged/charged, presumed innocent, no reenactment/weapons. Sources USA Today + CNN + AP + WSJ Dec 15-16 2026 (kit story.md). Scout predicted viral 87/100.
