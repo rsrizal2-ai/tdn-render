@@ -1,0 +1,392 @@
+[
+ {
+  "word": "LeBron",
+  "start": 0.0,
+  "end": 0.37
+ },
+ {
+  "word": "James",
+  "start": 0.37,
+  "end": 0.69
+ },
+ {
+  "word": "scored",
+  "start": 0.69,
+  "end": 1.06
+ },
+ {
+  "word": "14",
+  "start": 1.06,
+  "end": 1.66
+ },
+ {
+  "word": "points",
+  "start": 1.66,
+  "end": 2.21
+ },
+ {
+  "word": "lost",
+  "start": 2.21,
+  "end": 2.62
+ },
+ {
+  "word": "by",
+  "start": 2.62,
+  "end": 2.74
+ },
+ {
+  "word": "32",
+  "start": 2.74,
+  "end": 3.63
+ },
+ {
+  "word": "then",
+  "start": 3.63,
+  "end": 3.95
+ },
+ {
+  "word": "roasted",
+  "start": 3.95,
+  "end": 4.53
+ },
+ {
+  "word": "the",
+  "start": 4.53,
+  "end": 4.6
+ },
+ {
+  "word": "team",
+  "start": 4.6,
+  "end": 4.86
+ },
+ {
+  "word": "that",
+  "start": 4.86,
+  "end": 5.0
+ },
+ {
+  "word": "beat",
+  "start": 5.0,
+  "end": 5.21
+ },
+ {
+  "word": "him",
+  "start": 5.21,
+  "end": 5.55
+ },
+ {
+  "word": "Orlando",
+  "start": 5.55,
+  "end": 6.04
+ },
+ {
+  "word": "crushed",
+  "start": 6.04,
+  "end": 6.8
+ },
+ {
+  "word": "Philadelphia",
+  "start": 6.8,
+  "end": 7.43
+ },
+ {
+  "word": "133",
+  "start": 7.43,
+  "end": 8.5
+ },
+ {
+  "word": "to",
+  "start": 8.5,
+  "end": 8.57
+ },
+ {
+  "word": "101",
+  "start": 8.57,
+  "end": 9.47
+ },
+ {
+  "word": "the",
+  "start": 9.47,
+  "end": 9.53
+ },
+ {
+  "word": "Sixers'",
+  "start": 9.53,
+  "end": 9.94
+ },
+ {
+  "word": "fourth",
+  "start": 9.94,
+  "end": 10.39
+ },
+ {
+  "word": "straight",
+  "start": 10.39,
+  "end": 10.77
+ },
+ {
+  "word": "loss",
+  "start": 10.77,
+  "end": 11.22
+ },
+ {
+  "word": "The",
+  "start": 11.4,
+  "end": 11.48
+ },
+ {
+  "word": "Magic",
+  "start": 11.48,
+  "end": 11.8
+ },
+ {
+  "word": "did",
+  "start": 11.8,
+  "end": 11.98
+ },
+ {
+  "word": "it",
+  "start": 11.98,
+  "end": 12.14
+ },
+ {
+  "word": "without",
+  "start": 12.14,
+  "end": 12.78
+ },
+ {
+  "word": "Paolo",
+  "start": 12.78,
+  "end": 13.17
+ },
+ {
+  "word": "Banchero",
+  "start": 13.17,
+  "end": 13.88
+ },
+ {
+  "word": "and",
+  "start": 13.88,
+  "end": 14.09
+ },
+ {
+  "word": "Franz",
+  "start": 14.09,
+  "end": 14.45
+ },
+ {
+  "word": "Wagner",
+  "start": 14.45,
+  "end": 15.16
+ },
+ {
+  "word": "Then",
+  "start": 15.16,
+  "end": 15.49
+ },
+ {
+  "word": "LeBron",
+  "start": 15.49,
+  "end": 15.88
+ },
+ {
+  "word": "said",
+  "start": 15.88,
+  "end": 16.33
+ },
+ {
+  "word": "versus",
+  "start": 16.46,
+  "end": 16.85
+ },
+ {
+  "word": "us",
+  "start": 16.85,
+  "end": 17.3
+ },
+ {
+  "word": "they",
+  "start": 17.3,
+  "end": 17.49
+ },
+ {
+  "word": "look",
+  "start": 17.49,
+  "end": 17.7
+ },
+ {
+  "word": "like",
+  "start": 17.7,
+  "end": 17.86
+ },
+ {
+  "word": "they",
+  "start": 17.86,
+  "end": 17.96
+ },
+ {
+  "word": "can",
+  "start": 17.96,
+  "end": 18.18
+ },
+ {
+  "word": "win",
+  "start": 18.18,
+  "end": 18.35
+ },
+ {
+  "word": "an",
+  "start": 18.35,
+  "end": 18.46
+ },
+ {
+  "word": "NBA",
+  "start": 18.46,
+  "end": 18.97
+ },
+ {
+  "word": "championship",
+  "start": 18.97,
+  "end": 19.97
+ },
+ {
+  "word": "I",
+  "start": 19.97,
+  "end": 20.05
+ },
+ {
+  "word": "watch",
+  "start": 20.05,
+  "end": 20.32
+ },
+ {
+  "word": "their",
+  "start": 20.32,
+  "end": 20.5
+ },
+ {
+  "word": "other",
+  "start": 20.5,
+  "end": 20.66
+ },
+ {
+  "word": "games",
+  "start": 20.66,
+  "end": 21.1
+ },
+ {
+  "word": "and",
+  "start": 21.1,
+  "end": 21.47
+ },
+ {
+  "word": "they",
+  "start": 21.47,
+  "end": 21.64
+ },
+ {
+  "word": "don't",
+  "start": 21.64,
+  "end": 21.82
+ },
+ {
+  "word": "look",
+  "start": 21.82,
+  "end": 21.99
+ },
+ {
+  "word": "like",
+  "start": 21.99,
+  "end": 22.17
+ },
+ {
+  "word": "they",
+  "start": 22.17,
+  "end": 22.27
+ },
+ {
+  "word": "can",
+  "start": 22.27,
+  "end": 22.42
+ },
+ {
+  "word": "win",
+  "start": 22.42,
+  "end": 22.55
+ },
+ {
+  "word": "a",
+  "start": 22.55,
+  "end": 22.6
+ },
+ {
+  "word": "playoff",
+  "start": 22.6,
+  "end": 23.19
+ },
+ {
+  "word": "series",
+  "start": 23.19,
+  "end": 23.7
+ },
+ {
+  "word": "Embiid",
+  "start": 23.86,
+  "end": 24.24
+ },
+ {
+  "word": "had",
+  "start": 24.24,
+  "end": 24.45
+ },
+ {
+  "word": "26",
+  "start": 24.45,
+  "end": 25.2
+ },
+ {
+  "word": "Is",
+  "start": 25.37,
+  "end": 25.49
+ },
+ {
+  "word": "LeBron",
+  "start": 25.49,
+  "end": 25.83
+ },
+ {
+  "word": "honest",
+  "start": 25.83,
+  "end": 26.46
+ },
+ {
+  "word": "or",
+  "start": 26.46,
+  "end": 26.87
+ },
+ {
+  "word": "just",
+  "start": 26.87,
+  "end": 27.12
+ },
+ {
+  "word": "salty",
+  "start": 27.12,
+  "end": 27.59
+ },
+ {
+  "word": "after",
+  "start": 27.59,
+  "end": 27.85
+ },
+ {
+  "word": "a",
+  "start": 27.85,
+  "end": 27.88
+ },
+ {
+  "word": "blowout",
+  "start": 27.88,
+  "end": 28.52
+ }
+]

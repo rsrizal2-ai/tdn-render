@@ -1,0 +1,12 @@
+{
+ "composition": "FbV145",
+ "durationInFrames": 858,
+ "fps": 30,
+ "height": 1280,
+ "job": "fb-v145",
+ "output": "fb-145-lebron-14-lost-by-32-roasted-magic.mp4",
+ "render": {"concurrency": 2, "gl": "swangle", "scale": 1.5},
+ "stills": {"frames": [10, 130, 240, 400, 510, 680, 790, 850], "scale": 0.4},
+ "video": "FB REEL #145 - LeBron 14 Lost by 32 Then Roasted the Magic (FB 22:00 slot, premake 17 Dec 2026)",
+ "width": 720
+}
