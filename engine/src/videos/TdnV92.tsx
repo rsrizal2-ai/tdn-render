@@ -104,7 +104,7 @@ const Scales = ({ t }: { t: number }) => {
 const S1 = ({ t, f }: Ctx) => (<><Cam t={t} keys={K(0, 7.61)} /><Set t={t} /><Paper t={t} x={4.1} />
   <Person p={[-2.2, 0, -4.6]} h={5.6} look={agent} f={f} pose={{ mood: "worry", arms: "down", lookX: 0.4 }} />
   <Person p={[2.6, 0, -6.2]} h={5.2} look={prosecutor} f={f} pose={{ mood: "deadpan", arms: "point", lookX: -0.6 }} />
-  <B t={t} at={0} until={3.4} frame="#c8a83a" lines={[{ t: "8 OF 10 SHOTS.", s: 118, c: "#ffd36a" }, { t: "AGENT CHARGED WITH MURDER", s: 62, c: "#ffffff" }]} />
+  <B t={t} at={0} until={3.4} frame="#c8a83a" lines={[{ t: "8 OF 10 SHOTS.", s: 118, c: "#ffd36a" }, { t: "OCHOA CHARGED WITH MURDER", s: 62, c: "#ffffff" }]} />
   <B t={t} at={3.5} until={7.54} frame="#5a7aa8" lines={[{ t: "FIRST SUCH CHARGE", s: 80, c: "#ffffff" }, { t: "11 MONTHS LATER", s: 92, c: "#8ac8ff" }]} />
 </>);
 const S2 = ({ t, f }: Ctx) => (<><Cam t={t} keys={K(7.61, 18.55)} /><Set t={t} sign="DECEMBER 15" /><Paper t={t} x={-4.2} />
