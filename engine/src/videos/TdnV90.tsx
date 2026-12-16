@@ -47,9 +47,6 @@ const K = (a: number, b: number): Key[] => [{ t: a, pos: [0, 4.9, 11.4], look: [
 
 
 
-const messi: Look = { skin: "#f0c8a0", body: "#f5a9c8", outfit: "shirt", shirt: "#f5a9c8", hair: "short", hairColor: "#3a2415", shoe: "#111111" };
-const rival: Look = { skin: "#d9a878", body: "#ffd36a", outfit: "shirt", shirt: "#ffd36a", hair: "short", hairColor: "#100a06", shoe: "#222222" };
-const fan: Look = { skin: "#fbe3c8", body: "#38b6d9", outfit: "shirt", shirt: "#38b6d9", hair: "bob", hairColor: "#1b1b2a", shoe: "#ffffff" };
 
 const jokic: Look = { skin: "#f0c8a0", body: "#1d428a", outfit: "shirt", shirt: "#1d428a", hair: "short", hairColor: "#2a1a0e", shoe: "#ffc72c" };
 const morant: Look = { skin: "#7a4a2a", body: "#e03a3a", outfit: "shirt", shirt: "#111111", hair: "short", hairColor: "#0a0a0a", shoe: "#e03a3a" };
