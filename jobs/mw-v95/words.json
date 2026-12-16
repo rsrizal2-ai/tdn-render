@@ -1,0 +1,437 @@
+[
+ {
+  "word": "Eight",
+  "start": 0.0,
+  "end": 0.27
+ },
+ {
+  "word": "point",
+  "start": 0.27,
+  "end": 0.57
+ },
+ {
+  "word": "five",
+  "start": 0.57,
+  "end": 1.03
+ },
+ {
+  "word": "billion",
+  "start": 1.03,
+  "end": 1.61
+ },
+ {
+  "word": "dollars",
+  "start": 1.61,
+  "end": 2.11
+ },
+ {
+  "word": "Apple",
+  "start": 2.11,
+  "end": 2.56
+ },
+ {
+  "word": "just",
+  "start": 2.56,
+  "end": 2.8
+ },
+ {
+  "word": "committed",
+  "start": 2.8,
+  "end": 3.19
+ },
+ {
+  "word": "that",
+  "start": 3.19,
+  "end": 3.4
+ },
+ {
+  "word": "much",
+  "start": 3.4,
+  "end": 3.7
+ },
+ {
+  "word": "to",
+  "start": 3.7,
+  "end": 3.78
+ },
+ {
+  "word": "buy",
+  "start": 3.78,
+  "end": 3.97
+ },
+ {
+  "word": "memory",
+  "start": 3.97,
+  "end": 4.38
+ },
+ {
+  "word": "chips",
+  "start": 4.38,
+  "end": 4.68
+ },
+ {
+  "word": "from",
+  "start": 4.68,
+  "end": 4.91
+ },
+ {
+  "word": "Micron",
+  "start": 4.91,
+  "end": 5.41
+ },
+ {
+  "word": "in",
+  "start": 5.41,
+  "end": 5.53
+ },
+ {
+  "word": "Virginia",
+  "start": 5.53,
+  "end": 6.05
+ },
+ {
+  "word": "The",
+  "start": 6.22,
+  "end": 6.48
+ },
+ {
+  "word": "chips",
+  "start": 6.48,
+  "end": 6.79
+ },
+ {
+  "word": "go",
+  "start": 6.79,
+  "end": 6.95
+ },
+ {
+  "word": "into",
+  "start": 6.95,
+  "end": 7.1
+ },
+ {
+  "word": "Apple's",
+  "start": 7.1,
+  "end": 7.55
+ },
+ {
+  "word": "own",
+  "start": 7.55,
+  "end": 7.85
+ },
+ {
+  "word": "five",
+  "start": 7.85,
+  "end": 8.27
+ },
+ {
+  "word": "G",
+  "start": 8.27,
+  "end": 8.5
+ },
+ {
+  "word": "modems",
+  "start": 8.5,
+  "end": 9.14
+ },
+ {
+  "word": "with",
+  "start": 9.14,
+  "end": 9.48
+ },
+ {
+  "word": "production",
+  "start": 9.48,
+  "end": 9.93
+ },
+ {
+  "word": "starting",
+  "start": 9.93,
+  "end": 10.38
+ },
+ {
+  "word": "in",
+  "start": 10.38,
+  "end": 10.55
+ },
+ {
+  "word": "twenty",
+  "start": 10.55,
+  "end": 10.88
+ },
+ {
+  "word": "twenty-eight",
+  "start": 10.88,
+  "end": 11.45
+ },
+ {
+  "word": "and",
+  "start": 11.45,
+  "end": 11.9
+ },
+ {
+  "word": "running",
+  "start": 11.9,
+  "end": 12.21
+ },
+ {
+  "word": "beyond",
+  "start": 12.21,
+  "end": 12.79
+ },
+ {
+  "word": "twenty",
+  "start": 12.79,
+  "end": 13.14
+ },
+ {
+  "word": "thirty",
+  "start": 13.14,
+  "end": 13.55
+ },
+ {
+  "word": "Here",
+  "start": 13.73,
+  "end": 13.99
+ },
+ {
+  "word": "is",
+  "start": 13.99,
+  "end": 14.09
+ },
+ {
+  "word": "the",
+  "start": 14.09,
+  "end": 14.17
+ },
+ {
+  "word": "twist",
+  "start": 14.17,
+  "end": 14.78
+ },
+ {
+  "word": "Micron",
+  "start": 14.78,
+  "end": 15.37
+ },
+ {
+  "word": "closed",
+  "start": 15.37,
+  "end": 15.77
+ },
+ {
+  "word": "up",
+  "start": 15.77,
+  "end": 15.93
+ },
+ {
+  "word": "nearly",
+  "start": 15.93,
+  "end": 16.41
+ },
+ {
+  "word": "eight",
+  "start": 16.41,
+  "end": 16.65
+ },
+ {
+  "word": "percent",
+  "start": 16.65,
+  "end": 17.16
+ },
+ {
+  "word": "Wednesday",
+  "start": 17.16,
+  "end": 17.77
+ },
+ {
+  "word": "while",
+  "start": 17.77,
+  "end": 18.23
+ },
+ {
+  "word": "Apple",
+  "start": 18.23,
+  "end": 18.64
+ },
+ {
+  "word": "slipped",
+  "start": 18.64,
+  "end": 19.02
+ },
+ {
+  "word": "zero",
+  "start": 19.02,
+  "end": 19.53
+ },
+ {
+  "word": "point",
+  "start": 19.53,
+  "end": 19.81
+ },
+ {
+  "word": "three",
+  "start": 19.81,
+  "end": 20.14
+ },
+ {
+  "word": "percent",
+  "start": 20.14,
+  "end": 20.62
+ },
+ {
+  "word": "Micron",
+  "start": 20.81,
+  "end": 21.19
+ },
+ {
+  "word": "also",
+  "start": 21.19,
+  "end": 21.58
+ },
+ {
+  "word": "invests",
+  "start": 21.58,
+  "end": 22.02
+ },
+ {
+  "word": "over",
+  "start": 22.02,
+  "end": 22.24
+ },
+ {
+  "word": "one",
+  "start": 22.24,
+  "end": 22.7
+ },
+ {
+  "word": "billion",
+  "start": 22.7,
+  "end": 23.25
+ },
+ {
+  "word": "dollars",
+  "start": 23.25,
+  "end": 23.7
+ },
+ {
+  "word": "expanding",
+  "start": 23.7,
+  "end": 24.29
+ },
+ {
+  "word": "the",
+  "start": 24.29,
+  "end": 24.36
+ },
+ {
+  "word": "plant",
+  "start": 24.36,
+  "end": 24.9
+ },
+ {
+  "word": "And",
+  "start": 24.9,
+  "end": 25.33
+ },
+ {
+  "word": "this",
+  "start": 25.33,
+  "end": 25.5
+ },
+ {
+  "word": "lands",
+  "start": 25.5,
+  "end": 25.82
+ },
+ {
+  "word": "one",
+  "start": 25.82,
+  "end": 26.28
+ },
+ {
+  "word": "day",
+  "start": 26.28,
+  "end": 26.53
+ },
+ {
+  "word": "before",
+  "start": 26.53,
+  "end": 26.83
+ },
+ {
+  "word": "Micron's",
+  "start": 26.83,
+  "end": 27.37
+ },
+ {
+  "word": "earnings",
+  "start": 27.37,
+  "end": 27.88
+ },
+ {
+  "word": "Thursday",
+  "start": 27.88,
+  "end": 28.43
+ },
+ {
+  "word": "after",
+  "start": 28.43,
+  "end": 28.69
+ },
+ {
+  "word": "the",
+  "start": 28.69,
+  "end": 28.77
+ },
+ {
+  "word": "close",
+  "start": 28.77,
+  "end": 29.24
+ },
+ {
+  "word": "Smart",
+  "start": 29.41,
+  "end": 29.82
+ },
+ {
+  "word": "lock-in",
+  "start": 29.82,
+  "end": 30.51
+ },
+ {
+  "word": "or",
+  "start": 30.51,
+  "end": 30.87
+ },
+ {
+  "word": "paying",
+  "start": 30.87,
+  "end": 31.28
+ },
+ {
+  "word": "peak",
+  "start": 31.28,
+  "end": 31.59
+ },
+ {
+  "word": "prices",
+  "start": 31.59,
+  "end": 32.16
+ },
+ {
+  "word": "Not",
+  "start": 32.29,
+  "end": 32.76
+ },
+ {
+  "word": "financial",
+  "start": 32.76,
+  "end": 33.29
+ },
+ {
+  "word": "advice",
+  "start": 33.29,
+  "end": 33.8
+ }
+]
