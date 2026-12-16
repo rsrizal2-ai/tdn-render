@@ -1,0 +1,462 @@
+[
+ {
+  "word": "Twenty-one",
+  "start": 0.0,
+  "end": 0.5
+ },
+ {
+  "word": "percent",
+  "start": 0.5,
+  "end": 0.9
+ },
+ {
+  "word": "in",
+  "start": 0.9,
+  "end": 1.11
+ },
+ {
+  "word": "one",
+  "start": 1.11,
+  "end": 1.3
+ },
+ {
+  "word": "day",
+  "start": 1.3,
+  "end": 1.55
+ },
+ {
+  "word": "Jabil",
+  "start": 1.69,
+  "end": 1.99
+ },
+ {
+  "word": "closed",
+  "start": 1.99,
+  "end": 2.31
+ },
+ {
+  "word": "Wednesday",
+  "start": 2.31,
+  "end": 2.71
+ },
+ {
+  "word": "as",
+  "start": 2.71,
+  "end": 2.85
+ },
+ {
+  "word": "the",
+  "start": 2.85,
+  "end": 2.91
+ },
+ {
+  "word": "best",
+  "start": 2.91,
+  "end": 3.24
+ },
+ {
+  "word": "performer",
+  "start": 3.24,
+  "end": 3.68
+ },
+ {
+  "word": "in",
+  "start": 3.68,
+  "end": 3.77
+ },
+ {
+  "word": "the",
+  "start": 3.77,
+  "end": 3.94
+ },
+ {
+  "word": "S",
+  "start": 3.94,
+  "end": 4.12
+ },
+ {
+  "word": "P",
+  "start": 4.12,
+  "end": 4.28
+ },
+ {
+  "word": "five",
+  "start": 4.28,
+  "end": 4.49
+ },
+ {
+  "word": "hundred",
+  "start": 4.49,
+  "end": 4.87
+ },
+ {
+  "word": "its",
+  "start": 4.87,
+  "end": 4.97
+ },
+ {
+  "word": "biggest",
+  "start": 4.97,
+  "end": 5.29
+ },
+ {
+  "word": "gain",
+  "start": 5.29,
+  "end": 5.54
+ },
+ {
+  "word": "since",
+  "start": 5.54,
+  "end": 5.75
+ },
+ {
+  "word": "two",
+  "start": 5.75,
+  "end": 5.89
+ },
+ {
+  "word": "thousand",
+  "start": 5.89,
+  "end": 6.18
+ },
+ {
+  "word": "nine",
+  "start": 6.18,
+  "end": 6.48
+ },
+ {
+  "word": "and",
+  "start": 6.48,
+  "end": 6.83
+ },
+ {
+  "word": "AI",
+  "start": 6.83,
+  "end": 7.16
+ },
+ {
+  "word": "did",
+  "start": 7.16,
+  "end": 7.33
+ },
+ {
+  "word": "it",
+  "start": 7.33,
+  "end": 7.56
+ },
+ {
+  "word": "First-quarter",
+  "start": 7.56,
+  "end": 7.98
+ },
+ {
+  "word": "revenue",
+  "start": 7.98,
+  "end": 8.27
+ },
+ {
+  "word": "hit",
+  "start": 8.27,
+  "end": 8.48
+ },
+ {
+  "word": "twelve",
+  "start": 8.48,
+  "end": 8.8
+ },
+ {
+  "word": "point",
+  "start": 8.8,
+  "end": 9.01
+ },
+ {
+  "word": "five",
+  "start": 9.01,
+  "end": 9.24
+ },
+ {
+  "word": "billion",
+  "start": 9.24,
+  "end": 9.69
+ },
+ {
+  "word": "dollars",
+  "start": 9.69,
+  "end": 10.06
+ },
+ {
+  "word": "up",
+  "start": 10.06,
+  "end": 10.19
+ },
+ {
+  "word": "fifty-one",
+  "start": 10.19,
+  "end": 10.88
+ },
+ {
+  "word": "percent",
+  "start": 10.88,
+  "end": 11.4
+ },
+ {
+  "word": "Then",
+  "start": 11.4,
+  "end": 11.54
+ },
+ {
+  "word": "Jabil",
+  "start": 11.54,
+  "end": 11.79
+ },
+ {
+  "word": "raised",
+  "start": 11.79,
+  "end": 12.12
+ },
+ {
+  "word": "its",
+  "start": 12.12,
+  "end": 12.24
+ },
+ {
+  "word": "fiscal",
+  "start": 12.24,
+  "end": 12.61
+ },
+ {
+  "word": "twenty",
+  "start": 12.61,
+  "end": 12.82
+ },
+ {
+  "word": "twenty-seven",
+  "start": 12.82,
+  "end": 13.35
+ },
+ {
+  "word": "AI",
+  "start": 13.35,
+  "end": 13.68
+ },
+ {
+  "word": "revenue",
+  "start": 13.68,
+  "end": 14.0
+ },
+ {
+  "word": "guide",
+  "start": 14.0,
+  "end": 14.39
+ },
+ {
+  "word": "to",
+  "start": 14.39,
+  "end": 14.45
+ },
+ {
+  "word": "about",
+  "start": 14.45,
+  "end": 14.7
+ },
+ {
+  "word": "twenty-seven",
+  "start": 14.7,
+  "end": 15.23
+ },
+ {
+  "word": "point",
+  "start": 15.23,
+  "end": 15.41
+ },
+ {
+  "word": "six",
+  "start": 15.41,
+  "end": 15.66
+ },
+ {
+  "word": "billion",
+  "start": 15.66,
+  "end": 16.1
+ },
+ {
+  "word": "dollars",
+  "start": 16.1,
+  "end": 16.46
+ },
+ {
+  "word": "up",
+  "start": 16.46,
+  "end": 16.57
+ },
+ {
+  "word": "ninety-two",
+  "start": 16.57,
+  "end": 17.22
+ },
+ {
+  "word": "percent",
+  "start": 17.22,
+  "end": 17.59
+ },
+ {
+  "word": "Here",
+  "start": 17.74,
+  "end": 17.94
+ },
+ {
+  "word": "is",
+  "start": 17.94,
+  "end": 18.02
+ },
+ {
+  "word": "the",
+  "start": 18.02,
+  "end": 18.08
+ },
+ {
+  "word": "twist",
+  "start": 18.08,
+  "end": 18.47
+ },
+ {
+  "word": "this",
+  "start": 18.47,
+  "end": 18.64
+ },
+ {
+  "word": "quiet",
+  "start": 18.64,
+  "end": 19.08
+ },
+ {
+  "word": "factory",
+  "start": 19.08,
+  "end": 19.45
+ },
+ {
+  "word": "builder",
+  "start": 19.45,
+  "end": 19.69
+ },
+ {
+  "word": "makes",
+  "start": 19.69,
+  "end": 20.05
+ },
+ {
+  "word": "servers",
+  "start": 20.05,
+  "end": 20.64
+ },
+ {
+  "word": "networking",
+  "start": 20.64,
+  "end": 21.06
+ },
+ {
+  "word": "gear",
+  "start": 21.06,
+  "end": 21.31
+ },
+ {
+  "word": "and",
+  "start": 21.31,
+  "end": 21.5
+ },
+ {
+  "word": "cooling",
+  "start": 21.5,
+  "end": 21.89
+ },
+ {
+  "word": "for",
+  "start": 21.89,
+  "end": 21.99
+ },
+ {
+  "word": "data",
+  "start": 21.99,
+  "end": 22.22
+ },
+ {
+  "word": "centers",
+  "start": 22.22,
+  "end": 22.69
+ },
+ {
+  "word": "not",
+  "start": 22.69,
+  "end": 22.88
+ },
+ {
+  "word": "its",
+  "start": 22.88,
+  "end": 22.99
+ },
+ {
+  "word": "own",
+  "start": 22.99,
+  "end": 23.15
+ },
+ {
+  "word": "chips",
+  "start": 23.15,
+  "end": 23.53
+ },
+ {
+  "word": "Real",
+  "start": 23.73,
+  "end": 24.06
+ },
+ {
+  "word": "AI",
+  "start": 24.06,
+  "end": 24.34
+ },
+ {
+  "word": "buildout",
+  "start": 24.34,
+  "end": 24.84
+ },
+ {
+  "word": "or",
+  "start": 24.84,
+  "end": 25.15
+ },
+ {
+  "word": "one",
+  "start": 25.15,
+  "end": 25.51
+ },
+ {
+  "word": "huge",
+  "start": 25.51,
+  "end": 25.91
+ },
+ {
+  "word": "quarter",
+  "start": 25.91,
+  "end": 26.25
+ },
+ {
+  "word": "overhyped",
+  "start": 26.25,
+  "end": 26.82
+ },
+ {
+  "word": "Not",
+  "start": 26.82,
+  "end": 27.23
+ },
+ {
+  "word": "financial",
+  "start": 27.23,
+  "end": 27.63
+ },
+ {
+  "word": "advice",
+  "start": 27.63,
+  "end": 28.05
+ }
+]

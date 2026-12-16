@@ -1,0 +1,32 @@
+{
+ "composition": "MwV94",
+ "durationInFrames": 845,
+ "fps": 30,
+ "height": 1280,
+ "job": "mw-v94",
+ "output": "market-wire-94-jabil-21-percent-ai-guide.mp4",
+ "render": {
+  "concurrency": 2,
+  "gl": "swangle",
+  "scale": 1.5
+ },
+ "stills": {
+  "frames": [
+   10,
+   90,
+   180,
+   270,
+   330,
+   420,
+   480,
+   540,
+   620,
+   700,
+   780,
+   840
+  ],
+  "scale": 0.4
+ },
+ "video": "MARKET WIRE #94 - Jabil +21% in One Day $27.6 Billion AI Revenue Guide Up 92%",
+ "width": 720
+}
