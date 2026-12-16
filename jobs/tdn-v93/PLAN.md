@@ -1,0 +1,2 @@
+# TDN #93
+2 More. Nvidia CEO. Spy Risk? SHORT 22:00 batch 17 Dec 2026, YouTube only. Helio avocado_v2:MAI_03 speed 115 (raw 68.85s, trimmed 65.19s +0.8 pad = 65.99s), 188 words aligned, mix -15.6 LUFS. Cuts [0,5.56,14.48,20.41,27.45,32.73,40.79,46.26,50.9,58.22,66.0]. Sources NYT Dec 15 + Reuters Dec 16 + CNN Dec 16 (own sources); reportedly/alleged throughout, spokesperson denial + Beijing denial included, no affair party identified. Predicted viral 88/100.

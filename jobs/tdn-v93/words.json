@@ -1,0 +1,942 @@
+[
+ {
+  "word": "Two",
+  "start": 0.0,
+  "end": 0.19
+ },
+ {
+  "word": "more",
+  "start": 0.19,
+  "end": 0.39
+ },
+ {
+  "word": "affairs",
+  "start": 0.39,
+  "end": 0.88
+ },
+ {
+  "word": "reportedly",
+  "start": 0.88,
+  "end": 1.43
+ },
+ {
+  "word": "and",
+  "start": 1.43,
+  "end": 1.84
+ },
+ {
+  "word": "now",
+  "start": 1.84,
+  "end": 2.14
+ },
+ {
+  "word": "Nvidia's",
+  "start": 2.14,
+  "end": 2.56
+ },
+ {
+  "word": "CEO",
+  "start": 2.56,
+  "end": 2.99
+ },
+ {
+  "word": "is",
+  "start": 2.99,
+  "end": 3.13
+ },
+ {
+  "word": "facing",
+  "start": 3.13,
+  "end": 3.44
+ },
+ {
+  "word": "a",
+  "start": 3.44,
+  "end": 3.53
+ },
+ {
+  "word": "spy-risk",
+  "start": 3.53,
+  "end": 4.38
+ },
+ {
+  "word": "question",
+  "start": 4.38,
+  "end": 4.8
+ },
+ {
+  "word": "in",
+  "start": 4.8,
+  "end": 4.91
+ },
+ {
+  "word": "Congress",
+  "start": 4.91,
+  "end": 5.38
+ },
+ {
+  "word": "Jensen",
+  "start": 5.56,
+  "end": 6.0
+ },
+ {
+  "word": "Huang",
+  "start": 6.0,
+  "end": 6.4
+ },
+ {
+  "word": "reportedly",
+  "start": 6.4,
+  "end": 7.07
+ },
+ {
+  "word": "acknowledged",
+  "start": 7.07,
+  "end": 7.67
+ },
+ {
+  "word": "in",
+  "start": 7.67,
+  "end": 7.78
+ },
+ {
+  "word": "a",
+  "start": 7.78,
+  "end": 7.91
+ },
+ {
+  "word": "closed-door",
+  "start": 7.91,
+  "end": 8.54
+ },
+ {
+  "word": "House",
+  "start": 8.54,
+  "end": 8.79
+ },
+ {
+  "word": "Intelligence",
+  "start": 8.79,
+  "end": 9.23
+ },
+ {
+  "word": "Committee",
+  "start": 9.23,
+  "end": 9.48
+ },
+ {
+  "word": "hearing",
+  "start": 9.48,
+  "end": 9.75
+ },
+ {
+  "word": "last",
+  "start": 9.75,
+  "end": 9.98
+ },
+ {
+  "word": "week",
+  "start": 9.98,
+  "end": 10.34
+ },
+ {
+  "word": "relationships",
+  "start": 10.34,
+  "end": 10.9
+ },
+ {
+  "word": "with",
+  "start": 10.9,
+  "end": 11.2
+ },
+ {
+  "word": "a",
+  "start": 11.2,
+  "end": 11.27
+ },
+ {
+  "word": "woman",
+  "start": 11.27,
+  "end": 11.53
+ },
+ {
+  "word": "in",
+  "start": 11.53,
+  "end": 11.61
+ },
+ {
+  "word": "Taiwan",
+  "start": 11.61,
+  "end": 12.23
+ },
+ {
+  "word": "and",
+  "start": 12.23,
+  "end": 12.52
+ },
+ {
+  "word": "at",
+  "start": 12.52,
+  "end": 12.67
+ },
+ {
+  "word": "least",
+  "start": 12.67,
+  "end": 13.05
+ },
+ {
+  "word": "one",
+  "start": 13.05,
+  "end": 13.41
+ },
+ {
+  "word": "other",
+  "start": 13.41,
+  "end": 13.68
+ },
+ {
+  "word": "foreign",
+  "start": 13.68,
+  "end": 14.0
+ },
+ {
+  "word": "woman",
+  "start": 14.0,
+  "end": 14.33
+ },
+ {
+  "word": "according",
+  "start": 14.48,
+  "end": 14.76
+ },
+ {
+  "word": "to",
+  "start": 14.76,
+  "end": 14.87
+ },
+ {
+  "word": "the",
+  "start": 14.87,
+  "end": 15.03
+ },
+ {
+  "word": "New",
+  "start": 15.03,
+  "end": 15.19
+ },
+ {
+  "word": "York",
+  "start": 15.19,
+  "end": 15.36
+ },
+ {
+  "word": "Times",
+  "start": 15.36,
+  "end": 15.81
+ },
+ {
+  "word": "Reuters",
+  "start": 15.81,
+  "end": 16.32
+ },
+ {
+  "word": "and",
+  "start": 16.32,
+  "end": 16.5
+ },
+ {
+  "word": "CNN",
+  "start": 16.5,
+  "end": 16.93
+ },
+ {
+  "word": "sources",
+  "start": 16.93,
+  "end": 17.38
+ },
+ {
+  "word": "That",
+  "start": 17.52,
+  "end": 17.68
+ },
+ {
+  "word": "is",
+  "start": 17.68,
+  "end": 17.79
+ },
+ {
+  "word": "on",
+  "start": 17.79,
+  "end": 17.99
+ },
+ {
+  "word": "top",
+  "start": 17.99,
+  "end": 18.39
+ },
+ {
+  "word": "of",
+  "start": 18.39,
+  "end": 18.5
+ },
+ {
+  "word": "affairs",
+  "start": 18.5,
+  "end": 18.88
+ },
+ {
+  "word": "he",
+  "start": 18.88,
+  "end": 18.95
+ },
+ {
+  "word": "had",
+  "start": 18.95,
+  "end": 19.11
+ },
+ {
+  "word": "already",
+  "start": 19.11,
+  "end": 19.69
+ },
+ {
+  "word": "acknowledged",
+  "start": 19.69,
+  "end": 20.41
+ },
+ {
+  "word": "Lawmakers",
+  "start": 20.41,
+  "end": 20.9
+ },
+ {
+  "word": "reportedly",
+  "start": 20.9,
+  "end": 21.45
+ },
+ {
+  "word": "worry",
+  "start": 21.45,
+  "end": 21.74
+ },
+ {
+  "word": "this",
+  "start": 21.74,
+  "end": 21.9
+ },
+ {
+  "word": "could",
+  "start": 21.9,
+  "end": 22.17
+ },
+ {
+  "word": "expose",
+  "start": 22.17,
+  "end": 22.6
+ },
+ {
+  "word": "the",
+  "start": 22.6,
+  "end": 22.68
+ },
+ {
+  "word": "head",
+  "start": 22.68,
+  "end": 22.9
+ },
+ {
+  "word": "of",
+  "start": 22.9,
+  "end": 23.12
+ },
+ {
+  "word": "one",
+  "start": 23.12,
+  "end": 23.32
+ },
+ {
+  "word": "of",
+  "start": 23.32,
+  "end": 23.39
+ },
+ {
+  "word": "America's",
+  "start": 23.39,
+  "end": 23.81
+ },
+ {
+  "word": "most",
+  "start": 23.81,
+  "end": 24.29
+ },
+ {
+  "word": "powerful",
+  "start": 24.29,
+  "end": 24.79
+ },
+ {
+  "word": "chip",
+  "start": 24.79,
+  "end": 25.01
+ },
+ {
+  "word": "companies",
+  "start": 25.01,
+  "end": 25.44
+ },
+ {
+  "word": "to",
+  "start": 25.44,
+  "end": 25.58
+ },
+ {
+  "word": "blackmail",
+  "start": 25.58,
+  "end": 26.33
+ },
+ {
+  "word": "or",
+  "start": 26.33,
+  "end": 26.45
+ },
+ {
+  "word": "foreign",
+  "start": 26.45,
+  "end": 26.79
+ },
+ {
+  "word": "influence",
+  "start": 26.79,
+  "end": 27.26
+ },
+ {
+  "word": "Beijing",
+  "start": 27.45,
+  "end": 27.94
+ },
+ {
+  "word": "has",
+  "start": 27.94,
+  "end": 28.17
+ },
+ {
+  "word": "denied",
+  "start": 28.17,
+  "end": 28.73
+ },
+ {
+  "word": "alleged",
+  "start": 28.73,
+  "end": 29.13
+ },
+ {
+  "word": "intelligence",
+  "start": 29.13,
+  "end": 29.66
+ },
+ {
+  "word": "links",
+  "start": 29.66,
+  "end": 29.98
+ },
+ {
+  "word": "which",
+  "start": 29.98,
+  "end": 30.27
+ },
+ {
+  "word": "Reuters",
+  "start": 30.27,
+  "end": 30.65
+ },
+ {
+  "word": "says",
+  "start": 30.65,
+  "end": 30.89
+ },
+ {
+  "word": "it",
+  "start": 30.89,
+  "end": 31.03
+ },
+ {
+  "word": "has",
+  "start": 31.03,
+  "end": 31.2
+ },
+ {
+  "word": "not",
+  "start": 31.2,
+  "end": 31.61
+ },
+ {
+  "word": "independently",
+  "start": 31.61,
+  "end": 32.12
+ },
+ {
+  "word": "verified",
+  "start": 32.12,
+  "end": 32.73
+ },
+ {
+  "word": "But",
+  "start": 32.73,
+  "end": 32.91
+ },
+ {
+  "word": "here",
+  "start": 32.91,
+  "end": 33.13
+ },
+ {
+  "word": "is",
+  "start": 33.13,
+  "end": 33.22
+ },
+ {
+  "word": "the",
+  "start": 33.22,
+  "end": 33.3
+ },
+ {
+  "word": "twist",
+  "start": 33.3,
+  "end": 33.88
+ },
+ {
+  "word": "Huang's",
+  "start": 33.88,
+  "end": 34.14
+ },
+ {
+  "word": "spokesperson",
+  "start": 34.14,
+  "end": 34.79
+ },
+ {
+  "word": "insists",
+  "start": 34.79,
+  "end": 35.42
+ },
+ {
+  "word": "his",
+  "start": 35.42,
+  "end": 35.62
+ },
+ {
+  "word": "earlier",
+  "start": 35.7,
+  "end": 36.08
+ },
+ {
+  "word": "testimony",
+  "start": 36.08,
+  "end": 36.59
+ },
+ {
+  "word": "is",
+  "start": 36.59,
+  "end": 36.73
+ },
+ {
+  "word": "accurate",
+  "start": 36.73,
+  "end": 37.21
+ },
+ {
+  "word": "that",
+  "start": 37.21,
+  "end": 37.51
+ },
+ {
+  "word": "he",
+  "start": 37.51,
+  "end": 37.64
+ },
+ {
+  "word": "had",
+  "start": 37.64,
+  "end": 37.76
+ },
+ {
+  "word": "no",
+  "start": 37.76,
+  "end": 38.23
+ },
+ {
+  "word": "other",
+  "start": 38.23,
+  "end": 38.42
+ },
+ {
+  "word": "affairs",
+  "start": 38.42,
+  "end": 38.82
+ },
+ {
+  "word": "with",
+  "start": 38.82,
+  "end": 38.93
+ },
+ {
+  "word": "foreign",
+  "start": 38.93,
+  "end": 39.22
+ },
+ {
+  "word": "nationals",
+  "start": 39.22,
+  "end": 39.68
+ },
+ {
+  "word": "after",
+  "start": 39.68,
+  "end": 39.93
+ },
+ {
+  "word": "2023",
+  "start": 39.93,
+  "end": 40.79
+ },
+ {
+  "word": "and",
+  "start": 40.79,
+  "end": 41.04
+ },
+ {
+  "word": "says",
+  "start": 41.04,
+  "end": 41.25
+ },
+ {
+  "word": "nothing",
+  "start": 41.25,
+  "end": 41.82
+ },
+ {
+  "word": "he",
+  "start": 41.82,
+  "end": 41.95
+ },
+ {
+  "word": "told",
+  "start": 41.95,
+  "end": 42.19
+ },
+ {
+  "word": "Congress",
+  "start": 42.19,
+  "end": 42.57
+ },
+ {
+  "word": "contradicts",
+  "start": 42.57,
+  "end": 43.15
+ },
+ {
+  "word": "that",
+  "start": 43.15,
+  "end": 43.52
+ },
+ {
+  "word": "So",
+  "start": 43.52,
+  "end": 43.75
+ },
+ {
+  "word": "when",
+  "start": 43.75,
+  "end": 44.25
+ },
+ {
+  "word": "did",
+  "start": 44.25,
+  "end": 44.4
+ },
+ {
+  "word": "these",
+  "start": 44.4,
+  "end": 44.67
+ },
+ {
+  "word": "reported",
+  "start": 44.67,
+  "end": 45.17
+ },
+ {
+  "word": "relationships",
+  "start": 45.17,
+  "end": 45.72
+ },
+ {
+  "word": "happen",
+  "start": 45.72,
+  "end": 46.13
+ },
+ {
+  "word": "Sources",
+  "start": 46.26,
+  "end": 46.61
+ },
+ {
+  "word": "gave",
+  "start": 46.61,
+  "end": 46.79
+ },
+ {
+  "word": "no",
+  "start": 46.79,
+  "end": 47.11
+ },
+ {
+  "word": "timeline",
+  "start": 47.11,
+  "end": 47.74
+ },
+ {
+  "word": "and",
+  "start": 47.74,
+  "end": 48.11
+ },
+ {
+  "word": "reportedly",
+  "start": 48.11,
+  "end": 48.62
+ },
+ {
+  "word": "left",
+  "start": 48.62,
+  "end": 48.88
+ },
+ {
+  "word": "the",
+  "start": 48.88,
+  "end": 48.94
+ },
+ {
+  "word": "impression",
+  "start": 48.94,
+  "end": 49.42
+ },
+ {
+  "word": "they",
+  "start": 49.42,
+  "end": 49.49
+ },
+ {
+  "word": "were",
+  "start": 49.49,
+  "end": 49.63
+ },
+ {
+  "word": "not",
+  "start": 49.63,
+  "end": 50.08
+ },
+ {
+  "word": "long-term",
+  "start": 50.08,
+  "end": 50.69
+ },
+ {
+  "word": "Huang",
+  "start": 50.9,
+  "end": 51.14
+ },
+ {
+  "word": "had",
+  "start": 51.14,
+  "end": 51.36
+ },
+ {
+  "word": "resigned",
+  "start": 51.36,
+  "end": 51.95
+ },
+ {
+  "word": "on",
+  "start": 51.95,
+  "end": 52.07
+ },
+ {
+  "word": "November",
+  "start": 52.07,
+  "end": 52.42
+ },
+ {
+  "word": "12",
+  "start": 52.42,
+  "end": 52.86
+ },
+ {
+  "word": "then",
+  "start": 52.86,
+  "end": 53.33
+ },
+ {
+  "word": "returned",
+  "start": 53.33,
+  "end": 53.89
+ },
+ {
+  "word": "as",
+  "start": 53.89,
+  "end": 53.99
+ },
+ {
+  "word": "CEO",
+  "start": 53.99,
+  "end": 54.51
+ },
+ {
+  "word": "on",
+  "start": 54.51,
+  "end": 54.63
+ },
+ {
+  "word": "November",
+  "start": 54.63,
+  "end": 54.96
+ },
+ {
+  "word": "23",
+  "start": 54.96,
+  "end": 55.75
+ },
+ {
+  "word": "after",
+  "start": 55.75,
+  "end": 55.95
+ },
+ {
+  "word": "pressure",
+  "start": 55.95,
+  "end": 56.34
+ },
+ {
+  "word": "from",
+  "start": 56.34,
+  "end": 56.6
+ },
+ {
+  "word": "President",
+  "start": 56.6,
+  "end": 57.01
+ },
+ {
+  "word": "Trump",
+  "start": 57.01,
+  "end": 57.39
+ },
+ {
+  "word": "reports",
+  "start": 57.39,
+  "end": 57.78
+ },
+ {
+  "word": "say",
+  "start": 57.78,
+  "end": 58.0
+ },
+ {
+  "word": "Now",
+  "start": 58.22,
+  "end": 58.62
+ },
+ {
+  "word": "Washington",
+  "start": 58.62,
+  "end": 59.19
+ },
+ {
+  "word": "is",
+  "start": 59.19,
+  "end": 59.29
+ },
+ {
+  "word": "asking",
+  "start": 59.29,
+  "end": 59.63
+ },
+ {
+  "word": "how",
+  "start": 59.63,
+  "end": 59.91
+ },
+ {
+  "word": "much",
+  "start": 59.91,
+  "end": 60.2
+ },
+ {
+  "word": "he",
+  "start": 60.2,
+  "end": 60.29
+ },
+ {
+  "word": "revealed",
+  "start": 60.29,
+  "end": 60.83
+ },
+ {
+  "word": "and",
+  "start": 60.83,
+  "end": 61.09
+ },
+ {
+  "word": "when",
+  "start": 61.09,
+  "end": 61.5
+ },
+ {
+  "word": "So",
+  "start": 61.65,
+  "end": 61.97
+ },
+ {
+  "word": "is",
+  "start": 62.09,
+  "end": 62.19
+ },
+ {
+  "word": "this",
+  "start": 62.19,
+  "end": 62.36
+ },
+ {
+  "word": "private",
+  "start": 62.36,
+  "end": 62.79
+ },
+ {
+  "word": "life",
+  "start": 62.79,
+  "end": 63.16
+ },
+ {
+  "word": "or",
+  "start": 63.16,
+  "end": 63.67
+ },
+ {
+  "word": "a",
+  "start": 63.67,
+  "end": 63.75
+ },
+ {
+  "word": "national",
+  "start": 63.75,
+  "end": 64.2
+ },
+ {
+  "word": "security",
+  "start": 64.2,
+  "end": 64.71
+ },
+ {
+  "word": "risk",
+  "start": 64.71,
+  "end": 65.19
+ }
+]

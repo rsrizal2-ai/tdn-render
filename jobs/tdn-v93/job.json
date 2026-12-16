@@ -1,0 +1,12 @@
+{
+ "composition": "TdnV93",
+ "durationInFrames": 1980,
+ "fps": 30,
+ "height": 1280,
+ "job": "tdn-v93",
+ "output": "tdn-93-2-more-nvidia-ceo-spy-risk.mp4",
+ "render": { "concurrency": 3, "gl": "swangle", "scale": 1.5 },
+ "stills": { "frames": [15, 180, 330, 540, 700, 900, 1100, 1300, 1500, 1700, 1850, 1965], "scale": 0.4 },
+ "video": "TDN #93 — 2 More. Nvidia CEO. Spy Risk?",
+ "width": 720
+}
