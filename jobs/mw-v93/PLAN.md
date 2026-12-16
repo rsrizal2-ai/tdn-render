@@ -1,0 +1,2 @@
+# MW93
+Bull host. S1 hook 23,100 BITCOIN/SLEPT 15 YEARS-THEN MOVED then 10x; S2 2009-2010 + no evidence to exchanges; S3 reportedly safer/NSA Dec 2; S4 60.7% underwater since 2015 + near $43,000 early Thursday; S5 quiet exit vs security migration + big NFA uncovered. Sources in kit story.md. Recheck 06:15 WITA 17 Dec: BTC $44,116.91 Finnhub 22:15 UTC 16 Dec; script past-tense near $43,000 early Thursday ($43,022.09 01:01 WITA) remains accurate, no close/advice.

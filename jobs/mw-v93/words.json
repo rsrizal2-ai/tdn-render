@@ -1,0 +1,462 @@
+[
+ {
+  "word": "Twenty-three",
+  "start": 0.0,
+  "end": 0.42
+ },
+ {
+  "word": "thousand",
+  "start": 0.42,
+  "end": 0.77
+ },
+ {
+  "word": "one",
+  "start": 0.77,
+  "end": 0.93
+ },
+ {
+  "word": "hundred",
+  "start": 0.93,
+  "end": 1.13
+ },
+ {
+  "word": "Bitcoin",
+  "start": 1.13,
+  "end": 1.52
+ },
+ {
+  "word": "slept",
+  "start": 1.52,
+  "end": 1.87
+ },
+ {
+  "word": "for",
+  "start": 1.87,
+  "end": 2.04
+ },
+ {
+  "word": "fifteen",
+  "start": 2.04,
+  "end": 2.54
+ },
+ {
+  "word": "years",
+  "start": 2.54,
+  "end": 3.03
+ },
+ {
+  "word": "Then",
+  "start": 3.03,
+  "end": 3.37
+ },
+ {
+  "word": "they",
+  "start": 3.37,
+  "end": 3.47
+ },
+ {
+  "word": "moved",
+  "start": 3.47,
+  "end": 3.94
+ },
+ {
+  "word": "ten",
+  "start": 3.94,
+  "end": 4.2
+ },
+ {
+  "word": "times",
+  "start": 4.2,
+  "end": 4.48
+ },
+ {
+  "word": "the",
+  "start": 4.48,
+  "end": 4.54
+ },
+ {
+  "word": "previous",
+  "start": 4.54,
+  "end": 4.86
+ },
+ {
+  "word": "thirty-day",
+  "start": 4.86,
+  "end": 5.18
+ },
+ {
+  "word": "record",
+  "start": 5.18,
+  "end": 5.61
+ },
+ {
+  "word": "Galaxy",
+  "start": 5.61,
+  "end": 5.96
+ },
+ {
+  "word": "Research",
+  "start": 5.96,
+  "end": 6.31
+ },
+ {
+  "word": "says",
+  "start": 6.31,
+  "end": 6.57
+ },
+ {
+  "word": "most",
+  "start": 6.57,
+  "end": 6.9
+ },
+ {
+  "word": "came",
+  "start": 6.9,
+  "end": 7.1
+ },
+ {
+  "word": "from",
+  "start": 7.1,
+  "end": 7.33
+ },
+ {
+  "word": "mining",
+  "start": 7.33,
+  "end": 7.63
+ },
+ {
+  "word": "rewards",
+  "start": 7.63,
+  "end": 8.0
+ },
+ {
+  "word": "in",
+  "start": 8.0,
+  "end": 8.15
+ },
+ {
+  "word": "two",
+  "start": 8.15,
+  "end": 8.29
+ },
+ {
+  "word": "thousand",
+  "start": 8.29,
+  "end": 8.55
+ },
+ {
+  "word": "nine",
+  "start": 8.55,
+  "end": 8.85
+ },
+ {
+  "word": "and",
+  "start": 8.85,
+  "end": 9.01
+ },
+ {
+  "word": "twenty",
+  "start": 9.01,
+  "end": 9.24
+ },
+ {
+  "word": "ten",
+  "start": 9.24,
+  "end": 9.53
+ },
+ {
+  "word": "But",
+  "start": 9.53,
+  "end": 9.85
+ },
+ {
+  "word": "here",
+  "start": 9.85,
+  "end": 10.02
+ },
+ {
+  "word": "is",
+  "start": 10.02,
+  "end": 10.08
+ },
+ {
+  "word": "the",
+  "start": 10.08,
+  "end": 10.14
+ },
+ {
+  "word": "twist",
+  "start": 10.14,
+  "end": 10.57
+ },
+ {
+  "word": "Galaxy",
+  "start": 10.57,
+  "end": 10.97
+ },
+ {
+  "word": "found",
+  "start": 10.97,
+  "end": 11.2
+ },
+ {
+  "word": "no",
+  "start": 11.2,
+  "end": 11.6
+ },
+ {
+  "word": "evidence",
+  "start": 11.6,
+  "end": 11.95
+ },
+ {
+  "word": "those",
+  "start": 11.95,
+  "end": 12.13
+ },
+ {
+  "word": "coins",
+  "start": 12.13,
+  "end": 12.35
+ },
+ {
+  "word": "went",
+  "start": 12.35,
+  "end": 12.5
+ },
+ {
+  "word": "to",
+  "start": 12.5,
+  "end": 12.57
+ },
+ {
+  "word": "exchanges",
+  "start": 12.57,
+  "end": 13.2
+ },
+ {
+  "word": "Reportedly",
+  "start": 13.2,
+  "end": 13.65
+ },
+ {
+  "word": "holders",
+  "start": 13.76,
+  "end": 14.04
+ },
+ {
+  "word": "are",
+  "start": 14.04,
+  "end": 14.11
+ },
+ {
+  "word": "migrating",
+  "start": 14.11,
+  "end": 14.65
+ },
+ {
+  "word": "to",
+  "start": 14.65,
+  "end": 14.73
+ },
+ {
+  "word": "safer",
+  "start": 14.73,
+  "end": 15.16
+ },
+ {
+  "word": "addresses",
+  "start": 15.16,
+  "end": 15.64
+ },
+ {
+  "word": "after",
+  "start": 15.64,
+  "end": 15.86
+ },
+ {
+  "word": "a",
+  "start": 15.86,
+  "end": 15.96
+ },
+ {
+  "word": "December",
+  "start": 15.96,
+  "end": 16.32
+ },
+ {
+  "word": "second",
+  "start": 16.32,
+  "end": 16.72
+ },
+ {
+  "word": "NSA",
+  "start": 16.72,
+  "end": 17.16
+ },
+ {
+  "word": "cryptography",
+  "start": 17.16,
+  "end": 17.69
+ },
+ {
+  "word": "alert",
+  "start": 17.69,
+  "end": 18.1
+ },
+ {
+  "word": "Meanwhile",
+  "start": 18.1,
+  "end": 18.48
+ },
+ {
+  "word": "sixty",
+  "start": 18.57,
+  "end": 18.96
+ },
+ {
+  "word": "point",
+  "start": 18.96,
+  "end": 19.18
+ },
+ {
+  "word": "seven",
+  "start": 19.18,
+  "end": 19.55
+ },
+ {
+  "word": "percent",
+  "start": 19.55,
+  "end": 19.86
+ },
+ {
+  "word": "of",
+  "start": 19.86,
+  "end": 19.93
+ },
+ {
+  "word": "Bitcoin",
+  "start": 19.93,
+  "end": 20.26
+ },
+ {
+  "word": "supply",
+  "start": 20.26,
+  "end": 20.57
+ },
+ {
+  "word": "sits",
+  "start": 20.57,
+  "end": 20.81
+ },
+ {
+  "word": "underwater",
+  "start": 20.81,
+  "end": 21.52
+ },
+ {
+  "word": "the",
+  "start": 21.52,
+  "end": 21.63
+ },
+ {
+  "word": "highest",
+  "start": 21.63,
+  "end": 22.06
+ },
+ {
+  "word": "since",
+  "start": 22.06,
+  "end": 22.23
+ },
+ {
+  "word": "twenty",
+  "start": 22.23,
+  "end": 22.43
+ },
+ {
+  "word": "fifteen",
+  "start": 22.43,
+  "end": 23.01
+ },
+ {
+  "word": "Bitcoin",
+  "start": 23.01,
+  "end": 23.31
+ },
+ {
+  "word": "traded",
+  "start": 23.31,
+  "end": 23.56
+ },
+ {
+  "word": "near",
+  "start": 23.56,
+  "end": 23.77
+ },
+ {
+  "word": "forty-three",
+  "start": 23.77,
+  "end": 24.23
+ },
+ {
+  "word": "thousand",
+  "start": 24.23,
+  "end": 24.51
+ },
+ {
+  "word": "dollars",
+  "start": 24.51,
+  "end": 24.84
+ },
+ {
+  "word": "early",
+  "start": 24.84,
+  "end": 25.06
+ },
+ {
+  "word": "Thursday",
+  "start": 25.06,
+  "end": 25.46
+ },
+ {
+  "word": "Quiet",
+  "start": 25.46,
+  "end": 25.85
+ },
+ {
+  "word": "exit",
+  "start": 25.85,
+  "end": 26.32
+ },
+ {
+  "word": "or",
+  "start": 26.32,
+  "end": 26.59
+ },
+ {
+  "word": "security",
+  "start": 26.59,
+  "end": 26.99
+ },
+ {
+  "word": "migration",
+  "start": 26.99,
+  "end": 27.46
+ },
+ {
+  "word": "Not",
+  "start": 27.64,
+  "end": 27.94
+ },
+ {
+  "word": "financial",
+  "start": 27.94,
+  "end": 28.34
+ },
+ {
+  "word": "advice",
+  "start": 28.34,
+  "end": 28.84
+ }
+]

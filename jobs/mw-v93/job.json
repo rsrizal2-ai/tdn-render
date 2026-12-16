@@ -1,0 +1,32 @@
+{
+ "composition": "MwV93",
+ "durationInFrames": 866,
+ "fps": 30,
+ "height": 1280,
+ "job": "mw-v93",
+ "output": "market-wire-93-23100-bitcoin-slept-15-years.mp4",
+ "render": {
+  "concurrency": 3,
+  "gl": "swangle",
+  "scale": 1.5
+ },
+ "stills": {
+  "frames": [
+   0,
+   15,
+   120,
+   210,
+   330,
+   430,
+   510,
+   620,
+   720,
+   800,
+   850,
+   862
+  ],
+  "scale": 0.4
+ },
+ "video": "MARKET WIRE #93 - 23,100 Bitcoin Slept 15 Years Then Moved 10x Record",
+ "width": 720
+}
