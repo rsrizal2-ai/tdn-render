@@ -185,9 +185,9 @@ const S5=({t}:Ctx)=>{const qK=seg(t,25.04,25.49,Easing.out(Easing.back(1.7)));co
 <Cam t={t} keys={K5} impacts={[[25.2,0.08],[27.5,0.09]]}/><Lights warm="#ffe9c4"/>
 <Floor kind="tile" a="#131c2e" b="#0f1624" unit={2.4} w={60} d={52}/>
 <Box p={[0,6.4,-12.5]} s={[30,12.8,0.4]} color="#16233a" line={0}/>
-{qK>0.02&&t<27.33?<group position={[0.8,11.2,-10.6]} scale={[qK,qK,1]}><Board p={[0,0,0]} w={14.5} bg="#2a0f14" frame="#e5233a" lines={[{t:"CHIPMAKING COMING HOME,",s:68,c:"#2fd46a"},{t:"OR ANNOUNCEMENT FIRST?",s:72,c:"#ff5a4c"}]}/></group>:null}
+{qK>0.02&&t<27.33?<group position={[0.8,11.2,-10.6]} scale={[qK,qK,1]}><Board p={[0,0,0]} w={13.8} bg="#2a0f14" frame="#e5233a" lines={[{t:"CHIPMAKING COMING HOME,",s:60,c:"#2fd46a"},{t:"OR ANNOUNCEMENT FIRST?",s:64,c:"#ff5a4c"}]}/></group>:null}
 {(qK>0.02&&t<27.33)?<Sign p={[0.8,15.6,-11]} s={[11.0,1.2]} text="THE MARKET WIRE" bg="#12081f" fg="#ffd36a" size={235} frame="#c9a227"/>:null}
-{nK>0.02?<group position={[0.3,9.4,-9.2]} scale={[nK,nK,1]}><Board p={[0,0,0]} w={15.4} bg="#2a0f14" frame="#e5233a" lines={[{t:"NOT FINANCIAL",s:104,c:"#ff9a8a"},{t:"ADVICE",s:104,c:"#ff9a8a"}]}/></group>:null}
+{nK>0.02?<group position={[0.3,9.4,-9.2]} scale={[nK,nK,1]}><Board p={[0,0,0]} w={13.6} bg="#2a0f14" frame="#e5233a" lines={[{t:"NOT FINANCIAL",s:104,c:"#ff9a8a"},{t:"ADVICE",s:104,c:"#ff9a8a"}]}/></group>:null}
 <Bull p={[-4.55,0,-3.5]} t={t} pose="shrug" s={0.7}/></>);};
 
 const CUTS=[0,6.23,14.77,24.90,28.50];
