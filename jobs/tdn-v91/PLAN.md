@@ -1,0 +1,2 @@
+# TDN #91
+60-90 Days. Zelensky Offers to Quit. SHORT 10:00 batch 17 Dec 2026. Helio avocado_v2:MAI_03 speed 112 (raw 70.37s, trimmed 65.392s +0.8 pad = 66.192s), 194 words aligned, mix -15.6 LUFS. Cuts [0,6.23,13.2,21.79,30.95,40.98,50.06,56.12,66.19]. Sources Reuters Dec 15 + Defense News Dec 16 + ISW Dec 15 + USA Today/NY Post Dec 15 (Trump reply) (kit story.md). Offer CONDITIONAL: Russia stops war + US-backed security guarantees; election needs 60-90 day ceasefire. Predicted viral 89/100.

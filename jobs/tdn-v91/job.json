@@ -1,0 +1,12 @@
+{
+ "composition": "TdnV91",
+ "durationInFrames": 1986,
+ "fps": 30,
+ "height": 1280,
+ "job": "tdn-v91",
+ "output": "tdn-91-60-90-days-zelensky-offers-to-quit.mp4",
+ "render": { "concurrency": 3, "gl": "swangle", "scale": 1.5 },
+ "stills": { "frames": [15, 120, 300, 480, 660, 840, 1020, 1200, 1380, 1560, 1740, 1900, 1970], "scale": 0.4 },
+ "video": "TDN #91 — 60-90 Days. Zelensky Offers to Quit.",
+ "width": 720
+}
