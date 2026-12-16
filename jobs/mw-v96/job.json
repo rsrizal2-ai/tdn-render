@@ -1,0 +1,12 @@
+{
+ "composition": "MwV96",
+ "durationInFrames": 855,
+ "fps": 30,
+ "height": 1280,
+ "job": "mw-v96",
+ "output": "market-wire-96-tsmc-texas-22-6-billion.mp4",
+ "render": {"concurrency": 3, "gl": "swangle", "scale": 1.5},
+ "stills": {"frames": [15, 90, 150, 240, 330, 420, 510, 600, 690, 780, 820, 850], "scale": 0.4},
+ "video": "MARKET WIRE #96 - $22.6 Billion TSMC Picks Texas",
+ "width": 720
+}

@@ -1,0 +1,452 @@
+[
+ {
+  "word": "Twenty-two",
+  "start": 0.0,
+  "end": 0.57
+ },
+ {
+  "word": "point",
+  "start": 0.57,
+  "end": 0.8
+ },
+ {
+  "word": "six",
+  "start": 0.8,
+  "end": 1.1
+ },
+ {
+  "word": "billion",
+  "start": 1.1,
+  "end": 1.56
+ },
+ {
+  "word": "dollars",
+  "start": 1.56,
+  "end": 1.93
+ },
+ {
+  "word": "TSMC",
+  "start": 1.93,
+  "end": 2.57
+ },
+ {
+  "word": "just",
+  "start": 2.57,
+  "end": 2.84
+ },
+ {
+  "word": "picked",
+  "start": 2.84,
+  "end": 3.05
+ },
+ {
+  "word": "Texas",
+  "start": 3.05,
+  "end": 3.45
+ },
+ {
+  "word": "for",
+  "start": 3.45,
+  "end": 3.58
+ },
+ {
+  "word": "its",
+  "start": 3.58,
+  "end": 3.68
+ },
+ {
+  "word": "next",
+  "start": 3.68,
+  "end": 4.0
+ },
+ {
+  "word": "chip",
+  "start": 4.0,
+  "end": 4.22
+ },
+ {
+  "word": "city",
+  "start": 4.22,
+  "end": 4.6
+ },
+ {
+  "word": "in",
+  "start": 4.6,
+  "end": 4.69
+ },
+ {
+  "word": "Brazos",
+  "start": 4.69,
+  "end": 5.03
+ },
+ {
+  "word": "County",
+  "start": 5.03,
+  "end": 5.26
+ },
+ {
+  "word": "near",
+  "start": 5.26,
+  "end": 5.44
+ },
+ {
+  "word": "College",
+  "start": 5.44,
+  "end": 5.74
+ },
+ {
+  "word": "Station",
+  "start": 5.74,
+  "end": 6.07
+ },
+ {
+  "word": "The",
+  "start": 6.23,
+  "end": 6.31
+ },
+ {
+  "word": "campus",
+  "start": 6.31,
+  "end": 6.63
+ },
+ {
+  "word": "is",
+  "start": 6.63,
+  "end": 6.76
+ },
+ {
+  "word": "planned",
+  "start": 6.76,
+  "end": 6.99
+ },
+ {
+  "word": "to",
+  "start": 6.99,
+  "end": 7.05
+ },
+ {
+  "word": "create",
+  "start": 7.05,
+  "end": 7.39
+ },
+ {
+  "word": "two",
+  "start": 7.39,
+  "end": 7.62
+ },
+ {
+  "word": "thousand",
+  "start": 7.62,
+  "end": 8.06
+ },
+ {
+  "word": "ninety-nine",
+  "start": 8.06,
+  "end": 8.54
+ },
+ {
+  "word": "jobs",
+  "start": 8.54,
+  "end": 8.85
+ },
+ {
+  "word": "in",
+  "start": 8.85,
+  "end": 8.92
+ },
+ {
+  "word": "phase",
+  "start": 8.92,
+  "end": 9.15
+ },
+ {
+  "word": "one",
+  "start": 9.15,
+  "end": 9.48
+ },
+ {
+  "word": "making",
+  "start": 9.48,
+  "end": 9.78
+ },
+ {
+  "word": "two-nanometer",
+  "start": 9.78,
+  "end": 10.59
+ },
+ {
+  "word": "or",
+  "start": 10.59,
+  "end": 10.72
+ },
+ {
+  "word": "more",
+  "start": 10.72,
+  "end": 11.06
+ },
+ {
+  "word": "advanced",
+  "start": 11.06,
+  "end": 11.4
+ },
+ {
+  "word": "chips",
+  "start": 11.4,
+  "end": 11.68
+ },
+ {
+  "word": "Texas",
+  "start": 11.83,
+  "end": 12.12
+ },
+ {
+  "word": "offered",
+  "start": 12.12,
+  "end": 12.37
+ },
+ {
+  "word": "over",
+  "start": 12.37,
+  "end": 12.56
+ },
+ {
+  "word": "two",
+  "start": 12.56,
+  "end": 12.82
+ },
+ {
+  "word": "hundred",
+  "start": 12.82,
+  "end": 13.03
+ },
+ {
+  "word": "sixty-one",
+  "start": 13.03,
+  "end": 13.48
+ },
+ {
+  "word": "million",
+  "start": 13.48,
+  "end": 13.9
+ },
+ {
+  "word": "dollars",
+  "start": 13.9,
+  "end": 14.2
+ },
+ {
+  "word": "in",
+  "start": 14.2,
+  "end": 14.27
+ },
+ {
+  "word": "grants",
+  "start": 14.27,
+  "end": 14.6
+ },
+ {
+  "word": "Arizona",
+  "start": 14.77,
+  "end": 15.16
+ },
+ {
+  "word": "already",
+  "start": 15.16,
+  "end": 15.56
+ },
+ {
+  "word": "has",
+  "start": 15.56,
+  "end": 15.75
+ },
+ {
+  "word": "two",
+  "start": 15.75,
+  "end": 15.97
+ },
+ {
+  "word": "hundred",
+  "start": 15.97,
+  "end": 16.16
+ },
+ {
+  "word": "sixty-five",
+  "start": 16.16,
+  "end": 16.67
+ },
+ {
+  "word": "billion",
+  "start": 16.67,
+  "end": 17.08
+ },
+ {
+  "word": "dollars",
+  "start": 17.08,
+  "end": 17.39
+ },
+ {
+  "word": "committed",
+  "start": 17.39,
+  "end": 17.69
+ },
+ {
+  "word": "Here",
+  "start": 17.87,
+  "end": 18.0
+ },
+ {
+  "word": "is",
+  "start": 18.0,
+  "end": 18.06
+ },
+ {
+  "word": "the",
+  "start": 18.06,
+  "end": 18.12
+ },
+ {
+  "word": "twist",
+  "start": 18.12,
+  "end": 18.42
+ },
+ {
+  "word": "construction",
+  "start": 18.42,
+  "end": 19.0
+ },
+ {
+  "word": "is",
+  "start": 19.0,
+  "end": 19.11
+ },
+ {
+  "word": "planned",
+  "start": 19.11,
+  "end": 19.37
+ },
+ {
+  "word": "for",
+  "start": 19.37,
+  "end": 19.46
+ },
+ {
+  "word": "twenty",
+  "start": 19.46,
+  "end": 19.75
+ },
+ {
+  "word": "twenty-seven",
+  "start": 19.75,
+  "end": 20.45
+ },
+ {
+  "word": "with",
+  "start": 20.45,
+  "end": 20.55
+ },
+ {
+  "word": "operations",
+  "start": 20.55,
+  "end": 21.01
+ },
+ {
+  "word": "around",
+  "start": 21.01,
+  "end": 21.33
+ },
+ {
+  "word": "twenty",
+  "start": 21.33,
+  "end": 21.59
+ },
+ {
+  "word": "thirty-one",
+  "start": 21.59,
+  "end": 22.17
+ },
+ {
+  "word": "and",
+  "start": 22.17,
+  "end": 22.53
+ },
+ {
+  "word": "TSMC's",
+  "start": 22.53,
+  "end": 23.08
+ },
+ {
+  "word": "final",
+  "start": 23.08,
+  "end": 23.46
+ },
+ {
+  "word": "investment",
+  "start": 23.46,
+  "end": 23.82
+ },
+ {
+  "word": "decision",
+  "start": 23.82,
+  "end": 24.17
+ },
+ {
+  "word": "is",
+  "start": 24.17,
+  "end": 24.34
+ },
+ {
+  "word": "still",
+  "start": 24.34,
+  "end": 24.61
+ },
+ {
+  "word": "pending",
+  "start": 24.61,
+  "end": 24.9
+ },
+ {
+  "word": "Chipmaking",
+  "start": 25.04,
+  "end": 25.45
+ },
+ {
+  "word": "coming",
+  "start": 25.45,
+  "end": 25.64
+ },
+ {
+  "word": "home",
+  "start": 25.64,
+  "end": 25.98
+ },
+ {
+  "word": "or",
+  "start": 25.98,
+  "end": 26.4
+ },
+ {
+  "word": "announcement",
+  "start": 26.49,
+  "end": 26.89
+ },
+ {
+  "word": "first",
+  "start": 26.89,
+  "end": 27.33
+ },
+ {
+  "word": "Not",
+  "start": 27.33,
+  "end": 27.64
+ },
+ {
+  "word": "financial",
+  "start": 27.64,
+  "end": 27.99
+ },
+ {
+  "word": "advice",
+  "start": 27.99,
+  "end": 28.4
+ }
+]
