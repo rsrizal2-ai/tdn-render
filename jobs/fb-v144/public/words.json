@@ -1,0 +1,392 @@
+[
+ {
+  "word": "Barcelona's",
+  "start": 0.0,
+  "end": 0.64
+ },
+ {
+  "word": "bus",
+  "start": 0.64,
+  "end": 0.92
+ },
+ {
+  "word": "was",
+  "start": 0.92,
+  "end": 1.05
+ },
+ {
+  "word": "smashed",
+  "start": 1.05,
+  "end": 1.85
+ },
+ {
+  "word": "Joao",
+  "start": 1.85,
+  "end": 2.13
+ },
+ {
+  "word": "Cancelo",
+  "start": 2.13,
+  "end": 2.63
+ },
+ {
+  "word": "made",
+  "start": 2.63,
+  "end": 2.93
+ },
+ {
+  "word": "all",
+  "start": 2.93,
+  "end": 3.21
+ },
+ {
+  "word": "three",
+  "start": 3.21,
+  "end": 3.5
+ },
+ {
+  "word": "goals",
+  "start": 3.5,
+  "end": 3.96
+ },
+ {
+  "word": "then",
+  "start": 3.96,
+  "end": 4.47
+ },
+ {
+  "word": "got",
+  "start": 4.47,
+  "end": 4.67
+ },
+ {
+  "word": "sent",
+  "start": 4.67,
+  "end": 4.98
+ },
+ {
+  "word": "off",
+  "start": 4.98,
+  "end": 5.23
+ },
+ {
+  "word": "Before",
+  "start": 5.37,
+  "end": 5.65
+ },
+ {
+  "word": "kickoff",
+  "start": 5.65,
+  "end": 6.1
+ },
+ {
+  "word": "in",
+  "start": 6.1,
+  "end": 6.26
+ },
+ {
+  "word": "Zaragoza",
+  "start": 6.26,
+  "end": 6.96
+ },
+ {
+  "word": "bottles",
+  "start": 7.16,
+  "end": 7.62
+ },
+ {
+  "word": "and",
+  "start": 7.62,
+  "end": 7.71
+ },
+ {
+  "word": "stones",
+  "start": 7.71,
+  "end": 8.23
+ },
+ {
+  "word": "shattered",
+  "start": 8.23,
+  "end": 8.76
+ },
+ {
+  "word": "bus",
+  "start": 8.76,
+  "end": 8.99
+ },
+ {
+  "word": "windows",
+  "start": 8.99,
+  "end": 9.44
+ },
+ {
+  "word": "under",
+  "start": 9.44,
+  "end": 9.61
+ },
+ {
+  "word": "police",
+  "start": 9.61,
+  "end": 9.99
+ },
+ {
+  "word": "escort",
+  "start": 9.99,
+  "end": 10.46
+ },
+ {
+  "word": "but",
+  "start": 10.46,
+  "end": 10.77
+ },
+ {
+  "word": "nobody",
+  "start": 10.77,
+  "end": 11.21
+ },
+ {
+  "word": "was",
+  "start": 11.21,
+  "end": 11.36
+ },
+ {
+  "word": "hurt",
+  "start": 11.36,
+  "end": 11.75
+ },
+ {
+  "word": "Then",
+  "start": 11.75,
+  "end": 12.23
+ },
+ {
+  "word": "Cancelo",
+  "start": 12.23,
+  "end": 12.75
+ },
+ {
+  "word": "crossed",
+  "start": 12.75,
+  "end": 13.16
+ },
+ {
+  "word": "for",
+  "start": 13.16,
+  "end": 13.31
+ },
+ {
+  "word": "Gabriel",
+  "start": 13.31,
+  "end": 13.71
+ },
+ {
+  "word": "Jesus",
+  "start": 13.71,
+  "end": 14.39
+ },
+ {
+  "word": "Karim",
+  "start": 14.39,
+  "end": 14.75
+ },
+ {
+  "word": "Adeyemi",
+  "start": 14.75,
+  "end": 15.39
+ },
+ {
+  "word": "and",
+  "start": 15.39,
+  "end": 15.56
+ },
+ {
+  "word": "Jesus",
+  "start": 15.56,
+  "end": 15.97
+ },
+ {
+  "word": "again",
+  "start": 15.97,
+  "end": 16.54
+ },
+ {
+  "word": "three",
+  "start": 16.54,
+  "end": 16.94
+ },
+ {
+  "word": "headers",
+  "start": 16.94,
+  "end": 17.44
+ },
+ {
+  "word": "three",
+  "start": 17.44,
+  "end": 17.78
+ },
+ {
+  "word": "assists",
+  "start": 17.78,
+  "end": 18.39
+ },
+ {
+  "word": "3-0",
+  "start": 18.39,
+  "end": 19.07
+ },
+ {
+  "word": "by",
+  "start": 19.07,
+  "end": 19.21
+ },
+ {
+  "word": "halftime",
+  "start": 19.21,
+  "end": 19.74
+ },
+ {
+  "word": "In",
+  "start": 19.93,
+  "end": 20.02
+ },
+ {
+  "word": "the",
+  "start": 20.02,
+  "end": 20.08
+ },
+ {
+  "word": "66th",
+  "start": 20.08,
+  "end": 20.85
+ },
+ {
+  "word": "minute",
+  "start": 20.85,
+  "end": 21.31
+ },
+ {
+  "word": "he",
+  "start": 21.31,
+  "end": 21.4
+ },
+ {
+  "word": "was",
+  "start": 21.4,
+  "end": 21.5
+ },
+ {
+  "word": "shown",
+  "start": 21.5,
+  "end": 21.75
+ },
+ {
+  "word": "a",
+  "start": 21.75,
+  "end": 21.8
+ },
+ {
+  "word": "straight",
+  "start": 21.8,
+  "end": 22.36
+ },
+ {
+  "word": "red",
+  "start": 22.36,
+  "end": 22.93
+ },
+ {
+  "word": "reportedly",
+  "start": 22.93,
+  "end": 23.43
+ },
+ {
+  "word": "for",
+  "start": 23.43,
+  "end": 23.67
+ },
+ {
+  "word": "gesturing",
+  "start": 23.67,
+  "end": 24.37
+ },
+ {
+  "word": "at",
+  "start": 24.37,
+  "end": 24.45
+ },
+ {
+  "word": "the",
+  "start": 24.45,
+  "end": 24.52
+ },
+ {
+  "word": "referee",
+  "start": 24.52,
+  "end": 25.0
+ },
+ {
+  "word": "to",
+  "start": 25.0,
+  "end": 25.06
+ },
+ {
+  "word": "put",
+  "start": 25.06,
+  "end": 25.27
+ },
+ {
+  "word": "glasses",
+  "start": 25.27,
+  "end": 25.82
+ },
+ {
+  "word": "on",
+  "start": 25.82,
+  "end": 26.07
+ },
+ {
+  "word": "Hansi",
+  "start": 26.27,
+  "end": 26.55
+ },
+ {
+  "word": "Flick",
+  "start": 26.55,
+  "end": 26.86
+ },
+ {
+  "word": "said",
+  "start": 26.86,
+  "end": 27.18
+ },
+ {
+  "word": "Cancelo",
+  "start": 27.18,
+  "end": 27.68
+ },
+ {
+  "word": "apologised",
+  "start": 27.68,
+  "end": 28.71
+ },
+ {
+  "word": "Genius",
+  "start": 28.71,
+  "end": 29.31
+ },
+ {
+  "word": "or",
+  "start": 29.31,
+  "end": 29.55
+ },
+ {
+  "word": "needless",
+  "start": 29.67,
+  "end": 30.24
+ },
+ {
+  "word": "chaos",
+  "start": 30.24,
+  "end": 30.89
+ }
+]
