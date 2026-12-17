@@ -145,8 +145,8 @@ const S1=({t}:Ctx)=>{const bK=seg(t,2.83,3.28,Easing.out(Easing.back(1.7)));retu
 <Floor kind="tile" a="#12240f" b="#0d1a0b" unit={2.4} w={60} d={56}/>
 <Box p={[0,6.2,-12.5]} s={[30,12.4,0.4]} color="#1a3314" line={0}/>
 <Sign p={[0,15.8,-11]} s={[14.5,1.2]} text="MARKET WIRE — MODERNA" bg="#101828" fg="#ffd36a" size={165} frame="#c9a227"/>
-{t<2.83?<Board p={[0,11.2,-10.6]} w={16.0} bg="#0f2a1a" frame="#2fd46a" lines={[{t:"MODERNA +25%",s:128,c:"#2fd46a"},{t:"ZERO NUMBERS SHOWN",s:76,c:"#ffd36a"}]}/>:null}
-{bK>0.02?<group position={[0,11.2,-10.6]} scale={[bK,bK,1]}><Board p={[0,0,0]} w={16.0} bg="#101828" frame="#38b6d9" lines={[{t:"CANCER VACCINE",s:104,c:"#8ae8ff"},{t:"INTRADAY THURSDAY",s:76,c:"#f5f7fa"}]}/></group>:null}
+{t<2.83?<Board p={[0,11.2,-10.6]} w={14.8} bg="#0f2a1a" frame="#2fd46a" lines={[{t:"MODERNA +25%",s:100,c:"#2fd46a"},{t:"ZERO NUMBERS SHOWN",s:76,c:"#ffd36a"}]}/>:null}
+{bK>0.02?<group position={[0,11.2,-10.6]} scale={[bK,bK,1]}><Board p={[0,0,0]} w={14.8} bg="#101828" frame="#38b6d9" lines={[{t:"CANCER VACCINE",s:92,c:"#8ae8ff"},{t:"INTRADAY THURSDAY",s:76,c:"#f5f7fa"}]}/></group>:null}
 <Glow p={[0,11,-11]} r={7} color="#2fd46a" o={0.12}/>
 <Shares x={1.4}/><Bull p={[-4.55,0,-3.6]} t={t} pose="point" headTilt={0.1}/><Plant p={[6.6,0,-4.5]}/></>);};
 
@@ -157,9 +157,9 @@ const S2=({t}:Ctx)=>{const aK=seg(t,5.05,5.5,Easing.out(Easing.back(1.7)));const
 <Floor kind="tile" a="#131c2e" b="#0f1624" unit={2.4} w={60} d={52}/>
 <Box p={[0,6.4,-12.5]} s={[30,12.8,0.4]} color="#16233a" line={0}/>
 <Sign p={[0,15.8,-11]} s={[14.5,1.2]} text="THE COMBO" bg="#101828" fg="#8ae8ff" size={250} frame="#38b6d9"/>
-{aK>0.02&&t<8.27?<group position={[0,11.2,-10.6]} scale={[aK,aK,1]}><Board p={[0,0,0]} w={16.0} bg="#101828" frame="#38b6d9" lines={[{t:"INTISMERAN +",s:104,c:"#8ae8ff"},{t:"KEYTRUDA",s:112,c:"#f5f7fa"}]}/></group>:null}
-{bK>0.02&&t<10.33?<group position={[0,11.2,-10.6]} scale={[bK,bK,1]}><Board p={[0,0,0]} w={16.0} bg="#0f2a1a" frame="#2fd46a" lines={[{t:"CLEARED A PRESET",s:88,c:"#2fd46a"},{t:"INTERIM BAR",s:112,c:"#ffd36a"}]}/></group>:null}
-{cK>0.02?<group position={[0,11.2,-10.6]} scale={[cK,cK,1]}><Board p={[0,0,0]} w={16.0} bg="#101828" frame="#c9a227" lines={[{t:"ABOUT 210",s:118,c:"#ffd36a"},{t:"PATIENTS, POST-SURGERY",s:64,c:"#f5f7fa"}]}/></group>:null}
+{aK>0.02&&t<8.27?<group position={[0,11.2,-10.6]} scale={[aK,aK,1]}><Board p={[0,0,0]} w={14.8} bg="#101828" frame="#38b6d9" lines={[{t:"INTISMERAN +",s:96,c:"#8ae8ff"},{t:"KEYTRUDA",s:112,c:"#f5f7fa"}]}/></group>:null}
+{bK>0.02&&t<10.33?<group position={[0,11.2,-10.6]} scale={[bK,bK,1]}><Board p={[0,0,0]} w={14.8} bg="#0f2a1a" frame="#2fd46a" lines={[{t:"CLEARED A PRESET",s:88,c:"#2fd46a"},{t:"INTERIM BAR",s:112,c:"#ffd36a"}]}/></group>:null}
+{cK>0.02?<group position={[0,11.2,-10.6]} scale={[cK,cK,1]}><Board p={[0,0,0]} w={14.8} bg="#101828" frame="#c9a227" lines={[{t:"ABOUT 210",s:118,c:"#ffd36a"},{t:"PATIENTS, POST-SURGERY",s:58,c:"#f5f7fa"}]}/></group>:null}
 <Shares x={-1.4} s={1.15}/><Bull p={[4.5,0,-3.4]} t={t} pose="point" s={0.8}/><Plant p={[-6.6,0,-4.5]}/></>);};
 
 /* S3 twist 12.89-17.90 */
@@ -169,8 +169,8 @@ const S3=({t}:Ctx)=>{const aK=seg(t,12.89,13.34,Easing.out(Easing.back(1.7)));co
 <Floor kind="tile" a="#241a12" b="#1b140c" unit={2.4} w={60} d={52}/>
 <Box p={[0,6.4,-12.5]} s={[30,12.8,0.4]} color="#2e2114" line={0}/>
 <Sign p={[0,15.8,-11]} s={[14.5,1.2]} text="THE TWIST" bg="#101828" fg="#ffd36a" size={250} frame="#c9a227"/>
-{aK>0.02&&t<15.71?<group position={[0,11.2,-10.6]} scale={[aK,aK,1]}><Board p={[0,0,0]} w={16.0} bg="#2a0f14" frame="#e5233a" lines={[{t:"ZERO EFFICACY",s:104,c:"#ff5a4c"},{t:"DATA RELEASED",s:96,c:"#ffd36a"}]}/></group>:null}
-{bK>0.02?<group position={[0,11.2,-10.6]} scale={[bK,bK,1]}><Board p={[0,0,0]} w={16.0} bg="#2a0f14" frame="#e5233a" lines={[{t:"NO FORMAL STAT",s:96,c:"#ff5a4c"},{t:"TEST YET",s:118,c:"#f5f7fa"}]}/></group>:null}
+{aK>0.02&&t<15.71?<group position={[0,11.2,-10.6]} scale={[aK,aK,1]}><Board p={[0,0,0]} w={14.8} bg="#2a0f14" frame="#e5233a" lines={[{t:"ZERO EFFICACY",s:92,c:"#ff5a4c"},{t:"DATA RELEASED",s:96,c:"#ffd36a"}]}/></group>:null}
+{bK>0.02?<group position={[0,11.2,-10.6]} scale={[bK,bK,1]}><Board p={[0,0,0]} w={14.8} bg="#2a0f14" frame="#e5233a" lines={[{t:"NO FORMAL STAT",s:80,c:"#ff5a4c"},{t:"TEST YET",s:118,c:"#f5f7fa"}]}/></group>:null}
 <Glow p={[0,11,-11]} r={7} color="#e5233a" o={0.1}/>
 <Shares x={1.4}/><Bull p={[-4.5,0,-3.4]} t={t} pose="shrug" s={0.8}/><Plant p={[6.6,0,-4.5]}/></>);};
 
@@ -181,8 +181,8 @@ const S4=({t}:Ctx)=>{const aK=seg(t,17.90,18.35,Easing.out(Easing.back(1.7)));co
 <Floor kind="tile" a="#1d2a44" b="#182338" unit={2.4} w={60} d={52}/>
 <Box p={[0,6.4,-12.5]} s={[30,12.8,0.4]} color="#26334d" line={0}/>
 <Sign p={[0,15.8,-11]} s={[14.5,1.2]} text="STILL TO COME" bg="#101828" fg="#8ae8ff" size={220} frame="#38b6d9"/>
-{aK>0.02&&t<20.02?<group position={[0,11.2,-10.6]} scale={[aK,aK,1]}><Board p={[0,0,0]} w={16.0} bg="#101828" frame="#38b6d9" lines={[{t:"TRIAL CONTINUES",s:92,c:"#8ae8ff"},{t:"FINAL READOUT",s:104,c:"#f5f7fa"}]}/></group>:null}
-{bK>0.02?<group position={[0,11.2,-10.6]} scale={[bK,bK,1]}><Board p={[0,0,0]} w={16.0} bg="#0f2a1a" frame="#2fd46a" lines={[{t:"MODERNA ~+700%",s:100,c:"#2fd46a"},{t:"THIS YEAR",s:104,c:"#ffd36a"}]}/></group>:null}
+{aK>0.02&&t<20.02?<group position={[0,11.2,-10.6]} scale={[aK,aK,1]}><Board p={[0,0,0]} w={14.8} bg="#101828" frame="#38b6d9" lines={[{t:"TRIAL CONTINUES",s:92,c:"#8ae8ff"},{t:"FINAL READOUT",s:104,c:"#f5f7fa"}]}/></group>:null}
+{bK>0.02?<group position={[0,11.2,-10.6]} scale={[bK,bK,1]}><Board p={[0,0,0]} w={14.8} bg="#0f2a1a" frame="#2fd46a" lines={[{t:"MODERNA ~+700%",s:80,c:"#2fd46a"},{t:"THIS YEAR",s:104,c:"#ffd36a"}]}/></group>:null}
 <Shares x={1.4}/><Bull p={[-4.8,0,-3.2]} t={t} pose="thumb" s={0.75}/></>);};
 
 /* S5 question/NFA 23.08-26.63 */
@@ -191,9 +191,9 @@ const S5=({t}:Ctx)=>{const qK=seg(t,23.08,23.53,Easing.out(Easing.back(1.7)));co
 <Cam t={t} keys={K5} impacts={[[23.25,0.08],[25.55,0.09]]}/><Lights warm="#ffe9c4"/>
 <Floor kind="tile" a="#131c2e" b="#0f1624" unit={2.4} w={60} d={52}/>
 <Box p={[0,6.4,-12.5]} s={[30,12.8,0.4]} color="#16233a" line={0}/>
-{qK>0.02&&t<25.37?<group position={[0.8,11.2,-10.6]} scale={[qK,qK,1]}><Board p={[0,0,0]} w={14.5} bg="#2a0f14" frame="#e5233a" lines={[{t:"BREAKTHROUGH",s:96,c:"#2fd46a"},{t:"OR BUYING HEADLINE?",s:72,c:"#ff5a4c"}]}/></group>:null}
+{qK>0.02&&t<25.37?<group position={[0.8,11.2,-10.6]} scale={[qK,qK,1]}><Board p={[0,0,0]} w={13.8} bg="#2a0f14" frame="#e5233a" lines={[{t:"BREAKTHROUGH",s:96,c:"#2fd46a"},{t:"OR BUYING HEADLINE?",s:72,c:"#ff5a4c"}]}/></group>:null}
 {(qK>0.02&&t<25.37)?<Sign p={[0.8,15.6,-11]} s={[11.0,1.2]} text="THE MARKET WIRE" bg="#12081f" fg="#ffd36a" size={235} frame="#c9a227"/>:null}
-{nK>0.02?<group position={[0.3,9.4,-9.2]} scale={[nK,nK,1]}><Board p={[0,0,0]} w={15.4} bg="#2a0f14" frame="#e5233a" lines={[{t:"NOT FINANCIAL",s:104,c:"#ff9a8a"},{t:"ADVICE",s:104,c:"#ff9a8a"}]}/></group>:null}
+{nK>0.02?<group position={[0.3,9.4,-9.2]} scale={[nK,nK,1]}><Board p={[0,0,0]} w={14.6} bg="#2a0f14" frame="#e5233a" lines={[{t:"NOT FINANCIAL",s:104,c:"#ff9a8a"},{t:"ADVICE",s:104,c:"#ff9a8a"}]}/></group>:null}
 <Bull p={[-4.55,0,-3.5]} t={t} pose="shrug" s={0.7}/></>);};
 
 const CUTS=[0,5.05,12.89,17.90,23.08,26.63];
