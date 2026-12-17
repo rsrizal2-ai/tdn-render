@@ -142,7 +142,7 @@ const S1=({t}:Ctx)=>{const aK=seg(t,2.79,3.24,Easing.out(Easing.back(1.7)));retu
 <Floor kind="tile" a="#241a12" b="#1b140c" unit={2.4} w={60} d={56}/>
 <Box p={[0,6.2,-12.5]} s={[30,12.4,0.4]} color="#2e2114" line={0}/>
 <Sign p={[0,15.8,-11]} s={[14.5,1.2]} text="MARKET WIRE - BITCOIN" bg="#101828" fg="#ffd36a" size={170} frame="#c9a227"/>
-{t<2.79?<Board p={[0,11.2,-10.6]} w={16.0} bg="#2a0f14" frame="#e5233a" lines={[{t:"105,882 TRADERS",s:122,c:"#ff5a4c"},{t:"WIPED OUT IN 24 HOURS",s:66,c:"#ffd36a"}]}/>:null}
+{t<2.79?<Board p={[0,11.2,-10.6]} w={16.0} bg="#2a0f14" frame="#e5233a" lines={[{t:"105,882 TRADERS",s:92,c:"#ff5a4c"},{t:"WIPED OUT IN 24 HOURS",s:66,c:"#ffd36a"}]}/>:null}
 {aK>0.02?<group position={[0,11.2,-10.6]} scale={[aK,aK,1]}><Board p={[0,0,0]} w={16.0} bg="#0f2a1a" frame="#2fd46a" lines={[{t:"BITCOIN BOUNCED",s:104,c:"#2fd46a"},{t:"ANYWAY",s:104,c:"#f5f7fa"}]}/></group>:null}
 <Glow p={[0,11,-11]} r={7} color="#f7931a" o={0.12}/>
 <Shares x={1.4}/><Bull p={[-4.55,0,-3.6]} t={t} pose="point" headTilt={0.1}/><Plant p={[6.6,0,-4.5]}/></>);};
