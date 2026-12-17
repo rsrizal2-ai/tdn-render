@@ -1,0 +1,972 @@
+[
+ {
+  "word": "15",
+  "start": 0.0,
+  "end": 0.37
+ },
+ {
+  "word": "to",
+  "start": 0.37,
+  "end": 0.45
+ },
+ {
+  "word": "4",
+  "start": 0.45,
+  "end": 0.85
+ },
+ {
+  "word": "Sara",
+  "start": 0.85,
+  "end": 1.13
+ },
+ {
+  "word": "Duterte",
+  "start": 1.13,
+  "end": 1.67
+ },
+ {
+  "word": "is",
+  "start": 1.67,
+  "end": 1.83
+ },
+ {
+  "word": "out",
+  "start": 1.93,
+  "end": 2.23
+ },
+ {
+  "word": "as",
+  "start": 2.23,
+  "end": 2.47
+ },
+ {
+  "word": "Philippines",
+  "start": 2.47,
+  "end": 2.86
+ },
+ {
+  "word": "vice",
+  "start": 2.86,
+  "end": 3.05
+ },
+ {
+  "word": "president",
+  "start": 3.05,
+  "end": 3.58
+ },
+ {
+  "word": "and",
+  "start": 3.58,
+  "end": 3.75
+ },
+ {
+  "word": "barred",
+  "start": 3.75,
+  "end": 4.13
+ },
+ {
+  "word": "from",
+  "start": 4.13,
+  "end": 4.35
+ },
+ {
+  "word": "public",
+  "start": 4.35,
+  "end": 4.63
+ },
+ {
+  "word": "office",
+  "start": 4.63,
+  "end": 4.92
+ },
+ {
+  "word": "for",
+  "start": 4.92,
+  "end": 5.01
+ },
+ {
+  "word": "life",
+  "start": 5.01,
+  "end": 5.4
+ },
+ {
+  "word": "But",
+  "start": 5.53,
+  "end": 5.81
+ },
+ {
+  "word": "the",
+  "start": 5.81,
+  "end": 5.9
+ },
+ {
+  "word": "number",
+  "start": 5.9,
+  "end": 6.17
+ },
+ {
+  "word": "that",
+  "start": 6.17,
+  "end": 6.33
+ },
+ {
+  "word": "could",
+  "start": 6.33,
+  "end": 6.62
+ },
+ {
+  "word": "haunt",
+  "start": 6.62,
+  "end": 6.89
+ },
+ {
+  "word": "this",
+  "start": 6.89,
+  "end": 7.04
+ },
+ {
+  "word": "verdict",
+  "start": 7.04,
+  "end": 7.37
+ },
+ {
+  "word": "is",
+  "start": 7.37,
+  "end": 7.54
+ },
+ {
+  "word": "not",
+  "start": 7.54,
+  "end": 7.84
+ },
+ {
+  "word": "15",
+  "start": 7.84,
+  "end": 8.29
+ },
+ {
+  "word": "It",
+  "start": 8.29,
+  "end": 8.35
+ },
+ {
+  "word": "is",
+  "start": 8.35,
+  "end": 8.59
+ },
+ {
+  "word": "14",
+  "start": 8.59,
+  "end": 9.41
+ },
+ {
+  "word": "On",
+  "start": 9.41,
+  "end": 9.53
+ },
+ {
+  "word": "Thursday",
+  "start": 9.53,
+  "end": 10.0
+ },
+ {
+  "word": "the",
+  "start": 10.0,
+  "end": 10.09
+ },
+ {
+  "word": "Senate",
+  "start": 10.09,
+  "end": 10.56
+ },
+ {
+  "word": "sitting",
+  "start": 10.56,
+  "end": 10.92
+ },
+ {
+  "word": "as",
+  "start": 10.92,
+  "end": 11.05
+ },
+ {
+  "word": "an",
+  "start": 11.05,
+  "end": 11.11
+ },
+ {
+  "word": "impeachment",
+  "start": 11.11,
+  "end": 11.5
+ },
+ {
+  "word": "court",
+  "start": 11.5,
+  "end": 11.76
+ },
+ {
+  "word": "convicted",
+  "start": 11.76,
+  "end": 12.28
+ },
+ {
+  "word": "her",
+  "start": 12.28,
+  "end": 12.51
+ },
+ {
+  "word": "on",
+  "start": 12.51,
+  "end": 12.69
+ },
+ {
+  "word": "Article",
+  "start": 12.69,
+  "end": 13.01
+ },
+ {
+  "word": "II",
+  "start": 13.01,
+  "end": 13.32
+ },
+ {
+  "word": "by",
+  "start": 13.32,
+  "end": 13.6
+ },
+ {
+  "word": "15",
+  "start": 13.75,
+  "end": 14.26
+ },
+ {
+  "word": "guilty",
+  "start": 14.26,
+  "end": 14.55
+ },
+ {
+  "word": "votes",
+  "start": 14.55,
+  "end": 14.96
+ },
+ {
+  "word": "4",
+  "start": 14.96,
+  "end": 15.33
+ },
+ {
+  "word": "not",
+  "start": 15.33,
+  "end": 15.61
+ },
+ {
+  "word": "guilty",
+  "start": 15.61,
+  "end": 16.05
+ },
+ {
+  "word": "and",
+  "start": 16.05,
+  "end": 16.3
+ },
+ {
+  "word": "1",
+  "start": 16.3,
+  "end": 16.67
+ },
+ {
+  "word": "abstention",
+  "start": 16.67,
+  "end": 17.2
+ },
+ {
+  "word": "The",
+  "start": 17.34,
+  "end": 17.4
+ },
+ {
+  "word": "charge",
+  "start": 17.4,
+  "end": 17.76
+ },
+ {
+  "word": "alleged",
+  "start": 17.76,
+  "end": 18.26
+ },
+ {
+  "word": "817.87",
+  "start": 18.26,
+  "end": 20.24
+ },
+ {
+  "word": "million",
+  "start": 20.24,
+  "end": 20.8
+ },
+ {
+  "word": "pesos",
+  "start": 20.8,
+  "end": 21.27
+ },
+ {
+  "word": "more",
+  "start": 21.27,
+  "end": 21.44
+ },
+ {
+  "word": "than",
+  "start": 21.44,
+  "end": 21.6
+ },
+ {
+  "word": "12",
+  "start": 21.6,
+  "end": 22.18
+ },
+ {
+  "word": "million",
+  "start": 22.18,
+  "end": 22.62
+ },
+ {
+  "word": "in",
+  "start": 23.08,
+  "end": 23.42
+ },
+ {
+  "word": "unexplained",
+  "start": 23.42,
+  "end": 23.85
+ },
+ {
+  "word": "wealth",
+  "start": 23.85,
+  "end": 24.34
+ },
+ {
+  "word": "incomplete",
+  "start": 24.34,
+  "end": 24.86
+ },
+ {
+  "word": "asset",
+  "start": 24.86,
+  "end": 25.21
+ },
+ {
+  "word": "disclosures",
+  "start": 25.21,
+  "end": 25.85
+ },
+ {
+  "word": "and",
+  "start": 25.85,
+  "end": 26.07
+ },
+ {
+  "word": "failure",
+  "start": 26.07,
+  "end": 26.46
+ },
+ {
+  "word": "to",
+  "start": 26.46,
+  "end": 26.64
+ },
+ {
+  "word": "divest",
+  "start": 26.64,
+  "end": 27.16
+ },
+ {
+  "word": "business",
+  "start": 27.16,
+  "end": 27.46
+ },
+ {
+  "word": "interests",
+  "start": 27.46,
+  "end": 27.9
+ },
+ {
+  "word": "Duterte",
+  "start": 28.02,
+  "end": 28.48
+ },
+ {
+  "word": "disputed",
+  "start": 28.48,
+  "end": 28.99
+ },
+ {
+  "word": "the",
+  "start": 28.99,
+  "end": 29.05
+ },
+ {
+  "word": "claims",
+  "start": 29.05,
+  "end": 29.52
+ },
+ {
+  "word": "denied",
+  "start": 29.52,
+  "end": 29.95
+ },
+ {
+  "word": "wrongdoing",
+  "start": 29.95,
+  "end": 30.47
+ },
+ {
+  "word": "and",
+  "start": 30.47,
+  "end": 30.82
+ },
+ {
+  "word": "called",
+  "start": 30.82,
+  "end": 31.05
+ },
+ {
+  "word": "the",
+  "start": 31.05,
+  "end": 31.11
+ },
+ {
+  "word": "case",
+  "start": 31.11,
+  "end": 31.37
+ },
+ {
+  "word": "politically",
+  "start": 31.37,
+  "end": 31.9
+ },
+ {
+  "word": "motivated",
+  "start": 31.9,
+  "end": 32.6
+ },
+ {
+  "word": "This",
+  "start": 32.6,
+  "end": 32.73
+ },
+ {
+  "word": "was",
+  "start": 32.73,
+  "end": 32.97
+ },
+ {
+  "word": "an",
+  "start": 32.97,
+  "end": 33.06
+ },
+ {
+  "word": "impeachment",
+  "start": 33.06,
+  "end": 33.64
+ },
+ {
+  "word": "conviction",
+  "start": 33.64,
+  "end": 34.22
+ },
+ {
+  "word": "not",
+  "start": 34.22,
+  "end": 34.46
+ },
+ {
+  "word": "a",
+  "start": 34.46,
+  "end": 34.6
+ },
+ {
+  "word": "criminal",
+  "start": 34.6,
+  "end": 35.01
+ },
+ {
+  "word": "verdict",
+  "start": 35.01,
+  "end": 35.53
+ },
+ {
+  "word": "Still",
+  "start": 35.53,
+  "end": 35.97
+ },
+ {
+  "word": "removal",
+  "start": 35.97,
+  "end": 36.54
+ },
+ {
+  "word": "plus",
+  "start": 36.54,
+  "end": 36.84
+ },
+ {
+  "word": "permanent",
+  "start": 36.84,
+  "end": 37.38
+ },
+ {
+  "word": "disqualification",
+  "start": 37.38,
+  "end": 38.19
+ },
+ {
+  "word": "ends",
+  "start": 38.4,
+  "end": 38.68
+ },
+ {
+  "word": "her",
+  "start": 38.68,
+  "end": 38.79
+ },
+ {
+  "word": "run",
+  "start": 38.79,
+  "end": 39.03
+ },
+ {
+  "word": "for",
+  "start": 39.03,
+  "end": 39.12
+ },
+ {
+  "word": "president",
+  "start": 39.12,
+  "end": 39.58
+ },
+ {
+  "word": "in",
+  "start": 39.58,
+  "end": 39.75
+ },
+ {
+  "word": "2028",
+  "start": 39.75,
+  "end": 40.51
+ },
+ {
+  "word": "and",
+  "start": 40.51,
+  "end": 40.84
+ },
+ {
+  "word": "President",
+  "start": 40.84,
+  "end": 41.24
+ },
+ {
+  "word": "Ferdinand",
+  "start": 41.24,
+  "end": 41.6
+ },
+ {
+  "word": "Marcos",
+  "start": 41.6,
+  "end": 41.92
+ },
+ {
+  "word": "Jr",
+  "start": 41.92,
+  "end": 42.32
+ },
+ {
+  "word": "must",
+  "start": 42.32,
+  "end": 42.75
+ },
+ {
+  "word": "nominate",
+  "start": 42.75,
+  "end": 43.08
+ },
+ {
+  "word": "a",
+  "start": 43.08,
+  "end": 43.11
+ },
+ {
+  "word": "replacement",
+  "start": 43.11,
+  "end": 43.66
+ },
+ {
+  "word": "from",
+  "start": 43.66,
+  "end": 43.79
+ },
+ {
+  "word": "Congress",
+  "start": 43.79,
+  "end": 44.28
+ },
+ {
+  "word": "She",
+  "start": 44.46,
+  "end": 44.6
+ },
+ {
+  "word": "is",
+  "start": 44.6,
+  "end": 44.82
+ },
+ {
+  "word": "the",
+  "start": 44.82,
+  "end": 44.93
+ },
+ {
+  "word": "second",
+  "start": 44.93,
+  "end": 45.47
+ },
+ {
+  "word": "Philippine",
+  "start": 45.47,
+  "end": 45.85
+ },
+ {
+  "word": "official",
+  "start": 45.85,
+  "end": 46.22
+ },
+ {
+  "word": "convicted",
+  "start": 46.22,
+  "end": 46.73
+ },
+ {
+  "word": "by",
+  "start": 46.73,
+  "end": 46.9
+ },
+ {
+  "word": "a",
+  "start": 46.9,
+  "end": 46.98
+ },
+ {
+  "word": "Senate",
+  "start": 46.98,
+  "end": 47.26
+ },
+ {
+  "word": "impeachment",
+  "start": 47.26,
+  "end": 47.67
+ },
+ {
+  "word": "court",
+  "start": 47.67,
+  "end": 47.99
+ },
+ {
+  "word": "after",
+  "start": 47.99,
+  "end": 48.36
+ },
+ {
+  "word": "Chief",
+  "start": 48.36,
+  "end": 48.6
+ },
+ {
+  "word": "Justice",
+  "start": 48.6,
+  "end": 49.01
+ },
+ {
+  "word": "Renato",
+  "start": 49.01,
+  "end": 49.37
+ },
+ {
+  "word": "Corona",
+  "start": 49.37,
+  "end": 49.8
+ },
+ {
+  "word": "in",
+  "start": 49.8,
+  "end": 49.98
+ },
+ {
+  "word": "2012",
+  "start": 49.98,
+  "end": 50.56
+ },
+ {
+  "word": "Here",
+  "start": 50.73,
+  "end": 50.92
+ },
+ {
+  "word": "is",
+  "start": 50.92,
+  "end": 50.99
+ },
+ {
+  "word": "the",
+  "start": 50.99,
+  "end": 51.05
+ },
+ {
+  "word": "twist",
+  "start": 51.05,
+  "end": 51.42
+ },
+ {
+  "word": "conviction",
+  "start": 51.42,
+  "end": 51.97
+ },
+ {
+  "word": "needed",
+  "start": 51.97,
+  "end": 52.22
+ },
+ {
+  "word": "14",
+  "start": 52.22,
+  "end": 52.82
+ },
+ {
+  "word": "votes",
+  "start": 52.82,
+  "end": 53.21
+ },
+ {
+  "word": "two-thirds",
+  "start": 53.31,
+  "end": 53.89
+ },
+ {
+  "word": "of",
+  "start": 53.89,
+  "end": 53.99
+ },
+ {
+  "word": "the",
+  "start": 53.99,
+  "end": 54.17
+ },
+ {
+  "word": "20",
+  "start": 54.17,
+  "end": 54.64
+ },
+ {
+  "word": "eligible",
+  "start": 54.64,
+  "end": 55.01
+ },
+ {
+  "word": "senator-judges",
+  "start": 55.01,
+  "end": 55.85
+ },
+ {
+  "word": "Critics",
+  "start": 55.85,
+  "end": 56.17
+ },
+ {
+  "word": "argue",
+  "start": 56.17,
+  "end": 56.51
+ },
+ {
+  "word": "the",
+  "start": 56.51,
+  "end": 56.62
+ },
+ {
+  "word": "constitution",
+  "start": 56.62,
+  "end": 57.17
+ },
+ {
+  "word": "requires",
+  "start": 57.17,
+  "end": 57.54
+ },
+ {
+  "word": "16",
+  "start": 57.54,
+  "end": 58.17
+ },
+ {
+  "word": "two-thirds",
+  "start": 58.17,
+  "end": 58.68
+ },
+ {
+  "word": "of",
+  "start": 58.68,
+  "end": 58.77
+ },
+ {
+  "word": "all",
+  "start": 58.77,
+  "end": 59.23
+ },
+ {
+  "word": "24",
+  "start": 59.23,
+  "end": 59.85
+ },
+ {
+  "word": "senators",
+  "start": 59.85,
+  "end": 60.31
+ },
+ {
+  "word": "A",
+  "start": 60.47,
+  "end": 60.56
+ },
+ {
+  "word": "Supreme",
+  "start": 60.56,
+  "end": 60.87
+ },
+ {
+  "word": "Court",
+  "start": 60.87,
+  "end": 61.07
+ },
+ {
+  "word": "motion",
+  "start": 61.07,
+  "end": 61.35
+ },
+ {
+  "word": "on",
+  "start": 61.35,
+  "end": 61.49
+ },
+ {
+  "word": "that",
+  "start": 61.49,
+  "end": 61.65
+ },
+ {
+  "word": "question",
+  "start": 61.65,
+  "end": 62.0
+ },
+ {
+  "word": "was",
+  "start": 62.0,
+  "end": 62.13
+ },
+ {
+  "word": "still",
+  "start": 62.13,
+  "end": 62.4
+ },
+ {
+  "word": "pending",
+  "start": 62.4,
+  "end": 62.92
+ },
+ {
+  "word": "Her",
+  "start": 62.92,
+  "end": 62.99
+ },
+ {
+  "word": "lawyer",
+  "start": 62.99,
+  "end": 63.46
+ },
+ {
+  "word": "said",
+  "start": 63.46,
+  "end": 63.67
+ },
+ {
+  "word": "the",
+  "start": 63.67,
+  "end": 63.83
+ },
+ {
+  "word": "defense",
+  "start": 63.83,
+  "end": 64.19
+ },
+ {
+  "word": "disagrees",
+  "start": 64.19,
+  "end": 64.87
+ },
+ {
+  "word": "but",
+  "start": 64.87,
+  "end": 65.13
+ },
+ {
+  "word": "respects",
+  "start": 65.13,
+  "end": 65.58
+ },
+ {
+  "word": "the",
+  "start": 65.58,
+  "end": 65.65
+ },
+ {
+  "word": "decision",
+  "start": 65.65,
+  "end": 66.12
+ },
+ {
+  "word": "with",
+  "start": 66.12,
+  "end": 66.33
+ },
+ {
+  "word": "next",
+  "start": 66.33,
+  "end": 66.59
+ },
+ {
+  "word": "steps",
+  "start": 66.59,
+  "end": 66.86
+ },
+ {
+  "word": "undecided",
+  "start": 66.86,
+  "end": 67.63
+ },
+ {
+  "word": "Justice",
+  "start": 67.63,
+  "end": 68.22
+ },
+ {
+  "word": "or",
+  "start": 68.22,
+  "end": 68.6
+ },
+ {
+  "word": "political",
+  "start": 68.6,
+  "end": 69.1
+ },
+ {
+  "word": "purge",
+  "start": 69.1,
+  "end": 69.56
+ }
+]

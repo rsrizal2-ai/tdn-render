@@ -1,0 +1,2 @@
+# TDN #95 PLAN
+SHORT 10:00 18 Dec 2026. Hook 15-4 Sara Duterte out/barred for life; payoff near end 14-of-20 vs 16-of-24 threshold dispute, Supreme Court motion pending, defense disagrees but respects. Alleged charge framing, impeachment not criminal. Scenes senate courtroom, ballot boxes 15/4, boards per beat, brand closing. Voice Helio avocado_v2:MAI_03 speed 128, 194 words, trimmed 69.556s +0.8 pad.

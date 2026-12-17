@@ -1,0 +1,32 @@
+{
+ "composition": "TdnV95",
+ "durationInFrames": 2111,
+ "fps": 30,
+ "height": 1280,
+ "job": "tdn-v95",
+ "output": "tdn-95-15-4-sara-duterte-out-barred-for-life.mp4",
+ "render": {
+  "concurrency": 3,
+  "gl": "swangle",
+  "scale": 1.5
+ },
+ "stills": {
+  "frames": [
+   15,
+   180,
+   270,
+   420,
+   700,
+   1000,
+   1250,
+   1550,
+   1800,
+   1950,
+   2055,
+   2095
+  ],
+  "scale": 0.4
+ },
+ "video": "TDN #95 - 15-4. Sara Duterte Out. Barred for Life.",
+ "width": 720
+}
