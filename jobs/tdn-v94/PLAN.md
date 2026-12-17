@@ -1,0 +1,2 @@
+# TDN #94
+415-5. Trump Overruled on Epstein. SHORT 04:00 batch 18 Dec 2026, YouTube + Instagram. Helio avocado_v2:MAI_03 speed 110 (regen: speed 115 trimmed 58.97s <60s gate; raw 68.01s, trimmed 63.09s +0.7 pad = 63.79s), 189 words aligned, mix -15.7 LUFS. Cuts [0,5.47,10.53,19.32,24.24,32.21,41.77,47.68,51.84,57.91,63.79]. Sources USA TODAY + CNN + WSJ + The Times Dec 17 2026; Senate had not voted at production, no claim bill is law; sober, no victim identification. Predicted viral 93/100.
