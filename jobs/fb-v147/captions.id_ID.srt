@@ -1,0 +1,28 @@
+1
+00:00:00,000 --> 00:00:00,760
+$1 miliar.
+
+2
+00:00:00,760 --> 00:00:05,210
+Google baru setuju membayar denda privasi anak terbesar yang pernah ada, soal Gemini.
+
+3
+00:00:05,420 --> 00:00:13,200
+FTC menuduh Google menyalakan chatbot Gemini secara default untuk anak di bawah 13 tahun, tanpa memberi tahu orang tua dengan jelas atau mendapat izin mereka.
+
+4
+00:00:13,200 --> 00:00:19,260
+Dalam kesepakatan ini, sekolah di seluruh dunia bisa memilih Search tanpa AI Overviews, tanpa AI Mode, tanpa Lens.
+
+5
+00:00:19,260 --> 00:00:25,340
+Orang tua mendapat tombol mati lewat Family Link, dan Google harus menghapus data Gemini anak yang dikumpulkan tanpa izin.
+
+6
+00:00:25,340 --> 00:00:27,890
+Google tidak mengakui maupun menolak tuduhan itu.
+
+7
+00:00:28,060 --> 00:00:30,620
+Haruskah AI pernah menyala secara default untuk anak-anak?
+

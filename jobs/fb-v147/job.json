@@ -1,0 +1,27 @@
+{
+ "composition": "FbV147",
+ "durationInFrames": 958,
+ "fps": 30,
+ "height": 1280,
+ "job": "fb-v147",
+ "output": "fb-147-google-1-billion-gemini-kids-under-13.mp4",
+ "render": {
+  "concurrency": 2,
+  "gl": "swangle",
+  "scale": 1.5
+ },
+ "stills": {
+  "frames": [
+   12,
+   150,
+   300,
+   500,
+   680,
+   820,
+   940
+  ],
+  "scale": 0.4
+ },
+ "video": "FB #147 - $1 Billion Google Gemini Kids Under 13 (FB 12:00, premake 18 Dec 2026)",
+ "width": 720
+}

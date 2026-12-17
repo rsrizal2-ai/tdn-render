@@ -1,0 +1,72 @@
+1
+00:00:00,000 --> 00:00:00,760
+$1 billion
+
+2
+00:00:00,760 --> 00:00:02,390
+Google just agreed to pay the
+
+3
+00:00:02,390 --> 00:00:04,780
+biggest children's privacy penalty ever over
+
+4
+00:00:04,780 --> 00:00:05,210
+Gemini
+
+5
+00:00:05,420 --> 00:00:07,430
+The FTC alleged Google switched its
+
+6
+00:00:07,430 --> 00:00:09,430
+Gemini chatbot on by default for
+
+7
+00:00:09,430 --> 00:00:11,590
+kids under 13 without clearly telling
+
+8
+00:00:11,590 --> 00:00:13,200
+parents or getting their consent
+
+9
+00:00:13,200 --> 00:00:15,210
+Under the deal schools worldwide can
+
+10
+00:00:15,210 --> 00:00:17,580
+choose Search with no AI Overviews
+
+11
+00:00:17,580 --> 00:00:19,260
+no AI Mode no Lens
+
+12
+00:00:19,260 --> 00:00:20,610
+Parents get an off switch through
+
+13
+00:00:20,610 --> 00:00:22,720
+Family Link and Google must delete
+
+14
+00:00:22,720 --> 00:00:25,340
+kids' Gemini data collected without consent
+
+15
+00:00:25,340 --> 00:00:27,250
+Google neither admitted nor denied the
+
+16
+00:00:27,250 --> 00:00:27,890
+allegations
+
+17
+00:00:28,060 --> 00:00:30,170
+Should AI ever be default-on for
+
+18
+00:00:30,170 --> 00:00:30,620
+children
+

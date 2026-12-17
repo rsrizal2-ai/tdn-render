@@ -1,0 +1,2 @@
+# FB #147
+$1 Billion — Google, Gemini and Kids Under 13. FB 12:00 batch 18 Dec 2026. Helio avocado_v2:MAI_03 speed 110 (regen raw 33.47s, trimmed 31.41s +0.5 pad = 31.91s), 87 words aligned, mix -15.7 LUFS. Cuts [0,5.46,13.51,19.6,25.8,28.74,31.91]. Sources FTC press release Dec 16 2026 + Fox Business; alleged framing, Google neither admitted nor denied, no claim data sold/leaked. Predicted viral 89/100. GAP: ID captions SRT only, no burn-in claim.
