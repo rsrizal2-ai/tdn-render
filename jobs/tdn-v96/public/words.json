@@ -1,0 +1,1002 @@
+[
+ {
+  "word": "200",
+  "start": 0.0,
+  "end": 0.57
+ },
+ {
+  "word": "million",
+  "start": 0.57,
+  "end": 1.0
+ },
+ {
+  "word": "dollars",
+  "start": 1.0,
+  "end": 1.44
+ },
+ {
+  "word": "in",
+  "start": 1.44,
+  "end": 1.59
+ },
+ {
+  "word": "Nvidia",
+  "start": 1.59,
+  "end": 1.94
+ },
+ {
+  "word": "chips",
+  "start": 1.94,
+  "end": 2.3
+ },
+ {
+  "word": "police",
+  "start": 2.3,
+  "end": 2.58
+ },
+ {
+  "word": "say",
+  "start": 2.58,
+  "end": 2.83
+ },
+ {
+  "word": "recovered",
+  "start": 2.94,
+  "end": 3.31
+ },
+ {
+  "word": "from",
+  "start": 3.31,
+  "end": 3.53
+ },
+ {
+  "word": "stolen",
+  "start": 3.53,
+  "end": 3.9
+ },
+ {
+  "word": "trucks",
+  "start": 3.9,
+  "end": 4.26
+ },
+ {
+  "word": "in",
+  "start": 4.26,
+  "end": 4.34
+ },
+ {
+  "word": "California",
+  "start": 4.34,
+  "end": 4.92
+ },
+ {
+  "word": "But",
+  "start": 5.05,
+  "end": 5.32
+ },
+ {
+  "word": "the",
+  "start": 5.32,
+  "end": 5.4
+ },
+ {
+  "word": "strangest",
+  "start": 5.4,
+  "end": 5.96
+ },
+ {
+  "word": "part",
+  "start": 5.96,
+  "end": 6.22
+ },
+ {
+  "word": "is",
+  "start": 6.22,
+  "end": 6.39
+ },
+ {
+  "word": "what",
+  "start": 6.39,
+  "end": 6.55
+ },
+ {
+  "word": "police",
+  "start": 6.55,
+  "end": 6.96
+ },
+ {
+  "word": "still",
+  "start": 6.96,
+  "end": 7.27
+ },
+ {
+  "word": "have",
+  "start": 7.27,
+  "end": 7.41
+ },
+ {
+  "word": "not",
+  "start": 7.41,
+  "end": 7.75
+ },
+ {
+  "word": "revealed",
+  "start": 7.75,
+  "end": 8.43
+ },
+ {
+  "word": "It",
+  "start": 8.43,
+  "end": 8.53
+ },
+ {
+  "word": "started",
+  "start": 8.53,
+  "end": 8.84
+ },
+ {
+  "word": "at",
+  "start": 8.84,
+  "end": 8.94
+ },
+ {
+  "word": "1",
+  "start": 8.94,
+  "end": 9.27
+ },
+ {
+  "word": "42",
+  "start": 9.27,
+  "end": 9.8
+ },
+ {
+  "word": "in",
+  "start": 9.8,
+  "end": 9.86
+ },
+ {
+  "word": "the",
+  "start": 9.86,
+  "end": 9.92
+ },
+ {
+  "word": "morning",
+  "start": 9.92,
+  "end": 10.35
+ },
+ {
+  "word": "on",
+  "start": 10.35,
+  "end": 10.58
+ },
+ {
+  "word": "December",
+  "start": 10.58,
+  "end": 10.92
+ },
+ {
+  "word": "9",
+  "start": 10.92,
+  "end": 11.23
+ },
+ {
+  "word": "when",
+  "start": 11.23,
+  "end": 11.67
+ },
+ {
+  "word": "Ontario",
+  "start": 11.67,
+  "end": 12.12
+ },
+ {
+  "word": "police",
+  "start": 12.12,
+  "end": 12.42
+ },
+ {
+  "word": "got",
+  "start": 12.42,
+  "end": 12.55
+ },
+ {
+  "word": "a",
+  "start": 12.55,
+  "end": 12.58
+ },
+ {
+  "word": "report",
+  "start": 12.58,
+  "end": 13.0
+ },
+ {
+  "word": "of",
+  "start": 13.0,
+  "end": 13.09
+ },
+ {
+  "word": "a",
+  "start": 13.09,
+  "end": 13.21
+ },
+ {
+  "word": "stolen",
+  "start": 13.21,
+  "end": 13.67
+ },
+ {
+  "word": "tractor-trailer",
+  "start": 13.67,
+  "end": 14.61
+ },
+ {
+  "word": "Officers",
+  "start": 14.61,
+  "end": 15.04
+ },
+ {
+  "word": "spotted",
+  "start": 15.04,
+  "end": 15.42
+ },
+ {
+  "word": "the",
+  "start": 15.42,
+  "end": 15.48
+ },
+ {
+  "word": "rig",
+  "start": 15.48,
+  "end": 15.79
+ },
+ {
+  "word": "on",
+  "start": 15.79,
+  "end": 15.89
+ },
+ {
+  "word": "the",
+  "start": 15.89,
+  "end": 16.02
+ },
+ {
+  "word": "15",
+  "start": 16.02,
+  "end": 16.42
+ },
+ {
+  "word": "Freeway",
+  "start": 16.42,
+  "end": 16.86
+ },
+ {
+  "word": "pulled",
+  "start": 16.86,
+  "end": 17.19
+ },
+ {
+  "word": "it",
+  "start": 17.19,
+  "end": 17.26
+ },
+ {
+  "word": "over",
+  "start": 17.26,
+  "end": 17.67
+ },
+ {
+  "word": "and",
+  "start": 17.67,
+  "end": 17.92
+ },
+ {
+  "word": "detained",
+  "start": 17.92,
+  "end": 18.48
+ },
+ {
+  "word": "the",
+  "start": 18.48,
+  "end": 18.7
+ },
+ {
+  "word": "25-year-old",
+  "start": 18.7,
+  "end": 19.46
+ },
+ {
+  "word": "driver",
+  "start": 19.46,
+  "end": 19.88
+ },
+ {
+  "word": "Inside",
+  "start": 20.05,
+  "end": 20.51
+ },
+ {
+  "word": "was",
+  "start": 20.51,
+  "end": 20.7
+ },
+ {
+  "word": "the",
+  "start": 20.7,
+  "end": 20.77
+ },
+ {
+  "word": "cargo",
+  "start": 20.77,
+  "end": 21.24
+ },
+ {
+  "word": "Nvidia",
+  "start": 21.24,
+  "end": 21.62
+ },
+ {
+  "word": "chips",
+  "start": 21.62,
+  "end": 21.95
+ },
+ {
+  "word": "with",
+  "start": 21.95,
+  "end": 22.14
+ },
+ {
+  "word": "an",
+  "start": 22.14,
+  "end": 22.32
+ },
+ {
+  "word": "estimated",
+  "start": 22.32,
+  "end": 22.76
+ },
+ {
+  "word": "retail",
+  "start": 22.76,
+  "end": 23.12
+ },
+ {
+  "word": "value",
+  "start": 23.12,
+  "end": 23.45
+ },
+ {
+  "word": "exceeding",
+  "start": 23.45,
+  "end": 23.87
+ },
+ {
+  "word": "200",
+  "start": 23.98,
+  "end": 24.72
+ },
+ {
+  "word": "million",
+  "start": 24.72,
+  "end": 25.24
+ },
+ {
+  "word": "dollars",
+  "start": 25.24,
+  "end": 25.78
+ },
+ {
+  "word": "according",
+  "start": 25.78,
+  "end": 26.06
+ },
+ {
+  "word": "to",
+  "start": 26.06,
+  "end": 26.22
+ },
+ {
+  "word": "Fontana",
+  "start": 26.22,
+  "end": 26.64
+ },
+ {
+  "word": "police",
+  "start": 26.64,
+  "end": 27.02
+ },
+ {
+  "word": "Then",
+  "start": 27.24,
+  "end": 27.57
+ },
+ {
+  "word": "investigators",
+  "start": 27.57,
+  "end": 28.19
+ },
+ {
+  "word": "learned",
+  "start": 28.19,
+  "end": 28.45
+ },
+ {
+  "word": "two",
+  "start": 28.45,
+  "end": 28.86
+ },
+ {
+  "word": "vehicles",
+  "start": 28.86,
+  "end": 29.3
+ },
+ {
+  "word": "had",
+  "start": 29.3,
+  "end": 29.4
+ },
+ {
+  "word": "been",
+  "start": 29.4,
+  "end": 29.52
+ },
+ {
+  "word": "following",
+  "start": 29.52,
+  "end": 30.09
+ },
+ {
+  "word": "the",
+  "start": 30.09,
+  "end": 30.15
+ },
+ {
+  "word": "stolen",
+  "start": 30.15,
+  "end": 30.49
+ },
+ {
+  "word": "truck",
+  "start": 30.49,
+  "end": 31.01
+ },
+ {
+  "word": "A",
+  "start": 31.01,
+  "end": 31.16
+ },
+ {
+  "word": "cargo",
+  "start": 31.16,
+  "end": 31.5
+ },
+ {
+  "word": "theft",
+  "start": 31.5,
+  "end": 31.8
+ },
+ {
+  "word": "task",
+  "start": 31.8,
+  "end": 32.11
+ },
+ {
+  "word": "force",
+  "start": 32.11,
+  "end": 32.37
+ },
+ {
+  "word": "tracked",
+  "start": 32.37,
+  "end": 32.65
+ },
+ {
+  "word": "both",
+  "start": 32.65,
+  "end": 33.0
+ },
+ {
+  "word": "vehicles",
+  "start": 33.0,
+  "end": 33.59
+ },
+ {
+  "word": "arrested",
+  "start": 33.59,
+  "end": 33.93
+ },
+ {
+  "word": "a",
+  "start": 33.93,
+  "end": 33.98
+ },
+ {
+  "word": "second",
+  "start": 33.98,
+  "end": 34.42
+ },
+ {
+  "word": "suspect",
+  "start": 34.42,
+  "end": 35.05
+ },
+ {
+  "word": "aged",
+  "start": 35.05,
+  "end": 35.36
+ },
+ {
+  "word": "36",
+  "start": 35.36,
+  "end": 35.95
+ },
+ {
+  "word": "and",
+  "start": 35.95,
+  "end": 36.33
+ },
+ {
+  "word": "found",
+  "start": 36.33,
+  "end": 36.54
+ },
+ {
+  "word": "a",
+  "start": 36.54,
+  "end": 36.59
+ },
+ {
+  "word": "second",
+  "start": 36.59,
+  "end": 37.1
+ },
+ {
+  "word": "stolen",
+  "start": 37.1,
+  "end": 37.53
+ },
+ {
+  "word": "trailer",
+  "start": 37.53,
+  "end": 37.93
+ },
+ {
+  "word": "in",
+  "start": 37.93,
+  "end": 38.03
+ },
+ {
+  "word": "Palmdale",
+  "start": 38.03,
+  "end": 38.54
+ },
+ {
+  "word": "Both",
+  "start": 38.73,
+  "end": 39.05
+ },
+ {
+  "word": "men",
+  "start": 39.05,
+  "end": 39.32
+ },
+ {
+  "word": "have",
+  "start": 39.32,
+  "end": 39.44
+ },
+ {
+  "word": "pleaded",
+  "start": 39.44,
+  "end": 39.76
+ },
+ {
+  "word": "not",
+  "start": 39.76,
+  "end": 40.06
+ },
+ {
+  "word": "guilty",
+  "start": 40.06,
+  "end": 40.46
+ },
+ {
+  "word": "to",
+  "start": 40.46,
+  "end": 40.7
+ },
+ {
+  "word": "felony",
+  "start": 40.7,
+  "end": 41.11
+ },
+ {
+  "word": "grand",
+  "start": 41.11,
+  "end": 41.44
+ },
+ {
+  "word": "theft",
+  "start": 41.44,
+  "end": 41.83
+ },
+ {
+  "word": "with",
+  "start": 41.83,
+  "end": 41.98
+ },
+ {
+  "word": "a",
+  "start": 41.98,
+  "end": 42.2
+ },
+ {
+  "word": "special",
+  "start": 42.2,
+  "end": 42.65
+ },
+ {
+  "word": "allegation",
+  "start": 42.65,
+  "end": 43.23
+ },
+ {
+  "word": "that",
+  "start": 43.23,
+  "end": 43.36
+ },
+ {
+  "word": "the",
+  "start": 43.36,
+  "end": 43.43
+ },
+ {
+  "word": "loss",
+  "start": 43.43,
+  "end": 43.8
+ },
+ {
+  "word": "exceeded",
+  "start": 43.8,
+  "end": 44.17
+ },
+ {
+  "word": "3",
+  "start": 44.17,
+  "end": 44.5
+ },
+ {
+  "word": "million",
+  "start": 44.5,
+  "end": 45.02
+ },
+ {
+  "word": "dollars",
+  "start": 45.02,
+  "end": 45.49
+ },
+ {
+  "word": "Bail",
+  "start": 45.64,
+  "end": 45.93
+ },
+ {
+  "word": "was",
+  "start": 45.93,
+  "end": 46.07
+ },
+ {
+  "word": "set",
+  "start": 46.07,
+  "end": 46.26
+ },
+ {
+  "word": "at",
+  "start": 46.26,
+  "end": 46.41
+ },
+ {
+  "word": "100",
+  "start": 46.41,
+  "end": 46.96
+ },
+ {
+  "word": "thousand",
+  "start": 46.96,
+  "end": 47.36
+ },
+ {
+  "word": "dollars",
+  "start": 47.36,
+  "end": 47.77
+ },
+ {
+  "word": "Police",
+  "start": 47.77,
+  "end": 48.16
+ },
+ {
+  "word": "have",
+  "start": 48.16,
+  "end": 48.28
+ },
+ {
+  "word": "not",
+  "start": 48.28,
+  "end": 48.62
+ },
+ {
+  "word": "said",
+  "start": 48.62,
+  "end": 48.86
+ },
+ {
+  "word": "which",
+  "start": 48.86,
+  "end": 49.26
+ },
+ {
+  "word": "Nvidia",
+  "start": 49.26,
+  "end": 49.64
+ },
+ {
+  "word": "chip",
+  "start": 49.64,
+  "end": 49.84
+ },
+ {
+  "word": "models",
+  "start": 49.84,
+  "end": 50.19
+ },
+ {
+  "word": "were",
+  "start": 50.19,
+  "end": 50.32
+ },
+ {
+  "word": "inside",
+  "start": 50.32,
+  "end": 50.87
+ },
+ {
+  "word": "or",
+  "start": 50.87,
+  "end": 51.2
+ },
+ {
+  "word": "how",
+  "start": 51.2,
+  "end": 51.38
+ },
+ {
+  "word": "many",
+  "start": 51.38,
+  "end": 51.79
+ },
+ {
+  "word": "And",
+  "start": 51.79,
+  "end": 52.26
+ },
+ {
+  "word": "here",
+  "start": 52.26,
+  "end": 52.54
+ },
+ {
+  "word": "is",
+  "start": 52.54,
+  "end": 52.62
+ },
+ {
+  "word": "the",
+  "start": 52.62,
+  "end": 52.69
+ },
+ {
+  "word": "twist",
+  "start": 52.69,
+  "end": 53.27
+ },
+ {
+  "word": "officials",
+  "start": 53.27,
+  "end": 53.68
+ },
+ {
+  "word": "say",
+  "start": 53.68,
+  "end": 53.83
+ },
+ {
+  "word": "they",
+  "start": 53.83,
+  "end": 53.95
+ },
+ {
+  "word": "prevented",
+  "start": 53.95,
+  "end": 54.65
+ },
+ {
+  "word": "the",
+  "start": 54.65,
+  "end": 54.73
+ },
+ {
+  "word": "theft",
+  "start": 54.73,
+  "end": 55.05
+ },
+ {
+  "word": "of",
+  "start": 55.05,
+  "end": 55.14
+ },
+ {
+  "word": "a",
+  "start": 55.14,
+  "end": 55.19
+ },
+ {
+  "word": "third",
+  "start": 55.19,
+  "end": 55.68
+ },
+ {
+  "word": "load",
+  "start": 55.68,
+  "end": 56.01
+ },
+ {
+  "word": "and",
+  "start": 56.01,
+  "end": 56.42
+ },
+ {
+  "word": "investigators",
+  "start": 56.42,
+  "end": 57.0
+ },
+ {
+  "word": "believe",
+  "start": 57.0,
+  "end": 57.32
+ },
+ {
+  "word": "a",
+  "start": 57.32,
+  "end": 57.38
+ },
+ {
+  "word": "sophisticated",
+  "start": 57.38,
+  "end": 58.29
+ },
+ {
+  "word": "criminal",
+  "start": 58.29,
+  "end": 58.63
+ },
+ {
+  "word": "syndicate",
+  "start": 58.63,
+  "end": 59.13
+ },
+ {
+  "word": "was",
+  "start": 59.13,
+  "end": 59.33
+ },
+ {
+  "word": "behind",
+  "start": 59.33,
+  "end": 59.75
+ },
+ {
+  "word": "the",
+  "start": 59.75,
+  "end": 59.82
+ },
+ {
+  "word": "heist",
+  "start": 59.82,
+  "end": 60.36
+ },
+ {
+  "word": "They",
+  "start": 60.36,
+  "end": 60.5
+ },
+ {
+  "word": "are",
+  "start": 60.5,
+  "end": 60.59
+ },
+ {
+  "word": "still",
+  "start": 60.59,
+  "end": 61.08
+ },
+ {
+  "word": "hunting",
+  "start": 61.08,
+  "end": 61.41
+ },
+ {
+  "word": "for",
+  "start": 61.41,
+  "end": 61.57
+ },
+ {
+  "word": "anyone",
+  "start": 61.69,
+  "end": 62.04
+ },
+ {
+  "word": "else",
+  "start": 62.04,
+  "end": 62.24
+ },
+ {
+  "word": "involved",
+  "start": 62.24,
+  "end": 62.83
+ },
+ {
+  "word": "So",
+  "start": 62.83,
+  "end": 63.08
+ },
+ {
+  "word": "was",
+  "start": 63.28,
+  "end": 63.42
+ },
+ {
+  "word": "this",
+  "start": 63.42,
+  "end": 63.61
+ },
+ {
+  "word": "luck",
+  "start": 63.61,
+  "end": 64.18
+ },
+ {
+  "word": "or",
+  "start": 64.18,
+  "end": 64.63
+ },
+ {
+  "word": "the",
+  "start": 64.63,
+  "end": 64.74
+ },
+ {
+  "word": "tip",
+  "start": 64.74,
+  "end": 65.05
+ },
+ {
+  "word": "of",
+  "start": 65.05,
+  "end": 65.14
+ },
+ {
+  "word": "something",
+  "start": 65.14,
+  "end": 65.49
+ },
+ {
+  "word": "much",
+  "start": 65.49,
+  "end": 65.95
+ },
+ {
+  "word": "bigger",
+  "start": 65.95,
+  "end": 66.35
+ }
+]

@@ -1,0 +1,31 @@
+{
+ "composition": "TdnV96",
+ "durationInFrames": 2015,
+ "fps": 30,
+ "height": 1280,
+ "job": "tdn-v96",
+ "output": "tdn-96-200m-nvidia-chips-stolen-trucks.mp4",
+ "render": {
+  "concurrency": 3,
+  "gl": "swangle",
+  "scale": 1.5
+ },
+ "stills": {
+  "frames": [
+   15,
+   180,
+   330,
+   520,
+   720,
+   950,
+   1250,
+   1450,
+   1650,
+   1850,
+   1980
+  ],
+  "scale": 0.4
+ },
+ "video": "TDN #96 - $200M Nvidia Chips. 2 Stolen Trucks.",
+ "width": 720
+}
