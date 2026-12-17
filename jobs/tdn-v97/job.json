@@ -1,0 +1,12 @@
+{
+ "composition": "TdnV97",
+ "durationInFrames": 2131,
+ "fps": 30,
+ "height": 1280,
+ "job": "tdn-v97",
+ "output": "tdn-97-405-7-chinese-cars-banned-until-2042.mp4",
+ "render": {"concurrency": 3, "gl": "swangle", "scale": 1.5},
+ "stills": {"frames": [15, 150, 300, 600, 900, 1200, 1500, 1800, 2050, 2115], "scale": 0.4},
+ "video": "TDN #97 - 405-7. Chinese Cars Banned Until 2042? (SHORT 22:00 YouTube only, premake 18 Dec 2026)",
+ "width": 720
+}
