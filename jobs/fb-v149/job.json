@@ -1,0 +1,12 @@
+{
+ "composition": "FbV149",
+ "durationInFrames": 978,
+ "fps": 30,
+ "height": 1280,
+ "job": "fb-v149",
+ "output": "fb-149-19-years-old-35-13-only-jordan-did-this.mp4",
+ "render": {"concurrency": 2, "gl": "swangle", "scale": 1.5},
+ "stills": {"frames": [10, 110, 220, 400, 550, 700, 850, 965], "scale": 0.4},
+ "video": "FB REEL #149 - 19 Years Old. 35 + 13. Only Jordan Did This. (FB 22:00 slot, premake 18 Dec 2026)",
+ "width": 720
+}
