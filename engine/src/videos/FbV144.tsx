@@ -135,7 +135,7 @@ const S5 = ({ t, f }: Ctx) => (<>
   <Pitch /><Stands />
   <Person p={[-2.2, 0, -0.9]} h={5.0} look={cancelo} f={f} pose={{ mood: "nerv", arms: "point", armK: 0.9, lookX: 0.5 }} />
   <Person p={[1.9, 0, -1.1]} h={4.9} look={ref} f={f} pose={{ mood: "nerv", arms: "up", lookX: -0.5 }} />
-  {t >= 21.8 ? <Box p={[2.7, 6.3, -1.0]} s={[0.95, 1.35, 0.1]} color="#e02020" line={1} /> : null}
+  {t >= 21.8 ? <Box p={[2.65, 5.15, -1.0]} s={[0.95, 1.35, 0.1]} color="#e02020" line={1} /> : null}
   {t >= 23.67 ? <group position={[-0.2, 5.6, -2.2]}>
     <Box p={[-0.75, 0, 0]} s={[1.25, 0.85, 0.09]} color="#1c1c22" line={1} />
     <Box p={[0.75, 0, 0]} s={[1.25, 0.85, 0.09]} color="#1c1c22" line={1} />
