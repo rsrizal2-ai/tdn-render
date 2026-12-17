@@ -84,7 +84,7 @@ const S1 = ({ t, f }: Ctx) => {
     <Person p={[-1.4, 0, -4.6]} h={5.2} look={keeper} f={f} pose={{ mood: "grin", arms: "up", lookX: 0.3 }} />
     <Person p={[2.4, 0, -1.0]} h={4.6} look={shooter} f={f} pose={{ mood: "nerv", arms: "down", lookX: -0.4 }} />
     <Football p={[lerp(1.8, -2.6, k), lerp(0.55, 3.4, k), lerp(-0.6, -4.2, k)]} />
-    {t < 3.16 ? <B k={1} frame="#ffd36a" lines={[{ t: "5 PENALTIES SAVED.", s: 104, c: "#ffd36a" }, { t: "ONE GOALKEEPER.", s: 96, c: "#f5f7fa" }]} /> : null}
+    {t < 3.16 ? <B k={1} frame="#ffd36a" lines={[{ t: "5 PENALTIES SAVED", s: 88, c: "#ffd36a" }, { t: "ONE GOALKEEPER", s: 88, c: "#f5f7fa" }]} /> : null}
     {t >= 3.16 ? <B k={pop(t, 3.16)} frame="#e0483e" lines={[{ t: "DAYS AFTER", s: 88, c: "#f5f7fa" }, { t: "BEING DROPPED", s: 92, c: "#ff6a4a" }]} /> : null}
   </>);
 };
