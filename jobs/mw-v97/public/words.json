@@ -1,0 +1,447 @@
+[
+ {
+  "word": "Seventeen",
+  "start": 0.0,
+  "end": 0.6
+ },
+ {
+  "word": "billion",
+  "start": 0.6,
+  "end": 0.99
+ },
+ {
+  "word": "dollars",
+  "start": 0.99,
+  "end": 1.4
+ },
+ {
+  "word": "borrowed",
+  "start": 1.4,
+  "end": 1.72
+ },
+ {
+  "word": "just",
+  "start": 1.72,
+  "end": 1.98
+ },
+ {
+  "word": "to",
+  "start": 1.98,
+  "end": 2.04
+ },
+ {
+  "word": "buy",
+  "start": 2.04,
+  "end": 2.23
+ },
+ {
+  "word": "Nvidia",
+  "start": 2.23,
+  "end": 2.55
+ },
+ {
+  "word": "chips",
+  "start": 2.55,
+  "end": 2.86
+ },
+ {
+  "word": "Anthropic",
+  "start": 2.86,
+  "end": 3.45
+ },
+ {
+  "word": "is",
+  "start": 3.45,
+  "end": 3.61
+ },
+ {
+  "word": "reportedly",
+  "start": 3.61,
+  "end": 4.05
+ },
+ {
+  "word": "in",
+  "start": 4.05,
+  "end": 4.14
+ },
+ {
+  "word": "talks",
+  "start": 4.14,
+  "end": 4.39
+ },
+ {
+  "word": "to",
+  "start": 4.39,
+  "end": 4.45
+ },
+ {
+  "word": "raise",
+  "start": 4.45,
+  "end": 4.64
+ },
+ {
+  "word": "about",
+  "start": 4.64,
+  "end": 4.84
+ },
+ {
+  "word": "seventeen",
+  "start": 4.84,
+  "end": 5.32
+ },
+ {
+  "word": "billion",
+  "start": 5.32,
+  "end": 5.69
+ },
+ {
+  "word": "dollars",
+  "start": 5.69,
+  "end": 5.99
+ },
+ {
+  "word": "from",
+  "start": 5.99,
+  "end": 6.14
+ },
+ {
+  "word": "lenders",
+  "start": 6.14,
+  "end": 6.55
+ },
+ {
+  "word": "with",
+  "start": 6.55,
+  "end": 6.74
+ },
+ {
+  "word": "Goldman",
+  "start": 6.74,
+  "end": 7.04
+ },
+ {
+  "word": "Sachs",
+  "start": 7.04,
+  "end": 7.46
+ },
+ {
+  "word": "Apollo",
+  "start": 7.46,
+  "end": 7.89
+ },
+ {
+  "word": "and",
+  "start": 7.89,
+  "end": 7.99
+ },
+ {
+  "word": "Blackstone",
+  "start": 7.99,
+  "end": 8.48
+ },
+ {
+  "word": "reportedly",
+  "start": 8.48,
+  "end": 8.89
+ },
+ {
+  "word": "arranging",
+  "start": 8.89,
+  "end": 9.21
+ },
+ {
+  "word": "it",
+  "start": 9.21,
+  "end": 9.45
+ },
+ {
+  "word": "Nvidia",
+  "start": 9.45,
+  "end": 9.79
+ },
+ {
+  "word": "jumped",
+  "start": 9.79,
+  "end": 10.03
+ },
+ {
+  "word": "more",
+  "start": 10.03,
+  "end": 10.16
+ },
+ {
+  "word": "than",
+  "start": 10.16,
+  "end": 10.37
+ },
+ {
+  "word": "ten",
+  "start": 10.37,
+  "end": 10.69
+ },
+ {
+  "word": "percent",
+  "start": 10.69,
+  "end": 11.13
+ },
+ {
+  "word": "intraday",
+  "start": 11.13,
+  "end": 11.49
+ },
+ {
+  "word": "Thursday",
+  "start": 11.49,
+  "end": 11.88
+ },
+ {
+  "word": "Here",
+  "start": 12.01,
+  "end": 12.25
+ },
+ {
+  "word": "is",
+  "start": 12.25,
+  "end": 12.35
+ },
+ {
+  "word": "the",
+  "start": 12.35,
+  "end": 12.42
+ },
+ {
+  "word": "twist",
+  "start": 12.42,
+  "end": 12.87
+ },
+ {
+  "word": "nothing",
+  "start": 12.87,
+  "end": 13.4
+ },
+ {
+  "word": "is",
+  "start": 13.4,
+  "end": 13.49
+ },
+ {
+  "word": "signed",
+  "start": 13.49,
+  "end": 13.94
+ },
+ {
+  "word": "The",
+  "start": 13.94,
+  "end": 14.01
+ },
+ {
+  "word": "talks",
+  "start": 14.01,
+  "end": 14.22
+ },
+ {
+  "word": "are",
+  "start": 14.22,
+  "end": 14.33
+ },
+ {
+  "word": "early",
+  "start": 14.33,
+  "end": 14.77
+ },
+ {
+  "word": "the",
+  "start": 14.77,
+  "end": 14.86
+ },
+ {
+  "word": "size",
+  "start": 14.86,
+  "end": 15.18
+ },
+ {
+  "word": "could",
+  "start": 15.18,
+  "end": 15.28
+ },
+ {
+  "word": "change",
+  "start": 15.28,
+  "end": 15.63
+ },
+ {
+  "word": "and",
+  "start": 15.63,
+  "end": 15.98
+ },
+ {
+  "word": "it",
+  "start": 15.98,
+  "end": 16.08
+ },
+ {
+  "word": "would",
+  "start": 16.08,
+  "end": 16.17
+ },
+ {
+  "word": "be",
+  "start": 16.17,
+  "end": 16.24
+ },
+ {
+  "word": "the",
+  "start": 16.24,
+  "end": 16.31
+ },
+ {
+  "word": "first",
+  "start": 16.31,
+  "end": 16.75
+ },
+ {
+  "word": "deal",
+  "start": 16.75,
+  "end": 17.01
+ },
+ {
+  "word": "from",
+  "start": 17.01,
+  "end": 17.14
+ },
+ {
+  "word": "Nvidia's",
+  "start": 17.14,
+  "end": 17.49
+ },
+ {
+  "word": "five-hundred-billion-dollar",
+  "start": 17.49,
+  "end": 18.7
+ },
+ {
+  "word": "financing",
+  "start": 18.7,
+  "end": 19.14
+ },
+ {
+  "word": "platform",
+  "start": 19.14,
+  "end": 19.54
+ },
+ {
+  "word": "Wall",
+  "start": 19.68,
+  "end": 19.83
+ },
+ {
+  "word": "Street",
+  "start": 19.83,
+  "end": 20.02
+ },
+ {
+  "word": "lends",
+  "start": 20.02,
+  "end": 20.28
+ },
+ {
+  "word": "the",
+  "start": 20.28,
+  "end": 20.34
+ },
+ {
+  "word": "money",
+  "start": 20.34,
+  "end": 20.67
+ },
+ {
+  "word": "so",
+  "start": 20.67,
+  "end": 20.9
+ },
+ {
+  "word": "one",
+  "start": 20.9,
+  "end": 21.17
+ },
+ {
+  "word": "AI",
+  "start": 21.17,
+  "end": 21.43
+ },
+ {
+  "word": "company",
+  "start": 21.43,
+  "end": 21.77
+ },
+ {
+  "word": "can",
+  "start": 21.77,
+  "end": 21.95
+ },
+ {
+  "word": "buy",
+  "start": 21.95,
+  "end": 22.16
+ },
+ {
+  "word": "another",
+  "start": 22.16,
+  "end": 22.4
+ },
+ {
+  "word": "company's",
+  "start": 22.4,
+  "end": 22.74
+ },
+ {
+  "word": "chips",
+  "start": 22.74,
+  "end": 23.09
+ },
+ {
+  "word": "Real",
+  "start": 23.24,
+  "end": 23.54
+ },
+ {
+  "word": "AI",
+  "start": 23.54,
+  "end": 23.77
+ },
+ {
+  "word": "demand",
+  "start": 23.77,
+  "end": 24.28
+ },
+ {
+  "word": "or",
+  "start": 24.28,
+  "end": 24.56
+ },
+ {
+  "word": "borrowed",
+  "start": 24.56,
+  "end": 24.99
+ },
+ {
+  "word": "hype",
+  "start": 24.99,
+  "end": 25.4
+ },
+ {
+  "word": "Not",
+  "start": 25.4,
+  "end": 25.72
+ },
+ {
+  "word": "financial",
+  "start": 25.72,
+  "end": 26.1
+ },
+ {
+  "word": "advice",
+  "start": 26.1,
+  "end": 26.54
+ }
+]
