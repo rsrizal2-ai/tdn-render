@@ -1,0 +1,712 @@
+[
+ {
+  "word": "One",
+  "start": 0.0,
+  "end": 0.23
+ },
+ {
+  "word": "hundred",
+  "start": 0.23,
+  "end": 0.49
+ },
+ {
+  "word": "fifty",
+  "start": 0.49,
+  "end": 0.8
+ },
+ {
+  "word": "six",
+  "start": 0.8,
+  "end": 1.09
+ },
+ {
+  "word": "thousand",
+  "start": 1.09,
+  "end": 1.45
+ },
+ {
+  "word": "men",
+  "start": 1.45,
+  "end": 1.68
+ },
+ {
+  "word": "One",
+  "start": 1.81,
+  "end": 1.95
+ },
+ {
+  "word": "morning",
+  "start": 1.95,
+  "end": 2.21
+ },
+ {
+  "word": "June",
+  "start": 2.32,
+  "end": 2.52
+ },
+ {
+  "word": "sixth",
+  "start": 2.52,
+  "end": 2.87
+ },
+ {
+  "word": "nineteen",
+  "start": 2.87,
+  "end": 3.19
+ },
+ {
+  "word": "forty",
+  "start": 3.19,
+  "end": 3.37
+ },
+ {
+  "word": "four",
+  "start": 3.37,
+  "end": 3.7
+ },
+ {
+  "word": "the",
+  "start": 3.7,
+  "end": 3.78
+ },
+ {
+  "word": "largest",
+  "start": 3.78,
+  "end": 4.26
+ },
+ {
+  "word": "seaborne",
+  "start": 4.26,
+  "end": 4.62
+ },
+ {
+  "word": "invasion",
+  "start": 4.62,
+  "end": 4.95
+ },
+ {
+  "word": "in",
+  "start": 4.95,
+  "end": 5.06
+ },
+ {
+  "word": "history",
+  "start": 5.06,
+  "end": 5.48
+ },
+ {
+  "word": "began",
+  "start": 5.48,
+  "end": 5.94
+ },
+ {
+  "word": "Nearly",
+  "start": 5.94,
+  "end": 6.14
+ },
+ {
+  "word": "seven",
+  "start": 6.14,
+  "end": 6.52
+ },
+ {
+  "word": "thousand",
+  "start": 6.52,
+  "end": 6.85
+ },
+ {
+  "word": "vessels",
+  "start": 6.85,
+  "end": 7.16
+ },
+ {
+  "word": "crossed",
+  "start": 7.16,
+  "end": 7.44
+ },
+ {
+  "word": "toward",
+  "start": 7.44,
+  "end": 7.6
+ },
+ {
+  "word": "Normandy",
+  "start": 7.6,
+  "end": 8.0
+ },
+ {
+  "word": "Over",
+  "start": 8.0,
+  "end": 8.25
+ },
+ {
+  "word": "eleven",
+  "start": 8.25,
+  "end": 8.69
+ },
+ {
+  "word": "thousand",
+  "start": 8.69,
+  "end": 9.07
+ },
+ {
+  "word": "aircraft",
+  "start": 9.07,
+  "end": 9.48
+ },
+ {
+  "word": "filled",
+  "start": 9.48,
+  "end": 9.71
+ },
+ {
+  "word": "the",
+  "start": 9.71,
+  "end": 9.77
+ },
+ {
+  "word": "sky",
+  "start": 9.77,
+  "end": 10.16
+ },
+ {
+  "word": "Before",
+  "start": 10.16,
+  "end": 10.38
+ },
+ {
+  "word": "dawn",
+  "start": 10.38,
+  "end": 10.63
+ },
+ {
+  "word": "twenty",
+  "start": 10.63,
+  "end": 11.04
+ },
+ {
+  "word": "three",
+  "start": 11.04,
+  "end": 11.23
+ },
+ {
+  "word": "thousand",
+  "start": 11.23,
+  "end": 11.56
+ },
+ {
+  "word": "four",
+  "start": 11.56,
+  "end": 11.84
+ },
+ {
+  "word": "hundred",
+  "start": 11.84,
+  "end": 12.13
+ },
+ {
+  "word": "airborne",
+  "start": 12.13,
+  "end": 12.46
+ },
+ {
+  "word": "troops",
+  "start": 12.46,
+  "end": 12.74
+ },
+ {
+  "word": "dropped",
+  "start": 12.74,
+  "end": 13.03
+ },
+ {
+  "word": "inland",
+  "start": 13.03,
+  "end": 13.47
+ },
+ {
+  "word": "Then",
+  "start": 13.47,
+  "end": 13.78
+ },
+ {
+  "word": "landing",
+  "start": 13.78,
+  "end": 14.1
+ },
+ {
+  "word": "craft",
+  "start": 14.1,
+  "end": 14.35
+ },
+ {
+  "word": "raced",
+  "start": 14.35,
+  "end": 14.72
+ },
+ {
+  "word": "through",
+  "start": 14.72,
+  "end": 14.89
+ },
+ {
+  "word": "grey",
+  "start": 14.89,
+  "end": 15.14
+ },
+ {
+  "word": "waves",
+  "start": 15.14,
+  "end": 15.51
+ },
+ {
+  "word": "Ramps",
+  "start": 15.67,
+  "end": 15.93
+ },
+ {
+  "word": "fell",
+  "start": 15.93,
+  "end": 16.27
+ },
+ {
+  "word": "Soldiers",
+  "start": 16.27,
+  "end": 16.61
+ },
+ {
+  "word": "charged",
+  "start": 16.61,
+  "end": 16.99
+ },
+ {
+  "word": "into",
+  "start": 16.99,
+  "end": 17.11
+ },
+ {
+  "word": "the",
+  "start": 17.11,
+  "end": 17.17
+ },
+ {
+  "word": "surf",
+  "start": 17.17,
+  "end": 17.45
+ },
+ {
+  "word": "Five",
+  "start": 17.58,
+  "end": 17.87
+ },
+ {
+  "word": "beaches",
+  "start": 17.87,
+  "end": 18.22
+ },
+ {
+  "word": "Utah",
+  "start": 18.34,
+  "end": 18.88
+ },
+ {
+  "word": "Omaha",
+  "start": 18.88,
+  "end": 19.26
+ },
+ {
+  "word": "Gold",
+  "start": 19.26,
+  "end": 19.75
+ },
+ {
+  "word": "Juno",
+  "start": 19.75,
+  "end": 20.2
+ },
+ {
+  "word": "Sword",
+  "start": 20.2,
+  "end": 20.69
+ },
+ {
+  "word": "Fifty",
+  "start": 20.69,
+  "end": 21.03
+ },
+ {
+  "word": "miles",
+  "start": 21.03,
+  "end": 21.29
+ },
+ {
+  "word": "of",
+  "start": 21.29,
+  "end": 21.36
+ },
+ {
+  "word": "coast",
+  "start": 21.36,
+  "end": 21.62
+ },
+ {
+  "word": "erupted",
+  "start": 21.62,
+  "end": 22.05
+ },
+ {
+  "word": "at",
+  "start": 22.05,
+  "end": 22.11
+ },
+ {
+  "word": "once",
+  "start": 22.11,
+  "end": 22.42
+ },
+ {
+  "word": "Seventy",
+  "start": 22.55,
+  "end": 22.94
+ },
+ {
+  "word": "three",
+  "start": 22.94,
+  "end": 23.15
+ },
+ {
+  "word": "thousand",
+  "start": 23.15,
+  "end": 23.61
+ },
+ {
+  "word": "Americans",
+  "start": 23.61,
+  "end": 24.0
+ },
+ {
+  "word": "landed",
+  "start": 24.0,
+  "end": 24.24
+ },
+ {
+  "word": "that",
+  "start": 24.24,
+  "end": 24.38
+ },
+ {
+  "word": "day",
+  "start": 24.38,
+  "end": 24.46
+ },
+ {
+  "word": "Sixty",
+  "start": 24.7,
+  "end": 25.01
+ },
+ {
+  "word": "one",
+  "start": 25.01,
+  "end": 25.18
+ },
+ {
+  "word": "thousand",
+  "start": 25.18,
+  "end": 25.49
+ },
+ {
+  "word": "seven",
+  "start": 25.49,
+  "end": 25.79
+ },
+ {
+  "word": "hundred",
+  "start": 25.79,
+  "end": 26.01
+ },
+ {
+  "word": "fifteen",
+  "start": 26.01,
+  "end": 26.4
+ },
+ {
+  "word": "British",
+  "start": 26.4,
+  "end": 26.78
+ },
+ {
+  "word": "landed",
+  "start": 26.78,
+  "end": 27.04
+ },
+ {
+  "word": "too",
+  "start": 27.04,
+  "end": 27.22
+ },
+ {
+  "word": "Twenty",
+  "start": 27.36,
+  "end": 27.63
+ },
+ {
+  "word": "one",
+  "start": 27.63,
+  "end": 27.78
+ },
+ {
+  "word": "thousand",
+  "start": 27.78,
+  "end": 28.06
+ },
+ {
+  "word": "four",
+  "start": 28.06,
+  "end": 28.32
+ },
+ {
+  "word": "hundred",
+  "start": 28.32,
+  "end": 28.53
+ },
+ {
+  "word": "Canadians",
+  "start": 28.53,
+  "end": 29.04
+ },
+ {
+  "word": "came",
+  "start": 29.04,
+  "end": 29.18
+ },
+ {
+  "word": "ashore",
+  "start": 29.18,
+  "end": 29.46
+ },
+ {
+  "word": "Tanks",
+  "start": 29.46,
+  "end": 29.91
+ },
+ {
+  "word": "rolled",
+  "start": 29.91,
+  "end": 30.2
+ },
+ {
+  "word": "from",
+  "start": 30.2,
+  "end": 30.33
+ },
+ {
+  "word": "landing",
+  "start": 30.33,
+  "end": 30.62
+ },
+ {
+  "word": "craft",
+  "start": 30.62,
+  "end": 30.89
+ },
+ {
+  "word": "onto",
+  "start": 30.89,
+  "end": 31.01
+ },
+ {
+  "word": "sand",
+  "start": 31.01,
+  "end": 31.47
+ },
+ {
+  "word": "Past",
+  "start": 31.47,
+  "end": 31.73
+ },
+ {
+  "word": "steel",
+  "start": 31.73,
+  "end": 32.04
+ },
+ {
+  "word": "obstacles",
+  "start": 32.04,
+  "end": 32.55
+ },
+ {
+  "word": "troops",
+  "start": 32.55,
+  "end": 32.8
+ },
+ {
+  "word": "pushed",
+  "start": 32.8,
+  "end": 33.1
+ },
+ {
+  "word": "toward",
+  "start": 33.1,
+  "end": 33.26
+ },
+ {
+  "word": "the",
+  "start": 33.26,
+  "end": 33.32
+ },
+ {
+  "word": "dunes",
+  "start": 33.32,
+  "end": 33.79
+ },
+ {
+  "word": "The",
+  "start": 33.79,
+  "end": 33.86
+ },
+ {
+  "word": "cost",
+  "start": 33.86,
+  "end": 34.14
+ },
+ {
+  "word": "passed",
+  "start": 34.14,
+  "end": 34.4
+ },
+ {
+  "word": "ten",
+  "start": 34.4,
+  "end": 34.73
+ },
+ {
+  "word": "thousand",
+  "start": 34.73,
+  "end": 35.13
+ },
+ {
+  "word": "Allied",
+  "start": 35.13,
+  "end": 35.44
+ },
+ {
+  "word": "casualties",
+  "start": 35.44,
+  "end": 36.01
+ },
+ {
+  "word": "But",
+  "start": 36.01,
+  "end": 36.12
+ },
+ {
+  "word": "by",
+  "start": 36.12,
+  "end": 36.18
+ },
+ {
+  "word": "nightfall",
+  "start": 36.18,
+  "end": 36.64
+ },
+ {
+  "word": "all",
+  "start": 36.64,
+  "end": 36.9
+ },
+ {
+  "word": "five",
+  "start": 36.9,
+  "end": 37.13
+ },
+ {
+  "word": "beaches",
+  "start": 37.13,
+  "end": 37.39
+ },
+ {
+  "word": "were",
+  "start": 37.39,
+  "end": 37.47
+ },
+ {
+  "word": "held",
+  "start": 37.47,
+  "end": 37.83
+ },
+ {
+  "word": "One",
+  "start": 37.83,
+  "end": 38.05
+ },
+ {
+  "word": "hundred",
+  "start": 38.05,
+  "end": 38.3
+ },
+ {
+  "word": "fifty",
+  "start": 38.3,
+  "end": 38.65
+ },
+ {
+  "word": "six",
+  "start": 38.65,
+  "end": 38.92
+ },
+ {
+  "word": "thousand",
+  "start": 38.92,
+  "end": 39.36
+ },
+ {
+  "word": "men",
+  "start": 39.36,
+  "end": 39.56
+ },
+ {
+  "word": "had",
+  "start": 39.56,
+  "end": 39.67
+ },
+ {
+  "word": "landed",
+  "start": 39.67,
+  "end": 40.1
+ },
+ {
+  "word": "The",
+  "start": 40.1,
+  "end": 40.16
+ },
+ {
+  "word": "liberation",
+  "start": 40.16,
+  "end": 40.67
+ },
+ {
+  "word": "of",
+  "start": 40.67,
+  "end": 40.74
+ },
+ {
+  "word": "Western",
+  "start": 40.74,
+  "end": 41.08
+ },
+ {
+  "word": "Europe",
+  "start": 41.08,
+  "end": 41.33
+ },
+ {
+  "word": "had",
+  "start": 41.33,
+  "end": 41.44
+ },
+ {
+  "word": "begun",
+  "start": 41.44,
+  "end": 41.94
+ }
+]
