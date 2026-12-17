@@ -1,0 +1,387 @@
+[
+ {
+  "word": "Ethereum",
+  "start": 0.09,
+  "end": 0.53
+ },
+ {
+  "word": "just",
+  "start": 0.53,
+  "end": 0.73
+ },
+ {
+  "word": "stole",
+  "start": 0.73,
+  "end": 0.96
+ },
+ {
+  "word": "back",
+  "start": 0.96,
+  "end": 1.19
+ },
+ {
+  "word": "crypto's",
+  "start": 1.19,
+  "end": 1.57
+ },
+ {
+  "word": "number",
+  "start": 1.57,
+  "end": 1.78
+ },
+ {
+  "word": "two",
+  "start": 1.78,
+  "end": 1.94
+ },
+ {
+  "word": "spot",
+  "start": 1.94,
+  "end": 2.25
+ },
+ {
+  "word": "jumping",
+  "start": 2.25,
+  "end": 2.66
+ },
+ {
+  "word": "eleven",
+  "start": 2.66,
+  "end": 3.05
+ },
+ {
+  "word": "percent",
+  "start": 3.05,
+  "end": 3.37
+ },
+ {
+  "word": "Thursday",
+  "start": 3.37,
+  "end": 3.71
+ },
+ {
+  "word": "Its",
+  "start": 3.88,
+  "end": 4.0
+ },
+ {
+  "word": "market",
+  "start": 4.0,
+  "end": 4.22
+ },
+ {
+  "word": "value",
+  "start": 4.22,
+  "end": 4.53
+ },
+ {
+  "word": "hit",
+  "start": 4.53,
+  "end": 4.65
+ },
+ {
+  "word": "about",
+  "start": 4.65,
+  "end": 4.9
+ },
+ {
+  "word": "one",
+  "start": 4.9,
+  "end": 5.14
+ },
+ {
+  "word": "hundred",
+  "start": 5.14,
+  "end": 5.4
+ },
+ {
+  "word": "seventy-nine",
+  "start": 5.4,
+  "end": 5.98
+ },
+ {
+  "word": "billion",
+  "start": 5.98,
+  "end": 6.45
+ },
+ {
+  "word": "dollars",
+  "start": 6.45,
+  "end": 6.86
+ },
+ {
+  "word": "passing",
+  "start": 6.86,
+  "end": 7.29
+ },
+ {
+  "word": "Tether's",
+  "start": 7.29,
+  "end": 7.7
+ },
+ {
+  "word": "one",
+  "start": 7.7,
+  "end": 7.85
+ },
+ {
+  "word": "hundred",
+  "start": 7.85,
+  "end": 8.05
+ },
+ {
+  "word": "seventy-one",
+  "start": 8.05,
+  "end": 8.52
+ },
+ {
+  "word": "point",
+  "start": 8.52,
+  "end": 8.72
+ },
+ {
+  "word": "five",
+  "start": 8.72,
+  "end": 9.02
+ },
+ {
+  "word": "billion",
+  "start": 9.02,
+  "end": 9.35
+ },
+ {
+  "word": "Here",
+  "start": 9.56,
+  "end": 9.73
+ },
+ {
+  "word": "is",
+  "start": 9.73,
+  "end": 9.8
+ },
+ {
+  "word": "the",
+  "start": 9.8,
+  "end": 9.86
+ },
+ {
+  "word": "twist",
+  "start": 9.86,
+  "end": 10.28
+ },
+ {
+  "word": "a",
+  "start": 10.28,
+  "end": 10.35
+ },
+ {
+  "word": "day",
+  "start": 10.35,
+  "end": 10.59
+ },
+ {
+  "word": "earlier",
+  "start": 10.59,
+  "end": 10.98
+ },
+ {
+  "word": "the",
+  "start": 10.98,
+  "end": 11.2
+ },
+ {
+  "word": "one-dollar",
+  "start": 11.2,
+  "end": 11.73
+ },
+ {
+  "word": "USDT",
+  "start": 11.73,
+  "end": 12.37
+ },
+ {
+  "word": "token",
+  "start": 12.37,
+  "end": 12.72
+ },
+ {
+  "word": "led",
+  "start": 12.72,
+  "end": 13.02
+ },
+ {
+  "word": "Ethereum",
+  "start": 13.02,
+  "end": 13.52
+ },
+ {
+  "word": "one",
+  "start": 13.52,
+  "end": 13.72
+ },
+ {
+  "word": "hundred",
+  "start": 13.72,
+  "end": 13.92
+ },
+ {
+  "word": "seventy-one",
+  "start": 13.92,
+  "end": 14.37
+ },
+ {
+  "word": "point",
+  "start": 14.37,
+  "end": 14.57
+ },
+ {
+  "word": "five",
+  "start": 14.57,
+  "end": 14.91
+ },
+ {
+  "word": "to",
+  "start": 14.91,
+  "end": 15.1
+ },
+ {
+  "word": "one",
+  "start": 15.34,
+  "end": 15.44
+ },
+ {
+  "word": "hundred",
+  "start": 15.44,
+  "end": 15.63
+ },
+ {
+  "word": "sixty-five",
+  "start": 15.63,
+  "end": 16.23
+ },
+ {
+  "word": "point",
+  "start": 16.23,
+  "end": 16.44
+ },
+ {
+  "word": "five",
+  "start": 16.44,
+  "end": 16.67
+ },
+ {
+  "word": "billion",
+  "start": 16.67,
+  "end": 17.07
+ },
+ {
+  "word": "because",
+  "start": 17.07,
+  "end": 17.41
+ },
+ {
+  "word": "Ether",
+  "start": 17.41,
+  "end": 17.7
+ },
+ {
+  "word": "had",
+  "start": 17.7,
+  "end": 17.8
+ },
+ {
+  "word": "crashed",
+  "start": 17.8,
+  "end": 18.36
+ },
+ {
+  "word": "not",
+  "start": 18.36,
+  "end": 18.69
+ },
+ {
+  "word": "because",
+  "start": 18.69,
+  "end": 18.95
+ },
+ {
+  "word": "Tether",
+  "start": 18.95,
+  "end": 19.2
+ },
+ {
+  "word": "boomed",
+  "start": 19.2,
+  "end": 19.76
+ },
+ {
+  "word": "USDT",
+  "start": 19.76,
+  "end": 20.33
+ },
+ {
+  "word": "supply",
+  "start": 20.33,
+  "end": 20.64
+ },
+ {
+  "word": "had",
+  "start": 20.64,
+  "end": 20.83
+ },
+ {
+  "word": "actually",
+  "start": 20.83,
+  "end": 21.07
+ },
+ {
+  "word": "shrunk",
+  "start": 21.07,
+  "end": 21.63
+ },
+ {
+  "word": "Comeback",
+  "start": 21.63,
+  "end": 21.98
+ },
+ {
+  "word": "complete",
+  "start": 21.98,
+  "end": 22.55
+ },
+ {
+  "word": "or",
+  "start": 22.55,
+  "end": 22.96
+ },
+ {
+  "word": "another",
+  "start": 22.96,
+  "end": 23.17
+ },
+ {
+  "word": "flip",
+  "start": 23.17,
+  "end": 23.44
+ },
+ {
+  "word": "tomorrow",
+  "start": 23.44,
+  "end": 23.83
+ },
+ {
+  "word": "Not",
+  "start": 23.97,
+  "end": 24.29
+ },
+ {
+  "word": "financial",
+  "start": 24.29,
+  "end": 24.67
+ },
+ {
+  "word": "advice",
+  "start": 24.67,
+  "end": 25.1
+ }
+]
