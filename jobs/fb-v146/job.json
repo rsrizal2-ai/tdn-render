@@ -1,0 +1,12 @@
+{
+ "composition": "FbV146",
+ "durationInFrames": 870,
+ "fps": 30,
+ "height": 1280,
+ "job": "fb-v146",
+ "output": "fb-146-luka-31-in-12-minutes-broke-kobe-record.mp4",
+ "render": {"concurrency": 2, "gl": "swangle", "scale": 1.5},
+ "stills": {"frames": [10, 110, 220, 330, 450, 600, 720, 860], "scale": 0.4},
+ "video": "FB REEL #146 - 31 in 12 Minutes Luka Broke Kobe Record (FB 06:00 slot, premake 18 Dec 2026)",
+ "width": 720
+}
