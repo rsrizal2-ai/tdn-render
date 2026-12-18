@@ -1,0 +1,12 @@
+{
+ "composition": "TdnV99",
+ "durationInFrames": 1904,
+ "fps": 30,
+ "height": 1280,
+ "job": "tdn-v99",
+ "output": "tdn-99-130-years-erased-delphi-conviction-overturned.mp4",
+ "render": {"concurrency": 3, "gl": "swangle", "scale": 1.5},
+ "stills": {"frames": [15, 200, 560, 800, 1250, 1550, 1800, 1890], "scale": 0.4},
+ "video": "TDN #99 — 130 YEARS ERASED — Delphi Conviction Overturned (19 Dec 2026)",
+ "width": 720
+}
