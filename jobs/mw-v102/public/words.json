@@ -1,0 +1,462 @@
+[
+ {
+  "word": "BlackBerry",
+  "start": 0.0,
+  "end": 0.55
+ },
+ {
+  "word": "soared",
+  "start": 0.55,
+  "end": 1.07
+ },
+ {
+  "word": "fourteen",
+  "start": 1.07,
+  "end": 1.68
+ },
+ {
+  "word": "point",
+  "start": 1.68,
+  "end": 1.91
+ },
+ {
+  "word": "five",
+  "start": 1.91,
+  "end": 2.26
+ },
+ {
+  "word": "percent",
+  "start": 2.26,
+  "end": 2.63
+ },
+ {
+  "word": "Friday",
+  "start": 2.63,
+  "end": 3.0
+ },
+ {
+  "word": "and",
+  "start": 3.0,
+  "end": 3.35
+ },
+ {
+  "word": "it",
+  "start": 3.35,
+  "end": 3.45
+ },
+ {
+  "word": "was",
+  "start": 3.45,
+  "end": 3.6
+ },
+ {
+  "word": "not",
+  "start": 3.6,
+  "end": 3.85
+ },
+ {
+  "word": "about",
+  "start": 3.85,
+  "end": 4.07
+ },
+ {
+  "word": "phones",
+  "start": 4.07,
+  "end": 4.62
+ },
+ {
+  "word": "Its",
+  "start": 4.62,
+  "end": 4.86
+ },
+ {
+  "word": "QNX",
+  "start": 4.86,
+  "end": 5.49
+ },
+ {
+  "word": "car",
+  "start": 5.49,
+  "end": 5.73
+ },
+ {
+  "word": "software",
+  "start": 5.73,
+  "end": 6.2
+ },
+ {
+  "word": "hit",
+  "start": 6.2,
+  "end": 6.39
+ },
+ {
+  "word": "a",
+  "start": 6.39,
+  "end": 6.42
+ },
+ {
+  "word": "record",
+  "start": 6.42,
+  "end": 6.98
+ },
+ {
+  "word": "ninety",
+  "start": 6.98,
+  "end": 7.45
+ },
+ {
+  "word": "two",
+  "start": 7.45,
+  "end": 7.66
+ },
+ {
+  "word": "point",
+  "start": 7.66,
+  "end": 7.9
+ },
+ {
+  "word": "seven",
+  "start": 7.9,
+  "end": 8.25
+ },
+ {
+  "word": "million",
+  "start": 8.25,
+  "end": 8.68
+ },
+ {
+  "word": "dollars",
+  "start": 8.68,
+  "end": 9.22
+ },
+ {
+  "word": "up",
+  "start": 9.22,
+  "end": 9.37
+ },
+ {
+  "word": "thirty",
+  "start": 9.37,
+  "end": 9.71
+ },
+ {
+  "word": "five",
+  "start": 9.71,
+  "end": 9.94
+ },
+ {
+  "word": "percent",
+  "start": 9.94,
+  "end": 10.43
+ },
+ {
+  "word": "as",
+  "start": 10.43,
+  "end": 10.67
+ },
+ {
+  "word": "car",
+  "start": 10.67,
+  "end": 10.85
+ },
+ {
+  "word": "programs",
+  "start": 10.85,
+  "end": 11.44
+ },
+ {
+  "word": "entered",
+  "start": 11.44,
+  "end": 11.68
+ },
+ {
+  "word": "production",
+  "start": 11.68,
+  "end": 12.21
+ },
+ {
+  "word": "and",
+  "start": 12.21,
+  "end": 12.38
+ },
+ {
+  "word": "paid",
+  "start": 12.38,
+  "end": 12.61
+ },
+ {
+  "word": "royalties",
+  "start": 12.61,
+  "end": 13.19
+ },
+ {
+  "word": "Adjusted",
+  "start": 13.34,
+  "end": 13.73
+ },
+ {
+  "word": "earnings",
+  "start": 13.73,
+  "end": 14.04
+ },
+ {
+  "word": "were",
+  "start": 14.04,
+  "end": 14.27
+ },
+ {
+  "word": "nine",
+  "start": 14.27,
+  "end": 14.72
+ },
+ {
+  "word": "cents",
+  "start": 14.72,
+  "end": 14.98
+ },
+ {
+  "word": "a",
+  "start": 14.98,
+  "end": 15.02
+ },
+ {
+  "word": "share",
+  "start": 15.02,
+  "end": 15.52
+ },
+ {
+  "word": "beating",
+  "start": 15.52,
+  "end": 15.87
+ },
+ {
+  "word": "the",
+  "start": 15.87,
+  "end": 15.94
+ },
+ {
+  "word": "five",
+  "start": 15.94,
+  "end": 16.27
+ },
+ {
+  "word": "cent",
+  "start": 16.27,
+  "end": 16.55
+ },
+ {
+  "word": "estimate",
+  "start": 16.55,
+  "end": 17.03
+ },
+ {
+  "word": "on",
+  "start": 17.03,
+  "end": 17.17
+ },
+ {
+  "word": "revenue",
+  "start": 17.17,
+  "end": 17.52
+ },
+ {
+  "word": "of",
+  "start": 17.52,
+  "end": 17.66
+ },
+ {
+  "word": "one",
+  "start": 17.66,
+  "end": 17.95
+ },
+ {
+  "word": "hundred",
+  "start": 17.95,
+  "end": 18.22
+ },
+ {
+  "word": "sixty",
+  "start": 18.22,
+  "end": 18.64
+ },
+ {
+  "word": "three",
+  "start": 18.64,
+  "end": 18.87
+ },
+ {
+  "word": "point",
+  "start": 18.87,
+  "end": 19.1
+ },
+ {
+  "word": "seven",
+  "start": 19.1,
+  "end": 19.48
+ },
+ {
+  "word": "million",
+  "start": 19.48,
+  "end": 20.15
+ },
+ {
+  "word": "The",
+  "start": 20.15,
+  "end": 20.22
+ },
+ {
+  "word": "stock",
+  "start": 20.22,
+  "end": 20.46
+ },
+ {
+  "word": "later",
+  "start": 20.46,
+  "end": 20.78
+ },
+ {
+  "word": "cooled",
+  "start": 20.78,
+  "end": 21.11
+ },
+ {
+  "word": "to",
+  "start": 21.11,
+  "end": 21.23
+ },
+ {
+  "word": "about",
+  "start": 21.23,
+  "end": 21.56
+ },
+ {
+  "word": "seven",
+  "start": 21.56,
+  "end": 21.93
+ },
+ {
+  "word": "point",
+  "start": 21.93,
+  "end": 22.16
+ },
+ {
+  "word": "six",
+  "start": 22.16,
+  "end": 22.46
+ },
+ {
+  "word": "percent",
+  "start": 22.46,
+  "end": 22.78
+ },
+ {
+  "word": "up",
+  "start": 22.78,
+  "end": 22.96
+ },
+ {
+  "word": "by",
+  "start": 22.96,
+  "end": 23.12
+ },
+ {
+  "word": "early",
+  "start": 23.12,
+  "end": 23.39
+ },
+ {
+  "word": "afternoon",
+  "start": 23.39,
+  "end": 23.86
+ },
+ {
+  "word": "but",
+  "start": 23.86,
+  "end": 24.27
+ },
+ {
+  "word": "it",
+  "start": 24.27,
+  "end": 24.39
+ },
+ {
+  "word": "is",
+  "start": 24.39,
+  "end": 24.5
+ },
+ {
+  "word": "still",
+  "start": 24.5,
+  "end": 24.85
+ },
+ {
+  "word": "up",
+  "start": 24.85,
+  "end": 25.0
+ },
+ {
+  "word": "over",
+  "start": 25.0,
+  "end": 25.21
+ },
+ {
+  "word": "two",
+  "start": 25.21,
+  "end": 25.6
+ },
+ {
+  "word": "hundred",
+  "start": 25.6,
+  "end": 25.89
+ },
+ {
+  "word": "thirty",
+  "start": 25.89,
+  "end": 26.29
+ },
+ {
+  "word": "percent",
+  "start": 26.29,
+  "end": 26.72
+ },
+ {
+  "word": "this",
+  "start": 26.72,
+  "end": 26.9
+ },
+ {
+  "word": "year",
+  "start": 26.9,
+  "end": 27.1
+ },
+ {
+  "word": "Comeback",
+  "start": 27.28,
+  "end": 27.81
+ },
+ {
+  "word": "or",
+  "start": 27.81,
+  "end": 28.13
+ },
+ {
+  "word": "bubble",
+  "start": 28.13,
+  "end": 28.57
+ },
+ {
+  "word": "Not",
+  "start": 28.69,
+  "end": 28.95
+ },
+ {
+  "word": "financial",
+  "start": 28.95,
+  "end": 29.41
+ },
+ {
+  "word": "advice",
+  "start": 29.41,
+  "end": 29.89
+ }
+]
