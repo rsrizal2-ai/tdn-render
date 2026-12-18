@@ -1,0 +1,952 @@
+[
+ {
+  "word": "Taking",
+  "start": 0.0,
+  "end": 0.35
+ },
+ {
+  "word": "Russia's",
+  "start": 0.35,
+  "end": 0.69
+ },
+ {
+  "word": "side",
+  "start": 0.69,
+  "end": 1.03
+ },
+ {
+  "word": "That",
+  "start": 1.03,
+  "end": 1.35
+ },
+ {
+  "word": "is",
+  "start": 1.35,
+  "end": 1.47
+ },
+ {
+  "word": "what",
+  "start": 1.47,
+  "end": 1.7
+ },
+ {
+  "word": "Zelensky",
+  "start": 1.7,
+  "end": 2.19
+ },
+ {
+  "word": "just",
+  "start": 2.19,
+  "end": 2.59
+ },
+ {
+  "word": "accused",
+  "start": 2.59,
+  "end": 2.93
+ },
+ {
+  "word": "Trump",
+  "start": 2.93,
+  "end": 3.18
+ },
+ {
+  "word": "of",
+  "start": 3.18,
+  "end": 3.4
+ },
+ {
+  "word": "in",
+  "start": 3.4,
+  "end": 3.59
+ },
+ {
+  "word": "public",
+  "start": 3.59,
+  "end": 4.14
+ },
+ {
+  "word": "At",
+  "start": 4.14,
+  "end": 4.26
+ },
+ {
+  "word": "the",
+  "start": 4.26,
+  "end": 4.32
+ },
+ {
+  "word": "G20",
+  "start": 4.32,
+  "end": 4.82
+ },
+ {
+  "word": "summit",
+  "start": 4.82,
+  "end": 5.09
+ },
+ {
+  "word": "in",
+  "start": 5.09,
+  "end": 5.17
+ },
+ {
+  "word": "Miami",
+  "start": 5.17,
+  "end": 5.63
+ },
+ {
+  "word": "Trump",
+  "start": 5.63,
+  "end": 5.99
+ },
+ {
+  "word": "said",
+  "start": 5.99,
+  "end": 6.21
+ },
+ {
+  "word": "Putin",
+  "start": 6.21,
+  "end": 6.62
+ },
+ {
+  "word": "wants",
+  "start": 6.62,
+  "end": 6.98
+ },
+ {
+  "word": "a",
+  "start": 6.98,
+  "end": 7.03
+ },
+ {
+  "word": "peace",
+  "start": 7.03,
+  "end": 7.37
+ },
+ {
+  "word": "deal",
+  "start": 7.37,
+  "end": 7.67
+ },
+ {
+  "word": "but",
+  "start": 7.67,
+  "end": 8.01
+ },
+ {
+  "word": "Zelensky",
+  "start": 8.01,
+  "end": 8.45
+ },
+ {
+  "word": "does",
+  "start": 8.45,
+  "end": 8.64
+ },
+ {
+  "word": "not",
+  "start": 8.64,
+  "end": 9.15
+ },
+ {
+  "word": "He",
+  "start": 9.15,
+  "end": 9.23
+ },
+ {
+  "word": "called",
+  "start": 9.23,
+  "end": 9.43
+ },
+ {
+  "word": "it",
+  "start": 9.43,
+  "end": 9.5
+ },
+ {
+  "word": "a",
+  "start": 9.5,
+  "end": 9.61
+ },
+ {
+  "word": "gut",
+  "start": 9.61,
+  "end": 9.96
+ },
+ {
+  "word": "feeling",
+  "start": 9.96,
+  "end": 10.49
+ },
+ {
+  "word": "Putin",
+  "start": 10.49,
+  "end": 10.82
+ },
+ {
+  "word": "joined",
+  "start": 10.82,
+  "end": 11.09
+ },
+ {
+  "word": "by",
+  "start": 11.09,
+  "end": 11.22
+ },
+ {
+  "word": "video",
+  "start": 11.22,
+  "end": 11.55
+ },
+ {
+  "word": "link",
+  "start": 11.55,
+  "end": 12.02
+ },
+ {
+  "word": "Russia's",
+  "start": 12.02,
+  "end": 12.35
+ },
+ {
+  "word": "foreign",
+  "start": 12.35,
+  "end": 12.61
+ },
+ {
+  "word": "minister",
+  "start": 12.61,
+  "end": 13.0
+ },
+ {
+  "word": "was",
+  "start": 13.0,
+  "end": 13.17
+ },
+ {
+  "word": "hosted",
+  "start": 13.17,
+  "end": 13.51
+ },
+ {
+  "word": "at",
+  "start": 13.51,
+  "end": 13.58
+ },
+ {
+  "word": "Mar-a-Lago",
+  "start": 13.58,
+  "end": 14.24
+ },
+ {
+  "word": "and",
+  "start": 14.53,
+  "end": 14.85
+ },
+ {
+  "word": "Zelensky",
+  "start": 14.85,
+  "end": 15.25
+ },
+ {
+  "word": "was",
+  "start": 15.25,
+  "end": 15.44
+ },
+ {
+  "word": "not",
+  "start": 15.44,
+  "end": 15.76
+ },
+ {
+  "word": "invited",
+  "start": 15.76,
+  "end": 16.39
+ },
+ {
+  "word": "Zelensky",
+  "start": 16.39,
+  "end": 16.76
+ },
+ {
+  "word": "fired",
+  "start": 16.76,
+  "end": 17.05
+ },
+ {
+  "word": "back",
+  "start": 17.05,
+  "end": 17.28
+ },
+ {
+  "word": "with",
+  "start": 17.28,
+  "end": 17.39
+ },
+ {
+  "word": "one",
+  "start": 17.39,
+  "end": 17.78
+ },
+ {
+  "word": "word",
+  "start": 17.78,
+  "end": 18.17
+ },
+ {
+  "word": "nonsense",
+  "start": 18.17,
+  "end": 18.92
+ },
+ {
+  "word": "When",
+  "start": 19.1,
+  "end": 19.21
+ },
+ {
+  "word": "America's",
+  "start": 19.21,
+  "end": 19.67
+ },
+ {
+  "word": "president",
+  "start": 19.67,
+  "end": 20.08
+ },
+ {
+  "word": "says",
+  "start": 20.08,
+  "end": 20.3
+ },
+ {
+  "word": "Russia's",
+  "start": 20.3,
+  "end": 20.79
+ },
+ {
+  "word": "leader",
+  "start": 20.79,
+  "end": 21.1
+ },
+ {
+  "word": "wants",
+  "start": 21.1,
+  "end": 21.32
+ },
+ {
+  "word": "to",
+  "start": 21.32,
+  "end": 21.39
+ },
+ {
+  "word": "end",
+  "start": 21.39,
+  "end": 21.73
+ },
+ {
+  "word": "the",
+  "start": 21.73,
+  "end": 21.81
+ },
+ {
+  "word": "war",
+  "start": 21.81,
+  "end": 22.19
+ },
+ {
+  "word": "while",
+  "start": 22.19,
+  "end": 22.58
+ },
+ {
+  "word": "Ukraine's",
+  "start": 22.58,
+  "end": 23.07
+ },
+ {
+  "word": "does",
+  "start": 23.07,
+  "end": 23.23
+ },
+ {
+  "word": "not",
+  "start": 23.23,
+  "end": 23.69
+ },
+ {
+  "word": "he",
+  "start": 23.69,
+  "end": 23.8
+ },
+ {
+  "word": "said",
+  "start": 23.8,
+  "end": 24.22
+ },
+ {
+  "word": "it",
+  "start": 24.22,
+  "end": 24.32
+ },
+ {
+  "word": "shows",
+  "start": 24.32,
+  "end": 24.6
+ },
+ {
+  "word": "Trump",
+  "start": 24.6,
+  "end": 24.88
+ },
+ {
+  "word": "is",
+  "start": 24.88,
+  "end": 25.0
+ },
+ {
+  "word": "taking",
+  "start": 25.0,
+  "end": 25.3
+ },
+ {
+  "word": "Russia's",
+  "start": 25.3,
+  "end": 25.73
+ },
+ {
+  "word": "side",
+  "start": 25.73,
+  "end": 26.24
+ },
+ {
+  "word": "He",
+  "start": 26.24,
+  "end": 26.31
+ },
+ {
+  "word": "called",
+  "start": 26.31,
+  "end": 26.48
+ },
+ {
+  "word": "those",
+  "start": 26.48,
+  "end": 26.69
+ },
+ {
+  "word": "dangerous",
+  "start": 26.69,
+  "end": 27.34
+ },
+ {
+  "word": "signals",
+  "start": 27.34,
+  "end": 27.81
+ },
+ {
+  "word": "not",
+  "start": 27.81,
+  "end": 28.15
+ },
+ {
+  "word": "mediation",
+  "start": 28.15,
+  "end": 29.03
+ },
+ {
+  "word": "Then",
+  "start": 29.03,
+  "end": 29.36
+ },
+ {
+  "word": "Europe",
+  "start": 29.36,
+  "end": 29.7
+ },
+ {
+  "word": "moved",
+  "start": 29.7,
+  "end": 30.25
+ },
+ {
+  "word": "In",
+  "start": 30.25,
+  "end": 30.4
+ },
+ {
+  "word": "Brussels",
+  "start": 30.4,
+  "end": 31.01
+ },
+ {
+  "word": "EU",
+  "start": 31.01,
+  "end": 31.32
+ },
+ {
+  "word": "leaders",
+  "start": 31.32,
+  "end": 31.68
+ },
+ {
+  "word": "welcomed",
+  "start": 31.68,
+  "end": 32.15
+ },
+ {
+  "word": "Zelensky",
+  "start": 32.15,
+  "end": 32.74
+ },
+ {
+  "word": "signed",
+  "start": 32.87,
+  "end": 33.1
+ },
+ {
+  "word": "a",
+  "start": 33.1,
+  "end": 33.15
+ },
+ {
+  "word": "deal",
+  "start": 33.15,
+  "end": 33.54
+ },
+ {
+  "word": "to",
+  "start": 33.54,
+  "end": 33.62
+ },
+ {
+  "word": "link",
+  "start": 33.62,
+  "end": 33.91
+ },
+ {
+  "word": "their",
+  "start": 33.91,
+  "end": 34.02
+ },
+ {
+  "word": "defense",
+  "start": 34.02,
+  "end": 34.39
+ },
+ {
+  "word": "industries",
+  "start": 34.39,
+  "end": 34.88
+ },
+ {
+  "word": "and",
+  "start": 34.88,
+  "end": 35.06
+ },
+ {
+  "word": "opened",
+  "start": 35.06,
+  "end": 35.36
+ },
+ {
+  "word": "the",
+  "start": 35.36,
+  "end": 35.43
+ },
+ {
+  "word": "final",
+  "start": 35.43,
+  "end": 35.92
+ },
+ {
+  "word": "areas",
+  "start": 35.92,
+  "end": 36.35
+ },
+ {
+  "word": "of",
+  "start": 36.35,
+  "end": 36.46
+ },
+ {
+  "word": "Ukraine's",
+  "start": 36.46,
+  "end": 36.93
+ },
+ {
+  "word": "EU",
+  "start": 36.93,
+  "end": 37.36
+ },
+ {
+  "word": "membership",
+  "start": 37.36,
+  "end": 37.84
+ },
+ {
+  "word": "talks",
+  "start": 37.84,
+  "end": 38.22
+ },
+ {
+  "word": "after",
+  "start": 38.36,
+  "end": 38.54
+ },
+ {
+  "word": "Hungary",
+  "start": 38.54,
+  "end": 39.02
+ },
+ {
+  "word": "and",
+  "start": 39.02,
+  "end": 39.12
+ },
+ {
+  "word": "Slovakia",
+  "start": 39.12,
+  "end": 39.7
+ },
+ {
+  "word": "dropped",
+  "start": 39.7,
+  "end": 40.09
+ },
+ {
+  "word": "their",
+  "start": 40.09,
+  "end": 40.23
+ },
+ {
+  "word": "objections",
+  "start": 40.23,
+  "end": 40.78
+ },
+ {
+  "word": "They",
+  "start": 40.95,
+  "end": 41.04
+ },
+ {
+  "word": "discussed",
+  "start": 41.04,
+  "end": 41.42
+ },
+ {
+  "word": "forty",
+  "start": 41.42,
+  "end": 41.79
+ },
+ {
+  "word": "five",
+  "start": 41.79,
+  "end": 42.1
+ },
+ {
+  "word": "billion",
+  "start": 42.1,
+  "end": 42.62
+ },
+ {
+  "word": "euros",
+  "start": 42.62,
+  "end": 43.12
+ },
+ {
+  "word": "about",
+  "start": 43.12,
+  "end": 43.45
+ },
+ {
+  "word": "forty",
+  "start": 43.45,
+  "end": 43.79
+ },
+ {
+  "word": "eight",
+  "start": 43.79,
+  "end": 43.91
+ },
+ {
+  "word": "billion",
+  "start": 43.91,
+  "end": 44.35
+ },
+ {
+  "word": "dollars",
+  "start": 44.35,
+  "end": 44.9
+ },
+ {
+  "word": "in",
+  "start": 44.9,
+  "end": 45.02
+ },
+ {
+  "word": "extra",
+  "start": 45.02,
+  "end": 45.46
+ },
+ {
+  "word": "funding",
+  "start": 45.46,
+  "end": 45.82
+ },
+ {
+  "word": "next",
+  "start": 45.82,
+  "end": 46.07
+ },
+ {
+  "word": "year",
+  "start": 46.07,
+  "end": 46.29
+ },
+ {
+  "word": "and",
+  "start": 46.29,
+  "end": 46.65
+ },
+ {
+  "word": "added",
+  "start": 46.65,
+  "end": 46.9
+ },
+ {
+  "word": "more",
+  "start": 46.9,
+  "end": 47.21
+ },
+ {
+  "word": "sanctions",
+  "start": 47.21,
+  "end": 47.65
+ },
+ {
+  "word": "on",
+  "start": 47.65,
+  "end": 47.75
+ },
+ {
+  "word": "Russia",
+  "start": 47.75,
+  "end": 48.12
+ },
+ {
+  "word": "Zelensky",
+  "start": 48.33,
+  "end": 48.74
+ },
+ {
+  "word": "then",
+  "start": 48.74,
+  "end": 48.9
+ },
+ {
+  "word": "asked",
+  "start": 48.9,
+  "end": 49.15
+ },
+ {
+  "word": "NATO",
+  "start": 49.15,
+  "end": 49.58
+ },
+ {
+  "word": "for",
+  "start": 49.58,
+  "end": 49.77
+ },
+ {
+  "word": "urgent",
+  "start": 49.91,
+  "end": 50.32
+ },
+ {
+  "word": "Patriot",
+  "start": 50.32,
+  "end": 50.77
+ },
+ {
+  "word": "missiles",
+  "start": 50.77,
+  "end": 51.15
+ },
+ {
+  "word": "France's",
+  "start": 51.32,
+  "end": 51.67
+ },
+ {
+  "word": "Macron",
+  "start": 51.67,
+  "end": 52.09
+ },
+ {
+  "word": "said",
+  "start": 52.09,
+  "end": 52.31
+ },
+ {
+  "word": "if",
+  "start": 52.31,
+  "end": 52.42
+ },
+ {
+  "word": "any",
+  "start": 52.56,
+  "end": 52.81
+ },
+ {
+  "word": "country",
+  "start": 52.81,
+  "end": 53.12
+ },
+ {
+  "word": "wants",
+  "start": 53.12,
+  "end": 53.37
+ },
+ {
+  "word": "peace",
+  "start": 53.37,
+  "end": 53.8
+ },
+ {
+  "word": "it",
+  "start": 53.8,
+  "end": 53.88
+ },
+ {
+  "word": "is",
+  "start": 53.88,
+  "end": 54.15
+ },
+ {
+  "word": "Ukraine",
+  "start": 54.15,
+  "end": 54.7
+ },
+ {
+  "word": "Asked",
+  "start": 54.7,
+  "end": 55.12
+ },
+ {
+  "word": "his",
+  "start": 55.12,
+  "end": 55.27
+ },
+ {
+  "word": "wish",
+  "start": 55.27,
+  "end": 55.58
+ },
+ {
+  "word": "for",
+  "start": 55.58,
+  "end": 55.79
+ },
+ {
+  "word": "twenty",
+  "start": 55.79,
+  "end": 56.06
+ },
+ {
+  "word": "twenty",
+  "start": 56.06,
+  "end": 56.27
+ },
+ {
+  "word": "seven",
+  "start": 56.27,
+  "end": 56.77
+ },
+ {
+  "word": "Zelensky",
+  "start": 56.77,
+  "end": 57.19
+ },
+ {
+  "word": "answered",
+  "start": 57.19,
+  "end": 57.49
+ },
+ {
+  "word": "one",
+  "start": 57.49,
+  "end": 57.92
+ },
+ {
+  "word": "word",
+  "start": 57.92,
+  "end": 58.34
+ },
+ {
+  "word": "peace",
+  "start": 58.34,
+  "end": 58.79
+ },
+ {
+  "word": "So",
+  "start": 58.99,
+  "end": 59.24
+ },
+ {
+  "word": "is",
+  "start": 59.41,
+  "end": 59.66
+ },
+ {
+  "word": "Trump",
+  "start": 59.66,
+  "end": 59.93
+ },
+ {
+  "word": "forcing",
+  "start": 59.93,
+  "end": 60.4
+ },
+ {
+  "word": "a",
+  "start": 60.4,
+  "end": 60.44
+ },
+ {
+  "word": "deal",
+  "start": 60.44,
+  "end": 60.9
+ },
+ {
+  "word": "or",
+  "start": 60.9,
+  "end": 61.21
+ },
+ {
+  "word": "has",
+  "start": 61.35,
+  "end": 61.48
+ },
+ {
+  "word": "he",
+  "start": 61.48,
+  "end": 61.56
+ },
+ {
+  "word": "picked",
+  "start": 61.56,
+  "end": 61.84
+ },
+ {
+  "word": "Russia's",
+  "start": 61.84,
+  "end": 62.23
+ },
+ {
+  "word": "side",
+  "start": 62.23,
+  "end": 62.66
+ }
+]

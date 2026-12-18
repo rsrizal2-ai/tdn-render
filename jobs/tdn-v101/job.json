@@ -1,0 +1,12 @@
+{
+ "composition": "TdnV101",
+ "durationInFrames": 1904,
+ "fps": 30,
+ "height": 1280,
+ "job": "tdn-v101",
+ "output": "tdn-101-taking-russias-side-zelensky-vs-trump.mp4",
+ "render": {"concurrency": 3, "gl": "swangle", "scale": 1.5},
+ "stills": {"frames": [15, 200, 450, 700, 1050, 1350, 1600, 1890], "scale": 0.4},
+ "video": "TDN #101 — TAKING RUSSIA'S SIDE — Zelensky vs Trump (19 Dec 2026)",
+ "width": 720
+}
