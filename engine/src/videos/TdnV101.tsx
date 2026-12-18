@@ -10,6 +10,9 @@
 // Sources: AP 18 Dec 2026; France 24/AFP 18 Dec 2026. Verified 19 Dec 2026.
 // 9:16 720x1280 30fps, 1904 frames (63.47s). Premake only — parent releases.
 // CUTS=[0,10.49,16.39,29.03,41.42,48.33,54.7,63.47]
+import React from "react";
+import { AbsoluteFill, Sequence, useCurrentFrame, Easing, Audio, staticFile } from "remotion";
+import { ThreeCanvas } from "@remotion/three";
 import { Box, Cyl, Ball, CanvasPlane } from "../style/toon";
 import { Look } from "../style/puppet";
 import { Person, Lights, Grade, Sign, seg, lerp, clamp, V3 } from "../style/kit";
