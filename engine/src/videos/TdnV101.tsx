@@ -95,7 +95,7 @@ const S1 = ({ t, f }: Ctx) => {
       <Board p={[0, 0, 0]} w={13.4} bg="#0b0b18" frame="#e5233a" lines={[{ t: "ZELENSKY vs TRUMP", s: 86, c: "#ffd36a" }, { t: "\"TAKING RUSSIA'S SIDE\"", s: 76, c: "#ffffff" }]} />
     </group>
     {t > 4.2 && t < 6.2 ? <Sign p={[0, 9.9, -10.2]} s={[12.2, 0.95]} text="G20 MIAMI — TRUMP CHIDES ZELENSKY" bg="#101828" fg="#8ae8ff" size={66} frame="#25f4ee" /> : null}
-    {sK > 0.02 ? <group position={[0, 9.7, -9.8]} scale={[sK, sK, 1]}><Stamp p={[0, 0, 0]} w={12.4} text="\"A GUT FEELING\"" /></group> : null}
+    {sK > 0.02 ? <group position={[0, 9.7, -9.8]} scale={[sK, sK, 1]}><Stamp p={[0, 0, 0]} w={12.4} text={'"A GUT FEELING"'} /></group> : null}
   </>);
 };
 /* S2 10.49-16.39 Putin video, Lavrov hosted, Zelensky not invited */
