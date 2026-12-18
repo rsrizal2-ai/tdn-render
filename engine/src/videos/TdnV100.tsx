@@ -191,7 +191,7 @@ const S6 = ({ t, f }: Ctx) => {
     <Octagon />
     <Person p={[-2.9, 0, -3.4]} h={4.4} look={champ} f={f} pose={{ mood: "gulp", arms: "down", lookX: 0.4, hunch: 0.55, nerv: 0.3 }} />
     <Person p={[2.9, 0, -3.4]} h={4.4} look={rival} f={f} pose={{ mood: "angry", arms: "point", armK: 0.85, armR: [0.9, 0.4], lookX: -0.5, flip: true }} />
-    {t > 52.6 ? <Person p={[-5.6, 0, -3.4]} h={3.85} look={suit} f={f} pose={{ mood: "worry", arms: "point", armK: 0.9, armR: [0.9, 0.4], lookX: 0.6 }} /> : null}
+    {t > 52.6 ? <Person p={[-5.0, 0, -3.4]} h={3.85} look={suit} f={f} pose={{ mood: "worry", arms: "point", armK: 0.9, armR: [0.9, 0.4], lookX: 0.6 }} /> : null}
     {bK > 0.02 && t < 49.4 ? <group position={[0, 13.6, -11]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.6} bg="#1a0d2e" frame="#b18cff" lines={[{ t: "OUTPUT −75%", s: 96, c: "#d8c9ff" }, { t: "ROUND 3 COLLAPSE", s: 64, c: "#ffffff" }]} /></group> : null}
     {sK > 0.02 && t < 52.85 ? <group position={[0, 12.8, -10.8]} scale={[sK, sK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#101828" frame="#38b6d9" lines={[{ t: "39 — 37 GAETHJE", s: 80, c: "#8ae8ff" }, { t: "EVERY SCORECARD", s: 64, c: "#ffffff" }]} /></group> : null}
     {stopK > 0.02 ? <group position={[0, 12.6, -10.6]} scale={[stopK, stopK, 1]}><Stamp p={[0, 0, 0]} w={11.4} text="BROTHER STOPPED IT — R4" /></group> : null}
