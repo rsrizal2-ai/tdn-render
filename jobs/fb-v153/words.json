@@ -1,0 +1,427 @@
+[
+ {
+  "word": "A",
+  "start": 0.07,
+  "end": 0.15
+ },
+ {
+  "word": "20-year-old",
+  "start": 0.15,
+  "end": 0.92
+ },
+ {
+  "word": "part-time",
+  "start": 0.92,
+  "end": 1.48
+ },
+ {
+  "word": "butcher",
+  "start": 1.48,
+  "end": 1.82
+ },
+ {
+  "word": "just",
+  "start": 1.82,
+  "end": 2.03
+ },
+ {
+  "word": "beat",
+  "start": 2.03,
+  "end": 2.23
+ },
+ {
+  "word": "a",
+  "start": 2.23,
+  "end": 2.32
+ },
+ {
+  "word": "two-time",
+  "start": 2.32,
+  "end": 3.12
+ },
+ {
+  "word": "world",
+  "start": 3.12,
+  "end": 3.4
+ },
+ {
+  "word": "champion",
+  "start": 3.4,
+  "end": 4.02
+ },
+ {
+  "word": "Henry",
+  "start": 4.02,
+  "end": 4.29
+ },
+ {
+  "word": "Coates",
+  "start": 4.29,
+  "end": 4.71
+ },
+ {
+  "word": "world",
+  "start": 4.71,
+  "end": 5.0
+ },
+ {
+  "word": "number",
+  "start": 5.0,
+  "end": 5.29
+ },
+ {
+  "word": "85",
+  "start": 5.29,
+  "end": 5.97
+ },
+ {
+  "word": "stunned",
+  "start": 5.97,
+  "end": 6.56
+ },
+ {
+  "word": "Peter",
+  "start": 6.56,
+  "end": 6.88
+ },
+ {
+  "word": "Wright",
+  "start": 6.88,
+  "end": 7.17
+ },
+ {
+  "word": "3-1",
+  "start": 7.17,
+  "end": 8.0
+ },
+ {
+  "word": "on",
+  "start": 8.0,
+  "end": 8.16
+ },
+ {
+  "word": "his",
+  "start": 8.16,
+  "end": 8.31
+ },
+ {
+  "word": "World",
+  "start": 8.31,
+  "end": 8.63
+ },
+ {
+  "word": "Darts",
+  "start": 8.63,
+  "end": 8.9
+ },
+ {
+  "word": "Championship",
+  "start": 8.9,
+  "end": 9.4
+ },
+ {
+  "word": "debut",
+  "start": 9.4,
+  "end": 9.85
+ },
+ {
+  "word": "at",
+  "start": 9.85,
+  "end": 9.93
+ },
+ {
+  "word": "Ally",
+  "start": 9.93,
+  "end": 10.16
+ },
+ {
+  "word": "Pally",
+  "start": 10.16,
+  "end": 10.53
+ },
+ {
+  "word": "Coates",
+  "start": 10.7,
+  "end": 10.97
+ },
+ {
+  "word": "averaged",
+  "start": 10.97,
+  "end": 11.35
+ },
+ {
+  "word": "99.11",
+  "start": 11.35,
+  "end": 12.84
+ },
+ {
+  "word": "to",
+  "start": 12.84,
+  "end": 12.93
+ },
+ {
+  "word": "Wright's",
+  "start": 12.93,
+  "end": 13.23
+ },
+ {
+  "word": "89",
+  "start": 13.23,
+  "end": 13.99
+ },
+ {
+  "word": "hit",
+  "start": 13.99,
+  "end": 14.14
+ },
+ {
+  "word": "four",
+  "start": 14.14,
+  "end": 14.56
+ },
+ {
+  "word": "180s",
+  "start": 14.56,
+  "end": 15.14
+ },
+ {
+  "word": "and",
+  "start": 15.14,
+  "end": 15.38
+ },
+ {
+  "word": "opened",
+  "start": 15.38,
+  "end": 15.66
+ },
+ {
+  "word": "set",
+  "start": 15.66,
+  "end": 15.94
+ },
+ {
+  "word": "two",
+  "start": 15.94,
+  "end": 16.17
+ },
+ {
+  "word": "with",
+  "start": 16.17,
+  "end": 16.3
+ },
+ {
+  "word": "a",
+  "start": 16.3,
+  "end": 16.36
+ },
+ {
+  "word": "massive",
+  "start": 16.36,
+  "end": 17.07
+ },
+ {
+  "word": "160",
+  "start": 17.07,
+  "end": 17.7
+ },
+ {
+  "word": "checkout",
+  "start": 17.7,
+  "end": 18.23
+ },
+ {
+  "word": "Two",
+  "start": 18.23,
+  "end": 18.43
+ },
+ {
+  "word": "days",
+  "start": 18.43,
+  "end": 18.61
+ },
+ {
+  "word": "earlier",
+  "start": 18.61,
+  "end": 18.95
+ },
+ {
+  "word": "he",
+  "start": 18.95,
+  "end": 19.05
+ },
+ {
+  "word": "made",
+  "start": 19.05,
+  "end": 19.21
+ },
+ {
+  "word": "over",
+  "start": 19.21,
+  "end": 19.37
+ },
+ {
+  "word": "1000",
+  "start": 19.37,
+  "end": 20.03
+ },
+ {
+  "word": "burgers",
+  "start": 20.03,
+  "end": 20.52
+ },
+ {
+  "word": "at",
+  "start": 20.52,
+  "end": 20.58
+ },
+ {
+  "word": "his",
+  "start": 20.58,
+  "end": 20.74
+ },
+ {
+  "word": "family",
+  "start": 20.74,
+  "end": 21.02
+ },
+ {
+  "word": "butcher's",
+  "start": 21.02,
+  "end": 21.48
+ },
+ {
+  "word": "Wright",
+  "start": 21.63,
+  "end": 22.0
+ },
+ {
+  "word": "56",
+  "start": 22.0,
+  "end": 22.72
+ },
+ {
+  "word": "lost",
+  "start": 22.84,
+  "end": 23.16
+ },
+ {
+  "word": "in",
+  "start": 23.16,
+  "end": 23.26
+ },
+ {
+  "word": "round",
+  "start": 23.26,
+  "end": 23.59
+ },
+ {
+  "word": "one",
+  "start": 23.59,
+  "end": 23.98
+ },
+ {
+  "word": "for",
+  "start": 23.98,
+  "end": 24.06
+ },
+ {
+  "word": "the",
+  "start": 24.06,
+  "end": 24.13
+ },
+ {
+  "word": "first",
+  "start": 24.13,
+  "end": 24.53
+ },
+ {
+  "word": "time",
+  "start": 24.53,
+  "end": 24.73
+ },
+ {
+  "word": "in",
+  "start": 24.73,
+  "end": 24.82
+ },
+ {
+  "word": "15",
+  "start": 24.82,
+  "end": 25.45
+ },
+ {
+  "word": "years",
+  "start": 25.45,
+  "end": 25.92
+ },
+ {
+  "word": "Next",
+  "start": 26.05,
+  "end": 26.27
+ },
+ {
+  "word": "for",
+  "start": 26.27,
+  "end": 26.36
+ },
+ {
+  "word": "Coates",
+  "start": 26.36,
+  "end": 26.73
+ },
+ {
+  "word": "number",
+  "start": 26.85,
+  "end": 27.04
+ },
+ {
+  "word": "two",
+  "start": 27.04,
+  "end": 27.27
+ },
+ {
+  "word": "seed",
+  "start": 27.27,
+  "end": 27.55
+ },
+ {
+  "word": "Gian",
+  "start": 27.55,
+  "end": 27.97
+ },
+ {
+  "word": "van",
+  "start": 27.97,
+  "end": 28.19
+ },
+ {
+  "word": "Veen",
+  "start": 28.19,
+  "end": 28.59
+ },
+ {
+  "word": "Giant-killer",
+  "start": 28.76,
+  "end": 29.49
+ },
+ {
+  "word": "or",
+  "start": 29.49,
+  "end": 29.78
+ },
+ {
+  "word": "just",
+  "start": 29.88,
+  "end": 30.07
+ },
+ {
+  "word": "the",
+  "start": 30.07,
+  "end": 30.13
+ },
+ {
+  "word": "start",
+  "start": 30.13,
+  "end": 30.65
+ }
+]
