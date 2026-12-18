@@ -34,7 +34,7 @@ const Inner: React.FC<{ from: number; first?: boolean; trans: Trans; bg: string;
   const sc = !first && trans === "zoom" ? lerp(1.35, 1, ke) : 1;
   const tx = !first && trans === "whip" ? (1 - ke) * 720 : 0, blur = !first && trans === "whip" ? (1 - ke) * 14 : 0;
   return (
-    <AbsoluteFill style={{ opacity: first || trans === "flash" || trans === "whip" ? 1 : k, transform: `translateX(${tx}px) scale(${sc})`, background: bg, filter: `saturate(1.32) contrast(1.07) brightness(1.02)${blur > 0.2 ? ` blur(${blur.toFixed(1)}px)` : ""}` }}>
+    <AbsoluteFill style={{ opacity: first || trans === "flash" || trans === "whip" ? 1 : k, transform: `translateX(${tx}px) scale(${sc})`, background: bg, filter: `saturate(1.32) contrast(1.07) brightness(1.12)${blur > 0.2 ? ` blur(${blur.toFixed(1)}px)` : ""}` }}>
       <ThreeCanvas width={720} height={1280} camera={{ fov: 60, position: [0, 2, 8], near: 0.1, far: 200 }} gl={{ antialias: true }}>
         <color attach="background" args={[bg]} />{children({ t, f })}
       </ThreeCanvas>
@@ -103,10 +103,10 @@ const S1 = ({ t, f }: Ctx) => {
   return (<>
     <Cam t={t} keys={cam(0, 5.03)} impacts={[[0.15, 0.1], [3.25, 0.09]]} />
     <Lights warm="#ffe9c9" />
-    <Backdrop wall="#1a1f33" floorA="#232a44" floorB="#1a2036" glow="#e5233a" />
+    <Backdrop wall="#2c3554" floorA="#39436a" floorB="#2c3554" glow="#e5233a" />
     <Octagon />
-    <Person p={[-2.9, 0, -4.6]} h={3.9} look={champ} f={f} pose={{ mood: "gulp", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5, hunch: 0.25 }} />
-    <Person p={[2.9, 0, -4.6]} h={3.9} look={rival} f={f} pose={{ mood: "angry", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: -0.5, flip: true }} />
+    <Person p={[-2.9, 0, -3.4]} h={4.4} look={champ} f={f} pose={{ mood: "gulp", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5, hunch: 0.25 }} />
+    <Person p={[2.9, 0, -3.4]} h={4.4} look={rival} f={f} pose={{ mood: "angry", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: -0.5, flip: true }} />
     <group position={[0, 13.6, -11]} scale={[Math.max(bK, 0.01), Math.max(bK, 0.01), 1]}>
       <Board p={[0, 0, 0]} w={13.6} bg="#0b0b18" frame="#e5233a" lines={[{ t: "4 BROKEN BONES", s: 104, c: "#ffd36a" }, { t: "TOPURIA", s: 118, c: "#ffffff" }]} />
     </group>
@@ -120,7 +120,7 @@ const S2 = ({ t, f }: Ctx) => {
   return (<>
     <Cam t={t} keys={cam(5.03, 15.66)} impacts={[[12.6, 0.08]]} />
     <Lights warm="#ffe9c9" />
-    <Backdrop wall="#2c4470" floorA="#2c4a72" floorB="#243c5e" glow="#ffd36a" />
+    <Backdrop wall="#3d5a8f" floorA="#40608f" floorB="#35507c" glow="#ffd36a" />
     {/* podium + mic, press reveal */}
     <Box p={[0, 1.5, -5.2]} s={[3.2, 3.0, 1.0]} color="#1d2f6e" line={2} />
     <Cyl p={[0.9, 3.6, -5.2]} rt={0.09} h={1.4} color="#23232e" line={1} />
@@ -140,12 +140,12 @@ const S3 = ({ t, f }: Ctx) => {
   return (<>
     <Cam t={t} keys={cam(15.66, 22.52)} impacts={[[20.45, 0.09]]} />
     <Lights warm="#d8ffd8" />
-    <Backdrop wall="#24503a" floorA="#24503a" floorB="#1c4030" glow="#2fd46a" />
+    <Backdrop wall="#33704f" floorA="#33704f" floorB="#2a5c42" glow="#2fd46a" />
     <Octagon />
-    <Person p={[-2.9, 0, -4.6]} h={3.9} look={champ} f={f} pose={{ mood: "grin", arms: "point", armK: 0.85, armR: [0.9, 0.4], lookX: 0.5 }} />
-    <Person p={[2.9, 0, -4.6]} h={3.9} look={rival} f={f} pose={{ mood: "angry", arms: "down", lookX: -0.5 }} />
+    <Person p={[-2.9, 0, -3.4]} h={4.4} look={champ} f={f} pose={{ mood: "grin", arms: "point", armK: 0.85, armR: [0.9, 0.4], lookX: 0.5 }} />
+    <Person p={[2.9, 0, -3.4]} h={4.4} look={rival} f={f} pose={{ mood: "angry", arms: "down", lookX: -0.5 }} />
     {bK > 0.02 && t < 20.35 ? <group position={[0, 13.6, -11]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.8} bg="#0d2f1a" frame="#2fd46a" lines={[{ t: "\"BEST CAMP EVER\"", s: 76, c: "#8affc1" }, { t: "ENDED WORSE THAN EVER", s: 58, c: "#ffffff" }]} /></group> : null}
-    {sK > 0.02 ? <group position={[0, 12.6, -10.6]} scale={[sK, sK, 1]}><Stamp p={[0, 0, 0]} w={12.6} text="ROUND 1 — EYE SOCKET" /></group> : null}
+    {sK > 0.02 ? <group position={[0, 12.6, -10.6]} scale={[sK, sK, 1]}><Stamp p={[0, 0, 0]} w={11.4} text="ROUND 1 — EYE SOCKET" /></group> : null}
   </>);
 };
 /* S4 22.52-33.7 round 2 more breaks, cannot see or breathe */
@@ -155,10 +155,10 @@ const S4 = ({ t, f }: Ctx) => {
   return (<>
     <Cam t={t} keys={cam(22.52, 33.7)} impacts={[[28.8, 0.09]]} />
     <Lights warm="#ffd9d9" />
-    <Backdrop wall="#4a1f2a" floorA="#42202c" floorB="#361a24" glow="#e5233a" />
+    <Backdrop wall="#6e2f3f" floorA="#63303f" floorB="#532833" glow="#e5233a" />
     <Octagon />
-    <Person p={[-2.9, 0, -4.6]} h={3.9} look={champ} f={f} pose={{ mood: "gulp", arms: "down", lookX: 0.4, hunch: 0.45, nerv: 0.3 }} />
-    <Person p={[2.9, 0, -4.6]} h={3.9} look={rival} f={f} pose={{ mood: "angry", arms: "point", armK: 0.85, armR: [0.9, 0.4], lookX: -0.5, flip: true }} />
+    <Person p={[-2.9, 0, -3.4]} h={4.4} look={champ} f={f} pose={{ mood: "gulp", arms: "down", lookX: 0.4, hunch: 0.45, nerv: 0.3 }} />
+    <Person p={[2.9, 0, -3.4]} h={4.4} look={rival} f={f} pose={{ mood: "angry", arms: "point", armK: 0.85, armR: [0.9, 0.4], lookX: -0.5, flip: true }} />
     {bK > 0.02 && t < 28.7 ? <group position={[0, 13.6, -11]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={13.2} bg="#2e0d18" frame="#e5233a" lines={[{ t: "ROUND 2 — MORE BREAKS", s: 68, c: "#ff8aa5" }, { t: "OTHER SOCKET + SEPTUM + FOOT?", s: 54, c: "#ffffff" }]} /></group> : null}
     {sK > 0.02 ? <group position={[0, 12.8, -10.8]} scale={[sK, sK, 1]}><Board p={[0, 0, 0]} w={12.6} bg="#0b0b18" frame="#ffd36a" lines={[{ t: "CAN'T SEE", s: 92, c: "#ffd36a" }, { t: "CAN'T BREATHE", s: 92, c: "#ffffff" }]} /></group> : null}
   </>);
@@ -170,10 +170,10 @@ const S5 = ({ t, f }: Ctx) => {
   return (<>
     <Cam t={t} keys={cam(33.7, 44.7)} impacts={[[41.7, 0.09]]} />
     <Lights warm="#ffe9c9" />
-    <Backdrop wall="#5a4026" floorA="#4a3420" floorB="#3a2a18" glow="#ffd36a" />
+    <Backdrop wall="#7d5833" floorA="#6b4a2b" floorB="#573d22" glow="#ffd36a" />
     <Octagon />
-    <Person p={[-2.9, 0, -4.6]} h={3.9} look={champ} f={f} pose={{ mood: t < 39.9 ? "laugh" : "angry", arms: "point", armK: 0.85, armR: [0.9, 0.4], lookX: 0.5, hunch: 0.2 }} />
-    <Person p={[2.9, 0, -4.6]} h={3.9} look={rival} f={f} pose={{ mood: "gulp", arms: "down", lookX: -0.5, hunch: 0.3 }} />
+    <Person p={[-2.9, 0, -3.4]} h={4.4} look={champ} f={f} pose={{ mood: t < 39.9 ? "laugh" : "angry", arms: "point", armK: 0.85, armR: [0.9, 0.4], lookX: 0.5, hunch: 0.2 }} />
+    <Person p={[2.9, 0, -3.4]} h={4.4} look={rival} f={f} pose={{ mood: "gulp", arms: "down", lookX: -0.5, hunch: 0.3 }} />
     {bK > 0.02 && t < 39.9 ? <group position={[0, 13.6, -11]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={13.2} bg="#101828" frame="#ffd36a" lines={[{ t: "\"THIS CAN'T BE", s: 76, c: "#ffd36a" }, { t: "HAPPENING TO ME\"", s: 76, c: "#ffffff" }]} /></group> : null}
     {t >= 39.9 && t < 41.6 ? <Sign p={[0, 13.4, -11]} s={[12.4, 0.95]} text="STILL HUNTED THE FINISH" bg="#101828" fg="#8affc1" size={72} frame="#2fd46a" /> : null}
     {sK > 0.02 ? <group position={[0, 12.8, -10.8]} scale={[sK, sK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#0d2f1a" frame="#2fd46a" lines={[{ t: "44 — 12", s: 118, c: "#8affc1" }, { t: "ROUND 2 STRIKES", s: 64, c: "#ffffff" }]} /></group> : null}
@@ -187,14 +187,14 @@ const S6 = ({ t, f }: Ctx) => {
   return (<>
     <Cam t={t} keys={cam(44.7, 54.74)} impacts={[[45.7, 0.08], [52.95, 0.1]]} />
     <Lights warm="#d8c9ff" />
-    <Backdrop wall="#3a2852" floorA="#3a2852" floorB="#2e2044" glow="#7a4a8c" />
+    <Backdrop wall="#523a73" floorA="#523a73" floorB="#43305f" glow="#7a4a8c" />
     <Octagon />
-    <Person p={[-2.9, 0, -4.6]} h={3.9} look={champ} f={f} pose={{ mood: "gulp", arms: "down", lookX: 0.4, hunch: 0.55, nerv: 0.3 }} />
-    <Person p={[2.9, 0, -4.6]} h={3.9} look={rival} f={f} pose={{ mood: "angry", arms: "point", armK: 0.85, armR: [0.9, 0.4], lookX: -0.5, flip: true }} />
+    <Person p={[-2.9, 0, -3.4]} h={4.4} look={champ} f={f} pose={{ mood: "gulp", arms: "down", lookX: 0.4, hunch: 0.55, nerv: 0.3 }} />
+    <Person p={[2.9, 0, -3.4]} h={4.4} look={rival} f={f} pose={{ mood: "angry", arms: "point", armK: 0.85, armR: [0.9, 0.4], lookX: -0.5, flip: true }} />
     {t > 52.6 ? <Person p={[-5.6, 0, -3.4]} h={3.85} look={suit} f={f} pose={{ mood: "worry", arms: "point", armK: 0.9, armR: [0.9, 0.4], lookX: 0.6 }} /> : null}
     {bK > 0.02 && t < 49.4 ? <group position={[0, 13.6, -11]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.6} bg="#1a0d2e" frame="#b18cff" lines={[{ t: "OUTPUT −75%", s: 96, c: "#d8c9ff" }, { t: "ROUND 3 COLLAPSE", s: 64, c: "#ffffff" }]} /></group> : null}
     {sK > 0.02 && t < 52.85 ? <group position={[0, 12.8, -10.8]} scale={[sK, sK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#101828" frame="#38b6d9" lines={[{ t: "39 — 37 GAETHJE", s: 80, c: "#8ae8ff" }, { t: "EVERY SCORECARD", s: 64, c: "#ffffff" }]} /></group> : null}
-    {stopK > 0.02 ? <group position={[0, 12.6, -10.6]} scale={[stopK, stopK, 1]}><Stamp p={[0, 0, 0]} w={13.0} text="BROTHER STOPPED IT — R4" /></group> : null}
+    {stopK > 0.02 ? <group position={[0, 12.6, -10.6]} scale={[stopK, stopK, 1]}><Stamp p={[0, 0, 0]} w={11.4} text="BROTHER STOPPED IT — R4" /></group> : null}
   </>);
 };
 /* S7 54.74-62.93 better man + payoff question + brand */
@@ -205,10 +205,10 @@ const S7 = ({ t, f }: Ctx) => {
   return (<>
     <Cam t={t} keys={cam(54.74, 62.93)} impacts={[[58.5, 0.09]]} />
     <Lights warm="#c9d9ff" />
-    <Backdrop wall="#1a1f33" floorA="#232a44" floorB="#1a2036" glow="#ffd36a" />
+    <Backdrop wall="#2c3554" floorA="#39436a" floorB="#2c3554" glow="#ffd36a" />
     <Octagon />
-    <Person p={[-2.9, 0, -4.6]} h={3.9} look={champ} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5, hunch: 0.2 }} />
-    <Person p={[2.9, 0, -4.6]} h={3.9} look={rival} f={f} pose={{ mood: "grin", arms: "down", lookX: -0.5 }} />
+    <Person p={[-2.9, 0, -3.4]} h={4.4} look={champ} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5, hunch: 0.2 }} />
+    <Person p={[2.9, 0, -3.4]} h={4.4} look={rival} f={f} pose={{ mood: "grin", arms: "down", lookX: -0.5 }} />
     {bK > 0.02 && t < 58.4 ? <group position={[0, 13.6, -11]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.8} bg="#101828" frame="#ffd36a" lines={[{ t: "\"THE BETTER MAN", s: 76, c: "#ffd36a" }, { t: "THAT NIGHT\"", s: 76, c: "#ffffff" }]} /></group> : null}
     {qK > 0.02 ? <group position={[0, 13.4, -11]} scale={[qK, qK, 1]}><Board p={[0, 0, 0]} w={13.2} bg="#0b0b18" frame="#e5233a" lines={[{ t: "WARRIOR COURAGE,", s: 76, c: "#8affc1" }, { t: "OR CORNER TOO LATE?", s: 76, c: "#ffd36a" }]} /></group> : null}
     {brandK > 0.02 ? <group position={[0, 9.9, -9.6]} scale={[brandK, brandK, 1]}><Sign p={[0, 0, 0]} s={[8.6, 0.95]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={100} frame="#7a4a8c" /></group> : null}
@@ -220,13 +220,13 @@ export const TdnV100: React.FC = () => {
   return (
     <AbsoluteFill style={{ background: "#000" }}>
       <Audio src={staticFile("mix.wav")} />
-      <Scene first start={CUTS[0]} end={CUTS[1]} bg="#1a2036">{(c) => <S1 {...c} />}</Scene>
-      <Scene start={CUTS[1]} end={CUTS[2]} bg="#243c5e" trans="zoom">{(c) => <S2 {...c} />}</Scene>
-      <Scene start={CUTS[2]} end={CUTS[3]} bg="#1c4030" trans="flash">{(c) => <S3 {...c} />}</Scene>
-      <Scene start={CUTS[3]} end={CUTS[4]} bg="#361a24" trans="whip">{(c) => <S4 {...c} />}</Scene>
-      <Scene start={CUTS[4]} end={CUTS[5]} bg="#3a2a18" trans="zoom">{(c) => <S5 {...c} />}</Scene>
-      <Scene start={CUTS[5]} end={CUTS[6]} bg="#2e2044" trans="flash">{(c) => <S6 {...c} />}</Scene>
-      <Scene start={CUTS[6]} end={CUTS[7]} bg="#1a2036" trans="whip">{(c) => <S7 {...c} />}</Scene>
+      <Scene first start={CUTS[0]} end={CUTS[1]} bg="#2c3554">{(c) => <S1 {...c} />}</Scene>
+      <Scene start={CUTS[1]} end={CUTS[2]} bg="#35507c" trans="zoom">{(c) => <S2 {...c} />}</Scene>
+      <Scene start={CUTS[2]} end={CUTS[3]} bg="#2a5c42" trans="flash">{(c) => <S3 {...c} />}</Scene>
+      <Scene start={CUTS[3]} end={CUTS[4]} bg="#532833" trans="whip">{(c) => <S4 {...c} />}</Scene>
+      <Scene start={CUTS[4]} end={CUTS[5]} bg="#573d22" trans="zoom">{(c) => <S5 {...c} />}</Scene>
+      <Scene start={CUTS[5]} end={CUTS[6]} bg="#43305f" trans="flash">{(c) => <S6 {...c} />}</Scene>
+      <Scene start={CUTS[6]} end={CUTS[7]} bg="#2c3554" trans="whip">{(c) => <S7 {...c} />}</Scene>
       <Grade t={t} shaft={false} tint="rgba(229,35,58,.05)" />
       <Captions />
     </AbsoluteFill>
