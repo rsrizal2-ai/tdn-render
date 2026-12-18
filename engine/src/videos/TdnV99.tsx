@@ -108,8 +108,8 @@ const S1 = ({ t, f }: Ctx) => {
     <Lights warm="#ffe9c9" />
     <Backdrop wall="#26304a" floorA="#2e3852" floorB="#232c42" glow="#c9a227" />
     <Court t={t} />
-    <Person p={[-4.7, 0, -2.4]} h={3.85} look={judge} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5 }} />
-    <Person p={[4.7, 0, -2.4]} h={3.7} look={family} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.5 }} />
+    <Person p={[-3.5, 0, -2.4]} h={3.85} look={judge} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5 }} />
+    <Person p={[3.5, 0, -2.4]} h={3.7} look={family} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.5 }} />
     <group position={[0, 13.6, -11]} scale={[Math.max(bK, 0.01), Math.max(bK, 0.01), 1]}>
       <Board p={[0, 0, 0]} w={13.2} bg="#0d1424" frame="#c9a227" lines={[{ t: "130 YEARS", s: 118, c: "#ffd36a" }, { t: "ERASED", s: 118, c: "#ffffff" }]} />
     </group>
@@ -126,8 +126,8 @@ const S2 = ({ t, f }: Ctx) => {
     <Lights warm="#ffd9a8" />
     <Backdrop wall="#2c3048" floorA="#2c3048" floorB="#22263c" glow="#ffb84a" />
     <Candles t={t} />
-    <Person p={[-4.7, 0, -2.6]} h={3.7} look={family} f={f} pose={{ mood: "worry", arms: "down", lookX: 0.5, hunch: 0.2 }} />
-    <Person p={[4.7, 0, -2.6]} h={3.8} look={lawyer} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.5 }} />
+    <Person p={[-3.5, 0, -2.6]} h={3.7} look={family} f={f} pose={{ mood: "worry", arms: "down", lookX: 0.5, hunch: 0.2 }} />
+    <Person p={[3.5, 0, -2.6]} h={3.8} look={lawyer} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.5 }} />
     <Plant p={[-9.2, 0, -3.6]} /><Plant p={[9.2, 0, -3.6]} />
     {bK > 0.02 && t < 15.4 ? <group position={[0, 13.4, -11]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.8} bg="#101828" frame="#8a94a8" lines={[{ t: "DELPHI, INDIANA — 2017", s: 66, c: "#ffd36a" }, { t: "CONVICTED IN 2024", s: 72, c: "#ffffff" }]} /></group> : null}
     {sK > 0.02 ? <group position={[0, 11.6, -10.6]} scale={[sK, sK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#101828" frame="#ffb84a" lines={[{ t: "UNSOLVED FOR", s: 72, c: "#ffffff" }, { t: "MORE THAN 5 YEARS", s: 72, c: "#ffb84a" }]} /></group> : null}
@@ -141,8 +141,8 @@ const S3 = ({ t, f }: Ctx) => {
     <Lights warm="#c9d9ff" />
     <Backdrop wall="#26304a" floorA="#2e3852" floorB="#232c42" glow="#8ae8ff" />
     <Court t={t} />
-    <Person p={[-4.9, 0, -2.6]} h={3.85} look={judge} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.85, armR: [0.9, 0.4], lookX: 0.5 }} />
-    <Person p={[4.9, 0, -2.6]} h={3.8} look={lawyer} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.5 }} />
+    <Person p={[-3.5, 0, -2.6]} h={3.85} look={judge} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.85, armR: [0.9, 0.4], lookX: 0.5 }} />
+    <Person p={[3.5, 0, -2.6]} h={3.8} look={lawyer} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.5 }} />
     {bK > 0.02 ? <group position={[0, 13.4, -11]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={13.0} bg="#0d1424" frame="#c9a227" lines={[{ t: "APPEALS COURT: 2-1", s: 84, c: "#ffd36a" }, { t: "CONVICTIONS OVERTURNED", s: 64, c: "#ffffff" }]} /></group> : null}
   </>);
 };
@@ -158,8 +158,8 @@ const S4 = ({ t, f }: Ctx) => {
     <Box p={[0, 3.4, -6.2]} s={[3.6, 6.8, 0.5]} color="#5a6478" line={2} />
     <Box p={[0, 4.6, -5.9]} s={[1.6, 1.2, 0.1]} color="#232c42" line={1} />
     <Ball p={[1.35, 3.3, -5.85]} r={0.22} color="#c9a227" ink={0.02} />
-    <Person p={[-4.8, 0, -2.6]} h={3.85} look={judge} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5 }} />
-    <Person p={[4.8, 0, -2.6]} h={3.8} look={lawyer} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.5 }} />
+    <Person p={[-3.5, 0, -2.6]} h={3.85} look={judge} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5 }} />
+    <Person p={[3.5, 0, -2.6]} h={3.8} look={lawyer} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.5 }} />
     {bK > 0.02 && t < 29.3 ? <group position={[0, 13.4, -11]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={13.0} bg="#101828" frame="#b03a3a" lines={[{ t: "CONFESSIONS DURING", s: 68, c: "#ffffff" }, { t: "PSYCHOSIS — INADMISSIBLE", s: 62, c: "#ff9a9a" }]} /></group> : null}
     {sK > 0.02 ? <group position={[0, 11.6, -10.6]} scale={[sK, sK, 1]}><Board p={[0, 0, 0]} w={12.8} bg="#101828" frame="#c9a227" lines={[{ t: "\"MOST PERSUASIVE", s: 72, c: "#ffd36a" }, { t: "EVIDENCE A JURY HEARS\"", s: 60, c: "#ffffff" }]} /></group> : null}
   </>);
@@ -180,8 +180,8 @@ const S5 = ({ t, f }: Ctx) => {
       <Box p={[0, 1.8, 0.14]} s={[1.7, 0.18, 0.05]} color="#8a94a8" line={0} />
       <Box p={[0, 1.4, 0.14]} s={[1.7, 0.18, 0.05]} color="#8a94a8" line={0} />
     </group>))}
-    <Person p={[-5.2, 0, -2.4]} h={3.8} look={lawyer} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5 }} />
-    <Person p={[5.2, 0, -2.4]} h={3.85} look={judge} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.5 }} />
+    <Person p={[-3.5, 0, -2.4]} h={3.8} look={lawyer} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5 }} />
+    <Person p={[3.5, 0, -2.4]} h={3.85} look={judge} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.5 }} />
     {bK > 0.02 && t < 40.0 ? <group position={[0, 13.4, -11]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={13.0} bg="#101828" frame="#8ae8ff" lines={[{ t: "DEFENSE EVIDENCE", s: 76, c: "#ffffff" }, { t: "WRONGLY BLOCKED", s: 76, c: "#8ae8ff" }]} /></group> : null}
     {sK > 0.02 ? <group position={[0, 11.6, -10.6]} scale={[sK, sK, 1]}><Stamp p={[0, 0, 0]} w={12.6} text="EACH ERROR = NEW TRIAL" color="#c9a227" /></group> : null}
   </>);
@@ -195,8 +195,8 @@ const S6 = ({ t, f }: Ctx) => {
     <Lights warm="#ffe9c9" />
     <Backdrop wall="#3a3428" floorA="#3a3428" floorB="#2e2a20" glow="#c9a227" />
     <Court t={t} />
-    <Person p={[-4.8, 0, -2.6]} h={3.85} look={judge} f={f} pose={{ mood: "deadpan", arms: "down", lookX: 0.5 }} />
-    <Person p={[4.8, 0, -2.6]} h={3.7} look={family} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.5, hunch: 0.2 }} />
+    <Person p={[-3.5, 0, -2.6]} h={3.85} look={judge} f={f} pose={{ mood: "deadpan", arms: "down", lookX: 0.5 }} />
+    <Person p={[3.5, 0, -2.6]} h={3.7} look={family} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.5, hunch: 0.2 }} />
     {bK > 0.02 && t < 46.7 ? <group position={[0, 13.4, -11]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.6} bg="#101828" frame="#8a94a8" lines={[{ t: "ONE JUDGE DISSENTED", s: 68, c: "#ffffff" }, { t: "\"WENT TOO FAR\"", s: 72, c: "#ffd36a" }]} /></group> : null}
     {sK > 0.02 ? <group position={[0, 11.6, -10.6]} scale={[sK, sK, 1]}><Board p={[0, 0, 0]} w={13.0} bg="#0d1424" frame="#c9a227" lines={[{ t: "NOT AN ACQUITTAL", s: 84, c: "#ffd36a" }, { t: "NO OPINION ON GUILT", s: 64, c: "#ffffff" }]} /></group> : null}
   </>);
@@ -210,8 +210,8 @@ const S7 = ({ t, f }: Ctx) => {
     <Lights warm="#d8d8e8" />
     <Backdrop wall="#26304a" floorA="#2e3852" floorB="#232c42" glow="#8a94a8" />
     <Court t={t} />
-    <Person p={[-4.8, 0, -2.6]} h={3.8} look={lawyer} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5 }} />
-    <Person p={[4.8, 0, -2.6]} h={3.85} look={judge} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.5 }} />
+    <Person p={[-3.5, 0, -2.6]} h={3.8} look={lawyer} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5 }} />
+    <Person p={[3.5, 0, -2.6]} h={3.85} look={judge} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.5 }} />
     {bK > 0.02 && t < 54.8 ? <group position={[0, 13.4, -11]} scale={[bK, bK, 1]}><Stamp p={[0, 0, 0]} w={12.8} text="CONFESSIONS BARRED" /></group> : null}
     {sK > 0.02 ? <group position={[0, 11.6, -10.6]} scale={[sK, sK, 1]}><Board p={[0, 0, 0]} w={12.8} bg="#101828" frame="#8ae8ff" lines={[{ t: "WILL THE STATE APPEAL?", s: 64, c: "#ffffff" }, { t: "NOT YET SAID", s: 76, c: "#8ae8ff" }]} /></group> : null}
   </>);
@@ -226,8 +226,8 @@ const S8 = ({ t, f }: Ctx) => {
     <Lights warm="#ffd9a8" />
     <Backdrop wall="#2c3048" floorA="#2c3048" floorB="#22263c" glow="#ffb84a" />
     <Candles t={t} />
-    <Person p={[-4.7, 0, -2.6]} h={3.7} look={family} f={f} pose={{ mood: "worry", arms: "down", lookX: 0.5, hunch: 0.25 }} />
-    <Person p={[4.7, 0, -2.6]} h={3.85} look={judge} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.5 }} />
+    <Person p={[-3.5, 0, -2.6]} h={3.7} look={family} f={f} pose={{ mood: "worry", arms: "down", lookX: 0.5, hunch: 0.25 }} />
+    <Person p={[3.5, 0, -2.6]} h={3.85} look={judge} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.5 }} />
     {bK > 0.02 && t < 59.8 ? <group position={[0, 13.4, -11]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.8} bg="#101828" frame="#ffb84a" lines={[{ t: "FOR THE FAMILIES,", s: 72, c: "#ffffff" }, { t: "RELIVING IT ALL", s: 72, c: "#ffb84a" }]} /></group> : null}
     {qK > 0.02 && t < 62.3 ? <group position={[0, 13.4, -11]} scale={[qK, qK, 1]}><Board p={[0, 0, 0]} w={13.0} bg="#0d1424" frame="#c9a227" lines={[{ t: "A VERDICT, OR", s: 80, c: "#ffffff" }, { t: "A FAIR TRIAL?", s: 88, c: "#ffd36a" }]} /></group> : null}
     {brandK > 0.02 ? <group position={[0, 10.2, -9.4]} scale={[brandK, brandK, 1]}><Sign p={[0, 0, 0]} s={[8.6, 0.95]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={100} frame="#7a4a8c" /></group> : null}
