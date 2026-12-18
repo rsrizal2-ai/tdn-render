@@ -144,7 +144,7 @@ const S1=({t}:Ctx)=>{const aK=seg(t,4.62,5.07,Easing.out(Easing.back(1.7)));cons
 <Floor kind="tile" a="#131c2e" b="#0f1624" unit={2.4} w={60} d={56}/>
 <Box p={[0,6.2,-12.5]} s={[30,12.4,0.4]} color="#16233a" line={0}/>
 <Sign p={[0,15.8,-11]} s={[14.5,1.2]} text="MARKET WIRE — BLACKBERRY" bg="#101828" fg="#ffd36a" size={150} frame="#c9a227"/>
-{t<4.62?<Board p={[0,11.2,-10.6]} w={16.0} bg="#0f1e2a" frame="#38b6d9" lines={[{t:"BLACKBERRY +14.5%",s:110,c:"#2fd46a"},{t:"FRIDAY INTRADAY",s:96,c:"#ffd36a"}]}/>:null}
+{t<4.62?<Board p={[0,11.2,-10.6]} w={16.0} bg="#0f1e2a" frame="#38b6d9" lines={[{t:"BLACKBERRY +14.5%",s:82,c:"#2fd46a"},{t:"FRIDAY INTRADAY",s:96,c:"#ffd36a"}]}/>:null}
 {aK>0.02&&t<9.22?<group position={[0,11.2,-10.6]} scale={[aK,aK,1]}><Board p={[0,0,0]} w={16.0} bg="#101828" frame="#c9a227" lines={[{t:"NOT PHONES.",s:110,c:"#ff5a4c"},{t:"QNX CAR SOFTWARE",s:88,c:"#f5f7fa"}]}/></group>:null}
 {bK>0.02?<group position={[0,11.2,-10.6]} scale={[bK,bK,1]}><Board p={[0,0,0]} w={16.0} bg="#101828" frame="#2fd46a" lines={[{t:"RECORD $92.7 MILLION",s:84,c:"#2fd46a"},{t:"QNX UP 35%",s:104,c:"#f5f7fa"}]}/></group>:null}
 <Glow p={[0,11,-11]} r={7} color="#38b6d9" o={0.12}/>
