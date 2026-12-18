@@ -1,10 +1,10 @@
 {
  "composition": "TdnV94",
- "durationInFrames": 1914,
+ "durationInFrames": 1959,
  "fps": 30,
  "height": 1280,
  "job": "tdn-v94",
- "output": "tdn-94-415-5-trump-overruled-epstein.mp4",
+ "output": "tdn-94-98-1-senate-finished-epstein-bill-is-law.mp4",
  "render": {
   "concurrency": 3,
   "gl": "swangle",
@@ -20,10 +20,10 @@
    1400,
    1600,
    1750,
-   1900
+   1940
   ],
   "scale": 0.4
  },
- "video": "TDN #94 - 415-5. Trump Overruled on Epstein (SHORT 04:00, premake 18 Dec 2026)",
+ "video": "TDN #94 UPDATE - 98-1. Senate Finished It. Epstein Bill Is Law (SHORT 04:00, update 18 Dec 2026)",
  "width": 720
 }

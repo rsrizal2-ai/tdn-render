@@ -1,48 +1,51 @@
 1
-00:00:00,000 --> 00:00:01,370
-415 lawan 5.
+00:00:00,050 --> 00:00:00,870
+98 lawan 1.
 
 2
-00:00:01,370 --> 00:00:05,630
-House-nya Trump sendiri baru saja membatalkan vetonya soal berkas Epstein, dan Senate berikutnya.
+00:00:00,870 --> 00:00:05,420
+Senat baru saja menyelesaikannya, dan RUU berkas Epstein kini menjadi undang-undang tanpa Trump.
 
 3
-00:00:05,630 --> 00:00:10,370
-Hanya lima Republikan yang memilih mempertahankan vetonya, dalam teguran bipartisan yang langka.
+00:00:05,420 --> 00:00:09,090
+Beberapa jam sebelumnya, DPR membatalkan vetonya dengan suara 415 lawan 5.
 
 4
-00:00:10,370 --> 00:00:18,300
-Kurang dari dua belas jam sebelumnya, beberapa menit sebelum tengah malam, Trump memveto Epstein Files Transparency Act Two, tepat sebelum RUU itu menjadi undang-undang tanpa tanda tangannya.
+00:00:09,230 --> 00:00:12,320
+Hanya enam Republikan di seluruh Kongres yang memilih mempertahankan veto itu.
 
 5
-00:00:18,470 --> 00:00:22,830
-RUU itu sudah lolos House 419 lawan 4, dan Senate dengan suara bulat.
+00:00:12,320 --> 00:00:20,560
+Kurang dari sehari sebelumnya, beberapa menit sebelum tengah malam, Trump memveto Epstein Files Transparency Act II, sesaat sebelum RUU itu menjadi undang-undang tanpa tanda tangannya.
 
 6
-00:00:22,990 --> 00:00:30,590
-RUU itu akan mengizinkan anggota Kongres, jaksa negara bagian, dan penyintas menggugat Departemen Kehakiman atas catatan Epstein yang masih ditahan atau disensor.
+00:00:20,730 --> 00:00:25,250
+RUU itu sebelumnya sudah lolos di DPR dengan suara 419 lawan 4, dan di Senat dengan suara bulat.
 
 7
-00:00:30,590 --> 00:00:34,890
-Trump menyebut RUU itu tidak konstitusional, dan bilang akan memvetonya lagi dan lagi.
+00:00:25,400 --> 00:00:32,790
+RUU ini memungkinkan anggota Kongres, jaksa negara bagian, dan penyintas menggugat Departemen Kehakiman atas catatan Epstein yang masih ditahan atau disensor.
 
 8
-00:00:34,890 --> 00:00:40,230
-Departemen Kehakiman bilang sudah mematuhi undang-undang transparansi pertama, menghasilkan jutaan halaman.
+00:00:32,790 --> 00:00:38,960
+Trump menyebut RUU itu inkonstitusional, dan Jaksa Agung Todd Blanche mengatakan departemennya akan melawan sebagian isinya di pengadilan.
 
 9
-00:00:40,340 --> 00:00:45,700
-Tapi ini twist-nya: bila Senate juga meng-override dengan dua pertiga suara, tidak ada veto kedua.
+00:00:38,960 --> 00:00:42,030
+Tetapi inilah kejutannya: tidak ada veto kedua.
 
 10
-00:00:45,700 --> 00:00:49,610
-RUU itu menjadi undang-undang tanpa tanda tangan Trump, dan tidak pernah kembali ke mejanya.
+00:00:42,030 --> 00:00:44,220
+Undang-undang itu tidak akan pernah kembali ke meja Trump.
 
 11
-00:00:49,610 --> 00:00:55,180
-Pemimpin Senate John Thune menjanjikan pemungutan suara sesegera mungkin, dan kamar itu meloloskannya dengan suara bulat pertama kali.
+00:00:44,220 --> 00:00:50,870
+Kedua kamar melampaui ambang dua pertiga dengan kemenangan telak, menghasilkan pembatalan veto pertama yang berhasil pada masa jabatan kedua Trump.
 
 12
-00:00:55,340 --> 00:01:00,520
-Jadi apakah Kongres akhirnya memaksa berkas itu dibuka, atau pertarungan lain soal apa yang tetap tersembunyi?
+00:00:51,080 --> 00:00:58,370
+Ketua Pengawasan terpilih Robert Garcia sudah menuntut dokumen tertentu paling lambat 24 Desember, dengan mengutip langsung undang-undang baru itu.
 
+13
+00:00:58,500 --> 00:01:04,600
+Jadi, apakah Kongres akhirnya memaksa berkas itu dibuka, atau ini awal pertarungan di pengadilan soal apa yang tetap disembunyikan?

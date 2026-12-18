@@ -158,5 +158,5 @@ export const Root: React.FC = () => <>
   <Composition id="TdnV85" component={TdnV85} width={720} height={1280} fps={30} durationInFrames={1889} />
   <Composition id="TdnV86" component={TdnV86} width={720} height={1280} fps={30} durationInFrames={1997} />
       <Composition id="TdnV93" component={TdnV93} width={720} height={1280} fps={30} durationInFrames={1980} />
-      <Composition id="TdnV94" component={TdnV94} width={720} height={1280} fps={30} durationInFrames={1914} />
+      <Composition id="TdnV94" component={TdnV94} width={720} height={1280} fps={30} durationInFrames={1959} />
 </>;
