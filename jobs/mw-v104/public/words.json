@@ -1,0 +1,462 @@
+[
+ {
+  "word": "Nike",
+  "start": 0.06,
+  "end": 0.36
+ },
+ {
+  "word": "China",
+  "start": 0.36,
+  "end": 0.61
+ },
+ {
+  "word": "sales",
+  "start": 0.61,
+  "end": 0.88
+ },
+ {
+  "word": "crashed",
+  "start": 0.88,
+  "end": 1.23
+ },
+ {
+  "word": "twenty",
+  "start": 1.23,
+  "end": 1.59
+ },
+ {
+  "word": "nine",
+  "start": 1.59,
+  "end": 1.9
+ },
+ {
+  "word": "percent",
+  "start": 1.9,
+  "end": 2.35
+ },
+ {
+  "word": "and",
+  "start": 2.35,
+  "end": 2.59
+ },
+ {
+  "word": "the",
+  "start": 2.59,
+  "end": 2.65
+ },
+ {
+  "word": "stock",
+  "start": 2.65,
+  "end": 2.92
+ },
+ {
+  "word": "just",
+  "start": 2.92,
+  "end": 3.1
+ },
+ {
+  "word": "closed",
+  "start": 3.1,
+  "end": 3.36
+ },
+ {
+  "word": "down",
+  "start": 3.36,
+  "end": 3.63
+ },
+ {
+  "word": "four",
+  "start": 3.63,
+  "end": 3.91
+ },
+ {
+  "word": "point",
+  "start": 3.91,
+  "end": 4.12
+ },
+ {
+  "word": "six",
+  "start": 4.12,
+  "end": 4.39
+ },
+ {
+  "word": "percent",
+  "start": 4.39,
+  "end": 4.7
+ },
+ {
+  "word": "Friday",
+  "start": 4.7,
+  "end": 5.09
+ },
+ {
+  "word": "Quarterly",
+  "start": 5.23,
+  "end": 5.55
+ },
+ {
+  "word": "revenue",
+  "start": 5.55,
+  "end": 5.88
+ },
+ {
+  "word": "fell",
+  "start": 5.88,
+  "end": 6.19
+ },
+ {
+  "word": "eleven",
+  "start": 6.19,
+  "end": 6.65
+ },
+ {
+  "word": "percent",
+  "start": 6.65,
+  "end": 7.07
+ },
+ {
+  "word": "to",
+  "start": 7.07,
+  "end": 7.39
+ },
+ {
+  "word": "eleven",
+  "start": 7.39,
+  "end": 7.78
+ },
+ {
+  "word": "point",
+  "start": 7.78,
+  "end": 8.0
+ },
+ {
+  "word": "zero",
+  "start": 8.0,
+  "end": 8.28
+ },
+ {
+  "word": "two",
+  "start": 8.28,
+  "end": 8.46
+ },
+ {
+  "word": "billion",
+  "start": 8.46,
+  "end": 8.81
+ },
+ {
+  "word": "dollars",
+  "start": 8.81,
+  "end": 9.34
+ },
+ {
+  "word": "missing",
+  "start": 9.34,
+  "end": 9.6
+ },
+ {
+  "word": "estimates",
+  "start": 9.6,
+  "end": 10.02
+ },
+ {
+  "word": "while",
+  "start": 10.15,
+  "end": 10.4
+ },
+ {
+  "word": "Greater",
+  "start": 10.4,
+  "end": 10.67
+ },
+ {
+  "word": "China",
+  "start": 10.67,
+  "end": 11.03
+ },
+ {
+  "word": "plunged",
+  "start": 11.03,
+  "end": 11.42
+ },
+ {
+  "word": "to",
+  "start": 11.42,
+  "end": 11.56
+ },
+ {
+  "word": "about",
+  "start": 11.56,
+  "end": 11.77
+ },
+ {
+  "word": "one",
+  "start": 11.77,
+  "end": 12.16
+ },
+ {
+  "word": "billion",
+  "start": 12.16,
+  "end": 12.5
+ },
+ {
+  "word": "Net",
+  "start": 12.67,
+  "end": 12.86
+ },
+ {
+  "word": "income",
+  "start": 12.86,
+  "end": 13.16
+ },
+ {
+  "word": "dropped",
+  "start": 13.16,
+  "end": 13.46
+ },
+ {
+  "word": "thirty",
+  "start": 13.46,
+  "end": 13.8
+ },
+ {
+  "word": "one",
+  "start": 13.8,
+  "end": 14.03
+ },
+ {
+  "word": "percent",
+  "start": 14.03,
+  "end": 14.51
+ },
+ {
+  "word": "and",
+  "start": 14.51,
+  "end": 14.75
+ },
+ {
+  "word": "shares",
+  "start": 14.75,
+  "end": 15.19
+ },
+ {
+  "word": "at",
+  "start": 15.19,
+  "end": 15.32
+ },
+ {
+  "word": "thirty",
+  "start": 15.32,
+  "end": 15.66
+ },
+ {
+  "word": "two",
+  "start": 15.66,
+  "end": 15.8
+ },
+ {
+  "word": "dollars",
+  "start": 15.8,
+  "end": 16.11
+ },
+ {
+  "word": "forty",
+  "start": 16.11,
+  "end": 16.31
+ },
+ {
+  "word": "five",
+  "start": 16.31,
+  "end": 16.63
+ },
+ {
+  "word": "are",
+  "start": 16.88,
+  "end": 16.98
+ },
+ {
+  "word": "down",
+  "start": 16.98,
+  "end": 17.15
+ },
+ {
+  "word": "about",
+  "start": 17.15,
+  "end": 17.36
+ },
+ {
+  "word": "forty",
+  "start": 17.36,
+  "end": 17.74
+ },
+ {
+  "word": "nine",
+  "start": 17.74,
+  "end": 18.12
+ },
+ {
+  "word": "percent",
+  "start": 18.12,
+  "end": 18.57
+ },
+ {
+  "word": "in",
+  "start": 18.57,
+  "end": 18.65
+ },
+ {
+  "word": "twenty",
+  "start": 18.65,
+  "end": 18.88
+ },
+ {
+  "word": "twenty",
+  "start": 18.88,
+  "end": 19.1
+ },
+ {
+  "word": "six",
+  "start": 19.1,
+  "end": 19.53
+ },
+ {
+  "word": "heading",
+  "start": 19.53,
+  "end": 19.71
+ },
+ {
+  "word": "for",
+  "start": 19.71,
+  "end": 19.8
+ },
+ {
+  "word": "Nike's",
+  "start": 19.8,
+  "end": 20.11
+ },
+ {
+  "word": "worst",
+  "start": 20.11,
+  "end": 20.53
+ },
+ {
+  "word": "year",
+  "start": 20.53,
+  "end": 20.78
+ },
+ {
+  "word": "ever",
+  "start": 20.88,
+  "end": 21.37
+ },
+ {
+  "word": "Even",
+  "start": 21.37,
+  "end": 21.62
+ },
+ {
+  "word": "North",
+  "start": 21.62,
+  "end": 21.84
+ },
+ {
+  "word": "America",
+  "start": 21.84,
+  "end": 22.28
+ },
+ {
+  "word": "fell",
+  "start": 22.28,
+  "end": 22.51
+ },
+ {
+  "word": "eight",
+  "start": 22.63,
+  "end": 22.79
+ },
+ {
+  "word": "percent",
+  "start": 22.79,
+  "end": 23.29
+ },
+ {
+  "word": "and",
+  "start": 23.29,
+  "end": 23.58
+ },
+ {
+  "word": "Nike",
+  "start": 23.58,
+  "end": 23.84
+ },
+ {
+  "word": "still",
+  "start": 23.84,
+  "end": 24.08
+ },
+ {
+  "word": "expects",
+  "start": 24.08,
+  "end": 24.39
+ },
+ {
+  "word": "sales",
+  "start": 24.39,
+  "end": 24.64
+ },
+ {
+  "word": "to",
+  "start": 24.64,
+  "end": 24.72
+ },
+ {
+  "word": "shrink",
+  "start": 24.72,
+  "end": 25.07
+ },
+ {
+  "word": "again",
+  "start": 25.07,
+  "end": 25.55
+ },
+ {
+  "word": "this",
+  "start": 25.55,
+  "end": 25.71
+ },
+ {
+  "word": "year",
+  "start": 25.71,
+  "end": 25.92
+ },
+ {
+  "word": "Comeback",
+  "start": 25.92,
+  "end": 26.48
+ },
+ {
+  "word": "or",
+  "start": 26.48,
+  "end": 26.84
+ },
+ {
+  "word": "collapse",
+  "start": 26.84,
+  "end": 27.47
+ },
+ {
+  "word": "Not",
+  "start": 27.61,
+  "end": 27.89
+ },
+ {
+  "word": "financial",
+  "start": 27.89,
+  "end": 28.3
+ },
+ {
+  "word": "advice",
+  "start": 28.3,
+  "end": 28.72
+ }
+]
