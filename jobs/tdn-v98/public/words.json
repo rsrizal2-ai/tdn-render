@@ -1,0 +1,992 @@
+[
+ {
+  "word": "Two",
+  "start": 0.0,
+  "end": 0.44
+ },
+ {
+  "word": "billion",
+  "start": 0.44,
+  "end": 0.92
+ },
+ {
+  "word": "dollars",
+  "start": 0.92,
+  "end": 1.5
+ },
+ {
+  "word": "Europe",
+  "start": 1.5,
+  "end": 1.77
+ },
+ {
+  "word": "fined",
+  "start": 1.77,
+  "end": 2.14
+ },
+ {
+  "word": "TikTok",
+  "start": 2.14,
+  "end": 2.56
+ },
+ {
+  "word": "a",
+  "start": 2.56,
+  "end": 2.6
+ },
+ {
+  "word": "record",
+  "start": 2.6,
+  "end": 3.11
+ },
+ {
+  "word": "one",
+  "start": 3.11,
+  "end": 3.43
+ },
+ {
+  "word": "point",
+  "start": 3.43,
+  "end": 3.7
+ },
+ {
+  "word": "nine",
+  "start": 3.7,
+  "end": 4.0
+ },
+ {
+  "word": "one",
+  "start": 4.0,
+  "end": 4.26
+ },
+ {
+  "word": "billion",
+  "start": 4.26,
+  "end": 4.66
+ },
+ {
+  "word": "euros",
+  "start": 4.66,
+  "end": 5.14
+ },
+ {
+  "word": "and",
+  "start": 5.14,
+  "end": 5.34
+ },
+ {
+  "word": "ordered",
+  "start": 5.34,
+  "end": 5.62
+ },
+ {
+  "word": "it",
+  "start": 5.62,
+  "end": 5.72
+ },
+ {
+  "word": "to",
+  "start": 5.72,
+  "end": 5.81
+ },
+ {
+  "word": "kill",
+  "start": 5.81,
+  "end": 6.27
+ },
+ {
+  "word": "infinite",
+  "start": 6.27,
+  "end": 6.64
+ },
+ {
+  "word": "scroll",
+  "start": 6.64,
+  "end": 7.02
+ },
+ {
+  "word": "Wait",
+  "start": 7.19,
+  "end": 7.59
+ },
+ {
+  "word": "until",
+  "start": 7.59,
+  "end": 7.79
+ },
+ {
+  "word": "you",
+  "start": 7.79,
+  "end": 7.94
+ },
+ {
+  "word": "hear",
+  "start": 7.94,
+  "end": 8.08
+ },
+ {
+  "word": "why",
+  "start": 8.08,
+  "end": 8.4
+ },
+ {
+  "word": "The",
+  "start": 8.6,
+  "end": 8.8
+ },
+ {
+  "word": "European",
+  "start": 8.8,
+  "end": 9.24
+ },
+ {
+  "word": "Commission",
+  "start": 9.24,
+  "end": 9.64
+ },
+ {
+  "word": "says",
+  "start": 9.64,
+  "end": 9.87
+ },
+ {
+  "word": "TikTok",
+  "start": 9.87,
+  "end": 10.3
+ },
+ {
+  "word": "broke",
+  "start": 10.3,
+  "end": 10.76
+ },
+ {
+  "word": "the",
+  "start": 10.76,
+  "end": 10.83
+ },
+ {
+  "word": "Digital",
+  "start": 10.83,
+  "end": 11.23
+ },
+ {
+  "word": "Services",
+  "start": 11.23,
+  "end": 11.7
+ },
+ {
+  "word": "Act",
+  "start": 11.7,
+  "end": 12.03
+ },
+ {
+  "word": "by",
+  "start": 12.03,
+  "end": 12.18
+ },
+ {
+  "word": "neglecting",
+  "start": 12.18,
+  "end": 12.79
+ },
+ {
+  "word": "the",
+  "start": 12.79,
+  "end": 12.85
+ },
+ {
+  "word": "harmful",
+  "start": 12.85,
+  "end": 13.32
+ },
+ {
+  "word": "impact",
+  "start": 13.32,
+  "end": 13.71
+ },
+ {
+  "word": "of",
+  "start": 13.71,
+  "end": 13.78
+ },
+ {
+  "word": "its",
+  "start": 13.78,
+  "end": 13.95
+ },
+ {
+  "word": "addictive",
+  "start": 13.95,
+  "end": 14.48
+ },
+ {
+  "word": "design",
+  "start": 14.48,
+  "end": 14.91
+ },
+ {
+  "word": "especially",
+  "start": 15.08,
+  "end": 15.66
+ },
+ {
+  "word": "on",
+  "start": 15.66,
+  "end": 15.78
+ },
+ {
+  "word": "minors",
+  "start": 15.78,
+  "end": 16.23
+ },
+ {
+  "word": "Its",
+  "start": 16.4,
+  "end": 16.61
+ },
+ {
+  "word": "tech",
+  "start": 16.61,
+  "end": 16.85
+ },
+ {
+  "word": "chief",
+  "start": 16.85,
+  "end": 17.1
+ },
+ {
+  "word": "said",
+  "start": 17.1,
+  "end": 17.38
+ },
+ {
+  "word": "the",
+  "start": 17.38,
+  "end": 17.54
+ },
+ {
+  "word": "app",
+  "start": 17.54,
+  "end": 17.7
+ },
+ {
+  "word": "functions",
+  "start": 17.7,
+  "end": 18.1
+ },
+ {
+  "word": "like",
+  "start": 18.1,
+  "end": 18.23
+ },
+ {
+  "word": "a",
+  "start": 18.23,
+  "end": 18.28
+ },
+ {
+  "word": "slot",
+  "start": 18.28,
+  "end": 18.71
+ },
+ {
+  "word": "machine",
+  "start": 18.71,
+  "end": 19.1
+ },
+ {
+  "word": "that",
+  "start": 19.1,
+  "end": 19.26
+ },
+ {
+  "word": "even",
+  "start": 19.46,
+  "end": 19.65
+ },
+ {
+  "word": "minors",
+  "start": 19.65,
+  "end": 20.16
+ },
+ {
+  "word": "can",
+  "start": 20.16,
+  "end": 20.28
+ },
+ {
+  "word": "access",
+  "start": 20.28,
+  "end": 20.65
+ },
+ {
+  "word": "twenty",
+  "start": 20.65,
+  "end": 21.01
+ },
+ {
+  "word": "four",
+  "start": 21.01,
+  "end": 21.22
+ },
+ {
+  "word": "seven",
+  "start": 21.22,
+  "end": 21.56
+ },
+ {
+  "word": "Infinite",
+  "start": 21.73,
+  "end": 22.05
+ },
+ {
+  "word": "scroll",
+  "start": 22.05,
+  "end": 22.59
+ },
+ {
+  "word": "autoplay",
+  "start": 22.59,
+  "end": 23.35
+ },
+ {
+  "word": "short",
+  "start": 23.35,
+  "end": 23.69
+ },
+ {
+  "word": "videos",
+  "start": 23.69,
+  "end": 24.21
+ },
+ {
+  "word": "and",
+  "start": 24.21,
+  "end": 24.3
+ },
+ {
+  "word": "a",
+  "start": 24.3,
+  "end": 24.38
+ },
+ {
+  "word": "personalized",
+  "start": 24.38,
+  "end": 25.04
+ },
+ {
+  "word": "For",
+  "start": 25.04,
+  "end": 25.32
+ },
+ {
+  "word": "You",
+  "start": 25.32,
+  "end": 25.55
+ },
+ {
+  "word": "feed",
+  "start": 25.55,
+  "end": 25.9
+ },
+ {
+  "word": "keep",
+  "start": 26.12,
+  "end": 26.34
+ },
+ {
+  "word": "one",
+  "start": 26.34,
+  "end": 26.64
+ },
+ {
+  "word": "hundred",
+  "start": 26.64,
+  "end": 26.91
+ },
+ {
+  "word": "eighty",
+  "start": 26.91,
+  "end": 27.28
+ },
+ {
+  "word": "nine",
+  "start": 27.28,
+  "end": 27.52
+ },
+ {
+  "word": "million",
+  "start": 27.52,
+  "end": 28.0
+ },
+ {
+  "word": "European",
+  "start": 28.0,
+  "end": 28.46
+ },
+ {
+  "word": "users",
+  "start": 28.46,
+  "end": 28.77
+ },
+ {
+  "word": "watching",
+  "start": 28.77,
+  "end": 29.15
+ },
+ {
+  "word": "sometimes",
+  "start": 29.29,
+  "end": 29.69
+ },
+ {
+  "word": "more",
+  "start": 29.69,
+  "end": 29.91
+ },
+ {
+  "word": "than",
+  "start": 29.91,
+  "end": 30.03
+ },
+ {
+  "word": "five",
+  "start": 30.03,
+  "end": 30.46
+ },
+ {
+  "word": "hundred",
+  "start": 30.46,
+  "end": 30.81
+ },
+ {
+  "word": "videos",
+  "start": 30.81,
+  "end": 31.16
+ },
+ {
+  "word": "a",
+  "start": 31.16,
+  "end": 31.2
+ },
+ {
+  "word": "day",
+  "start": 31.2,
+  "end": 31.58
+ },
+ {
+  "word": "Twenty",
+  "start": 31.69,
+  "end": 32.07
+ },
+ {
+  "word": "nine",
+  "start": 32.07,
+  "end": 32.45
+ },
+ {
+  "word": "percent",
+  "start": 32.45,
+  "end": 32.87
+ },
+ {
+  "word": "of",
+  "start": 32.87,
+  "end": 32.96
+ },
+ {
+  "word": "thirteen",
+  "start": 32.96,
+  "end": 33.38
+ },
+ {
+  "word": "to",
+  "start": 33.38,
+  "end": 33.44
+ },
+ {
+  "word": "seventeen",
+  "start": 33.44,
+  "end": 33.86
+ },
+ {
+  "word": "year",
+  "start": 33.86,
+  "end": 34.01
+ },
+ {
+  "word": "olds",
+  "start": 34.01,
+  "end": 34.2
+ },
+ {
+  "word": "spend",
+  "start": 34.44,
+  "end": 34.7
+ },
+ {
+  "word": "more",
+  "start": 34.7,
+  "end": 35.04
+ },
+ {
+  "word": "time",
+  "start": 35.04,
+  "end": 35.3
+ },
+ {
+  "word": "than",
+  "start": 35.3,
+  "end": 35.4
+ },
+ {
+  "word": "they",
+  "start": 35.4,
+  "end": 35.49
+ },
+ {
+  "word": "intended",
+  "start": 35.49,
+  "end": 36.1
+ },
+ {
+  "word": "often",
+  "start": 36.1,
+  "end": 36.54
+ },
+ {
+  "word": "at",
+  "start": 36.54,
+  "end": 36.7
+ },
+ {
+  "word": "night",
+  "start": 36.7,
+  "end": 37.2
+ },
+ {
+  "word": "Brussels",
+  "start": 37.2,
+  "end": 37.65
+ },
+ {
+  "word": "says",
+  "start": 37.65,
+  "end": 38.05
+ },
+ {
+  "word": "screen",
+  "start": 38.05,
+  "end": 38.38
+ },
+ {
+  "word": "time",
+  "start": 38.38,
+  "end": 38.61
+ },
+ {
+  "word": "tools",
+  "start": 38.61,
+  "end": 38.9
+ },
+ {
+  "word": "rarely",
+  "start": 38.9,
+  "end": 39.45
+ },
+ {
+  "word": "get",
+  "start": 39.45,
+  "end": 39.65
+ },
+ {
+  "word": "used",
+  "start": 39.65,
+  "end": 39.99
+ },
+ {
+  "word": "and",
+  "start": 39.99,
+  "end": 40.22
+ },
+ {
+  "word": "do",
+  "start": 40.22,
+  "end": 40.41
+ },
+ {
+  "word": "not",
+  "start": 40.41,
+  "end": 40.64
+ },
+ {
+  "word": "work",
+  "start": 40.64,
+  "end": 41.1
+ },
+ {
+  "word": "So",
+  "start": 41.1,
+  "end": 41.31
+ },
+ {
+  "word": "TikTok",
+  "start": 41.31,
+  "end": 41.72
+ },
+ {
+  "word": "must",
+  "start": 41.72,
+  "end": 42.24
+ },
+ {
+  "word": "disable",
+  "start": 42.24,
+  "end": 42.73
+ },
+ {
+  "word": "addictive",
+  "start": 42.73,
+  "end": 43.07
+ },
+ {
+  "word": "features",
+  "start": 43.07,
+  "end": 43.57
+ },
+ {
+  "word": "add",
+  "start": 43.57,
+  "end": 43.9
+ },
+ {
+  "word": "screen",
+  "start": 43.9,
+  "end": 44.25
+ },
+ {
+  "word": "time",
+  "start": 44.25,
+  "end": 44.5
+ },
+ {
+  "word": "breaks",
+  "start": 44.5,
+  "end": 44.89
+ },
+ {
+  "word": "turn",
+  "start": 45.02,
+  "end": 45.21
+ },
+ {
+  "word": "autoplay",
+  "start": 45.21,
+  "end": 45.8
+ },
+ {
+  "word": "off",
+  "start": 45.8,
+  "end": 46.16
+ },
+ {
+  "word": "by",
+  "start": 46.16,
+  "end": 46.31
+ },
+ {
+  "word": "default",
+  "start": 46.31,
+  "end": 46.89
+ },
+ {
+  "word": "and",
+  "start": 46.89,
+  "end": 47.11
+ },
+ {
+  "word": "stop",
+  "start": 47.11,
+  "end": 47.49
+ },
+ {
+  "word": "minors",
+  "start": 47.49,
+  "end": 47.94
+ },
+ {
+  "word": "using",
+  "start": 47.94,
+  "end": 48.2
+ },
+ {
+  "word": "it",
+  "start": 48.2,
+  "end": 48.28
+ },
+ {
+  "word": "at",
+  "start": 48.28,
+  "end": 48.36
+ },
+ {
+  "word": "night",
+  "start": 48.36,
+  "end": 48.89
+ },
+ {
+  "word": "It",
+  "start": 48.89,
+  "end": 48.98
+ },
+ {
+  "word": "has",
+  "start": 48.98,
+  "end": 49.15
+ },
+ {
+  "word": "three",
+  "start": 49.15,
+  "end": 49.52
+ },
+ {
+  "word": "months",
+  "start": 49.52,
+  "end": 49.82
+ },
+ {
+  "word": "to",
+  "start": 49.82,
+  "end": 49.9
+ },
+ {
+  "word": "pay",
+  "start": 49.9,
+  "end": 50.23
+ },
+ {
+  "word": "and",
+  "start": 50.37,
+  "end": 50.68
+ },
+ {
+  "word": "until",
+  "start": 50.68,
+  "end": 50.97
+ },
+ {
+  "word": "late",
+  "start": 50.97,
+  "end": 51.24
+ },
+ {
+  "word": "May",
+  "start": 51.24,
+  "end": 51.58
+ },
+ {
+  "word": "twenty",
+  "start": 51.58,
+  "end": 51.86
+ },
+ {
+  "word": "twenty",
+  "start": 51.86,
+  "end": 52.09
+ },
+ {
+  "word": "seven",
+  "start": 52.09,
+  "end": 52.51
+ },
+ {
+  "word": "to",
+  "start": 52.67,
+  "end": 52.77
+ },
+ {
+  "word": "submit",
+  "start": 52.77,
+  "end": 53.09
+ },
+ {
+  "word": "its",
+  "start": 53.09,
+  "end": 53.23
+ },
+ {
+  "word": "redesign",
+  "start": 53.23,
+  "end": 53.82
+ },
+ {
+  "word": "plan",
+  "start": 53.82,
+  "end": 54.22
+ },
+ {
+  "word": "or",
+  "start": 54.22,
+  "end": 54.5
+ },
+ {
+  "word": "face",
+  "start": 54.5,
+  "end": 54.78
+ },
+ {
+  "word": "penalties",
+  "start": 54.78,
+  "end": 55.32
+ },
+ {
+  "word": "But",
+  "start": 55.47,
+  "end": 55.74
+ },
+ {
+  "word": "TikTok",
+  "start": 55.74,
+  "end": 56.16
+ },
+ {
+  "word": "disagrees",
+  "start": 56.16,
+  "end": 56.8
+ },
+ {
+  "word": "calls",
+  "start": 56.8,
+  "end": 57.14
+ },
+ {
+  "word": "the",
+  "start": 57.14,
+  "end": 57.21
+ },
+ {
+  "word": "decision",
+  "start": 57.21,
+  "end": 57.59
+ },
+ {
+  "word": "political",
+  "start": 57.59,
+  "end": 58.29
+ },
+ {
+  "word": "rather",
+  "start": 58.29,
+  "end": 58.54
+ },
+ {
+  "word": "than",
+  "start": 58.54,
+  "end": 58.72
+ },
+ {
+  "word": "evidence",
+  "start": 58.72,
+  "end": 59.13
+ },
+ {
+  "word": "based",
+  "start": 59.13,
+  "end": 59.5
+ },
+ {
+  "word": "and",
+  "start": 59.5,
+  "end": 59.72
+ },
+ {
+  "word": "says",
+  "start": 59.72,
+  "end": 59.98
+ },
+ {
+  "word": "it",
+  "start": 59.98,
+  "end": 60.09
+ },
+ {
+  "word": "will",
+  "start": 60.09,
+  "end": 60.24
+ },
+ {
+  "word": "appeal",
+  "start": 60.24,
+  "end": 60.71
+ },
+ {
+  "word": "in",
+  "start": 60.71,
+  "end": 60.79
+ },
+ {
+  "word": "European",
+  "start": 60.79,
+  "end": 61.24
+ },
+ {
+  "word": "courts",
+  "start": 61.24,
+  "end": 61.67
+ },
+ {
+  "word": "So",
+  "start": 61.81,
+  "end": 62.01
+ },
+ {
+  "word": "is",
+  "start": 62.13,
+  "end": 62.3
+ },
+ {
+  "word": "Europe",
+  "start": 62.3,
+  "end": 62.56
+ },
+ {
+  "word": "protecting",
+  "start": 62.56,
+  "end": 63.13
+ },
+ {
+  "word": "children",
+  "start": 63.13,
+  "end": 63.69
+ },
+ {
+  "word": "or",
+  "start": 63.69,
+  "end": 64.0
+ },
+ {
+  "word": "killing",
+  "start": 64.12,
+  "end": 64.53
+ },
+ {
+  "word": "the",
+  "start": 64.53,
+  "end": 64.6
+ },
+ {
+  "word": "scroll",
+  "start": 64.6,
+  "end": 65.12
+ },
+ {
+  "word": "everyone",
+  "start": 65.12,
+  "end": 65.64
+ },
+ {
+  "word": "loves",
+  "start": 65.64,
+  "end": 66.19
+ }
+]

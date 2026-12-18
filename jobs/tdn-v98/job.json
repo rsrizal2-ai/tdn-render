@@ -1,0 +1,12 @@
+{
+ "composition": "TdnV98",
+ "durationInFrames": 2010,
+ "fps": 30,
+ "height": 1280,
+ "job": "tdn-v98",
+ "output": "tdn-98-2-billion-eu-orders-tiktok-kill-infinite-scroll.mp4",
+ "render": {"concurrency": 3, "gl": "swangle", "scale": 1.5},
+ "stills": {"frames": [15, 200, 560, 800, 1250, 1550, 1800, 1995], "scale": 0.4},
+ "video": "TDN #98 — $2 BILLION — EU Orders TikTok to Kill Infinite Scroll (19 Dec 2026)",
+ "width": 720
+}
