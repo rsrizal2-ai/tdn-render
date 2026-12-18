@@ -114,7 +114,7 @@ const S1 = ({ t, f }: Ctx) => {
       <Board p={[0, 0, 0]} w={13.2} bg="#0d1424" frame="#c9a227" lines={[{ t: "130 YEARS", s: 118, c: "#ffd36a" }, { t: "ERASED", s: 118, c: "#ffffff" }]} />
     </group>
     {t > 2.9 && t < 4.9 ? <Sign p={[0, 9.9, -10.2]} s={[12.2, 0.95]} text="RICHARD ALLEN — DELPHI CASE" bg="#101828" fg="#bcd2f0" size={72} frame="#8a94a8" /> : null}
-    {sK > 0.02 ? <group position={[0, 8.7, -9.8]} scale={[sK, sK, 1]}><Stamp p={[0, 0, 0]} w={11.6} text="NEW TRIAL ORDERED" color="#c9a227" /></group> : null}
+    {sK > 0.02 ? <group position={[0, 9.7, -9.8]} scale={[sK, sK, 1]}><Stamp p={[0, 0, 0]} w={11.6} text="NEW TRIAL ORDERED" color="#c9a227" /></group> : null}
   </>);
 };
 /* S2 7.25-17.97 convicted 2024, deaths 2017, unsolved 5+ years — sober candles */
@@ -130,7 +130,7 @@ const S2 = ({ t, f }: Ctx) => {
     <Person p={[3.5, 0, -2.6]} h={3.8} look={lawyer} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.5 }} />
     <Plant p={[-9.2, 0, -3.6]} /><Plant p={[9.2, 0, -3.6]} />
     {bK > 0.02 && t < 15.4 ? <group position={[0, 13.4, -11]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.8} bg="#101828" frame="#8a94a8" lines={[{ t: "DELPHI, INDIANA — 2017", s: 66, c: "#ffd36a" }, { t: "CONVICTED IN 2024", s: 72, c: "#ffffff" }]} /></group> : null}
-    {sK > 0.02 ? <group position={[0, 11.6, -10.6]} scale={[sK, sK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#101828" frame="#ffb84a" lines={[{ t: "UNSOLVED FOR", s: 72, c: "#ffffff" }, { t: "MORE THAN 5 YEARS", s: 72, c: "#ffb84a" }]} /></group> : null}
+    {sK > 0.02 ? <group position={[0, 12.6, -10.6]} scale={[sK, sK, 1]}><Board p={[0, 0, 0]} w={12.4} bg="#101828" frame="#ffb84a" lines={[{ t: "UNSOLVED FOR", s: 72, c: "#ffffff" }, { t: "MORE THAN 5 YEARS", s: 72, c: "#ffb84a" }]} /></group> : null}
   </>);
 };
 /* S3 17.97-22.15 appeals court 2-1 overturns */
@@ -161,7 +161,7 @@ const S4 = ({ t, f }: Ctx) => {
     <Person p={[-3.5, 0, -2.6]} h={3.85} look={judge} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5 }} />
     <Person p={[3.5, 0, -2.6]} h={3.8} look={lawyer} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.5 }} />
     {bK > 0.02 && t < 29.3 ? <group position={[0, 13.4, -11]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={13.0} bg="#101828" frame="#b03a3a" lines={[{ t: "CONFESSIONS DURING", s: 68, c: "#ffffff" }, { t: "PSYCHOSIS — INADMISSIBLE", s: 62, c: "#ff9a9a" }]} /></group> : null}
-    {sK > 0.02 ? <group position={[0, 11.6, -10.6]} scale={[sK, sK, 1]}><Board p={[0, 0, 0]} w={12.8} bg="#101828" frame="#c9a227" lines={[{ t: "\"MOST PERSUASIVE", s: 72, c: "#ffd36a" }, { t: "EVIDENCE A JURY HEARS\"", s: 60, c: "#ffffff" }]} /></group> : null}
+    {sK > 0.02 ? <group position={[0, 12.6, -10.6]} scale={[sK, sK, 1]}><Board p={[0, 0, 0]} w={12.8} bg="#101828" frame="#c9a227" lines={[{ t: "\"MOST PERSUASIVE", s: 72, c: "#ffd36a" }, { t: "EVIDENCE A JURY HEARS\"", s: 60, c: "#ffffff" }]} /></group> : null}
   </>);
 };
 /* S5 33.76-43.2 blocked defense evidence; each error alone = new trial */
@@ -183,7 +183,7 @@ const S5 = ({ t, f }: Ctx) => {
     <Person p={[-3.5, 0, -2.4]} h={3.8} look={lawyer} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5 }} />
     <Person p={[3.5, 0, -2.4]} h={3.85} look={judge} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.5 }} />
     {bK > 0.02 && t < 40.0 ? <group position={[0, 13.4, -11]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={13.0} bg="#101828" frame="#8ae8ff" lines={[{ t: "DEFENSE EVIDENCE", s: 76, c: "#ffffff" }, { t: "WRONGLY BLOCKED", s: 76, c: "#8ae8ff" }]} /></group> : null}
-    {sK > 0.02 ? <group position={[0, 11.6, -10.6]} scale={[sK, sK, 1]}><Stamp p={[0, 0, 0]} w={12.6} text="EACH ERROR = NEW TRIAL" color="#c9a227" /></group> : null}
+    {sK > 0.02 ? <group position={[0, 12.6, -10.6]} scale={[sK, sK, 1]}><Stamp p={[0, 0, 0]} w={12.6} text="EACH ERROR = NEW TRIAL" color="#c9a227" /></group> : null}
   </>);
 };
 /* S6 43.2-50.74 dissent; not an acquittal; no opinion on guilt/innocence */
@@ -198,7 +198,7 @@ const S6 = ({ t, f }: Ctx) => {
     <Person p={[-3.5, 0, -2.6]} h={3.85} look={judge} f={f} pose={{ mood: "deadpan", arms: "down", lookX: 0.5 }} />
     <Person p={[3.5, 0, -2.6]} h={3.7} look={family} f={f} pose={{ mood: "worry", arms: "down", lookX: -0.5, hunch: 0.2 }} />
     {bK > 0.02 && t < 46.7 ? <group position={[0, 13.4, -11]} scale={[bK, bK, 1]}><Board p={[0, 0, 0]} w={12.6} bg="#101828" frame="#8a94a8" lines={[{ t: "ONE JUDGE DISSENTED", s: 68, c: "#ffffff" }, { t: "\"WENT TOO FAR\"", s: 72, c: "#ffd36a" }]} /></group> : null}
-    {sK > 0.02 ? <group position={[0, 11.6, -10.6]} scale={[sK, sK, 1]}><Board p={[0, 0, 0]} w={13.0} bg="#0d1424" frame="#c9a227" lines={[{ t: "NOT AN ACQUITTAL", s: 84, c: "#ffd36a" }, { t: "NO OPINION ON GUILT", s: 64, c: "#ffffff" }]} /></group> : null}
+    {sK > 0.02 ? <group position={[0, 12.6, -10.6]} scale={[sK, sK, 1]}><Board p={[0, 0, 0]} w={13.0} bg="#0d1424" frame="#c9a227" lines={[{ t: "NOT AN ACQUITTAL", s: 84, c: "#ffd36a" }, { t: "NO OPINION ON GUILT", s: 64, c: "#ffffff" }]} /></group> : null}
   </>);
 };
 /* S7 50.74-57.01 confessions barred at new trial; state appeal unknown */
@@ -213,7 +213,7 @@ const S7 = ({ t, f }: Ctx) => {
     <Person p={[-3.5, 0, -2.6]} h={3.8} look={lawyer} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.8, armR: [0.9, 0.4], lookX: 0.5 }} />
     <Person p={[3.5, 0, -2.6]} h={3.85} look={judge} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.5 }} />
     {bK > 0.02 && t < 54.8 ? <group position={[0, 13.4, -11]} scale={[bK, bK, 1]}><Stamp p={[0, 0, 0]} w={12.8} text="CONFESSIONS BARRED" /></group> : null}
-    {sK > 0.02 ? <group position={[0, 11.6, -10.6]} scale={[sK, sK, 1]}><Board p={[0, 0, 0]} w={12.8} bg="#101828" frame="#8ae8ff" lines={[{ t: "WILL THE STATE APPEAL?", s: 64, c: "#ffffff" }, { t: "NOT YET SAID", s: 76, c: "#8ae8ff" }]} /></group> : null}
+    {sK > 0.02 ? <group position={[0, 12.6, -10.6]} scale={[sK, sK, 1]}><Board p={[0, 0, 0]} w={12.8} bg="#101828" frame="#8ae8ff" lines={[{ t: "WILL THE STATE APPEAL?", s: 64, c: "#ffffff" }, { t: "NOT YET SAID", s: 76, c: "#8ae8ff" }]} /></group> : null}
   </>);
 };
 /* S8 57.01-63.46 families reliving it; payoff question + brand */
