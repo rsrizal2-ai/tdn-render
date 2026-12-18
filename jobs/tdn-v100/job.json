@@ -1,0 +1,28 @@
+{
+ "composition": "TdnV100",
+ "durationInFrames": 1888,
+ "fps": 30,
+ "height": 1280,
+ "job": "tdn-v100",
+ "output": "tdn-100-4-broken-bones-topuria-fought-blind.mp4",
+ "render": {
+  "concurrency": 3,
+  "gl": "swangle",
+  "scale": 1.5
+ },
+ "stills": {
+  "frames": [
+   15,
+   100,
+   400,
+   700,
+   1000,
+   1300,
+   1600,
+   1875
+  ],
+  "scale": 0.4
+ },
+ "video": "TDN #100 \u2014 4 BROKEN BONES \u2014 Topuria Fought Blind (19 Dec 2026)",
+ "width": 720
+}

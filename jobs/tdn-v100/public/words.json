@@ -1,0 +1,1002 @@
+[
+ {
+  "word": "Four",
+  "start": 0.0,
+  "end": 0.39
+ },
+ {
+  "word": "broken",
+  "start": 0.39,
+  "end": 0.8
+ },
+ {
+  "word": "bones",
+  "start": 0.8,
+  "end": 1.36
+ },
+ {
+  "word": "Ilia",
+  "start": 1.36,
+  "end": 1.61
+ },
+ {
+  "word": "Topuria",
+  "start": 1.61,
+  "end": 2.21
+ },
+ {
+  "word": "has",
+  "start": 2.21,
+  "end": 2.49
+ },
+ {
+  "word": "revealed",
+  "start": 2.49,
+  "end": 2.83
+ },
+ {
+  "word": "he",
+  "start": 2.83,
+  "end": 2.95
+ },
+ {
+  "word": "fought",
+  "start": 2.95,
+  "end": 3.18
+ },
+ {
+  "word": "blind",
+  "start": 3.18,
+  "end": 3.76
+ },
+ {
+  "word": "in",
+  "start": 3.76,
+  "end": 3.84
+ },
+ {
+  "word": "the",
+  "start": 3.84,
+  "end": 3.91
+ },
+ {
+  "word": "biggest",
+  "start": 3.91,
+  "end": 4.35
+ },
+ {
+  "word": "fight",
+  "start": 4.35,
+  "end": 4.54
+ },
+ {
+  "word": "of",
+  "start": 4.54,
+  "end": 4.6
+ },
+ {
+  "word": "his",
+  "start": 4.6,
+  "end": 4.71
+ },
+ {
+  "word": "life",
+  "start": 4.71,
+  "end": 5.03
+ },
+ {
+  "word": "This",
+  "start": 5.03,
+  "end": 5.3
+ },
+ {
+  "word": "week",
+  "start": 5.3,
+  "end": 5.47
+ },
+ {
+  "word": "in",
+  "start": 5.47,
+  "end": 5.54
+ },
+ {
+  "word": "Miami",
+  "start": 5.54,
+  "end": 6.06
+ },
+ {
+  "word": "the",
+  "start": 6.06,
+  "end": 6.27
+ },
+ {
+  "word": "former",
+  "start": 6.27,
+  "end": 6.68
+ },
+ {
+  "word": "two",
+  "start": 6.68,
+  "end": 6.99
+ },
+ {
+  "word": "weight",
+  "start": 6.99,
+  "end": 7.23
+ },
+ {
+  "word": "champion",
+  "start": 7.23,
+  "end": 7.69
+ },
+ {
+  "word": "finally",
+  "start": 7.69,
+  "end": 8.31
+ },
+ {
+  "word": "explained",
+  "start": 8.31,
+  "end": 8.76
+ },
+ {
+  "word": "his",
+  "start": 8.76,
+  "end": 8.94
+ },
+ {
+  "word": "first",
+  "start": 8.94,
+  "end": 9.34
+ },
+ {
+  "word": "defeat",
+  "start": 9.34,
+  "end": 9.91
+ },
+ {
+  "word": "against",
+  "start": 9.91,
+  "end": 10.23
+ },
+ {
+  "word": "Justin",
+  "start": 10.23,
+  "end": 10.62
+ },
+ {
+  "word": "Gaethje",
+  "start": 10.62,
+  "end": 11.07
+ },
+ {
+  "word": "at",
+  "start": 11.07,
+  "end": 11.17
+ },
+ {
+  "word": "the",
+  "start": 11.17,
+  "end": 11.24
+ },
+ {
+  "word": "White",
+  "start": 11.24,
+  "end": 11.61
+ },
+ {
+  "word": "House",
+  "start": 11.61,
+  "end": 11.85
+ },
+ {
+  "word": "in",
+  "start": 11.85,
+  "end": 11.96
+ },
+ {
+  "word": "June",
+  "start": 11.96,
+  "end": 12.32
+ },
+ {
+  "word": "He",
+  "start": 12.49,
+  "end": 12.55
+ },
+ {
+  "word": "had",
+  "start": 12.55,
+  "end": 12.64
+ },
+ {
+  "word": "entered",
+  "start": 12.64,
+  "end": 12.92
+ },
+ {
+  "word": "undefeated",
+  "start": 12.92,
+  "end": 13.61
+ },
+ {
+  "word": "seventeen",
+  "start": 13.61,
+  "end": 14.25
+ },
+ {
+  "word": "wins",
+  "start": 14.25,
+  "end": 14.56
+ },
+ {
+  "word": "and",
+  "start": 14.56,
+  "end": 14.77
+ },
+ {
+  "word": "no",
+  "start": 14.77,
+  "end": 15.03
+ },
+ {
+  "word": "defeats",
+  "start": 15.03,
+  "end": 15.49
+ },
+ {
+  "word": "Topuria",
+  "start": 15.66,
+  "end": 16.07
+ },
+ {
+  "word": "said",
+  "start": 16.07,
+  "end": 16.36
+ },
+ {
+  "word": "it",
+  "start": 16.36,
+  "end": 16.43
+ },
+ {
+  "word": "was",
+  "start": 16.43,
+  "end": 16.62
+ },
+ {
+  "word": "the",
+  "start": 16.62,
+  "end": 16.76
+ },
+ {
+  "word": "best",
+  "start": 16.76,
+  "end": 17.15
+ },
+ {
+  "word": "training",
+  "start": 17.15,
+  "end": 17.45
+ },
+ {
+  "word": "camp",
+  "start": 17.45,
+  "end": 17.69
+ },
+ {
+  "word": "he",
+  "start": 17.69,
+  "end": 17.76
+ },
+ {
+  "word": "had",
+  "start": 17.76,
+  "end": 18.0
+ },
+ {
+  "word": "ever",
+  "start": 18.0,
+  "end": 18.32
+ },
+ {
+  "word": "had",
+  "start": 18.32,
+  "end": 18.62
+ },
+ {
+  "word": "and",
+  "start": 18.62,
+  "end": 18.87
+ },
+ {
+  "word": "it",
+  "start": 18.87,
+  "end": 18.94
+ },
+ {
+  "word": "ended",
+  "start": 18.94,
+  "end": 19.19
+ },
+ {
+  "word": "worse",
+  "start": 19.19,
+  "end": 19.68
+ },
+ {
+  "word": "than",
+  "start": 19.68,
+  "end": 19.81
+ },
+ {
+  "word": "ever",
+  "start": 19.81,
+  "end": 20.1
+ },
+ {
+  "word": "One",
+  "start": 20.33,
+  "end": 20.53
+ },
+ {
+  "word": "eye",
+  "start": 20.53,
+  "end": 20.73
+ },
+ {
+  "word": "socket",
+  "start": 20.73,
+  "end": 21.1
+ },
+ {
+  "word": "broke",
+  "start": 21.1,
+  "end": 21.4
+ },
+ {
+  "word": "in",
+  "start": 21.4,
+  "end": 21.49
+ },
+ {
+  "word": "the",
+  "start": 21.49,
+  "end": 21.55
+ },
+ {
+  "word": "first",
+  "start": 21.55,
+  "end": 21.99
+ },
+ {
+  "word": "round",
+  "start": 21.99,
+  "end": 22.52
+ },
+ {
+  "word": "In",
+  "start": 22.52,
+  "end": 22.6
+ },
+ {
+  "word": "the",
+  "start": 22.6,
+  "end": 22.66
+ },
+ {
+  "word": "second",
+  "start": 22.66,
+  "end": 23.14
+ },
+ {
+  "word": "his",
+  "start": 23.14,
+  "end": 23.36
+ },
+ {
+  "word": "other",
+  "start": 23.47,
+  "end": 23.78
+ },
+ {
+  "word": "eye",
+  "start": 23.78,
+  "end": 23.96
+ },
+ {
+  "word": "socket",
+  "start": 23.96,
+  "end": 24.45
+ },
+ {
+  "word": "and",
+  "start": 24.45,
+  "end": 24.73
+ },
+ {
+  "word": "nasal",
+  "start": 24.73,
+  "end": 25.19
+ },
+ {
+  "word": "septum",
+  "start": 25.19,
+  "end": 25.57
+ },
+ {
+  "word": "broke",
+  "start": 25.57,
+  "end": 25.88
+ },
+ {
+  "word": "and",
+  "start": 25.88,
+  "end": 26.04
+ },
+ {
+  "word": "he",
+  "start": 26.04,
+  "end": 26.13
+ },
+ {
+  "word": "thinks",
+  "start": 26.13,
+  "end": 26.32
+ },
+ {
+  "word": "his",
+  "start": 26.32,
+  "end": 26.49
+ },
+ {
+  "word": "foot",
+  "start": 26.49,
+  "end": 26.82
+ },
+ {
+  "word": "broke",
+  "start": 26.82,
+  "end": 27.13
+ },
+ {
+  "word": "in",
+  "start": 27.13,
+  "end": 27.25
+ },
+ {
+  "word": "the",
+  "start": 27.25,
+  "end": 27.51
+ },
+ {
+  "word": "second",
+  "start": 27.51,
+  "end": 27.98
+ },
+ {
+  "word": "or",
+  "start": 27.98,
+  "end": 28.06
+ },
+ {
+  "word": "third",
+  "start": 28.06,
+  "end": 28.67
+ },
+ {
+  "word": "He",
+  "start": 28.67,
+  "end": 28.75
+ },
+ {
+  "word": "could",
+  "start": 28.75,
+  "end": 29.07
+ },
+ {
+  "word": "not",
+  "start": 29.07,
+  "end": 29.27
+ },
+ {
+  "word": "see",
+  "start": 29.27,
+  "end": 29.45
+ },
+ {
+  "word": "the",
+  "start": 29.45,
+  "end": 29.52
+ },
+ {
+  "word": "punches",
+  "start": 29.52,
+  "end": 29.88
+ },
+ {
+  "word": "coming",
+  "start": 29.88,
+  "end": 30.27
+ },
+ {
+  "word": "could",
+  "start": 30.27,
+  "end": 30.66
+ },
+ {
+  "word": "not",
+  "start": 30.66,
+  "end": 30.85
+ },
+ {
+  "word": "aim",
+  "start": 30.85,
+  "end": 31.04
+ },
+ {
+  "word": "his",
+  "start": 31.04,
+  "end": 31.22
+ },
+ {
+  "word": "own",
+  "start": 31.22,
+  "end": 31.53
+ },
+ {
+  "word": "and",
+  "start": 31.53,
+  "end": 31.77
+ },
+ {
+  "word": "could",
+  "start": 31.77,
+  "end": 32.0
+ },
+ {
+  "word": "not",
+  "start": 32.0,
+  "end": 32.16
+ },
+ {
+  "word": "breathe",
+  "start": 32.16,
+  "end": 32.68
+ },
+ {
+  "word": "through",
+  "start": 32.68,
+  "end": 32.87
+ },
+ {
+  "word": "his",
+  "start": 32.87,
+  "end": 33.02
+ },
+ {
+  "word": "nose",
+  "start": 33.02,
+  "end": 33.7
+ },
+ {
+  "word": "He",
+  "start": 33.7,
+  "end": 33.79
+ },
+ {
+  "word": "said",
+  "start": 33.79,
+  "end": 33.94
+ },
+ {
+  "word": "he",
+  "start": 33.94,
+  "end": 34.0
+ },
+ {
+  "word": "was",
+  "start": 34.0,
+  "end": 34.27
+ },
+ {
+  "word": "almost",
+  "start": 34.27,
+  "end": 34.66
+ },
+ {
+  "word": "laughing",
+  "start": 34.66,
+  "end": 35.36
+ },
+ {
+  "word": "inside",
+  "start": 35.36,
+  "end": 35.7
+ },
+ {
+  "word": "the",
+  "start": 35.7,
+  "end": 35.8
+ },
+ {
+  "word": "Octagon",
+  "start": 35.8,
+  "end": 36.44
+ },
+ {
+  "word": "thinking",
+  "start": 36.44,
+  "end": 36.8
+ },
+ {
+  "word": "this",
+  "start": 36.8,
+  "end": 37.05
+ },
+ {
+  "word": "cannot",
+  "start": 37.05,
+  "end": 37.71
+ },
+ {
+  "word": "be",
+  "start": 37.71,
+  "end": 37.86
+ },
+ {
+  "word": "happening",
+  "start": 37.86,
+  "end": 38.3
+ },
+ {
+  "word": "at",
+  "start": 38.3,
+  "end": 38.38
+ },
+ {
+  "word": "the",
+  "start": 38.38,
+  "end": 38.45
+ },
+ {
+  "word": "most",
+  "start": 38.45,
+  "end": 38.97
+ },
+ {
+  "word": "important",
+  "start": 38.97,
+  "end": 39.39
+ },
+ {
+  "word": "moment",
+  "start": 39.39,
+  "end": 39.95
+ },
+ {
+  "word": "Yet",
+  "start": 39.95,
+  "end": 40.28
+ },
+ {
+  "word": "he",
+  "start": 40.28,
+  "end": 40.42
+ },
+ {
+  "word": "still",
+  "start": 40.42,
+  "end": 40.79
+ },
+ {
+  "word": "hunted",
+  "start": 40.79,
+  "end": 41.06
+ },
+ {
+  "word": "a",
+  "start": 41.06,
+  "end": 41.09
+ },
+ {
+  "word": "finish",
+  "start": 41.09,
+  "end": 41.5
+ },
+ {
+  "word": "in",
+  "start": 41.5,
+  "end": 41.58
+ },
+ {
+  "word": "round",
+  "start": 41.58,
+  "end": 41.88
+ },
+ {
+  "word": "two",
+  "start": 41.88,
+  "end": 42.26
+ },
+ {
+  "word": "outlanding",
+  "start": 42.4,
+  "end": 42.91
+ },
+ {
+  "word": "Gaethje",
+  "start": 42.91,
+  "end": 43.24
+ },
+ {
+  "word": "forty",
+  "start": 43.24,
+  "end": 43.75
+ },
+ {
+  "word": "four",
+  "start": 43.75,
+  "end": 44.03
+ },
+ {
+  "word": "to",
+  "start": 44.03,
+  "end": 44.11
+ },
+ {
+  "word": "twelve",
+  "start": 44.11,
+  "end": 44.7
+ },
+ {
+  "word": "Then",
+  "start": 44.88,
+  "end": 45.24
+ },
+ {
+  "word": "his",
+  "start": 45.24,
+  "end": 45.41
+ },
+ {
+  "word": "output",
+  "start": 45.41,
+  "end": 45.74
+ },
+ {
+  "word": "collapsed",
+  "start": 45.74,
+  "end": 46.43
+ },
+ {
+  "word": "by",
+  "start": 46.43,
+  "end": 46.55
+ },
+ {
+  "word": "seventy",
+  "start": 46.55,
+  "end": 47.16
+ },
+ {
+  "word": "five",
+  "start": 47.16,
+  "end": 47.43
+ },
+ {
+  "word": "percent",
+  "start": 47.43,
+  "end": 47.86
+ },
+ {
+  "word": "in",
+  "start": 47.86,
+  "end": 47.95
+ },
+ {
+  "word": "round",
+  "start": 47.95,
+  "end": 48.2
+ },
+ {
+  "word": "three",
+  "start": 48.2,
+  "end": 48.57
+ },
+ {
+  "word": "Gaethje",
+  "start": 48.74,
+  "end": 49.04
+ },
+ {
+  "word": "led",
+  "start": 49.04,
+  "end": 49.25
+ },
+ {
+  "word": "thirty",
+  "start": 49.25,
+  "end": 49.68
+ },
+ {
+  "word": "nine",
+  "start": 49.68,
+  "end": 49.98
+ },
+ {
+  "word": "to",
+  "start": 49.98,
+  "end": 50.09
+ },
+ {
+  "word": "thirty",
+  "start": 50.09,
+  "end": 50.43
+ },
+ {
+  "word": "seven",
+  "start": 50.43,
+  "end": 50.76
+ },
+ {
+  "word": "on",
+  "start": 50.76,
+  "end": 50.9
+ },
+ {
+  "word": "every",
+  "start": 51.06,
+  "end": 51.41
+ },
+ {
+  "word": "scorecard",
+  "start": 51.41,
+  "end": 52.05
+ },
+ {
+  "word": "when",
+  "start": 52.05,
+  "end": 52.36
+ },
+ {
+  "word": "Topuria's",
+  "start": 52.36,
+  "end": 52.85
+ },
+ {
+  "word": "brother",
+  "start": 52.85,
+  "end": 53.2
+ },
+ {
+  "word": "stopped",
+  "start": 53.2,
+  "end": 53.62
+ },
+ {
+  "word": "it",
+  "start": 53.62,
+  "end": 53.72
+ },
+ {
+  "word": "after",
+  "start": 53.72,
+  "end": 53.96
+ },
+ {
+  "word": "round",
+  "start": 53.96,
+  "end": 54.2
+ },
+ {
+  "word": "four",
+  "start": 54.2,
+  "end": 54.74
+ },
+ {
+  "word": "Topuria",
+  "start": 54.74,
+  "end": 55.14
+ },
+ {
+  "word": "congratulated",
+  "start": 55.14,
+  "end": 55.84
+ },
+ {
+  "word": "him",
+  "start": 55.84,
+  "end": 56.13
+ },
+ {
+  "word": "calling",
+  "start": 56.13,
+  "end": 56.59
+ },
+ {
+  "word": "Gaethje",
+  "start": 56.59,
+  "end": 56.96
+ },
+ {
+  "word": "the",
+  "start": 56.96,
+  "end": 57.1
+ },
+ {
+  "word": "better",
+  "start": 57.1,
+  "end": 57.47
+ },
+ {
+  "word": "man",
+  "start": 57.47,
+  "end": 57.75
+ },
+ {
+  "word": "that",
+  "start": 57.75,
+  "end": 57.92
+ },
+ {
+  "word": "night",
+  "start": 57.92,
+  "end": 58.24
+ },
+ {
+  "word": "Was",
+  "start": 58.41,
+  "end": 58.53
+ },
+ {
+  "word": "that",
+  "start": 58.53,
+  "end": 58.78
+ },
+ {
+  "word": "warrior",
+  "start": 58.78,
+  "end": 59.36
+ },
+ {
+  "word": "courage",
+  "start": 59.36,
+  "end": 59.93
+ },
+ {
+  "word": "or",
+  "start": 59.93,
+  "end": 60.46
+ },
+ {
+  "word": "a",
+  "start": 60.46,
+  "end": 60.54
+ },
+ {
+  "word": "corner",
+  "start": 60.54,
+  "end": 60.94
+ },
+ {
+  "word": "that",
+  "start": 60.94,
+  "end": 61.1
+ },
+ {
+  "word": "waited",
+  "start": 61.1,
+  "end": 61.54
+ },
+ {
+  "word": "too",
+  "start": 61.54,
+  "end": 61.71
+ },
+ {
+  "word": "long",
+  "start": 61.71,
+  "end": 62.11
+ }
+]
