@@ -219,7 +219,7 @@ const S8 = ({ t, f }: Ctx) => {
     <Phone p={[0, 0, -4.6]} t={t} />
     <Person p={[-5.6, 0, -2.6]} h={3.8} look={exec} f={f} pose={{ mood: "deadpan", arms: "point", armK: 0.85, armR: [0.9, 0.4], lookX: 0.5 }} />
     <Person p={[5.6, 0, -2.6]} h={3.85} look={judge} f={f} pose={{ mood: "deadpan", arms: "down", lookX: -0.5 }} />
-    {t < 58.6 ? <Sign p={[0, 13.4, -11]} s={[12.4, 0.95]} text="TIKTOK: \"POLITICAL, NOT EVIDENCE\"" bg="#0b0b18" fg="#ff8aa5" size={68} frame="#fe2c55" /> : null}
+    {t < 58.6 ? <Sign p={[0, 13.4, -11]} s={[12.4, 0.95]} text={'TIKTOK: POLITICAL, NOT EVIDENCE'} bg="#0b0b18" fg="#ff8aa5" size={68} frame="#fe2c55" /> : null}
     {bK > 0.02 && t < 61.9 ? <group position={[0, 13.4, -11]} scale={[bK, bK, 1]}><Stamp p={[0, 0, 0]} w={12.2} text="TIKTOK WILL APPEAL" color="#25f4ee" /></group> : null}
     {qK > 0.02 && t < 65.2 ? <group position={[0, 13.4, -11]} scale={[qK, qK, 1]}><Board p={[0, 0, 0]} w={13.0} bg="#0b0b18" frame="#ffd36a" lines={[{ t: "PROTECTING CHILDREN,", s: 68, c: "#8affc1" }, { t: "OR KILLING THE SCROLL?", s: 68, c: "#ffd36a" }]} /></group> : null}
     {brandK > 0.02 ? <group position={[0, 10.2, -9.4]} scale={[brandK, brandK, 1]}><Sign p={[0, 0, 0]} s={[8.6, 0.95]} text="THE DAILY TOON NEWS" bg="#12081f" fg="#ffd36a" size={100} frame="#7a4a8c" /></group> : null}
