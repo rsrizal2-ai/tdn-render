@@ -96,7 +96,7 @@ const S2 = ({ t, f }: Ctx) => (<>
   <Person p={[2.4, 0, -1.2]} h={4.8} look={worker} f={f} pose={{ mood: "nerv", arms: "down", lookX: -0.4 }} />
   {t < 9.44 ? <B k={pop(t, 5.55)} frame="#38b6d9" lines={[{ t: "UKRAINE STRUCK", s: 92, c: "#f5f7fa" }, { t: "19-KM KERCH BRIDGE", s: 80, c: "#8ae8ff" }]} /> : null}
   {t >= 9.44 && t < 12.91 ? <B k={pop(t, 9.44)} frame="#ffd36a" lines={[{ t: "TRAINS HALTED", s: 104, c: "#ffd36a" }, { t: "FOR HOURS", s: 92, c: "#f5f7fa" }]} /> : null}
-  {t >= 12.91 ? <B k={pop(t, 12.91)} frame="#2fd46a" lines={[{ t: "NO CRITICAL DAMAGE", s: 84, c: "#2fd46a" }, { t: "RAIL RESUMED SAME DAY", s: 72, c: "#f5f7fa" }]} /> : null}
+  {t >= 12.91 ? <B k={pop(t, 12.91)} frame="#2fd46a" lines={[{ t: "NO CRITICAL DAMAGE", s: 74, c: "#2fd46a" }, { t: "RAIL RESUMED SAME DAY", s: 64, c: "#f5f7fa" }]} /> : null}
 </>);
 const S3 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(16.11, 26.21)} impacts={[[16.3, 0.1], [19.5, 0.09], [23.1, 0.09]]} /><Lights warm="#ffe9c4" />
@@ -106,7 +106,7 @@ const S3 = ({ t, f }: Ctx) => (<>
   <Person p={[2.2, 0, -1.2]} h={4.8} look={official} f={f} pose={{ mood: "nerv", arms: "down", lookX: -0.4 }} />
   {t < 19.39 ? <B k={pop(t, 16.19)} frame="#e0483e" lines={[{ t: "ROAD SECTION", s: 104, c: "#ff6a4a" }, { t: "COLLAPSED IN NOVEMBER", s: 72, c: "#f5f7fa" }]} /> : null}
   {t >= 19.39 && t < 23.09 ? <B k={pop(t, 19.39)} frame="#ffd36a" lines={[{ t: "THIS TARGETED", s: 92, c: "#f5f7fa" }, { t: "THE SURVIVING RAIL LINK", s: 68, c: "#ffd36a" }]} /> : null}
-  {t >= 23.09 ? <B k={pop(t, 23.09)} frame="#38b6d9" lines={[{ t: "THREE 48-HOUR CEASEFIRES", s: 64, c: "#f5f7fa" }, { t: "BEGIN DECEMBER 24", s: 88, c: "#8ae8ff" }]} /> : null}
+  {t >= 23.09 ? <B k={pop(t, 23.09)} frame="#38b6d9" lines={[{ t: "THREE 48-HOUR CEASEFIRES", s: 56, c: "#f5f7fa" }, { t: "BEGIN DECEMBER 24", s: 88, c: "#8ae8ff" }]} /> : null}
 </>);
 const S4 = ({ t, f }: Ctx) => (<>
   <Cam t={t} keys={K(26.21, 30.85)} impacts={[[26.35, 0.09], [28.05, 0.1]]} /><Lights warm="#e8eef7" />
@@ -115,7 +115,7 @@ const S4 = ({ t, f }: Ctx) => (<>
   <Person p={[-1.8, 0, -0.9]} h={5.0} look={official} f={f} pose={{ mood: "nerv", arms: "down", lookX: 0.3 }} />
   <Person p={[2.1, 0, -1.2]} h={4.8} look={officer} f={f} pose={{ mood: "nerv", arms: "down", lookX: -0.3 }} />
   {t < 27.99 ? <B k={pop(t, 26.29)} frame="#38b6d9" lines={[{ t: "KYIV HAS NOT", s: 104, c: "#f5f7fa" }, { t: "CLAIMED THE ATTACK", s: 80, c: "#8ae8ff" }]} /> : null}
-  {t >= 27.99 ? <B k={pop(t, 27.99)} frame="#e0483e" lines={[{ t: "PRESSURE BEFORE CEASEFIRE,", s: 64, c: "#ffd36a" }, { t: "OR A WARNING?", s: 104, c: "#ff6a4a" }]} /> : null}
+  {t >= 27.99 ? <B k={pop(t, 27.99)} frame="#e0483e" lines={[{ t: "PRESSURE BEFORE CEASEFIRE,", s: 54, c: "#ffd36a" }, { t: "OR A WARNING?", s: 104, c: "#ff6a4a" }]} /> : null}
   {t >= 29.9 ? <group position={[0, 6.4, -5.2]} scale={[pop(t, 29.9), pop(t, 29.9), 1]}><Sign p={[0, 0, 0]} s={[10.6, 2.1]} text="THE DAILY TOON NEWS" bg="#0c1424" fg="#8ae8ff" size={170} frame="#38b6d9" /></group> : null}
 </>);
 
