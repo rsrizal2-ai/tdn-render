@@ -1,0 +1,437 @@
+[
+ {
+  "word": "Two",
+  "start": 0.0,
+  "end": 0.27
+ },
+ {
+  "word": "touchdowns",
+  "start": 0.27,
+  "end": 0.86
+ },
+ {
+  "word": "in",
+  "start": 0.86,
+  "end": 0.99
+ },
+ {
+  "word": "108",
+  "start": 0.99,
+  "end": 1.69
+ },
+ {
+  "word": "seconds",
+  "start": 1.69,
+  "end": 2.21
+ },
+ {
+  "word": "and",
+  "start": 2.21,
+  "end": 2.38
+ },
+ {
+  "word": "the",
+  "start": 2.38,
+  "end": 2.44
+ },
+ {
+  "word": "49ers",
+  "start": 2.44,
+  "end": 2.96
+ },
+ {
+  "word": "still",
+  "start": 2.96,
+  "end": 3.39
+ },
+ {
+  "word": "won",
+  "start": 3.39,
+  "end": 3.6
+ },
+ {
+  "word": "by",
+  "start": 3.6,
+  "end": 3.74
+ },
+ {
+  "word": "10",
+  "start": 3.74,
+  "end": 4.09
+ },
+ {
+  "word": "San",
+  "start": 4.27,
+  "end": 4.42
+ },
+ {
+  "word": "Francisco",
+  "start": 4.42,
+  "end": 4.81
+ },
+ {
+  "word": "led",
+  "start": 4.81,
+  "end": 4.98
+ },
+ {
+  "word": "the",
+  "start": 4.98,
+  "end": 5.04
+ },
+ {
+  "word": "Chargers",
+  "start": 5.04,
+  "end": 5.57
+ },
+ {
+  "word": "31",
+  "start": 5.57,
+  "end": 6.09
+ },
+ {
+  "word": "to",
+  "start": 6.09,
+  "end": 6.15
+ },
+ {
+  "word": "7",
+  "start": 6.15,
+  "end": 6.57
+ },
+ {
+  "word": "with",
+  "start": 6.57,
+  "end": 6.87
+ },
+ {
+  "word": "under",
+  "start": 6.87,
+  "end": 7.04
+ },
+ {
+  "word": "two",
+  "start": 7.04,
+  "end": 7.34
+ },
+ {
+  "word": "minutes",
+  "start": 7.34,
+  "end": 7.64
+ },
+ {
+  "word": "left",
+  "start": 7.64,
+  "end": 7.94
+ },
+ {
+  "word": "Thursday",
+  "start": 7.94,
+  "end": 8.24
+ },
+ {
+  "word": "night",
+  "start": 8.24,
+  "end": 8.67
+ },
+ {
+  "word": "Then",
+  "start": 8.67,
+  "end": 8.97
+ },
+ {
+  "word": "Justin",
+  "start": 8.97,
+  "end": 9.37
+ },
+ {
+  "word": "Herbert",
+  "start": 9.37,
+  "end": 9.78
+ },
+ {
+  "word": "hit",
+  "start": 9.78,
+  "end": 9.96
+ },
+ {
+  "word": "Derius",
+  "start": 9.96,
+  "end": 10.34
+ },
+ {
+  "word": "Davis",
+  "start": 10.34,
+  "end": 10.8
+ },
+ {
+  "word": "plus",
+  "start": 10.8,
+  "end": 11.05
+ },
+ {
+  "word": "a",
+  "start": 11.05,
+  "end": 11.18
+ },
+ {
+  "word": "two-point",
+  "start": 11.18,
+  "end": 11.66
+ },
+ {
+  "word": "conversion",
+  "start": 11.66,
+  "end": 12.14
+ },
+ {
+  "word": "at",
+  "start": 12.32,
+  "end": 12.53
+ },
+ {
+  "word": "1:48",
+  "start": 12.53,
+  "end": 13.43
+ },
+ {
+  "word": "Moments",
+  "start": 13.43,
+  "end": 13.76
+ },
+ {
+  "word": "later",
+  "start": 13.76,
+  "end": 14.22
+ },
+ {
+  "word": "a",
+  "start": 14.22,
+  "end": 14.31
+ },
+ {
+  "word": "blocked",
+  "start": 14.31,
+  "end": 14.74
+ },
+ {
+  "word": "field",
+  "start": 14.74,
+  "end": 14.98
+ },
+ {
+  "word": "goal",
+  "start": 14.98,
+  "end": 15.15
+ },
+ {
+  "word": "was",
+  "start": 15.15,
+  "end": 15.29
+ },
+ {
+  "word": "returned",
+  "start": 15.29,
+  "end": 15.6
+ },
+ {
+  "word": "54",
+  "start": 15.6,
+  "end": 16.32
+ },
+ {
+  "word": "yards",
+  "start": 16.32,
+  "end": 16.65
+ },
+ {
+  "word": "by",
+  "start": 16.65,
+  "end": 16.77
+ },
+ {
+  "word": "Donte",
+  "start": 16.77,
+  "end": 17.11
+ },
+ {
+  "word": "Jackson",
+  "start": 17.11,
+  "end": 17.57
+ },
+ {
+  "word": "Suddenly",
+  "start": 17.72,
+  "end": 18.05
+ },
+ {
+  "word": "it",
+  "start": 18.05,
+  "end": 18.11
+ },
+ {
+  "word": "was",
+  "start": 18.11,
+  "end": 18.36
+ },
+ {
+  "word": "31",
+  "start": 18.36,
+  "end": 18.84
+ },
+ {
+  "word": "to",
+  "start": 18.84,
+  "end": 18.9
+ },
+ {
+  "word": "21",
+  "start": 18.9,
+  "end": 19.63
+ },
+ {
+  "word": "But",
+  "start": 19.63,
+  "end": 19.91
+ },
+ {
+  "word": "Brock",
+  "start": 19.91,
+  "end": 20.21
+ },
+ {
+  "word": "Purdy",
+  "start": 20.21,
+  "end": 20.52
+ },
+ {
+  "word": "had",
+  "start": 20.52,
+  "end": 20.75
+ },
+ {
+  "word": "already",
+  "start": 20.75,
+  "end": 21.01
+ },
+ {
+  "word": "thrown",
+  "start": 21.01,
+  "end": 21.3
+ },
+ {
+  "word": "for",
+  "start": 21.3,
+  "end": 21.43
+ },
+ {
+  "word": "327",
+  "start": 21.43,
+  "end": 22.57
+ },
+ {
+  "word": "yards",
+  "start": 22.57,
+  "end": 22.96
+ },
+ {
+  "word": "and",
+  "start": 22.96,
+  "end": 23.08
+ },
+ {
+  "word": "three",
+  "start": 23.08,
+  "end": 23.35
+ },
+ {
+  "word": "touchdowns",
+  "start": 23.35,
+  "end": 23.94
+ },
+ {
+  "word": "and",
+  "start": 23.94,
+  "end": 24.28
+ },
+ {
+  "word": "Christian",
+  "start": 24.28,
+  "end": 24.59
+ },
+ {
+  "word": "McCaffrey",
+  "start": 24.59,
+  "end": 25.07
+ },
+ {
+  "word": "piled",
+  "start": 25.07,
+  "end": 25.35
+ },
+ {
+  "word": "up",
+  "start": 25.35,
+  "end": 25.43
+ },
+ {
+  "word": "152",
+  "start": 25.43,
+  "end": 26.47
+ },
+ {
+  "word": "yards",
+  "start": 26.47,
+  "end": 26.97
+ },
+ {
+  "word": "The",
+  "start": 26.97,
+  "end": 27.06
+ },
+ {
+  "word": "49ers",
+  "start": 27.06,
+  "end": 27.58
+ },
+ {
+  "word": "are",
+  "start": 27.58,
+  "end": 27.73
+ },
+ {
+  "word": "13",
+  "start": 27.73,
+  "end": 28.31
+ },
+ {
+  "word": "and",
+  "start": 28.31,
+  "end": 28.43
+ },
+ {
+  "word": "1",
+  "start": 28.43,
+  "end": 28.72
+ },
+ {
+  "word": "Chaos",
+  "start": 28.85,
+  "end": 29.41
+ },
+ {
+  "word": "or",
+  "start": 29.41,
+  "end": 29.86
+ },
+ {
+  "word": "a",
+  "start": 29.86,
+  "end": 29.89
+ },
+ {
+  "word": "warning",
+  "start": 29.89,
+  "end": 30.41
+ }
+]
